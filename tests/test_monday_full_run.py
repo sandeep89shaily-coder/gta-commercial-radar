@@ -1,5 +1,8 @@
 """Integrated launcher acceptance: source collection once, bounded pilots, honest holds."""
 import json
+import os
+import shutil
+import subprocess
 import tempfile
 import unittest
 from pathlib import Path
@@ -214,6 +217,28 @@ class MondayIntegrationTests(unittest.TestCase):
             text=(root/alias).read_text(encoding="utf-8")
             self.assertIn("RUN_GTA_RADAR_TODAY.bat",text)
 
+    @unittest.skipUnless(os.name == "nt", "Requires Windows cmd.exe")
+    def test_launcher_survives_updater_replacing_its_batch_file(self):
+        root = Path(monday.__file__).resolve().parent
+        with tempfile.TemporaryDirectory(prefix="Radar launcher ") as directory:
+            folder = Path(directory)
+            launcher = folder / "RUN_GTA_RADAR_TODAY.bat"
+            shutil.copyfile(root / launcher.name, launcher)
+            (folder / "desktop_update.py").write_text(
+                "from pathlib import Path\n"
+                "Path('RUN_GTA_RADAR_TODAY.bat').write_text('@echo off\\nexit /b 91\\n')\n",
+                encoding="utf-8")
+            (folder / "gta_monday_full_run.py").write_text(
+                "import sys\n"
+                "assert sys.argv[1:] == ['--unattended', '--package-pilot', '--workspace', 'New Data']\n"
+                "print('COLLECTOR_STARTED')\n"
+                "raise SystemExit(7)\n", encoding="utf-8")
+            run = subprocess.run(
+                [os.environ.get("COMSPEC", "cmd.exe"), "/d", "/c",
+                 'RUN_GTA_RADAR_TODAY.bat --unattended --package-pilot --workspace "New Data"'],
+                cwd=folder, capture_output=True, text=True, timeout=30)
+            self.assertIn("COLLECTOR_STARTED", run.stdout, run.stderr)
+            self.assertEqual(run.returncode, 7, run.stdout + run.stderr)
 
 
 if __name__ == "__main__":

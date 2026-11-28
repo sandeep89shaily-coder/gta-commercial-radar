@@ -31,25 +31,25 @@ rem can escape that quote when Python parses the Windows command line.
 rem After cd /d, %%CD%% is the resolved code directory without a trailing slash.
 set "CODE_DIR=%CD%"
 echo Checking local code and GitHub main without touching your database...
-%PY_CMD% "%CODE_DIR%\desktop_update.py" --code-dir "%CODE_DIR%"
-if errorlevel 1 (
+rem Parse this whole block before the updater can replace the running batch file.
+rem Exit from inside the block so cmd never resumes reading the new file mid-run.
+(
+ %PY_CMD% "%CODE_DIR%\desktop_update.py" --code-dir "%CODE_DIR%"
+ if errorlevel 1 (
+  echo.
+  echo STOP: Code verification failed. Collection did not start.
+  echo Check Git, network access and any dirty or diverged tracked code.
+  if /I not "%~1"=="--unattended" pause
+  exit /b 3
+ )
  echo.
- echo STOP: Code was NOT verified and no collection was started.
- echo Local code changes and existing data have not been overwritten.
- echo Check Git, network access and any dirty or diverged tracked code.
+ echo Running integrated collection and bounded research pilots...
+ %PY_CMD% "%CODE_DIR%\gta_monday_full_run.py" %*
+ call set "CODE=%%ERRORLEVEL%%"
+ echo.
+ echo Reports: existing new data\GTA_RADAR_RESULTS\MONDAY_FULL_RADAR
+ echo Dated evidence ZIP: existing new data\GTA_RADAR_EXPORTS
+ echo Read MONDAY_FULL_RADAR_STATUS.json for FAILED/PASSED stages.
  if /I not "%~1"=="--unattended" pause
- exit /b 3
+ call exit /b %%CODE%%
 )
-echo.
-echo Running integrated collection and bounded research pilots...
-%PY_CMD% "%CODE_DIR%\gta_monday_full_run.py" %*
-set "CODE=%ERRORLEVEL%"
-echo.
-echo Reports: existing new data\GTA_RADAR_RESULTS\MONDAY_FULL_RADAR
-echo Dated evidence ZIP: existing new data\GTA_RADAR_EXPORTS
-echo Read MONDAY_FULL_RADAR_STATUS.json for FAILED/PASSED stages.
-echo Council items: COUNCIL_INTELLIGENCE_REVIEW (missing original docs remain HOLD).
-echo If an original source is blocked, it remains blocked; no invented lead.
-if not "%CODE%"=="0" echo One or more stages or ZIP packaging failed. Review the logs.
-if /I not "%~1"=="--unattended" pause
-exit /b %CODE%
