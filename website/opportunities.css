@@ -91,3 +91,27 @@
 @media(max-width:760px){.op-hero-grid{grid-template-columns:1fr;padding:65px 0 70px;gap:42px}.op-hero h1{font-size:clamp(47px,10vw,69px)}.op-hero-aside{max-width:550px}.op-board-section{padding:67px 0 78px}.op-board-intro{display:block}.op-updated{display:inline-flex;margin-top:20px}.op-stats{grid-template-columns:1fr 1fr}.op-stat:nth-child(2){border-right:0}.op-stat:nth-child(-n+2){border-bottom:1px solid #e2e9e3}.op-filter-line{flex-wrap:wrap}.op-search{flex:1 1 100%}.op-select-wrap{flex:1 1 42%}.op-results{grid-template-columns:1fr}.op-why-grid{grid-template-columns:1fr;gap:30px}.op-why{padding:68px 0 75px}}
 @media(max-width:480px){.op-hero-actions{flex-direction:column;align-items:stretch}.op-hero-actions a{justify-content:center}.op-hero h1{font-size:47px}.op-stat strong{font-size:31px}.op-stat{padding:18px 15px}.op-select-wrap{flex:1 1 100%}.op-card-content{padding:21px 19px}.op-card-top,.op-card-bottom{padding:15px 18px}.op-card h3{font-size:21px}.op-result-meta{display:block}.op-result-meta span{display:block;margin:5px 0}.op-tabs{gap:4px}.op-tab{padding:10px 11px;font-size:11px}.op-hero-aside{padding:21px}}
 @media(prefers-reduced-motion:reduce){.op-card,.op-primary{transition:none!important}.op-card:hover,.op-primary:hover{transform:none}}
+
+
+/* Public Ontario opportunity map */
+.op-map-panel{margin:30px 0 34px;padding:clamp(18px,3vw,28px);border:1px solid #dce7df;border-radius:16px;background:#fff;box-shadow:0 12px 32px rgba(19,53,37,.06)}
+.op-map-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:22px;margin-bottom:17px}
+.op-map-kicker{display:block;color:#4b8060;font-size:10px;font-weight:850;letter-spacing:.15em}
+.op-map-heading h3{margin:8px 0 7px;color:#173b2b;font-size:clamp(21px,2.3vw,28px)}
+.op-map-heading p{max-width:68ch;margin:0;color:#637469;font-size:13px;line-height:1.65}
+.op-map-legend{display:flex;flex-wrap:wrap;gap:12px 18px;color:#52665a;font-size:11px;font-weight:700}
+.op-map-legend span{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.op-map-legend i{display:inline-block;width:11px;height:11px;border:2px solid #145b86;border-radius:50%;background:#5db4e8}
+.op-map-legend i.commercial-dot{border-color:#24734b;background:#77c99a}
+.opportunity-map{width:100%;height:490px;min-height:360px;overflow:hidden;border:1px solid #dce5de;border-radius:12px;background:#e8f0ec;z-index:0}
+.op-map-foot{display:flex;justify-content:space-between;gap:14px;margin-top:12px;color:#718078;font-size:11px;line-height:1.5}
+.op-map-popup{display:grid;gap:8px;min-width:180px;color:#213b2c}
+.op-map-popup strong{font-size:13px;line-height:1.35}
+.op-map-popup span{font-size:11px;line-height:1.45;color:#637469}
+.op-map-popup a{font-size:12px;color:#176a49;font-weight:750}
+.op-map-popup button{width:max-content;border:0;border-radius:6px;padding:7px 10px;background:#173b2b;color:#fff;font:700 11px inherit;cursor:pointer}
+.op-card[data-record-id]:focus{outline:3px solid #7bc79a;outline-offset:3px}
+.leaflet-container{font:12px/1.45 inherit}
+.leaflet-control-attribution{font-size:9px!important}
+@media(max-width:760px){.op-map-heading{display:block}.op-map-legend{margin-top:14px}.opportunity-map{height:410px;min-height:320px}.op-map-foot{display:block}.op-map-foot span{display:block;margin-top:4px}}
+@media(max-width:480px){.op-map-panel{padding:15px;margin:22px 0}.opportunity-map{height:360px;min-height:300px}}
