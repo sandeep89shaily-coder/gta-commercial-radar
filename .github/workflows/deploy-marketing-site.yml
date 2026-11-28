@@ -9,6 +9,10 @@ on:
     branches:
       - main
     paths:
+      - 'website/index.html'
+      - 'website/build_seo_pages.py'
+      - 'website/seo.css'
+      - 'website/sitemap.xml'
       - 'website/data/opportunities.json'
       - 'website/data/opportunity-map-overrides.json'
       - 'tests/test_public_opportunities_website.py'
@@ -49,6 +53,11 @@ jobs:
           cp website/robots.txt website/sitemap.xml _site/
           cp website/data/opportunities.json website/data/opportunity-map-overrides.json _site/data/
           test -s _site/data/opportunity-map-overrides.json
+          cp website/seo.css _site/
+          python3 website/build_seo_pages.py --out _site
+          test -s _site/research.html
+          test -s _site/industries/hvac.html
+          test -s _site/cities/toronto.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
