@@ -313,8 +313,10 @@
     if (!coords.length) return;
     var bounds = coords.reduce(function (b, p) { return b.extend(p); }, new maplibregl.LngLatBounds(coords[0], coords[0]));
     var canvas = state.map.getCanvas();
-    var padding = Math.max(12, Math.min(48, Math.floor(Math.min(canvas.clientWidth, canvas.clientHeight) / 5)));
+    if (!canvas.clientWidth || !canvas.clientHeight) return false;
+    var padding = Math.max(16, Math.min(48, Math.floor(Math.min(canvas.clientWidth, canvas.clientHeight) / 6)));
     state.map.fitBounds(bounds, { padding: padding, maxZoom: 10, duration: duration });
+    return true;
   }
   function renderOpportunityMarkers() {
     activeMarkers.forEach(function (marker) { marker.remove(); });
@@ -339,10 +341,12 @@
         var button = textEl("button", n > 1 ? markerOptions.id : "opportunity-point", n > 1 ? n : "");
         button.type = "button";
         button.setAttribute("aria-label", n > 1 ? n + " opportunities; tap to view" : first.properties.title);
-        var size = n > 1 ? 38 : 24;
+        var mobile = window.matchMedia("(max-width: 760px)").matches;
+        var size = n > 1 ? (mobile ? 44 : 38) : (mobile ? 36 : 26);
         Object.assign(button.style, {
           width: size + "px", height: size + "px", borderRadius: "50%", padding: "0",
           border: first.properties.precision === "municipality" && n === 1 ? "3px dashed white" : "3px solid white",
+          opacity: n === 1 && first.properties.precision !== "address" ? "0.82" : "1",
           background: n > 1 ? "#174a3b" : first.properties.lane === "industrial_equipment" ? "#1687bd" : "#27945f",
           color: "#fff", font: "bold 13px system-ui", boxShadow: "0 1px 6px #173b2b99",
           cursor: "pointer", display: "grid", placeItems: "center", zIndex: "2", touchAction: "manipulation"
@@ -382,9 +386,8 @@
   function renderMap(records) {
     state.mapRecords = records.slice();
     renderOpportunityMarkers();
-    if (state.map && !didFit && mapGeoJson(records).features.length) {
-      didFit = true;
-      fitOpportunities(0);
+    if (state.map && state.mapLoaded && !didFit && mapGeoJson(records).features.length) {
+      didFit = !!fitOpportunities(0);
       renderOpportunityMarkers();
     }
   }
@@ -408,9 +411,14 @@
       console.error("Comintel map initialization:", error);
       return;
     }
-    state.map.addControl(new maplibregl.NavigationControl({ visualizePitch: false }), "top-right");
+    state.map.addControl(new maplibregl.NavigationControl({ visualizePitch: false, showCompass: false }), "top-right");
     state.map.addControl(new maplibregl.ScaleControl({ maxWidth: 110, unit: "metric" }), "bottom-left");
-    state.map.on("load", function () { state.mapLoaded = true; renderOpportunityMarkers(); });
+    state.map.on("load", function () {
+      state.mapLoaded = true;
+      state.map.resize();
+      if (!didFit && mapGeoJson(state.mapRecords).features.length) didFit = !!fitOpportunities(0);
+      renderOpportunityMarkers();
+    });
     state.map.on("moveend", renderOpportunityMarkers);
     state.map.on("resize", renderOpportunityMarkers);
     var fit = byId("map-fit");
@@ -418,9 +426,25 @@
     var full = byId("map-fullscreen");
     if (full) full.addEventListener("click", function () {
       var panel = byId("op-map-panel");
+      function toggleExpanded() {
+        var expanded = panel.classList.toggle("op-map-expanded");
+        full.textContent = expanded ? "Exit full screen" : "Full screen";
+        full.setAttribute("aria-pressed", String(expanded));
+        window.requestAnimationFrame(function () { state.map.resize(); });
+      }
+      if (panel.classList.contains("op-map-expanded")) { toggleExpanded(); return; }
       if (!document.fullscreenElement && panel.requestFullscreen) {
-        panel.requestFullscreen().catch(function () {});
-      } else if (document.exitFullscreen) document.exitFullscreen();
+        panel.requestFullscreen().catch(toggleExpanded);
+      } else if (document.fullscreenElement && document.exitFullscreen) document.exitFullscreen();
+      else toggleExpanded();
+    });
+    if (window.ResizeObserver) {
+      var observer = new ResizeObserver(function () { if (state.map) state.map.resize(); });
+      observer.observe(mapNode);
+    }
+    document.addEventListener("keydown", function (event) {
+      var panel = byId("op-map-panel");
+      if (event.key === "Escape" && panel && panel.classList.contains("op-map-expanded") && full) full.click();
     });
     document.addEventListener("fullscreenchange", function () {
       if (full) full.textContent = document.fullscreenElement ? "Exit full screen" : "Full screen";
