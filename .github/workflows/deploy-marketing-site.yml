@@ -10,6 +10,8 @@ on:
       - main
     paths:
       - 'website/data/opportunities.json'
+      - 'website/data/opportunity-map-overrides.json'
+      - 'tests/test_public_opportunities_website.py'
       - 'website/opportunities.html'
       - 'website/opportunities.js'
       - 'website/opportunities.css'
@@ -45,7 +47,8 @@ jobs:
           cp website/index.html website/styles.css website/premium.css website/app.js _site/
           cp website/opportunities.html website/opportunities.css website/premium-opportunities.css website/opportunities.js _site/
           cp website/robots.txt website/sitemap.xml _site/
-          cp website/data/opportunities.json _site/data/
+          cp website/data/opportunities.json website/data/opportunity-map-overrides.json _site/data/
+          test -s _site/data/opportunity-map-overrides.json
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
