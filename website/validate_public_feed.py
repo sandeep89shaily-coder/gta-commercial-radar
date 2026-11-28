@@ -27,13 +27,20 @@ PROOF_FIELDS = ("source_url", "source_project_id", "address", "scope",
 
 TEXT_FIELDS = ("id", "title", "city", "scope", "source_project_id",
                "stage", "date_basis", "company", "address", "first_seen",
-               "observation", "public_contact", "supplier_follow_up", "bid_deadline", "map_note")
+               "observation", "public_contact", "supplier_follow_up", "bid_deadline", "map_note",
+               "project_value_basis", "construction_cost_basis", "project_area_basis",
+               "building_area_basis", "design_capacity_basis", "equipment_quantity_summary",
+               "procurement_value_status")
 SAFE_KEYS = set(TEXT_FIELDS) | {
     "lane", "source_url", "source_date", "contact_source_url",
     "approved_for_publication", "rights_checked", "source_checked",
     "first_publication_verified", "buyer_verified",
     "open_supplier_package_verified", "map_latitude", "map_longitude",
-    "map_precision", "map_note"
+    "map_precision", "map_note", "project_value_cad", "construction_cost_estimate_cad",
+    "project_area_sqft_min", "building_area_sqm", "design_capacity_lpd",
+    "dwelling_units", "commercial_area_sqm", "project_value_basis",
+    "construction_cost_basis", "project_area_basis", "building_area_basis",
+    "design_capacity_basis", "equipment_quantity_summary", "procurement_value_status"
 }
 
 def date(value):
@@ -97,6 +104,27 @@ def validate(path=DATA):
             contact = row.get("public_contact")
             if not isinstance(contact, str) or not contact.strip() or not official_https(row.get("contact_source_url")):
                 raise ValueError(f"PUBLIC_CONTACT_REQUIRES_SOURCE:{i}")
+        numeric_metrics = ("project_value_cad", "construction_cost_estimate_cad",
+                           "project_area_sqft_min", "building_area_sqm",
+                           "design_capacity_lpd", "dwelling_units", "commercial_area_sqm")
+        for metric in numeric_metrics:
+            if metric in row and (not isinstance(row[metric], (int, float))
+                                  or isinstance(row[metric], bool)
+                                  or not math.isfinite(row[metric]) or row[metric] < 0):
+                raise ValueError(f"INVALID_COMMERCIAL_METRIC:{i}:{metric}")
+        for metric in ("project_value_basis", "construction_cost_basis", "project_area_basis",
+                       "building_area_basis", "design_capacity_basis",
+                       "equipment_quantity_summary", "procurement_value_status"):
+            if metric in row and (not isinstance(row[metric], str) or not row[metric].strip()
+                                  or len(row[metric]) > 1100):
+                raise ValueError(f"INVALID_COMMERCIAL_METRIC_BASIS:{i}:{metric}")
+        for value_key, basis_key in (("project_value_cad", "project_value_basis"),
+                                     ("construction_cost_estimate_cad", "construction_cost_basis"),
+                                     ("project_area_sqft_min", "project_area_basis"),
+                                     ("building_area_sqm", "building_area_basis"),
+                                     ("design_capacity_lpd", "design_capacity_basis")):
+            if value_key in row and basis_key not in row:
+                raise ValueError(f"COMMERCIAL_METRIC_BASIS_REQUIRED:{i}:{value_key}")
         has_map_lat = "map_latitude" in row
         has_map_lon = "map_longitude" in row
         if has_map_lat != has_map_lon:
@@ -152,6 +180,13 @@ def validate_publication(path=DATA, editorial=EDITORIAL):
     if not isinstance(proofs, dict):
         raise ValueError("PROOF_MUST_BE_KEYED_BY_RECORD_ID")
 
+    metric_fields = ("project_value_cad", "project_value_basis",
+                     "construction_cost_estimate_cad", "construction_cost_basis",
+                     "project_area_sqft_min", "project_area_basis",
+                     "building_area_sqm", "building_area_basis",
+                     "design_capacity_lpd", "design_capacity_basis",
+                     "equipment_quantity_summary", "procurement_value_status",
+                     "dwelling_units", "commercial_area_sqm")
     for row in json.loads(raw.decode("utf-8-sig"))["records"]:
         proof = proofs.get(row["id"])
         if not isinstance(proof, dict) or proof.get("record_sha256") != record_digest(row):
@@ -178,6 +213,9 @@ def validate_publication(path=DATA, editorial=EDITORIAL):
                 or not date(row["source_date"]) <= date(proof["stage_as_of"]) <= date(result["published_on"])):
             raise ValueError(f"INVALID_REVIEW_CHRONOLOGY:{row['id']}")
         expected_claims = {key: row.get(key) for key in PROOF_FIELDS}
+        expected_metrics = {key: row.get(key) for key in metric_fields}
+        if proof.get("metrics_reviewed") != expected_metrics:
+            raise ValueError("REVIEWED_METRICS_DO_NOT_MATCH:" + row["id"])
         if (not all(expected_claims[key] for key in PROOF_FIELDS[:-2])
                 or proof.get("reviewed_claims") != expected_claims):
             raise ValueError(f"REVIEWED_CLAIMS_DO_NOT_MATCH:{row['id']}")
