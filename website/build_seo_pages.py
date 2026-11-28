@@ -9,6 +9,7 @@ from urllib.parse import quote
 from zoneinfo import ZoneInfo
 from xml.etree.ElementTree import Element, SubElement, ElementTree
 from validate_public_feed import validate_publication
+from evergreen_guides import GUIDES
 
 ROOT = Path(__file__).resolve().parent
 BASE = "https://comintel.ca/"
@@ -82,18 +83,25 @@ def generate(out, today=None):
         urls.append(path)
     sector_links = "".join("<li>"+link("industries/"+key+".html",v[0])+"</li>" for key,v in SECTORS.items())
     city_links = "".join("<li>"+link("cities/"+key+".html",v[0]+" project research")+"</li>" for key,v in CITIES.items())
-    hub = '<p class="seo-eyebrow">ONTARIO RESEARCH DIRECTORY</p><h1>Commercial and industrial project research by industry and city</h1><p class="seo-lead">Find public development and procurement signals relevant to your trade. Explore the current five-day release or read how to qualify opportunities in your market.</p><h2>Browse by industry</h2><ul class="seo-links">'+sector_links+'</ul><h2>Browse by city</h2><ul class="seo-links">'+city_links+'</ul><h2>Current approved project briefs</h2>'+cards(rows)
+    guide_links = "".join("<li>"+link("guides/"+key+".html",v[0])+"</li>" for key,v in GUIDES.items())
+    for key,(title,description,sections,sources) in GUIDES.items():
+        path="guides/"+key+".html"
+        sections_html="".join("<h2>"+esc(heading)+"</h2><p>"+esc(paragraph)+"</p>" for heading,paragraph in sections)
+        source_html="".join('<li><a href="'+esc(url)+'" rel="noopener noreferrer">'+esc(label)+'</a></li>' for label,url in sources)
+        body='<p class="seo-eyebrow">COMINTEL RESEARCH GUIDE · REVIEWED NOVEMBER 2026</p><h1>'+esc(title)+'</h1><p class="seo-lead">'+esc(description)+'</p>'+sections_html+'<h2>Official references</h2><ul>'+source_html+'</ul><h2>Related research guides</h2><ul class="seo-links">'+guide_links+'</ul><p>'+link("opportunities.html","Browse current Ontario opportunities")+'</p>'
+        write(path,title,description,body,[("","Home"),("research.html","Research directory"),(path,title)])
+    hub = '<p class="seo-eyebrow">ONTARIO RESEARCH DIRECTORY</p><h1>Commercial and industrial project research by industry and city</h1><p class="seo-lead">Find public development and procurement signals relevant to your trade. Explore the current five-day release or read how to qualify opportunities in your market.</p><h2>Browse by industry</h2><ul class="seo-links">'+sector_links+'</ul><h2>Browse by city</h2><ul class="seo-links">'+city_links+'</ul><h2>Practical supplier research guides</h2><ul class="seo-links">'+guide_links+'</ul><h2>Current approved project briefs</h2>'+cards(rows)
     write("research.html","Ontario commercial project research directory","Browse source-linked Ontario project research by industry, city and current project.",hub,[("","Home"),("research.html","Research directory")])
     for key,(title,audience,guide,terms) in SECTORS.items():
         path="industries/"+key+".html"
         matched=[r for r in rows if matches(r,terms)]
-        body=f'<p class="seo-eyebrow">INDUSTRY RESEARCH</p><h1>{esc(title)}</h1><p class="seo-lead">For {esc(audience.lower())}. {esc(guide)}</p><h2>How to qualify a project</h2><p>Check the original notice, publication date and project stage. Confirm the buyer, procurement route and whether a relevant package remains open. The records below are keyword-matched research signals, not confirmed sales leads.</p><h2>Current matching research</h2>{cards(matched)}<p>{link("opportunities.html","Explore the full five-day opportunity map")} · {link("index.html#sample","Request a sample report")}</p><h2>Explore by city</h2><ul class="seo-links">{city_links}</ul>'
+        body=f'<p class="seo-eyebrow">INDUSTRY RESEARCH</p><h1>{esc(title)}</h1><p class="seo-lead">For {esc(audience.lower())}. {esc(guide)}</p><h2>How to qualify a project</h2><p>Check the original notice, publication date and project stage. Confirm the buyer, procurement route and whether a relevant package remains open. The records below are keyword-matched research signals, not confirmed sales leads.</p><h2>Current matching research</h2>{cards(matched)}<p>{link("opportunities.html","Explore the full five-day opportunity map")} · {link("index.html#sample","Request a sample report")}</p><h2>Research guides</h2><ul class="seo-links">{guide_links}</ul><h2>Explore by city</h2><ul class="seo-links">{city_links}</ul>'
         write(path,title,guide,body,[("","Home"),("research.html","Research directory"),(path,audience)])
     for key,(city,guide) in CITIES.items():
         path="cities/"+key+".html"
         title=city+" commercial and industrial project leads"
         matched=[r for r in rows if r["city"].casefold()==city.casefold()]
-        body=f'<p class="seo-eyebrow">ONTARIO MUNICIPAL RESEARCH</p><h1>{esc(title)}</h1><p class="seo-lead">{esc(guide)}</p><h2>What we research in {esc(city)}</h2><p>ComIntel reviews public commercial and industrial records where available, including relevant development, permit, procurement and regulatory notices. Coverage depends on source availability; this is not a comprehensive list of every active project.</p><h2>Current matching research</h2>{cards(matched)}<p>{link("opportunities.html","Explore the full opportunity map")} · {link("index.html#sample","Request a sample report")}</p><h2>Research by trade</h2><ul class="seo-links">{sector_links}</ul>'
+        body=f'<p class="seo-eyebrow">ONTARIO MUNICIPAL RESEARCH</p><h1>{esc(title)}</h1><p class="seo-lead">{esc(guide)}</p><h2>What we research in {esc(city)}</h2><p>ComIntel reviews public commercial and industrial records where available, including relevant development, permit, procurement and regulatory notices. Coverage depends on source availability; this is not a comprehensive list of every active project.</p><h2>Current matching research</h2>{cards(matched)}<p>{link("opportunities.html","Explore the full opportunity map")} · {link("index.html#sample","Request a sample report")}</p><h2>Research guides</h2><ul class="seo-links">{guide_links}</ul><h2>Research by trade</h2><ul class="seo-links">{sector_links}</ul>'
         write(path,title,guide,body,[("","Home"),("research.html","Research directory"),(path,city)])
     for r in rows:
         path=project_path(r)
