@@ -139,3 +139,38 @@
 .op-commercial-intel-line b{color:#263d2d}
 .op-commercial-intel-caveat{margin:9px 0 0;padding-top:8px;border-top:1px solid #dce7de;color:#6d684f;font-size:10px;line-height:1.5}
 .op-map-popup-metrics{padding:7px 8px;background:#f2f7f2;border-radius:5px;color:#294d37!important;font-weight:650}
+
+
+/* ComIntel MapLibre intelligence map */
+.op-map-panel{overflow:hidden}
+.op-map-heading{align-items:flex-end}
+.op-map-heading-side{display:grid;gap:13px;justify-items:end;flex-shrink:0}
+.op-map-actions{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap}
+.op-map-count{padding:7px 11px;border:1px solid #dce7df;border-radius:7px;background:#f7faf7;color:#466251;font-size:11px}
+.op-map-count strong{color:#173b2b;font-size:15px}
+.op-map-action{min-height:34px;padding:7px 11px;border:1px solid #d3e1d7;border-radius:7px;background:#fff;color:#234c36;font:700 11px inherit;cursor:pointer;transition:background .15s,border-color .15s}
+.op-map-action:hover{background:#edf6ef;border-color:#9dbda6}
+.opportunity-map{height:570px;min-height:430px;border:1px solid #d7e1df;border-radius:12px;background:#edf2f1;isolation:isolate}
+.maplibregl-map{font-family:inherit}
+.maplibregl-ctrl-group{border:1px solid #dbe4e1!important;border-radius:9px!important;box-shadow:0 3px 14px #183c2b18!important;overflow:hidden}
+.maplibregl-ctrl-group button{width:34px;height:34px}
+.maplibregl-ctrl-attrib{font-size:10px!important}
+.maplibregl-popup{z-index:5}
+.maplibregl-popup-content{padding:15px 16px;border:1px solid #dce7df;border-radius:11px;box-shadow:0 12px 34px #10251e25;font-family:inherit}
+.maplibregl-popup-close-button{right:7px;top:6px;color:#62756a;font-size:19px}
+.op-map-popup{display:grid;gap:8px;min-width:205px;max-width:310px;padding-right:9px;color:#213b2c}
+.op-map-popup strong{font-size:14px;line-height:1.4;color:#173b2b}
+.op-map-popup p{margin:0;font-size:12px;line-height:1.55;color:#52665a}
+.op-map-popup span{font-size:11px;line-height:1.5;color:#637469}
+.op-map-popup .op-map-popup-type{font-size:9px;font-weight:850;letter-spacing:.1em;color:#286b49}
+.op-map-popup .op-map-popup-precision{padding:7px 8px;border-radius:6px;background:#fbf6e9;color:#7b6a43;font-size:10px}
+.op-map-popup a{font-size:12px;color:#176a49;font-weight:750}
+.op-map-popup button{width:max-content;border:0;border-radius:6px;padding:8px 10px;background:#173b2b;color:#fff;font:700 11px inherit;cursor:pointer}
+.op-map-popup-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:4px}
+.op-map-popup-metrics{padding:8px 9px;background:#f2f7f2;border-radius:6px;color:#294d37!important;font-weight:650}
+.op-map-foot{align-items:flex-start}
+#op-map-panel:fullscreen{display:flex;flex-direction:column;gap:14px;padding:24px;background:#fff;overflow:auto}
+#op-map-panel:fullscreen .op-map-heading{flex:0 0 auto}
+#op-map-panel:fullscreen .opportunity-map{flex:1 1 auto;height:auto;min-height:400px}
+@media(max-width:760px){.op-map-heading-side{justify-items:start;margin-top:15px}.op-map-actions{justify-content:flex-start}.opportunity-map{height:500px;min-height:380px}}
+@media(max-width:480px){.opportunity-map{height:430px;min-height:350px}.op-map-action{font-size:10px;padding:6px 8px}}
