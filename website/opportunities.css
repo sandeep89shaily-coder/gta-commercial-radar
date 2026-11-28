@@ -120,3 +120,15 @@
 .op-map-pin{display:block;width:17px;height:17px;border:3px solid #fff;border-radius:50%;box-shadow:0 1px 7px rgba(13,39,28,.45)}
 .op-map-pin.industrial{background:#3b9bd2;outline:2px solid #145b86}
 .op-map-pin.commercial{background:#55ad78;outline:2px solid #24734b}
+
+.op-map-jump{display:inline-flex;align-items:center;margin-top:13px;padding:8px 12px;border:1px solid #cfe2d3;border-radius:6px;background:#f1f8f2;color:#245f3c;font-size:11px;font-weight:780;cursor:pointer}
+.op-map-jump:hover{background:#e5f2e8;border-color:#8eb99a}
+.op-map-popup{gap:7px;max-width:290px;white-space:normal}
+.op-map-popup-type{font-size:9px!important;font-weight:850;letter-spacing:.1em;color:#286b49!important}
+.op-map-popup strong{font-size:14px;line-height:1.35}
+.op-map-popup p{margin:2px 0;font-size:11px;line-height:1.5;color:#4f6557}
+.op-map-popup-address{font-size:11px;line-height:1.45;color:#304d3b!important}
+.op-map-popup-contact{padding-top:6px;border-top:1px solid #e3ebe4}
+.op-map-popup-precision{font-size:10px!important;color:#7b6a43!important;background:#fbf6e9;border-radius:4px;padding:6px}
+.op-map-popup-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:5px}
+.op-map-popup-actions button{border:0;border-radius:5px;padding:7px 9px;background:#173b2b;color:#fff;font-size:11px;font-weight:750;cursor:pointer}
