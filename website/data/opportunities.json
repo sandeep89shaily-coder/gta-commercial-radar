@@ -30,7 +30,9 @@
       "map_latitude": 43.14,
       "map_longitude": -79.39,
       "map_precision": "municipality",
-      "map_note": "Jordan / Niagara area; pin is approximate, not an exact building coordinate."
+      "map_note": "Jordan / Niagara area; pin is approximate, not an exact building coordinate.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "equipment_quantity_summary": "Two walk-in refrigerators, associated mechanical/electrical upgrades and one new standby diesel generator. Tender value not stated in reviewed notice."
     },
     {
       "id": "canadabuys:cb-353-35065580",
@@ -59,7 +61,9 @@
       "map_latitude": 44.92,
       "map_longitude": -79.37,
       "map_precision": "municipality",
-      "map_note": "Gravenhurst municipal area; pin is approximate, not an exact building coordinate."
+      "map_note": "Gravenhurst municipal area; pin is approximate, not an exact building coordinate.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "equipment_quantity_summary": "Two new 15 kV vacuum circuit breakers, minimum 1,200 A continuous current rating. Tender value not stated; solicitation restricted to invited supply-arrangement holders."
     },
     {
       "id": "canadabuys:ws6003445778-doc6003484500",
@@ -88,7 +92,8 @@
       "map_latitude": 44.23,
       "map_longitude": -76.49,
       "map_precision": "municipality",
-      "map_note": "Kingston municipal area; pin is approximate, not an exact building coordinate."
+      "map_note": "Kingston municipal area; pin is approximate, not an exact building coordinate.",
+      "procurement_value_status": "Not disclosed in the reviewed public source"
     },
     {
       "id": "canadabuys:cb-751-26379903",
@@ -113,7 +118,8 @@
       "public_contact": "Shane Elson, Department of National Defence contracting contact · Shane.Elson@forces.gc.ca. No public direct telephone was verified.",
       "contact_source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-751-26379903",
       "supplier_follow_up": "Direct bids are limited to E60HS-18LIFT/A holders. Check the notice for equipment requirements and confirm the delivery site.",
-      "bid_deadline": "Dec. 10, 10 a.m. ET"
+      "bid_deadline": "Dec. 10, 10 a.m. ET",
+      "procurement_value_status": "Not disclosed in the reviewed public source"
     },
     {
       "id": "canadabuys:ws6003812578-doc6005128748",
@@ -142,7 +148,9 @@
       "map_latitude": 44.3,
       "map_longitude": -78.32,
       "map_precision": "municipality",
-      "map_note": "Peterborough municipal area; pin is approximate, not an exact building coordinate."
+      "map_note": "Peterborough municipal area; pin is approximate, not an exact building coordinate.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "equipment_quantity_summary": "Two prefabricated water-well shelters. Tender value not stated in reviewed notice."
     },
     {
       "id": "canadabuys:ws6005470555-doc6005722311",
@@ -171,7 +179,9 @@
       "map_latitude": 45.42,
       "map_longitude": -75.69,
       "map_precision": "municipality",
-      "map_note": "Ottawa municipal area; pin is approximate, not an exact building coordinate."
+      "map_note": "Ottawa municipal area; pin is approximate, not an exact building coordinate.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "equipment_quantity_summary": "One benchtop spectrophotometer. Tender value not stated in reviewed notice."
     },
     {
       "id": "ontario-ero:025-1440",
@@ -199,7 +209,11 @@
       "map_latitude": 43.97,
       "map_longitude": -79.25,
       "map_precision": "municipality",
-      "map_note": "Whitchurch-Stouffville municipal area; pin is approximate, not an exact building coordinate."
+      "map_note": "Whitchurch-Stouffville municipal area; pin is approximate, not an exact building coordinate.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "design_capacity_lpd": 141000,
+      "design_capacity_basis": "Approximate daily design sanitary sewage flow in ERO notice; not equipment throughput guarantee or supplier value.",
+      "equipment_quantity_summary": "Level IV onsite treatment system: FRP tanks, membrane tanks, UV reactors, diffusers, blowers and submersible pumps. Exact counts are not stated in the registry notice."
     },
     {
       "id": "ontario-ero:026-1222",
@@ -227,7 +241,9 @@
       "map_latitude": 43.769172,
       "map_longitude": -79.560633,
       "map_precision": "address",
-      "map_note": "Address-level coordinate for 201 Hanlan Road, Vaughan, from York Region's YorkMaps address directory."
+      "map_note": "Address-level coordinate for 201 Hanlan Road, Vaughan, from York Region's YorkMaps address directory.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "equipment_quantity_summary": "Application lists acid-etch process and emergency generator as emission sources; quantities and procurement status not stated."
     },
     {
       "id": "ontario-ero:026-1218",
@@ -255,7 +271,9 @@
       "map_latitude": 49.20549,
       "map_longitude": -84.67088,
       "map_precision": "address",
-      "map_note": "Facility coordinate for 2 Becker Road, Hornepayne, from Canada's National Pollutant Release Inventory facility record."
+      "map_note": "Facility coordinate for 2 Becker Road, Hornepayne, from Canada's National Pollutant Release Inventory facility record.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "equipment_quantity_summary": "Wastewater treatment proposal covers cooling water, boiler blowdown and filter backwash; equipment schedule and procurement value not stated."
     },
     {
       "id": "oeb:eb-2026-0018",
@@ -283,7 +301,10 @@
       "map_latitude": 45.47,
       "map_longitude": -75.52,
       "map_precision": "municipality",
-      "map_note": "Orléans municipal area; pin is approximate, not an exact building coordinate."
+      "map_note": "Orléans municipal area; pin is approximate, not an exact building coordinate.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "project_value_cad": 100500000,
+      "project_value_basis": "OEB decision's proposed total project cost; not a procurement budget, award, or supplier-addressable spend."
     },
     {
       "id": "opening:nations-oakville-place",
@@ -311,7 +332,10 @@
       "map_latitude": 43.4614025,
       "map_longitude": -79.6861707,
       "map_precision": "address",
-      "map_note": "240 Leighland Avenue, Oakville Place mall address coordinate; tenant unit MAJ2 is not separately geocoded."
+      "map_note": "240 Leighland Avenue, Oakville Place mall address coordinate; tenant unit MAJ2 is not separately geocoded.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "project_area_sqft_min": 120000,
+      "project_area_basis": "Public reporting describes more than 120,000 sq. ft. across the grocery and indoor entertainment project; not a construction value."
     },
     {
       "id": "ontario-ero:026-1225",
@@ -339,7 +363,9 @@
       "map_latitude": 42.7875,
       "map_longitude": -81.1625,
       "map_precision": "address",
-      "map_note": "Presstran facility coordinate at 170 Edward Street, St. Thomas, from Magna's facility disclosure."
+      "map_note": "Presstran facility coordinate at 170 Edward Street, St. Thomas, from Magna's facility disclosure.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "equipment_quantity_summary": "Permit scope lists welding stations, cooling towers, heating and standby generation; quantities and purchase status are not stated."
     },
     {
       "id": "opening:shoppers-175-burnhamthorpe-w",
@@ -367,7 +393,9 @@
       "map_latitude": 43.59,
       "map_longitude": -79.64,
       "map_precision": "municipality",
-      "map_note": "Mississauga municipal area; pin is approximate, not an exact building coordinate."
+      "map_note": "Mississauga municipal area; pin is approximate, not an exact building coordinate.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "equipment_quantity_summary": "New pharmacy and Pharmacy Care Clinic confirmed open; no construction scope, equipment quantities or supplier package published."
     },
     {
       "id": "opening:hoja-995-bay",
@@ -395,7 +423,9 @@
       "map_latitude": 43.66,
       "map_longitude": -79.39,
       "map_precision": "municipality",
-      "map_note": "Toronto municipal area; pin is approximate, not an exact building coordinate."
+      "map_note": "Toronto municipal area; pin is approximate, not an exact building coordinate.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "equipment_quantity_summary": "Restaurant opening reported; no public fit-out cost, equipment schedule or supplier package identified."
     },
     {
       "id": "opening:miniso-land-eaton-centre",
@@ -423,7 +453,10 @@
       "map_latitude": 43.65,
       "map_longitude": -79.38,
       "map_precision": "municipality",
-      "map_note": "Toronto municipal area; pin is approximate, not an exact building coordinate."
+      "map_note": "Toronto municipal area; pin is approximate, not an exact building coordinate.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "project_area_sqft_min": 7500,
+      "project_area_basis": "Operator event listing describes a store of more than 7,500 sq. ft.; not a construction value."
     },
     {
       "id": "ontario-newsroom:1008328",
@@ -451,7 +484,9 @@
       "map_latitude": 43.62,
       "map_longitude": -81.53,
       "map_precision": "municipality",
-      "map_note": "Clinton municipal area; pin is approximate, not an exact building coordinate."
+      "map_note": "Clinton municipal area; pin is approximate, not an exact building coordinate.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "equipment_quantity_summary": "First robotic roof-truss line reported commissioned; remaining automation or equipment purchase quantities unconfirmed."
     },
     {
       "id": "ontario-ero:026-1135",
@@ -479,7 +514,9 @@
       "map_latitude": 43.79,
       "map_longitude": -79.53,
       "map_precision": "municipality",
-      "map_note": "Vaughan area; mobile facility, not a fixed project site; pin is approximate, not an exact building coordinate."
+      "map_note": "Vaughan area; mobile facility, not a fixed project site; pin is approximate, not an exact building coordinate.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "equipment_quantity_summary": "Mobile industrial wastewater/dewatering treatment trailer described; fabrication status, equipment schedule and procurement value not confirmed."
     },
     {
       "id": "ontario-ero:026-1220",
@@ -507,7 +544,11 @@
       "map_latitude": 46.02,
       "map_longitude": -79.55,
       "map_precision": "municipality",
-      "map_note": "Commanda / North Bay area; confirm precise site; pin is approximate, not an exact building coordinate."
+      "map_note": "Commanda / North Bay area; confirm precise site; pin is approximate, not an exact building coordinate.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "building_area_sqm": 1860,
+      "building_area_basis": "Proposed replacement building area in ERO notice; existing building is separately described as 2,700 m².",
+      "equipment_quantity_summary": "One proposed fuel-powered generator; new 1,860 m² waste-storage building. Existing operating limits: 400 tonnes stored at once and 80 tonnes received per day; no capacity increase."
     },
     {
       "id": "ontario-ero:026-0008",
@@ -535,7 +576,9 @@
       "map_latitude": 43.33,
       "map_longitude": -79.9,
       "map_precision": "municipality",
-      "map_note": "Waterdown proponent address area; mobile plant operates across Ontario; pin is approximate, not an exact building coordinate."
+      "map_note": "Waterdown proponent address area; mobile plant operates across Ontario; pin is approximate, not an exact building coordinate.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "equipment_quantity_summary": "Approved mobile plant equipment includes a crusher, screener, conveyors and a 404 kW generator. This describes operating equipment, not a new purchase."
     },
     {
       "id": "toronto-active-permit:26-274270",
@@ -562,7 +605,11 @@
       "map_latitude": 43.77,
       "map_longitude": -79.26,
       "map_precision": "municipality",
-      "map_note": "Toronto / Scarborough municipal area; pin is approximate, not an exact building coordinate."
+      "map_note": "Toronto / Scarborough municipal area; pin is approximate, not an exact building coordinate.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "construction_cost_estimate_cad": 1250000,
+      "construction_cost_basis": "City building-permit register estimate; application is on hold and this is not an awarded contract or supplier spend.",
+      "equipment_quantity_summary": "Four rooftop HVAC units and manufacturing equipment are included in the permit scope; exact equipment schedule not published."
     },
     {
       "id": "toronto-active-permit:26-274463",
@@ -589,7 +636,10 @@
       "map_latitude": 43.66,
       "map_longitude": -79.39,
       "map_precision": "municipality",
-      "map_note": "Toronto municipal area; pin is approximate, not an exact building coordinate."
+      "map_note": "Toronto municipal area; pin is approximate, not an exact building coordinate.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "construction_cost_estimate_cad": 4000000,
+      "construction_cost_basis": "City building-permit register estimate; application is on hold and this is not an awarded contract or supplier spend."
     },
     {
       "id": "ontario-ero:025-0211",
@@ -616,7 +666,8 @@
       "map_latitude": 43.72,
       "map_longitude": -79.59,
       "map_precision": "municipality",
-      "map_note": "Toronto / Etobicoke municipal area; pin is approximate, not an exact building coordinate."
+      "map_note": "Toronto / Etobicoke municipal area; pin is approximate, not an exact building coordinate.",
+      "procurement_value_status": "Not disclosed in the reviewed public source"
     },
     {
       "id": "ontario-ero:026-0421",
@@ -643,7 +694,11 @@
       "map_latitude": 43.89,
       "map_longitude": -79.3,
       "map_precision": "municipality",
-      "map_note": "Markham municipal area; pin is approximate, not an exact building coordinate."
+      "map_note": "Markham municipal area; pin is approximate, not an exact building coordinate.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "design_capacity_lpd": 48000,
+      "design_capacity_basis": "Maximum design daily sewage flow in ERO decision for two proposed industrial buildings.",
+      "equipment_quantity_summary": "One Class 4 tertiary treatment system and six raised subsurface Type A dispersal beds."
     },
     {
       "id": "vaughan-planning:op-26-005",
@@ -670,7 +725,10 @@
       "map_latitude": 43.82,
       "map_longitude": -79.46,
       "map_precision": "municipality",
-      "map_note": "Vaughan municipal area; pin is approximate, not an exact building coordinate."
+      "map_note": "Vaughan municipal area; pin is approximate, not an exact building coordinate.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "dwelling_units": 1157,
+      "commercial_area_sqm": 2229
     },
     {
       "id": "ontario-ero:026-1213",
@@ -697,7 +755,9 @@
       "map_latitude": 43.51,
       "map_longitude": -79.88,
       "map_precision": "municipality",
-      "map_note": "Milton municipal area; pin is approximate, not an exact building coordinate."
+      "map_note": "Milton municipal area; pin is approximate, not an exact building coordinate.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "equipment_quantity_summary": "Air-emissions sources include dust collectors, cooling towers, storage tanks and heating equipment. Filing does not specify a new equipment order."
     },
     {
       "id": "brampton-building-permit:26-196369-000-00",
@@ -724,7 +784,9 @@
       "map_latitude": 43.69,
       "map_longitude": -79.76,
       "map_precision": "municipality",
-      "map_note": "Brampton municipal area; pin is approximate, not an exact building coordinate."
+      "map_note": "Brampton municipal area; pin is approximate, not an exact building coordinate.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "equipment_quantity_summary": "School renovation permit application; public register does not specify trades, quantities or procurement value."
     },
     {
       "id": "niagara-planning:am-2026-013",
@@ -751,7 +813,9 @@
       "map_latitude": 43.08,
       "map_longitude": -79.08,
       "map_precision": "municipality",
-      "map_note": "Niagara Falls municipal area; pin is approximate, not an exact building coordinate."
+      "map_note": "Niagara Falls municipal area; pin is approximate, not an exact building coordinate.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "equipment_quantity_summary": "Proposed pharmacy development; no published construction value, equipment schedule or supplier package identified."
     }
   ]
 }
