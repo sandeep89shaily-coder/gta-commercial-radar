@@ -1,6 +1,7 @@
 """Static website regression checks: accessible links and honest lead handoff."""
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urlsplit
 import re
 import unittest
 
@@ -47,7 +48,7 @@ class WebsiteTests(unittest.TestCase):
         self.assertIn("sample", parser.ids)
         self.assertIn("sample-form", parser.ids)
         self.assertTrue(all(anchor in parser.ids for anchor in parser.anchors))
-        self.assertTrue(all((ROOT / asset).is_file() for asset in parser.assets))
+        self.assertTrue(all((ROOT / urlsplit(asset).path).is_file() for asset in parser.assets))
         self.assertTrue(parser.mailto)
         self.assertTrue(any(f.get("id") == "sample-form" for f in parser.forms))
         self.assertTrue(any(x.get("id") == "lead-email" and
