@@ -41,3 +41,16 @@ GUIDES = {
         ],
         [("Toronto active permits open data","https://open.toronto.ca/dataset/building-permits-active-permits/"),("CanadaBuys tender guidance","https://canadabuys.canada.ca/en/getting-started/preparing-sell-government/how-find-tender-opportunities")]),
 }
+
+# Historical release-level counts only: no archived buyer contacts or expired lead records.
+GUIDES["ontario-opportunity-research-snapshot-november-2026"] = (
+    "Ontario commercial opportunity research: November 24–28, 2026 snapshot",
+    "A dated ComIntel research sample of 27 approved public signals, not a province-wide investment or tender census.",
+    [
+        ("What this sample contains", "The ComIntel public release dated November 28 contained 27 records with source dates from November 24 through 27: 19 industrial and equipment records and 8 commercial development records. These are counts of published research records, not necessarily unique investments, procurement packages or new construction starts."),
+        ("Procurement maturity matters", "Six records carried a public bid deadline. Four were classified as open competitive RFPs and two as restricted supply-arrangement solicitations. The other records were research signals, including proposed or granted environmental approvals, openings, development applications, funding announcements and two building applications on hold. Status is historical, not current."),
+        ("What suppliers can learn", "The sample demonstrates why equipment descriptions, approvals and capital costs need separate interpretation. Screen for trade fit and current buying status rather than treating all 27 signals as open contracts. Confirm deadlines and eligibility directly with the publisher."),
+        ("Method and limitations", "This snapshot counts the approved November 28 ComIntel release only; it is not a random or comprehensive sample of Ontario activity. Coverage and publication rights vary by source. No supplier revenue estimate or province-wide growth rate is inferred. Historical aggregate counts remain useful for explaining the research method; individual leads continue to expire from the five-day public board."),
+    ],
+    [("Current ComIntel opportunity monitor","https://comintel.ca/opportunities.html"),("Environmental Registry of Ontario","https://ero.ontario.ca/search"),("CanadaBuys procurement guidance","https://canadabuys.canada.ca/en/support/searching-tender-opportunities"),("Toronto active building permits","https://open.toronto.ca/dataset/building-permits-active-permits/")],
+)
