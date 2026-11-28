@@ -108,7 +108,7 @@ def validate(path=DATA):
                     or not isinstance(lon, (int, float)) or isinstance(lon, bool)
                     or not math.isfinite(lon) or not -96 <= lon <= -74):
                 raise ValueError(f"INVALID_ONTARIO_MAP_COORDINATES:{i}")
-            if row.get("map_precision") != "municipality":
+            if row.get("map_precision") not in ("municipality", "address"):
                 raise ValueError(f"UNSUPPORTED_MAP_PRECISION:{i}")
             note = row.get("map_note")
             if not isinstance(note, str) or not note.strip() or len(note) > 240:
