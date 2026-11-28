@@ -2,7 +2,7 @@
 (function () {
   "use strict";
 
-  var state = { records: [], lane: "all", city: "all", query: "", sort: "recent", loaded: false, map: null, markerLayer: null, markersById: {} };
+  var state = { records: [], lane: "all", city: "all", query: "", sort: "recent", loaded: false, map: null, markerLayer: null, markersById: {}, markersById: {} };
   var byId = function (id) { return document.getElementById(id); };
 
   function torontoToday() {
@@ -165,28 +165,53 @@
     setEmpty(filtered.length === 0, count > 0 && filteredMode);
     byId("op-result-count").textContent = filtered.length + " of " + count + " approved records shown";
   }
+  function focusMapRecord(rec) {
+    if (!state.map || !state.markersById[rec.id]) return;
+    var marker = state.markersById[rec.id];
+    var point = marker.getLatLng();
+    byId("opportunity-map").scrollIntoView({ behavior: "smooth", block: "center" });
+    state.map.setView(point, Math.max(state.map.getZoom(), 13), { animate: true });
+    marker.openPopup();
+  }
+
   function mapPopup(rec) {
     var box = textEl("div", "op-map-popup", "");
+    box.appendChild(textEl("span", "op-map-popup-type", rec.lane === "industrial_equipment" ? "INDUSTRIAL & EQUIPMENT" : "COMMERCIAL DEVELOPMENT"));
     box.appendChild(textEl("strong", "", rec.title));
-    box.appendChild(textEl("span", "", rec.city + " · " + (rec.map_note || "Approximate location")));
+    if (rec.company) box.appendChild(textEl("span", "", rec.company));
+    if (rec.address) box.appendChild(textEl("span", "op-map-popup-address", "Site / address: " + rec.address));
+    if (rec.scope) box.appendChild(textEl("p", "", rec.scope));
+    if (rec.stage) box.appendChild(textEl("span", "", "Stage: " + rec.stage));
+    if (rec.bid_deadline) box.appendChild(textEl("span", "", "Bid deadline: " + rec.bid_deadline));
+    if (rec.public_contact) {
+      box.appendChild(textEl("p", "op-map-popup-contact", "Public contact: " + rec.public_contact));
+      if (validUrl(rec.contact_source_url)) {
+        var contactSource = document.createElement("a");
+        contactSource.href = rec.contact_source_url;
+        contactSource.target = "_blank";
+        contactSource.rel = "noopener noreferrer";
+        contactSource.textContent = "Verify contact";
+        box.appendChild(contactSource);
+      }
+    }
+    box.appendChild(textEl("span", "op-map-popup-precision", rec.map_precision === "address" ? "Address-level location" : (rec.map_note || "Approximate municipal-area pin; not an exact building coordinate.")));
+    var actions = textEl("div", "op-map-popup-actions", "");
     var source = document.createElement("a");
     source.href = rec.source_url;
     source.target = "_blank";
     source.rel = "noopener noreferrer";
-    source.textContent = "Original source ↗";
-    box.appendChild(source);
+    source.textContent = "Original evidence";
+    actions.appendChild(source);
     var view = document.createElement("button");
     view.type = "button";
-    view.textContent = "View listing";
+    view.textContent = "View full listing";
     view.addEventListener("click", function () {
       var cards = Array.from(document.querySelectorAll(".op-card[data-record-id]"));
       var card = cards.find(function (item) { return item.dataset.recordId === String(rec.id || ""); });
-      if (card) {
-        card.scrollIntoView({ behavior: "smooth", block: "center" });
-        card.focus({ preventScroll: true });
-      }
+      if (card) { card.scrollIntoView({ behavior: "smooth", block: "center" }); card.focus({ preventScroll: true }); }
     });
-    box.appendChild(view);
+    actions.appendChild(view);
+    box.appendChild(actions);
     return box;
   }
 
@@ -216,6 +241,7 @@
   function renderMap(records) {
     if (!state.map || !state.markerLayer) return;
     state.markerLayer.clearLayers();
+    state.markersById = {};
     var points = records.filter(function (rec) {
       return Number.isFinite(Number(rec.map_latitude)) &&
         Number.isFinite(Number(rec.map_longitude)) &&
@@ -236,12 +262,16 @@
           title: rec.title
         }
       );
-      marker.bindPopup(mapPopup(rec), { maxWidth: 280 });
+      marker.bindPopup(mapPopup(rec), { maxWidth: 330, minWidth: 240 });
       state.markerLayer.addLayer(marker);
+      state.markersById[rec.id] = marker;
     });
-    byId("map-status").textContent = points.length + " mapped opportunities" +
-      (records.length - points.length ? " · " + (records.length - points.length) + " without a reliable mappable location" : "") +
-      ". Pins show approximate municipal areas, not surveyed building coordinates.";
+    var exactCount = points.filter(function (rec) { return rec.map_precision === "address"; }).length;
+    var approximateCount = points.length - exactCount;
+    byId("map-status").textContent = points.length + " mapped opportunities · " +
+      exactCount + " address-level · " + approximateCount + " approximate municipal pins" +
+      (records.length - points.length ? " · " + (records.length - points.length) + " not mapped due to insufficient location detail" : "") +
+      ". Pin precision is stated in each popup.";
     if (points.length) {
       var bounds = state.markerLayer.getBounds();
       if (bounds.isValid()) state.map.fitBounds(bounds.pad(0.12), { maxZoom: 10 });
