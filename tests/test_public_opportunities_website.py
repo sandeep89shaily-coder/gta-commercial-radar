@@ -166,8 +166,9 @@ class PublicOpportunityWebsite(unittest.TestCase):
         self.assertIn("renderMap(filtered)", script)
         mapped = [r for r in feed["records"] if "map_latitude" in r]
         self.assertGreaterEqual(len(mapped), 20)
-        self.assertTrue(all(r.get("map_precision") == "municipality" and
+        self.assertTrue(all(r.get("map_precision") in ("municipality", "address") and
                             r.get("map_note") for r in mapped))
+        self.assertGreaterEqual(sum(r.get("map_precision") == "address" for r in mapped), 4)
         self.assertTrue(all(41 <= r["map_latitude"] <= 57 and
                             -96 <= r["map_longitude"] <= -74 for r in mapped))
 
