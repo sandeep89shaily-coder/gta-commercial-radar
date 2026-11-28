@@ -707,7 +707,7 @@
     "capture_sha256": "8088421796e310319a283ee23d50bff6d1094029dcfa05418ce2e15a6c0050a4"
   },
   "vaughan-planning:op-26-005": {
-    "record_sha256": "9661b0b0a7339743e8dc8488a912db8b05d46175cffcc8bffd785dca3f1db1ce",
+    "record_sha256": "aed819ad45bea6205fc98e3771619a45e2d91b4c07f4f85ab98b21300a082680",
     "publisher": "City of Vaughan",
     "capture_file": "captures/comintel-2026-11-25.json",
     "captured_at": "2026-11-25T10:15:44.239932-05:00",
@@ -744,6 +744,16 @@
       "procurement_value_status": "Not disclosed in the reviewed public source",
       "dwelling_units": null,
       "commercial_area_sqm": null
+    },
+    "map_geocoding_review": {
+      "reviewed_by": "ChatGPT, following the user's explicit request to geocode the public opportunity map",
+      "coordinate_source": "https://ww4.yorkmaps.ca/locateit/AddressDirectory/Vaughan/Bathurst-/index.html",
+      "coordinate_source_name": "York Region YorkMaps address directory — 8000 Bathurst Street",
+      "latitude": 43.815882,
+      "longitude": -79.452004,
+      "coordinate_semantics": "address/facility-level feature; not a surveyed equipment or delivery point",
+      "evidence_capture_file": "captures/comintel-map-geocoding-2026-11-28.md",
+      "evidence_capture_sha256": "3db2763df6330506d527fd5a96d5f3edb39f4974fb2d3fc0990973d1ecd2f830"
     }
   },
   "ontario-ero:026-1213": {
@@ -787,7 +797,7 @@
     }
   },
   "brampton-building-permit:26-196369-000-00": {
-    "record_sha256": "6c9d5f9483175c29c545a62f4eca89d4c80ca7616622d9cb4801b19f86ae7e1a",
+    "record_sha256": "2830531cf8d0f5e28be291f9a0b400e316cef81a000fa8950912acc507b31ebb",
     "publisher": "City of Brampton",
     "capture_file": "captures/comintel-2026-11-25.json",
     "captured_at": "2026-11-25T10:08:26.892519-05:00",
@@ -824,6 +834,16 @@
       "procurement_value_status": "Not disclosed in the reviewed public source",
       "dwelling_units": null,
       "commercial_area_sqm": null
+    },
+    "map_geocoding_review": {
+      "reviewed_by": "ChatGPT, following the user's explicit request to geocode the public opportunity map",
+      "coordinate_source": "https://mapcarta.com/W97303144",
+      "coordinate_source_name": "Mapcarta / OpenStreetMap — St. John Fisher Catholic School, 330 Balmoral Drive",
+      "latitude": 43.71133,
+      "longitude": -79.71117,
+      "coordinate_semantics": "address/facility-level feature; not a surveyed equipment or delivery point",
+      "evidence_capture_file": "captures/comintel-map-geocoding-2026-11-28.md",
+      "evidence_capture_sha256": "3db2763df6330506d527fd5a96d5f3edb39f4974fb2d3fc0990973d1ecd2f830"
     }
   },
   "toronto-active-permit:26-251832": {
@@ -1367,7 +1387,7 @@
     "metrics_capture_sha256": "340437dace1497b3acafc7a289905bfadb21cf2b9b997555969f7d3d635e7a9e"
   },
   "ontario-ero:025-0211": {
-    "record_sha256": "267cf554f2679c6e9f04d22f79909633cbf27cbf1cb2100f927d97ee8fb5e254",
+    "record_sha256": "ad5347ad67f0370092cd135cc76f414a59e6c4ca3b6e2db6af4d4f0c74a87f11",
     "publisher": "Environmental Registry of Ontario",
     "capture_file": "captures/comintel-2026-11-26.json",
     "captured_at": "2026-11-26T08:27:56.692071-05:00",
@@ -1404,6 +1424,16 @@
       "procurement_value_status": "Not disclosed in the reviewed public source",
       "dwelling_units": null,
       "commercial_area_sqm": null
+    },
+    "map_geocoding_review": {
+      "reviewed_by": "ChatGPT, following the user's explicit request to geocode the public opportunity map",
+      "coordinate_source": "https://mapcarta.com/W58745912",
+      "coordinate_source_name": "Mapcarta / OpenStreetMap — Manac industrial building, 130 Belfield Road",
+      "latitude": 43.70262,
+      "longitude": -79.57539,
+      "coordinate_semantics": "address/facility-level feature; not a surveyed equipment or delivery point",
+      "evidence_capture_file": "captures/comintel-map-geocoding-2026-11-28.md",
+      "evidence_capture_sha256": "3db2763df6330506d527fd5a96d5f3edb39f4974fb2d3fc0990973d1ecd2f830"
     }
   },
   "ontario-newsroom:1008328": {
@@ -1612,7 +1642,7 @@
     "metrics_capture_sha256": "340437dace1497b3acafc7a289905bfadb21cf2b9b997555969f7d3d635e7a9e"
   },
   "canadabuys:cb-353-35065580": {
-    "record_sha256": "d1e1bbd0723f98844af2c2e60a79ef4d3503497517f9915f47f07af1dbbd48a4",
+    "record_sha256": "2477eae6aa4fc168198e12b4489b007c44f9e8692ae88d1bf46533298179417e",
     "publisher": "CanadaBuys",
     "capture_file": "captures/comintel-2026-11-28.json",
     "capture_sha256": "fa83b3e1f041d8f6287a45ede6d2974d2419a4469eed5d02fc08f6fb997ce505",
@@ -1651,7 +1681,17 @@
       "commercial_area_sqm": null
     },
     "metrics_capture_file": "captures/comintel-commercial-sizing-2026-11-28.md",
-    "metrics_capture_sha256": "340437dace1497b3acafc7a289905bfadb21cf2b9b997555969f7d3d635e7a9e"
+    "metrics_capture_sha256": "340437dace1497b3acafc7a289905bfadb21cf2b9b997555969f7d3d635e7a9e",
+    "map_geocoding_review": {
+      "reviewed_by": "ChatGPT, following the user's explicit request to geocode the public opportunity map",
+      "coordinate_source": "https://mapcarta.com/W430208302",
+      "coordinate_source_name": "Mapcarta / OpenStreetMap — Beaver Creek Institution, 2000 Beaver Creek Drive",
+      "latitude": 44.96192,
+      "longitude": -79.29856,
+      "coordinate_semantics": "address/facility-level feature; not a surveyed equipment or delivery point",
+      "evidence_capture_file": "captures/comintel-map-geocoding-2026-11-28.md",
+      "evidence_capture_sha256": "3db2763df6330506d527fd5a96d5f3edb39f4974fb2d3fc0990973d1ecd2f830"
+    }
   },
   "canadabuys:ws6003445778-doc6003484500": {
     "record_sha256": "790be5516900200a1395ccf9689dea31cc3ddd1c676a0fb4ae4428433897d58b",
@@ -2144,7 +2184,7 @@
     }
   },
   "opening:miniso-land-eaton-centre": {
-    "record_sha256": "5fd936b0beb03d872ecebd68d2834cd4ca0d7c4603263c5ba9d43da1566544ae",
+    "record_sha256": "fc411fa02a9ce620e578ae52889dc32b2f784d8adf214f21e6259f60a468a8ce",
     "publisher": "MINISO",
     "capture_file": "captures/comintel-2026-11-28.json",
     "capture_sha256": "fa83b3e1f041d8f6287a45ede6d2974d2419a4469eed5d02fc08f6fb997ce505",
@@ -2183,6 +2223,16 @@
       "commercial_area_sqm": null
     },
     "metrics_capture_file": "captures/comintel-commercial-sizing-2026-11-28.md",
-    "metrics_capture_sha256": "340437dace1497b3acafc7a289905bfadb21cf2b9b997555969f7d3d635e7a9e"
+    "metrics_capture_sha256": "340437dace1497b3acafc7a289905bfadb21cf2b9b997555969f7d3d635e7a9e",
+    "map_geocoding_review": {
+      "reviewed_by": "ChatGPT, following the user's explicit request to geocode the public opportunity map",
+      "coordinate_source": "https://mapcarta.com/26953820",
+      "coordinate_source_name": "Mapcarta / OpenStreetMap — CF Toronto Eaton Centre, 220 Yonge Street",
+      "latitude": 43.6542,
+      "longitude": -79.3808,
+      "coordinate_semantics": "address/facility-level feature; not a surveyed equipment or delivery point",
+      "evidence_capture_file": "captures/comintel-map-geocoding-2026-11-28.md",
+      "evidence_capture_sha256": "3db2763df6330506d527fd5a96d5f3edb39f4974fb2d3fc0990973d1ecd2f830"
+    }
   }
 }
