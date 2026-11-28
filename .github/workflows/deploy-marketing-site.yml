@@ -11,6 +11,8 @@ on:
     paths:
       - 'website/data/opportunities.json'
       - 'website/opportunities.html'
+      - 'website/opportunities.js'
+      - 'website/opportunities.css'
       - '.github/workflows/deploy-marketing-site.yml'
 
 permissions:
