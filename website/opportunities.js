@@ -375,17 +375,22 @@
       byId("map-status").textContent = "The interactive map could not load. Use the opportunity list below.";
       return;
     }
-    state.map = new maplibregl.Map({
-      container: mapNode,
-      style: "https://tiles.openfreemap.org/styles/positron",
-      center: [-79.45, 44.05],
-      zoom: 5.4,
-      minZoom: 4,
-      maxZoom: 18,
-      maxBounds: [[-96.5, 40.5], [-73.2, 57.5]],
-      attributionControl: true,
-      cooperativeGestures: true
-    });
+    try {
+      state.map = new maplibregl.Map({
+        container: mapNode,
+        style: "https://tiles.openfreemap.org/styles/positron",
+        center: [-79.45, 44.05],
+        zoom: 5.4,
+        minZoom: 4,
+        maxZoom: 18,
+        maxBounds: [[-96.5, 40.5], [-73.2, 57.5]],
+        attributionControl: true,
+        cooperativeGestures: true
+      });
+    } catch (error) {
+      byId("map-status").textContent = "Interactive mapping is unavailable in this browser. The opportunity list remains available.";
+      return;
+    }
     state.map.addControl(new maplibregl.NavigationControl({ visualizePitch: false }), "top-right");
     state.map.addControl(new maplibregl.ScaleControl({ maxWidth: 110, unit: "metric" }), "bottom-left");
     state.map.on("load", function () {
