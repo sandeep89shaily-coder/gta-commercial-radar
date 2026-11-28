@@ -225,6 +225,15 @@ def validate_publication(path=DATA, editorial=EDITORIAL):
                 or capture.stat().st_size > MAX_BYTES
                 or hashlib.sha256(capture.read_bytes()).hexdigest() != proof["capture_sha256"]):
             raise ValueError(f"SOURCE_CAPTURE_MISSING_OR_CHANGED:{row['id']}")
+        metrics_capture_name = proof.get("metrics_capture_file")
+        if metrics_capture_name:
+            metrics_capture = editorial / metrics_capture_name
+            if (not metrics_capture.resolve().is_relative_to(editorial / "captures")
+                    or metrics_capture.is_symlink() or not metrics_capture.is_file()
+                    or metrics_capture.stat().st_size > MAX_BYTES
+                    or hashlib.sha256(metrics_capture.read_bytes()).hexdigest()
+                    != proof.get("metrics_capture_sha256")):
+                raise ValueError("METRICS_CAPTURE_MISSING_OR_CHANGED:" + row["id"])
     return result
 
 
