@@ -26,7 +26,11 @@
       "public_contact": "Hiren Mehta, Supply Specialist / contracting authority · hiren.mehta@tpsgc-pwgsc.gc.ca · 416-200-8059. Confirm site-visit registration and tender questions directly with Hiren.",
       "contact_source_url": "https://new.geds-sage.gc.ca/en/GEDS/",
       "supplier_follow_up": "Check the refrigeration, standby power and electrical bid scope. Register with Hiren Mehta for the optional Dec. 10 site visit at 10 a.m. ET.",
-      "bid_deadline": "Dec. 18, 2 p.m. ET"
+      "bid_deadline": "Dec. 18, 2 p.m. ET",
+      "map_latitude": 43.14,
+      "map_longitude": -79.39,
+      "map_precision": "municipality",
+      "map_note": "Jordan / Niagara area; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "canadabuys:cb-353-35065580",
@@ -51,7 +55,11 @@
       "public_contact": "Robin Riha, contracting authority · robin.riha@csc-scc.gc.ca · 613-650-1203",
       "contact_source_url": "https://canadabuys.canada.ca/sites/default/files/webform/tender_notice/114461/5576673---rfp---vacuum-breakers---bci.pdf",
       "supplier_follow_up": "Direct bids are limited to invited E60HN-16ELEC Stream 1 suppliers. The signed solicitation lists 10 a.m. ET and the open-data feed gives 2 p.m. ET. Confirm the time and plan for the earlier deadline.",
-      "bid_deadline": "Dec. 18. Confirm closing time with the buyer."
+      "bid_deadline": "Dec. 18. Confirm closing time with the buyer.",
+      "map_latitude": 44.92,
+      "map_longitude": -79.37,
+      "map_precision": "municipality",
+      "map_note": "Gravenhurst municipal area; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "canadabuys:ws6003445778-doc6003484500",
@@ -76,7 +84,11 @@
       "public_contact": "Abiramy Sundaralingam, PSPC contracting authority · abiramy.sundaralingam@tpsgc-pwgsc.gc.ca. No reliable direct telephone was verified. Confirm the Kingston/Bracebridge location discrepancy with the contracting authority.",
       "contact_source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6003445778-doc6003484500",
       "supplier_follow_up": "The title and Dec. 7 site-visit notice identify Kingston. A paragraph lists Bracebridge. Confirm the work location with the buyer when registering for the visit.",
-      "bid_deadline": "Dec. 17, 2 p.m. ET"
+      "bid_deadline": "Dec. 17, 2 p.m. ET",
+      "map_latitude": 44.23,
+      "map_longitude": -76.49,
+      "map_precision": "municipality",
+      "map_note": "Kingston municipal area; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "canadabuys:cb-751-26379903",
@@ -126,7 +138,11 @@
       "public_contact": "Shannon Yang, PSPC Supply Officer / contracting contact · shannon.yang@tpsgc-pwgsc.gc.ca · 343-422-3514.",
       "contact_source_url": "https://www.goc411.ca/513523/Shannon-Yang",
       "supplier_follow_up": "Review the shelter specifications and the reciprocal-procurement eligibility rules.",
-      "bid_deadline": "Dec. 10, 2 p.m. ET"
+      "bid_deadline": "Dec. 10, 2 p.m. ET",
+      "map_latitude": 44.3,
+      "map_longitude": -78.32,
+      "map_precision": "municipality",
+      "map_note": "Peterborough municipal area; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "canadabuys:ws6005470555-doc6005722311",
@@ -151,7 +167,11 @@
       "public_contact": "Andreas Psarras, PSPC Supply Specialist / contracting contact · andreas.psarras2@tpsgc-pwgsc.gc.ca · 343-572-1201.",
       "contact_source_url": "https://opengovca.com/employee/andreas-psarras",
       "supplier_follow_up": "Check the mandatory instrument specifications and the March 26, 2027 delivery requirement.",
-      "bid_deadline": "Dec. 10, 2 p.m. ET"
+      "bid_deadline": "Dec. 10, 2 p.m. ET",
+      "map_latitude": 45.42,
+      "map_longitude": -75.69,
+      "map_precision": "municipality",
+      "map_note": "Ottawa municipal area; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "ontario-ero:025-1440",
@@ -175,7 +195,11 @@
       "open_supplier_package_verified": false,
       "public_contact": "Tim Donald, VP Development & Construction. White Owl real-estate team: realestate@whiteowlgroup.ca.",
       "contact_source_url": "https://whiteowlgroup.ca/contact-us/",
-      "supplier_follow_up": "Ask whether the design and installation packages are committed. Relevant suppliers include membrane and UV systems, tanks, blowers, dosing and ongoing treatment service."
+      "supplier_follow_up": "Ask whether the design and installation packages are committed. Relevant suppliers include membrane and UV systems, tanks, blowers, dosing and ongoing treatment service.",
+      "map_latitude": 43.97,
+      "map_longitude": -79.25,
+      "map_precision": "municipality",
+      "map_note": "Whitchurch-Stouffville municipal area; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "ontario-ero:026-1222",
@@ -199,7 +223,11 @@
       "open_supplier_package_verified": false,
       "public_contact": "Spectra Aluminum head office: info@spectraaluminum.com · 905-778-8093. Ask for engineering at the Vaughan plant.",
       "contact_source_url": "https://spectraaluminum.com/contact-us/",
-      "supplier_follow_up": "Assess standby power, integration, corrosion-resistant ventilation or compliance services after the plant confirms what remains."
+      "supplier_follow_up": "Assess standby power, integration, corrosion-resistant ventilation or compliance services after the plant confirms what remains.",
+      "map_latitude": 43.79,
+      "map_longitude": -79.53,
+      "map_precision": "municipality",
+      "map_note": "Vaughan municipal area; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "ontario-ero:026-1218",
@@ -223,7 +251,11 @@
       "open_supplier_package_verified": false,
       "public_contact": "Greg Drew, operator-listed plant contact · greg.drew@hppower.ca · 807-868-2513.",
       "contact_source_url": "https://www.hornepaynepower.ca/contact-us",
-      "supplier_follow_up": "Ask the plant whether it is designing or upgrading treatment and whether equipment, integration or operating-service packages remain."
+      "supplier_follow_up": "Ask the plant whether it is designing or upgrading treatment and whether equipment, integration or operating-service packages remain.",
+      "map_latitude": 49.21,
+      "map_longitude": -84.77,
+      "map_precision": "municipality",
+      "map_note": "Hornepayne municipal area; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "oeb:eb-2026-0018",
@@ -247,7 +279,11 @@
       "open_supplier_package_verified": false,
       "public_contact": "Hydro One supplier support · SupplierContact@HydroOne.com (supplier registration and Ariba support). Corporate switchboard: 416-345-5000; not a project buyer line.",
       "contact_source_url": "https://www.hydroone.com/about/suppliers",
-      "supplier_follow_up": "Register through SAP Ariba and monitor sourcing events. The OEB approval does not itself establish an open tender or supplier package; ask Hydro One supplier support how to qualify and track line, station and civil packages."
+      "supplier_follow_up": "Register through SAP Ariba and monitor sourcing events. The OEB approval does not itself establish an open tender or supplier package; ask Hydro One supplier support how to qualify and track line, station and civil packages.",
+      "map_latitude": 45.47,
+      "map_longitude": -75.52,
+      "map_precision": "municipality",
+      "map_note": "Orléans municipal area; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "opening:nations-oakville-place",
@@ -271,7 +307,11 @@
       "open_supplier_package_verified": false,
       "public_contact": "Stephen Chometa, RioCan mall operations · schometa@riocan.com · 905-338-4770. This is the landlord route.",
       "contact_source_url": "https://oakvilleplace.com/contact-us",
-      "supplier_follow_up": "Assess refrigeration service, sanitation and facilities maintenance. Confirm whether the operator or landlord controls the relevant scope."
+      "supplier_follow_up": "Assess refrigeration service, sanitation and facilities maintenance. Confirm whether the operator or landlord controls the relevant scope.",
+      "map_latitude": 43.45,
+      "map_longitude": -79.68,
+      "map_precision": "municipality",
+      "map_note": "Oakville municipal area; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "ontario-ero:026-1225",
@@ -295,7 +335,11 @@
       "open_supplier_package_verified": false,
       "public_contact": "Anthony Ciacco, General Manager · Presstran plant switchboard 519-633-7080. The Chamber directory identifies him as the general-manager contact; no public direct email was exposed.",
       "contact_source_url": "https://www.stthomaschamber.on.ca/list/member/presstran-industries-509",
-      "supplier_follow_up": "Qualify maintenance, extraction testing, cooling-tower service and generator support."
+      "supplier_follow_up": "Qualify maintenance, extraction testing, cooling-tower service and generator support.",
+      "map_latitude": 42.78,
+      "map_longitude": -81.18,
+      "map_precision": "municipality",
+      "map_note": "St. Thomas municipal area; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "opening:shoppers-175-burnhamthorpe-w",
@@ -319,7 +363,11 @@
       "open_supplier_package_verified": false,
       "public_contact": "Shaza Selim, Associate-Owner / pharmacist-owner (identified on official store page). Store address: 175 Burnhamthorpe Road West, Mississauga, ON, Canada. No direct store phone or work email verified. Supplier route: Loblaw supplier portal; site-specific facilities/procurement contact remains unverified.",
       "contact_source_url": "https://www.shoppersdrugmart.ca/en/stores/8977-shoppers-drug-mart-175-burnhamthorpe/",
-      "supplier_follow_up": "Use the supplier form for relevant merchandise. Establish the site or corporate facilities route before proposing maintenance."
+      "supplier_follow_up": "Use the supplier form for relevant merchandise. Establish the site or corporate facilities route before proposing maintenance.",
+      "map_latitude": 43.59,
+      "map_longitude": -79.64,
+      "map_precision": "municipality",
+      "map_note": "Mississauga municipal area; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "opening:hoja-995-bay",
@@ -343,7 +391,11 @@
       "open_supplier_package_verified": false,
       "public_contact": "Public phone listed by CHOPSBOOK for the 995 Bay Street restaurant: 416-920-4666 (directory-sourced; not independently confirmed by the operator). No named manager or work email was publicly verified.",
       "contact_source_url": "https://www.chopsbook.com/en/restaurants/hoja-mi-sua-toronto-toronto-zpjc4",
-      "supplier_follow_up": "For a small commercial lead, assess recurring kitchen-equipment service, sanitation or consumables."
+      "supplier_follow_up": "For a small commercial lead, assess recurring kitchen-equipment service, sanitation or consumables.",
+      "map_latitude": 43.66,
+      "map_longitude": -79.39,
+      "map_precision": "municipality",
+      "map_note": "Toronto municipal area; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "opening:miniso-land-eaton-centre",
@@ -367,7 +419,11 @@
       "open_supplier_package_verified": false,
       "public_contact": "MINISO Canada customer-service route · customerservice@miniso.ca. No named store manager, direct store telephone or purchasing contact was verified. Ask for Toronto Eaton Centre store operations/facilities.",
       "contact_source_url": "https://miniso-ca.com/pages/contact-us",
-      "supplier_follow_up": "Ask for store operations or regional facilities for relevant post-opening support."
+      "supplier_follow_up": "Ask for store operations or regional facilities for relevant post-opening support.",
+      "map_latitude": 43.65,
+      "map_longitude": -79.38,
+      "map_precision": "municipality",
+      "map_note": "Toronto municipal area; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "ontario-newsroom:1008328",
@@ -391,7 +447,11 @@
       "open_supplier_package_verified": false,
       "public_contact": "Jamy Poirier, Operations Manager, Clinton Building Components · jamy.poirier@clintonaep.ca · 519-482-5970 ext. 1 · mobile 519-955-2008. General plant line: 519-482-5970. This is the operating-site contact, not a confirmed purchasing authority.",
       "contact_source_url": "https://www.clintonbuildingcomponents.ca/about",
-      "supplier_follow_up": "Ask Jamy Poirier whether any automation phases, commissioning support, maintenance, spare parts or related packages remain. The first robotic roof-truss line was already reported commissioned; do not present the original installation as an open purchase."
+      "supplier_follow_up": "Ask Jamy Poirier whether any automation phases, commissioning support, maintenance, spare parts or related packages remain. The first robotic roof-truss line was already reported commissioned; do not present the original installation as an open purchase.",
+      "map_latitude": 43.62,
+      "map_longitude": -81.53,
+      "map_precision": "municipality",
+      "map_note": "Clinton municipal area; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "ontario-ero:026-1135",
@@ -415,7 +475,11 @@
       "open_supplier_package_verified": false,
       "public_contact": "No direct Aquen buyer, work email or company phone was publicly verified. Ontario project location: Vaughan, Ontario; mobile facility intended for deployment across Ontario. Exact street address not published. MECP registry enquiries only: enviropermissions@ontario.ca · 416-314-8001 / 1-800-461-6290. Calgary registered-office details are excluded from the public listing because ComIntel covers Ontario opportunities only.",
       "contact_source_url": "https://prd-0120-lrcero-0000-fdp-g5cahtd2g8esckba.a03.azurefd.net/notice/026-1135",
-      "supplier_follow_up": "Use the registry contact only for clarification of ERO 026-1135. Do not treat the ministry as the buyer. A direct Aquen purchasing contact and fabrication/supplier status remain unverified."
+      "supplier_follow_up": "Use the registry contact only for clarification of ERO 026-1135. Do not treat the ministry as the buyer. A direct Aquen purchasing contact and fabrication/supplier status remain unverified.",
+      "map_latitude": 43.79,
+      "map_longitude": -79.53,
+      "map_precision": "municipality",
+      "map_note": "Vaughan area; mobile facility, not a fixed project site; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "ontario-ero:026-1220",
@@ -439,7 +503,11 @@
       "open_supplier_package_verified": false,
       "public_contact": "GFL Environmental corporate contact route: info@gflenv.com · 1-866-417-2797 (corporate directory listing; not a site buyer or project procurement contact). ERO lists the project site as Lot 9, Concession B, Commanda, ON and GFL's head office at 100 New Park Place, Suite 500, Vaughan, ON L4K 0H9.",
       "contact_source_url": "https://mininglifeonline.net/company/gfl-environmental-inc-/12523",
-      "supplier_follow_up": "Ask GFL to route the inquiry to the Commanda facility's operations or capital-projects team. The corporate route is not evidence of purchasing authority; confirm the site manager, generator/building packages and award status."
+      "supplier_follow_up": "Ask GFL to route the inquiry to the Commanda facility's operations or capital-projects team. The corporate route is not evidence of purchasing authority; confirm the site manager, generator/building packages and award status.",
+      "map_latitude": 46.02,
+      "map_longitude": -79.55,
+      "map_precision": "municipality",
+      "map_note": "Commanda / North Bay area; confirm precise site; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "ontario-ero:026-0008",
@@ -463,7 +531,11 @@
       "open_supplier_package_verified": false,
       "public_contact": "No direct company email or telephone number for Day By Day Excav8 Inc. was publicly verified. Proponent address: 797 5th Concession West, Waterdown, ON L8B 1L1, Canada. The approved crushing plant is mobile and operates across Ontario; no fixed operating-site address is published. MECP registry enquiries only: enviropermissions@ontario.ca · 416-314-8001 / 1-800-461-6290.",
       "contact_source_url": "https://prd-0120-lrcero-0000-fdp-g5cahtd2g8esckba.a03.azurefd.net/notice/026-0008",
-      "supplier_follow_up": "Treat this as an approved mobile-equipment operating signal, not a new equipment purchase. Direct owner contact, equipment ownership and service-provider selection remain unverified."
+      "supplier_follow_up": "Treat this as an approved mobile-equipment operating signal, not a new equipment purchase. Direct owner contact, equipment ownership and service-provider selection remain unverified.",
+      "map_latitude": 43.33,
+      "map_longitude": -79.9,
+      "map_precision": "municipality",
+      "map_note": "Waterdown proponent address area; mobile plant operates across Ontario; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "toronto-active-permit:26-274270",
@@ -486,7 +558,11 @@
       "open_supplier_package_verified": false,
       "public_contact": "HSP Canada Limited / HSP Grid Canada site contact route · contact-ca@hsp-grid.com. The company's published Canada contact material identifies 81 Maybrook Drive, Scarborough, ON M1V 4B6; no public site telephone or named purchasing manager was verified.",
       "contact_source_url": "https://www.hsp-grid.com/media/pages/downloads/ed5ff4cd67-1792495351/hsp_canada_flyer_en.pdf",
-      "supplier_follow_up": "Ask HSP Canada to route the inquiry to facilities or plant engineering. The permit is recorded as Application On Hold; confirm the applicant identity, current permit status and whether HVAC or manufacturing packages remain before pitching."
+      "supplier_follow_up": "Ask HSP Canada to route the inquiry to facilities or plant engineering. The permit is recorded as Application On Hold; confirm the applicant identity, current permit status and whether HVAC or manufacturing packages remain before pitching.",
+      "map_latitude": 43.77,
+      "map_longitude": -79.26,
+      "map_precision": "municipality",
+      "map_note": "Toronto / Scarborough municipal area; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "toronto-active-permit:26-274463",
@@ -509,7 +585,11 @@
       "open_supplier_package_verified": false,
       "public_contact": "Building/landlord route: BentallGreenOak (listed as building management). Kyle Wilson, Senior Director, Leasing · 416-554-6887; Karinna Baloch, Leasing Manager · 905-271-5083. These are published leasing contacts, not confirmed window-project buyers. The registered owner is KS 700 Bay Street Inc. c/o BentallGreenOak.",
       "contact_source_url": "https://www.bentallgreenoakleasing.com/commercial-property/ca/on/toronto/700-bay-street/",
-      "supplier_follow_up": "Route a window-replacement or building-envelope inquiry through BentallGreenOak and ask for the property/facilities manager or permit applicant. Application status is On Hold; no contractor or open purchasing package is verified."
+      "supplier_follow_up": "Route a window-replacement or building-envelope inquiry through BentallGreenOak and ask for the property/facilities manager or permit applicant. Application status is On Hold; no contractor or open purchasing package is verified.",
+      "map_latitude": 43.66,
+      "map_longitude": -79.39,
+      "map_precision": "municipality",
+      "map_note": "Toronto municipal area; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "ontario-ero:025-0211",
@@ -532,7 +612,11 @@
       "open_supplier_package_verified": false,
       "public_contact": "Aaron Gorman, Manac contact listed by the Toronto Trucking Association · aaron.gorman@manac.ca · 416-240-0908. Manac's official Etobicoke service-centre number is 1-800-956-2622.",
       "contact_source_url": "https://torontotrucking.org/member-directory/",
-      "supplier_follow_up": "Ask the Etobicoke site to route the inquiry to facilities/environmental operations. Ontario approved the stormwater works, but construction award, installation status and remaining supplier packages are unverified."
+      "supplier_follow_up": "Ask the Etobicoke site to route the inquiry to facilities/environmental operations. Ontario approved the stormwater works, but construction award, installation status and remaining supplier packages are unverified.",
+      "map_latitude": 43.72,
+      "map_longitude": -79.59,
+      "map_precision": "municipality",
+      "map_note": "Toronto / Etobicoke municipal area; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "ontario-ero:026-0421",
@@ -555,7 +639,11 @@
       "open_supplier_package_verified": false,
       "public_contact": "Sepand Mesgarzadeh, Associate, Times Group Corporation · sepand@timesgroup.ca · 905-940-6286 ext. 267. General office: info@timesgroup.ca · 905-940-6286. The contact is a project-side route; purchasing authority is not confirmed.",
       "contact_source_url": "https://www.townofws.ca/media/qwlm4qw3/transportation-impact-study-5061-stouffville-road.pdf",
-      "supplier_follow_up": "Ask Times Group whether the tertiary treatment system and six dispersal beds have been designed, awarded or installed, and whether any remaining equipment or service packages are open."
+      "supplier_follow_up": "Ask Times Group whether the tertiary treatment system and six dispersal beds have been designed, awarded or installed, and whether any remaining equipment or service packages are open.",
+      "map_latitude": 43.89,
+      "map_longitude": -79.3,
+      "map_precision": "municipality",
+      "map_note": "Markham municipal area; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "vaughan-planning:op-26-005",
@@ -578,7 +666,11 @@
       "open_supplier_package_verified": false,
       "public_contact": "Applicant: 8000 Bathurst Realty Inc. Historic public property-management contact (2024 court record): Sharon Bart, M&R Holdings · sbart@mandrholdings.com · 416-342-5452. This is an older landlord/property-management route; reconfirm that she remains the correct contact.",
       "contact_source_url": "https://assets.kpmg.com/content/dam/kpmgsites/ca/pdf/creditorlinks/organic-garage/service-list-2024-04-15.pdf.coredownload.inline.pdf",
-      "supplier_follow_up": "Ask the property manager to route the inquiry to the current development manager or site-plan team. This is a planning-stage mixed-use proposal; no construction award or supplier package is verified."
+      "supplier_follow_up": "Ask the property manager to route the inquiry to the current development manager or site-plan team. This is a planning-stage mixed-use proposal; no construction award or supplier package is verified.",
+      "map_latitude": 43.82,
+      "map_longitude": -79.46,
+      "map_precision": "municipality",
+      "map_note": "Vaughan municipal area; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "ontario-ero:026-1213",
@@ -601,7 +693,11 @@
       "open_supplier_package_verified": false,
       "public_contact": "W. R. Meadows of Canada · wrmcan@wrmeadows.com · 905-878-4122. Canadian office and manufacturing site: 70 Hannant Court, Milton, ON L9T 5C1 (the municipal feed abbreviates the street as Hannan Ct).",
       "contact_source_url": "https://can.wrmeadows.com/contact/",
-      "supplier_follow_up": "Ask for plant operations or environmental/facilities management. The air-approval application lists existing/covered equipment; it does not establish a new equipment order or open procurement."
+      "supplier_follow_up": "Ask for plant operations or environmental/facilities management. The air-approval application lists existing/covered equipment; it does not establish a new equipment order or open procurement.",
+      "map_latitude": 43.51,
+      "map_longitude": -79.88,
+      "map_precision": "municipality",
+      "map_note": "Milton municipal area; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "brampton-building-permit:26-196369-000-00",
@@ -624,7 +720,11 @@
       "open_supplier_package_verified": false,
       "public_contact": "Dufferin-Peel Catholic District School Board facilities route · facilities@dpcdsb.org · 905-890-0708 ext. 24220. For vendor/supply-chain routing: Manager, Supply Chain Clayton Fernandes · 905-890-0708 ext. 24258 (board vendor directory). These are board contacts, not a named project buyer.",
       "contact_source_url": "https://www.dpcdsb.org/dpcdsb/vendors",
-      "supplier_follow_up": "Ask the board's Facilities department to identify the project manager and applicable procurement route. The City register only confirms a school renovation application; trades, quantities, contractor and purchasing status remain unverified."
+      "supplier_follow_up": "Ask the board's Facilities department to identify the project manager and applicable procurement route. The City register only confirms a school renovation application; trades, quantities, contractor and purchasing status remain unverified.",
+      "map_latitude": 43.69,
+      "map_longitude": -79.76,
+      "map_precision": "municipality",
+      "map_note": "Brampton municipal area; pin is approximate, not an exact building coordinate."
     },
     {
       "id": "niagara-planning:am-2026-013",
@@ -647,8 +747,11 @@
       "open_supplier_package_verified": false,
       "public_contact": "Applicant: Lotus Land Development (Aman Gandhi); planning agent: Nicholas Godfrey, Senior Planner, Upper Canada Planning & Engineering Ltd. Agent office route · info@ucc.com · 905-688-9400. No direct Aman Gandhi or Shoppers purchasing email/phone was verified. City planning contact: Nick DeBenedetti, Planner 2 · 905-356-7521 ext. 4233 (municipal file questions only).",
       "contact_source_url": "https://ucc.com/about-us/our-staff/",
-      "supplier_follow_up": "Contact the applicant's planning agent for the current development and site-plan timetable, then request the operator's facilities/procurement contact. The November 24 public meeting report identifies Lotus Land Development and the proposed Shoppers store; the planning agent is not the store's buyer."
+      "supplier_follow_up": "Contact the applicant's planning agent for the current development and site-plan timetable, then request the operator's facilities/procurement contact. The November 24 public meeting report identifies Lotus Land Development and the proposed Shoppers store; the planning agent is not the store's buyer.",
+      "map_latitude": 43.08,
+      "map_longitude": -79.08,
+      "map_precision": "municipality",
+      "map_note": "Niagara Falls municipal area; pin is approximate, not an exact building coordinate."
     }
   ]
 }
-
