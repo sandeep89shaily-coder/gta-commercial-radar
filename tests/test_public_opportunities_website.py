@@ -191,9 +191,19 @@ class PublicOpportunityWebsite(unittest.TestCase):
         self.assertIn('id="map-fit"', markup)
         self.assertIn("clusterRadius: 54", script)
         self.assertIn("opportunity-map-overrides.json", script)
-        self.assertIn('override.map_precision === "address"', script)
+        self.assertIn('override.expected_address !== item.address', script)
+        self.assertIn('override.map_precision === "unmapped"', script)
         overrides = json.loads((ROOT / "data" / "opportunity-map-overrides.json").read_text())
-        self.assertEqual(len(overrides["records"]), 5)
+        self.assertGreaterEqual(len(overrides["records"]), 15)
+        for v in overrides["records"].values():
+            self.assertTrue(v["expected_address"] and v["expected_city"] and v["map_note"])
+            self.assertIn(v["map_precision"], ("address", "site_vicinity", "unmapped"))
+            if v["map_precision"] == "unmapped":
+                self.assertNotIn("map_latitude", v)
+                self.assertNotIn("map_longitude", v)
+            else:
+                self.assertTrue(41 <= v["map_latitude"] <= 57)
+                self.assertTrue(-96 <= v["map_longitude"] <= -74)
         self.assertTrue(all(v.get("map_source_url", "").startswith("https://")
                             for v in overrides["records"].values()))
         self.assertIn('id: "opportunity-clusters"', script)
