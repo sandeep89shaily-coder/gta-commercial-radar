@@ -1,0 +1,25 @@
+/* Crawlable research pages; shared ComIntel palette. */
+.seo-header{background:#0b1d2f;color:#fff;padding:20px 0}
+.seo-nav{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.seo-nav>a{font-weight:900;font-size:21px;letter-spacing:.04em;color:#80e5d3}
+.seo-nav nav{display:flex;gap:22px;flex-wrap:wrap}
+.seo-nav a{color:inherit;text-decoration:none}
+.seo-main{padding-top:38px;padding-bottom:64px;max-width:1120px}
+.seo-crumbs{font-size:13px;color:#526578;margin-bottom:28px}
+.seo-eyebrow{font-size:11px;font-weight:800;letter-spacing:.12em;color:#27685c;text-transform:uppercase}
+.seo-main h1{font-size:clamp(30px,5vw,48px);line-height:1.12;max-width:900px;margin:12px 0 20px;color:#102c40}
+.seo-main h2{font-size:25px;margin:36px 0 16px;color:#102c40}
+.seo-main p{line-height:1.7}
+.seo-lead{font-size:18px;max-width:850px;color:#465c6b}
+.seo-main a{color:#176a58;text-underline-offset:3px}
+.seo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.seo-card{padding:20px;background:#fff;border:1px solid #dce6e8;border-radius:12px;overflow-wrap:anywhere}
+.seo-card h3{font-size:19px;line-height:1.35;margin:10px 0}
+.seo-card p{font-size:14px}
+.seo-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;list-style:none;padding:0}
+.seo-links li{background:#fff;border:1px solid #dce6e8;border-radius:8px;padding:15px}
+.seo-notice{padding:18px;border-left:3px solid #b0833e;background:#faf7ef}
+.seo-facts{display:grid;grid-template-columns:minmax(120px,200px) 1fr;gap:12px 20px;line-height:1.65;overflow-wrap:anywhere}
+.seo-facts dt{font-weight:700}.seo-facts dd{margin:0}
+.seo-footer{background:#0b1d2f;color:#dae5ee;padding:24px 0;font-size:13px}.seo-footer a{color:#80e5d3}
+@media(max-width:600px){.seo-facts{grid-template-columns:1fr;gap:4px}.seo-facts dd{margin-bottom:12px}.seo-nav nav{gap:12px}.seo-main{padding-top:24px}}
