@@ -152,3 +152,8 @@ collection permissions, source verification or automate publishing.
 
 Use the existing `Deploy GTA Radar marketing website` workflow to publish.
 Its artifact includes the two new CSS files and excludes the editor.
+
+
+## Interactive Ontario opportunity map
+
+The public opportunities page includes a Leaflet map with clustered pins, category colours, synchronized category/municipality/search filters, source-linked popups and a jump-to-listing action. Coordinates are stored with each approved record. Current pins are explicitly approximate municipal-area markers, not exact building coordinates; records without a reliable Ontario location are omitted from the map. The map uses Leaflet from a pinned CDN release and OpenStreetMap standard tiles with visible attribution. The public OSM tile service is subject to its usage policy and fair-use limits; move to a dedicated tile provider if traffic grows.
