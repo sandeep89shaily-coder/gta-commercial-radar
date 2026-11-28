@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "updated_on": "2026-11-28",
+  "coordinate_system": "WGS84 latitude/longitude",
+  "records": {
+    "canadabuys:cb-353-35065580": {
+      "map_latitude": 44.96192,
+      "map_longitude": -79.29856,
+      "map_precision": "address",
+      "map_note": "Facility-level point for 2000 Beaver Creek Drive, from Mapcarta/OpenStreetMap (way 430208302); not a delivery-dock coordinate.",
+      "map_source_name": "Mapcarta / OpenStreetMap — Beaver Creek Institution",
+      "map_source_url": "https://mapcarta.com/W430208302"
+    },
+    "vaughan-planning:op-26-005": {
+      "map_latitude": 43.815882,
+      "map_longitude": -79.452004,
+      "map_precision": "address",
+      "map_note": "Address-level coordinate for 8000 Bathurst Street from York Region YorkMaps address directory; exact civic-address match.",
+      "map_source_name": "York Region YorkMaps address directory — 8000 Bathurst Street",
+      "map_source_url": "https://ww4.yorkmaps.ca/locateit/AddressDirectory/Vaughan/Bathurst-/index.html"
+    },
+    "brampton-building-permit:26-196369-000-00": {
+      "map_latitude": 43.71133,
+      "map_longitude": -79.71117,
+      "map_precision": "address",
+      "map_note": "Facility-level point for St. John Fisher Catholic School, 330 Balmoral Drive, from Mapcarta/OpenStreetMap (way 97303144).",
+      "map_source_name": "Mapcarta / OpenStreetMap — St. John Fisher Catholic School",
+      "map_source_url": "https://mapcarta.com/W97303144"
+    },
+    "ontario-ero:025-0211": {
+      "map_latitude": 43.70262,
+      "map_longitude": -79.57539,
+      "map_precision": "address",
+      "map_note": "Facility-level point for Manac at 130 Belfield Road from Mapcarta/OpenStreetMap (way 58745912); not a precise stormwater asset location.",
+      "map_source_name": "Mapcarta / OpenStreetMap — Manac industrial building",
+      "map_source_url": "https://mapcarta.com/W58745912"
+    },
+    "opening:miniso-land-eaton-centre": {
+      "map_latitude": 43.6542,
+      "map_longitude": -79.3808,
+      "map_precision": "address",
+      "map_note": "Facility-level point for CF Toronto Eaton Centre, 220 Yonge Street, from Mapcarta/OpenStreetMap (way 4321312); not the exact MINISO tenant entrance.",
+      "map_source_name": "Mapcarta / OpenStreetMap — CF Toronto Eaton Centre",
+      "map_source_url": "https://mapcarta.com/26953820"
+    }
+  }
+}
