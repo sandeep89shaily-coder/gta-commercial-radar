@@ -625,7 +625,7 @@
     "capture_sha256": "8088421796e310319a283ee23d50bff6d1094029dcfa05418ce2e15a6c0050a4"
   },
   "ontario-ero:026-0421": {
-    "record_sha256": "2cc8396ee90f366475230990a9a5853982864c1b4ab15602ecf960ae7b564c8e",
+    "record_sha256": "842c2399098279435dcc2646a0cccd9dc25b7dc28121386fba0b30dd2a35af82",
     "publisher": "Ontario Environmental Registry",
     "capture_file": "captures/comintel-2026-11-25.json",
     "captured_at": "2026-11-25T10:15:38.757730-05:00",
@@ -1322,7 +1322,7 @@
     }
   },
   "ontario-ero:026-1220": {
-    "record_sha256": "6e409722573af2542419586138735839f3a8173b3ef964191f773ec7b581708e",
+    "record_sha256": "7f307868f134076162ad67451767768d86e3b607589ceeb49a07727b21c50a4b",
     "publisher": "Environmental Registry of Ontario",
     "capture_file": "captures/comintel-2026-11-27-industrial.json",
     "capture_sha256": "0dc8c15ffe67684d114500b00115f83f72b6f62c53cbacb20e72c9d76395d663",
