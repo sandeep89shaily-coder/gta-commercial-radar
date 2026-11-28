@@ -726,9 +726,7 @@
       "map_longitude": -79.46,
       "map_precision": "municipality",
       "map_note": "Vaughan municipal area; pin is approximate, not an exact building coordinate.",
-      "procurement_value_status": "Not disclosed in the reviewed public source",
-      "dwelling_units": 1157,
-      "commercial_area_sqm": 2229
+      "procurement_value_status": "Not disclosed in the reviewed public source"
     },
     {
       "id": "ontario-ero:026-1213",
