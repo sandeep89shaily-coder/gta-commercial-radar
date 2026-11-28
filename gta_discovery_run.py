@@ -15,7 +15,7 @@ from gta_daily_intelligence import integrate as run_integrated_intelligence
 ROOT=Path(__file__).resolve().parent
 WATCH="GTA_RADAR_DAILY_NEW_DEVELOPMENTS.csv"
 
-def execute(workspace=None,*,runner=None,preflight=None,list_builder=None,integrator=None):
+def execute(workspace=None,*,runner=None,preflight=None,list_builder=None,integrator=None,allow_paid=True):
     ws=find_workspace(workspace)
     results=ws/"GTA_RADAR_RESULTS"
     results.mkdir(parents=True,exist_ok=True)
@@ -24,7 +24,8 @@ def execute(workspace=None,*,runner=None,preflight=None,list_builder=None,integr
             "started":dt.datetime.now().astimezone().isoformat(),
             "completed":False,"commercial_qualification_automated":False,
             "supplier_or_procurement_investigation_automated":True,
-            "daily_deepseek_cap_usd":0.25}
+            "daily_deepseek_cap_usd":0.25 if allow_paid else 0,
+            "paid_ai_enabled":allow_paid}
     def save():
         report.write_text(json.dumps(record,indent=2),encoding="utf-8")
     check=(preflight or desktop_update.preflight)(ROOT,results,apply_update=False)
@@ -40,9 +41,11 @@ def execute(workspace=None,*,runner=None,preflight=None,list_builder=None,integr
     previous_mtime=output.stat().st_mtime_ns if output.is_file() else -1
     cmd=[sys.executable,str(ROOT/"v6_daily_pipeline.py"),
          "--workspace",str(ws),"--results-dir",str(results),
-         "--selective-ai","--no-schedule","--unattended"]
-    record["collector_command"]="V6 LIVE COLLECTION + SELECTIVE DEEPSEEK"
-    print("Running daily discovery, evidence-backed meeting/document intelligence and bounded DeepSeek investigations.",flush=True)
+         "--selective-ai" if allow_paid else "--no-ai","--no-schedule","--unattended"]
+    record["collector_command"]=("V6 LIVE COLLECTION + SELECTIVE DEEPSEEK" if allow_paid
+                                 else "V6 LIVE COLLECTION WITHOUT PAID AI")
+    print("Running daily discovery and evidence-backed document intelligence. Paid AI: " +
+          ("enabled under existing limits" if allow_paid else "disabled"),flush=True)
     print("Buyer research is automatic; purchasing authority, supplier awards and outreach require manual verification.",flush=True)
     log=results/"GTA_RADAR_DISCOVERY_COLLECTION.log"
     with log.open("w",encoding="utf-8") as handle:
@@ -73,7 +76,7 @@ def execute(workspace=None,*,runner=None,preflight=None,list_builder=None,integr
     # opt-in. If V6 partially failed, allow free review but no additional paid AI.
     try:
         unified=(integrator or run_integrated_intelligence)(
-            results,allow_paid=outcome.returncode==0)
+            results,allow_paid=allow_paid and outcome.returncode==0)
         record["integrated_intelligence"]={
             k:unified.get(k) for k in ("status","failed_stages","required_failed_stages",
                "optional_failed_stages","blocked_sources","combined_records",
@@ -132,5 +135,6 @@ def execute(workspace=None,*,runner=None,preflight=None,list_builder=None,integr
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--workspace")
+    p.add_argument("--no-paid-ai", action="store_true")
     args=p.parse_args()
-    raise SystemExit(execute(args.workspace))
+    raise SystemExit(execute(args.workspace, allow_paid=not args.no_paid_ai))

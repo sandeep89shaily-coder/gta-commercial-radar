@@ -1,8 +1,8 @@
 """One manual Monday run: existing Radar + all four isolated intelligence pilots.
 
 Runs the existing collector once, then read-only pilot stages on that workspace.
-Industrial ERO fetch is robots-gated, limited to <=10 notices; AI harness stays
-free/preflight because the core collector already owns the shared paid budget.
+Industrial ERO fetch is robots-gated, limited to <=10 notices. Paid research
+uses a shared budget when enabled and can be disabled for the entire run.
 Each stage gets a log and status; failed stages never become verified leads.
 """
 from __future__ import annotations
@@ -22,8 +22,9 @@ REPORT = "MONDAY_FULL_RADAR_STATUS.json"
 INDEX = "MONDAY_FULL_RADAR_REPORT.html"
 
 
-def stages(workspace, results, *, industrial_limit=10, skip_collection=False):
+def stages(workspace, results, *, industrial_limit=10, skip_collection=False, allow_paid=True):
     ws, out = str(workspace), str(results)
+    paid = allow_paid and not skip_collection
     # A source fetch is allowed only within a true operator-initiated
     # collection run, never a --skip-collection historical review.
     council_args = ["gta_council_integrated_manual.py",
@@ -37,7 +38,8 @@ def stages(workspace, results, *, industrial_limit=10, skip_collection=False):
         council_args.append("--fetch-toronto-schedule")
         council_args.append("--fetch-toronto-planning-notices")
     base = [
-        ("daily_radar", ["gta_total_intelligence_run.py", "--workspace", ws], True),
+        ("daily_radar", ["gta_total_intelligence_run.py", "--workspace", ws] +
+                        ([] if paid else ["--no-paid-ai"]), True),
         ("industrial_equipment", ["gta_industrial_equipment_run.py",
                                   "--workspace", ws, "--limit", str(industrial_limit)], False),
         ("commercial_activation", ["gta_commercial_activation_run.py",
@@ -53,7 +55,7 @@ def stages(workspace, results, *, industrial_limit=10, skip_collection=False):
         # exhaust the shared ceiling before contact research is attempted.
         ("industrial_investment_and_contacts",
          ["gta_investment_contact_daily_bridge.py", "--results", out] +
-         (["--paid"] if not skip_collection else []), False),
+         (["--paid"] if paid else []), False),
         # Dedicated low-cost publisher-dated investment announcements.
         # Separate original release dates from Radar first-seen timestamps.
         ("official_industrial_announcements",
@@ -76,9 +78,9 @@ def stages(workspace, results, *, industrial_limit=10, skip_collection=False):
          ["gta_equipment_commercial_daily.py", "--results", out], False),
         # The project harness remains capped and idempotent; its paid requests
         # run AFTER the industrial/contact lane, never in historical review.
-        ("ai_harness_adaptive" if not skip_collection else "ai_harness_free",
+        ("ai_harness_adaptive" if paid else "ai_harness_free",
          ["gta_agent_harness.py", "--results", out] +
-         (["--paid", "--max-projects", "10"] if not skip_collection else []),
+         (["--paid", "--max-projects", "10"] if paid else []),
          False),
     ]
     if skip_collection:
@@ -91,7 +93,7 @@ def stages(workspace, results, *, industrial_limit=10, skip_collection=False):
 
 
 def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
-            runner=None):
+            runner=None, allow_paid=True, package_pilot=False):
     if not 0 <= int(industrial_limit) <= 10:
         raise ValueError("industrial_limit must be between 0 and 10")
     ws = Path(find_workspace(workspace))
@@ -108,7 +110,8 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
         "collection_performed": not skip_collection,
         "fresh_collection_verified": False,
         "industrial_official_fetch_maximum": industrial_limit,
-        "ai_harness_mode": "ADAPTIVE_RESEARCH_SHARED_BUDGET" if not skip_collection else "FREE_PREFLIGHT",
+        "ai_harness_mode": "ADAPTIVE_RESEARCH_SHARED_BUDGET" if allow_paid and not skip_collection else "FREE_PREFLIGHT",
+        "paid_ai_enabled": allow_paid and not skip_collection,
         "buyer_verified_by_integration": False,
         "open_supplier_contract_verified_by_integration": False,
         "outreach_performed": False,
@@ -228,6 +231,9 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
             + ", reviewed " + html.escape(str(
                 report.get("ai_top10_preselection", {}).get("reviewed_count", 0)))
             + ").</p>"
+            + ("<p><a href='../GTA_RADAR_PACKAGE_PILOT.csv'>Equipment and HVAC pilot</a> · "
+               "<a href='../GTA_RADAR_PACKAGE_PILOT_CHANGES.csv'>Pilot changes</a>.</p>"
+               if package_pilot else "") +
             "<table><tr><th>Stage</th><th>Status</th><th>Exit</th><th>Log</th></tr>"
             + tr + "</table>"
             "<p>Review the individual pilot CSV/HTML reports under GTA_RADAR_RESULTS."
@@ -286,7 +292,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
 
     for name, args, critical in stages(
             ws, results, industrial_limit=industrial_limit,
-            skip_collection=skip_collection):
+            skip_collection=skip_collection, allow_paid=allow_paid):
         log = logs / (name + ".log")
         cmd = [sys.executable, str(ROOT / args[0]), *args[1:]]
         # Running paid company research after a failed primary collector
@@ -372,7 +378,9 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
             # unchanged. One shared ledger and the same cross-process lock
             # guard all model requests. Never claim a model hypothesis is a
             # verified buyer, open contract or first-publication date.
-            if runner is None and report.get("fresh_collection_verified"):
+            if not allow_paid:
+                report["ai_top10_preselection"] = {"status": "PAID_AI_DISABLED"}
+            elif runner is None and report.get("fresh_collection_verified"):
                 # The paid run is moved AFTER the eight regional collectors
                 # and canonical 24-city dedup. No duplicate core-only spend.
                 report["ai_top10_preselection"] = {
@@ -970,7 +978,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
                 "ai_queue_file":str(results/"GTA_RADAR_FIVE_DAY_ALL_AI_CANDIDATES.csv"),
                 "outreach_authorized":False,
             }
-            if all_ai["eligible_for_source_backed_ai"]>0:
+            if allow_paid and all_ai["eligible_for_source_backed_ai"]>0:
                 ai_result=investigate_all(
                     results/"GTA_RADAR_FIVE_DAY_ALL_AI_CANDIDATES.csv",
                     results,results/"FRESH_AI_INVESTIGATIONS",
@@ -984,7 +992,8 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
                 })
             else:
                 report["all_five_day_ai_research"].update({
-                    "investigation_status":"NO_SOURCE_QUALIFIED_FRESH_PROJECTS",
+                    "investigation_status":("NO_SOURCE_QUALIFIED_FRESH_PROJECTS"
+                                            if allow_paid else "PAID_AI_DISABLED"),
                     "ai_attempted":0,"ai_completed_review_only":0})
         except (OSError,ValueError,TypeError,KeyError,ImportError,RuntimeError) as exc:
             report["all_five_day_ai_research"]={
@@ -1015,6 +1024,18 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
         report["project_lifecycle_50"] = {"status": "HISTORICAL_OR_STUB_RUN_NO_PAID_RESEARCH"}
     save()
 
+    if package_pilot:
+        try:
+            from gta_package_pilot import run as prepare_package_pilot
+            report["package_pilot"] = prepare_package_pilot(
+                results, collected=report["project_lifecycle_50"].get(
+                    "collected_source_check_performed", False))
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            report["package_pilot"] = {"status": "PACKAGE_PILOT_HELD",
+                                       "error_type": type(exc).__name__}
+        print("PACKAGE PILOT: " + report["package_pilot"]["status"], flush=True)
+        save()
+
     if deferred_harness:
         row = run_stage(*deferred_harness)
         inspect_harness()
@@ -1042,7 +1063,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
             use31=(use28 and
                    western.get("status")=="COMBINED_31_CITY_SOURCE_RIGHTS_GATED_RESEARCH"
                    and qualified_western>0)
-            combined_ai = review_deepseek_24(results, paid=True,
+            combined_ai = review_deepseek_24(results, paid=allow_paid,
                                 combined_24=not use28,
                                 combined_28=use28 and not use31,
                                 combined_31=use31)
@@ -1561,10 +1582,15 @@ def main():
                         help="Explicit historical-only review; cannot claim fresh run")
     parser.add_argument("--unattended", action="store_true",
                         help="Accepted for the batch shortcut; controls console pause only")
+    parser.add_argument("--no-paid-ai", action="store_true",
+                        help="Run live collection and research queues without paid AI")
+    parser.add_argument("--package-pilot", action="store_true",
+                        help="Build the private ten-project equipment and HVAC worklist")
     args = parser.parse_args()
     try:
         return execute(args.workspace, industrial_limit=args.industrial_limit,
-                       skip_collection=args.skip_collection)
+                       skip_collection=args.skip_collection, allow_paid=not args.no_paid_ai,
+                       package_pilot=args.package_pilot)
     except (OSError, ValueError, FileNotFoundError) as exc:
         print("Cannot start Radar: " + type(exc).__name__ + ": " + str(exc))
         return 3

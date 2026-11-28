@@ -5,13 +5,15 @@ from pathlib import Path
 from v6_daily_pipeline import find_workspace
 import desktop_update
 ROOT=Path(__file__).resolve().parent
-def execute(workspace=None,*,full_intelligence=False):
+def execute(workspace=None,*,full_intelligence=False,allow_paid=True):
     # Integrated daily discovery+meetings+docs+bounded project/buyer source
     # research is the default. The legacy exhaustive full-intelligence workflow
     # is an explicitly opted-in separate mode, not needed to run daily Radar.
     if not full_intelligence:
         from gta_discovery_run import execute as run_discovery
-        return run_discovery(workspace)
+        return run_discovery(workspace,allow_paid=allow_paid)
+    if not allow_paid:
+        raise ValueError("--no-paid-ai is supported by the normal integrated daily run")
     ws=find_workspace(workspace)
     results=ws/"GTA_RADAR_RESULTS"
     results.mkdir(exist_ok=True)
@@ -118,5 +120,9 @@ if __name__=="__main__":
     p.add_argument("--workspace")
     p.add_argument("--full-intelligence",action="store_true",
                    help="Explicit legacy exhaustive pipeline (normal daily launcher already runs integrated research)")
+    p.add_argument("--no-paid-ai", action="store_true")
     args=p.parse_args()
-    raise SystemExit(execute(args.workspace,full_intelligence=args.full_intelligence))
+    if args.full_intelligence and args.no_paid_ai:
+        p.error("--no-paid-ai is supported by the normal integrated daily run")
+    raise SystemExit(execute(args.workspace,full_intelligence=args.full_intelligence,
+                             allow_paid=not args.no_paid_ai))
