@@ -9,6 +9,7 @@ import argparse
 import datetime as dt
 import hashlib
 import json
+import math
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -26,12 +27,13 @@ PROOF_FIELDS = ("source_url", "source_project_id", "address", "scope",
 
 TEXT_FIELDS = ("id", "title", "city", "scope", "source_project_id",
                "stage", "date_basis", "company", "address", "first_seen",
-               "observation", "public_contact", "supplier_follow_up", "bid_deadline")
+               "observation", "public_contact", "supplier_follow_up", "bid_deadline", "map_note")
 SAFE_KEYS = set(TEXT_FIELDS) | {
     "lane", "source_url", "source_date", "contact_source_url",
     "approved_for_publication", "rights_checked", "source_checked",
     "first_publication_verified", "buyer_verified",
-    "open_supplier_package_verified"
+    "open_supplier_package_verified", "map_latitude", "map_longitude",
+    "map_precision", "map_note"
 }
 
 def date(value):
@@ -95,6 +97,24 @@ def validate(path=DATA):
             contact = row.get("public_contact")
             if not isinstance(contact, str) or not contact.strip() or not official_https(row.get("contact_source_url")):
                 raise ValueError(f"PUBLIC_CONTACT_REQUIRES_SOURCE:{i}")
+        has_map_lat = "map_latitude" in row
+        has_map_lon = "map_longitude" in row
+        if has_map_lat != has_map_lon:
+            raise ValueError(f"INCOMPLETE_MAP_COORDINATES:{i}")
+        if has_map_lat:
+            lat, lon = row["map_latitude"], row["map_longitude"]
+            if (not isinstance(lat, (int, float)) or isinstance(lat, bool)
+                    or not math.isfinite(lat) or not 41 <= lat <= 57
+                    or not isinstance(lon, (int, float)) or isinstance(lon, bool)
+                    or not math.isfinite(lon) or not -96 <= lon <= -74):
+                raise ValueError(f"INVALID_ONTARIO_MAP_COORDINATES:{i}")
+            if row.get("map_precision") != "municipality":
+                raise ValueError(f"UNSUPPORTED_MAP_PRECISION:{i}")
+            note = row.get("map_note")
+            if not isinstance(note, str) or not note.strip() or len(note) > 240:
+                raise ValueError(f"MAP_LOCATION_LIMITATION_REQUIRED:{i}")
+        elif any(k in row for k in ("map_precision", "map_note")):
+            raise ValueError(f"MAP_METADATA_WITHOUT_COORDINATES:{i}")
         if any(row.get(flag) is not True for flag in (
                 "approved_for_publication", "source_checked", "rights_checked")):
             raise ValueError(f"EXPLICIT_EDITORIAL_APPROVAL_REQUIRED:{i}")
