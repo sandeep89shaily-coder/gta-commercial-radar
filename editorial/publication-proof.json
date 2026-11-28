@@ -384,7 +384,7 @@
     "capture_sha256": "9a813a6c7b2ee721477bd165ad995201bf54f145285adb8c794672413e6591a0"
   },
   "niagara-planning:am-2026-013": {
-    "record_sha256": "2a0f43eef546c7cb3f05ba55dd9de229fbf9441e3bc10b08d636fc9b1e8b69a9",
+    "record_sha256": "4a23ccb9e299939b2ed3b60d0ccfcacd6245f2aa7afadea3971243eac16917bd",
     "publisher": "City of Niagara Falls",
     "capture_file": "captures/comintel-2026-11-24.json",
     "captured_at": "2026-11-24T09:30:14.977289-05:00",
@@ -625,7 +625,7 @@
     "capture_sha256": "8088421796e310319a283ee23d50bff6d1094029dcfa05418ce2e15a6c0050a4"
   },
   "ontario-ero:026-0421": {
-    "record_sha256": "9776a1ad7fdaee63e5b441e45cb396da664d114b64a1fcc3992747022f5be3ff",
+    "record_sha256": "988f21ff33135fa6a1969cc5ccc751fe6c177845d784d5f8a67977dae40ab4f7",
     "publisher": "Ontario Environmental Registry",
     "capture_file": "captures/comintel-2026-11-25.json",
     "captured_at": "2026-11-25T10:15:38.757730-05:00",
@@ -673,7 +673,7 @@
     "capture_sha256": "8088421796e310319a283ee23d50bff6d1094029dcfa05418ce2e15a6c0050a4"
   },
   "vaughan-planning:op-26-005": {
-    "record_sha256": "aa6742dabd2acd388f6e5f0c9d9cc248b0c8ded2df2cb7a695f200b4aca495bf",
+    "record_sha256": "da4b869a2545e1ada5a7b66ec26a952861ee96853d875319f2649667d22af7f6",
     "publisher": "City of Vaughan",
     "capture_file": "captures/comintel-2026-11-25.json",
     "captured_at": "2026-11-25T10:15:44.239932-05:00",
@@ -697,7 +697,7 @@
     "capture_sha256": "8088421796e310319a283ee23d50bff6d1094029dcfa05418ce2e15a6c0050a4"
   },
   "ontario-ero:026-1213": {
-    "record_sha256": "07452abcb93067295b33d4cd538f4a7c4d0619bcc8c7352624552a88e5e2a496",
+    "record_sha256": "14f0cca081039489ab66bbcdb9f34dee7460ac51fe13323b96da1dfdbac935e8",
     "publisher": "Ontario Environmental Registry",
     "capture_file": "captures/comintel-2026-11-25.json",
     "captured_at": "2026-11-25T10:15:38.085737-05:00",
@@ -721,7 +721,7 @@
     "capture_sha256": "8088421796e310319a283ee23d50bff6d1094029dcfa05418ce2e15a6c0050a4"
   },
   "brampton-building-permit:26-196369-000-00": {
-    "record_sha256": "ccba264e3113a43c4281e195fc31a8cbacc1383a0d929445adc31be02249e1d4",
+    "record_sha256": "70e066025ff17d1773f7e1bf9f0ca3f5d2165e82102e92a04b84402ceb029de5",
     "publisher": "City of Brampton",
     "capture_file": "captures/comintel-2026-11-25.json",
     "captured_at": "2026-11-25T10:08:26.892519-05:00",
@@ -1201,7 +1201,7 @@
     "capture_sha256": "b1f34598dc208623bb58e5ad1ede3d29b4d8fb0b2cc87beac756ce01d6d5b2fb"
   },
   "toronto-active-permit:26-274270": {
-    "record_sha256": "1afa63f9bb679288b40a219cce6196388b6a833d0470d785af00ccc9f9423a61",
+    "record_sha256": "1f3ff9368ee0f36086867077e97ea78e3aa29ef5481768b726a2d9c84f44c7df",
     "publisher": "City of Toronto",
     "capture_file": "captures/comintel-2026-11-26.json",
     "captured_at": "2026-11-26T08:27:56.692071-05:00",
@@ -1225,7 +1225,7 @@
     "capture_sha256": "b1f34598dc208623bb58e5ad1ede3d29b4d8fb0b2cc87beac756ce01d6d5b2fb"
   },
   "toronto-active-permit:26-274463": {
-    "record_sha256": "428f8171d5191d33dd7cb53a719b93ba26ccbf4649b81465e6b3502e96132c5f",
+    "record_sha256": "bd85cb1d96036c5d1b7badf2b4bca562595e10cee33fe2f3f5a9aaab7c99cdda",
     "publisher": "City of Toronto",
     "capture_file": "captures/comintel-2026-11-26.json",
     "captured_at": "2026-11-26T08:27:56.692071-05:00",
@@ -1249,7 +1249,7 @@
     "capture_sha256": "b1f34598dc208623bb58e5ad1ede3d29b4d8fb0b2cc87beac756ce01d6d5b2fb"
   },
   "ontario-ero:025-0211": {
-    "record_sha256": "b0bb05d60d1a3aa334dc7f47ad519c93e31dbca3c0bc72bef5d1ea6b59e7240a",
+    "record_sha256": "2d673ad601c82759a8ddde99f4599a47fabf9722f3aa24758fd59ea06a7cbdac",
     "publisher": "Environmental Registry of Ontario",
     "capture_file": "captures/comintel-2026-11-26.json",
     "captured_at": "2026-11-26T08:27:56.692071-05:00",
@@ -1273,7 +1273,7 @@
     "capture_sha256": "b1f34598dc208623bb58e5ad1ede3d29b4d8fb0b2cc87beac756ce01d6d5b2fb"
   },
   "ontario-newsroom:1008328": {
-    "record_sha256": "e2561cc13c5548a901c448a13c5aaa977b6f3cfb0f4c0c33196e026dd8302873",
+    "record_sha256": "c48bfa29f4889b75747d427323c87d8b8473e5055e97574be650f4e0fd0d0147",
     "publisher": "Ontario Newsroom",
     "capture_file": "captures/comintel-2026-11-27-industrial.json",
     "capture_sha256": "0dc8c15ffe67684d114500b00115f83f72b6f62c53cbacb20e72c9d76395d663",
@@ -1298,7 +1298,7 @@
     "independent_source_url": "https://www.atlasengineeredproducts.com/news/atlas-engineered-products-completes-installation-of-canadas-first-robotic-roof-truss-manufacturing-line"
   },
   "ontario-ero:026-1135": {
-    "record_sha256": "2c1bb43feab3f64fef7a582df69b166d3a1c5ef8e03e432289ac8582aa85b210",
+    "record_sha256": "6917a6cc014fd032054fc6796d1077b2bfbfbdab832a98bd5ab16c1301d27862",
     "publisher": "Environmental Registry of Ontario",
     "capture_file": "captures/comintel-2026-11-27-industrial.json",
     "capture_sha256": "0dc8c15ffe67684d114500b00115f83f72b6f62c53cbacb20e72c9d76395d663",
@@ -1322,7 +1322,7 @@
     }
   },
   "ontario-ero:026-1220": {
-    "record_sha256": "58b8e163eca509c3f797a1885e7ec82f1c35a981605acbcedb8d680dc69a9cf4",
+    "record_sha256": "ece6cfe0bad2a6736d4dbcae306da0c3d82537e1bca870e0c81befc77693a7d5",
     "publisher": "Environmental Registry of Ontario",
     "capture_file": "captures/comintel-2026-11-27-industrial.json",
     "capture_sha256": "0dc8c15ffe67684d114500b00115f83f72b6f62c53cbacb20e72c9d76395d663",
@@ -1346,7 +1346,7 @@
     }
   },
   "ontario-ero:026-0008": {
-    "record_sha256": "b319ff88bc3641ec633c2c1f8da295a3e4e4c13897b6f413924031826f6bef7d",
+    "record_sha256": "34d9e2564cc27ab188dc9135f1458378dfc542880b9227b4ca3a8202e895a999",
     "publisher": "Environmental Registry of Ontario",
     "capture_file": "captures/comintel-2026-11-27-industrial.json",
     "capture_sha256": "0dc8c15ffe67684d114500b00115f83f72b6f62c53cbacb20e72c9d76395d663",
@@ -1370,7 +1370,7 @@
     }
   },
   "canadabuys:ws6003769993-doc6003799161": {
-    "record_sha256": "bab6965ca53a8f831fcb1daf7a9321a7bb3574dfb9be03d476e505538281d4f4",
+    "record_sha256": "88e97bd83a1c3a2a6d433e60e561c1e4fadf0583de8e7f1d0c45cb02d049b418",
     "publisher": "CanadaBuys",
     "capture_file": "captures/comintel-2026-11-28.json",
     "capture_sha256": "fa83b3e1f041d8f6287a45ede6d2974d2419a4469eed5d02fc08f6fb997ce505",
@@ -1394,7 +1394,7 @@
     }
   },
   "canadabuys:cb-353-35065580": {
-    "record_sha256": "b93716363c1b519c27e6fb1c593733f92c5368bf39572d7382ba122e66a639d1",
+    "record_sha256": "10bd7469833563402c35b0b543e35524e7c68823de3f6bae7c75461e8386e798",
     "publisher": "CanadaBuys",
     "capture_file": "captures/comintel-2026-11-28.json",
     "capture_sha256": "fa83b3e1f041d8f6287a45ede6d2974d2419a4469eed5d02fc08f6fb997ce505",
@@ -1418,7 +1418,7 @@
     }
   },
   "canadabuys:ws6003445778-doc6003484500": {
-    "record_sha256": "57590ef102ed7fc5f58776cd3c44725ec1f503917f081564341bb407fe2705ea",
+    "record_sha256": "8ba761af592ca4af7a08981d79612d7b5d850c35673c7e1d0f2fc9a65f6d2946",
     "publisher": "CanadaBuys",
     "capture_file": "captures/comintel-2026-11-28.json",
     "capture_sha256": "fa83b3e1f041d8f6287a45ede6d2974d2419a4469eed5d02fc08f6fb997ce505",
@@ -1442,7 +1442,7 @@
     }
   },
   "canadabuys:cb-751-26379903": {
-    "record_sha256": "e857a2f9ece9e4509b970209fa050f4ddd7a4a6455d1f62582aafee207d477c3",
+    "record_sha256": "012a3c965f2996539ba6899a33786fffabd6e001357c52a2aa5d1ed079677407",
     "publisher": "CanadaBuys",
     "capture_file": "captures/comintel-2026-11-28.json",
     "capture_sha256": "fa83b3e1f041d8f6287a45ede6d2974d2419a4469eed5d02fc08f6fb997ce505",
@@ -1466,7 +1466,7 @@
     }
   },
   "canadabuys:ws6003812578-doc6005128748": {
-    "record_sha256": "2c532146398a4f17948f016ae77f4bd013c9304fac8f46784d99c0da9025c151",
+    "record_sha256": "ac0d41a7bd966aaad962ebb336641183262f4cc90e2a0bb1785c82470750ba6c",
     "publisher": "CanadaBuys",
     "capture_file": "captures/comintel-2026-11-28.json",
     "capture_sha256": "fa83b3e1f041d8f6287a45ede6d2974d2419a4469eed5d02fc08f6fb997ce505",
@@ -1490,7 +1490,7 @@
     }
   },
   "canadabuys:ws6005470555-doc6005722311": {
-    "record_sha256": "b0e810c772839d3f6f174aafb3b0bf13f37393ce2f0d7349da845a364881212b",
+    "record_sha256": "31db37fcf78ff583032303aa12764d91a86fd83fa1333ddada628fce63f125f2",
     "publisher": "CanadaBuys",
     "capture_file": "captures/comintel-2026-11-28.json",
     "capture_sha256": "fa83b3e1f041d8f6287a45ede6d2974d2419a4469eed5d02fc08f6fb997ce505",
@@ -1514,7 +1514,7 @@
     }
   },
   "ontario-ero:025-1440": {
-    "record_sha256": "e9a8b8748cd69fa26a471a108b14a60daa0ae76a32740c0767ec1a1c44b1819e",
+    "record_sha256": "8006903fb1f31723cd4348df41655d60b8216d6f7ca7932b386924dba57af10b",
     "publisher": "Environmental Registry of Ontario",
     "capture_file": "captures/comintel-2026-11-28.json",
     "capture_sha256": "fa83b3e1f041d8f6287a45ede6d2974d2419a4469eed5d02fc08f6fb997ce505",
@@ -1538,7 +1538,7 @@
     }
   },
   "ontario-ero:026-1222": {
-    "record_sha256": "9ccb4960288fa29982fecf4b0eb09b13ad352fee4f35e782eaaec41b88f7ec64",
+    "record_sha256": "a87a2e99d52d41eb4c05f4ce27a9425bb2ac23239c4571b3d55b6c71b9531e52",
     "publisher": "Environmental Registry of Ontario",
     "capture_file": "captures/comintel-2026-11-28.json",
     "capture_sha256": "fa83b3e1f041d8f6287a45ede6d2974d2419a4469eed5d02fc08f6fb997ce505",
@@ -1562,7 +1562,7 @@
     }
   },
   "ontario-ero:026-1218": {
-    "record_sha256": "a0439689154de9343b116f025b0361cc9f7ceef53c6fe41bff3dd072c2cfe5a6",
+    "record_sha256": "37aaddf6fa7117bafbaace7a55f9d55272348e697a992b91bca099fd6dde1384",
     "publisher": "Environmental Registry of Ontario",
     "capture_file": "captures/comintel-2026-11-28.json",
     "capture_sha256": "fa83b3e1f041d8f6287a45ede6d2974d2419a4469eed5d02fc08f6fb997ce505",
@@ -1586,7 +1586,7 @@
     }
   },
   "oeb:eb-2026-0018": {
-    "record_sha256": "062f83aad189284fce483e0a6f00efee643a9e693087050bc9e4c39a9628453d",
+    "record_sha256": "34118cd4c124fdf434fff52ebb6f8ad1d30b6418ea7141798c9db64269291da7",
     "publisher": "Ontario Energy Board",
     "capture_file": "captures/comintel-2026-11-28.json",
     "capture_sha256": "fa83b3e1f041d8f6287a45ede6d2974d2419a4469eed5d02fc08f6fb997ce505",
@@ -1610,7 +1610,7 @@
     }
   },
   "opening:nations-oakville-place": {
-    "record_sha256": "db4966710b2600f4298ae2ec8fb6192b55e4d4033c2e284b6d497aaa501d726f",
+    "record_sha256": "d138d122975191ef75f3b9e255f90d4c9cf466b07278863c0c5c3de483366395",
     "publisher": "Oakville News and Oakville Place",
     "capture_file": "captures/comintel-2026-11-28.json",
     "capture_sha256": "fa83b3e1f041d8f6287a45ede6d2974d2419a4469eed5d02fc08f6fb997ce505",
@@ -1634,7 +1634,7 @@
     }
   },
   "ontario-ero:026-1225": {
-    "record_sha256": "75c30b352f32babe78133b897bc316b72b5a0c25babdf4a5c08ae7cfe0f476c7",
+    "record_sha256": "7a1e8db2a573b0a5ca92eca9424dd10c826b274dd8fe2ff4e5cd227405d62b9d",
     "publisher": "Environmental Registry of Ontario",
     "capture_file": "captures/comintel-2026-11-28.json",
     "capture_sha256": "fa83b3e1f041d8f6287a45ede6d2974d2419a4469eed5d02fc08f6fb997ce505",
@@ -1658,7 +1658,7 @@
     }
   },
   "opening:shoppers-175-burnhamthorpe-w": {
-    "record_sha256": "30bac83955603baa5b52f019a18987cd34731c1751b353bfdcfcb0d43135f1b9",
+    "record_sha256": "96270a444a1b3e1bc62090f6d4fba97864fd0df222850ac83d30d51a3c0d03d0",
     "publisher": "Loblaw",
     "capture_file": "captures/comintel-2026-11-28.json",
     "capture_sha256": "fa83b3e1f041d8f6287a45ede6d2974d2419a4469eed5d02fc08f6fb997ce505",
@@ -1682,7 +1682,7 @@
     }
   },
   "opening:hoja-995-bay": {
-    "record_sha256": "25b2acf6600a896c8b31d152bce146b09c35748e6ce1067f6c1a9953fb5d2f8d",
+    "record_sha256": "9aa502b1a94a5ae3187f22104e1b2f55d56d165b725e743b4d40d213188685fe",
     "publisher": "Very Toronto",
     "capture_file": "captures/comintel-2026-11-28.json",
     "capture_sha256": "fa83b3e1f041d8f6287a45ede6d2974d2419a4469eed5d02fc08f6fb997ce505",
@@ -1706,7 +1706,7 @@
     }
   },
   "opening:miniso-land-eaton-centre": {
-    "record_sha256": "7994759e51a3906b2ed7574ab1de59a3994dd855aae2b04e6ff022733ceaf1bb",
+    "record_sha256": "eaa592749b2990ed9fb0ed1179de0785f5c230f3b5808171791abb2c84c246f7",
     "publisher": "MINISO",
     "capture_file": "captures/comintel-2026-11-28.json",
     "capture_sha256": "fa83b3e1f041d8f6287a45ede6d2974d2419a4469eed5d02fc08f6fb997ce505",
