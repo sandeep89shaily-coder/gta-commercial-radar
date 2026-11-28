@@ -156,6 +156,21 @@ class PublicOpportunityWebsite(unittest.TestCase):
         self.assertIn("@media(max-width:760px)", (ROOT / "opportunities.css").read_text())
         self.assertIn("prefers-reduced-motion", (ROOT / "opportunities.css").read_text())
 
+    def test_public_opportunity_map_is_filter_synced_and_location_qualified(self):
+        markup = (ROOT / "opportunities.html").read_text(encoding="utf-8")
+        script = (ROOT / "opportunities.js").read_text(encoding="utf-8")
+        feed = json.loads((ROOT / "data" / "opportunities.json").read_text())
+        self.assertIn('id="opportunity-map"', markup)
+        self.assertIn("leaflet.markercluster", markup)
+        self.assertIn("function renderMap(records)", script)
+        self.assertIn("renderMap(filtered)", script)
+        mapped = [r for r in feed["records"] if "map_latitude" in r]
+        self.assertGreaterEqual(len(mapped), 20)
+        self.assertTrue(all(r.get("map_precision") == "municipality" and
+                            r.get("map_note") for r in mapped))
+        self.assertTrue(all(41 <= r["map_latitude"] <= 57 and
+                            -96 <= r["map_longitude"] <= -74 for r in mapped))
+
     def test_local_publisher_requires_per_row_approval_and_no_backend(self):
         html = (ROOT / "publisher.html").read_text()
         script = (ROOT / "publisher.js").read_text()
