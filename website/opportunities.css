@@ -115,3 +115,8 @@
 .leaflet-control-attribution{font-size:9px!important}
 @media(max-width:760px){.op-map-heading{display:block}.op-map-legend{margin-top:14px}.opportunity-map{height:410px;min-height:320px}.op-map-foot{display:block}.op-map-foot span{display:block;margin-top:4px}}
 @media(max-width:480px){.op-map-panel{padding:15px;margin:22px 0}.opportunity-map{height:360px;min-height:300px}}
+
+.op-map-marker-shell{background:transparent;border:0}
+.op-map-pin{display:block;width:17px;height:17px;border:3px solid #fff;border-radius:50%;box-shadow:0 1px 7px rgba(13,39,28,.45)}
+.op-map-pin.industrial{background:#3b9bd2;outline:2px solid #145b86}
+.op-map-pin.commercial{background:#55ad78;outline:2px solid #24734b}
