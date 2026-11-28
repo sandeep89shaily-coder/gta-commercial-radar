@@ -68,6 +68,7 @@
   function makeCard(rec) {
     var card = textEl("article", "op-card " + rec.lane, "");
     card.dataset.recordId = rec.id || "";
+    card.setAttribute("tabindex", "-1");
     var top = textEl("div", "op-card-top", "");
     var laneName = rec.lane === "industrial_equipment" ? "Industrial & equipment" : "Commercial development";
     top.appendChild(textEl("span", "op-card-lane " + rec.lane, laneName));
@@ -217,14 +218,16 @@
     });
     points.forEach(function (rec) {
       var industrial = rec.lane === "industrial_equipment";
-      var marker = window.L.circleMarker(
+      var marker = window.L.marker(
         [Number(rec.map_latitude), Number(rec.map_longitude)],
         {
-          radius: 8,
-          color: industrial ? "#145b86" : "#24734b",
-          weight: 2,
-          fillColor: industrial ? "#5db4e8" : "#77c99a",
-          fillOpacity: 0.95
+          icon: window.L.divIcon({
+            className: "op-map-marker-shell",
+            html: '<span class="op-map-pin ' + (industrial ? "industrial" : "commercial") + '" aria-hidden="true"></span>',
+            iconSize: [22, 22],
+            iconAnchor: [11, 11]
+          }),
+          title: rec.title
         }
       );
       marker.bindPopup(mapPopup(rec), { maxWidth: 280 });
