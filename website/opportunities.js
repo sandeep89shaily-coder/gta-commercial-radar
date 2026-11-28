@@ -196,7 +196,7 @@
   function focusMapRecord(rec) {
     if (!state.map || !rec || !Number.isFinite(Number(rec.map_latitude)) || !Number.isFinite(Number(rec.map_longitude))) return;
     byId("opportunity-map").scrollIntoView({ behavior: "smooth", block: "center" });
-    state.map.flyTo({ center: [Number(rec.map_longitude), Number(rec.map_latitude)], zoom: 14, speed: 0.9 });
+    state.map.flyTo({ center: [Number(rec.map_longitude), Number(rec.map_latitude)], zoom: rec.map_precision === "address" ? 15 : rec.map_precision === "site_vicinity" ? 12 : 9, speed: 0.9 });
     state.map.once("moveend", function () {
       var node = mapPopup(rec);
       new maplibregl.Popup({ closeButton: true, closeOnClick: true, maxWidth: "350px", offset: 14 })
@@ -234,8 +234,16 @@
       }
     }
     box.appendChild(textEl("span", "op-map-popup-precision",
-      rec.map_precision === "address" ? "Address / facility-level coordinate" :
-      (rec.map_note || "Approximate municipal-area location; not an exact building coordinate.")));
+      (rec.map_precision === "address" ? "Address / facility-level: " : rec.map_precision === "site_vicinity" ? "Approximate site vicinity: " : "Municipal approximation: ") +
+      (rec.map_note || "Not a surveyed building coordinate.")));
+    if (validUrl(rec.map_source_url)) {
+      var locationSource = document.createElement("a");
+      locationSource.href = rec.map_source_url;
+      locationSource.target = "_blank";
+      locationSource.rel = "noopener noreferrer";
+      locationSource.textContent = "Location evidence";
+      box.appendChild(locationSource);
+    }
     var actions = textEl("div", "op-map-popup-actions", "");
     var source = document.createElement("a");
     source.href = rec.source_url;
@@ -273,7 +281,7 @@
           properties: {
             id: String(rec.id),
             lane: rec.lane,
-            precision: rec.map_precision === "address" ? "address" : "approximate",
+            precision: rec.map_precision || "municipality",
             title: rec.title
           }
         };
@@ -288,9 +296,10 @@
         Number(rec.map_longitude) >= -96 && Number(rec.map_longitude) <= -74;
     });
     var exactCount = points.filter(function (rec) { return rec.map_precision === "address"; }).length;
-    var approximateCount = points.length - exactCount;
+    var siteCount = points.filter(function (rec) { return rec.map_precision === "site_vicinity"; }).length;
+    var approximateCount = points.length - exactCount - siteCount;
     byId("map-status").textContent = points.length + " of " + records.length + " opportunities mapped · " +
-      exactCount + " address/facility-level · " + approximateCount + " approximate municipal locations" +
+      exactCount + " address/facility-level · " + siteCount + " site vicinity · " + approximateCount + " municipal approximations" +
       (records.length - points.length ? " · " + (records.length - points.length) + " without usable coordinates" : "");
     byId("map-count").textContent = String(points.length);
   }
@@ -342,7 +351,7 @@
       paint: {
         "circle-radius": ["interpolate", ["linear"], ["zoom"], 4, 5.5, 10, 7.5, 15, 10],
         "circle-color": ["match", ["get", "lane"], "industrial_equipment", "#1687bd", "#27945f"],
-        "circle-opacity": ["case", ["==", ["get", "precision"], "address"], 1, 0.72],
+        "circle-opacity": ["match", ["get", "precision"], "address", 1, "site_vicinity", 0.65, 0.35],
         "circle-stroke-color": "#ffffff",
         "circle-stroke-width": ["case", ["==", ["get", "precision"], "address"], 3, 2]
       }
@@ -350,9 +359,9 @@
     state.map.on("click", "opportunity-clusters", function (event) {
       var feature = state.map.queryRenderedFeatures(event.point, { layers: ["opportunity-clusters"] })[0];
       if (!feature) return;
-      state.map.getSource("comintel-opportunities").getClusterExpansionZoom(feature.properties.cluster_id, function (error, zoom) {
-        if (!error) state.map.easeTo({ center: feature.geometry.coordinates, zoom: zoom + 0.25 });
-      });
+      state.map.getSource("comintel-opportunities").getClusterExpansionZoom(feature.properties.cluster_id)
+        .then(function (zoom) { state.map.easeTo({ center: feature.geometry.coordinates, zoom: zoom + 0.25 }); })
+        .catch(function () {});
     });
     state.map.on("click", "opportunity-points", function (event) {
       var feature = event.features && event.features[0];
@@ -507,18 +516,24 @@
           var overrides = mapData && mapData.records && typeof mapData.records === "object" ? mapData.records : {};
           items.forEach(function (item) {
             var override = overrides[String(item.id || "")];
-            if (!override) return;
-            if (Number.isFinite(Number(override.map_latitude)) &&
-                Number.isFinite(Number(override.map_longitude)) &&
-                Number(override.map_latitude) >= 41 && Number(override.map_latitude) <= 57 &&
-                Number(override.map_longitude) >= -96 && Number(override.map_longitude) <= -74 &&
-                override.map_precision === "address" &&
-                typeof override.map_note === "string" && override.map_note.trim()) {
-              item.map_latitude = Number(override.map_latitude);
-              item.map_longitude = Number(override.map_longitude);
-              item.map_precision = "address";
-              item.map_note = override.map_note;
-            }
+            if (!override || override.expected_address !== item.address || override.expected_city !== item.city ||
+                !validUrl(override.map_source_url) || typeof override.map_note !== "string" || !override.map_note.trim()) return;
+            if (override.map_precision === "unmapped") {
+              delete item.map_latitude;
+              delete item.map_longitude;
+              item.map_precision = "unmapped";
+            } else if (["address", "site_vicinity"].includes(override.map_precision) &&
+                typeof override.map_latitude === "number" && typeof override.map_longitude === "number" &&
+                Number.isFinite(override.map_latitude) && Number.isFinite(override.map_longitude) &&
+                override.map_latitude >= 41 && override.map_latitude <= 57 &&
+                override.map_longitude >= -96 && override.map_longitude <= -74) {
+              item.map_latitude = override.map_latitude;
+              item.map_longitude = override.map_longitude;
+              item.map_precision = override.map_precision;
+            } else return;
+            item.map_note = override.map_note;
+            item.map_source_url = override.map_source_url;
+            item.map_source_name = override.map_source_name;
           });
           initialize(items, payload.published_on || "", today);
         });
