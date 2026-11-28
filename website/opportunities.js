@@ -2,7 +2,7 @@
 (function () {
   "use strict";
 
-  var state = { records: [], lane: "all", city: "all", query: "", sort: "recent", loaded: false, map: null, markerLayer: null, markersById: {}, markersById: {} };
+  var state = { records: [], lane: "all", city: "all", query: "", sort: "recent", loaded: false, map: null, mapLoaded: false, mapRecords: [], markersById: {} };
   var byId = function (id) { return document.getElementById(id); };
 
   function torontoToday() {
@@ -194,12 +194,14 @@
     byId("op-result-count").textContent = filtered.length + " of " + count + " approved records shown";
   }
   function focusMapRecord(rec) {
-    if (!state.map || !state.markersById[rec.id]) return;
-    var marker = state.markersById[rec.id];
+    if (!state.map || !rec || !Number.isFinite(Number(rec.map_latitude)) || !Number.isFinite(Number(rec.map_longitude))) return;
     byId("opportunity-map").scrollIntoView({ behavior: "smooth", block: "center" });
-    state.markerLayer.zoomToShowLayer(marker, function () {
-      state.map.setView(marker.getLatLng(), Math.max(state.map.getZoom(), 13), { animate: true });
-      marker.openPopup();
+    state.map.flyTo({ center: [Number(rec.map_longitude), Number(rec.map_latitude)], zoom: 14, speed: 0.9 });
+    state.map.once("moveend", function () {
+      var node = mapPopup(rec);
+      new maplibregl.Popup({ closeButton: true, closeOnClick: true, maxWidth: "350px", offset: 14 })
+        .setLngLat([Number(rec.map_longitude), Number(rec.map_latitude)])
+        .setDOMContent(node).addTo(state.map);
     });
   }
 
@@ -216,6 +218,7 @@
     if (Number.isFinite(Number(rec.project_area_sqft_min))) popupSizing.push("Reported area: " + Number(rec.project_area_sqft_min).toLocaleString("en-CA") + "+ sq. ft.");
     if (Number.isFinite(Number(rec.building_area_sqm))) popupSizing.push("Building area: " + Number(rec.building_area_sqm).toLocaleString("en-CA") + " m²");
     if (Number.isFinite(Number(rec.design_capacity_lpd))) popupSizing.push("Design flow: " + Number(rec.design_capacity_lpd).toLocaleString("en-CA") + " L/day");
+    if (rec.equipment_quantity_summary) popupSizing.push("Equipment: " + rec.equipment_quantity_summary);
     if (popupSizing.length) box.appendChild(textEl("p", "op-map-popup-metrics", popupSizing.join(" · ")));
     if (rec.stage) box.appendChild(textEl("span", "", "Stage: " + rec.stage));
     if (rec.bid_deadline) box.appendChild(textEl("span", "", "Bid deadline: " + rec.bid_deadline));
@@ -230,7 +233,9 @@
         box.appendChild(contactSource);
       }
     }
-    box.appendChild(textEl("span", "op-map-popup-precision", rec.map_precision === "address" ? "Address-level location" : (rec.map_note || "Approximate municipal-area pin; not an exact building coordinate.")));
+    box.appendChild(textEl("span", "op-map-popup-precision",
+      rec.map_precision === "address" ? "Address / facility-level coordinate" :
+      (rec.map_note || "Approximate municipal-area location; not an exact building coordinate.")));
     var actions = textEl("div", "op-map-popup-actions", "");
     var source = document.createElement("a");
     source.href = rec.source_url;
@@ -251,72 +256,168 @@
     return box;
   }
 
-  function initializeMap() {
-    var mapNode = byId("opportunity-map");
-    if (!mapNode) return;
-    if (!window.L || !window.L.markerClusterGroup) {
-      byId("map-status").textContent = "The map library could not load. Use the opportunity list below.";
-      return;
-    }
-    state.map = window.L.map(mapNode, {
-      scrollWheelZoom: false,
-      zoomControl: true
-    }).setView([45.1, -79.2], 6);
-    window.L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      maxZoom: 19,
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>'
-    }).addTo(state.map);
-    state.markerLayer = window.L.markerClusterGroup({
-      showCoverageOnHover: false,
-      spiderfyOnMaxZoom: true,
-      maxClusterRadius: 48
-    });
-    state.map.addLayer(state.markerLayer);
-  }
-
-  function renderMap(records) {
-    if (!state.map || !state.markerLayer) return;
-    state.markerLayer.clearLayers();
-    state.markersById = {};
+  function mapGeoJson(records) {
     var points = records.filter(function (rec) {
       return Number.isFinite(Number(rec.map_latitude)) &&
         Number.isFinite(Number(rec.map_longitude)) &&
         Number(rec.map_latitude) >= 41 && Number(rec.map_latitude) <= 57 &&
         Number(rec.map_longitude) >= -96 && Number(rec.map_longitude) <= -74;
     });
-    points.forEach(function (rec) {
-      var industrial = rec.lane === "industrial_equipment";
-      var marker = window.L.marker(
-        [Number(rec.map_latitude), Number(rec.map_longitude)],
-        {
-          icon: window.L.divIcon({
-            className: "op-map-marker-shell",
-            html: '<span class="op-map-pin ' + (industrial ? "industrial" : "commercial") + '" aria-hidden="true"></span>',
-            iconSize: [22, 22],
-            iconAnchor: [11, 11]
-          }),
-          title: rec.title
-        }
-      );
-      marker.bindPopup(mapPopup(rec), { maxWidth: 330, minWidth: 240 });
-      state.markerLayer.addLayer(marker);
-      state.markersById[rec.id] = marker;
+    return {
+      type: "FeatureCollection",
+      features: points.map(function (rec) {
+        return {
+          type: "Feature",
+          id: String(rec.id),
+          geometry: { type: "Point", coordinates: [Number(rec.map_longitude), Number(rec.map_latitude)] },
+          properties: {
+            id: String(rec.id),
+            lane: rec.lane,
+            precision: rec.map_precision === "address" ? "address" : "approximate",
+            title: rec.title
+          }
+        };
+      })
+    };
+  }
+
+  function updateMapStatus(records) {
+    var points = records.filter(function (rec) {
+      return Number.isFinite(Number(rec.map_latitude)) && Number.isFinite(Number(rec.map_longitude)) &&
+        Number(rec.map_latitude) >= 41 && Number(rec.map_latitude) <= 57 &&
+        Number(rec.map_longitude) >= -96 && Number(rec.map_longitude) <= -74;
     });
     var exactCount = points.filter(function (rec) { return rec.map_precision === "address"; }).length;
     var approximateCount = points.length - exactCount;
-    byId("map-status").textContent = points.length + " mapped opportunities · " +
-      exactCount + " address-level · " + approximateCount + " approximate municipal pins" +
-      (records.length - points.length ? " · " + (records.length - points.length) + " not mapped due to insufficient location detail" : "") +
-      ". Pin precision is stated in each popup.";
-    if (points.length) {
-      var bounds = state.markerLayer.getBounds();
-      if (bounds.isValid()) state.map.fitBounds(bounds.pad(0.12), { maxZoom: 10 });
-    } else {
-      state.map.setView([45.1, -79.2], 6);
-    }
-    window.setTimeout(function () { state.map.invalidateSize(); }, 80);
+    byId("map-status").textContent = points.length + " of " + records.length + " opportunities mapped · " +
+      exactCount + " address/facility-level · " + approximateCount + " approximate municipal locations" +
+      (records.length - points.length ? " · " + (records.length - points.length) + " without usable coordinates" : "");
+    byId("map-count").textContent = String(points.length);
   }
 
+  function renderMap(records) {
+    state.mapRecords = records.slice();
+    updateMapStatus(records);
+    if (!state.map || !state.mapLoaded) return;
+    var source = state.map.getSource("comintel-opportunities");
+    if (source) source.setData(mapGeoJson(records));
+  }
+
+  function addOpportunityLayers() {
+    if (!state.map || state.map.getSource("comintel-opportunities")) return;
+    state.map.addSource("comintel-opportunities", {
+      type: "geojson",
+      data: mapGeoJson(state.mapRecords),
+      cluster: true,
+      clusterMaxZoom: 13,
+      clusterRadius: 54,
+      promoteId: "id"
+    });
+    state.map.addLayer({
+      id: "opportunity-clusters",
+      type: "circle",
+      source: "comintel-opportunities",
+      filter: ["has", "point_count"],
+      paint: {
+        "circle-color": ["step", ["get", "point_count"], "#236b91", 8, "#1e6658", 20, "#174a3b"],
+        "circle-radius": ["step", ["get", "point_count"], 18, 22, 23, 45, 29],
+        "circle-stroke-width": 3,
+        "circle-stroke-color": "#ffffff",
+        "circle-opacity": 0.94
+      }
+    });
+    state.map.addLayer({
+      id: "opportunity-cluster-count",
+      type: "symbol",
+      source: "comintel-opportunities",
+      filter: ["has", "point_count"],
+      layout: { "text-field": ["get", "point_count_abbreviated"], "text-font": ["Open Sans Bold", "Arial Unicode MS Bold"], "text-size": 12 },
+      paint: { "text-color": "#ffffff" }
+    });
+    state.map.addLayer({
+      id: "opportunity-points",
+      type: "circle",
+      source: "comintel-opportunities",
+      filter: ["!", ["has", "point_count"]],
+      paint: {
+        "circle-radius": ["interpolate", ["linear"], ["zoom"], 4, 5.5, 10, 7.5, 15, 10],
+        "circle-color": ["match", ["get", "lane"], "industrial_equipment", "#1687bd", "#27945f"],
+        "circle-opacity": ["case", ["==", ["get", "precision"], "address"], 1, 0.72],
+        "circle-stroke-color": "#ffffff",
+        "circle-stroke-width": ["case", ["==", ["get", "precision"], "address"], 3, 2]
+      }
+    });
+    state.map.on("click", "opportunity-clusters", function (event) {
+      var feature = state.map.queryRenderedFeatures(event.point, { layers: ["opportunity-clusters"] })[0];
+      if (!feature) return;
+      state.map.getSource("comintel-opportunities").getClusterExpansionZoom(feature.properties.cluster_id, function (error, zoom) {
+        if (!error) state.map.easeTo({ center: feature.geometry.coordinates, zoom: zoom + 0.25 });
+      });
+    });
+    state.map.on("click", "opportunity-points", function (event) {
+      var feature = event.features && event.features[0];
+      if (!feature) return;
+      var rec = state.records.find(function (item) { return String(item.id) === String(feature.properties.id); });
+      if (!rec) return;
+      new maplibregl.Popup({ closeButton: true, closeOnClick: true, maxWidth: "350px", offset: 14 })
+        .setLngLat(feature.geometry.coordinates).setDOMContent(mapPopup(rec)).addTo(state.map);
+    });
+    ["opportunity-clusters", "opportunity-points"].forEach(function (layer) {
+      state.map.on("mouseenter", layer, function () { state.map.getCanvas().style.cursor = "pointer"; });
+      state.map.on("mouseleave", layer, function () { state.map.getCanvas().style.cursor = ""; });
+    });
+  }
+
+  function initializeMap() {
+    var mapNode = byId("opportunity-map");
+    if (!mapNode) return;
+    if (!window.maplibregl) {
+      byId("map-status").textContent = "The interactive map could not load. Use the opportunity list below.";
+      return;
+    }
+    state.map = new maplibregl.Map({
+      container: mapNode,
+      style: "https://tiles.openfreemap.org/styles/positron",
+      center: [-79.45, 44.05],
+      zoom: 5.4,
+      minZoom: 4,
+      maxZoom: 18,
+      maxBounds: [[-96.5, 40.5], [-73.2, 57.5]],
+      attributionControl: true,
+      cooperativeGestures: true
+    });
+    state.map.addControl(new maplibregl.NavigationControl({ visualizePitch: false }), "top-right");
+    state.map.addControl(new maplibregl.ScaleControl({ maxWidth: 110, unit: "metric" }), "bottom-left");
+    state.map.on("load", function () {
+      state.mapLoaded = true;
+      addOpportunityLayers();
+      renderMap(state.mapRecords);
+      var fit = byId("map-fit");
+      if (fit) fit.addEventListener("click", function () {
+        var geo = mapGeoJson(state.mapRecords);
+        if (!geo.features.length) return;
+        var coords = geo.features.map(function (f) { return f.geometry.coordinates; });
+        var bounds = coords.reduce(function (b, p) { return b.extend(p); }, new maplibregl.LngLatBounds(coords[0], coords[0]));
+        state.map.fitBounds(bounds, { padding: 58, maxZoom: 10, duration: 650 });
+      });
+      var full = byId("map-fullscreen");
+      if (full) full.addEventListener("click", function () {
+        var panel = byId("op-map-panel");
+        if (!document.fullscreenElement && panel.requestFullscreen) {
+          panel.requestFullscreen().then(function () { full.textContent = "Exit full screen"; }).catch(function () {});
+        } else if (document.exitFullscreen) {
+          document.exitFullscreen();
+        }
+      });
+      document.addEventListener("fullscreenchange", function () {
+        if (full) full.textContent = document.fullscreenElement ? "Exit full screen" : "Full screen";
+        window.setTimeout(function () { if (state.map) state.map.resize(); }, 100);
+      });
+    });
+    state.map.on("error", function () {
+      if (!state.mapLoaded) byId("map-status").textContent = "Map tiles are temporarily unavailable. The opportunity list remains available.";
+    });
+  }
   function initialize(records, published, today) {
     state.records = records;
     state.loaded = true;
