@@ -26,9 +26,9 @@ PROOF_FIELDS = ("source_url", "source_project_id", "address", "scope",
 
 TEXT_FIELDS = ("id", "title", "city", "scope", "source_project_id",
                "stage", "date_basis", "company", "address", "first_seen",
-               "observation")
+               "observation", "public_contact", "supplier_follow_up", "bid_deadline")
 SAFE_KEYS = set(TEXT_FIELDS) | {
-    "lane", "source_url", "source_date",
+    "lane", "source_url", "source_date", "contact_source_url",
     "approved_for_publication", "rights_checked", "source_checked",
     "first_publication_verified", "buyer_verified",
     "open_supplier_package_verified"
@@ -91,6 +91,10 @@ def validate(path=DATA):
             raise ValueError(f"OVERSIZED_OR_INVALID_PUBLIC_TEXT:{i}")
         if not official_https(row["source_url"]):
             raise ValueError(f"UNSAFE_OR_MISSING_SOURCE_URL:{i}")
+        if "public_contact" in row or "contact_source_url" in row:
+            contact = row.get("public_contact")
+            if not isinstance(contact, str) or not contact.strip() or not official_https(row.get("contact_source_url")):
+                raise ValueError(f"PUBLIC_CONTACT_REQUIRES_SOURCE:{i}")
         if any(row.get(flag) is not True for flag in (
                 "approved_for_publication", "source_checked", "rights_checked")):
             raise ValueError(f"EXPLICIT_EDITORIAL_APPROVAL_REQUIRED:{i}")

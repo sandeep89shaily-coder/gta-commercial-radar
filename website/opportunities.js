@@ -78,18 +78,34 @@
     body.appendChild(textEl("h3", "", rec.title));
     body.appendChild(textEl("p", "op-card-scope", rec.scope));
     var tags = textEl("div", "op-card-tags", "");
-    tags.appendChild(textEl("span", "", "Research candidate"));
+    tags.appendChild(textEl("span", "", rec.bid_deadline ? "Public solicitation" : "Research candidate"));
     if (rec.stage) tags.appendChild(textEl("span", "", String(rec.stage).slice(0, 65)));
-    if (rec.first_publication_verified !== true) {
+    if (!rec.bid_deadline && rec.first_publication_verified !== true) {
       tags.appendChild(textEl("span", "unverified", "First publication unverified"));
     }
-    if (rec.open_supplier_package_verified !== true) {
+    if (!rec.bid_deadline && rec.open_supplier_package_verified !== true) {
       tags.appendChild(textEl("span", "unverified", "Supplier availability unknown"));
     }
     body.appendChild(tags);
     var additional = "Source date basis: " + (rec.date_basis || "Unspecified source date");
     if (rec.company) additional += " · Organization mentioned: " + rec.company;
     body.appendChild(textEl("p", "op-card-more", additional));
+    if (rec.public_contact || rec.bid_deadline) {
+      if (rec.address) body.appendChild(textEl("p", "op-card-more", "Site: " + rec.address));
+      if (rec.bid_deadline) body.appendChild(textEl("p", "op-card-more", "Bid deadline: " + rec.bid_deadline));
+      if (rec.public_contact && validUrl(rec.contact_source_url)) {
+        var contact = textEl("p", "op-card-more", "Public contact: " + rec.public_contact + " ");
+        var reference = textEl("a", "", "Contact source");
+        reference.href = rec.contact_source_url;
+        reference.target = "_blank";
+        reference.rel = "noopener noreferrer";
+        contact.appendChild(reference);
+        body.appendChild(contact);
+      }
+    }
+    if (rec.supplier_follow_up) {
+      body.appendChild(textEl("p", "op-card-more", "Supplier follow-up: " + rec.supplier_follow_up));
+    }
     card.appendChild(body);
 
     var bottom = textEl("div", "op-card-bottom", "");
@@ -121,7 +137,8 @@
       if (state.city !== "all" && state.city !== rec.city) return false;
       if (!term) return true;
       return [rec.title, rec.scope, rec.city, rec.company,
-        rec.source_project_id, rec.stage].join(" ").toLocaleLowerCase().includes(term);
+        rec.source_project_id, rec.stage, rec.address, rec.supplier_follow_up]
+        .join(" ").toLocaleLowerCase().includes(term);
     });
     filtered.sort(function (a, b) {
       if (state.sort === "city") {

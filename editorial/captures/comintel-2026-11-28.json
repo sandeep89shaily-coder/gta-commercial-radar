@@ -1,0 +1,169 @@
+{
+  "reviewed_at": "2026-11-28T09:11:14-05:00",
+  "records": {
+    "canadabuys:ws6003769993-doc6003799161": {
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6003769993-doc6003799161",
+      "contact_source": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6003769993-doc6003799161",
+      "additional_sources": [
+        "https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv",
+        "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032659?anId=ANONYMOUS"
+      ],
+      "source_observation": "Retrofit includes two walk-in refrigerators, mechanical and electrical upgrades, and a standby diesel generator.",
+      "verification_limits": "Notice text controls the closing time. Optional site visit Dec. 10 at 10 a.m. ET. Register through contracting."
+    },
+    "canadabuys:cb-353-35065580": {
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-353-35065580",
+      "contact_source": "https://canadabuys.canada.ca/sites/default/files/webform/tender_notice/114461/5576673---rfp---vacuum-breakers---bci.pdf",
+      "additional_sources": [
+        "https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv",
+        "https://canadabuys.canada.ca/sites/default/files/webform/tender_notice/114461/5576673---rfp---vacuum-breakers---bci.pdf"
+      ],
+      "source_observation": "Two 15 kV vacuum breakers rated at least 1,200 A are sought for Beaver Creek Institution. Delivery by Mar. 31, 2027.",
+      "verification_limits": "CanadaBuys record cb-353-35065580. Buyer PDF says 10 a.m. EST and the open-data field shows 14:00. Confirm with contracting and plan for the earlier time."
+    },
+    "canadabuys:ws6003445778-doc6003484500": {
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6003445778-doc6003484500",
+      "contact_source": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6003445778-doc6003484500",
+      "additional_sources": [
+        "https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv",
+        "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032579?anId=ANONYMOUS"
+      ],
+      "source_observation": "Federal tender seeks replacement and new construction of stormwater and sanitary infrastructure.",
+      "verification_limits": "The tender title and site-visit instructions say Kingston. One paragraph says Bracebridge. Confirm the work location with the contracting authority."
+    },
+    "canadabuys:cb-751-26379903": {
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-751-26379903",
+      "contact_source": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-751-26379903",
+      "additional_sources": [
+        "https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv"
+      ],
+      "source_observation": "DND seeks an articulating boom lift with requested delivery by Mar. 31, 2027.",
+      "verification_limits": "CanadaBuys record cb-751-26379903. Ontario delivery region is listed. An exact delivery site was not confirmed."
+    },
+    "canadabuys:ws6003812578-doc6005128748": {
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6003812578-doc6005128748",
+      "contact_source": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6003812578-doc6005128748",
+      "additional_sources": [
+        "https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv",
+        "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032319?anId=ANONYMOUS"
+      ],
+      "source_observation": "Supply and deliver two prefab shelters to replace existing water-well shelters.",
+      "verification_limits": "CanadaBuys record WS6003812578-Doc6005128748."
+    },
+    "canadabuys:ws6005470555-doc6005722311": {
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6005470555-doc6005722311",
+      "contact_source": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6005470555-doc6005722311",
+      "additional_sources": [
+        "https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv",
+        "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110032341?anId=ANONYMOUS"
+      ],
+      "source_observation": "Supply one benchtop spectrophotometer to Ottawa by Mar. 26, 2027.",
+      "verification_limits": "CanadaBuys record WS6005470555-Doc6005722311."
+    },
+    "ontario-ero:025-1440": {
+      "source_url": "https://prd-0120-lrcero-0000-fdp-g5cahtd2g8esckba.a03.azurefd.net/notice/025-1440",
+      "contact_source": "https://whiteowlgroup.ca/contact-us/",
+      "additional_sources": [
+        "https://prd-0120-lrcero-0000-fdp-g5cahtd2g8esckba.a03.azurefd.net/notice/025-1440",
+        "https://pub-townofws.escribemeetings.com/filestream.ashx?DocumentId=14782",
+        "https://whiteowlgroup.ca/our-team/",
+        "https://whiteowlgroup.ca/contact-us/",
+        "https://mshplan.ca/people.html"
+      ],
+      "source_observation": "Nov. 27 environmental decision approves a dedicated wastewater plant for four industrial buildings and an existing office. Approved equipment includes two membrane filtration trains, two UV reactors, blowers, tanks and chemical dosing. February council report documents three Phase 1 buildings and a conceptual fourth in Phase 2.",
+      "verification_limits": "No direct Tim Donald email or phone verified. No named wastewater installer or supplier confirmed."
+    },
+    "ontario-ero:026-1222": {
+      "source_url": "https://ero.ontario.ca/notice/026-1222",
+      "contact_source": "https://spectraaluminum.com/contact-us/",
+      "additional_sources": [
+        "https://ero.ontario.ca/notice/026-1222",
+        "https://spectraaluminum.com/contact-us/",
+        "https://www.profilecanada.com/companydetail.cfm?company=143246_Spectra_Anodizing_Ltd_Woodbridge_ON",
+        "https://ww4.yorkmaps.ca/locateit/BusinessDirectory/Vaughan/31/24584.html"
+      ],
+      "source_observation": "Nov. 26 application adds acid etch and an emergency generator as emission sources. Existing listed sources include an anodizing line, boilers and a make-up-air unit. Jan. 10, 2027 is the comment deadline.",
+      "verification_limits": "Site purchasing contact, tender dates, generator capacity and orders unverified."
+    },
+    "ontario-ero:026-1218": {
+      "source_url": "https://ero.ontario.ca/notice/026-1218",
+      "contact_source": "https://www.hornepaynepower.ca/contact-us",
+      "additional_sources": [
+        "https://ero.ontario.ca/notice/026-1218",
+        "https://www.hornepaynepower.ca/contact-us"
+      ],
+      "source_observation": "Nov. 25 environmental proposal covers treatment of cooling water, boiler blowdown and filter backwash at the cogeneration plant. Comment period ends Jan. 9, 2027.",
+      "verification_limits": "Process sizing, equipment list, award and bid timeline unverified."
+    },
+    "oeb:eb-2026-0018": {
+      "source_url": "https://www.rds.oeb.ca/CMWebDrawer/Record/965753/File/document",
+      "contact_source": "https://www.hydroone.com/about/suppliers",
+      "additional_sources": [
+        "https://www.rds.oeb.ca/CMWebDrawer/Record/965753/File/document",
+        "https://www.hydroone.com/abouthydroone/CorporateInformation/majorprojects/Orleans/Pages/default.aspx",
+        "https://www.hydroone.com/about/suppliers",
+        "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx"
+      ],
+      "source_observation": "Nov. 26 OEB decision posted Nov. 27 approves a 115 kV Ottawa transmission project and a proposed cost of CAD 100.5 million. Hydro One's timeline targets September 2029 in-service.",
+      "verification_limits": "Named buyer and package tender dates unverified. Utility project inbox handles community updates."
+    },
+    "opening:nations-oakville-place": {
+      "source_url": "https://www.oakvillenews.org/local-business/nations-fresh-foods-to-open-at-oakville-place-mall-this-december-13056948",
+      "contact_source": "https://oakvilleplace.com/contact-us",
+      "additional_sources": [
+        "https://oakvilleplace.com/store/nations",
+        "https://www.oakvillenews.org/local-business/nations-fresh-foods-to-open-at-oakville-place-mall-this-december-13056948",
+        "https://oakvilleplace.com/contact-us",
+        "https://retail-insider.com/retail-insider/2026/04/nations-experience-takes-possession-at-oakville-place/"
+      ],
+      "source_observation": "Former Hudson's Bay unit at 240 Leighland Ave, unit MAJ2. Tenant took possession by April 2. The mall confirms a 120,000+ sq. ft. project and November reporting puts opening in December.",
+      "verification_limits": "No current direct contact details for Frank Ho or named installation contractor verified."
+    },
+    "ontario-ero:026-1225": {
+      "source_url": "https://ero.ontario.ca/notice/026-1225",
+      "contact_source": "https://stthomaschamber.ca/list/member/presstran-industries-509",
+      "additional_sources": [
+        "https://ero.ontario.ca/notice/026-1225",
+        "https://stthomaschamber.ca/list/member/presstran-industries-509",
+        "https://www.magna.com/company/suppliers"
+      ],
+      "source_observation": "Nov. 26 air-permit proposal covers new or historically unapproved emission sources at 170 Edward Street. It lists welding stations, cooling towers, heating and standby generation.",
+      "verification_limits": "Direct email, asset-by-asset status and open scope unverified."
+    },
+    "opening:shoppers-175-burnhamthorpe-w": {
+      "source_url": "https://www.loblaw.ca/en/new-shoppers-drug-mart-opens-in-the-heart-of-mississauga/",
+      "contact_source": "https://www.loblaw.ca/en/supplier/",
+      "additional_sources": [
+        "https://corporate.shoppersdrugmart.ca/en/new-shoppers-drug-mart-opens-in-the-heart-of-mississauga/",
+        "https://www.loblaw.ca/en/supplier/",
+        "https://www.loblaw.ca/en/new-shoppers-drug-mart-opens-in-the-heart-of-mississauga/"
+      ],
+      "source_observation": "Nov. 27 company release confirms store opened with a Pharmacy Care Clinic and Canada Post services.",
+      "verification_limits": "Other Burnhamthorpe store numbers and email addresses were excluded because their addresses differ."
+    },
+    "opening:hoja-995-bay": {
+      "source_url": "https://www.verytoronto.com/places/hoja-mi-sua-bay-street",
+      "contact_source": "https://www.chopsbook.com/en/restaurants/hoja-mi-sua-toronto-toronto-zpjc4",
+      "additional_sources": [
+        "https://www.verytoronto.com/places/hoja-mi-sua-bay-street",
+        "https://streetsoftoronto.com/food/restaurants/12-of-the-best-new-restaurants-to-check-out-in-toronto-this-week-2/",
+        "https://www.chopsbook.com/en/restaurants/hoja-mi-sua-toronto-toronto-zpjc4",
+        "https://www.instagram.com/p/Df-cTAgu_pp/"
+      ],
+      "source_observation": "Nov. 27 opening reported for the first Toronto branch of the Markham operator. Contemporary dining coverage and a same-day customer visit corroborate it.",
+      "verification_limits": "No source-verified named manager, buyer email or public contract. City lookup surfaced a prior tenant at the address."
+    },
+    "opening:miniso-land-eaton-centre": {
+      "source_url": "https://luma.com/fo5rf4ir",
+      "contact_source": "https://miniso-ca.com/pages/contact-us",
+      "additional_sources": [
+        "https://luma.com/fo5rf4ir",
+        "https://downtownyonge.com/places/miniso/",
+        "https://miniso-ca.com/pages/contact-us",
+        "https://miniso-ca.com/pages/store-locator"
+      ],
+      "source_observation": "MINISO announced a Nov. 27 launch event for a 7,500+ sq. ft. store at CF Toronto Eaton Centre, 220 Yonge Street.",
+      "verification_limits": "No named purchaser, direct store email, new store unit or contractor verified."
+    }
+  }
+}
