@@ -500,7 +500,28 @@
           seen.add(id);
           return true;
         });
-      initialize(items, payload.published_on || "", today);
+      fetch("./data/opportunity-map-overrides.json", { cache: "no-store" })
+        .then(function (response) { if (!response.ok) throw Error("Map override file unavailable"); return response.json(); })
+        .catch(function () { return { records: {} }; })
+        .then(function (mapData) {
+          var overrides = mapData && mapData.records && typeof mapData.records === "object" ? mapData.records : {};
+          items.forEach(function (item) {
+            var override = overrides[String(item.id || "")];
+            if (!override) return;
+            if (Number.isFinite(Number(override.map_latitude)) &&
+                Number.isFinite(Number(override.map_longitude)) &&
+                Number(override.map_latitude) >= 41 && Number(override.map_latitude) <= 57 &&
+                Number(override.map_longitude) >= -96 && Number(override.map_longitude) <= -74 &&
+                override.map_precision === "address" &&
+                typeof override.map_note === "string" && override.map_note.trim()) {
+              item.map_latitude = Number(override.map_latitude);
+              item.map_longitude = Number(override.map_longitude);
+              item.map_precision = "address";
+              item.map_note = override.map_note;
+            }
+          });
+          initialize(items, payload.published_on || "", today);
+        });
     })
     .catch(function () {
       initialize([], "", today);
