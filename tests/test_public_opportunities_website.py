@@ -107,6 +107,12 @@ class PublicOpportunityWebsite(unittest.TestCase):
                 "rights_url": "https://www.toronto.ca/open-data/licence/",
                 "verification_limitation": "One publisher notice",
                 "reviewed_claims": {key: record[key] for key in PROOF_FIELDS},
+                "metrics_reviewed": {key: record.get(key) for key in (
+                    "project_value_cad", "project_value_basis", "construction_cost_estimate_cad",
+                    "construction_cost_basis", "project_area_sqft_min", "project_area_basis",
+                    "building_area_sqm", "building_area_basis", "design_capacity_lpd",
+                    "design_capacity_basis", "equipment_quantity_summary", "procurement_value_status",
+                    "dwelling_units", "commercial_area_sqm")},
             }
             (root / "publication-proof.json").write_text(json.dumps({record["id"]: proof}))
             self.assertEqual(validate_publication(feed, root)["records"], 1)
@@ -155,6 +161,24 @@ class PublicOpportunityWebsite(unittest.TestCase):
         self.assertNotIn("innerHTML", (ROOT / "opportunities.js").read_text())
         self.assertIn("@media(max-width:760px)", (ROOT / "opportunities.css").read_text())
         self.assertIn("prefers-reduced-motion", (ROOT / "opportunities.css").read_text())
+
+    def test_commercial_sizing_metrics_require_sources_and_nonnegative_values(self):
+        base = {"schema_version": 1, "window_days": 5,
+                "published_on": "2026-11-22"}
+        good = row(project_value_cad=100500000,
+                   project_value_basis="Total proposed project cost, not supplier spend.",
+                   equipment_quantity_summary="Two 15 kV breakers.",
+                   procurement_value_status="Not disclosed in the reviewed public source.")
+        self.assertEqual(check({**base, "records": [good]})["records"], 1)
+        for bad in (
+            row(project_value_cad=-1, project_value_basis="Not valid."),
+            row(project_value_cad=True, project_value_basis="Boolean is not a value."),
+            row(project_value_cad=1000),
+            row(equipment_quantity_summary="x" * 1200),
+        ):
+            with self.subTest(record=bad):
+                with self.assertRaises(ValueError):
+                    check({**base, "records": [bad]})
 
     def test_public_opportunity_map_is_filter_synced_and_location_qualified(self):
         markup = (ROOT / "opportunities.html").read_text(encoding="utf-8")
