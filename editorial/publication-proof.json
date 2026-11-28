@@ -1538,7 +1538,7 @@
     }
   },
   "ontario-ero:026-1222": {
-    "record_sha256": "a87a2e99d52d41eb4c05f4ce27a9425bb2ac23239c4571b3d55b6c71b9531e52",
+    "record_sha256": "3e27376911062c075bb7a0e27aa09ceb15859738f5867fb14958a64def049497",
     "publisher": "Environmental Registry of Ontario",
     "capture_file": "captures/comintel-2026-11-28.json",
     "capture_sha256": "fa83b3e1f041d8f6287a45ede6d2974d2419a4469eed5d02fc08f6fb997ce505",
@@ -1562,7 +1562,7 @@
     }
   },
   "ontario-ero:026-1218": {
-    "record_sha256": "37aaddf6fa7117bafbaace7a55f9d55272348e697a992b91bca099fd6dde1384",
+    "record_sha256": "b6e4aff925fc6a920c96cc8397378d02e1e3898478695ab40a2719f1937c19f9",
     "publisher": "Environmental Registry of Ontario",
     "capture_file": "captures/comintel-2026-11-28.json",
     "capture_sha256": "fa83b3e1f041d8f6287a45ede6d2974d2419a4469eed5d02fc08f6fb997ce505",
@@ -1610,7 +1610,7 @@
     }
   },
   "opening:nations-oakville-place": {
-    "record_sha256": "d138d122975191ef75f3b9e255f90d4c9cf466b07278863c0c5c3de483366395",
+    "record_sha256": "11d2ef14001d4a8303b2b33869313b6d7dd366dc0fc54401a150b536bfd303c7",
     "publisher": "Oakville News and Oakville Place",
     "capture_file": "captures/comintel-2026-11-28.json",
     "capture_sha256": "fa83b3e1f041d8f6287a45ede6d2974d2419a4469eed5d02fc08f6fb997ce505",
@@ -1634,7 +1634,7 @@
     }
   },
   "ontario-ero:026-1225": {
-    "record_sha256": "7a1e8db2a573b0a5ca92eca9424dd10c826b274dd8fe2ff4e5cd227405d62b9d",
+    "record_sha256": "c375ea3b87f9a2f8b09f8b400c06c6e86bc9ba556bbff0ec5f8bb6a7eb5ab231",
     "publisher": "Environmental Registry of Ontario",
     "capture_file": "captures/comintel-2026-11-28.json",
     "capture_sha256": "fa83b3e1f041d8f6287a45ede6d2974d2419a4469eed5d02fc08f6fb997ce505",
