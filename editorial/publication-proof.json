@@ -707,7 +707,7 @@
     "capture_sha256": "8088421796e310319a283ee23d50bff6d1094029dcfa05418ce2e15a6c0050a4"
   },
   "vaughan-planning:op-26-005": {
-    "record_sha256": "660d91e9d5fd1af3c382204d16d6370113de46733e5c7149a33a924317b734d8",
+    "record_sha256": "9661b0b0a7339743e8dc8488a912db8b05d46175cffcc8bffd785dca3f1db1ce",
     "publisher": "City of Vaughan",
     "capture_file": "captures/comintel-2026-11-25.json",
     "captured_at": "2026-11-25T10:15:44.239932-05:00",
