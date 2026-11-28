@@ -108,6 +108,34 @@
     if (rec.supplier_follow_up) {
       body.appendChild(textEl("p", "op-card-more", "Supplier follow-up: " + rec.supplier_follow_up));
     }
+    var sizing = [];
+    if (Number.isFinite(Number(rec.project_value_cad))) {
+      sizing.push(["Published project cost", "CAD $" + Number(rec.project_value_cad).toLocaleString("en-CA")]);
+      if (rec.project_value_basis) sizing.push(["Cost basis", rec.project_value_basis]);
+    }
+    if (Number.isFinite(Number(rec.construction_cost_estimate_cad))) {
+      sizing.push(["Estimated construction cost", "CAD $" + Number(rec.construction_cost_estimate_cad).toLocaleString("en-CA")]);
+      if (rec.construction_cost_basis) sizing.push(["Estimate basis", rec.construction_cost_basis]);
+    }
+    if (Number.isFinite(Number(rec.project_area_sqft_min))) sizing.push(["Reported project area", Number(rec.project_area_sqft_min).toLocaleString("en-CA") + "+ sq. ft."]);
+    if (Number.isFinite(Number(rec.building_area_sqm))) sizing.push(["Building area", Number(rec.building_area_sqm).toLocaleString("en-CA") + " m²"]);
+    if (Number.isFinite(Number(rec.design_capacity_lpd))) sizing.push(["Design flow", Number(rec.design_capacity_lpd).toLocaleString("en-CA") + " L/day"]);
+    if (Number.isFinite(Number(rec.dwelling_units))) sizing.push(["Residential units", Number(rec.dwelling_units).toLocaleString("en-CA")]);
+    if (Number.isFinite(Number(rec.commercial_area_sqm))) sizing.push(["Commercial floor area", Number(rec.commercial_area_sqm).toLocaleString("en-CA") + " m²"]);
+    if (rec.equipment_quantity_summary) sizing.push(["Equipment / quantity signal", rec.equipment_quantity_summary]);
+    if (sizing.length || rec.procurement_value_status) {
+      var panel = textEl("div", "op-commercial-intel", "");
+      panel.appendChild(textEl("strong", "op-commercial-intel-title", "Commercial sizing & supplier signals"));
+      sizing.forEach(function (item) {
+        var line = textEl("p", "op-commercial-intel-line", "");
+        line.appendChild(textEl("b", "", item[0] + ": "));
+        line.appendChild(textEl("span", "", item[1]));
+        panel.appendChild(line);
+      });
+      panel.appendChild(textEl("p", "op-commercial-intel-caveat",
+        "Supplier-addressable procurement value: " + (rec.procurement_value_status || "Not established in the reviewed public source") + ". Project cost, permit estimates and capacity are not supplier spend."));
+      body.appendChild(panel);
+    }
     if (Number.isFinite(Number(rec.map_latitude)) && Number.isFinite(Number(rec.map_longitude))) {
       var mapJump = textEl("button", "op-map-jump", "Show on map");
       mapJump.type = "button";
@@ -182,6 +210,13 @@
     if (rec.company) box.appendChild(textEl("span", "", rec.company));
     if (rec.address) box.appendChild(textEl("span", "op-map-popup-address", "Site / address: " + rec.address));
     if (rec.scope) box.appendChild(textEl("p", "", rec.scope));
+    var popupSizing = [];
+    if (Number.isFinite(Number(rec.project_value_cad))) popupSizing.push("Published project cost: CAD $" + Number(rec.project_value_cad).toLocaleString("en-CA"));
+    if (Number.isFinite(Number(rec.construction_cost_estimate_cad))) popupSizing.push("Permit construction estimate: CAD $" + Number(rec.construction_cost_estimate_cad).toLocaleString("en-CA"));
+    if (Number.isFinite(Number(rec.project_area_sqft_min))) popupSizing.push("Reported area: " + Number(rec.project_area_sqft_min).toLocaleString("en-CA") + "+ sq. ft.");
+    if (Number.isFinite(Number(rec.building_area_sqm))) popupSizing.push("Building area: " + Number(rec.building_area_sqm).toLocaleString("en-CA") + " m²");
+    if (Number.isFinite(Number(rec.design_capacity_lpd))) popupSizing.push("Design flow: " + Number(rec.design_capacity_lpd).toLocaleString("en-CA") + " L/day");
+    if (popupSizing.length) box.appendChild(textEl("p", "op-map-popup-metrics", popupSizing.join(" · ")));
     if (rec.stage) box.appendChild(textEl("span", "", "Stage: " + rec.stage));
     if (rec.bid_deadline) box.appendChild(textEl("span", "", "Bid deadline: " + rec.bid_deadline));
     if (rec.public_contact) {
