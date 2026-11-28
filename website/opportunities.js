@@ -2,7 +2,7 @@
 (function () {
   "use strict";
 
-  var state = { records: [], lane: "all", city: "all", query: "", sort: "recent", loaded: false, map: null, markerLayer: null };
+  var state = { records: [], lane: "all", city: "all", query: "", sort: "recent", loaded: false, map: null, markerLayer: null, markersById: {} };
   var byId = function (id) { return document.getElementById(id); };
 
   function torontoToday() {
@@ -107,6 +107,12 @@
     }
     if (rec.supplier_follow_up) {
       body.appendChild(textEl("p", "op-card-more", "Supplier follow-up: " + rec.supplier_follow_up));
+    }
+    if (Number.isFinite(Number(rec.map_latitude)) && Number.isFinite(Number(rec.map_longitude))) {
+      var mapJump = textEl("button", "op-map-jump", "Show on map");
+      mapJump.type = "button";
+      mapJump.addEventListener("click", function () { focusMapRecord(rec); });
+      body.appendChild(mapJump);
     }
     card.appendChild(body);
 
