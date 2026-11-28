@@ -8,6 +8,7 @@ import tempfile
 import unittest
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from website.validate_public_feed import PROOF_FIELDS, record_digest, validate, validate_publication
 
@@ -154,7 +155,7 @@ class PublicOpportunityWebsite(unittest.TestCase):
                          "op-city", "op-sort", "op-clear", "publication-status"):
             self.assertIn(expected, parse.ids)
         for asset in parse.links:
-            self.assertTrue((ROOT / asset).is_file(), asset)
+            self.assertTrue((ROOT / urlsplit(asset).path).is_file(), asset)
         self.assertIn("No approved public records in this five-day window", (ROOT / "opportunities.js").read_text())
         self.assertIn('timeZone: "America/Toronto"', (ROOT / "opportunities.js").read_text())
         self.assertIn("noopener noreferrer", (ROOT / "opportunities.js").read_text())
