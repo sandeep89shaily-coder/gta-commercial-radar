@@ -13,6 +13,7 @@ on:
       - 'website/opportunities.html'
       - 'website/opportunities.js'
       - 'website/opportunities.css'
+      - 'website/validate_public_feed.py'
       - '.github/workflows/deploy-marketing-site.yml'
 
 permissions:
