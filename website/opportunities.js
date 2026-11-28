@@ -2,7 +2,7 @@
 (function () {
   "use strict";
 
-  var state = { records: [], lane: "all", city: "all", query: "", sort: "recent", loaded: false };
+  var state = { records: [], lane: "all", city: "all", query: "", sort: "recent", loaded: false, map: null, markerLayer: null };
   var byId = function (id) { return document.getElementById(id); };
 
   function torontoToday() {
@@ -67,6 +67,7 @@
   }
   function makeCard(rec) {
     var card = textEl("article", "op-card " + rec.lane, "");
+    card.dataset.recordId = rec.id || "";
     var top = textEl("div", "op-card-top", "");
     var laneName = rec.lane === "industrial_equipment" ? "Industrial & equipment" : "Commercial development";
     top.appendChild(textEl("span", "op-card-lane " + rec.lane, laneName));
@@ -146,6 +147,7 @@
       }
       return b.source_date.localeCompare(a.source_date) || a.city.localeCompare(b.city);
     });
+    renderMap(filtered);
     var target = byId("op-results");
     target.replaceChildren();
     var fragment = document.createDocumentFragment();
@@ -156,9 +158,94 @@
     setEmpty(filtered.length === 0, count > 0 && filteredMode);
     byId("op-result-count").textContent = filtered.length + " of " + count + " approved records shown";
   }
+  function mapPopup(rec) {
+    var box = textEl("div", "op-map-popup", "");
+    box.appendChild(textEl("strong", "", rec.title));
+    box.appendChild(textEl("span", "", rec.city + " · " + (rec.map_note || "Approximate location")));
+    var source = document.createElement("a");
+    source.href = rec.source_url;
+    source.target = "_blank";
+    source.rel = "noopener noreferrer";
+    source.textContent = "Original source ↗";
+    box.appendChild(source);
+    var view = document.createElement("button");
+    view.type = "button";
+    view.textContent = "View listing";
+    view.addEventListener("click", function () {
+      var cards = Array.from(document.querySelectorAll(".op-card[data-record-id]"));
+      var card = cards.find(function (item) { return item.dataset.recordId === String(rec.id || ""); });
+      if (card) {
+        card.scrollIntoView({ behavior: "smooth", block: "center" });
+        card.focus({ preventScroll: true });
+      }
+    });
+    box.appendChild(view);
+    return box;
+  }
+
+  function initializeMap() {
+    var mapNode = byId("opportunity-map");
+    if (!mapNode) return;
+    if (!window.L || !window.L.markerClusterGroup) {
+      byId("map-status").textContent = "The map library could not load. Use the opportunity list below.";
+      return;
+    }
+    state.map = window.L.map(mapNode, {
+      scrollWheelZoom: false,
+      zoomControl: true
+    }).setView([45.1, -79.2], 6);
+    window.L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>'
+    }).addTo(state.map);
+    state.markerLayer = window.L.markerClusterGroup({
+      showCoverageOnHover: false,
+      spiderfyOnMaxZoom: true,
+      maxClusterRadius: 48
+    });
+    state.map.addLayer(state.markerLayer);
+  }
+
+  function renderMap(records) {
+    if (!state.map || !state.markerLayer) return;
+    state.markerLayer.clearLayers();
+    var points = records.filter(function (rec) {
+      return Number.isFinite(Number(rec.map_latitude)) &&
+        Number.isFinite(Number(rec.map_longitude)) &&
+        Number(rec.map_latitude) >= 41 && Number(rec.map_latitude) <= 57 &&
+        Number(rec.map_longitude) >= -96 && Number(rec.map_longitude) <= -74;
+    });
+    points.forEach(function (rec) {
+      var industrial = rec.lane === "industrial_equipment";
+      var marker = window.L.circleMarker(
+        [Number(rec.map_latitude), Number(rec.map_longitude)],
+        {
+          radius: 8,
+          color: industrial ? "#145b86" : "#24734b",
+          weight: 2,
+          fillColor: industrial ? "#5db4e8" : "#77c99a",
+          fillOpacity: 0.95
+        }
+      );
+      marker.bindPopup(mapPopup(rec), { maxWidth: 280 });
+      state.markerLayer.addLayer(marker);
+    });
+    byId("map-status").textContent = points.length + " mapped opportunities" +
+      (records.length - points.length ? " · " + (records.length - points.length) + " without a reliable mappable location" : "") +
+      ". Pins show approximate municipal areas, not surveyed building coordinates.";
+    if (points.length) {
+      var bounds = state.markerLayer.getBounds();
+      if (bounds.isValid()) state.map.fitBounds(bounds.pad(0.12), { maxZoom: 10 });
+    } else {
+      state.map.setView([45.1, -79.2], 6);
+    }
+    window.setTimeout(function () { state.map.invalidateSize(); }, 80);
+  }
+
   function initialize(records, published, today) {
     state.records = records;
     state.loaded = true;
+    initializeMap();
     byId("metric-total").textContent = String(records.length);
     byId("metric-industrial").textContent = String(records.filter(function (r) { return r.lane === "industrial_equipment"; }).length);
     byId("metric-commercial").textContent = String(records.filter(function (r) { return r.lane === "commercial_development"; }).length);
