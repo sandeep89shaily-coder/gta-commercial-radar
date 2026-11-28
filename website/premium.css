@@ -135,3 +135,48 @@ h2 span{color:#488698}
 .brand-text strong{font-weight:850;letter-spacing:.035em}
 .brand-dot{color:#86efd1;margin-left:1px}
 .footer-brand{letter-spacing:-.045em}
+
+
+/* Mobile-first public navigation: never allow the wrapped menu to escape the header. */
+@media (max-width: 760px) {
+  .header {position:relative;top:auto;backdrop-filter:none}
+  .header .header-inner {height:auto;min-height:0;padding:12px 0;gap:10px;flex-direction:column;align-items:stretch}
+  .header .brand {align-self:flex-start;min-width:0;max-width:100%}
+  .header .nav {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;max-width:100%;gap:4px;overflow:visible;align-items:stretch}
+  .header .nav a {display:flex;justify-content:center;align-items:center;text-align:center;min-width:0;min-height:44px;white-space:normal;overflow-wrap:anywhere;padding:7px 4px;font-size:12px;line-height:1.25;border-radius:6px}
+  .header .nav a.nav-button {padding:7px 4px!important;box-shadow:none}
+  .header .nav a[aria-current="page"] {background:#153c50;color:#9cf3df}
+  .header .nav-button span {display:none}
+  .wrap {width:calc(100% - 28px);min-width:0}
+  .hero-grid > *, .intel-feature-grid > * {min-width:0}
+  .op-page .op-map-panel {padding:12px;margin:20px 0;border-radius:12px;min-width:0}
+  .op-page .op-map-heading {margin-bottom:12px}
+  .op-page .op-map-heading-side {min-width:0;width:100%;justify-items:stretch;gap:10px}
+  .op-page .op-map-legend {gap:8px 12px;line-height:1.4}
+  .op-page .op-map-legend span {white-space:normal}
+  .op-page .op-map-actions {display:grid;grid-template-columns:auto 1fr 1fr;gap:6px;align-items:stretch}
+  .op-page .op-map-action, .op-page .op-map-count {min-height:44px;padding:6px;text-align:center;display:flex;align-items:center;justify-content:center;gap:4px;font-size:12px;line-height:1.2}
+  .op-page .opportunity-map {height:clamp(280px,52vh,420px);min-height:280px}
+  .op-page .maplibregl-ctrl-group button {width:40px;height:40px}
+  .op-page .maplibregl-popup {max-width:min(270px,calc(100vw - 70px))!important}
+  .op-page .op-map-popup {min-width:0;max-width:100%;max-height:45vh;overflow:auto;overflow-wrap:anywhere}
+  .op-page .op-map-popup button, .op-page .op-map-popup a {min-height:40px;display:inline-flex;align-items:center}
+  .op-page .op-map-foot {font-size:11px;overflow-wrap:anywhere}
+  .op-page .op-explore-layout > *, .op-page .op-card > *, .op-page .op-stat {min-width:0}
+  .op-page .op-filter-sidebar .op-filter-line {display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+  .op-page .op-filter-sidebar .op-filter-line > * {width:100%;min-width:0;min-height:44px}
+  .op-page .op-search input, .op-page .op-select-wrap select {min-width:0;width:100%;font-size:16px}
+  .op-page .op-filter-sidebar .op-tab, .op-page .op-map-jump {min-height:44px}
+  .op-page .op-card-bottom {flex-wrap:wrap;overflow-wrap:anywhere}
+  .op-page .op-card-bottom a {min-height:44px;display:inline-flex;align-items:center}
+  .op-page .op-commercial-intel-line {font-size:13px}
+  .op-page .op-card-scope {display:block;min-height:0;overflow:visible}
+  .op-page #op-map-panel:fullscreen, .op-page #op-map-panel.op-map-expanded {position:fixed;inset:0;z-index:1000;display:flex;flex-direction:column;margin:0;padding:12px;border-radius:0;overflow:auto;background:white}
+  .op-page #op-map-panel:fullscreen .opportunity-map, .op-page #op-map-panel.op-map-expanded .opportunity-map {flex:1 1 280px;min-height:280px;height:auto}
+}
+@media (max-width: 380px) {
+  .header .nav {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .op-page .op-map-actions {grid-template-columns:1fr 1fr}
+  .op-page .op-map-count {grid-column:1/-1;min-height:30px}
+  .op-page .op-hero h1 {font-size:clamp(36px,10vw,47px)}
+}
