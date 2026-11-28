@@ -111,7 +111,7 @@
 .op-map-popup a{font-size:12px;color:#176a49;font-weight:750}
 .op-map-popup button{width:max-content;border:0;border-radius:6px;padding:7px 10px;background:#173b2b;color:#fff;font:700 11px inherit;cursor:pointer}
 .op-card[data-record-id]:focus{outline:3px solid #7bc79a;outline-offset:3px}
-.leaflet-container{font:12px/1.45 inherit}
+.leaflet-container{font-family:inherit;font-size:12px;line-height:1.45}
 .leaflet-control-attribution{font-size:9px!important}
 @media(max-width:760px){.op-map-heading{display:block}.op-map-legend{margin-top:14px}.opportunity-map{height:410px;min-height:320px}.op-map-foot{display:block}.op-map-foot span{display:block;margin-top:4px}}
 @media(max-width:480px){.op-map-panel{padding:15px;margin:22px 0}.opportunity-map{height:360px;min-height:300px}}
