@@ -9,13 +9,10 @@
   <title>Opportunity Monitor | ComIntel.ca</title>
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./premium.css">
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
-  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" crossorigin="">
-  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" crossorigin="">
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.css" crossorigin="">
   <link rel="stylesheet" href="./opportunities.css">
   <link rel="stylesheet" href="./premium-opportunities.css">
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer crossorigin=""></script>
-  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" defer crossorigin=""></script>
+  <script src="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js" defer crossorigin=""></script>
   <script src="./opportunities.js" defer></script>
   <style>
     .op-watchlist { background: #f1f5fa; }
@@ -102,22 +99,29 @@
           <div class="op-stat"><span class="op-stat-label">Markets represented</span><strong id="metric-cities">—</strong><small>Not a claim of full city coverage</small></div>
         </div>
 
-        <section class="op-map-panel" aria-labelledby="op-map-title">
+        <section class="op-map-panel" id="op-map-panel" aria-labelledby="op-map-title">
           <div class="op-map-heading">
             <div>
-              <span class="op-map-kicker">GEOGRAPHIC VIEW / ONTARIO</span>
-              <h3 id="op-map-title">Explore opportunities by location</h3>
-              <p>Choose a pin for project scope, buyer contact, project scale, equipment signals and source evidence. Select “Show on map” on a listing to locate its pin. Map pins follow the active category, municipality and search filters.</p>
+              <span class="op-map-kicker">GEOGRAPHIC INTELLIGENCE / ONTARIO</span>
+              <h3 id="op-map-title">Explore opportunities across Ontario</h3>
+              <p>Clusters show project counts by area. Zoom in to explore individual opportunities. Solid pins indicate address or facility-level coordinates; translucent pins are approximate municipal locations.</p>
             </div>
-            <div class="op-map-legend" aria-label="Map categories">
-              <span><i class="industrial-dot" aria-hidden="true"></i> Industrial &amp; equipment</span>
-              <span><i class="commercial-dot" aria-hidden="true"></i> Commercial development</span>
+            <div class="op-map-heading-side">
+              <div class="op-map-legend" aria-label="Map categories">
+                <span><i class="industrial-dot" aria-hidden="true"></i> Industrial &amp; equipment</span>
+                <span><i class="commercial-dot" aria-hidden="true"></i> Commercial development</span>
+              </div>
+              <div class="op-map-actions">
+                <span class="op-map-count"><strong id="map-count">—</strong> mapped</span>
+                <button type="button" id="map-fit" class="op-map-action">Fit opportunities</button>
+                <button type="button" id="map-fullscreen" class="op-map-action">Full screen</button>
+              </div>
             </div>
           </div>
           <div id="opportunity-map" class="opportunity-map" role="region" aria-label="Interactive map of Ontario public opportunities"></div>
           <div class="op-map-foot">
             <span id="map-status" role="status" aria-live="polite">Preparing opportunity map…</span>
-            <span>Address-level and approximate pins · OpenStreetMap</span>
+            <span>Map tiles: OpenFreeMap · © OpenMapTiles · © OpenStreetMap contributors</span>
           </div>
         </section>
 
