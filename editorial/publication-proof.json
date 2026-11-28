@@ -1298,7 +1298,7 @@
     "independent_source_url": "https://www.atlasengineeredproducts.com/news/atlas-engineered-products-completes-installation-of-canadas-first-robotic-roof-truss-manufacturing-line"
   },
   "ontario-ero:026-1135": {
-    "record_sha256": "e1f6a3c9b2afa528c8923d7217da12bfa72e5676452e90b6b1b0040b36cfd0d5",
+    "record_sha256": "5b36037cab483bbcd75f9171ef66fb1845cabdb9e877baf52afa45f712d4c42f",
     "publisher": "Environmental Registry of Ontario",
     "capture_file": "captures/comintel-2026-11-27-industrial.json",
     "capture_sha256": "0dc8c15ffe67684d114500b00115f83f72b6f62c53cbacb20e72c9d76395d663",
@@ -1346,7 +1346,7 @@
     }
   },
   "ontario-ero:026-0008": {
-    "record_sha256": "da75d633920732b6a29dc132ec280904d77e3e186a004dd2e43cc684ade30abb",
+    "record_sha256": "dfe8089a2f16ac086fcb197451283650ae87d90e50165a76194338ed9f0666b9",
     "publisher": "Environmental Registry of Ontario",
     "capture_file": "captures/comintel-2026-11-27-industrial.json",
     "capture_sha256": "0dc8c15ffe67684d114500b00115f83f72b6f62c53cbacb20e72c9d76395d663",
@@ -1658,7 +1658,7 @@
     }
   },
   "opening:shoppers-175-burnhamthorpe-w": {
-    "record_sha256": "caec496a4697457dccf718b1bb21a967b557babaa5e0b1467117c6110ec0e424",
+    "record_sha256": "5c92f1f537d5b8af32a957ba51ed0841b6779ed6f7caa87d5c6548236c6601e6",
     "publisher": "Loblaw",
     "capture_file": "captures/comintel-2026-11-28.json",
     "capture_sha256": "fa83b3e1f041d8f6287a45ede6d2974d2419a4469eed5d02fc08f6fb997ce505",
