@@ -132,3 +132,10 @@
 .op-map-popup-precision{font-size:10px!important;color:#7b6a43!important;background:#fbf6e9;border-radius:4px;padding:6px}
 .op-map-popup-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:5px}
 .op-map-popup-actions button{border:0;border-radius:5px;padding:7px 9px;background:#173b2b;color:#fff;font-size:11px;font-weight:750;cursor:pointer}
+
+.op-commercial-intel{margin-top:14px;padding:13px 14px;border:1px solid #dbe7df;border-left:3px solid #4f8b67;border-radius:7px;background:#f7faf7}
+.op-commercial-intel-title{display:block;margin-bottom:8px;color:#244c35;font-size:11px;letter-spacing:.03em}
+.op-commercial-intel-line{margin:5px 0;color:#34483b;font-size:11px;line-height:1.5;overflow-wrap:anywhere}
+.op-commercial-intel-line b{color:#263d2d}
+.op-commercial-intel-caveat{margin:9px 0 0;padding-top:8px;border-top:1px solid #dce7de;color:#6d684f;font-size:10px;line-height:1.5}
+.op-map-popup-metrics{padding:7px 8px;background:#f2f7f2;border-radius:5px;color:#294d37!important;font-weight:650}
