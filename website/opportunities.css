@@ -174,3 +174,5 @@
 #op-map-panel:fullscreen .opportunity-map{flex:1 1 auto;height:auto;min-height:400px}
 @media(max-width:760px){.op-map-heading-side{justify-items:start;margin-top:15px}.op-map-actions{justify-content:flex-start}.opportunity-map{height:500px;min-height:380px}}
 @media(max-width:480px){.opportunity-map{height:430px;min-height:350px}.op-map-action{font-size:10px;padding:6px 8px}}
+
+/* Map coordinates are source-cited in the separate map override evidence layer. */
