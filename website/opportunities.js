@@ -168,10 +168,11 @@
   function focusMapRecord(rec) {
     if (!state.map || !state.markersById[rec.id]) return;
     var marker = state.markersById[rec.id];
-    var point = marker.getLatLng();
     byId("opportunity-map").scrollIntoView({ behavior: "smooth", block: "center" });
-    state.map.setView(point, Math.max(state.map.getZoom(), 13), { animate: true });
-    marker.openPopup();
+    state.markerLayer.zoomToShowLayer(marker, function () {
+      state.map.setView(marker.getLatLng(), Math.max(state.map.getZoom(), 13), { animate: true });
+      marker.openPopup();
+    });
   }
 
   function mapPopup(rec) {
