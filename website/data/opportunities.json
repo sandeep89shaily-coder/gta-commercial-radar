@@ -302,7 +302,7 @@
       "title": "New pharmacy and clinic",
       "city": "Mississauga",
       "company": "Shoppers Drug Mart",
-      "address": "175 Burnhamthorpe Road West",
+      "address": "175 Burnhamthorpe Road West, Mississauga, ON, Canada.",
       "source_project_id": "Shoppers Mississauga 175 Burnhamthorpe",
       "source_url": "https://www.loblaw.ca/en/new-shoppers-drug-mart-opens-in-the-heart-of-mississauga/",
       "source_date": "2026-11-27",
@@ -317,7 +317,7 @@
       "first_publication_verified": false,
       "buyer_verified": false,
       "open_supplier_package_verified": false,
-      "public_contact": "Shaza Selim, Associate-Owner / pharmacist owner. The official store page identifies the owner and services but does not publish a store phone or work email. Supplier route: Loblaw supplier portal (product suppliers); site-specific facilities/procurement contact remains unverified.",
+      "public_contact": "Shaza Selim, Associate-Owner / pharmacist-owner (identified on official store page). Store address: 175 Burnhamthorpe Road West, Mississauga, ON, Canada. No direct store phone or work email verified. Supplier route: Loblaw supplier portal; site-specific facilities/procurement contact remains unverified.",
       "contact_source_url": "https://www.shoppersdrugmart.ca/en/stores/8977-shoppers-drug-mart-175-burnhamthorpe/",
       "supplier_follow_up": "Use the supplier form for relevant merchandise. Establish the site or corporate facilities route before proposing maintenance."
     },
@@ -398,7 +398,7 @@
       "title": "Aquen mobile industrial water-treatment trailer",
       "city": "Vaughan",
       "company": "Aquen Canada Inc.",
-      "address": "Mobile facility listed in Vaughan; Ontario-wide deployment",
+      "address": "Mobile facility, Vaughan, ON L4K 4C6; Ontario-wide deployment. Proponent registered address: 121 24 Avenue SW, Calgary, AB T2S 0J8, Canada.",
       "source_project_id": "ERO 026-1135",
       "source_url": "https://ero.ontario.ca/notice/026-1135",
       "source_date": "2026-11-26",
@@ -413,7 +413,7 @@
       "first_publication_verified": false,
       "buyer_verified": false,
       "open_supplier_package_verified": false,
-      "public_contact": "No direct Aquen buyer, work email or company phone was publicly verified. The ERO notice lists the proponent's registered address as 121 24 Avenue SW, Calgary, AB T2S 0J8. For questions about the public application only (not procurement): MECP Client Services and Permissions Branch · enviropermissions@ontario.ca · 416-314-8001 / 1-800-461-6290.",
+      "public_contact": "No direct Aquen buyer, work email or company phone was publicly verified. Proponent registered address: 121 24 Avenue SW, Calgary, AB T2S 0J8, Canada. Mobile facility listing: Vaughan, ON L4K 4C6 (Ontario-wide deployment). MECP registry enquiries only: enviropermissions@ontario.ca · 416-314-8001 / 1-800-461-6290.",
       "contact_source_url": "https://prd-0120-lrcero-0000-fdp-g5cahtd2g8esckba.a03.azurefd.net/notice/026-1135",
       "supplier_follow_up": "Use the registry contact only for clarification of ERO 026-1135. Do not treat the ministry as the buyer. A direct Aquen purchasing contact and fabrication/supplier status remain unverified."
     },
@@ -446,7 +446,7 @@
       "title": "Day By Day Excav8 mobile crushing equipment",
       "city": "Waterdown",
       "company": "Day By Day Excav8 Inc.",
-      "address": "Waterdown proponent; mobile facility across Ontario",
+      "address": "Proponent address: 797 5th Concession West, Waterdown, ON L8B 1L1, Canada. Mobile crushing plant operates across Ontario; no fixed operating-site address published.",
       "source_project_id": "ERO 026-0008",
       "source_url": "https://ero.ontario.ca/notice/026-0008",
       "source_date": "2026-11-24",
@@ -461,7 +461,7 @@
       "first_publication_verified": false,
       "buyer_verified": false,
       "open_supplier_package_verified": false,
-      "public_contact": "No direct company email or telephone number for Day By Day Excav8 Inc. was found in public company or registry sources. The ERO decision lists the proponent at 797 5th Concession West, Waterdown, ON L8B 1L1. MECP's published registry contact (416-314-8001 / 1-800-461-6290; enviropermissions@ontario.ca) is for registry questions only, not the buyer.",
+      "public_contact": "No direct company email or telephone number for Day By Day Excav8 Inc. was publicly verified. Proponent address: 797 5th Concession West, Waterdown, ON L8B 1L1, Canada. The approved crushing plant is mobile and operates across Ontario; no fixed operating-site address is published. MECP registry enquiries only: enviropermissions@ontario.ca · 416-314-8001 / 1-800-461-6290.",
       "contact_source_url": "https://prd-0120-lrcero-0000-fdp-g5cahtd2g8esckba.a03.azurefd.net/notice/026-0008",
       "supplier_follow_up": "Treat this as an approved mobile-equipment operating signal, not a new equipment purchase. Direct owner contact, equipment ownership and service-provider selection remain unverified."
     },
@@ -651,4 +651,3 @@
     }
   ]
 }
-
