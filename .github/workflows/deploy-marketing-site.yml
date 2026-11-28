@@ -5,12 +5,16 @@ name: Deploy GTA Radar marketing website
 # deployment validator rejects unapproved/unsafe publication JSON.
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '15 6 * * *' # Refresh only the already-approved public release, after midnight in Ontario.
   push:
     branches:
       - main
     paths:
       - 'website/index.html'
       - 'website/build_seo_pages.py'
+      - 'website/evergreen_guides.py'
+      - 'tests/test_marketing_website.py'
       - 'website/seo.css'
       - 'website/sitemap.xml'
       - 'website/data/opportunities.json'
@@ -58,6 +62,18 @@ jobs:
           test -s _site/research.html
           test -s _site/industries/hvac.html
           test -s _site/cities/toronto.html
+          test -s _site/guides/environmental-approvals-equipment-signals.html
+          test -s _site/guides/ontario-opportunity-research-snapshot-november-2026.html
+          python3 - <<'PY'
+          from pathlib import Path
+          from xml.etree import ElementTree as ET
+          root = Path('_site')
+          urls = [el.text for el in ET.parse(root/'sitemap.xml').getroot().iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
+          assert len(urls) == len(set(urls)), 'Duplicate sitemap URLs'
+          assert all(u.startswith('https://comintel.ca/') for u in urls)
+          assert all((root/(u.removeprefix('https://comintel.ca/') or 'index.html')).is_file() for u in urls), 'Missing sitemap target'
+          print(f'Checked {len(urls)} sitemap URLs')
+          PY
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
