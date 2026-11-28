@@ -224,10 +224,10 @@
       "public_contact": "Spectra Aluminum head office: info@spectraaluminum.com · 905-778-8093. Ask for engineering at the Vaughan plant.",
       "contact_source_url": "https://spectraaluminum.com/contact-us/",
       "supplier_follow_up": "Assess standby power, integration, corrosion-resistant ventilation or compliance services after the plant confirms what remains.",
-      "map_latitude": 43.79,
-      "map_longitude": -79.53,
-      "map_precision": "municipality",
-      "map_note": "Vaughan municipal area; pin is approximate, not an exact building coordinate."
+      "map_latitude": 43.769172,
+      "map_longitude": -79.560633,
+      "map_precision": "address",
+      "map_note": "Address-level coordinate for 201 Hanlan Road, Vaughan, from York Region's YorkMaps address directory."
     },
     {
       "id": "ontario-ero:026-1218",
@@ -252,10 +252,10 @@
       "public_contact": "Greg Drew, operator-listed plant contact · greg.drew@hppower.ca · 807-868-2513.",
       "contact_source_url": "https://www.hornepaynepower.ca/contact-us",
       "supplier_follow_up": "Ask the plant whether it is designing or upgrading treatment and whether equipment, integration or operating-service packages remain.",
-      "map_latitude": 49.21,
-      "map_longitude": -84.77,
-      "map_precision": "municipality",
-      "map_note": "Hornepayne municipal area; pin is approximate, not an exact building coordinate."
+      "map_latitude": 49.20549,
+      "map_longitude": -84.67088,
+      "map_precision": "address",
+      "map_note": "Facility coordinate for 2 Becker Road, Hornepayne, from Canada's National Pollutant Release Inventory facility record."
     },
     {
       "id": "oeb:eb-2026-0018",
@@ -308,10 +308,10 @@
       "public_contact": "Stephen Chometa, RioCan mall operations · schometa@riocan.com · 905-338-4770. This is the landlord route.",
       "contact_source_url": "https://oakvilleplace.com/contact-us",
       "supplier_follow_up": "Assess refrigeration service, sanitation and facilities maintenance. Confirm whether the operator or landlord controls the relevant scope.",
-      "map_latitude": 43.45,
-      "map_longitude": -79.68,
-      "map_precision": "municipality",
-      "map_note": "Oakville municipal area; pin is approximate, not an exact building coordinate."
+      "map_latitude": 43.4614025,
+      "map_longitude": -79.6861707,
+      "map_precision": "address",
+      "map_note": "240 Leighland Avenue, Oakville Place mall address coordinate; tenant unit MAJ2 is not separately geocoded."
     },
     {
       "id": "ontario-ero:026-1225",
@@ -336,10 +336,10 @@
       "public_contact": "Anthony Ciacco, General Manager · Presstran plant switchboard 519-633-7080. The Chamber directory identifies him as the general-manager contact; no public direct email was exposed.",
       "contact_source_url": "https://www.stthomaschamber.on.ca/list/member/presstran-industries-509",
       "supplier_follow_up": "Qualify maintenance, extraction testing, cooling-tower service and generator support.",
-      "map_latitude": 42.78,
-      "map_longitude": -81.18,
-      "map_precision": "municipality",
-      "map_note": "St. Thomas municipal area; pin is approximate, not an exact building coordinate."
+      "map_latitude": 42.7875,
+      "map_longitude": -81.1625,
+      "map_precision": "address",
+      "map_note": "Presstran facility coordinate at 170 Edward Street, St. Thomas, from Magna's facility disclosure."
     },
     {
       "id": "opening:shoppers-175-burnhamthorpe-w",
