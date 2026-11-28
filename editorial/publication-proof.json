@@ -705,7 +705,7 @@
     "capture_sha256": "8088421796e310319a283ee23d50bff6d1094029dcfa05418ce2e15a6c0050a4"
   },
   "vaughan-planning:op-26-005": {
-    "record_sha256": "aa0556be3c9c20ed2be82742a19a76b90b49debc5d5b5c97569dad94cc66a93a",
+    "record_sha256": "660d91e9d5fd1af3c382204d16d6370113de46733e5c7149a33a924317b734d8",
     "publisher": "Linked primary-source publishers",
     "capture_file": "captures/comintel-commercial-sizing-2026-11-28.md",
     "captured_at": "2026-11-28T10:00:00-05:00",
@@ -740,8 +740,8 @@
       "design_capacity_basis": null,
       "equipment_quantity_summary": null,
       "procurement_value_status": "Not disclosed in the reviewed public source",
-      "dwelling_units": 1157,
-      "commercial_area_sqm": 2229
+      "dwelling_units": null,
+      "commercial_area_sqm": null
     }
   },
   "ontario-ero:026-1213": {
