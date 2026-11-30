@@ -60,6 +60,20 @@ class AlbertaPilotTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             pilot.normalize(self.source, self.record(applieddate="bad"), self.today)
 
+    def test_red_deer_csv_date_scope_and_provenance(self):
+        raw = ("PermitNumber,PermitDate,Description,Address,Status,Type,SubType,Value,Contractor\n"
+               "BP-1,2026-11-29,New warehouse,100 Industrial Road,Issued,Commercial,New,500000,Do not retain\n"
+               "BP-2,2026-01-01,Old warehouse,200 Industrial Road,Issued,Commercial,New,100,Private\n").encode()
+        rows = pilot.parse_red_deer_csv(raw, self.today - dt.timedelta(days=89))
+        self.assertEqual(len(rows), 1)
+        self.assertNotIn("Contractor", rows[0])
+        record = pilot.normalize(pilot.SOURCES[-1], rows[0], self.today)
+        self.assertEqual(record["city"], "Red Deer")
+        self.assertIn("Red Deer", record["attribution"])
+        self.assertEqual(record["source_url"], "https://data.reddeer.ca/buildingpermits")
+        with self.assertRaises(ValueError):
+            pilot.parse_red_deer_csv(raw.replace(b"2026-11-29", b"11/12/2026"), self.today)
+
 
 if __name__ == "__main__":
     unittest.main()
