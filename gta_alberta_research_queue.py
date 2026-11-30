@@ -101,22 +101,42 @@ def load(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def run(output, today, limit=50):
+def require_current(status, today):
+    from zoneinfo import ZoneInfo
+    observed = dt.datetime.fromisoformat(status["observed_at"])
+    if observed.tzinfo is None or observed.astimezone(ZoneInfo("America/Edmonton")).date() != today:
+        raise ValueError("Snapshot not collected on current Alberta date")
+
+
+def run(output, today, limit=50, municipal_dirs=None, major_dir=None):
+    output.mkdir(parents=True, exist_ok=True)
+    major_dir = major_dir or output
+    municipal_dirs = municipal_dirs or [output]
     major, municipal, errors = [], [], []
     try:
-        status = load(output / "ALBERTA_MAJOR_PROJECTS_STATUS.json")
+        status = load(major_dir / "ALBERTA_MAJOR_PROJECTS_STATUS.json")
+        require_current(status, today)
         if status.get("status") != "OK":
             raise ValueError("Major snapshot not current/valid")
-        major = major_queue(load(output / "ALBERTA_MAJOR_PROJECTS_REVIEW.json"))
+        major = major_queue(load(major_dir / "ALBERTA_MAJOR_PROJECTS_REVIEW.json"))
     except Exception as error:
         errors.append("major: " + str(error))
-    try:
-        status = load(output / "ALBERTA_STATUS.json")
-        allowed = {s["source"] for s in status["source_status"] if s["status"] == "OK"}
-        with (output / "ALBERTA_FIVE_DAY_REVIEW.csv").open(encoding="utf-8-sig", newline="") as f:
-            municipal = municipal_queue(csv.DictReader(f), allowed, today)
-    except Exception as error:
-        errors.append("municipal: " + str(error))
+    seen_sources = set()
+    for folder in municipal_dirs:
+        try:
+            status = load(folder / "ALBERTA_STATUS.json")
+            require_current(status, today)
+            sources = {s["source"] for s in status["source_status"]}
+            if sources & seen_sources:
+                raise ValueError("Duplicate source in supplied snapshots")
+            seen_sources.update(sources)
+            allowed = {s["source"] for s in status["source_status"] if s["status"] == "OK"}
+            errors.extend("municipal source failed: " + key for key in sorted(sources - allowed))
+            with (folder / "ALBERTA_FIVE_DAY_REVIEW.csv").open(encoding="utf-8-sig", newline="") as f:
+                municipal.extend(municipal_queue(csv.DictReader(f), allowed, today))
+        except Exception as error:
+            errors.append("municipal: " + str(error))
+    municipal.sort(key=lambda r: (-r["score"], -dt.date.fromisoformat(r["source_event_date"]).toordinal(), r["record_id"]))
     write_queue(output / "ALBERTA_MAJOR_RESEARCH_TOP50.csv", major[:limit])
     write_queue(output / "ALBERTA_MUNICIPAL_RESEARCH_QUEUE.csv", municipal)
     report = dict(status="PARTIAL" if errors else "OK", errors=errors,
@@ -132,8 +152,11 @@ def main():
     from zoneinfo import ZoneInfo
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--municipal-dir", action="append", type=Path)
+    parser.add_argument("--major-dir", type=Path)
     args = parser.parse_args()
-    report = run(args.output, dt.datetime.now(ZoneInfo("America/Edmonton")).date())
+    report = run(args.output, dt.datetime.now(ZoneInfo("America/Edmonton")).date(),
+                 municipal_dirs=args.municipal_dir, major_dir=args.major_dir)
     print(json.dumps(report, indent=2))
     return 0 if report["status"] == "OK" else 1
 
