@@ -8,7 +8,9 @@ import hashlib
 import io
 import json
 import re
+import time
 from pathlib import Path
+from urllib.parse import urljoin, urlsplit
 from urllib.robotparser import RobotFileParser
 
 import requests
@@ -90,19 +92,45 @@ def normalize(source, row, today):
                 procurement_state="UNVERIFIED", eligible_for_review=not bool(CLOSED.search(status)))
 
 
-def read_response(url, *, params=None, max_bytes=4_000_000, allow_missing=False):
-    with requests.get(url, params=params, headers={"User-Agent": AGENT},
-                      timeout=(8, 25), stream=True, allow_redirects=False) as response:
-        if allow_missing and response.status_code == 404:
-            return None
-        if response.status_code != 200:
-            raise ValueError(f"HTTP_{response.status_code}")
-        data = bytearray()
-        for chunk in response.iter_content(65536):
-            data.extend(chunk)
-            if len(data) > max_bytes:
-                raise ValueError("response size limit")
-        return bytes(data)
+def checked_redirect(url, location):
+    target = urljoin(url, location or "")
+    src, dst = urlsplit(url), urlsplit(target)
+    if (not location or dst.scheme != "https" or dst.netloc != src.netloc
+            or dst.username or dst.password or dst.fragment or target == url):
+        raise ValueError("redirect outside approved official origin or invalid redirect")
+    return target
+
+
+def read_response(url, *, params=None, max_bytes=4_000_000, allow_missing=False,
+                  same_host_redirect=False):
+    # Retry only transient transport failures, once. Never retry access restrictions.
+    for attempt in range(2):
+        current = url
+        try:
+            for hop in range(3):
+                with requests.get(current, params=params if hop == 0 else None,
+                                  headers={"User-Agent": AGENT}, timeout=(8, 35),
+                                  stream=True, allow_redirects=False) as response:
+                    if allow_missing and response.status_code == 404:
+                        return None
+                    if same_host_redirect and response.status_code in (301, 302, 303, 307, 308):
+                        target = checked_redirect(current, response.headers.get("Location"))
+                        check_robots("https://" + urlsplit(target).netloc, (target,))
+                        current = target
+                        continue
+                    if response.status_code != 200:
+                        raise ValueError(f"HTTP_{response.status_code}")
+                    data = bytearray()
+                    for chunk in response.iter_content(65536):
+                        data.extend(chunk)
+                        if len(data) > max_bytes:
+                            raise ValueError("response size limit")
+                    return bytes(data)
+            raise ValueError("redirect hop limit")
+        except (requests.exceptions.Timeout, requests.exceptions.ConnectionError):
+            if attempt:
+                raise
+            time.sleep(2)
 
 
 def check_robots(base, urls):
@@ -141,12 +169,14 @@ def fetch_red_deer(source, start):
     meta = json.loads(read_response(RED_META, max_bytes=250_000))
     if meta.get("name") != "Building Permits" or meta.get("geographicAreaCovered") != "Red Deer":
         raise ValueError("Red Deer metadata identity mismatch")
-    return parse_red_deer_csv(read_response(RED_CSV, max_bytes=32_000_000), start)
+    return parse_red_deer_csv(read_response(RED_CSV, max_bytes=32_000_000, same_host_redirect=True), start)
 
 
 def fetch_rows(source, start, page_size=500, max_pages=60):
     if source.get("kind") == "red_deer_csv":
         return fetch_red_deer(source, start)
+    if source["key"] == "edmonton_building":
+        page_size = min(page_size, 250)
     base = "https://" + source["host"]
     endpoint = base + "/resource/" + source["dataset"] + ".json"
     meta_url = base + "/api/views/" + source["dataset"] + ".json"
