@@ -17,7 +17,7 @@ jobs:
   validate:
     if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'feature/alberta-municipal-pilot-20261130'
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
         with:
@@ -39,6 +39,9 @@ jobs:
         if: success() || failure()
         run: |
           python gta_alberta_municipal_pilot.py --output "$RUNNER_TEMP/alberta-red-deer" --source red_deer_building
+      - name: Official CSV source diagnostics (schemas and counts only)
+        if: success() || failure()
+        run: python gta_alberta_csv_diagnostic.py --output "$RUNNER_TEMP/alberta-csv"
       - name: Remove temporary source records
         if: always()
-        run: rm -rf "$RUNNER_TEMP/alberta-calgary" "$RUNNER_TEMP/alberta-edmonton" "$RUNNER_TEMP/alberta-red-deer"
+        run: rm -rf "$RUNNER_TEMP/alberta-calgary" "$RUNNER_TEMP/alberta-edmonton" "$RUNNER_TEMP/alberta-red-deer" "$RUNNER_TEMP/alberta-csv"
