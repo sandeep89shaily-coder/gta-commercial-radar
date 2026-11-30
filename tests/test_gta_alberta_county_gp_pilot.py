@@ -1,6 +1,8 @@
 import datetime as dt
 import unittest
-from gta_alberta_county_gp_pilot import research
+import json
+from gta_alberta_county_gp_pilot import research, fetch, LAYER
+from gta_alberta_county_gp_diagnostic import FIELDS
 
 class CountyGPPilotTests(unittest.TestCase):
     def test_research_only(self):
@@ -18,3 +20,15 @@ class CountyGPPilotTests(unittest.TestCase):
         self.assertFalse(rows[0]["publication"])
         self.assertEqual(research([row,dict(row,FULLADDRESS="Other")],dt.date(2026,11,30)),([],1))
         self.assertEqual(research([dict(row,Comments="Single detached house")],dt.date(2026,11,30)),([],0))
+
+    def test_legacy_metadata_and_date_gate(self):
+        meta=dict(id=5,name="Development Permits",
+                  fields=[dict(name=k,type=v) for k,v in FIELDS.items()]+
+                         [dict(name="GLOBALID",type="esriFieldTypeGUID")],
+                  advancedQueryCapabilities=dict(supportsPagination=True),maxRecordCount=1000)
+        def download(url, **kwargs):
+            return json.dumps(meta if url==LAYER else {"count":0}).encode()
+        self.assertEqual(fetch(dt.date(2026,11,30),download=download,robots=lambda *args:None),[])
+        meta["dateFieldsTimeReference"]={"timeZone":"Unknown"}
+        with self.assertRaises(ValueError):
+            fetch(dt.date(2026,11,30),download=download,robots=lambda *args:None)
