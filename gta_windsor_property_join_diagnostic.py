@@ -3,13 +3,13 @@ import argparse
 import json
 from collections import defaultdict
 from pathlib import Path
-from gta_alberta_municipal_pilot import check_robots, read_response, clean
+from gta_alberta_municipal_pilot import check_robots, read_response, clean, save_json
 from gta_windsor_open_data_pilot import folder
 
 HOST = "https://mappmycity.ca"
 LAYER = HOST + "/arcgis/rest/services/OpenDataServices/PropertyParcels/MapServer/1"
 
-def probe(rows, download=read_response, robots=check_robots):
+def probe(rows, download=read_response, robots=check_robots, output=None):
     ids = {folder(r.get("property_id_candidate")) for r in rows} - {""}
     robots(HOST, (LAYER, LAYER+"/query"))
     meta = json.loads(download(LAYER, params={"f":"json"}))
@@ -34,14 +34,33 @@ def probe(rows, download=read_response, robots=check_robots):
             value = clean(a.get("Address"))
             if value:
                 matches[key].add(value)
+    review = []
+    for row in rows:
+        ident = folder(row.get("property_id_candidate"))
+        addresses = sorted(matches.get(ident, set()))
+        if len(addresses) != 1:
+            continue
+        # Separate internal review evidence only. Never replace verified address fields.
+        review.append(dict(record_id=row["record_id"], description=row.get("description", ""),
+                           meeting_date=row.get("meeting_date", ""), source_publication_date="",
+                           candidate_address=addresses[0], property_reference=ident,
+                           planning_source_url=row.get("source_url", ""), address_source_url=LAYER,
+                           licence_url=row.get("licence_url", ""), attribution=row.get("attribution", ""),
+                           address_status="PROPERTY_ID_OVERLAP_INDEPENDENT_CONFIRMATION_REQUIRED",
+                           procurement_state="UNVERIFIED", publication=False))
+    if output is not None:
+        output.mkdir(parents=True, exist_ok=True)
+        save_json(output / "WINDSOR_ADDRESS_REVIEW_ONLY.json", review)
     return dict(status="OVERLAP_OBSERVED_NOT_IDENTITY_CONFIRMED",commercial_candidates=len(rows),
                 distinct_property_ids=len(ids), matched_property_ids=len(matches),
                 unique_address_candidate_ids=sum(len(v)==1 for v in matches.values()),
                 ambiguous_property_ids=sum(len(v)>1 for v in matches.values()),
-                addresses_retained=0, publication=False, source_url=LAYER)
+                addresses_retained=len(review) if output is not None else 0,
+                application_review_rows=len(review), publication=False, source_url=LAYER)
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--input",type=Path,required=True)
+    p.add_argument("--output",type=Path,help="Optional isolated internal review output")
     args = p.parse_args()
-    print(json.dumps(probe(json.loads(args.input.read_text(encoding="utf-8"))),indent=2))
+    print(json.dumps(probe(json.loads(args.input.read_text(encoding="utf-8")),output=args.output),indent=2))
