@@ -6,6 +6,7 @@ on:
     paths:
       - 'gta_windsor_open_data_diagnostic.py'
       - 'gta_windsor_open_data_pilot.py'
+      - 'gta_windsor_property_join_diagnostic.py'
       - 'gta_ontario_ministry_planning_diagnostic.py'
       - 'tests/test_gta_ontario_ministry_planning_diagnostic.py'
       - 'tests/test_gta_windsor_open_data*.py'
@@ -29,6 +30,9 @@ jobs:
       - run: python gta_windsor_open_data_diagnostic.py
       - name: Windsor commercial research intake (counts only)
         run: python gta_windsor_open_data_pilot.py --output "$RUNNER_TEMP/windsor-pilot"
+      - name: Windsor property identifier overlap (counts only)
+        continue-on-error: true
+        run: python gta_windsor_property_join_diagnostic.py --input "$RUNNER_TEMP/windsor-pilot/WINDSOR_OPEN_DATA_RESEARCH.json"
       - name: Remove temporary research rows
         if: always()
         run: rm -rf "$RUNNER_TEMP/windsor-pilot"
