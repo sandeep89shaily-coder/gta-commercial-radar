@@ -15,11 +15,15 @@ python gta_alberta_csv_diagnostic.py --output "%OUT%"
 set "CSV=%ERRORLEVEL%"
 python gta_alberta_major_projects.py --output "%OUT%"
 set "MAJOR=%ERRORLEVEL%"
+python gta_alberta_research_queue.py --output "%OUT%"
+set "QUEUE=%ERRORLEVEL%"
 echo Municipal collector exit code: %MUNICIPAL%
 echo CSV diagnostic exit code: %CSV%
 echo Major projects exit code: %MAJOR%
+echo Research queue exit code: %QUEUE%
 echo Results: "%OUT%"
 if not "%MUNICIPAL%"=="0" exit /b 1
 if not "%CSV%"=="0" exit /b 1
 if not "%MAJOR%"=="0" exit /b 1
+if not "%QUEUE%"=="0" exit /b 1
 exit /b 0
