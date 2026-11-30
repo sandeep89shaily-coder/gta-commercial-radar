@@ -22,3 +22,24 @@ class WesternProcurementTests(unittest.TestCase):
             self.assertNotIn("TORONTO_OPEN",summary["sources"])
             self.assertTrue((Path(root)/"WESTERN_FEDERAL_PROCUREMENT"/"WESTERN_PROCUREMENT_STATUS.json").is_file())
             self.assertFalse((Path(root)/"GTA_RADAR_PUBLIC_PROCUREMENT.csv").exists())
+
+    def test_ontario_default_run_compatibility(self):
+        import datetime as dt
+        from unittest.mock import patch
+        from gta_public_procurement import run
+        awards=(HEADER+",awardStatus-attributionStatut-eng,contractAwardDate-dateAttributionContrat\n").encode()
+        def download(url,*args):
+            return awards if "awardNotice" in url else CSV
+        with tempfile.TemporaryDirectory() as root:
+            with patch("gta_public_procurement._toronto",return_value=([],"2026-11-30")) as toronto:
+                result=run(root,today=dt.date(2026,11,30),download=download)
+            self.assertEqual(toronto.call_count,2)
+            self.assertEqual(result["status"],"COLLECTED")
+            self.assertEqual(result["open_snapshot_rows"],1)
+            self.assertEqual(result["five_day_review_rows"],1)
+            self.assertIn("TORONTO_OPEN",result["sources"])
+            import csv
+            with (Path(root)/"GTA_RADAR_PUBLIC_PROCUREMENT.csv").open(encoding="utf-8-sig") as f:
+                records=list(csv.DictReader(f))
+            self.assertEqual([r["record_id"] for r in records],["B"])
+            self.assertEqual(records[0]["city"],"Ontario (site unverified)")
