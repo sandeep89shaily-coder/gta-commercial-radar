@@ -72,13 +72,27 @@ def research(raw):
     return results
 
 
+def prioritize(records):
+    # Keep only features with an explicit planning-file or construction signal.
+    # Do not conflate separate parcels or count file references as unique projects.
+    selected=[r for r in records if r["construction_pending_signal"]
+              or r["site_plan_file_reference"] or r["subdivision_file_reference"]]
+    return sorted(selected,key=lambda r:(
+        not r["construction_pending_signal"],
+        not bool(r["site_plan_file_reference"]),
+        not bool(r["subdivision_file_reference"]),
+        r["planning_district"],r["inventory_feature_id"]))
+
 def run(output):
     output.mkdir(parents=True,exist_ok=True)
     try:
         raw=fetch()
         records=research(raw)
         save_json(output/"LONDON_VLI_RESEARCH_ONLY.json",records)
+        priority=prioritize(records)
+        save_json(output/"LONDON_VLI_PRIORITY_REVIEW.json",priority)
         report=dict(status="OK",source_rows=len(raw),ici_vacant_features=len(records),
+            priority_review_features=len(priority),
             construction_pending_features=sum(r["construction_pending_signal"] for r in records),
             features_with_site_plan_reference=sum(bool(r["site_plan_file_reference"]) for r in records),
             features_with_subdivision_reference=sum(bool(r["subdivision_file_reference"]) for r in records),
