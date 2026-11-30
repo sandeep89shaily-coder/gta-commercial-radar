@@ -1,0 +1,229 @@
+"""Alberta municipal intake pilot. Internal review only; no publication or AI calls."""
+from __future__ import annotations
+
+import argparse
+import csv
+import datetime as dt
+import hashlib
+import json
+import re
+from pathlib import Path
+from urllib.parse import urlsplit
+from urllib.robotparser import RobotFileParser
+
+import requests
+
+AGENT = "ComIntel-Alberta-Pilot/1.0"
+CAL_LIC = "https://data.calgary.ca/stories/s/u45n-7awa/"
+EDM_LIC = "https://www.edmonton.ca/sites/default/files/public-files/documents/Web-version2.1-OpenDataAgreement.pdf"
+SOURCES = (
+    dict(key="calgary_development", city="Calgary", host="data.calgary.ca", dataset="6933-unw5",
+         id="permitnum", date="applieddate", event="application_date", desc="description", address="address",
+         status="statuscurrent", category=("category", "proposedusedescription"), licence=CAL_LIC),
+    dict(key="calgary_building", city="Calgary", host="data.calgary.ca", dataset="c2es-76ed",
+         id="permitnum", date="applieddate", event="application_date", desc="description", address="originaladdress",
+         status="statuscurrent", category=("permitclass", "permitclassgroup", "workclass"), value="estprojectcost",
+         licence=CAL_LIC),
+    dict(key="edmonton_development", city="Edmonton", host="data.edmonton.ca", dataset="q4gd-6q9r",
+         id="city_file_number", date="permit_date", event="approval_date", desc="description_of_development",
+         address="address", status="status", category=("permit_type", "neighbourhood_classification"), licence=EDM_LIC),
+    dict(key="edmonton_building", city="Edmonton", host="data.edmonton.ca", dataset="24uj-dj8v",
+         id="row_id", date="issue_date", event="issue_date", desc="job_description", address="address",
+         category=("job_category", "building_type", "work_type"), value="construction_value", licence=EDM_LIC),
+)
+COMMERCIAL = re.compile(r"\b(industrial|commercial|warehouse|manufactur\w*|factory|processing plant|"
+                        r"office|retail|restaurant|hotel|hospital|school|institutional|data cent(?:er|re)|"
+                        r"distribution cent(?:er|re)|refrigeration|cold storage|workshop|pumping station|"
+                        r"wastewater|mechanical room|shopping cent(?:er|re))\b", re.I)
+RESIDENTIAL = re.compile(r"\b(single (?:family|detached)|semi.detached|secondary suite|"
+                         r"garden suite|residential garage|single dwelling|duplex|house|townhouse)\b", re.I)
+CLOSED = re.compile(r"\b(refused|cancelled|canceled|withdrawn|expired|rejected|completed)\b", re.I)
+
+
+def clean(value):
+    return " ".join(str(value if value is not None else "").split())
+
+
+def day_of(value):
+    try:
+        return dt.date.fromisoformat(str(value)[:10])
+    except (ValueError, TypeError):
+        return None
+
+
+def normalize(source, row, today):
+    record_id = clean(row.get(source["id"]))
+    event_day = day_of(row.get(source["date"]))
+    if not record_id or event_day is None or event_day > today:
+        raise ValueError("missing identity or invalid source date")
+    desc = clean(row.get(source["desc"]))
+    category = " | ".join(clean(row.get(k)) for k in source["category"])
+    status = clean(row.get(source.get("status", "")))
+    searchable = desc + " " + category
+    if not COMMERCIAL.search(searchable) or RESIDENTIAL.search(searchable):
+        return None
+    # Only selected commercial records are retained; no applicant names or personal contacts.
+    return dict(source=source["key"], city=source["city"], province="AB",
+                record_id=record_id, source_date=event_day.isoformat(), date_basis=source["event"],
+                description=desc, category=category, address=clean(row.get(source["address"])),
+                source_status=status, estimated_value_cad=clean(row.get(source.get("value", ""))),
+                source_url=f'https://{source["host"]}/d/{source["dataset"]}',
+                licence_url=source["licence"],
+                attribution=("Contains information licensed under the Open Government Licence – City of Calgary."
+                             if source["city"] == "Calgary" else
+                             "City of Edmonton Open Data; subject to City of Edmonton Open Data Terms of Use."),
+                procurement_state="UNVERIFIED", eligible_for_review=not bool(CLOSED.search(status)))
+
+
+def read_response(url, *, params=None, max_bytes=4_000_000, allow_missing=False):
+    with requests.get(url, params=params, headers={"User-Agent": AGENT},
+                      timeout=(8, 25), stream=True, allow_redirects=False) as response:
+        if allow_missing and response.status_code == 404:
+            return None
+        if response.status_code != 200:
+            raise ValueError(f"HTTP_{response.status_code}")
+        data = bytearray()
+        for chunk in response.iter_content(65536):
+            data.extend(chunk)
+            if len(data) > max_bytes:
+                raise ValueError("response size limit")
+        return bytes(data)
+
+
+def fetch_rows(source, start, page_size=500, max_pages=60):
+    base = "https://" + source["host"]
+    endpoint = base + "/resource/" + source["dataset"] + ".json"
+    meta_url = base + "/api/views/" + source["dataset"] + ".json"
+    robots = read_response(base + "/robots.txt", max_bytes=250_000, allow_missing=True)
+    if robots is not None:
+        parser = RobotFileParser()
+        parser.parse(robots.decode("utf-8", errors="strict").splitlines())
+        if not all(parser.can_fetch(AGENT, url) for url in (endpoint, meta_url)):
+            raise ValueError("robots restriction")
+    meta = json.loads(read_response(meta_url))
+    if meta.get("id") != source["dataset"]:
+        raise ValueError("dataset identity mismatch")
+    fields = sorted(set((source["id"], source["date"], source["desc"], source["address"],
+                         *source["category"], *[source[k] for k in ("status", "value") if k in source])))
+    if not set(fields).issubset({c.get("fieldName") for c in meta.get("columns", [])}):
+        raise ValueError("schema drift or missing required fields")
+    # Publisher metadata and licence links are retained for separate editorial rights review.
+    seen = set()
+    rows = []
+    for page in range(max_pages):
+        params = {"$select": ",".join(fields), "$where": f'{source["date"]} >= "{start.isoformat()}T00:00:00"'.replace('"', "'"),
+                  "$order": f'{source["date"]} ASC,{source["id"]} ASC,:id ASC',
+                  "$limit": page_size, "$offset": page * page_size}
+        batch = json.loads(read_response(endpoint, params=params))
+        if not isinstance(batch, list) or len(batch) > page_size:
+            raise ValueError("invalid page")
+        for row in batch:
+            if not isinstance(row, dict):
+                raise ValueError("invalid record")
+            key = clean(row.get(source["id"]))
+            if not key or key in seen:
+                raise ValueError("missing or duplicate identity; source requires review")
+            seen.add(key)
+            rows.append(row)
+        if len(batch) < page_size:
+            return rows
+    raise ValueError("pagination cap reached; incomplete snapshot")
+
+
+def fingerprint(row):
+    return hashlib.sha256(json.dumps(row, sort_keys=True).encode()).hexdigest()
+
+
+def process(source, raw, previous, today, observed):
+    records, review = {}, []
+    first_run = previous is None
+    prior = previous or {}
+    for item in raw:
+        row = normalize(source, item, today)
+        if row is None:
+            continue
+        key = row["record_id"]
+        if key in records:
+            raise ValueError("duplicate normalized identity")
+        digest = fingerprint(row)
+        old = prior.get(key)
+        change = ("BASELINE" if first_run else "NEWLY_OBSERVED" if old is None else
+                  "CHANGED" if old["fingerprint"] != digest else "UNCHANGED")
+        record = dict(row, fingerprint=digest, first_observed_at=old["first_observed_at"] if old else observed,
+                      observed_at=observed, change=change)
+        records[key] = record
+        # A recent source event is not a proven first-publication date.
+        if row["eligible_for_review"] and 0 <= (today - day_of(row["source_date"])).days <= 4:
+            review.append(dict(record, review_state="MANUAL_REVIEW_NOT_BUYER_READY"))
+    return records, review
+
+
+def save_json(path, data):
+    temp = path.with_suffix(".tmp")
+    temp.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+    temp.replace(path)
+
+
+def save_csv(path, rows):
+    fields = ["source", "city", "province", "record_id", "source_date", "date_basis",
+              "description", "category", "address", "source_status", "estimated_value_cad",
+              "source_url", "licence_url", "attribution", "procurement_state",
+              "first_observed_at", "observed_at", "change", "review_state"]
+    temp = path.with_suffix(".tmp")
+    with temp.open("w", encoding="utf-8-sig", newline="") as stream:
+        writer = csv.DictWriter(stream, fieldnames=fields)
+        writer.writeheader()
+        for row in rows:
+            values = {key: clean(row.get(key)) for key in fields}
+            writer.writerow({key: "'" + value if value.startswith(("=", "+", "-", "@")) else value
+                             for key, value in values.items()})
+    temp.replace(path)
+
+
+def run(output, today, fetch=fetch_rows):
+    output.mkdir(parents=True, exist_ok=True)
+    observed = dt.datetime.now(dt.timezone.utc).isoformat()
+    status, worklist = [], []
+    for source in SOURCES:
+        state_path = output / (source["key"] + "_state.json")
+        try:
+            old = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else None
+            raw = fetch(source, today - dt.timedelta(days=89))
+            records, review = process(source, raw, old, today, observed)
+            if old and not raw:
+                raise ValueError("unexpected empty snapshot; previous state preserved")
+            save_json(state_path, records)
+            worklist.extend(review)
+            status.append(dict(source=source["key"], status="OK", raw_rows=len(raw),
+                               commercial_candidates=len(records), five_day=len(review),
+                               baseline=old is None))
+        except Exception as error:
+            status.append(dict(source=source["key"], status="FAILED", error=str(error),
+                               previous_state_preserved=True))
+    worklist.sort(key=lambda row: (row["source_date"], row["city"], row["record_id"]), reverse=True)
+    save_csv(output / "ALBERTA_FIVE_DAY_REVIEW.csv", worklist)
+    save_json(output / "ALBERTA_STATUS.json", dict(observed_at=observed, source_status=status,
+                                                   five_day_candidates=len(worklist),
+                                                   verified_buyer_ready=0, publication=False))
+    return status
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", type=Path, required=True)
+    args = parser.parse_args()
+    # Alberta local calendar date; timezone data is not guaranteed on Windows, so use UTC
+    # with a conservative explicit date override via the library when testing.
+    try:
+        from zoneinfo import ZoneInfo
+        today = dt.datetime.now(ZoneInfo("America/Edmonton")).date()
+    except Exception:
+        # Alberta uses Mountain time; ask the operator to install tzdata rather than guess.
+        parser.error("Alberta timezone unavailable; install tzdata (python -m pip install tzdata)")
+    status = run(args.output, today)
+    print(json.dumps(status, indent=2))
+    return 0 if all(s["status"] == "OK" for s in status) else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
