@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch, MagicMock
 
 import gta_alberta_municipal_pilot as pilot
 
@@ -81,6 +82,33 @@ class AlbertaPilotTests(unittest.TestCase):
         self.assertEqual(record["date_basis"], "land_use_application_date")
         self.assertEqual(record["procurement_state"], "UNVERIFIED")
         self.assertIsNone(pilot.normalize(source, dict(raw, proposedlud="R-CG"), self.today))
+
+    def test_checked_redirect_rejects_other_hosts_and_downgrade(self):
+        origin = "https://data.reddeer.ca/download"
+        self.assertEqual(pilot.checked_redirect(origin, "/files/permits.csv"),
+                         "https://data.reddeer.ca/files/permits.csv")
+        for target in ("https://other.example/file", "http://data.reddeer.ca/file",
+                       "https://data.reddeer.ca.evil.example/file", "", origin):
+            with self.subTest(target=target), self.assertRaises(ValueError):
+                pilot.checked_redirect(origin, target)
+
+    def test_transient_timeout_retries_once(self):
+        response = MagicMock()
+        response.__enter__.return_value = response
+        response.status_code = 200
+        response.iter_content.return_value = [b"ok"]
+        with patch.object(pilot.requests, "get", side_effect=[pilot.requests.exceptions.Timeout(), response]) as get, patch.object(pilot.time, "sleep"):
+            self.assertEqual(pilot.read_response("https://data.edmonton.ca/test"), b"ok")
+            self.assertEqual(get.call_count, 2)
+
+    def test_access_denied_is_not_retried(self):
+        response = MagicMock()
+        response.__enter__.return_value = response
+        response.status_code = 403
+        with patch.object(pilot.requests, "get", return_value=response) as get:
+            with self.assertRaisesRegex(ValueError, "HTTP_403"):
+                pilot.read_response("https://data.edmonton.ca/test")
+            self.assertEqual(get.call_count, 1)
 
 
 if __name__ == "__main__":
