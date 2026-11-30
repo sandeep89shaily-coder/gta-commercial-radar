@@ -13,7 +13,8 @@ ITEM = "https://www.arcgis.com/home/item.html?id=6eac3f7c07904e1ab9c0f98e6b2f188
 CATALOGUE = "https://opendata-cityofgp.hub.arcgis.com/datasets/cityofgp::2026-inspection-permits"
 # Deliberately not activated: catalogue licence not specified. The County licence is
 # not the City licence. A separate reviewed publisher grant is required.
-RIGHTS_STATUS = "HOLD_DATASET_LICENCE_UNVERIFIED"
+RIGHTS_STATUS = "HOLD_ITEM_TERMS_REVIEW_CITY_OPEN_POLICY_CONFIRMED"
+POLICY_URL = "https://cityofgp.com/sites/default/files/2022-01/policy_702.pdf"
 FIELDS = ("RecordID", "PermitNumber", "PermitType", "PermitStatus", "DateIssued",
           "PermitWorkItemType", "WorkClass", "ConstructionType", "OccupancyCode",
           "VALUATION", "BuildingAreaSqMetres", "ADDRESS")
@@ -30,13 +31,24 @@ def validate_layer(meta):
         raise ValueError("Grande Prairie schema drift")
     return {"layer": LAYER, "item": ITEM, "rights_status": RIGHTS_STATUS,
             "fields_verified": len(FIELDS), "records_downloaded": 0,
+            "city_open_data_policy": POLICY_URL,
+            "date_reference": meta.get("dateFieldsTimeReference"),
+            "pagination_supported": meta.get("advancedQueryCapabilities", {}).get("supportsPagination"),
+            "max_record_count": meta.get("maxRecordCount"),
             "publication": False}
 
 
-def metadata_probe():
-    # Metadata only: do not fetch addresses, contractor names, geometry or records.
-    check_robots("https://services7.arcgis.com", (LAYER,))
-    return validate_layer(json.loads(read_response(LAYER, params={"f": "json"}, max_bytes=1_000_000)))
+def metadata_probe(download=read_response, robots=check_robots):
+    # Metadata and count only: no individual property records.
+    robots("https://services7.arcgis.com", (LAYER, LAYER + "/query"))
+    report = validate_layer(json.loads(download(LAYER, params={"f": "json"}, max_bytes=1_000_000)))
+    result = json.loads(download(LAYER + "/query", params={"f": "json", "where": "1=1",
+                        "returnCountOnly": "true", "returnGeometry": "false"}, max_bytes=100_000))
+    count = result.get("count")
+    if type(count) is not int or count < 0:
+        raise ValueError("Invalid Grande Prairie count")
+    report.update(status="SCHEMA_AND_COUNT_OBSERVED", total_source_rows=count)
+    return report
 
 
 def normalize_fixture(attributes, today, *, time_reference):
