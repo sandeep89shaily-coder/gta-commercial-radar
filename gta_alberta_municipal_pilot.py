@@ -23,6 +23,10 @@ SOURCES = (
     dict(key="calgary_development", city="Calgary", host="data.calgary.ca", dataset="6933-unw5",
          id="permitnum", date="applieddate", event="application_date", desc="description", address="address",
          status="statuscurrent", category=("category", "proposedusedescription"), licence=CAL_LIC),
+    dict(key="calgary_land_use", city="Calgary", host="data.calgary.ca", dataset="33vi-ew4s",
+         id="permitnum", date="applieddate", event="land_use_application_date", desc="description",
+         address="address", status="statuscurrent", category=("permittype", "proposedlud"),
+         licence=CAL_LIC),
     dict(key="calgary_building", city="Calgary", host="data.calgary.ca", dataset="c2es-76ed",
          id="permitnum", date="applieddate", event="application_date", desc="description", address="originaladdress",
          status="statuscurrent", category=("permitclass", "permitclassgroup", "workclass"), value="estprojectcost",
@@ -67,7 +71,9 @@ def normalize(source, row, today):
     category = " | ".join(clean(row.get(k)) for k in source["category"])
     status = clean(row.get(source.get("status", "")))
     searchable = desc + " " + category
-    if not COMMERCIAL.search(searchable) or RESIDENTIAL.search(searchable):
+    industrial_zoning = source["key"] == "calgary_land_use" and bool(
+        re.search(r"(?<![\w-])I-(?:G|H|B|C|E|R)(?![\w-])", clean(row.get("proposedlud")), re.I))
+    if not (COMMERCIAL.search(searchable) or industrial_zoning) or RESIDENTIAL.search(searchable):
         return None
     # Only selected commercial records are retained; no applicant names or personal contacts.
     return dict(source=source["key"], city=source["city"], province="AB",
@@ -225,11 +231,11 @@ def save_csv(path, rows):
     temp.replace(path)
 
 
-def run(output, today, fetch=fetch_rows):
+def run(output, today, fetch=fetch_rows, sources=None):
     output.mkdir(parents=True, exist_ok=True)
     observed = dt.datetime.now(dt.timezone.utc).isoformat()
     status, worklist = [], []
-    for source in SOURCES:
+    for source in (SOURCES if sources is None else sources):
         state_path = output / (source["key"] + "_state.json")
         try:
             old = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else None
@@ -256,6 +262,7 @@ def run(output, today, fetch=fetch_rows):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--source", choices=[s["key"] for s in SOURCES], action="append")
     args = parser.parse_args()
     # Alberta local calendar date; timezone data is not guaranteed on Windows, so use UTC
     # with a conservative explicit date override via the library when testing.
@@ -265,7 +272,8 @@ def main():
     except Exception:
         # Alberta uses Mountain time; ask the operator to install tzdata rather than guess.
         parser.error("Alberta timezone unavailable; install tzdata (python -m pip install tzdata)")
-    status = run(args.output, today)
+    selected = [s for s in SOURCES if s["key"] in args.source] if args.source else None
+    status = run(args.output, today, sources=selected)
     print(json.dumps(status, indent=2))
     return 0 if all(s["status"] == "OK" for s in status) else 1
 
