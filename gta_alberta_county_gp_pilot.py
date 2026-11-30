@@ -2,7 +2,6 @@
 import argparse
 import datetime as dt
 import json
-import re
 from collections import defaultdict
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -10,9 +9,8 @@ from zoneinfo import ZoneInfo
 from gta_alberta_municipal_pilot import check_robots, read_response, clean, save_json, COMMERCIAL, RESIDENTIAL
 from gta_alberta_county_gp_diagnostic import HOST, LAYER, LICENCE, ATTRIBUTION, validate
 
-SELECT = ("GLOBALID","PermitNumber","Comments","Type","attIssueDate","FULLADDRESS","MUNICIPALITY")
+SELECT = ("unquieid","ESRI_OID","PermitNumber","Comments","Type","attIssueDate","FULLADDRESS","MUNICIPALITY")
 DATE_DOC = "https://developers.arcgis.com/rest/services-reference/enterprise/query-map-service-layer/"
-GUID = re.compile(r"^\{?[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}\}?$")
 
 
 def fetch(today, download=read_response, robots=check_robots):
@@ -26,8 +24,8 @@ def fetch(today, download=read_response, robots=check_robots):
         raise ValueError("County explicit date reference requires review: "+repr(report["date_reference"]))
     # Older MapServer versions may omit the reference property entirely.
     # Preserve both UTC and local day and do not publish any date until confirmed.
-    if types.get("GLOBALID") not in ("esriFieldTypeGlobalID", "esriFieldTypeGUID"):
-        raise ValueError("County GLOBALID type requires review: "+repr(types.get("GLOBALID")))
+    if types.get("unquieid") != "esriFieldTypeString" or types.get("ESRI_OID") != "esriFieldTypeOID":
+        raise ValueError("County published row keys changed")
     # Esri documents null reference as UTC. Include one extra day so timezone
     # differences do not truncate the intended local lookback.
     start = today-dt.timedelta(days=90)
@@ -42,17 +40,17 @@ def fetch(today, download=read_response, robots=check_robots):
     rows, seen = [], set()
     for offset in range(0,expected,250):
         params = dict(f="json",where=where,outFields=",".join(SELECT),returnGeometry="false",
-                      orderByFields="GLOBALID ASC",resultOffset=offset,resultRecordCount=250)
+                      orderByFields="unquieid ASC,ESRI_OID ASC",resultOffset=offset,resultRecordCount=250)
         result = json.loads(download(LAYER+"/query",params=params))
         batch = result.get("features")
         if not isinstance(batch,list) or len(batch)!=min(250,expected-offset):
             raise ValueError("Incomplete county page")
         for feature in batch:
             a = feature.get("attributes",{})
-            gid = clean(a.get("GLOBALID")).lower().strip("{}")
-            if not set(SELECT).issubset(a) or not GUID.fullmatch(gid) or gid in seen:
-                raise ValueError("County field or GUID identity failure")
-            seen.add(gid)
+            key = (clean(a.get("unquieid")), a.get("ESRI_OID"))
+            if not set(SELECT).issubset(a) or not key[0] or type(key[1]) is not int or key in seen:
+                raise ValueError("County row-key completeness or uniqueness failure")
+            seen.add(key)
             rows.append({k:a[k] for k in SELECT})
     if count()!=expected:
         raise ValueError("County snapshot count changed")
@@ -69,7 +67,7 @@ def research(raw,today):
     for permit, rows in sorted(groups.items()):
         # Permit identity can repeat across parcels. Only identical substantive
         # rows collapse; hold conflicting addresses/scope/issue dates.
-        variants = {tuple(clean(r.get(k)) for k in SELECT if k!="GLOBALID") for r in rows}
+        variants = {tuple(clean(r.get(k)) for k in SELECT if k not in ("unquieid","ESRI_OID")) for r in rows}
         if len(variants)!=1:
             conflicts+=1
             continue
