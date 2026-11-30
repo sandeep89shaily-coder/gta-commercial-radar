@@ -62,7 +62,7 @@ class AlbertaPilotTests(unittest.TestCase):
             pilot.normalize(self.source, self.record(applieddate="bad"), self.today)
 
     def test_red_deer_csv_date_scope_and_provenance(self):
-        raw = ("PermitNumber,PermitDate,Description,Address,Status,Type,SubType,Value,Contractor\n"
+        raw = ("PermitNumber,PermitDate,Description,ADDRESS,STATUS,Type,SubType,Value,Contractor\n"
                "BP-1,2026-11-29,New warehouse,100 Industrial Road,Issued,Commercial,New,500000,Do not retain\n"
                "BP-2,2026-01-01,Old warehouse,200 Industrial Road,Issued,Commercial,New,100,Private\n").encode()
         rows = pilot.parse_red_deer_csv(raw, self.today - dt.timedelta(days=89))
@@ -120,6 +120,19 @@ class AlbertaPilotTests(unittest.TestCase):
         self.assertEqual(record["description"], "Industrial Warehouse")
         self.assertEqual(record["date_basis"], "application_date")
         self.assertEqual(record["procurement_state"], "UNVERIFIED")
+
+    def test_csv_dates_require_consistent_unambiguous_order(self):
+        self.assertEqual(pilot.resolved_csv_dates(["11/29/2026 12:00:00 AM", "11/12/2026"]),
+                         [dt.date(2026, 11, 29), dt.date(2026, 11, 12)])
+        self.assertEqual(pilot.resolved_csv_dates(["29/11/2026", "12/11/2026"]),
+                         [dt.date(2026, 11, 29), dt.date(2026, 11, 12)])
+        for values in (["11/12/2026"], ["29/11/2026", "11/29/2026"], ["2026-99-01"]):
+            with self.subTest(values=values), self.assertRaises(ValueError):
+                pilot.resolved_csv_dates(values)
+
+    def test_exclude_home_based_business(self):
+        self.assertIsNone(pilot.normalize(self.source,
+                         self.record(description="Home based business office"), self.today))
 
 
 if __name__ == "__main__":
