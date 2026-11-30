@@ -12,6 +12,7 @@ from gta_windsor_open_data_diagnostic import BASE, HOST, LICENCE, LAYERS
 
 SELECT = {
     16: ("OBJECTID", "parent_folder_id", "application_number", "application_description",
+         "property_id",
          "application_type", "meeting_date", "committee_decision"),
     17: ("OBJECTID", "parent_folder_id", "primary_address", "meeting_date"),
 }
@@ -37,7 +38,7 @@ def fetch_layer(ident, download=read_response, robots=check_robots):
     meta = json.loads(download(url, params={"f": "json"}))
     name, required = LAYERS[ident]
     fields = {f.get("name"): f.get("type") for f in meta.get("fields", [])}
-    if (meta.get("id") != ident or meta.get("name") != name or not required.issubset(fields)
+    if (meta.get("id") != ident or meta.get("name") != name or not required.issubset(fields) or not set(SELECT[ident]).issubset(fields)
             or not meta.get("advancedQueryCapabilities", {}).get("supportsPagination")):
         raise ValueError("Windsor schema or pagination mismatch")
     ref = meta.get("dateFieldsTimeReference") or {}
@@ -84,7 +85,7 @@ def research(planning, addresses):
     result = []
     for number, rows in sorted(groups.items()):
         # Hold repeated file IDs with conflicting source content rather than inventing a canonical row.
-        variants = {tuple(clean(r[k]) for k in SELECT[16] if k != "OBJECTID") for r in rows}
+        variants = {tuple(clean(r.get(k)) for k in SELECT[16] if k != "OBJECTID") for r in rows}
         if len(variants) != 1:
             continue
         row = rows[0]
@@ -97,6 +98,7 @@ def research(planning, addresses):
         matches = index.get((f, meeting), set()) if f and meeting else set()
         address = next(iter(matches)) if len(matches) == 1 else ""
         result.append(dict(source="windsor_open_planning", record_id=number, city="Windsor",
+                           property_id_candidate=folder(row.get("property_id")),
                            description=desc, category=category, meeting_date=meeting,
                            source_publication_date="", address=address,
                            address_status="FOLDER_AND_MEETING_MATCH_REVIEW_REQUIRED" if address else
