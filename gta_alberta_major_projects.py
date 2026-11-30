@@ -36,7 +36,7 @@ def parse(raw):
             raise ValueError("Missing or duplicate project identity")
         stage = row["Stage"].casefold()
         sector = row["Sector"].casefold()
-        review = stage in ("proposed", "under construction") and sector not in ("residential",)
+        review = stage in ("announced", "proposed", "under construction") and sector not in ("residential",)
         result[ident] = dict(project_id=ident, project_name=row["Name"], sector=row["Sector"],
                              municipality=row["From Municipality"], to_municipality=row["To Municipality"],
                              location_raw=row["Location"], estimated_cost_raw=row["Cost"],
@@ -80,6 +80,8 @@ def run(output, download=read_response, robots=check_robots):
         candidates = [v for v in records.values() if v["review_candidate"]]
         report = dict(status="OK", records=len(records), candidates=len(candidates),
                       stages=dict(Counter(v["stage"] for v in records.values())),
+                      sectors=dict(Counter(v["sector"] for v in records.values())),
+                      review_stages=dict(Counter(v["stage"] for v in candidates)),
                       changes=dict(Counter(v["change"] for v in records.values())),
                       missing_from_current_snapshot=len(set(old or {}) - set(records)),
                       observed_at=observed, dated_five_day_candidates=0,
