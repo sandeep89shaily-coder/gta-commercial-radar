@@ -5,10 +5,10 @@ import argparse
 import csv
 import datetime as dt
 import hashlib
+import io
 import json
 import re
 from pathlib import Path
-from urllib.parse import urlsplit
 from urllib.robotparser import RobotFileParser
 
 import requests
@@ -16,6 +16,9 @@ import requests
 AGENT = "ComIntel-Alberta-Pilot/1.0"
 CAL_LIC = "https://data.calgary.ca/stories/s/u45n-7awa/"
 EDM_LIC = "https://www.edmonton.ca/sites/default/files/public-files/documents/Web-version2.1-OpenDataAgreement.pdf"
+RED_LIC = "https://data.reddeer.ca/about"
+RED_CSV = "https://data.reddeer.ca/datasets/buildingpermits/download/csv"
+RED_META = "https://data.reddeer.ca/api/datasets/building-permits/metadata"
 SOURCES = (
     dict(key="calgary_development", city="Calgary", host="data.calgary.ca", dataset="6933-unw5",
          id="permitnum", date="applieddate", event="application_date", desc="description", address="address",
@@ -30,6 +33,10 @@ SOURCES = (
     dict(key="edmonton_building", city="Edmonton", host="data.edmonton.ca", dataset="24uj-dj8v",
          id="row_id", date="issue_date", event="issue_date", desc="job_description", address="address",
          category=("job_category", "building_type", "work_type"), value="construction_value", licence=EDM_LIC),
+    dict(key="red_deer_building", city="Red Deer", host="data.reddeer.ca", dataset="buildingpermits",
+         id="PermitNumber", date="PermitDate", event="issue_date", desc="Description", address="Address",
+         status="Status", category=("Type", "SubType"), value="Value", licence=RED_LIC,
+         kind="red_deer_csv", source_url="https://data.reddeer.ca/buildingpermits"),
 )
 COMMERCIAL = re.compile(r"\b(industrial|commercial|warehouse|manufactur\w*|factory|processing plant|"
                         r"office|retail|restaurant|hotel|hospital|school|institutional|data cent(?:er|re)|"
@@ -67,10 +74,12 @@ def normalize(source, row, today):
                 record_id=record_id, source_date=event_day.isoformat(), date_basis=source["event"],
                 description=desc, category=category, address=clean(row.get(source["address"])),
                 source_status=status, estimated_value_cad=clean(row.get(source.get("value", ""))),
-                source_url=f'https://{source["host"]}/d/{source["dataset"]}',
+                source_url=source.get("source_url", f'https://{source["host"]}/d/{source["dataset"]}'),
                 licence_url=source["licence"],
                 attribution=("Contains information licensed under the Open Government Licence – City of Calgary."
                              if source["city"] == "Calgary" else
+                             "Contains information licensed under the Open Government Licence – The City of Red Deer"
+                             if source["city"] == "Red Deer" else
                              "City of Edmonton Open Data; subject to City of Edmonton Open Data Terms of Use."),
                 procurement_state="UNVERIFIED", eligible_for_review=not bool(CLOSED.search(status)))
 
@@ -90,16 +99,52 @@ def read_response(url, *, params=None, max_bytes=4_000_000, allow_missing=False)
         return bytes(data)
 
 
-def fetch_rows(source, start, page_size=500, max_pages=60):
-    base = "https://" + source["host"]
-    endpoint = base + "/resource/" + source["dataset"] + ".json"
-    meta_url = base + "/api/views/" + source["dataset"] + ".json"
+def check_robots(base, urls):
     robots = read_response(base + "/robots.txt", max_bytes=250_000, allow_missing=True)
     if robots is not None:
         parser = RobotFileParser()
         parser.parse(robots.decode("utf-8", errors="strict").splitlines())
-        if not all(parser.can_fetch(AGENT, url) for url in (endpoint, meta_url)):
+        if not all(parser.can_fetch(AGENT, url) for url in urls):
             raise ValueError("robots restriction")
+
+
+def parse_red_deer_csv(raw, start):
+    reader = csv.DictReader(io.StringIO(raw.decode("utf-8-sig"), newline=""), strict=True)
+    required = {"PermitNumber", "PermitDate", "Description", "Address", "Status", "Type", "SubType", "Value"}
+    if not required.issubset(reader.fieldnames or ()):
+        raise ValueError("Red Deer CSV schema drift")
+    rows = []
+    seen = set()
+    for item in reader:
+        date = day_of(item.get("PermitDate"))
+        # Only ISO dates are accepted until the live export's locale is verified.
+        if date is None:
+            raise ValueError("Red Deer non-ISO date requires format validation")
+        if date < start:
+            continue
+        key = clean(item.get("PermitNumber"))
+        if not key or key in seen:
+            raise ValueError("Red Deer missing/duplicate permit identity")
+        seen.add(key)
+        rows.append({k: item[k] for k in required})
+    return rows
+
+
+def fetch_red_deer(source, start):
+    check_robots("https://data.reddeer.ca", (RED_META, RED_CSV))
+    meta = json.loads(read_response(RED_META, max_bytes=250_000))
+    if meta.get("name") != "Building Permits" or meta.get("geographicAreaCovered") != "Red Deer":
+        raise ValueError("Red Deer metadata identity mismatch")
+    return parse_red_deer_csv(read_response(RED_CSV, max_bytes=32_000_000), start)
+
+
+def fetch_rows(source, start, page_size=500, max_pages=60):
+    if source.get("kind") == "red_deer_csv":
+        return fetch_red_deer(source, start)
+    base = "https://" + source["host"]
+    endpoint = base + "/resource/" + source["dataset"] + ".json"
+    meta_url = base + "/api/views/" + source["dataset"] + ".json"
+    check_robots(base, (endpoint, meta_url))
     meta = json.loads(read_response(meta_url))
     if meta.get("id") != source["dataset"]:
         raise ValueError("dataset identity mismatch")
