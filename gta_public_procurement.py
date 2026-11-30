@@ -149,7 +149,7 @@ def _toronto(dataset, download, day):
     return results, snapshot
 
 
-def _canada(filename, download, is_award=False):
+def _canada(filename, download, is_award=False, provinces=("Ontario",)):
     url = CANADA_BASE + filename
     required = {"referenceNumber-numeroReference", "title-titre-eng", "solicitationNumber-numeroSollicitation",
                 "publicationDate-datePublication", "regionsOfDelivery-regionsLivraison-eng"}
@@ -160,7 +160,8 @@ def _canada(filename, download, is_award=False):
         region = _text(row["regionsOfDelivery-regionsLivraison-eng"])
         title = _text(row["title-titre-eng"])
         number = _text(row["referenceNumber-numeroReference"])
-        if not number or not title or not re.search(r"\bOntario\b", region, re.I):
+        matched = [p for p in provinces if re.search(r"\b" + re.escape(p) + r"\b", region, re.I)]
+        if not number or not title or not matched:
             continue
         description = _text(row.get("awardDescription-descriptionAttribution-eng" if is_award
                                     else "tenderDescription-descriptionAppelOffres-eng"))
@@ -174,7 +175,7 @@ def _canada(filename, download, is_award=False):
             source="CANADABUYS", record_id=number,
             solicitation_id=_text(row["solicitationNumber-numeroSollicitation"]),
             buyer=_text(row.get("contractingEntityName-nomEntitContractante-eng")),
-            city="Ontario (site unverified)", delivery_region=region, title=title[:230],
+            city=" / ".join(matched) + " (site unverified)", delivery_region=region, title=title[:230],
             scope=(description or title)[:1400], category=category[:300],
             notice_type=_text(row.get("noticeType-avisType-eng")),
             commodity_codes=_text(row.get("unspsc")), source_url=linked.geturl() if native else url,
@@ -203,7 +204,11 @@ def _recent(day, value):
     return bool(date and 0 <= (day - date).days <= 4)
 
 
-def run(results, *, today=None, download=_download):
+def run(results, *, today=None, download=_download, provinces=("Ontario",), include_toronto=True):
+    if not provinces or any(p not in {"Ontario", "Alberta", "British Columbia", "Saskatchewan", "Manitoba"} for p in provinces):
+        raise ValueError("INVALID_PROCUREMENT_PROVINCES")
+    if include_toronto and tuple(provinces) != ("Ontario",):
+        raise ValueError("TORONTO_SCOPE_MISMATCH")
     root = Path(results)
     root.mkdir(parents=True, exist_ok=True)
     day = today or dt.date.today()
@@ -214,11 +219,14 @@ def run(results, *, today=None, download=_download):
     sources = {
         "TORONTO_OPEN": lambda: _toronto(DATASET, download, day),
         "TORONTO_AWARDS": lambda: _toronto(TORONTO_AWARDS, download, day),
-        "CANADABUYS_NEW": lambda: _canada(CANADA_NEW, download),
-        "CANADABUYS_OPEN": lambda: _canada(CANADA_OPEN, download),
-        **{f"CANADABUYS_AWARDS_{name[:9]}": lambda name=name: _canada(name, download, True)
+        "CANADABUYS_NEW": lambda: _canada(CANADA_NEW, download, provinces=provinces),
+        "CANADABUYS_OPEN": lambda: _canada(CANADA_OPEN, download, provinces=provinces),
+        **{f"CANADABUYS_AWARDS_{name[:9]}": lambda name=name: _canada(name, download, True, provinces=provinces)
            for name in annual},
     }
+    if not include_toronto:
+        sources.pop("TORONTO_OPEN")
+        sources.pop("TORONTO_AWARDS")
     health, data = {}, {}
     with ThreadPoolExecutor(max_workers=4) as pool:
         pending = {name: pool.submit(fetch) for name, fetch in sources.items()}
@@ -260,7 +268,7 @@ def run(results, *, today=None, download=_download):
                   (day - dt.timedelta(days=45)).isoformat()}
     open_rows, fresh_rows = [], []
     used = set()
-    for source in ("TORONTO_OPEN", "CANADABUYS_OPEN", "CANADABUYS_NEW"):
+    for source in (("TORONTO_OPEN",) if include_toronto else ()) + ("CANADABUYS_OPEN", "CANADABUYS_NEW"):
         for row in sorted(data[source], key=lambda item: item.get("amendment_date", ""), reverse=True):
             if source == "CANADABUYS_NEW" and row["record_id"] in open_ids:
                 continue
