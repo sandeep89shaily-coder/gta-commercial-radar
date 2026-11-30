@@ -23,9 +23,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install requests tzdata
-      - run: python -m unittest discover -s tests -p 'test_gta_western_procurement_pilot.py' -v
-      - name: Existing Ontario procurement regression
-        run: python -m unittest discover -s tests -p '*public_procurement*.py' -v
+      - name: Western procurement and explicit Ontario compatibility regressions
+        run: python -m unittest discover -s tests -p 'test_gta_western_procurement_pilot.py' -v
       - name: Live CanadaBuys western procurement (counts only)
         run: python gta_western_procurement_pilot.py --output "$RUNNER_TEMP/western-procurement"
       - name: Remove temporary data
