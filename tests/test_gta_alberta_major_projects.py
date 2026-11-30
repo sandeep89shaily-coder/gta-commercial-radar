@@ -23,6 +23,10 @@ class MajorProjectTests(unittest.TestCase):
         self.assertEqual(second["1"]["first_observed_at"], "t1")
         self.assertEqual(second["1"]["procurement_state"], "UNVERIFIED")
 
+    def test_publisher_announced_stage(self):
+        self.assertTrue(parse(sample(stage="Announced"))["1"]["review_candidate"])
+        self.assertEqual(parse(sample(stage="Announced"))["1"]["source_event_date"], "")
+
     def test_closed_and_residential(self):
         self.assertFalse(parse(sample(stage="Completed"))["1"]["review_candidate"])
         self.assertFalse(parse(sample(sector="Residential"))["1"]["review_candidate"])
