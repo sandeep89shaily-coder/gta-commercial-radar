@@ -12,6 +12,20 @@ def filenames(day):
     return [CANADA_NEW,CANADA_OPEN]+[f"{y}-{y+1}-awardNotice-avisAttribution.csv"
             for y in range(year-(day.month==4 and day.day<=4),year+1)]
 
+def attest_downloads(source, today=None):
+    today=today or dt.date.today()
+    source=Path(source)
+    entries={}
+    for filename in filenames(today):
+        path=source/filename
+        if not path.is_file() or path.is_symlink() or not 0<path.stat().st_size<=MAX_DOWNLOAD:
+            raise ValueError("Missing or excessive official download: "+filename)
+        entries[filename]={"source_url":CANADA_BASE+filename,
+                           "sha256":hashlib.sha256(path.read_bytes()).hexdigest()}
+    manifest=dict(download_method="OPERATOR_OFFICIAL_DOWNLOAD",download_date=today.isoformat(),files=entries)
+    (source/"canadabuys_manifest.json").write_text(json.dumps(manifest,indent=2),encoding="utf-8")
+    return manifest
+
 def local_import(source, output, today=None):
     today=today or dt.date.today()
     source=Path(source).resolve()
@@ -54,7 +68,10 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--input",type=Path,required=True)
     p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--attest-official-download",action="store_true",help="Use only if you manually downloaded all official files today")
     args=p.parse_args()
+    if args.attest_official_download:
+        attest_downloads(args.input)
     result=local_import(args.input,args.output)
     print(json.dumps(result,indent=2))
     raise SystemExit(0 if result["status"]=="COLLECTED" else 1)
