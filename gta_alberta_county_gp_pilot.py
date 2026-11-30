@@ -20,9 +20,14 @@ def fetch(today, download=read_response, robots=check_robots):
     meta = json.loads(download(LAYER,params={"f":"json"}))
     report = validate(meta)
     types = {f.get("name"):f.get("type") for f in meta.get("fields",[])}
-    if (not report["pagination_supported"] or "dateFieldsTimeReference" not in meta
-            or report["date_reference"] is not None or types.get("GLOBALID") != "esriFieldTypeGlobalID"):
-        raise ValueError("County pagination, GUID or UTC date reference requires review")
+    if not report["pagination_supported"]:
+        raise ValueError("County pagination unsupported")
+    if report["date_reference"] is not None:
+        raise ValueError("County explicit date reference requires review: "+repr(report["date_reference"]))
+    # Older MapServer versions may omit the reference property entirely.
+    # Preserve both UTC and local day and do not publish any date until confirmed.
+    if types.get("GLOBALID") not in ("esriFieldTypeGlobalID", "esriFieldTypeGUID"):
+        raise ValueError("County GLOBALID type requires review: "+repr(types.get("GLOBALID")))
     # Esri documents null reference as UTC. Include one extra day so timezone
     # differences do not truncate the intended local lookback.
     start = today-dt.timedelta(days=90)
