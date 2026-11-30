@@ -38,6 +38,8 @@ def fetch(today, download=read_response, robots=check_robots):
         return n
     expected = count()
     rows, seen = [], set()
+    problems = defaultdict(int)
+    missing_fields = defaultdict(int)
     for offset in range(0,expected,250):
         params = dict(f="json",where=where,outFields=",".join(SELECT),returnGeometry="false",
                       orderByFields="unquieid ASC,ESRI_OID ASC",resultOffset=offset,resultRecordCount=250)
@@ -48,12 +50,23 @@ def fetch(today, download=read_response, robots=check_robots):
         for feature in batch:
             a = feature.get("attributes",{})
             key = (clean(a.get("unquieid")), a.get("ESRI_OID"))
-            if not set(SELECT).issubset(a) or not key[0] or type(key[1]) is not int or key in seen:
-                raise ValueError("County row-key completeness or uniqueness failure")
-            seen.add(key)
-            rows.append({k:a[k] for k in SELECT})
+            missing = set(SELECT)-set(a)
+            for field in missing:
+                missing_fields[field] += 1
+            if not key[0]:
+                problems["blank_unquieid"] += 1
+            if type(key[1]) is not int:
+                problems["noninteger_oid_"+type(key[1]).__name__] += 1
+            if type(key[1]) is int:
+                if key in seen:
+                    problems["duplicate_composite"] += 1
+                seen.add(key)
+            if not missing and key[0] and type(key[1]) is int:
+                rows.append({k:a[k] for k in SELECT})
     if count()!=expected:
         raise ValueError("County snapshot count changed")
+    if problems or missing_fields:
+        raise ValueError("County row-key diagnostics: "+json.dumps(dict(expected=expected,problems=dict(problems),missing_fields=dict(missing_fields)),sort_keys=True))
     return rows
 
 
