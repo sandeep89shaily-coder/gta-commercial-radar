@@ -159,7 +159,7 @@ def parse_red_deer_csv(raw, start):
     reader = csv.DictReader(io.StringIO(raw.decode("utf-8-sig"), newline=""), strict=True)
     required = {"PermitNumber", "PermitDate", "Description", "Address", "Status", "Type", "SubType", "Value"}
     if not required.issubset(reader.fieldnames or ()):
-        raise ValueError("Red Deer CSV schema drift")
+        raise ValueError("Red Deer CSV schema drift; recognized header names: " + repr([h for h in (reader.fieldnames or []) if re.fullmatch(r"[A-Za-z][A-Za-z0-9_ ]{0,63}", h)][:50]))
     rows = []
     seen = set()
     for item in reader:
