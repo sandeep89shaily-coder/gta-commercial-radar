@@ -1,6 +1,6 @@
 import datetime as dt
 import unittest
-from gta_alberta_research_queue import major_queue, municipal_queue
+from gta_alberta_research_queue import major_queue, municipal_queue, require_current
 
 class AlbertaResearchQueueTests(unittest.TestCase):
     def test_announced_industrial_priority(self):
@@ -22,3 +22,11 @@ class AlbertaResearchQueueTests(unittest.TestCase):
                                {"calgary_development"}, dt.date(2026,11,30))
         self.assertEqual(len(rows), 1)
         self.assertEqual(rows[0]["procurement_state"], "UNVERIFIED")
+
+    def test_stale_snapshot_held(self):
+        today = dt.date(2026, 11, 30)
+        require_current({"observed_at": "2026-11-30T22:30:00+00:00"}, today)
+        with self.assertRaises(ValueError):
+            require_current({"observed_at": "2026-11-30T01:00:00+00:00"}, today)
+        with self.assertRaises(ValueError):
+            require_current({"observed_at": "2026-11-30T12:00:00"}, today)
