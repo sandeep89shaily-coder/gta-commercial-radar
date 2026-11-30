@@ -15,14 +15,22 @@ def key(value):
     return " ".join(re.sub(r"[^a-z0-9]+", " ", str(value or "").casefold()).split())
 
 def inspect(raw):
-    reader = csv.DictReader(io.StringIO(raw.decode("utf-8-sig"), newline=""), strict=True)
+    try:
+        decoded, encoding = raw.decode("utf-8-sig"), "utf-8-sig"
+    except UnicodeDecodeError:
+        # Observed non-UTF8 byte A0 in the official export. Strict Windows-1252
+        # fallback for structural counts only; not a publisher-confirmed encoding.
+        decoded, encoding = raw.decode("cp1252"), "cp1252_unconfirmed"
+    reader = csv.DictReader(io.StringIO(decoded, newline=""), strict=True)
     names = {key(k): k for k in reader.fieldnames or []}
     required = {"case number", "case type", "municipality", "received date", "decision date", "municipal address"}
+    if len(names) != len(reader.fieldnames or []):
+        raise ValueError("Duplicate normalized CSV headers")
     if not required.issubset(names):
         raise ValueError("Provincial CSV schema requires review: "+repr(sorted(names)))
     hits, dated, total = Counter(), Counter(), 0
     for row in reader:
-        if None in row:
+        if None in row or any(row[k] is None for k in names.values()):
             raise ValueError("Malformed provincial CSV row")
         total += 1
         municipality = key(row[names["municipality"]])
@@ -31,7 +39,7 @@ def inspect(raw):
                 hits[target] += 1
                 if row[names["received date"]]:
                     dated[target] += 1
-    return dict(status="SCHEMA_OBSERVED", rows=total, headers=sorted(names),
+    return dict(status="SCHEMA_OBSERVED", encoding=encoding, rows=total, headers=sorted(names),
                 target_municipality_exact_label_counts={t:hits[t] for t in TARGETS},
                 target_received_date_populated={t:dated[t] for t in TARGETS},
                 source=CATALOGUE, scope="Ministry approval authority only",
