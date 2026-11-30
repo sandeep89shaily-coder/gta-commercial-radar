@@ -6,6 +6,7 @@ on:
     paths:
       - 'gta_alberta_municipal_pilot.py'
       - 'gta_alberta_csv_diagnostic.py'
+      - 'gta_alberta_major_projects.py'
       - 'tests/test_gta_alberta*.py'
       - '.github/workflows/alberta-pilot-validation.yml'
 permissions:
@@ -42,6 +43,12 @@ jobs:
       - name: Official CSV source diagnostics (schemas and counts only)
         if: success() || failure()
         run: python gta_alberta_csv_diagnostic.py --output "$RUNNER_TEMP/alberta-csv"
+      - name: Official Lethbridge mapped pilot (counts only)
+        if: success() || failure()
+        run: python gta_alberta_municipal_pilot.py --output "$RUNNER_TEMP/alberta-lethbridge" --source lethbridge_development --source lethbridge_building
+      - name: Provincial major project lifecycle (counts only)
+        if: success() || failure()
+        run: python gta_alberta_major_projects.py --output "$RUNNER_TEMP/alberta-major"
       - name: Remove temporary source records
         if: always()
-        run: rm -rf "$RUNNER_TEMP/alberta-calgary" "$RUNNER_TEMP/alberta-edmonton" "$RUNNER_TEMP/alberta-red-deer" "$RUNNER_TEMP/alberta-csv"
+        run: rm -rf "$RUNNER_TEMP/alberta-calgary" "$RUNNER_TEMP/alberta-edmonton" "$RUNNER_TEMP/alberta-red-deer" "$RUNNER_TEMP/alberta-csv" "$RUNNER_TEMP/alberta-lethbridge" "$RUNNER_TEMP/alberta-major"
