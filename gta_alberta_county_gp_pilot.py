@@ -37,7 +37,7 @@ def fetch(today, download=read_response, robots=check_robots):
             raise ValueError("Invalid county recent count")
         return n
     expected = count()
-    rows, seen = [], set()
+    rows, seen = [], {}
     problems = defaultdict(int)
     missing_fields = defaultdict(int)
     for offset in range(0,expected,250):
@@ -57,12 +57,17 @@ def fetch(today, download=read_response, robots=check_robots):
                 problems["blank_unquieid"] += 1
             if type(key[1]) is not int:
                 problems["noninteger_oid_"+type(key[1]).__name__] += 1
-            if type(key[1]) is int:
-                if key in seen:
-                    problems["duplicate_composite"] += 1
-                seen.add(key)
             if not missing and key[0] and type(key[1]) is int:
-                rows.append({k:a[k] for k in SELECT})
+                selected = {k:a[k] for k in SELECT}
+                if key in seen:
+                    # Ties can destabilize offset pagination. Only accept identical
+                    # repetitions when the entire result fits in one complete page.
+                    if expected > 250:
+                        problems["duplicate_across_paginated_snapshot"] += 1
+                    elif seen[key] != selected:
+                        problems["conflicting_composite"] += 1
+                seen[key] = selected
+                rows.append(selected)
     if count()!=expected:
         raise ValueError("County snapshot count changed")
     if problems or missing_fields:
@@ -114,7 +119,9 @@ def run(output,today):
         raw=fetch(today)
         rows,conflicts=research(raw,today)
         save_json(output/"COUNTY_GP_RESEARCH_ONLY.json",rows)
-        report=dict(status="OK",raw_recent_rows=len(raw),commercial_candidates=len(rows),
+        report=dict(status="OK",raw_recent_rows=len(raw),
+            identical_duplicate_rows=len(raw)-len({(clean(r["unquieid"]),r["ESRI_OID"]) for r in raw}),
+            commercial_candidates=len(rows),
             conflicting_permit_groups=conflicts,both_days_recent_candidates=sum(r["both_days_recent"] for r in rows),
             dated_five_day_candidates=0,verified_buyer_ready=0,publication=False)
     except Exception as e:
