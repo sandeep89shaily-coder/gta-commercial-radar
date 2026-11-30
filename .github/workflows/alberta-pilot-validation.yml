@@ -8,6 +8,7 @@ on:
       - 'gta_alberta_csv_diagnostic.py'
       - 'gta_alberta_major_projects.py'
       - 'gta_alberta_research_queue.py'
+      - 'gta_alberta_county_gp_diagnostic.py'
       - 'tests/test_gta_alberta*.py'
       - '.github/workflows/alberta-pilot-validation.yml'
 permissions:
@@ -54,6 +55,10 @@ jobs:
         if: success() || failure()
         run: |
           python gta_alberta_research_queue.py --output "$RUNNER_TEMP/alberta-queue" --major-dir "$RUNNER_TEMP/alberta-major" --municipal-dir "$RUNNER_TEMP/alberta-calgary" --municipal-dir "$RUNNER_TEMP/alberta-edmonton" --municipal-dir "$RUNNER_TEMP/alberta-red-deer" --municipal-dir "$RUNNER_TEMP/alberta-lethbridge"
+      - name: County of Grande Prairie official metadata and count diagnostic
+        if: success() || failure()
+        continue-on-error: true
+        run: python gta_alberta_county_gp_diagnostic.py
       - name: Remove temporary source records
         if: always()
         run: rm -rf "$RUNNER_TEMP/alberta-calgary" "$RUNNER_TEMP/alberta-edmonton" "$RUNNER_TEMP/alberta-red-deer" "$RUNNER_TEMP/alberta-csv" "$RUNNER_TEMP/alberta-lethbridge" "$RUNNER_TEMP/alberta-major" "$RUNNER_TEMP/alberta-queue"
