@@ -36,7 +36,7 @@ class AlbertaPilotTests(unittest.TestCase):
     def test_edmonton_approval_not_application(self):
         row = dict(city_file_number="ABC-1", permit_date="2026-11-29", description_of_development="Factory",
                    address="100 Industrial Road", status="Approved", permit_type="Major Development Permit")
-        normalized = pilot.normalize(pilot.SOURCES[2], row, self.today)
+        normalized = pilot.normalize(next(s for s in pilot.SOURCES if s["key"] == "edmonton_development"), row, self.today)
         self.assertEqual(normalized["date_basis"], "approval_date")
 
     def test_failure_keeps_state_and_excludes_stale_review(self):
@@ -73,6 +73,14 @@ class AlbertaPilotTests(unittest.TestCase):
         self.assertEqual(record["source_url"], "https://data.reddeer.ca/buildingpermits")
         with self.assertRaises(ValueError):
             pilot.parse_red_deer_csv(raw.replace(b"2026-11-29", b"11/12/2026"), self.today)
+
+    def test_calgary_land_use_keeps_industrial_zoning_signal(self):
+        source = next(s for s in pilot.SOURCES if s["key"] == "calgary_land_use")
+        raw = self.record(description="Land use redesignation", permittype="Land Use", proposedlud="I-G")
+        record = pilot.normalize(source, raw, self.today)
+        self.assertEqual(record["date_basis"], "land_use_application_date")
+        self.assertEqual(record["procurement_state"], "UNVERIFIED")
+        self.assertIsNone(pilot.normalize(source, dict(raw, proposedlud="R-CG"), self.today))
 
 
 if __name__ == "__main__":
