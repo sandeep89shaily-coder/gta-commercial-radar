@@ -13,9 +13,13 @@ python gta_alberta_municipal_pilot.py --output "%OUT%"
 set "MUNICIPAL=%ERRORLEVEL%"
 python gta_alberta_csv_diagnostic.py --output "%OUT%"
 set "CSV=%ERRORLEVEL%"
+python gta_alberta_major_projects.py --output "%OUT%"
+set "MAJOR=%ERRORLEVEL%"
 echo Municipal collector exit code: %MUNICIPAL%
 echo CSV diagnostic exit code: %CSV%
+echo Major projects exit code: %MAJOR%
 echo Results: "%OUT%"
 if not "%MUNICIPAL%"=="0" exit /b 1
 if not "%CSV%"=="0" exit /b 1
+if not "%MAJOR%"=="0" exit /b 1
 exit /b 0
