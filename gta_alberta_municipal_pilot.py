@@ -165,11 +165,21 @@ def parse_red_deer_csv(raw, start):
 
 
 def fetch_red_deer(source, start):
-    check_robots("https://data.reddeer.ca", (RED_META, RED_CSV))
-    meta = json.loads(read_response(RED_META, max_bytes=250_000))
-    if meta.get("name") != "Building Permits" or meta.get("geographicAreaCovered") != "Red Deer":
-        raise ValueError("Red Deer metadata identity mismatch")
-    return parse_red_deer_csv(read_response(RED_CSV, max_bytes=32_000_000, same_host_redirect=True), start)
+    try:
+        check_robots("https://data.reddeer.ca", (RED_META, RED_CSV))
+    except Exception as error:
+        raise ValueError(f"RED_DEER_ROBOTS: {error}") from error
+    try:
+        meta = json.loads(read_response(RED_META, max_bytes=250_000))
+        if meta.get("name") != "Building Permits" or meta.get("geographicAreaCovered") != "Red Deer":
+            raise ValueError("Red Deer metadata identity mismatch")
+    except Exception as error:
+        raise ValueError(f"RED_DEER_METADATA: {error}") from error
+    try:
+        raw = read_response(RED_CSV, max_bytes=32_000_000, same_host_redirect=True)
+        return parse_red_deer_csv(raw, start)
+    except Exception as error:
+        raise ValueError(f"RED_DEER_CSV: {error}") from error
 
 
 def fetch_rows(source, start, page_size=500, max_pages=60):
