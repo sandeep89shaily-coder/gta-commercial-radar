@@ -51,8 +51,8 @@ SOURCES = (
          value="CONSTRUCTIONVALUE", licence=LETH_LIC, kind="lethbridge_csv",
          source_url="https://gis.lethbridge.ca/OpenData/DataSets/BuildingPermits.csv"),
     dict(key="red_deer_building", city="Red Deer", host="data.reddeer.ca", dataset="buildingpermits",
-         id="PermitNumber", date="PermitDate", event="issue_date", desc="Description", address="Address",
-         status="Status", category=("Type", "SubType"), value="Value", licence=RED_LIC,
+         id="PermitNumber", date="PermitDate", event="issue_date", desc="Description", address="ADDRESS",
+         status="STATUS", category=("Type", "SubType"), value="Value", licence=RED_LIC,
          kind="red_deer_csv", source_url="https://data.reddeer.ca/buildingpermits"),
 )
 COMMERCIAL = re.compile(r"\b(industrial|commercial|warehouse|manufactur\w*|factory|processing plant|"
@@ -60,7 +60,7 @@ COMMERCIAL = re.compile(r"\b(industrial|commercial|warehouse|manufactur\w*|facto
                         r"distribution cent(?:er|re)|refrigeration|cold storage|workshop|pumping station|"
                         r"wastewater|mechanical room|shopping cent(?:er|re))\b", re.I)
 RESIDENTIAL = re.compile(r"\b(single (?:family|detached)|semi.detached|secondary suite|"
-                         r"garden suite|residential garage|single dwelling|duplex|house|townhouse)\b", re.I)
+                         r"garden suite|residential garage|single dwelling|duplex|house|townhouse|home[- ]based business|personal use only)\b", re.I)
 CLOSED = re.compile(r"\b(refused|cancelled|canceled|withdrawn|expired|rejected|completed)\b", re.I)
 
 
@@ -155,25 +155,68 @@ def check_robots(base, urls):
             raise ValueError("robots restriction")
 
 
+def csv_day_candidates(value):
+    """Return possible calendar dates; never silently assume slash date order."""
+    token = clean(value)
+    iso = re.fullmatch(r"(\d{4})[-/](\d{1,2})[-/](\d{1,2})(?:[ T].*)?", token)
+    if iso:
+        try:
+            return {"YMD": dt.date(*map(int, iso.groups()))}
+        except ValueError:
+            return {}
+    slash = re.fullmatch(r"(\d{1,2})[/-](\d{1,2})[/-](\d{4})(?:[ T].*)?", token)
+    if slash:
+        a, b, year = map(int, slash.groups())
+        possible = {}
+        for order, month, day in (("MDY", a, b), ("DMY", b, a)):
+            try:
+                possible[order] = dt.date(year, month, day)
+            except ValueError:
+                pass
+        return possible
+    for fmt in ("%d-%b-%Y", "%d %b %Y", "%b %d %Y", "%B %d, %Y"):
+        try:
+            return {"TEXT": dt.datetime.strptime(token, fmt).date()}
+        except ValueError:
+            pass
+    return {}
+
+
+def resolved_csv_dates(values):
+    possible = [csv_day_candidates(v) for v in values]
+    if any(not p for p in possible):
+        # Date fields only; emit the pattern, not any property or other row content.
+        invalid = next(clean(v) for v, p in zip(values, possible) if not p)
+        raise ValueError("unsupported CSV date pattern: " + re.sub(r"\d", "0", invalid)[:60])
+    slash = [p for p in possible if set(p) & {"MDY", "DMY"}]
+    orders = {"MDY", "DMY"}
+    for p in slash:
+        orders &= set(p)
+    if slash and not orders:
+        raise ValueError("conflicting slash date order")
+    if slash and len(orders) > 1 and any(len(set(p.values())) > 1 for p in slash):
+        raise ValueError("ambiguous slash date order; source documentation required")
+    order = sorted(orders)[0] if orders else None
+    return [p[order] if order in p else next(iter(p.values())) for p in possible]
+
+
 def parse_red_deer_csv(raw, start):
     reader = csv.DictReader(io.StringIO(raw.decode("utf-8-sig"), newline=""), strict=True)
-    required = {"PermitNumber", "PermitDate", "Description", "Address", "Status", "Type", "SubType", "Value"}
+    required = {"PermitNumber", "PermitDate", "Description", "ADDRESS", "STATUS", "Type", "SubType", "Value"}
     if not required.issubset(reader.fieldnames or ()):
         raise ValueError("Red Deer CSV schema drift; recognized header names: " + repr([h for h in (reader.fieldnames or []) if re.fullmatch(r"[A-Za-z][A-Za-z0-9_ ]{0,63}", h)][:50]))
+    items = [{k: item.get(k) for k in required} for item in reader]
+    dates = resolved_csv_dates([item["PermitDate"] for item in items])
     rows = []
     seen = set()
-    for item in reader:
-        date = day_of(item.get("PermitDate"))
-        # Only ISO dates are accepted until the live export's locale is verified.
-        if date is None:
-            raise ValueError("Red Deer non-ISO date requires format validation")
+    for item, date in zip(items, dates):
         if date < start:
             continue
         key = clean(item.get("PermitNumber"))
         if not key or key in seen:
             raise ValueError("Red Deer missing/duplicate permit identity")
         seen.add(key)
-        rows.append({k: item[k] for k in required})
+        rows.append(dict(item, PermitDate=date.isoformat()))
     return rows
 
 
@@ -201,14 +244,13 @@ def parse_lethbridge(source, raw, start):
                   source["status"], *source["category"], *([source["value"]] if "value" in source else [])))
     if not fields.issubset(reader.fieldnames or ()):
         raise ValueError("Lethbridge schema drift")
+    items = [{k: clean(item.get(k)) for k in fields} for item in reader]
+    dates = resolved_csv_dates([item[source["date"]] for item in items])
     rows = {}
-    for item in reader:
-        date = day_of(item.get(source["date"]))
-        if date is None:
-            raise ValueError("Lethbridge date format requires validation")
+    for row, date in zip(items, dates):
         if date < start:
             continue
-        row = {k: clean(item.get(k)) for k in fields}
+        row[source["date"]] = date.isoformat()
         key = row[source["id"]]
         if not key:
             raise ValueError("missing folder identity")
