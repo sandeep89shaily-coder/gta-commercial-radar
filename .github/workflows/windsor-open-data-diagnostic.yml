@@ -6,6 +6,8 @@ on:
     paths:
       - 'gta_windsor_open_data_diagnostic.py'
       - 'gta_windsor_open_data_pilot.py'
+      - 'gta_ontario_ministry_planning_diagnostic.py'
+      - 'tests/test_gta_ontario_ministry_planning_diagnostic.py'
       - 'tests/test_gta_windsor_open_data*.py'
       - '.github/workflows/windsor-open-data-diagnostic.yml'
 permissions:
@@ -30,3 +32,10 @@ jobs:
       - name: Remove temporary research rows
         if: always()
         run: rm -rf "$RUNNER_TEMP/windsor-pilot"
+      - name: Ontario provincial planning coverage tests
+        if: success() || failure()
+        run: python -m unittest discover -s tests -p 'test_gta_ontario_ministry_planning_diagnostic.py' -v
+      - name: Ontario ministry planning source coverage (counts only)
+        if: success() || failure()
+        continue-on-error: true
+        run: python gta_ontario_ministry_planning_diagnostic.py
