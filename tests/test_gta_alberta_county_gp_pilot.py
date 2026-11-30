@@ -24,11 +24,30 @@ class CountyGPPilotTests(unittest.TestCase):
     def test_legacy_metadata_and_date_gate(self):
         meta=dict(id=5,name="Development Permits",
                   fields=[dict(name=k,type=v) for k,v in FIELDS.items()]+
-                         [dict(name="GLOBALID",type="esriFieldTypeGUID")],
+                         [dict(name="unquieid",type="esriFieldTypeString"),dict(name="GLOBALID",type="esriFieldTypeString")],
                   advancedQueryCapabilities=dict(supportsPagination=True),maxRecordCount=1000)
         def download(url, **kwargs):
             return json.dumps(meta if url==LAYER else {"count":0}).encode()
         self.assertEqual(fetch(dt.date(2026,11,30),download=download,robots=lambda *args:None),[])
         meta["dateFieldsTimeReference"]={"timeZone":"Unknown"}
+        with self.assertRaises(ValueError):
+            fetch(dt.date(2026,11,30),download=download,robots=lambda *args:None)
+
+    def test_observed_keys_paginate_and_duplicate_fails(self):
+        meta=dict(id=5,name="Development Permits",
+                  fields=[dict(name=k,type=v) for k,v in FIELDS.items()]+
+                         [dict(name="unquieid",type="esriFieldTypeString")],
+                  advancedQueryCapabilities=dict(supportsPagination=True),maxRecordCount=1000)
+        item=dict(unquieid="permit-parcel-fixture",ESRI_OID=1,PermitNumber="TEST",
+                  Comments="Industrial warehouse",Type="DP",attIssueDate=1795900000000,
+                  FULLADDRESS="Example Road",MUNICIPALITY="County of Grande Prairie")
+        duplicate=False
+        def download(url,**kwargs):
+            if url==LAYER: data=meta
+            elif kwargs["params"].get("returnCountOnly"): data={"count":2}
+            else: data={"features":[{"attributes":item},{"attributes":dict(item,ESRI_OID=1 if duplicate else 2)}]}
+            return json.dumps(data).encode()
+        self.assertEqual(len(fetch(dt.date(2026,11,30),download=download,robots=lambda *args:None)),2)
+        duplicate=True
         with self.assertRaises(ValueError):
             fetch(dt.date(2026,11,30),download=download,robots=lambda *args:None)
