@@ -1,5 +1,5 @@
 import unittest
-from gta_london_vacant_land_pilot import research
+from gta_london_vacant_land_pilot import research, prioritize
 
 class LondonLandInventoryTests(unittest.TestCase):
     def test_inventory_only(self):
@@ -14,3 +14,10 @@ class LondonLandInventoryTests(unittest.TestCase):
         self.assertTrue(result[0]["construction_pending_signal"])
         self.assertEqual(result[0]["source_publication_date"],"")
         self.assertFalse(result[0]["publication"])
+
+    def test_priority_order(self):
+        base=dict(planning_district="Airport",site_plan_file_reference="",subdivision_file_reference="",
+                  construction_pending_signal=False,publication=False)
+        rows=[dict(base,inventory_feature_id=1),dict(base,inventory_feature_id=2,site_plan_file_reference="SP-TEST"),
+              dict(base,inventory_feature_id=3,construction_pending_signal=True)]
+        self.assertEqual([r["inventory_feature_id"] for r in prioritize(rows)],[3,2])
