@@ -21,6 +21,7 @@ EDM_LIC = "https://www.edmonton.ca/sites/default/files/public-files/documents/We
 RED_LIC = "https://data.reddeer.ca/about"
 RED_CSV = "https://data.reddeer.ca/datasets/buildingpermits/download/csv"
 RED_META = "https://data.reddeer.ca/api/datasets/building-permits/metadata"
+LETH_LIC = "https://opendata.lethbridge.ca/pages/open-data-license"
 SOURCES = (
     dict(key="calgary_development", city="Calgary", host="data.calgary.ca", dataset="6933-unw5",
          id="permitnum", date="applieddate", event="application_date", desc="description", address="address",
@@ -39,6 +40,16 @@ SOURCES = (
     dict(key="edmonton_building", city="Edmonton", host="data.edmonton.ca", dataset="24uj-dj8v",
          id="row_id", date="issue_date", event="issue_date", desc="job_description", address="address",
          category=("job_category", "building_type", "work_type"), value="construction_value", licence=EDM_LIC),
+    dict(key="lethbridge_development", city="Lethbridge", host="gis.lethbridge.ca", dataset="DevelopmentPermits",
+         id="FOLDERNUMBER", date="APPLICATIONDATE", event="application_date", desc="REPORTCODE",
+         address="ADDRESS", status="FOLDERSTATUS", category=("FOLDERTYPE", "REPORTCODE"),
+         licence=LETH_LIC, kind="lethbridge_csv",
+         source_url="https://gis.lethbridge.ca/OpenData/DataSets/DevelopmentPermits.csv"),
+    dict(key="lethbridge_building", city="Lethbridge", host="gis.lethbridge.ca", dataset="BuildingPermits",
+         id="FOLDERNUMBER", date="APPLICATIONDATE", event="application_date", desc="STATSCANADABUILDINGCODEDESC",
+         address="ADDRESS", status="FOLDERSTATUS", category=("STATSCANADABUILDINGCODEDESC", "STATSCANADAWORKCODEDESC"),
+         value="CONSTRUCTIONVALUE", licence=LETH_LIC, kind="lethbridge_csv",
+         source_url="https://gis.lethbridge.ca/OpenData/DataSets/BuildingPermits.csv"),
     dict(key="red_deer_building", city="Red Deer", host="data.reddeer.ca", dataset="buildingpermits",
          id="PermitNumber", date="PermitDate", event="issue_date", desc="Description", address="Address",
          status="Status", category=("Type", "SubType"), value="Value", licence=RED_LIC,
@@ -88,6 +99,8 @@ def normalize(source, row, today):
                              if source["city"] == "Calgary" else
                              "Contains information licensed under the Open Government Licence – The City of Red Deer"
                              if source["city"] == "Red Deer" else
+                             "Contains information licensed under the City of Lethbridge - Open Data License."
+                             if source["city"] == "Lethbridge" else
                              "City of Edmonton Open Data; subject to City of Edmonton Open Data Terms of Use."),
                 procurement_state="UNVERIFIED", eligible_for_review=not bool(CLOSED.search(status)))
 
@@ -182,7 +195,34 @@ def fetch_red_deer(source, start):
         raise ValueError(f"RED_DEER_CSV: {error}") from error
 
 
+def parse_lethbridge(source, raw, start):
+    reader = csv.DictReader(io.StringIO(raw.decode("utf-8-sig"), newline=""), strict=True)
+    fields = set((source["id"], source["date"], source["desc"], source["address"],
+                  source["status"], *source["category"], *([source["value"]] if "value" in source else [])))
+    if not fields.issubset(reader.fieldnames or ()):
+        raise ValueError("Lethbridge schema drift")
+    rows = {}
+    for item in reader:
+        date = day_of(item.get(source["date"]))
+        if date is None:
+            raise ValueError("Lethbridge date format requires validation")
+        if date < start:
+            continue
+        row = {k: clean(item.get(k)) for k in fields}
+        key = row[source["id"]]
+        if not key:
+            raise ValueError("missing folder identity")
+        if key in rows and rows[key] != row:
+            raise ValueError("conflicting duplicate Lethbridge folder; review identity")
+        rows[key] = row
+    return list(rows.values())
+
+
 def fetch_rows(source, start, page_size=500, max_pages=60):
+    if source.get("kind") == "lethbridge_csv":
+        url = source["source_url"]
+        check_robots("https://gis.lethbridge.ca", (url,))
+        return parse_lethbridge(source, read_response(url, max_bytes=32_000_000), start)
     if source.get("kind") == "red_deer_csv":
         return fetch_red_deer(source, start)
     if source["key"] == "edmonton_building":
