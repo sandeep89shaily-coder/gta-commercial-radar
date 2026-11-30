@@ -33,3 +33,10 @@ Acceptance: verify robots, terms, API responses, field mapping, date basis, pagi
 CSV bytes inaccessible through browser retrieval; no field mappings invented. New `gta_alberta_csv_diagnostic.py` checks robots, bounded official downloads, CSV shape, row counts, header names and field population without exporting record values. Use only after confirming applicable licence/terms. `RUN_ALBERTA_PILOT.bat` runs five existing permit adapters and three diagnostic probes separately, default output Desktop/ALBERTA_PILOT_RESULTS. Do not count diagnostic probes as operational collectors.
 
 CI run 46522117462: inspected Ubuntu 3.11 job ran 1465 tests, four failures, one error, one skipped; same website and launcher failures as previous run, no reported Alberta failures. Two diagnostic tests added subsequently, pending CI. Live validation remains outstanding. Ontario unchanged.
+
+
+## Calgary land-use and live validation
+
+Official source https://data.calgary.ca/Business-and-Economic-Activity/Land-Use-Redesignation-Applications/33vi-ew4s ; city metadata confirms permitnum, applieddate, description, address, statuscurrent, permittype and proposedlud. New adapter recognizes industrial zoning signals as well as commercial descriptions; not an established project or open contract. Source date is land-use application date. Open Calgary terms https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa permit commercial reuse with attribution and exclusions. Red Deer metadata and advertised columns verified, CSV bytes still unverified. Edmonton open data terms apply; redistribution remains held pending compliance.
+
+CI run 46522761716: inspected Linux job 1467 tests, 4 failures, 1 error, 1 skipped, unchanged unrelated tests. New land-use test added thereafter. Added branch-scoped Alberta pilot validation workflow with targeted tests, separate official-host live Calgary/Edmonton/Red Deer runs, read-only repository permissions, no API keys, no artifacts or project records uploaded, temporary output removed. Results pending; live source status must be checked. The workflow is not a production schedule. Ontario remains untouched.
