@@ -19,3 +19,17 @@ Red Deer terms explicitly allow commercial use with attribution, excluding perso
 Initial repository test run 46519717633: syntax succeeded; inspected Ubuntu job ran 1464 tests, 4 failures, 1 error, 1 skipped. Reported failures concerned existing website contact/asset/map validation and launcher mock, not Alberta tests. Red Deer added afterwards; recheck its own tests and all CI results. Do not disable existing safeguards to pass CI.
 
 Acceptance: verify robots, terms, API responses, field mapping, date basis, pagination, duplicates, source counts, dated sample records, independent evidence, and Windows output before promotion. Run locally with python gta_alberta_municipal_pilot.py --output ALBERTA_PILOT (requests and tzdata required). No automatic publication. 
+
+
+## Follow-up — official resources and CSV diagnostic
+
+- Lethbridge development: https://gis.lethbridge.ca/OpenData/DataSets/DevelopmentPermits.csv (daily outcome data; not necessarily applications still pending). Catalogue ID f725a98ee2e8403b9572d6e5b8453e7a.
+- Lethbridge building: https://gis.lethbridge.ca/OpenData/DataSets/BuildingPermits.csv (daily building permits and applications, excludes trade permits). Catalogue ID 1c9fc1bb0b9a4f9ca2d631c1a7ed6a67. City's open data licence requires review.
+- Major projects: https://open.alberta.ca/dataset/3e4efd44-7a00-46d1-9c7c-171028a01066/resource/b69a4239-06fb-4e02-b011-7de59ced8fa3/download/majorprojects.csv (official catalogue lists CSV under Alberta open licence; inspect actual schema, currency, stage and project identifiers). Methodology https://majorprojects.alberta.ca/methodology. Do not convert inventory additions/changes into dated procurement leads.
+- Energy regulator application notices: https://webapps.aer.ca/pnoa ; decisions https://webapps.aer.ca/pod ; https://www.aer.ca/applications-and-notices/application-status-and-notices . Searchable application number, company, date and scope. Research exact allowed reuse, public export and date semantics before automated collection. No automated adapter yet.
+- Provincial environmental assessments: https://www.alberta.ca/environmental-impact-assessments-current-projects . Research permitted collection of specific dated project documents. No automated adapter yet.
+- Industrial Heartland EPEA application pathway: https://www.aer.ca/applications-and-notices/application-processes/environmental-protection-and-enhancement-act-and-water-act-application-projects . This is a regulatory source, not an open bid register.
+
+CSV bytes inaccessible through browser retrieval; no field mappings invented. New `gta_alberta_csv_diagnostic.py` checks robots, bounded official downloads, CSV shape, row counts, header names and field population without exporting record values. Use only after confirming applicable licence/terms. `RUN_ALBERTA_PILOT.bat` runs five existing permit adapters and three diagnostic probes separately, default output Desktop/ALBERTA_PILOT_RESULTS. Do not count diagnostic probes as operational collectors.
+
+CI run 46522117462: inspected Ubuntu 3.11 job ran 1465 tests, four failures, one error, one skipped; same website and launcher failures as previous run, no reported Alberta failures. Two diagnostic tests added subsequently, pending CI. Live validation remains outstanding. Ontario unchanged.
