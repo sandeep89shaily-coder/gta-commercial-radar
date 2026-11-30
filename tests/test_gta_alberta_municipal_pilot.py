@@ -110,6 +110,17 @@ class AlbertaPilotTests(unittest.TestCase):
                 pilot.read_response("https://data.edmonton.ca/test")
             self.assertEqual(get.call_count, 1)
 
+    def test_lethbridge_building_classification_not_invented_scope(self):
+        source = next(s for s in pilot.SOURCES if s["key"] == "lethbridge_building")
+        raw = ("FOLDERNUMBER,APPLICATIONDATE,ADDRESS,FOLDERSTATUS,STATSCANADABUILDINGCODEDESC,STATSCANADAWORKCODEDESC,CONSTRUCTIONVALUE\n"
+               "BP-1,2026-11-29,100 Industrial Road,Issued,Industrial Warehouse,New Construction,500000\n").encode()
+        rows = pilot.parse_lethbridge(source, raw, self.today - dt.timedelta(days=89))
+        self.assertEqual(len(rows), 1)
+        record = pilot.normalize(source, rows[0], self.today)
+        self.assertEqual(record["description"], "Industrial Warehouse")
+        self.assertEqual(record["date_basis"], "application_date")
+        self.assertEqual(record["procurement_state"], "UNVERIFIED")
+
 
 if __name__ == "__main__":
     unittest.main()
