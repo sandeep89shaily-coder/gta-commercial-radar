@@ -1,0 +1,21 @@
+@echo off
+setlocal
+cd /d "%~dp0"
+set "OUT=%USERPROFILE%\Desktop\ALBERTA_PILOT_RESULTS"
+if not "%~1"=="" set "OUT=%~1"
+echo Alberta pilot - no website publication or AI calls
+python -c "import requests; from zoneinfo import ZoneInfo; ZoneInfo('America/Edmonton')"
+if errorlevel 1 (
+ echo Missing Python dependencies. Install requests and tzdata in the existing Radar Python environment.
+ exit /b 1
+)
+python gta_alberta_municipal_pilot.py --output "%OUT%"
+set "MUNICIPAL=%ERRORLEVEL%"
+python gta_alberta_csv_diagnostic.py --output "%OUT%"
+set "CSV=%ERRORLEVEL%"
+echo Municipal collector exit code: %MUNICIPAL%
+echo CSV diagnostic exit code: %CSV%
+echo Results: "%OUT%"
+if not "%MUNICIPAL%"=="0" exit /b 1
+if not "%CSV%"=="0" exit /b 1
+exit /b 0
