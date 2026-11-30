@@ -21,3 +21,14 @@ class OntarioMinistryDiagnosticTests(unittest.TestCase):
         self.assertEqual(result["encoding"], "cp1252_unconfirmed")
         self.assertEqual(result["target_municipality_exact_label_counts"]["london"], 1)
         self.assertEqual(result["project_records_retained"], 0)
+
+    def test_duplicate_unused_headers_allowed(self):
+        raw = b"Case Number,Case Type,Municipality,Received Date,Decision Date,Municipal Address,Unused,Unused\n1,Plan,London,2026-11-28,,Example Road,A,B\n"
+        result = inspect(raw)
+        self.assertEqual(result["ignored_duplicate_headers"], ["unused"])
+        self.assertEqual(result["target_municipality_exact_label_counts"]["london"], 1)
+
+    def test_duplicate_required_headers_held(self):
+        raw = b"Case Number,Case Type,Municipality,Municipality,Received Date,Decision Date,Municipal Address\n1,Plan,London,Windsor,2026-11-28,,Example Road\n"
+        with self.assertRaises(ValueError):
+            inspect(raw)
