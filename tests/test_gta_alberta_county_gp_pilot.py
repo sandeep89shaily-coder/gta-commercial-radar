@@ -33,7 +33,7 @@ class CountyGPPilotTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             fetch(dt.date(2026,11,30),download=download,robots=lambda *args:None)
 
-    def test_observed_keys_paginate_and_duplicate_fails(self):
+    def test_observed_keys_identical_duplicates_and_conflicts(self):
         meta=dict(id=5,name="Development Permits",
                   fields=[dict(name=k,type=v) for k,v in FIELDS.items()]+
                          [dict(name="unquieid",type="esriFieldTypeString")],
@@ -42,12 +42,17 @@ class CountyGPPilotTests(unittest.TestCase):
                   Comments="Industrial warehouse",Type="DP",attIssueDate=1795900000000,
                   FULLADDRESS="Example Road",MUNICIPALITY="County of Grande Prairie")
         duplicate=False
+        conflict=False
         def download(url,**kwargs):
             if url==LAYER: data=meta
             elif kwargs["params"].get("returnCountOnly"): data={"count":2}
-            else: data={"features":[{"attributes":item},{"attributes":dict(item,ESRI_OID=1 if duplicate else 2)}]}
+            else: data={"features":[{"attributes":item},{"attributes":dict(item,ESRI_OID=1 if duplicate else 2,FULLADDRESS="Conflict" if conflict else item["FULLADDRESS"])}]}
             return json.dumps(data).encode()
         self.assertEqual(len(fetch(dt.date(2026,11,30),download=download,robots=lambda *args:None)),2)
         duplicate=True
-        with self.assertRaises(ValueError):
+        raw=fetch(dt.date(2026,11,30),download=download,robots=lambda *args:None)
+        self.assertEqual(len(raw),2)
+        self.assertEqual(raw[0],raw[1])
+        conflict=True
+        with self.assertRaisesRegex(ValueError,"conflicting_composite"):
             fetch(dt.date(2026,11,30),download=download,robots=lambda *args:None)
