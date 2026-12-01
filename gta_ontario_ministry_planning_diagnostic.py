@@ -54,7 +54,9 @@ def inspect(raw):
                 target_municipality_exact_label_counts={t:hits[t] for t in TARGETS},
                 target_received_date_populated={t:dated[t] for t in TARGETS},
                 source=CATALOGUE, scope="Ministry approval authority only",
-                publication=False, project_records_retained=0)
+                publication=False, project_records_retained=0,
+                source_class="HISTORICAL_ONLY", catalogue_date_range_end="2015-07-12",
+                catalogue_last_updated="2016-02-23", eligible_for_current_feed=False)
 
 def probe():
     check_robots(HOST, (URL,))
