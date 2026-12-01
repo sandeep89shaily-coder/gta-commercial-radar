@@ -62,8 +62,7 @@ def parse(city,text,source_url=None):
             if re.match(r"^(?:#|\[Button:|Contact\b)",line,re.I):
                 break
             block.append(line)
-        # New and legacy subdivision ID spelling identify the same file.
-        add([re.sub(r"^SC-","S-C-",x,flags=re.I) for x in CLA.findall(" ".join(block))])
+        add(CLA.findall(" ".join(block)))
     frequency={}
     for ids in records:
         for ident in ids:
