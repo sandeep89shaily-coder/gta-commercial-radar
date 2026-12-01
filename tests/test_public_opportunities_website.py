@@ -142,6 +142,14 @@ class PublicOpportunityWebsite(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     check({**base, "records": [item]})
 
+    def test_site_vicinity_requires_location_limitation(self):
+        base = {"schema_version": 1, "window_days": 5, "published_on": "2026-11-22"}
+        candidate = row(map_latitude=43.7, map_longitude=-79.4, map_precision="site_vicinity", map_note="Approximate site only")
+        self.assertEqual(check({**base, "records": [candidate]})["records"], 1)
+        candidate.pop("map_note")
+        with self.assertRaisesRegex(ValueError, "MAP_LOCATION_LIMITATION_REQUIRED"):
+            check({**base, "records": [candidate]})
+
     def test_rejects_duplicate_and_unbounded_release(self):
         with self.assertRaises(ValueError):
             check({"schema_version": 1, "window_days": 5,
@@ -218,7 +226,7 @@ class PublicOpportunityWebsite(unittest.TestCase):
         self.assertIn("renderMap(filtered)", script)
         mapped = [r for r in feed["records"] if "map_latitude" in r]
         self.assertGreaterEqual(len(mapped), 20)
-        self.assertTrue(all(r.get("map_precision") in ("municipality", "address") and
+        self.assertTrue(all(r.get("map_precision") in ("municipality", "address", "site_vicinity") and
                             r.get("map_note") for r in mapped))
         self.assertGreaterEqual(sum(r.get("map_precision") == "address" for r in mapped), 4)
         self.assertTrue(all(41 <= r["map_latitude"] <= 57 and
