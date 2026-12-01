@@ -92,8 +92,8 @@
     var additional = "Source date basis: " + (rec.date_basis || "Unspecified source date");
     if (rec.company) additional += " · Organization mentioned: " + rec.company;
     body.appendChild(textEl("p", "op-card-more", additional));
+    if (rec.address) body.appendChild(textEl("p", "op-card-more", "Site: " + rec.address));
     if (rec.public_contact || rec.bid_deadline) {
-      if (rec.address) body.appendChild(textEl("p", "op-card-more", "Site: " + rec.address));
       if (rec.bid_deadline) body.appendChild(textEl("p", "op-card-more", "Bid deadline: " + rec.bid_deadline));
       if (rec.public_contact && validUrl(rec.contact_source_url)) {
         var contact = textEl("p", "op-card-more", "Public contact: " + rec.public_contact + " ");
@@ -104,6 +104,14 @@
         contact.appendChild(reference);
         body.appendChild(contact);
       }
+    }
+    if (!rec.public_contact) body.appendChild(textEl("p", "op-card-more", "Public project contact: not independently established."));
+    if (rec.address && rec.city && !Number.isFinite(rec.map_latitude)) {
+      var addressLink = textEl("a", "op-card-more", "Find listed address on map ↗");
+      addressLink.href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(rec.address + ", " + rec.city + ", Ontario, Canada");
+      addressLink.target = "_blank";
+      addressLink.rel = "noopener noreferrer";
+      body.appendChild(addressLink);
     }
     if (rec.supplier_follow_up) {
       body.appendChild(textEl("p", "op-card-more", "Supplier follow-up: " + rec.supplier_follow_up));
