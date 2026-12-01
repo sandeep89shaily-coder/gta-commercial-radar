@@ -3,7 +3,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from gta_comintel_local_ai import run, discover, source_rows, expansion_rows, EXPANSION_INPUT, CHAT, SEARCH, INPUTS
+from gta_comintel_local_ai import run, discover, source_rows, expansion_rows, targeted_expansion_evidence, EXPANSION_INPUT, CHAT, SEARCH, INPUTS
 
 class LocalResearchTests(unittest.TestCase):
     def test_bounded_search_and_dedup(self):
@@ -109,6 +109,33 @@ class LocalResearchTests(unittest.TestCase):
             self.assertEqual(status["expansion"]["fresh_rows"],2)
             self.assertEqual(status["qwen_calls"],1)
             self.assertFalse(status["verified_for_publication"])
+    def test_targeted_queries_linked_to_candidate_and_dedup(self):
+        rows=[
+            dict(id="R1",city="Ottawa",source_project_id="D07-12-26-0001",address_or_company_site_unverified="10 Example Road",input_file=EXPANSION_INPUT),
+            dict(id="R2",city="Welland",source_project_id="777",address_or_company_site_unverified="20 Example Road",input_file=EXPANSION_INPUT),
+            dict(id="R3",city="Welland",source_project_id="778",address_or_company_site_unverified="20 Example Road",input_file=EXPANSION_INPUT),
+            dict(id="R4",city="Toronto",source_project_id="other",input_file=INPUTS[0])]
+        calls=[]
+        def fake(url,body,key=None,timeout=90):
+            self.assertEqual(url,SEARCH)
+            self.assertNotIn("start_date",body)
+            calls.append(body["query"])
+            return {"results":[{"url":"https://example.com/detail","content":"Unverified scope evidence"},
+                               {"url":"http://example.com/reject","content":"unsafe URL"}]}
+        found,attempts,failures=targeted_expansion_evidence(rows,"test-secret",fake)
+        self.assertEqual((attempts,failures),(2,0))
+        self.assertIn("D07-12-26-0001",calls[0])
+        self.assertIn("20 Example Road",calls[1])
+        self.assertNotIn("777",calls[1])
+        self.assertEqual(set(found),{"R1","R2","R3"})
+        self.assertEqual(found["R3"][0]["id"],"T3-1")
+        self.assertEqual(found["R3"][0]["candidate_id"],"R3")
+        self.assertEqual(found["R3"][0]["match_state"],"SEARCH_MATCH_UNVERIFIED")
+        self.assertNotIn("test-secret",str(found))
+        def failure(*args,**kwargs):
+            raise OSError("provider unavailable")
+        self.assertEqual(targeted_expansion_evidence(rows,"secret",failure),({},1,1))
+
     def test_failure_and_stale_files(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp)
