@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import unittest
 from html.parser import HTMLParser
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "website"
@@ -23,7 +24,7 @@ class Capture(HTMLParser):
         if tag in ("link", "script"):
             src = d.get("src") or d.get("href") or ""
             if src.startswith("./"):
-                self.assets.append(src)
+                self.assets.append(urlsplit(src).path)
 
 class PremiumSiteTests(unittest.TestCase):
     def test_home_uses_actual_premium_theme_and_source_dossier(self):
