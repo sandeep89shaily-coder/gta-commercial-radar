@@ -13,7 +13,7 @@ from urllib.parse import urlsplit
 
 SOURCES={
  "Cornwall":("www.cornwall.ca","/en/news/posts/",r"\b(?:OPA|Z|A|B)-\d{1,3}-\d{2}\b"),
- "St. Thomas":("www.stthomas.ca","/business-development/planning-and-development/current-planning-applications/",r"\b(?:34-?T|34CDM)[- ]?\d{5}\b|\b[23]-\d{2}-\d{2}\b"),
+ "St. Thomas":("www.stthomas.ca","/business-development/planning-and-development/current-planning-applications/",r"\b(?:34-?T|34CDM)[- ]?\d{5}\b|\b[23]-\d{2}-\d{2}\b|\bSPC[- ]?\d{1,3}-\d{2}\b"),
  "Stratford":("www.stratford.ca","/live-here/building-and-planning-services/planning",r"\b(?:OPA|Z)\d{1,3}-\d{2}\b|\b31T\d{2}-\d{3}\b"),
  "Sault Ste. Marie":("saultstemarie.ca","/notice-",r"\bA-\d{1,3}-\d{2}-[A-Z]\b"),
  "Welland":("www.welland.ca","/news/posts/",r"\b(?:A|B|ZBA|OPA)-\d{1,4}-\d{2,4}\b"),
@@ -42,10 +42,13 @@ def parse(city,url,text,today):
     # Require explicit planning content immediately beneath such notice headings.
     cornwall_passing=(city=="Cornwall" and re.match(r"^NOTICE OF THE PASSING OF BY-LAW\b",heading,re.I))
     sault_meeting=(city=="Sault Ste. Marie" and re.match(r"^Notice of Application and Public Meeting\b",heading,re.I))
-    if not PLANNING.search(heading) and not ((cornwall_passing or sault_meeting) and PLANNING.search(" ".join(lines[1:12]))):
+    st_site_plan=(city=="St. Thomas" and re.match(r"^SPC[- ]?\d{1,3}-\d{2}\b",heading,re.I))
+    if not PLANNING.search(heading) and not st_site_plan and not ((cornwall_passing or sault_meeting) and PLANNING.search(" ".join(lines[1:12]))):
         return None
     # Only heading identifiers (not neighbouring entries, legal references or body-wide numbers).
     ids=sorted(set(re.sub(r"\s+","",x.upper().replace(")","").replace("#","")) for x in re.findall(pattern,lines[0],re.I)))
+    if st_site_plan:
+        ids=sorted(set(re.sub(r"^SPC-?","SPC-",x) if x.startswith("SPC") else x for x in ids))
     if register and not ids:
         return None
     dates=set()
