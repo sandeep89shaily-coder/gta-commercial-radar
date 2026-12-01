@@ -1,4 +1,4 @@
-"""Opt-in ComIntel local research sidecar. No collector/database/publication writes."""
+"""ComIntel daily local research, ported from the Nov 30 PowerShell preview. No collector/database/publication writes."""
 import argparse
 import csv
 import datetime as dt
@@ -46,7 +46,7 @@ def source_rows(results, day, not_before=None):
     rows, seen = [], set()
     for name in INPUTS:
         p = results / name
-        if not p.is_file() or p.is_symlink() or p.stat().st_size > 2_000_000:
+        if not p.is_file() or p.is_symlink():
             continue
         modified = dt.datetime.fromtimestamp(p.stat().st_mtime).astimezone()
         if modified.date() != day or (not_before and modified < not_before):
@@ -106,7 +106,7 @@ def run(results, output, key=None, day=None, not_before=None, call=post):
     day = day or dt.date.today()
     output.mkdir(parents=True, exist_ok=False)
     status = {"status": "STARTED", "date": day.isoformat(),
-              "model": MODEL, "verified_for_publication": False,
+              "requested_model": MODEL, "model": MODEL, "reported_models": [], "verified_for_publication": False,
               "verified_buyers": 0, "verified_open_packages": 0}
     def save():
         (output/"status.json").write_text(json.dumps(status, indent=2), encoding="utf-8")
@@ -133,7 +133,7 @@ def run(results, output, key=None, day=None, not_before=None, call=post):
             status["qwen_calls"] += 1
             save()
             response = call(CHAT, {"model": MODEL, "stream": False, "think": False,
-                "options": {"temperature": 0.1, "num_ctx": 8192, "num_predict": 900},
+                "options": {"temperature": 0.1, "num_ctx": 8192, "num_predict": 1600},
                 "messages": [{"role":"system","content": SYSTEM},
                     {"role":"user","content": "Research window: "+
                     (day-dt.timedelta(days=4)).isoformat()+" to "+day.isoformat()+
@@ -142,6 +142,12 @@ def run(results, output, key=None, day=None, not_before=None, call=post):
             text = str(response.get("message", {}).get("content") or "").strip()
             if not text:
                 raise ValueError("empty local response")
+            actual_model = str(response.get("model") or "")
+            if actual_model and actual_model not in status["reported_models"]:
+                status["reported_models"].append(actual_model)
+            status["generated_tokens"] = status.get("generated_tokens", 0) + int(response.get("eval_count") or 0)
+            status["prompt_tokens"] = status.get("prompt_tokens", 0) + int(response.get("prompt_eval_count") or 0)
+            status["generation_duration_ns"] = status.get("generation_duration_ns", 0) + int(response.get("eval_duration") or 0)
             reports.append(text)
             (output/"research.txt").write_text(
                 "UNVERIFIED INTERNAL RESEARCH ONLY\nCross-batch duplicates require review.\n\n"+
@@ -151,7 +157,7 @@ def run(results, output, key=None, day=None, not_before=None, call=post):
                 status["truncated_chunks"] = status.get("truncated_chunks", 0)+1
             save()
         status["status"] = ("PARTIAL_REVIEW_REQUIRED" if failures or not radar or
-                            (key and not sources) or status.get("truncated_chunks") else
+                            (key and not sources) or status.get("truncated_chunks") or status["missing_source_links"] else
                             "RESEARCH_READY_NOT_VERIFIED")
         return 0 if status["status"] == "RESEARCH_READY_NOT_VERIFIED" else 2
     except (OSError, ValueError, TypeError, AttributeError) as exc:
