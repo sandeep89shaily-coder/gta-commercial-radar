@@ -47,30 +47,32 @@ def run(results, workspace):
     for c in ("Ottawa","Kingston","Belleville","Thunder Bay"):
         status[c]["diagnostic"]=meta.get(c,tb.get(c,{}))
         status[c]["status"]="LIVE_RECORD_ACCESS_NOT_CONFIRMED"
-    # Ottawa source-specific review: official catalogue and OGL v2 plus a
-    # documented independent acquisition of the exact endpoint. The existing
-    # adapter still checks robots, schema, pagination and record consistency.
-    # Run in a new temporary directory; never promote previous output on failure.
+    # Ottawa and Kingston have dataset-specific open licence evidence.
+    # Belleville remains metadata-only pending explicit permission.
+    status["Belleville"]["status"]="PERMISSION_REQUIRED_NONCOMMERCIAL_TERMS"
+    status["Belleville"]["permission_contact"]="GIS@belleville.ca"
+    status["Belleville"]["terms_url"]="https://www.belleville.ca/council-and-administration/city-policies/terms-of-use/"
     live_rows=[]
-    with tempfile.TemporaryDirectory(prefix="ottawa-intake-") as tmp:
+    with tempfile.TemporaryDirectory(prefix="ontario-gis-intake-") as tmp:
         live=lane("Ottawa_live","gta_ontario_ottawa_kingston_pilot.py",
-                  ["--output",tmp,"--authorized-city","Ottawa"])
-        ott=live.get("Ottawa",{})
-        status["Ottawa"]["live_result"]=ott
-        try:
-            if ott.get("status")=="OK" and type(ott.get("source_rows")) is int and ott["source_rows"]>0:
-                rows=json.loads((Path(tmp)/"OTTAWA_PLANNING_RESEARCH_ONLY.json").read_text(encoding="utf-8"))
-                if not isinstance(rows,list) or any(not isinstance(r,dict) or r.get("city")!="Ottawa" or r.get("publication") is not False for r in rows):
-                    raise ValueError("Invalid Ottawa review output")
-                live_rows.extend(rows)
-                status["Ottawa"].update(status="LIVE_RECORDS_RETRIEVED_REVIEW_ONLY",live_collection=True,
-                    source_rows=ott["source_rows"],commercial_candidates=ott.get("commercial_candidates",0),
-                    scope_verification_queue=ott.get("scope_verification_queue",0))
-            else:
-                status["Ottawa"]["status"]="LIVE_ATTEMPT_HELD_OR_EMPTY"
-        except (OSError,ValueError,TypeError) as exc:
-            errors.append({"city":"Ottawa","error":str(exc)[:200]})
-            status["Ottawa"]["status"]="LIVE_OUTPUT_INVALID"
+                  ["--output",tmp,"--authorized-city","Ottawa","--authorized-city","Kingston"])
+        for city in ("Ottawa","Kingston"):
+            item=live.get(city,{})
+            status[city]["live_result"]=item
+            try:
+                if item.get("status")=="OK" and type(item.get("source_rows")) is int and item["source_rows"]>0:
+                    rows=json.loads((Path(tmp)/(city.upper()+"_PLANNING_RESEARCH_ONLY.json")).read_text(encoding="utf-8"))
+                    if not isinstance(rows,list) or any(not isinstance(r,dict) or r.get("city")!=city or r.get("publication") is not False for r in rows):
+                        raise ValueError("Invalid GIS review output")
+                    live_rows.extend(rows)
+                    status[city].update(status="LIVE_RECORDS_RETRIEVED_REVIEW_ONLY",live_collection=True,
+                        source_rows=item["source_rows"],commercial_candidates=item.get("commercial_candidates",0),
+                        scope_verification_queue=item.get("scope_verification_queue",0))
+                else:
+                    status[city]["status"]="LIVE_ATTEMPT_HELD_OR_EMPTY"
+            except (OSError,ValueError,TypeError) as exc:
+                errors.append({"city":city,"error":str(exc)[:200]})
+                status[city]["status"]="LIVE_OUTPUT_INVALID"
     write(out/"EXPANSION_LIVE_RECORDS_REVIEW_ONLY.json",live_rows)
     # Licensed Ontario research pilots; separate outputs, never merged as fresh leads.
     lane("Windsor","gta_windsor_open_data_pilot.py",["--output",out])
