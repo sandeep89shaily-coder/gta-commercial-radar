@@ -107,6 +107,14 @@ def run(results, workspace):
     if alternative_manifest.is_file():
         alternative_args.extend(["--approvals",alternative_manifest])
     alternative_documents=lane("alternative_documents","gta_ontario_alternative_documents.py",alternative_args)
+    # Shared document-intelligence lane for the entire existing 31+20 roster.
+    doc_args=["--output",out/"ALL_MUNICIPAL_DOCUMENTS"]
+    for flag,filename in (("--permissions","municipal_document_permissions.json"),
+                          ("--sources","municipal_document_additional_sources.json")):
+        if (root/filename).is_file():
+            doc_args.extend([flag,root/filename])
+    all_documents=lane("all_municipal_documents","gta_ontario_municipal_document_collector.py",doc_args)
+
     # Licensed Ontario research pilots; separate outputs, never merged as fresh leads.
     lane("Windsor","gta_windsor_open_data_pilot.py",["--output",out])
     lane("London","gta_london_vacant_land_pilot.py",["--output",out])
@@ -175,7 +183,8 @@ def run(results, workspace):
                 live_review_rows=len(live_rows),authorized_snapshot_rows=len(unique),
                 verified_first_publications=0,verified_buyers=0,publication=False,
                 lanes=lanes,coverage=list(status.values()),input_errors=errors,
-                infrastructure_reference=infrastructure,alternative_documents=alternative_documents)
+                infrastructure_reference=infrastructure,alternative_documents=alternative_documents,
+                all_municipal_documents=all_documents)
     # Use the existing municipal request generator, not a second contact registry.
     try:
         from gta_ggh_source_access_recovery import run as access_requests
