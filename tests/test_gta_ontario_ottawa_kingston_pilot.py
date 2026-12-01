@@ -45,5 +45,28 @@ class OttawaKingstonTests(unittest.TestCase):
             return json.dumps(result)
         self.assertEqual(len(fetch("Ottawa",authorized=True,download=download,robots=lambda *a:None)),2)
 
+
+class BellevilleTests(unittest.TestCase):
+    def test_belleville_mapping(self):
+        row=dict(Application_Number="A-26-1", Location="10 Industrial Road",
+                 Application_Type="Site Plan", Application_Status="Active",
+                 Proposal="Warehouse expansion", Date_Received=1000,
+                 Deemed_Complete_Date=2000, Public_Meeting_Date=None,
+                 Council_Date=None, Notice_of_Decision=None,
+                 File_Number="F-1", Common_File_Number="C-1",
+                 Project_Number="P-1", Gross_Floor_Area_SQ__M_="10000")
+        rows, conflicts=research("Belleville",[row,dict(row)])
+        self.assertEqual((len(rows),conflicts),(1,0))
+        self.assertEqual(rows[0]["source_reference_fields"]["Project_Number"],"P-1")
+        self.assertEqual(rows[0]["raw_source_dates"]["Date_Received"],1000)
+        self.assertEqual(rows[0]["source_publication_date"],"")
+        self.assertFalse(rows[0]["publication"])
+        self.assertEqual(rows[0]["rights_state"],"DATASET_SPECIFIC_REUSE_UNVERIFIED")
+        rows, conflicts=research("Belleville",[row,dict(row,Project_Number="P-2")])
+        self.assertEqual((len(rows),conflicts),(0,1))
+    def test_belleville_permission_gate(self):
+        with self.assertRaisesRegex(ValueError,"confirmation required"):
+            fetch("Belleville",download=lambda *a,**k:self.fail("network called"))
+
 if __name__=="__main__":
     unittest.main()
