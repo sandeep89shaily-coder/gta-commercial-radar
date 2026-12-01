@@ -2,6 +2,7 @@
 import datetime as dt
 import hashlib
 import json
+import os
 import tempfile
 import unittest
 import zipfile
@@ -107,6 +108,30 @@ class DatedManualResultsArchiveTests(unittest.TestCase):
             (folder/"MONDAY_FULL_RADAR_STATUS.json").write_text('{"mode":"wrong"}')
             with self.assertRaisesRegex(ValueError,"WRONG_RUN_MANIFEST_TYPE"):
                 archive.create(results)
+
+    def test_archive_distinguishes_retained_outputs_and_reports_run_metrics(self):
+        with tempfile.TemporaryDirectory() as td:
+            results=self._workspace(Path(td))
+            old=results/"LOCAL_QWEN_REVIEW"/"old"/"status.json"
+            old.parent.mkdir(parents=True)
+            old.write_text('{"status":"OLD"}')
+            os.utime(old,(1600000000,1600000000))
+            status=results/"MONDAY_FULL_RADAR"/"MONDAY_FULL_RADAR_STATUS.json"
+            m=json.loads(status.read_text())
+            m["ontario_expansion"]={"new_live_verified":2}
+            m["local_qwen"]={"status":"RESEARCH_READY_NOT_VERIFIED","radar_rows":12}
+            m["status"]="ALL_STAGES_RAN_WITH_SOURCE_WARNINGS_REVIEW_ONLY"
+            status.write_text(json.dumps(m))
+            result=archive.create(results)
+            with zipfile.ZipFile(result["archive"]) as z:
+                manifest=json.loads(z.read(archive.MANIFEST))
+                inv={row["path"]:row for row in manifest["file_inventory"]}
+                self.assertEqual(inv["GTA_RADAR_RESULTS/LOCAL_QWEN_REVIEW/old/status.json"]["run_file_provenance"],"RETAINED_PRE_RUN")
+                self.assertEqual(inv["GTA_RADAR_RESULTS/MONDAY_FULL_RADAR/MONDAY_FULL_RADAR_STATUS.json"]["run_file_provenance"],"WRITTEN_SINCE_RUN_START")
+                self.assertEqual(manifest["file_provenance_counts"]["RETAINED_PRE_RUN"],1)
+                self.assertEqual(manifest["desktop_run_summary"]["ontario_expansion"]["new_live_verified"],2)
+                self.assertEqual(manifest["desktop_run_summary"]["local_qwen"]["radar_rows"],12)
+                self.assertEqual(manifest["freshness_gate"],"FRESH_COLLECTION_EXECUTION_WITH_PARTIAL_SOURCES_NOT_VERIFIED")
 
     def test_same_second_never_overwrites_existing_review_zip(self):
         with tempfile.TemporaryDirectory() as td:
