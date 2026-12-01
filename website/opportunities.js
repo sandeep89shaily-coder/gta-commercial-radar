@@ -180,7 +180,7 @@
       if (state.sort === "city") {
         return a.city.localeCompare(b.city) || b.source_date.localeCompare(a.source_date);
       }
-      return b.source_date.localeCompare(a.source_date) || a.city.localeCompare(b.city);
+      return b.source_date.localeCompare(a.source_date);
     });
     renderMap(filtered);
     var target = byId("op-results");
