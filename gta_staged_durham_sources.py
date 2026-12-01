@@ -5,7 +5,7 @@ bounded snapshots, first-success baselines and changes in independent source
 ledgers. Does NOT enter sales lead pipelines. Never bypasses robots policy.
 """
 from __future__ import annotations
-import csv,datetime as dt,hashlib,json,re
+import argparse,csv,datetime as dt,hashlib,json,re
 from pathlib import Path
 from gta_disabled_feed_acceptance import fetch,field_matches,ROOT,AGENT
 import requests
@@ -107,12 +107,13 @@ def _csv(path,rows):
         w=csv.DictWriter(f,fieldnames=FIELDS)
         w.writeheader();w.writerows(rows)
 
-def run(results,*,today=None,sources=None,fetcher=None):
+def run(results,*,today=None,sources=None,fetcher=None,planning_only=False):
     root=Path(results);root.mkdir(parents=True,exist_ok=True)
     day=(today or dt.date.today()).isoformat()
     cfg=sources if sources is not None else json.loads((ROOT/"config/sources.json").read_text(encoding="utf-8"))
-    selected={s["id"]:s for s in cfg if s["id"] in SELECTED}
-    if set(selected)!=set(SELECTED):raise ValueError("MISSING_DURHAM_SOURCE_CONFIG")
+    wanted=SELECTED[:2] if planning_only else SELECTED
+    selected={s["id"]:s for s in cfg if s["id"] in wanted}
+    if set(selected)!=set(wanted):raise ValueError("MISSING_DURHAM_SOURCE_CONFIG")
     ledger=root/STATE
     state=json.loads(ledger.read_text(encoding="utf-8")) if ledger.exists() else {"schema":1,"sources":{}}
     if state.get("schema")!=1:raise ValueError("UNKNOWN_SOURCE_STATE_SCHEMA")
@@ -127,7 +128,7 @@ def run(results,*,today=None,sources=None,fetcher=None):
     ss=requests.Session();ss.trust_env=False
     ss.headers["User-Agent"]=AGENT
     reader=fetcher or (lambda url,params:fetch(ss,url,params))
-    for sid in SELECTED:
+    for sid in wanted:
         src=selected[sid]
         old=state["sources"].get(sid)
         # This feed is deliberately monthly; skip untouched same-month baselines.
@@ -181,3 +182,11 @@ def run(results,*,today=None,sources=None,fetcher=None):
         "warning":"Evidence-only monthly staging. Historical first successful fetch is baseline; sources need commercial scope verification."}
     (root/STATUS).write_text(json.dumps(result,indent=2),encoding="utf-8")
     return result
+
+
+if __name__=="__main__":
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output",type=Path,required=True)
+    parser.add_argument("--planning-only",action="store_true",help="Use a dedicated output directory for the two planning sources only")
+    args=parser.parse_args()
+    print(json.dumps(run(args.output,planning_only=args.planning_only),indent=2))
