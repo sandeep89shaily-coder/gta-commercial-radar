@@ -17,7 +17,8 @@ echo 3. Run the 8 additional regional municipal source lanes.
 echo 4. JOIN 16 + 8 into one 24-city project master, coverage and research Top 10.
 echo 5. Run industrial, activation, facility, Toronto and council research.
 echo 6. Check public tenders, funding, utility milestones and the lifecycle watchlist.
-echo 7. Preserve dated ZIP and review reports.
+echo 7. Run Ontario expansion research and report access holds for 20 additional cities.
+echo 8. Preserve dated ZIP and review reports.
 echo Use --no-paid-ai for a public-source run with paid AI disabled.
 echo.
 where py >nul 2>nul

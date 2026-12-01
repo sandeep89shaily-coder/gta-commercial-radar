@@ -1484,6 +1484,19 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
             "outreach_authorized": False,
         }
 
+    if not skip_collection and runner is None:
+        try:
+            from gta_ontario_expansion_daily import run as run_ontario_expansion
+            expansion = run_ontario_expansion(results, ws)
+            report["ontario_expansion"] = {k: expansion[k] for k in (
+                "status", "configured_total", "configured_new", "new_live_verified",
+                "authorized_snapshot_rows", "verified_first_publications", "verified_buyers")}
+        except Exception as exc:
+            report["ontario_expansion"] = {"status": "EXPANSION_FAILED",
+                                           "error": str(exc)[:200]}
+    else:
+        report["ontario_expansion"] = {"status": "NOT_RUN_HISTORICAL_OR_TEST_MODE"}
+
     passed = sum(x["status"] == "PASSED" for x in report["stages"])
     failed = [x["name"] for x in report["stages"]
               if x["status"] == "FAILED"]
@@ -1523,6 +1536,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
     has_warnings=bool(report["optional_source_warnings"]["optional_failed_stages"]
                       or report["optional_source_warnings"]["blocked_sources"]
                       or industrial_warnings
+                      or report.get("ontario_expansion", {}).get("status") == "PARTIAL_EXPANSION_RESEARCH_ONLY"
                       or report.get("combined_24_city_source_readiness", {}).get("blocked_city_names")
                       or any(report.get(key, {}).get("status") not in (None, "COLLECTED")
                              for key in ("public_procurement", "utility_milestones")))
@@ -1571,7 +1585,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
             "24_CITY_SOURCE_READINESS_AUDITED_PARTIAL_UNLESS_PROVEN")
     if not combined_success:
         print("RUN NOT COMPLETE: 24-city integration failed. See manifest.", flush=True)
-    return 0 if not failed and combined_success and source_audit_success and report["archive_status"] == "CREATED_REVIEW_ONLY" else 2
+    return 0 if not failed and combined_success and source_audit_success and report["archive_status"] == "CREATED_REVIEW_ONLY" and report["ontario_expansion"]["status"] != "EXPANSION_FAILED" else 2
 
 
 def main():
