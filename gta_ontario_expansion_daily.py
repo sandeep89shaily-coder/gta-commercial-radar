@@ -74,6 +74,14 @@ def run(results, workspace):
                 errors.append({"city":city,"error":str(exc)[:200]})
                 status[city]["status"]="LIVE_OUTPUT_INVALID"
     write(out/"EXPANSION_LIVE_RECORDS_REVIEW_ONLY.json",live_rows)
+    # Supplemental regional records are reference-only and never counted as full local coverage.
+    regional=lane("Durham_planning_reference","gta_staged_durham_sources.py",
+                  ["--output",out/"DURHAM_PLANNING_REFERENCE","--planning-only"])
+    status["Clarington"]["regional_reference"]={
+        "retained_rows":regional.get("clarington_regional_reference_rows",0),
+        "current_snapshot_rows":regional.get("clarington_current_snapshot_rows",0),
+        "source_statuses":regional.get("sources",[]),
+        "complete_local_coverage":False,"publication":False}
     # Licensed Ontario research pilots; separate outputs, never merged as fresh leads.
     lane("Windsor","gta_windsor_open_data_pilot.py",["--output",out])
     lane("London","gta_london_vacant_land_pilot.py",["--output",out])

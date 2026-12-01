@@ -19,7 +19,7 @@ class ExpansionTest(unittest.TestCase):
             self.assertEqual(next(c for c in r["coverage"] if c["city"]=="Belleville")["status"],"PERMISSION_REQUIRED_NONCOMMERCIAL_TERMS")
             self.assertEqual(r["authorized_snapshot_rows"],0)
             self.assertFalse(r["publication"])
-            self.assertEqual(call.call_count,5)
+            self.assertEqual(call.call_count,6)
             self.assertTrue((root/"results"/"ONTARIO_EXPANSION_REVIEW"/"EXPANSION_STATUS.json").exists())
     @patch("gta_ontario_expansion_daily.subprocess.run")
     def test_live_ottawa_count_and_output_are_independent_of_snapshot(self,call):
@@ -76,6 +76,23 @@ class ExpansionTest(unittest.TestCase):
             self.assertEqual(r["live_review_rows"],1)
             self.assertFalse(r["publication"])
             self.assertTrue(next(c for c in r["coverage"] if c["city"]=="Welland")["live_collection"])
+
+    @patch("gta_ontario_expansion_daily.subprocess.run")
+    def test_regional_reference_not_counted_as_municipal_live(self,call):
+        from types import SimpleNamespace
+        def fake(cmd,**kwargs):
+            if "gta_staged_durham_sources.py" in Path(cmd[1]).name:
+                self.assertIn("--planning-only",cmd)
+                return SimpleNamespace(returncode=0,stdout=json.dumps({"clarington_regional_reference_rows":21,"clarington_current_snapshot_rows":21,"sources":[{"source_id":"durham_planit_opa","status":"BASELINED"}]}))
+            return SimpleNamespace(returncode=0,stdout="{}")
+        call.side_effect=fake
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp); report=run(root/"results",root)
+            clarington=next(c for c in report["coverage"] if c["city"]=="Clarington")
+            self.assertEqual(clarington["regional_reference"]["current_snapshot_rows"],21)
+            self.assertFalse(clarington["live_collection"])
+            self.assertFalse(clarington["regional_reference"]["complete_local_coverage"])
+            self.assertEqual(report["new_live_verified"],0)
 
     @patch("gta_ontario_expansion_daily.subprocess.run")
     def test_unauthorized_snapshot_held(self,call):
