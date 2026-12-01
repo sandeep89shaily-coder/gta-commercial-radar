@@ -99,6 +99,32 @@ class ExpansionTest(unittest.TestCase):
             self.assertEqual(report["new_live_verified"],0)
 
     @patch("gta_ontario_expansion_daily.subprocess.run")
+    def test_provincial_references_not_counted_as_municipal_live_or_fresh(self,call):
+        from types import SimpleNamespace
+        for current in (True,False):
+            with self.subTest(current=current), tempfile.TemporaryDirectory() as tmp:
+                def fake(cmd,**kwargs):
+                    data={}
+                    if "gta_ontario_infrastructure_reference.py" in Path(cmd[1]).name:
+                        data=dict(status="COLLECTED_REFERENCE_ONLY" if current else "MONTHLY_ATTEMPT_ALREADY_RECORDED",
+                                  current_snapshot=current,city_counts={"Fort Erie":4,"Port Colborne":2,"Kingston":0,"Unknown":10,"Belleville":True})
+                    return SimpleNamespace(returncode=0,stdout=json.dumps(data))
+                call.side_effect=fake
+                root=Path(tmp); report=run(root/"results",root)
+                cities={v["city"]:v for v in report["coverage"]}
+                for city,count in (("Fort Erie",4),("Port Colborne",2),("Kingston",0)):
+                    ref=cities[city]["provincial_infrastructure_reference"]
+                    self.assertEqual(ref["retained_rows"],count)
+                    self.assertEqual(ref["current_snapshot_rows"],count if current else 0)
+                    self.assertFalse(ref["publication"])
+                    self.assertFalse(ref["complete_local_coverage"])
+                    self.assertFalse(cities[city]["live_collection"])
+                    self.assertEqual(cities[city]["records"],0)
+                self.assertNotIn("provincial_infrastructure_reference",cities["Belleville"])
+                self.assertEqual(report["new_live_verified"],0)
+                self.assertFalse(report["publication"])
+
+    @patch("gta_ontario_expansion_daily.subprocess.run")
     def test_approved_csv_alternatives_remain_snapshot_only(self,call):
         call.return_value.stdout="{}"
         call.return_value.returncode=0
