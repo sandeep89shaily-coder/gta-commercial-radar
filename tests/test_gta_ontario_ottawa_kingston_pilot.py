@@ -40,6 +40,16 @@ class OttawaKingstonTests(unittest.TestCase):
         self.assertFalse(records[0]["publication"])
         self.assertEqual(research("Ottawa",[dict(row,OBJECT_CURRENT_STATUS_EN="Withdrawn")])[0],[])
 
+    def test_ottawa_multi_parcel_retained(self):
+        row=dict(APPLICATION_NUMBER="A-3",ADDRESS_NUMBER_ROAD_NAME="1 Industrial Road",
+                 APPLICATION_TYPE_EN="Site Plan Control",OBJECT_CURRENT_STATUS_EN="Active",
+                 APPLICATION_DATE=1000,OBJECT_CURRENT_STATUS_DATE=2000)
+        rows, conflicts=research("Ottawa",[row,dict(row,ADDRESS_NUMBER_ROAD_NAME="2 Industrial Road")])
+        self.assertEqual((len(rows),conflicts),(1,0))
+        self.assertEqual(rows[0]["parcel_addresses"],["1 Industrial Road","2 Industrial Road"])
+        self.assertFalse(rows[0]["commercial_candidate"])
+        self.assertIn("Open Government Licence",rows[0]["attribution"])
+
     def test_pagination(self):
         row=dict(OBJECTID=1,APPLICATION_NUMBER="A-1",ADDRESS_NUMBER_ROAD_NAME="1 Industrial Road",
                  APPLICATION_TYPE_EN="Industrial",OBJECT_CURRENT_STATUS_EN="Active",
