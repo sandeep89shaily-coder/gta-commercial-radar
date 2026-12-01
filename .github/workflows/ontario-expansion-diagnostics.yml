@@ -1,7 +1,7 @@
 name: Ontario expansion source diagnostics
 on:
   push:
-    branches: ['feature/ontario-completion-20261130', 'feature/ottawa-operational-intake-20261201']
+    branches: ['feature/ontario-completion-20261130', 'feature/ottawa-operational-intake-20261201', 'feature/kingston-access-recovery-20261201']
   workflow_dispatch:
 permissions:
   contents: read
@@ -46,6 +46,17 @@ jobs:
           raw=fetch('Ottawa',authorized=True)
           rows,conflicts=research('Ottawa',raw)
           print(json.dumps(dict(source_rows=len(raw),review_rows=len(rows),commercial_candidates=sum(r['commercial_candidate'] for r in rows),scope_queue=sum(r['scope_verification_required'] for r in rows),conflicts=conflicts)))
+          assert raw, 'No live records retrieved'
+          PY
+      - name: Kingston live source acceptance (research only)
+        if: always()
+        run: |
+          python - <<'PY'
+          import json
+          from gta_ontario_ottawa_kingston_pilot import fetch,research
+          raw=fetch('Kingston',authorized=True)
+          rows,conflicts=research('Kingston',raw)
+          print(json.dumps(dict(source_rows=len(raw),review_rows=len(rows),conflicts=conflicts)))
           assert raw, 'No live records retrieved'
           PY
       - name: Ottawa Kingston Belleville operational schema validation
