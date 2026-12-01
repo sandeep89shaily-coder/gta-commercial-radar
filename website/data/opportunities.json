@@ -24,8 +24,8 @@
       "open_supplier_package_verified": false,
       "procurement_value_status": "Unawarded package value not established.",
       "supplier_follow_up": "Confirm current construction phase, remaining electrical, HVAC, loading and industrial fit-out work.",
-      "public_contact": "Business Point project/media page; request current project manager; no direct contact verified.",
-      "contact_source_url": "https://businesspoint.ca/media/"
+      "public_contact": "Jamshid Hussaini, President (company media); general office 416-510-3000; info@businesspoint.ca. Project manager and purchasing authority unverified.",
+      "contact_source_url": "https://businesspoint.ca/"
     },
     {
       "id": "toronto-development:26239417STE10MV",
@@ -49,7 +49,11 @@
       "procurement_value_status": "Unawarded package value not established.",
       "supplier_follow_up": "Potential 250 additional guest rooms, plumbing, HVAC, electrical, fire protection, FF&E and fit-out; confirm approvals and contracting.",
       "public_contact": "Hotel switchboard 416-343-1234; ask for engineering or development manager.",
-      "contact_source_url": "https://www.hyatt.com/hyatt-regency/en-US/torrt-hyatt-regency-toronto/hotel-info"
+      "contact_source_url": "https://www.hyatt.com/hyatt-regency/en-US/torrt-hyatt-regency-toronto/hotel-info",
+      "map_latitude": 43.6464799,
+      "map_longitude": -79.39171,
+      "map_precision": "site_vicinity",
+      "map_note": "Public building-location reference for existing Hyatt Regency, not exact work location."
     },
     {
       "id": "toronto-development:26251931STE04MV",
@@ -333,7 +337,7 @@
       "stage": "Funding announced; procurement status unconfirmed",
       "scope": "Expand facility and introduce advanced equipment. Potential workshop power, ventilation, lifting and fabrication machinery installation; quantities, construction schedule and equipment suppliers undisclosed.",
       "lane": "industrial_equipment",
-      "public_contact": "Public partner-directory contact FMorin@twinequipment.com; named role and direct number not verified.",
+      "public_contact": "Ottawa facility telephone 613-745-7095 (Fisher dealer listing); FMorin@twinequipment.com (Reading Truck partner directory). Project authority unverified.",
       "contact_source_url": "https://www.readingtruck.com/locations/twin-equipment-ltd/",
       "project_value_cad": 1666656,
       "project_value_basis": "Total project cost in federal backgrounder; not supplier spend.",
@@ -451,14 +455,14 @@
       "source_url": "https://ero.ontario.ca/notice/025-1379",
       "date_basis": "Environmental registry notice posting date",
       "stage": "Industrial sewage approval issued",
-      "scope": "Approved pond, ditch and swale infrastructure for proposed asphalt plant.",
+      "scope": "Industrial sewage approval for proposed asphalt plant stormwater infrastructure: wet pond, ditches and swales to regulate runoff before discharge via Smith Road roadside ditch toward Glenvale Creek. Earlier proposal also describes truck scale, scale house and material storage. Construction status and remaining contract packages unconfirmed.",
       "lane": "industrial_equipment",
-      "public_contact": "info@williamspaving.ca; general business contact",
+      "public_contact": "General office 613-546-0472; info@williamspaving.ca; named project manager not confirmed.",
       "contact_source_url": "https://www.williamspaving.ca/contact-us",
-      "map_latitude": 44.26,
-      "map_longitude": -76.62,
-      "map_precision": "municipality",
-      "map_note": "Kingston area reference; precise site pin not independently established.",
+      "map_latitude": 44.28948,
+      "map_longitude": -76.63183,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate project location from ERO notice map link; not an equipment installation point.",
       "supplier_follow_up": "Civil, drainage and stormwater contractors should confirm remaining work."
     },
     {
@@ -511,7 +515,9 @@
       "map_longitude": -81.26217,
       "map_precision": "site_vicinity",
       "map_note": "ERO approximate pit location; not an installation point.",
-      "supplier_follow_up": "Investigate dewatering, pumping and aggregate-handling requirements if approved."
+      "supplier_follow_up": "Investigate dewatering, pumping and aggregate-handling requirements if approved.",
+      "public_contact": "McCann Group general office 519-237-3647; company directory lists info@mccannredimix.ca in public hiring document; named project purchasing lead not verified.",
+      "contact_source_url": "https://themccanngroup.ca/"
     },
     {
       "approved_for_publication": true,
@@ -558,9 +564,10 @@
       "open_supplier_package_verified": false,
       "procurement_value_status": "Unawarded package value not established.",
       "supplier_follow_up": "Investigate civil works, steel structures, industrial utilities, process systems and material handling; no open package established.",
-      "public_contact": "Company inquiry page; request facility expansion lead; direct contact not verified.",
+      "public_contact": "Clean Soils Services general office 416-231-4333; info@cleansoils.ca; named project manager not established.",
       "contact_source_url": "https://cleansoils.ca/contact/",
-      "building_area_sqm": 4442
+      "building_area_sqm": 4442,
+      "building_area_basis": "Total proposed gross floor area in municipal site plan description, not completed space."
     },
     {
       "id": "toronto-development:25255399STE10MV",
@@ -1048,6 +1055,37 @@
       "contact_source_url": "https://collecdevmarkee.com/contact/",
       "public_contact": "Developer general inquiries info@collecdevmarkee.com; Tyndale University general office 416-226-6620, contact@tyndale.ca. Project purchasing authority unverified.",
       "supplier_follow_up": "Confirm latest phased site plan, servicing schedule and procurement with development team; do not assume construction has started."
+    },
+    {
+      "id": "canadabuys:ws6003769993-doc6003799161",
+      "title": "Research farm retrofit with walk-in refrigeration and standby power",
+      "city": "Jordan, Niagara",
+      "company": "Public Services and Procurement Canada",
+      "address": "Jordan Research Farm, Building 30",
+      "source_project_id": "EQ754-270345",
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6003769993-doc6003799161",
+      "source_date": "2026-11-27",
+      "date_basis": "Federal solicitation posting date",
+      "stage": "Open competitive RFP",
+      "observation": "CanadaBuys",
+      "scope": "Retrofit includes two walk-in refrigerators, mechanical and electrical upgrades, and a standby diesel generator.",
+      "lane": "industrial_equipment",
+      "approved_for_publication": true,
+      "rights_checked": true,
+      "source_checked": true,
+      "first_publication_verified": false,
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "public_contact": "Hiren Mehta, Supply Specialist / contracting authority · hiren.mehta@tpsgc-pwgsc.gc.ca · 416-200-8059. Confirm site-visit registration and tender questions directly with Hiren.",
+      "contact_source_url": "https://new.geds-sage.gc.ca/en/GEDS/",
+      "supplier_follow_up": "Check the refrigeration, standby power and electrical bid scope. Register with Hiren Mehta for the optional Dec. 10 site visit at 10 a.m. ET.",
+      "bid_deadline": "Dec. 18, 2 p.m. ET",
+      "map_latitude": 43.14,
+      "map_longitude": -79.39,
+      "map_precision": "municipality",
+      "map_note": "Jordan / Niagara area; pin is approximate, not an exact building coordinate.",
+      "procurement_value_status": "Not disclosed in the reviewed public source",
+      "equipment_quantity_summary": "Two walk-in refrigerators, associated mechanical/electrical upgrades and one new standby diesel generator. Tender value not stated in reviewed notice."
     }
   ]
 }
