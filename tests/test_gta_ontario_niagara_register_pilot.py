@@ -24,7 +24,7 @@ class NiagaraTests(unittest.TestCase):
         rows=parse("Port Colborne","5088 Highway 140 (Asahi Kasei Lands) - D14-06-25",dt.date(2026,12,1))
         self.assertEqual(rows[0]["application_ids"],["D14-06-25"])
         self.assertEqual(rows[0]["project_or_location_label"],"5088 Highway 140 (Asahi Kasei Lands)")
-        self.assertEqual(rows[0]["address"],"")
+        self.assertEqual(rows[0]["address"],"5088 Highway 140")
         self.assertFalse(rows[0]["publication"])
     def test_port_colborne(self):
         text="VL Forkes Road - File No. D14-04-26 / D11-02-26"
