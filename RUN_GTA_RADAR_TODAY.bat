@@ -18,8 +18,9 @@ echo 4. JOIN 16 + 8 into one 24-city project master, coverage and research Top 1
 echo 5. Run industrial, activation, facility, Toronto and council research.
 echo 6. Check public tenders, funding, utility milestones and the lifecycle watchlist.
 echo 7. Run Ontario expansion research and report access holds for 20 additional cities.
-echo 8. Preserve dated ZIP and review reports.
-echo Use --no-paid-ai for a public-source run with paid AI disabled.
+echo 8. Run local Qwen research and optional Tavily search, then archive all results.
+echo Default: local Qwen; DeepSeek paid research requires --paid-ai.
+echo Tavily uses TAVILY_API_KEY if configured. --no-paid-ai disables all external paid AI/search.
 echo.
 where py >nul 2>nul
 if not errorlevel 1 (
