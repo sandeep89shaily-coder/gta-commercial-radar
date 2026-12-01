@@ -67,6 +67,22 @@ class OttawaKingstonTests(unittest.TestCase):
         self.assertEqual(len(fetch("Ottawa",authorized=True,download=download,robots=lambda *a:None)),2)
 
 
+class WellandTests(unittest.TestCase):
+    def test_welland_parcel_identity_and_no_publication(self):
+        row=dict(OBJECTID=17,CivicAddr="10 Example Road",MajorUse="Industrial",
+                 Status="Active",IntendUse="Warehouse expansion",DateRecd=1000,ConstType="Addition",
+                 CommonName="Not retained")
+        rows,conflicts=research("Welland",[row,dict(row)])
+        self.assertEqual((len(rows),conflicts),(1,0))
+        self.assertEqual(rows[0]["record_id"],"17")
+        self.assertEqual(rows[0]["identity_state"],"PARCEL_ROW_ID_NOT_APPLICATION_ID")
+        self.assertEqual(rows[0]["raw_source_dates"]["DateRecd"],1000)
+        self.assertTrue(rows[0]["commercial_candidate"])
+        self.assertFalse(rows[0]["publication"])
+        self.assertEqual(rows[0]["source_publication_date"],"")
+        self.assertNotIn("Not retained",str(rows))
+        self.assertEqual(research("Welland",[dict(row,Status="Withdrawn")])[0],[])
+
 class BellevilleTests(unittest.TestCase):
     def test_belleville_mapping(self):
         row=dict(Application_Number="A-26-1", Location="10 Industrial Road",
