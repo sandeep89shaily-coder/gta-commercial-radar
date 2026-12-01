@@ -85,16 +85,30 @@ def create(results, *, output=None, now=None):
     destination=outdir/("GTA_RADAR_RESULTS_"+stamp+".zip")
     if destination.exists():
         raise FileExistsError("ARCHIVE_ALREADY_EXISTS:"+str(destination))
+    # Preserve retained evidence, but distinguish it from outputs written this run.
+    # Modification time is only file provenance, never an event/publication date.
+    try:
+        started=dt.datetime.fromisoformat(str(status.get("started_utc","")).replace("Z","+00:00"))
+        if started.tzinfo is None:
+            started=None
+    except ValueError:
+        started=None
+    def file_age(mtime_ns):
+        if started is None:
+            return "RUN_START_UNKNOWN"
+        modified=dt.datetime.fromtimestamp(mtime_ns/1e9,dt.timezone.utc)
+        return "WRITTEN_SINCE_RUN_START" if modified>=started else "RETAINED_PRE_RUN"
     collected=[]
     skipped=[]
     size=0
     for path,relative in _source_files(results):
-        file_size=path.stat().st_size
+        info=path.stat()
+        file_size=info.st_size
         name=relative.as_posix()
         if file_size>MAX_FILE_BYTES or size+file_size>MAX_TOTAL_BYTES:
             skipped.append({"file":name,"reason":"SIZE_LIMIT"})
             continue
-        collected.append((path,name,file_size))
+        collected.append((path,name,file_size,info.st_mtime_ns))
         size+=file_size
     if not collected:
         raise ValueError("NO_REVIEW_OUTPUTS_TO_ARCHIVE")
@@ -103,7 +117,9 @@ def create(results, *, output=None, now=None):
                       and not status.get("failed_stages"))
     source_warnings=status.get("optional_source_warnings") or {}
     warning_only=bool(source_warnings.get("optional_failed_stages")
-                      or source_warnings.get("blocked_sources"))
+                      or source_warnings.get("blocked_sources")
+                      or source_warnings.get("industrial_source_warnings")
+                      or status.get("status")=="ALL_STAGES_RAN_WITH_SOURCE_WARNINGS_REVIEW_ONLY")
     mode=("FRESH_COLLECTION_EXECUTION_WITH_PARTIAL_SOURCES_NOT_VERIFIED"
           if execution_passed and warning_only
           else "FRESH_COLLECTION_EXECUTION_REPORTED_NOT_SOURCE_VERIFICATION"
@@ -124,21 +140,32 @@ def create(results, *, output=None, now=None):
         "file_count":len(collected),
         "excluded_due_to_size":skipped,
         "file_inventory":[],
+        "file_provenance_counts":{k:sum(file_age(x[3])==k for x in collected) for k in ("WRITTEN_SINCE_RUN_START","RETAINED_PRE_RUN","RUN_START_UNKNOWN")},
+        "desktop_run_summary":{
+            "installed_commit":status.get("installed_commit",{}),
+            "ontario_expansion":status.get("ontario_expansion",{}),
+            "local_qwen":status.get("local_qwen",{}),
+            "freshness_first_daily_selection":status.get("freshness_first_daily_selection",{}),
+            "fresh_customer_release_gate":status.get("fresh_customer_release_gate",{}),
+        },
         "note":"Source CSVs and hash continuity do not independently prove public posting dates or buyer/opening/procurement status. Keep original radar.sqlite and source files untouched.",
     }
     try:
         with zipfile.ZipFile(destination,"x",compression=zipfile.ZIP_DEFLATED,
                              compresslevel=5,allowZip64=True) as archive:
-            for path,name,file_size in collected:
+            for path,name,file_size,mtime_ns in collected:
                 data=path.read_bytes()
                 # Recheck size: fail closed on in-progress files, never publish
                 # an inconsistent package as a completed manual execution.
-                if len(data)!=file_size:
+                after=path.stat()
+                if len(data)!=file_size or after.st_size!=file_size or after.st_mtime_ns!=mtime_ns:
                     raise ValueError("SOURCE_FILE_CHANGED_DURING_ARCHIVE:"+name)
                 archive.writestr(SOURCE_PREFIX+name,data)
                 metadata["file_inventory"].append({
                     "path":SOURCE_PREFIX+name,"bytes":len(data),
-                    "sha256":hashlib.sha256(data).hexdigest()})
+                    "sha256":hashlib.sha256(data).hexdigest(),
+                    "modified_utc":dt.datetime.fromtimestamp(mtime_ns/1e9,dt.timezone.utc).isoformat(),
+                    "run_file_provenance":file_age(mtime_ns)})
             archive.writestr(MANIFEST,json.dumps(metadata,indent=2))
     except Exception:
         destination.unlink(missing_ok=True)
@@ -146,6 +173,7 @@ def create(results, *, output=None, now=None):
     return {"archive":str(destination),"file_count":len(collected),
             "freshness_gate":mode,"source_bytes":size,
             "excluded_due_to_size":len(skipped),
+            "file_provenance_counts":metadata["file_provenance_counts"],
             "buyer_verified":False,"actual_opening_verified":False}
 
 
