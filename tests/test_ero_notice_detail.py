@@ -170,6 +170,19 @@ class OfficialNoticeDetailTests(unittest.TestCase):
         # Kingsville is outside the pilot's Southern Ontario target-city gate.
         self.assertNotIn(row["city"].lower(), pilot.TARGET_CITIES)
 
+    def test_formal_site_municipality_conflict_is_held(self):
+        page = example_html(number="026-0764").replace(
+            "185 Belfield Road<br>Etobicoke, ON<br>Canada",
+            "407 ESSEX ROAD 14<br>Essex Town, ON<br>Canada",1)
+        page = page.replace("<h2>Location details</h2>",
+            "<h2>Decision summary</h2><p>Approval was issued for a site at "
+            "407 Essex Road 14, Municipality of Leamington, Ontario.</p>"
+            "<h2>Location details</h2>",1)
+        url="https://ero.ontario.ca/notice/026-0764"
+        with self.assertRaisesRegex(ValueError,"EXPLICIT_SITE_MUNICIPALITY_CONFLICT"):
+            detail.parse_notice_html(page,"026-0764",url)
+        row=detail.parse_notice_html(page.replace("Essex Town, ON","Leamington, ON"),"026-0764",url)
+        self.assertEqual(row["city"],"Leamington")
     def test_requires_exact_notice_id_and_explicit_site(self):
         url = "https://ero.ontario.ca/notice/026-0424"
         cases = [
