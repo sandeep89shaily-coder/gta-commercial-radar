@@ -193,6 +193,15 @@ def parse_notice_html(page_html, expected_number, source_url):
     else:
         raise ValueError("EXPLICIT_SITE_CITY_MISSING")
     city = CITY_ALIASES.get(city.casefold(), city)
+    # A formally named site municipality in the notice summary can contradict
+    # the structured address (e.g. Leamington vs Essex Town). Do not guess.
+    summary = _section(soup, stage + " summary", max_chars=4000)
+    if not mobile and summary and address and address.casefold() in summary.casefold():
+        locality = re.compile(r"\b(?:city|town|municipality|township) of ([A-Za-z .'-]+?)(?=\s*,|\s+Ontario\b|\s+ON\b|\s*\.$)", re.I)
+        formal = {CITY_ALIASES.get(m.group(1).strip().casefold(), m.group(1).strip()).casefold()
+                  for m in locality.finditer(summary)}
+        if len(formal) == 1 and city.casefold() not in formal:
+            raise ValueError("EXPLICIT_SITE_MUNICIPALITY_CONFLICT")
     proponent = _section(soup, "Proponent(s)", max_chars=300)
     proponent = proponent.splitlines()[0].strip() if proponent else ""
     return {
