@@ -1,4 +1,4 @@
-"""Ottawa and Kingston planning intake; isolated research, never publication."""
+"""Ontario municipal GIS planning and permit research intake; never publication."""
 import argparse
 import json
 from collections import defaultdict
@@ -7,6 +7,11 @@ from urllib.parse import urlsplit
 from gta_alberta_municipal_pilot import check_robots, read_response, clean, save_json, COMMERCIAL, RESIDENTIAL, CLOSED
 
 SOURCES = {
+    "Kingston permits": dict(city="Kingston",url="https://api.cityofkingston.ca/gis_unfed/rest/services/Planning/BuildingPermits_FGDB/MapServer/0",
+        ident="PERMIT_NUMBER",address="ADDRESS",category="USE_TYPE",status="STATUS",desc="PROJECTDESCRIPTION",
+        dates=("DATE_APPLICATION","DATE_ISSUE"),extra=("TYPE_OF_WORK","TOTALVALUATION"),
+        licence="https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf",
+        rights_state="OPEN_DATA_CATALOGUE_LICENSED_PERMIT_REVIEW_ONLY",identity_state="BUILDING_PERMIT_NUMBER"),
     "Welland": dict(url="https://arcgisweb.welland.ca/serverprodpub/rest/services/OpenData/OPENDATA_Plan_SitePlans_Parcels/FeatureServer/0",
         ident="OBJECTID",address="CivicAddr",category="MajorUse",status="Status",desc="IntendUse",
         dates=("DateRecd",),extra=("ConstType",),
@@ -86,6 +91,7 @@ def research(city, rows):
             groups[ident].append(row)
     candidates=[]
     conflicts=0
+    output_city=s.get("city",city)
     for ident, group in sorted(groups.items()):
         keys=[s[k] for k in (("category","status") if city=="Ottawa" else ("address","category","status"))]+list(s["dates"])
         keys.extend(s.get("extra", ()))
@@ -110,16 +116,17 @@ def research(city, rows):
         scope_unknown = city == "Ottawa" and not description and not commercial
         if not commercial and not scope_unknown:
             continue
-        candidates.append(dict(city=city,province="ON",record_id=ident,address=address,
+        candidates.append(dict(city=output_city,province="ON",record_id=ident,address=address,
+            source_lane=city,
             description=description,category=category,source_status=status,
             parcel_addresses=addresses,
             raw_source_dates={k:row.get(k) for k in s["dates"]},source_publication_date="",
             source_url=s["url"],licence_url=s["licence"],
             source_reference_fields={k:row.get(k) for k in s.get("extra", ())},
             rights_state=s.get("rights_state","OPERATOR_CONFIRMATION_REQUIRED"),
-            attribution=("Contains information licensed under the Open Government Licence – City of Ottawa." if city=="Ottawa" else "Contains information licensed under the Open Data Licence – City of Kingston." if city=="Kingston" else "Contains information licensed under the Open Government Licence – City of Welland." if city=="Welland" else ""),
+            attribution=("Contains information licensed under the Open Government Licence – City of Ottawa." if city=="Ottawa" else "Contains information licensed under the Open Data Licence – City of Kingston." if output_city=="Kingston" else "Contains information licensed under the Open Government Licence – City of Welland." if city=="Welland" else ""),
             commercial_candidate=commercial, scope_verification_required=scope_unknown,
-            identity_state="PARCEL_ROW_ID_NOT_APPLICATION_ID" if city=="Welland" else "APPLICATION_ID",
+            identity_state=s.get("identity_state","PARCEL_ROW_ID_NOT_APPLICATION_ID" if city=="Welland" else "APPLICATION_ID"),
             procurement_state="UNVERIFIED",publication=False))
     return candidates,conflicts
 

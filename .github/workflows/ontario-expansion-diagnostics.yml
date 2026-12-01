@@ -1,7 +1,7 @@
 name: Ontario expansion source diagnostics
 on:
   push:
-    branches: ['feature/ontario-completion-20261130', 'feature/ottawa-operational-intake-20261201', 'feature/kingston-access-recovery-20261201', 'feature/welland-site-plan-intake-20261201', 'feature/clarington-regional-recovery-20261201']
+    branches: ['feature/ontario-completion-20261130', 'feature/ottawa-operational-intake-20261201', 'feature/kingston-access-recovery-20261201', 'feature/welland-site-plan-intake-20261201', 'feature/clarington-regional-recovery-20261201', 'fix/kingston-permit-rebase-20261201']
   workflow_dispatch:
 permissions:
   contents: read
@@ -74,6 +74,17 @@ jobs:
         if: always()
         run: |
           python gta_staged_durham_sources.py --planning-only --output "${{ runner.temp }}/durham-reference"
+      - name: Kingston alternative permit live acceptance
+        if: always()
+        run: |
+          python - <<'PY'
+          import json
+          from gta_ontario_ottawa_kingston_pilot import fetch,research
+          raw=fetch('Kingston permits',authorized=True)
+          rows,conflicts=research('Kingston permits',raw)
+          print(json.dumps(dict(source_rows=len(raw),commercial_permit_candidates=len(rows),conflicts=conflicts)))
+          assert raw, 'No live records retrieved'
+          PY
       - name: Ottawa Kingston Belleville operational schema validation
         if: always()
         run: python gta_ontario_operational_schema_check.py
