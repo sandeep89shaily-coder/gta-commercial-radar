@@ -2471,10 +2471,10 @@
     "independent_source_url": "https://www.viricabiotech.com/latest-news/"
   },
   "feddev-20261130:twin": {
-    "record_sha256": "aa545e4e09d52f813645f2783e9abe0f6eedb5737519a78db127c0de66b99ac3",
+    "record_sha256": "85f1a5e2a65fbd47ac86fe70b24fb4600492483216ce3ea984151771eb801046",
     "publisher": "FedDev Ontario",
-    "capture_file": "captures/comintel-2026-12-01-enriched-review.json",
-    "capture_sha256": "c4c910d49d7b9da4baf5c4b15d5d86f157eb59566e783478511928355e9685ff",
+    "capture_file": "captures/comintel-2026-12-01-contact-finalization.json",
+    "capture_sha256": "5fb81b5a86a0186bc4d31e8e13f822a46d4bd92892afe7e2a62db4fdfb4b539a",
     "captured_at": "2026-12-01T09:29:00-05:00",
     "approved_at": "2026-12-01T09:29:00-05:00",
     "reviewer": "ChatGPT editorial review under operator instruction",
@@ -2508,7 +2508,8 @@
       "procurement_value_status": "No unawarded supplier package confirmed.",
       "dwelling_units": null,
       "commercial_area_sqm": null
-    }
+    },
+    "independent_source_url": "https://fisherplows.com/dealer-details/twin-equipment-ltd/"
   },
   "feddev-20261130:evik": {
     "record_sha256": "c63ab3a3a16d6ce0f8f700d68667c41616b26ff5e7f94ca2a351a9a143f69873",
@@ -2673,10 +2674,10 @@
     }
   },
   "ontario-ero:025-1379": {
-    "record_sha256": "b33a934aeda20a7bb2d18353d0e9b85f8765bfa61ae601b05ce07eaf76099941",
+    "record_sha256": "4f6dccf2c456b8cde786fcfe7bad63547cb91b8f621f281283f71e183ce924dd",
     "publisher": "Ontario Environmental Registry",
-    "capture_file": "captures/comintel-2026-12-01-factual-review.json",
-    "capture_sha256": "bdad4ec66ef63e8b82b900a962aa9e04b4c127f7490fcedd9049cca6323b5081",
+    "capture_file": "captures/comintel-2026-12-01-contact-finalization.json",
+    "capture_sha256": "5fb81b5a86a0186bc4d31e8e13f822a46d4bd92892afe7e2a62db4fdfb4b539a",
     "captured_at": "2026-12-01T10:00:00-05:00",
     "approved_at": "2026-12-01T10:00:00-05:00",
     "reviewer": "ChatGPT editorial source review under operator instruction",
@@ -2688,7 +2689,7 @@
       "source_url": "https://ero.ontario.ca/notice/025-1379",
       "source_project_id": "ERO 025-1379",
       "address": "1575 Westbrook Road",
-      "scope": "Approved pond, ditch and swale infrastructure for proposed asphalt plant.",
+      "scope": "Industrial sewage approval for proposed asphalt plant stormwater infrastructure: wet pond, ditches and swales to regulate runoff before discharge via Smith Road roadside ditch toward Glenvale Creek. Earlier proposal also describes truck scale, scale house and material storage. Construction status and remaining contract packages unconfirmed.",
       "source_date": "2026-11-30",
       "date_basis": "Environmental registry notice posting date",
       "stage": "Industrial sewage approval issued",
@@ -2710,7 +2711,8 @@
       "procurement_value_status": "No unawarded supplier package confirmed.",
       "dwelling_units": null,
       "commercial_area_sqm": null
-    }
+    },
+    "independent_source_url": "https://www.williamspaving.ca/contact-us"
   },
   "ontario-ero:019-8945": {
     "record_sha256": "508bd4754553eba4f98d8b0e1f7725c6cb73900d6fdca0728559565c482d8013",
@@ -2753,10 +2755,10 @@
     }
   },
   "ontario-ero:026-1229": {
-    "record_sha256": "b9a35ede5e67ed5bd4a1fbed0b39f334ff3eac5080b96535ba3815e534946a28",
+    "record_sha256": "5ddcc7b587c48544ee7f881343d508547b6b8907e31aef066efcb014e33f36e3",
     "publisher": "Ontario Environmental Registry",
-    "capture_file": "captures/comintel-2026-12-01-factual-review.json",
-    "capture_sha256": "bdad4ec66ef63e8b82b900a962aa9e04b4c127f7490fcedd9049cca6323b5081",
+    "capture_file": "captures/comintel-2026-12-01-contact-finalization.json",
+    "capture_sha256": "5fb81b5a86a0186bc4d31e8e13f822a46d4bd92892afe7e2a62db4fdfb4b539a",
     "captured_at": "2026-12-01T10:00:00-05:00",
     "approved_at": "2026-12-01T10:00:00-05:00",
     "reviewer": "ChatGPT editorial source review under operator instruction",
@@ -2790,7 +2792,8 @@
       "procurement_value_status": "No unawarded supplier package confirmed.",
       "dwelling_units": null,
       "commercial_area_sqm": null
-    }
+    },
+    "independent_source_url": "https://mccannredimix.ca/file_uploads/CONCRETE_FINISHER.pdf"
   },
   "toronto-active-permit:24-254719": {
     "record_sha256": "eae2476fea7d43201882530fa694a27545d76b8ca1ee39c05f53f7f09561d32d",
@@ -3315,17 +3318,17 @@
     "independent_source_url": "https://www.tyndale.ca/contact"
   },
   "toronto-development:25249692ESC21CD": {
-    "record_sha256": "2ee0b569f5f67fbaab54033416d41177b47fe75562f3b5acc118a5a9bbd7f495",
+    "record_sha256": "3ce5d36413fc6ec6014d7ddd1537ef0c628b69e4fcb816596f593530a2634c7f",
     "publisher": "City of Toronto",
-    "capture_file": "captures/comintel-2026-12-01-development-additions.json",
-    "capture_sha256": "68238029db45a8616348d13e6b43a16800403d22a72fecc133794f5ad52afa5f",
+    "capture_file": "captures/comintel-2026-12-01-contact-finalization.json",
+    "capture_sha256": "5fb81b5a86a0186bc4d31e8e13f822a46d4bd92892afe7e2a62db4fdfb4b539a",
     "captured_at": "2026-12-01T09:29:00-05:00",
     "approved_at": "2026-12-01T09:29:00-05:00",
     "reviewer": "ChatGPT editorial review under operator instruction",
     "stage_as_of": "2026-12-01",
     "rights_basis": "Factual paraphrase of municipal open data and separately sourced business information; attribution and links retained.",
     "rights_url": "https://open.toronto.ca/dataset/development-applications/",
-    "independent_source_url": "https://primepointdevelopments.com/pages/our-projects",
+    "independent_source_url": "https://businesspoint.ca/media/",
     "verification_limitation": "Municipal event from collector archive; direct GIS query not independently re-fetched. Project stage and buyer authority require confirmation.",
     "reviewed_claims": {
       "source_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2725249692ESC21CD%27&outFields=%2A&returnGeometry=false&f=json",
@@ -3356,17 +3359,17 @@
     }
   },
   "toronto-development:26239417STE10MV": {
-    "record_sha256": "31768d21d08fba710984e872de61dd06257005bb384016612ff0cb22a567f48b",
+    "record_sha256": "30ab1314bb367f8d14ffcd026939e75bb2c6a53e99dfef4f9b71b68a1f93736e",
     "publisher": "City of Toronto",
-    "capture_file": "captures/comintel-2026-12-01-development-additions.json",
-    "capture_sha256": "68238029db45a8616348d13e6b43a16800403d22a72fecc133794f5ad52afa5f",
+    "capture_file": "captures/comintel-2026-12-01-contact-finalization.json",
+    "capture_sha256": "5fb81b5a86a0186bc4d31e8e13f822a46d4bd92892afe7e2a62db4fdfb4b539a",
     "captured_at": "2026-12-01T09:29:00-05:00",
     "approved_at": "2026-12-01T09:29:00-05:00",
     "reviewer": "ChatGPT editorial review under operator instruction",
     "stage_as_of": "2026-12-01",
     "rights_basis": "Factual paraphrase of municipal open data and separately sourced business information; attribution and links retained.",
     "rights_url": "https://open.toronto.ca/dataset/development-applications/",
-    "independent_source_url": "https://nhest.ca/address/toronto/370-king-st-w",
+    "independent_source_url": "https://en.wikipedia.org/wiki/Hyatt_Regency_Toronto",
     "verification_limitation": "Municipal event from collector archive; direct GIS query not independently re-fetched. Project stage and buyer authority require confirmation.",
     "reviewed_claims": {
       "source_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726239417STE10MV%27&outFields=%2A&returnGeometry=false&f=json",
@@ -3397,10 +3400,10 @@
     }
   },
   "toronto-development:22242108WET03SA": {
-    "record_sha256": "eb259a5137455240aa6fb6843c92922303e16d6c4ad76ff6f9e5951b0dd9c88c",
+    "record_sha256": "a64783a36363bc9d29b271991d7929fa1bd5dde1a3dc6cb16660e0d696774e58",
     "publisher": "City of Toronto",
-    "capture_file": "captures/comintel-2026-12-01-development-additions.json",
-    "capture_sha256": "68238029db45a8616348d13e6b43a16800403d22a72fecc133794f5ad52afa5f",
+    "capture_file": "captures/comintel-2026-12-01-contact-finalization.json",
+    "capture_sha256": "5fb81b5a86a0186bc4d31e8e13f822a46d4bd92892afe7e2a62db4fdfb4b539a",
     "captured_at": "2026-12-01T09:29:00-05:00",
     "approved_at": "2026-12-01T09:29:00-05:00",
     "reviewer": "ChatGPT editorial review under operator instruction",
@@ -3428,7 +3431,7 @@
       "project_area_sqft_min": null,
       "project_area_basis": null,
       "building_area_sqm": 4442,
-      "building_area_basis": null,
+      "building_area_basis": "Total proposed gross floor area in municipal site plan description, not completed space.",
       "design_capacity_lpd": null,
       "design_capacity_basis": null,
       "equipment_quantity_summary": null,
