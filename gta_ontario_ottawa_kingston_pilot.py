@@ -7,6 +7,12 @@ from urllib.parse import urlsplit
 from gta_alberta_municipal_pilot import check_robots, read_response, clean, save_json, COMMERCIAL, RESIDENTIAL, CLOSED
 
 SOURCES = {
+    "Belleville": dict(url="https://gis.belleville.ca/arcgis/rest/services/BV_GIS/Development_Applications/MapServer/0",
+        ident="Application_Number", address="Location", category="Application_Type",
+        status="Application_Status", desc="Proposal",
+        dates=("Date_Received","Deemed_Complete_Date","Public_Meeting_Date","Council_Date","Notice_of_Decision"),
+        extra=("File_Number","Common_File_Number","Project_Number","Gross_Floor_Area_SQ__M_"),
+        licence="", rights_state="DATASET_SPECIFIC_REUSE_UNVERIFIED"),
     "Ottawa": dict(url="https://maps.ottawa.ca/arcgis/rest/services/Development_Applications/MapServer/0",
         ident="APPLICATION_NUMBER", address="ADDRESS_NUMBER_ROAD_NAME", category="APPLICATION_TYPE_EN",
         status="OBJECT_CURRENT_STATUS_EN", dates=("APPLICATION_DATE","OBJECT_CURRENT_STATUS_DATE"),
@@ -30,6 +36,7 @@ def fetch(city, *, authorized=False, download=read_response, robots=check_robots
         ids=[k for k,v in fields.items() if v=="esriFieldTypeOID"]
         oid=ids[0] if len(ids)==1 else None
     required={s[k] for k in ("ident","address","category","status")} | set(s["dates"])
+    required.update(s.get("extra", ()))
     if s.get("desc"):
         required.add(s["desc"])
     if not oid or fields.get(oid)!="esriFieldTypeOID" or not required.issubset(fields):
@@ -76,6 +83,7 @@ def research(city, rows):
     conflicts=0
     for ident, group in sorted(groups.items()):
         keys=[s[k] for k in ("address","category","status")]+list(s["dates"])
+        keys.extend(s.get("extra", ()))
         if s.get("desc"):
             keys.append(s["desc"])
         if len({tuple(clean(r.get(k)) for k in keys) for r in group})!=1:
@@ -92,7 +100,10 @@ def research(city, rows):
         candidates.append(dict(city=city,province="ON",record_id=ident,address=address,
             description=description,category=category,source_status=status,
             raw_source_dates={k:row.get(k) for k in s["dates"]},source_publication_date="",
-            source_url=s["url"],licence_url=s["licence"],procurement_state="UNVERIFIED",publication=False))
+            source_url=s["url"],licence_url=s["licence"],
+            source_reference_fields={k:row.get(k) for k in s.get("extra", ())},
+            rights_state=s.get("rights_state","OPERATOR_CONFIRMATION_REQUIRED"),
+            procurement_state="UNVERIFIED",publication=False))
     return candidates,conflicts
 
 def run(output, authorized=()):
