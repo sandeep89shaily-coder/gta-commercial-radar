@@ -234,8 +234,8 @@ class MondayIntegrationTests(unittest.TestCase):
                 "print('COLLECTOR_STARTED')\n"
                 "raise SystemExit(7)\n", encoding="utf-8")
             run = subprocess.run(
-                [os.environ.get("COMSPEC", "cmd.exe"), "/d", "/c",
-                 'RUN_GTA_RADAR_TODAY.bat --unattended --package-pilot --workspace "New Data"'],
+                '"' + os.environ.get("COMSPEC", "cmd.exe") +
+                '" /d /c RUN_GTA_RADAR_TODAY.bat --unattended --package-pilot --workspace "New Data"',
                 cwd=folder, capture_output=True, text=True, timeout=30)
             self.assertIn("COLLECTOR_STARTED", run.stdout, run.stderr)
             self.assertEqual(run.returncode, 7, run.stdout + run.stderr)
