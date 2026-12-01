@@ -67,6 +67,27 @@ class OttawaKingstonTests(unittest.TestCase):
         self.assertEqual(len(fetch("Ottawa",authorized=True,download=download,robots=lambda *a:None)),2)
 
 
+class KingstonPermitTests(unittest.TestCase):
+    def test_separate_permit_identity_dates_and_privacy(self):
+        row=dict(PERMIT_NUMBER="BP-26-123",ADDRESS="10 Example Road",
+                 USE_TYPE="Industrial",STATUS="Active",PROJECTDESCRIPTION="Warehouse expansion",
+                 DATE_APPLICATION=1000,DATE_ISSUE=2000,TYPE_OF_WORK="Addition",TOTALVALUATION="1000000",
+                 INSPECTOR="Excluded inspector")
+        rows,conflicts=research("Kingston permits",[row,dict(row)])
+        self.assertEqual((len(rows),conflicts),(1,0))
+        self.assertEqual(rows[0]["city"],"Kingston")
+        self.assertEqual(rows[0]["source_lane"],"Kingston permits")
+        self.assertEqual(rows[0]["identity_state"],"BUILDING_PERMIT_NUMBER")
+        self.assertEqual(rows[0]["record_id"],"BP-26-123")
+        self.assertEqual(rows[0]["raw_source_dates"]["DATE_ISSUE"],2000)
+        self.assertEqual(rows[0]["source_publication_date"],"")
+        self.assertFalse(rows[0]["publication"])
+        self.assertNotIn("Excluded inspector",str(rows))
+        self.assertEqual(research("Kingston permits",[dict(row,STATUS="Completed")])[0],[])
+    def test_permit_permission_gate(self):
+        with self.assertRaisesRegex(ValueError,"confirmation required"):
+            fetch("Kingston permits",download=lambda *a,**k:self.fail("network called"))
+
 class WellandTests(unittest.TestCase):
     def test_welland_parcel_identity_and_no_publication(self):
         row=dict(OBJECTID=17,CivicAddr="10 Example Road",MajorUse="Industrial",
