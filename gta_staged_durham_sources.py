@@ -16,7 +16,7 @@ STATE="GTA_RADAR_STAGED_DURHAM_SEEN.json"
 STATUS="GTA_RADAR_STAGED_DURHAM_STATUS.json"
 ALL="GTA_RADAR_STAGED_DURHAM_EVIDENCE.csv"
 CHANGED="GTA_RADAR_STAGED_DURHAM_CHANGED_REVIEW.csv"
-FIELDS=("source_id","record_id","jurisdiction","project_description",
+FIELDS=("source_id","record_id","jurisdiction","local_municipality","project_description",
         "source_record_date","status","address","source_url",
         "observation","first_seen_local","record_kind","verification_required")
 LIMIT=10000
@@ -40,13 +40,14 @@ def _collect(source,fetcher):
     dates=fields["dates"]
     addresses=choose(source.get("address_fields",[]))
     statuses=choose(source.get("status_fields",[]))
+    municipality=choose(["Municipality"]) if source["id"] in SELECTED[:2] else []
     order=meta.get("objectIdField") or next((x for x in schema if x.upper()=="OBJECTID"),None)
     query=source.get("query_url") or source["url"].rstrip("/")+"/query"
     count=fetcher(query,{"f":"json","where":"1=1","returnCountOnly":"true"}).get("count")
     if not isinstance(count,int) or count<0 or count>LIMIT:
         raise ValueError("UNSAFE_OR_MISSING_SOURCE_COUNT:"+str(count))
     if count and not order:raise ValueError("STABLE_SORT_REQUIRED")
-    names=list(dict.fromkeys(ids+scope+dates+addresses+statuses+([order] if order else [])))
+    names=list(dict.fromkeys(ids+scope+dates+addresses+statuses+municipality+([order] if order else [])))
     if count==0:return [],fields
     collected=[];offset=0
     while offset<count:
@@ -69,6 +70,7 @@ def _collect(source,fetcher):
             status=next((_clean(attrs.get(k)) for k in statuses if _clean(attrs.get(k))),"")
             collected.append({"source_id":source["id"],
                 "record_id":identity,"jurisdiction":source.get("jurisdiction","Durham"),
+                "local_municipality":next((_clean(attrs.get(k)) for k in municipality if _clean(attrs.get(k))),""),
                 "project_description":desc,"source_record_date":date,
                 "status":status,"address":address,
                 "source_url":source["url"],
@@ -82,12 +84,22 @@ def _collect(source,fetcher):
     # across lots. One file identity is one staging record, not a collector
     # failure or several invented "new" applications.
     collapsed={}
+    municipality_conflicts=set()
     for row in collected:
         key=(row["source_id"],row["record_id"])
         old=collapsed.get(key)
+        if old and old["local_municipality"] and row["local_municipality"] and old["local_municipality"].casefold()!=row["local_municipality"].casefold():
+            municipality_conflicts.add(key)
         if old is None or (len(row["project_description"])+len(row["address"]) >
                            len(old["project_description"])+len(old["address"])):
+            if old and not row["local_municipality"]:
+                row["local_municipality"]=old["local_municipality"]
             collapsed[key]=row
+        elif not old["local_municipality"]:
+            old["local_municipality"]=row["local_municipality"]
+    for key in municipality_conflicts:
+        collapsed[key]["local_municipality"]=""
+        collapsed[key]["verification_required"]+="; conflicting municipality labels"
     return list(collapsed.values()),fields
 
 def _csv(path,rows):
@@ -158,7 +170,12 @@ def run(results,*,today=None,sources=None,fetcher=None):
     temp.write_text(json.dumps(state,indent=2),encoding="utf-8")
     temp.replace(ledger)
     _csv(root/ALL,allrows);_csv(root/CHANGED,new)
+    fresh_sources={s["source_id"] for s in results_status if s["status"] in ("BASELINED","COLLECTED")}
+    clarington=[r for r in allrows if r["source_id"] in SELECTED[:2] and r.get("local_municipality","").strip().casefold() in ("clarington","municipality of clarington")]
     result={"sources":results_status,"total_rows":len(allrows),
+        "clarington_regional_reference_rows":len(clarington),
+        "clarington_current_snapshot_rows":sum(r["source_id"] in fresh_sources for r in clarington),
+        "clarington_complete_local_coverage":False,
         "new_or_changed_reference_records":len(new),"paid_ai_calls":0,
         "sales_lead_publication":False,
         "warning":"Evidence-only monthly staging. Historical first successful fetch is baseline; sources need commercial scope verification."}
