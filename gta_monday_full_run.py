@@ -1497,6 +1497,20 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
     else:
         report["ontario_expansion"] = {"status": "NOT_RUN_HISTORICAL_OR_TEST_MODE"}
 
+    # Local research is optional evidence, never a publication or collection gate.
+    report["local_qwen"] = {"status": "NOT_RUN_HISTORICAL_OR_TEST_MODE"}
+    if not skip_collection and runner is None and report.get("fresh_collection_verified"):
+        try:
+            import os
+            from gta_comintel_local_ai import run as local_research
+            local_out = results / "LOCAL_QWEN_REVIEW" / dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
+            local_research(results, local_out, key=os.environ.get("TAVILY_API_KEY") if allow_paid else None,
+                           not_before=dt.datetime.fromisoformat(started)-dt.timedelta(seconds=3))
+            report["local_qwen"] = json.loads((local_out / "status.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError, TypeError, ImportError) as exc:
+            report["local_qwen"] = {"status": "LOCAL_RESEARCH_HELD", "error_type": type(exc).__name__}
+        print("LOCAL QWEN: " + report["local_qwen"]["status"], flush=True)
+
     passed = sum(x["status"] == "PASSED" for x in report["stages"])
     failed = [x["name"] for x in report["stages"]
               if x["status"] == "FAILED"]
