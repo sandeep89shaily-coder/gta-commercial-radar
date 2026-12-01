@@ -15,6 +15,7 @@ from pathlib import Path
 EXTENSIONS={".csv",".json",".html",".pdf",".txt",".md"}
 FOLDERS={
     "MONDAY_FULL_RADAR",
+    "ONTARIO_EXPANSION_REVIEW",
     "COUNCIL_INTELLIGENCE_REVIEW",
     "INDUSTRIAL_PILOT",
     "COMMERCIAL_ACTIVATION_PILOT",
