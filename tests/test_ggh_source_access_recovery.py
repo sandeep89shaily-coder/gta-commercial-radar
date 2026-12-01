@@ -1,7 +1,7 @@
 import csv
 import datetime as dt
 import json
-from gta_ggh_source_access_recovery import run,CSV,MARKDOWN,STATUS,CONTACTS
+from gta_ggh_source_access_recovery import run,CSV,MARKDOWN,STATUS,CONTACTS,ONTARIO_CONTACTS
 
 
 def _status(tmp_path,name,records):
@@ -68,9 +68,9 @@ def test_expansion_requests_keep_web_routes_and_same_run_status_separate(tmp_pat
     report=run(tmp_path,today=dt.date(2026,12,1),output=dest,expansion_report={"coverage":[
         {"city":"Kingston","status":"LIVE_ATTEMPT_HELD_OR_EMPTY","live_collection":False,"snapshot_records":2},
         {"city":"Belleville","status":"PERMISSION_REQUIRED_NONCOMMERCIAL_TERMS","live_collection":False,"snapshot_records":0}]})
-    assert report["municipalities"]==11
-    assert report["ready_to_send_requests"]==8
-    assert report["web_request_routes"]==3
+    assert report["municipalities"]==20
+    assert report["ready_to_send_requests"]==16
+    assert report["web_request_routes"]==4
     assert report["emails_sent"]==0
     with (dest/CSV).open(encoding="utf-8-sig",newline="") as f:
         rows={r["municipality"]:r for r in csv.DictReader(f)}
@@ -80,3 +80,23 @@ def test_expansion_requests_keep_web_routes_and_same_run_status_separate(tmp_pat
     assert rows["Thunder Bay"]["official_source"].startswith("https://www.thunderbay.ca/")
     assert "commercial" in rows["Belleville"]["email_body"]
     assert not (tmp_path/CSV).exists()
+
+def test_all_blocked_expansion_municipalities_have_one_request_route(tmp_path):
+    from gta_ontario_expansion_daily import GROUPS
+    covered={"Innisfil"}
+    for name, data in ONTARIO_CONTACTS.items():
+        for city in data.get("cities",(name,)):
+            assert city not in covered
+            covered.add(city)
+    assert covered==set(GROUPS)-{"Ottawa","Welland","Clarington"}
+    report=run(tmp_path,expansion_report={"coverage":[
+        {"city":"Woodstock","status":"AUTHORIZED_SNAPSHOT_REVIEW_ONLY","snapshot_records":2},
+        {"city":"Ingersoll","status":"AUTHORIZED_INPUT_REQUIRED"},
+        {"city":"Tillsonburg","status":"AUTHORIZED_INPUT_REQUIRED"}]})
+    with (tmp_path/CSV).open(encoding="utf-8-sig",newline="") as f:
+        rows=list(csv.DictReader(f))
+    oxford=[r for r in rows if r["recipient"]=="planning@oxfordcounty.ca"]
+    assert len(oxford)==1
+    assert all(city in oxford[0]["automated_status"] for city in ("Woodstock","Ingersoll","Tillsonburg"))
+    assert oxford[0]["assisted_export_status"]=="AUTHORIZED_SNAPSHOT_ROWS=2"
+    assert report["emails_sent"]==0

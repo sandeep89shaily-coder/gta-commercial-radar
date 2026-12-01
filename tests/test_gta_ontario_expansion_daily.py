@@ -20,7 +20,7 @@ class ExpansionTest(unittest.TestCase):
             self.assertEqual(r["authorized_snapshot_rows"],0)
             self.assertFalse(r["publication"])
             self.assertEqual(call.call_count,6)
-            self.assertEqual(r["access_requests"]["municipalities"],11)
+            self.assertEqual(r["access_requests"]["municipalities"],20)
             self.assertEqual(r["access_requests"]["emails_sent"],0)
             self.assertTrue((root/"results"/"ONTARIO_EXPANSION_REVIEW"/"ACCESS_REQUESTS"/"GTA_RADAR_GGH_SOURCE_ACCESS_REQUESTS.csv").exists())
             self.assertTrue((root/"results"/"ONTARIO_EXPANSION_REVIEW"/"EXPANSION_STATUS.json").exists())
