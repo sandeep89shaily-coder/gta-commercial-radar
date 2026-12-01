@@ -1,6 +1,11 @@
 # GTA Radar — Research Register and Source Backlog
 _Recorded 2026-10-24. This is the durable inventory of **all previously researched directions**, including lower-priority ideas. It is not a list of implemented APIs and does not guarantee scrape rights, feed stability, or present procurement availability._
 
+## December 1, 2026 — restricted-source recovery rule
+
+Follow the owner-approved source recovery policy in [GTA_RADAR_NORTH_STAR.md](GTA_RADAR_NORTH_STAR.md). A restricted dataset is a source-level hold, not a municipality-level stop. Keep all blocked municipalities in the research backlog and pursue permitted independent official sources, authorized exports and commercial open-data alternatives. Keep internal review, automation and publication permissions distinct; free public access is not automatic permission for commercial reuse. Preserve historical restrictions and evidence; do not erase them or claim new live coverage.
+
+
 ### November 27 daily source additions
 
 - **Toronto Bids and CanadaBuys** run through `gta_public_procurement.py` in the daily launcher. Toronto uses the official open-licence solicitation and award datasets. CanadaBuys uses the official new and open notices plus the current fiscal year's awards. Ontario delivery must be stated in the CanadaBuys data. `GTA_RADAR_PUBLIC_PROCUREMENT.csv` contains equipment-related open snapshots and recent awards. `GTA_RADAR_PUBLIC_PROCUREMENT_FIVE_DAY.csv` feeds the internal verification worklist. The five calendar days use the original posting or a publisher-dated amendment where comparison shows changed scope or deadline. Confirm bid status and the original source before publication.
