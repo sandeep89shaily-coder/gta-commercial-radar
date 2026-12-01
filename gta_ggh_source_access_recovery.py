@@ -56,6 +56,30 @@ CONTACTS = {
         "option": "Corrected official PDF links, official notice archive, public CSV export, or a permitted RSS/API feed.",
     },
 }
+# Explicit routes documented in ONTARIO_AUTHORIZED_EXPORT_REQUESTS.md.
+# A web request route is not an email address.
+ONTARIO_CONTACTS = {
+    "Kingston": {"email":"contactus@cityofkingston.ca",
+        "source":"https://www.cityofkingston.ca/building-and-renovating/building-permits/",
+        "blocked":"Planning and building permit endpoints returned HTTP 503.",
+        "option":"Working official CSV or replacement API for planning and building permits."},
+    "Belleville": {"email":"GIS@belleville.ca",
+        "source":"https://www.belleville.ca/council-and-administration/city-policies/terms-of-use/",
+        "blocked":"Specific commercial reuse permission required.",
+        "option":"Written permission and an approved non-personal planning export."},
+    "Bradford West Gwillimbury": {"email":"",
+        "source":"https://www.townofbwg.com/living-in-bwg/interactive-web-apps-and-static-maps/",
+        "blocked":"Exact Growth Services Hub export endpoint not confirmed.",
+        "option":"GIS Data Agreement for tabular planning and permit export."},
+    "Thunder Bay": {"email":"",
+        "source":"https://www.thunderbay.ca/city-hall/thunder-bay-open-data/",
+        "blocked":"Existing permit GIS endpoint returned HTTP 403.",
+        "option":"Official Request a Dataset form for authorized CSV or alternative service."},
+    "Quinte West": {"email":"",
+        "source":"https://quintewest.ca/planning-development-business/general-development-inquiries/",
+        "blocked":"Exact development application map service not verified.",
+        "option":"Development inquiry for map dataset and approved CSV/API."},
+}
 CSV = "GTA_RADAR_GGH_SOURCE_ACCESS_REQUESTS.csv"
 MARKDOWN = "GTA_RADAR_GGH_SOURCE_ACCESS_REQUESTS.md"
 STATUS = "GTA_RADAR_GGH_SOURCE_ACCESS_RECOVERY_STATUS.json"
@@ -104,9 +128,11 @@ def _email(city,data):
     )
 
 
-def run(results, *, today=None):
+def run(results, *, today=None, expansion_report=None, output=None):
     root=Path(results)
     root.mkdir(parents=True,exist_ok=True)
+    dest=Path(output) if output is not None else root
+    dest.mkdir(parents=True,exist_ok=True)
     run_date=(today or dt.date.today()).isoformat()
     gis=_index(_read(root/GIS_STATUS))
     ggh=_index(_read(root/GGH_STATUS))
@@ -153,7 +179,23 @@ def run(results, *, today=None):
             "subject":f"Request for permitted public planning-application data feed — {city}",
             "email_body":_email(city,data),
         })
-    with (root/CSV).open("w",encoding="utf-8-sig",newline="") as f:
+    if expansion_report is not None:
+        current={v["city"]:v for v in expansion_report.get("coverage",[]) if isinstance(v,dict) and v.get("city")}
+        for city, data in ONTARIO_CONTACTS.items():
+            state=current.get(city,{})
+            live=state.get("live_collection") is True
+            snapshots=int(state.get("snapshot_records",0) or 0)
+            need=("VERIFY_COVERAGE_AND_FIRST_PUBLICATION_DATES" if live else
+                  "VALIDATE_PUBLISHER_PROVENANCE_AND_REQUEST_RECURRING_FEED" if snapshots else
+                  "REVIEW_SOURCE_ACCESS_AND_REQUEST_PERMITTED_EXPORT")
+            request=dict(data,requested="Public non-residential application or permit ID, civic site, scope, use/work type, status, application/issue/status-change dates and published valuation; exclude personal data.")
+            body=_email(city,request).replace("I am working with publicly available municipal development and planning application data","I am working on ComIntel (https://comintel.ca), a commercial and industrial project intelligence platform, using publicly available municipal development and planning application data").replace("reuse/license terms","terms for read-only automated access and attributed commercial reuse of factual summaries")
+            rows.append({"municipality":city,"recipient":data["email"],"official_source":data["source"],
+                "current_blocker":data["blocked"],"request_fields":request["requested"],
+                "acceptable_access_methods":data["option"],"automated_status":str(state.get("status","NO_LIVE_STATUS")),
+                "assisted_export_status":f"AUTHORIZED_SNAPSHOT_ROWS={snapshots}","action":need,
+                "subject":f"Request for permitted public planning and permit data — {city}","email_body":body})
+    with (dest/CSV).open("w",encoding="utf-8-sig",newline="") as f:
         w=csv.DictWriter(f,fieldnames=FIELDS,extrasaction="ignore")
         w.writeheader()
         for row in rows:
@@ -179,10 +221,11 @@ def run(results, *, today=None):
             "**Subject:** "+row["subject"],"",
             row["email_body"],"","---","",
         ])
-    (root/MARKDOWN).write_text("\n".join(lines),encoding="utf-8")
+    (dest/MARKDOWN).write_text("\n".join(lines),encoding="utf-8")
     audit={
         "municipalities":len(rows),
-        "ready_to_send_requests":len(rows),
+        "ready_to_send_requests":sum(bool(r["recipient"]) for r in rows),
+        "web_request_routes":sum(not r["recipient"] for r in rows),
         "emails_sent":0,
         "automated_access_granted_by_municipality":0,
         "municipal_replies_received":0,
@@ -190,8 +233,8 @@ def run(results, *, today=None):
                               EXPORT_STATUS:bool(exports),
                               OTHER_GIS_STATUS:bool(other_gis),
                               FIVE_CITY_STATUS:bool(five_city)},
-        "request_csv":str(root/CSV),"request_markdown":str(root/MARKDOWN),
+        "request_csv":str(dest/CSV),"request_markdown":str(dest/MARKDOWN),
         "warning":"This is an unsent request packet. Publisher approval, actual application access, source authenticity, and citywide coverage are not established.",
     }
-    (root/STATUS).write_text(json.dumps(audit,indent=2),encoding="utf-8")
+    (dest/STATUS).write_text(json.dumps(audit,indent=2),encoding="utf-8")
     return audit

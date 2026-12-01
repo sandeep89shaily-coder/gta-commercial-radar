@@ -150,6 +150,13 @@ def run(results, workspace):
                 live_review_rows=len(live_rows),authorized_snapshot_rows=len(unique),
                 verified_first_publications=0,verified_buyers=0,publication=False,
                 lanes=lanes,coverage=list(status.values()),input_errors=errors)
+    # Use the existing municipal request generator, not a second contact registry.
+    try:
+        from gta_ggh_source_access_recovery import run as access_requests
+        request_status=access_requests(results,today=today,expansion_report=report,output=out/"ACCESS_REQUESTS")
+        report["access_requests"]={k:request_status[k] for k in ("municipalities","ready_to_send_requests","web_request_routes","emails_sent")}
+    except (OSError,ValueError,TypeError,KeyError) as exc:
+        report["access_requests"]={"status":"REQUEST_PACKET_FAILED","error_type":type(exc).__name__}
     write(out/"EXPANSION_STATUS.json",report)
     return report
 if __name__=="__main__":
