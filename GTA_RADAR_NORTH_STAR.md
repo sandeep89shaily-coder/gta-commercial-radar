@@ -1,5 +1,18 @@
 # GTA Commercial Radar — North Star and Unfinished Work
 
+
+## December 1, 2026 — owner-approved source recovery and responsible research policy
+
+**Do not abandon any municipality merely because one source has a commercial-use restriction.** ComIntel currently offers free public access; absence of revenue does not by itself establish non-commercial use or grant redistribution rights. Apply restrictions to the specific source and activity, not to the entire municipality.
+
+- Continue permitted human review of public notices, official releases, council documents and company announcements. Retain URLs, original publication dates and independently confirmed project facts where permitted.
+- For automated retrieval, verify source-specific licence, terms, robots policy and access method; honor access controls, rate limits and explicit restrictions. Do not bypass blocked endpoints or treat manual access as authorization to bulk collect.
+- Use commercially reusable open datasets, independently licensed alternatives, approved exports and publisher permissions. Seek county/regional and provincial alternatives without implying full municipal coverage. Internal research is not a blanket exemption; do not ingest restricted material where the relevant terms forbid that activity.
+- Keep discovery, internal review, automated collection and public publication separate. Restricted-source findings can guide independent investigation where permitted; publish original factual summaries only when supporting sources and applicable rights permit. Do not reproduce restricted datasets, private applicant details or protected documents.
+- For each blocked source record the actual restriction, affected activity, alternative source, rights evidence, next action and acceptance result. Continue investigating the municipality even when the original source remains held. Do not label a source live or an opportunity fresh, buyer-ready or publishable without the existing evidence gates.
+
+Apply this policy to all Ontario and future Canadian expansion work, including historical restricted-source decisions. Preserve existing access gates and editorial checks. No new permission, live activation or publication is implied by this policy.
+
 > **Durable master copy on the default branch.** All researched public sources, including deferred and exploratory ideas, are recorded in [GTA_RADAR_RESEARCH_REGISTER.md](GTA_RADAR_RESEARCH_REGISTER.md). Do not narrow this roadmap to only the latest two or three sources. Future reminders should read both files. The early-signals pilot remains on a separate unmerged branch, not V8 production.
 
 _Last foundational review: 2026-10-24. Strategic ambition and benchmark initiated 2026-11-01. Durable decision log for future AI work; keep this file visible in every major Radar review._
