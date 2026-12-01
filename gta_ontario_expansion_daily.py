@@ -55,8 +55,8 @@ def run(results, workspace):
     live_rows=[]
     with tempfile.TemporaryDirectory(prefix="ontario-gis-intake-") as tmp:
         live=lane("Ottawa_live","gta_ontario_ottawa_kingston_pilot.py",
-                  ["--output",tmp,"--authorized-city","Ottawa","--authorized-city","Kingston"])
-        for city in ("Ottawa","Kingston"):
+                  ["--output",tmp,"--authorized-city","Ottawa","--authorized-city","Kingston","--authorized-city","Welland"])
+        for city in ("Ottawa","Kingston","Welland"):
             item=live.get(city,{})
             status[city]["live_result"]=item
             try:
