@@ -20,7 +20,7 @@ class Batch4Tests(unittest.TestCase):
         text="#### [Button: File numbers ]\n* Draft Plan of Subdivision: SC-2026-0009\n#### [Button: Privacy ]\nSC-2026-9999"
         url="https://www.claringtonconnected.ca/2499NashRoad"
         rows=parse("Clarington",text,url)
-        self.assertEqual(rows[0]["application_ids"],["S-C-2026-0009"])
+        self.assertEqual(rows[0]["application_ids"],["SC-2026-0009"])
         self.assertEqual(rows[0]["source_url"],url)
         self.assertFalse(rows[0]["publication"])
         with self.assertRaises(ValueError):
