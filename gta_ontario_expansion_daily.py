@@ -32,10 +32,10 @@ def run(results, workspace):
     status={c:dict(city=c,source_type=t,status="AUTHORIZED_INPUT_REQUIRED",records=0,
                    live_collection=False,publication=False) for c,t in GROUPS.items()}
     records=[]; errors=[]; lanes={}
-    def lane(name,script,args=()):
+    def lane(name,script,args=(),timeout=360):
         try:
             p=subprocess.run([sys.executable,str(ROOT/script),*map(str,args)],cwd=ROOT,
-                             capture_output=True,text=True,encoding="utf-8",errors="replace",timeout=360)
+                             capture_output=True,text=True,encoding="utf-8",errors="replace",timeout=timeout)
             data=json.loads(p.stdout)
             lanes[name]={"exit_code":p.returncode,"result":data}
             return data
@@ -118,6 +118,9 @@ def run(results, workspace):
     if all_documents.get("configured_municipalities")==51:
         document_enrichment=lane("municipal_document_enrichment","gta_ontario_document_enrichment.py",doc_args)
 
+    media=lane("municipal_meeting_media","gta_ontario_meeting_media_daily.py",
+               ["--workspace",root,"--output",out/"ALL_MUNICIPAL_MEDIA"],timeout=1800)
+
     # Licensed Ontario research pilots; separate outputs, never merged as fresh leads.
     lane("Windsor","gta_windsor_open_data_pilot.py",["--output",out])
     lane("London","gta_london_vacant_land_pilot.py",["--output",out])
@@ -187,7 +190,7 @@ def run(results, workspace):
                 verified_first_publications=0,verified_buyers=0,publication=False,
                 lanes=lanes,coverage=list(status.values()),input_errors=errors,
                 infrastructure_reference=infrastructure,alternative_documents=alternative_documents,
-                all_municipal_documents=all_documents,document_enrichment=document_enrichment)
+                all_municipal_documents=all_documents,document_enrichment=document_enrichment,meeting_media=media)
     # Use the existing municipal request generator, not a second contact registry.
     try:
         from gta_ggh_source_access_recovery import run as access_requests

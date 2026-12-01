@@ -1013,12 +1013,36 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
             "status":"HISTORICAL_OR_STUB_RUN_NO_PAID_FRESH_RESEARCH",
             "ai_completed_review_only":0,"outreach_authorized":False}
 
+    expansion = None
+    if not skip_collection and runner is None:
+        try:
+            from gta_ontario_expansion_daily import run as run_ontario_expansion
+            expansion = run_ontario_expansion(results, ws)
+            report["ontario_expansion"] = {k: expansion[k] for k in (
+                "status", "configured_total", "configured_new", "new_live_verified",
+                "authorized_snapshot_rows", "live_review_rows", "verified_first_publications", "verified_buyers")}
+            report["ontario_expansion"]["access_requests"] = expansion.get("access_requests",{})
+            enrichment = expansion.get("document_enrichment",{})
+            report["ontario_expansion"]["document_enrichment"] = {
+                "status": enrichment.get("status","NOT_RUN"),
+                "review_documents": len(enrichment.get("rows",[])),
+                "ocr_attempted": enrichment.get("ocr_attempted",0),
+                "publication": False,
+            }
+            media = expansion.get("meeting_media",{})
+            report["ontario_expansion"]["meeting_media"] = {"status":media.get("status","NOT_RUN"),"review_documents":len(media.get("rows",[])),"publication":False}
+        except Exception as exc:
+            report["ontario_expansion"] = {"status": "EXPANSION_FAILED",
+                                           "error": str(exc)[:200]}
+    else:
+        report["ontario_expansion"] = {"status": "NOT_RUN_HISTORICAL_OR_TEST_MODE"}
+
     # Include lifecycle evidence in the daily archive. Paid lifecycle refreshes are manual.
     if not skip_collection and runner is None:
         try:
             from gta_project_lifecycle_50 import run as run_lifecycle
             lifecycle = run_lifecycle(results, collected_since=run_threshold
-                                      if report["fresh_collection_verified"] else None)
+                                      if report["fresh_collection_verified"] or (expansion and (expansion.get("document_enrichment",{}).get("rows") or expansion.get("meeting_media",{}).get("rows"))) else None)
             report["project_lifecycle_50"] = lifecycle
             print(f"PROJECT LIFECYCLE: {lifecycle['watchlist_count']} tracked, "
                   f"{lifecycle['projects_compared_against_collected_sources']} compared with current collected evidence, "
@@ -1490,31 +1514,9 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
             "outreach_authorized": False,
         }
 
-    expansion = None
-    if not skip_collection and runner is None:
-        try:
-            from gta_ontario_expansion_daily import run as run_ontario_expansion
-            expansion = run_ontario_expansion(results, ws)
-            report["ontario_expansion"] = {k: expansion[k] for k in (
-                "status", "configured_total", "configured_new", "new_live_verified",
-                "authorized_snapshot_rows", "live_review_rows", "verified_first_publications", "verified_buyers")}
-            report["ontario_expansion"]["access_requests"] = expansion.get("access_requests",{})
-            enrichment = expansion.get("document_enrichment",{})
-            report["ontario_expansion"]["document_enrichment"] = {
-                "status": enrichment.get("status","NOT_RUN"),
-                "review_documents": len(enrichment.get("rows",[])),
-                "ocr_attempted": enrichment.get("ocr_attempted",0),
-                "publication": False,
-            }
-        except Exception as exc:
-            report["ontario_expansion"] = {"status": "EXPANSION_FAILED",
-                                           "error": str(exc)[:200]}
-    else:
-        report["ontario_expansion"] = {"status": "NOT_RUN_HISTORICAL_OR_TEST_MODE"}
-
     # Local research is optional evidence, never a publication or collection gate.
     report["local_qwen"] = {"status": "NOT_RUN_HISTORICAL_OR_TEST_MODE"}
-    if not skip_collection and runner is None and (report.get("fresh_collection_verified") or (expansion and (expansion.get("new_live_verified") or expansion.get("document_enrichment",{}).get("rows")))):
+    if not skip_collection and runner is None and (report.get("fresh_collection_verified") or (expansion and (expansion.get("new_live_verified") or expansion.get("document_enrichment",{}).get("rows") or expansion.get("meeting_media",{}).get("rows")))):
         try:
             import os
             from gta_comintel_local_ai import run as local_research
