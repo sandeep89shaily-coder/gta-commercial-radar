@@ -10,7 +10,10 @@ HOST = "https://files.ontario.ca"
 URL = HOST + "/opendata/municipal_land_use_planning_open_data.csv"
 CATALOGUE = "https://data.ontario.ca/en/dataset/municipal-land-use-planning"
 TARGETS = ("london", "sarnia", "chatham kent", "windsor", "mississauga", "st catharines",
-           "burlington", "vaughan", "kitchener")
+           "burlington", "vaughan", "kitchener", "ottawa", "kingston", "belleville",
+           "cornwall", "woodstock", "ingersoll", "st thomas", "stratford", "sault ste marie",
+           "thunder bay", "orillia", "bradford west gwillimbury", "innisfil", "clarington",
+           "fort erie", "welland", "port colborne", "leamington", "tillsonburg", "quinte west")
 def key(value):
     return " ".join(re.sub(r"[^a-z0-9]+", " ", str(value or "").casefold()).split())
 
