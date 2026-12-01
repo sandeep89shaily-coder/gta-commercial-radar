@@ -19,7 +19,7 @@ class ExpansionTest(unittest.TestCase):
             self.assertEqual(next(c for c in r["coverage"] if c["city"]=="Belleville")["status"],"PERMISSION_REQUIRED_NONCOMMERCIAL_TERMS")
             self.assertEqual(r["authorized_snapshot_rows"],0)
             self.assertFalse(r["publication"])
-            self.assertEqual(call.call_count,5)
+            self.assertEqual(call.call_count,6)
             self.assertTrue((root/"results"/"ONTARIO_EXPANSION_REVIEW"/"EXPANSION_STATUS.json").exists())
     @patch("gta_ontario_expansion_daily.subprocess.run")
     def test_live_ottawa_count_and_output_are_independent_of_snapshot(self,call):
