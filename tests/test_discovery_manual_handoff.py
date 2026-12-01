@@ -106,6 +106,6 @@ class DiscoveryManualHandoffTests(unittest.TestCase):
     def test_existing_full_command_defaults_to_discovery(self):
         with patch("gta_discovery_run.execute",return_value=0) as mocked:
             self.assertEqual(full.execute("/a/test/workspace"),0)
-            mocked.assert_called_once_with("/a/test/workspace")
+            mocked.assert_called_once_with("/a/test/workspace", allow_paid=True)
 if __name__=="__main__":
     unittest.main()
