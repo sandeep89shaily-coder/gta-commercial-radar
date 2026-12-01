@@ -1,0 +1,66 @@
+import datetime as dt
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from gta_comintel_local_ai import run, discover, source_rows, CHAT, SEARCH, INPUTS
+
+class LocalResearchTests(unittest.TestCase):
+    def test_bounded_search_and_dedup(self):
+        calls = []
+        def fake(url, body, key=None, timeout=90):
+            calls.append((url, body, key))
+            return {"results":[{"url":"https://example.com/a","content":"evidence"},
+                               {"url":"http://example.com/b","content":"reject"},
+                               {"url":"https://user:pass@example.com","content":"reject"}]}
+        sources, attempts, failures = discover("test-secret", dt.date(2026,11,30), fake)
+        self.assertEqual((len(sources), attempts, failures),(1,3,0))
+        self.assertTrue(all(c[1]["start_date"]=="2026-11-26" for c in calls))
+        self.assertTrue(all(c[1]["search_depth"]=="basic" for c in calls))
+
+    def test_integration_and_no_secret_in_outputs(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            results=root/"results"
+            results.mkdir()
+            csv=results/INPUTS[0]
+            csv.write_text("city,project_or_company,source_url\nToronto,Sample,https://example.com/r\n")
+            today=dt.date.today()
+            calls=[]
+            def fake(url, body, key=None, timeout=90):
+                calls.append((url,key))
+                if url==SEARCH:
+                    return {"results":[{"url":"https://example.com/s","content":"sample evidence"}]}
+                self.assertEqual(url, CHAT)
+                self.assertIsNone(key)
+                return {"message":{"content":"Research only: check source."},"done_reason":"stop"}
+            out=root/"out"
+            self.assertEqual(run(results,out,"test-secret",today,call=fake),0)
+            status=json.loads((out/"status.json").read_text())
+            self.assertEqual(status["radar_rows"],1)
+            self.assertEqual(status["search_sources"],1)
+            self.assertFalse(status["verified_for_publication"])
+            self.assertEqual(status["verified_buyers"],0)
+            for p in out.iterdir():
+                self.assertNotIn("test-secret",p.read_text())
+            self.assertEqual(len(list(results.iterdir())),1)
+
+    def test_failure_and_stale_files(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            results=root/"results"
+            results.mkdir()
+            (results/INPUTS[0]).write_text("city,source_url\nToronto,https://example.com/r\n")
+            today=dt.date.today()
+            later=dt.datetime.now().astimezone()+dt.timedelta(hours=1)
+            self.assertEqual(source_rows(results,today,later),[])
+            def fake(*args,**kwargs):
+                raise OSError("search unavailable")
+            out=root/"out"
+            self.assertEqual(run(results,out,"dummy",today,later,call=fake),2)
+            status=json.loads((out/"status.json").read_text())
+            self.assertEqual(status["status"],"NO_EVIDENCE_REVIEW_REQUIRED")
+            self.assertEqual(status["search_attempts"],1)
+
+if __name__=="__main__":
+    unittest.main()
