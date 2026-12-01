@@ -47,6 +47,31 @@ def run(results, workspace):
     for c in ("Ottawa","Kingston","Belleville","Thunder Bay"):
         status[c]["diagnostic"]=meta.get(c,tb.get(c,{}))
         status[c]["status"]="LIVE_RECORD_ACCESS_NOT_CONFIRMED"
+    # Ottawa source-specific review: official catalogue and OGL v2 plus a
+    # documented independent acquisition of the exact endpoint. The existing
+    # adapter still checks robots, schema, pagination and record consistency.
+    # Run in a new temporary directory; never promote previous output on failure.
+    live_rows=[]
+    with tempfile.TemporaryDirectory(prefix="ottawa-intake-") as tmp:
+        live=lane("Ottawa_live","gta_ontario_ottawa_kingston_pilot.py",
+                  ["--output",tmp,"--authorized-city","Ottawa"])
+        ott=live.get("Ottawa",{})
+        status["Ottawa"]["live_result"]=ott
+        try:
+            if ott.get("status")=="OK" and type(ott.get("source_rows")) is int and ott["source_rows"]>0:
+                rows=json.loads((Path(tmp)/"OTTAWA_PLANNING_RESEARCH_ONLY.json").read_text(encoding="utf-8"))
+                if not isinstance(rows,list) or any(not isinstance(r,dict) or r.get("city")!="Ottawa" or r.get("publication") is not False for r in rows):
+                    raise ValueError("Invalid Ottawa review output")
+                live_rows.extend(rows)
+                status["Ottawa"].update(status="LIVE_RECORDS_RETRIEVED_REVIEW_ONLY",live_collection=True,
+                    source_rows=ott["source_rows"],commercial_candidates=ott.get("commercial_candidates",0),
+                    scope_verification_queue=ott.get("scope_verification_queue",0))
+            else:
+                status["Ottawa"]["status"]="LIVE_ATTEMPT_HELD_OR_EMPTY"
+        except (OSError,ValueError,TypeError) as exc:
+            errors.append({"city":"Ottawa","error":str(exc)[:200]})
+            status["Ottawa"]["status"]="LIVE_OUTPUT_INVALID"
+    write(out/"EXPANSION_LIVE_RECORDS_REVIEW_ONLY.json",live_rows)
     # Licensed Ontario research pilots; separate outputs, never merged as fresh leads.
     lane("Windsor","gta_windsor_open_data_pilot.py",["--output",out])
     lane("London","gta_london_vacant_land_pilot.py",["--output",out])
@@ -95,17 +120,21 @@ def run(results, workspace):
                 else: raise ValueError("no authorized offline adapter")
                 records.extend(rows)
                 status[c]["records"]+=len(rows)
-                status[c]["status"]="AUTHORIZED_SNAPSHOT_REVIEW_ONLY"
+                if not status[c]["live_collection"]:
+                    status[c]["status"]="AUTHORIZED_SNAPSHOT_REVIEW_ONLY"
             except Exception as ex:
                 errors.append({"entry":i,"error":str(ex)[:200]})
     unique={json.dumps(r,sort_keys=True):r for r in records}
     for c in status:
-        status[c]["records"]=sum(r.get("city")==c for r in unique.values())
+        status[c]["snapshot_records"]=sum(r.get("city")==c for r in unique.values())
+        status[c]["live_review_records"]=sum(r.get("city")==c for r in live_rows)
+        status[c]["records"]=status[c]["snapshot_records"]+status[c]["live_review_records"]
     write(out/"EXPANSION_RECORDS_REVIEW_ONLY.json",list(unique.values()))
     write(out/"EXPANSION_COVERAGE.json",list(status.values()))
     report=dict(status="PARTIAL_EXPANSION_RESEARCH_ONLY",as_of=str(today),
                 configured_existing=31,configured_new=len(GROUPS),configured_total=51,
-                new_live_verified=0,authorized_snapshot_rows=len(unique),
+                new_live_verified=sum(v["live_collection"] for v in status.values()),
+                live_review_rows=len(live_rows),authorized_snapshot_rows=len(unique),
                 verified_first_publications=0,verified_buyers=0,publication=False,
                 lanes=lanes,coverage=list(status.values()),input_errors=errors)
     write(out/"EXPANSION_STATUS.json",report)
