@@ -1,0 +1,25 @@
+name: Ontario expansion source diagnostics
+on:
+  push:
+    branches: ['feature/ontario-completion-20261130']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  diagnostics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install requests
+      - name: Ottawa and Kingston regression tests
+        run: python -m unittest discover -s tests -p 'test_gta_ontario_ottawa_kingston_pilot.py' -v
+      - name: Oxford County regression tests
+        if: always()
+        run: python -m unittest discover -s tests -p 'test_gta_ontario_oxford_index_pilot.py' -v
+      - name: Thunder Bay and Belleville metadata only
+        if: always()
+        run: python gta_ontario_batch3_gis_diagnostic.py
