@@ -114,6 +114,9 @@ def run(results, workspace):
         if (root/filename).is_file():
             doc_args.extend([flag,root/filename])
     all_documents=lane("all_municipal_documents","gta_ontario_municipal_document_collector.py",doc_args)
+    document_enrichment={}
+    if all_documents.get("configured_municipalities")==51:
+        document_enrichment=lane("municipal_document_enrichment","gta_ontario_document_enrichment.py",doc_args)
 
     # Licensed Ontario research pilots; separate outputs, never merged as fresh leads.
     lane("Windsor","gta_windsor_open_data_pilot.py",["--output",out])
@@ -184,7 +187,7 @@ def run(results, workspace):
                 verified_first_publications=0,verified_buyers=0,publication=False,
                 lanes=lanes,coverage=list(status.values()),input_errors=errors,
                 infrastructure_reference=infrastructure,alternative_documents=alternative_documents,
-                all_municipal_documents=all_documents)
+                all_municipal_documents=all_documents,document_enrichment=document_enrichment)
     # Use the existing municipal request generator, not a second contact registry.
     try:
         from gta_ggh_source_access_recovery import run as access_requests

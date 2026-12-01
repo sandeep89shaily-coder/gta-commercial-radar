@@ -1499,6 +1499,13 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
                 "status", "configured_total", "configured_new", "new_live_verified",
                 "authorized_snapshot_rows", "live_review_rows", "verified_first_publications", "verified_buyers")}
             report["ontario_expansion"]["access_requests"] = expansion.get("access_requests",{})
+            enrichment = expansion.get("document_enrichment",{})
+            report["ontario_expansion"]["document_enrichment"] = {
+                "status": enrichment.get("status","NOT_RUN"),
+                "review_documents": len(enrichment.get("rows",[])),
+                "ocr_attempted": enrichment.get("ocr_attempted",0),
+                "publication": False,
+            }
         except Exception as exc:
             report["ontario_expansion"] = {"status": "EXPANSION_FAILED",
                                            "error": str(exc)[:200]}
@@ -1507,7 +1514,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
 
     # Local research is optional evidence, never a publication or collection gate.
     report["local_qwen"] = {"status": "NOT_RUN_HISTORICAL_OR_TEST_MODE"}
-    if not skip_collection and runner is None and (report.get("fresh_collection_verified") or (expansion and expansion.get("new_live_verified"))):
+    if not skip_collection and runner is None and (report.get("fresh_collection_verified") or (expansion and (expansion.get("new_live_verified") or expansion.get("document_enrichment",{}).get("rows")))):
         try:
             import os
             from gta_comintel_local_ai import run as local_research
