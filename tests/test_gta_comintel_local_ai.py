@@ -3,7 +3,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from gta_comintel_local_ai import run, discover, source_rows, CHAT, SEARCH, INPUTS
+from gta_comintel_local_ai import run, discover, source_rows, expansion_rows, EXPANSION_INPUT, CHAT, SEARCH, INPUTS
 
 class LocalResearchTests(unittest.TestCase):
     def test_bounded_search_and_dedup(self):
@@ -70,6 +70,45 @@ class LocalResearchTests(unittest.TestCase):
             self.assertEqual(status["search_attempts"],0)
             self.assertFalse(status["verified_for_publication"])
 
+    def test_expansion_freshness_scope_and_stale_guard(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp); results=root/"results"; results.mkdir()
+            today=dt.date.today()
+            p=results/EXPANSION_INPUT; p.parent.mkdir()
+            ottawa=dict(city="Ottawa",record_id="A1",publication=False,
+                        source_url="https://example.com/ottawa",
+                        scope_verification_required=True,commercial_candidate=False,
+                        raw_source_dates={"APPLICATION_DATE":today.isoformat()})
+            welland=dict(city="Welland",record_id="P1",publication=False,
+                         source_url="https://example.com/welland",
+                         commercial_candidate=True,identity_state="PARCEL_ROW_ID_NOT_APPLICATION_ID",
+                         raw_source_dates={"DateRecd":int(dt.datetime.combine(today,dt.time(12),dt.timezone.utc).timestamp()*1000)})
+            items=[ottawa,welland,dict(ottawa,record_id="old",raw_source_dates={"APPLICATION_DATE":"2020-01-01"}),
+                   dict(ottawa,record_id="future",raw_source_dates={"APPLICATION_DATE":(today+dt.timedelta(days=1)).isoformat()})]
+            p.write_text(json.dumps(items))
+            report={"new_live_verified":2,"live_review_rows":len(items),
+                    "coverage":[{"city":c,"live_collection":True} for c in ("Ottawa","Welland")]}
+            rows,stats=expansion_rows(results,today,report)
+            self.assertEqual(len(rows),2)
+            self.assertEqual(stats["outside_window_or_undated"],2)
+            self.assertFalse(rows[0]["commercial_candidate"])
+            self.assertEqual(rows[1]["identity_state"],"PARCEL_ROW_ID_NOT_APPLICATION_ID")
+            self.assertTrue(all(r["source_publication_date"]=="" for r in rows))
+            self.assertIn("NOT_FIRST_PUBLICATION",rows[1]["source_event_date_basis"])
+            with self.assertRaises(ValueError):
+                expansion_rows(results,today,report,dt.datetime.now().astimezone()+dt.timedelta(hours=1))
+            with self.assertRaises(ValueError):
+                expansion_rows(results,today,dict(report,live_review_rows=99))
+            calls=[]
+            def fake(url, body, key=None, timeout=90):
+                calls.append(body)
+                return {"model":"qwen3:8b","message":{"content":"Review only"},"done_reason":"stop"}
+            self.assertEqual(run(results,root/"out",day=today,call=fake,expansion_report=report,radar_enabled=False),0)
+            status=json.loads((root/"out"/"status.json").read_text())
+            self.assertEqual(status["base_radar_rows"],0)
+            self.assertEqual(status["expansion"]["fresh_rows"],2)
+            self.assertEqual(status["qwen_calls"],1)
+            self.assertFalse(status["verified_for_publication"])
     def test_failure_and_stale_files(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp)
