@@ -16,6 +16,15 @@ class Batch4Tests(unittest.TestCase):
         self.assertFalse(rows[0]["commercial_candidate"])
         with self.assertRaises(ValueError):
             parse("Clarington",text+"\n"+text)
+    def test_current_clarington_button_and_subdivision_number(self):
+        text="#### [Button: File numbers ]\n* Draft Plan of Subdivision: SC-2026-0009\n#### [Button: Privacy ]\nSC-2026-9999"
+        url="https://www.claringtonconnected.ca/2499NashRoad"
+        rows=parse("Clarington",text,url)
+        self.assertEqual(rows[0]["application_ids"],["SC-2026-0009"])
+        self.assertEqual(rows[0]["source_url"],url)
+        self.assertFalse(rows[0]["publication"])
+        with self.assertRaises(ValueError):
+            parse("Clarington",text,"https://www.claringtonconnected.ca.evil.example/2499NashRoad")
     def test_missing_address(self):
         self.assertEqual(parse("Innisfil","File Number | CPP-2026-011"),[])
 if __name__=="__main__":

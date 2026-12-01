@@ -18,7 +18,11 @@ def parse(text):
         ids=tuple(sorted(set(x.upper() for x in FILE.findall(line))))
         if not ids:
             continue
-        following=lines[i+1:i+5]
+        following=[]
+        for candidate in lines[i+1:i+5]:
+            if LABEL.match(candidate) or candidate.startswith("#"):
+                break
+            following.append(candidate)
         status=next((l.partition(":")[2].strip() for l in following if l.startswith("Status:")),"")
         if not status:
             continue

@@ -111,7 +111,7 @@ def run(results, workspace):
                     rows=parse(p.read_text(encoding="utf-8"))
                 elif c in ("Innisfil","Clarington"):
                     from gta_ontario_batch4_register_pilot import parse
-                    rows=parse(c,p.read_text(encoding="utf-8"))
+                    rows=parse(c,p.read_text(encoding="utf-8"),e.get("url"))
                 elif c in ("Fort Erie","Port Colborne"):
                     from gta_ontario_niagara_register_pilot import parse
                     rows=parse(c,p.read_text(encoding="utf-8"),today)
