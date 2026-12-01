@@ -1,0 +1,21 @@
+# Sarnia and Chatham-Kent — industrial lifecycle research
+Reviewed 2026-11-30. Public source facts and references, no bulk scraping of restricted municipal websites. Existing legacy ERO collector must be reconciled before any new source integration; this is not a new municipal application collector. None of these records has a confirmed event in the Nov 26–30 five-day window. Direct ERO date-filter searches for that window were inaccessible in the browser; do not infer zero current opportunities. No procurement availability confirmed, no outreach sent, no publication.
+
+## Greenfield Global / Chatham-Kent PUC — waste-to-energy
+Project address 175 Bloomfield Road, Chatham-Kent, Ontario; proponents Greenfield Global Inc. and Chatham-Kent Public Utilities Commission. Federal contribution agreement CFF2-GC-1929, $45 million, July 7 2026, recipient Greenfield Global. This is federal contribution, not total project cost. https://search.open.canada.ca/grants/record/nrcan-rncan,115-2026-2027-Q2-18939,current
+ERO approvals: waste 026-0437, decision Oct 13 2026, maximum 900,000 tonnes/year organic waste; air 026-0434, decision Oct 13, covers biofilter, flare, aeration and gas upgrading; sewage 026-0436, decision Oct 13, covers stormwater and spill containment. All three relate to one project, not three independent opportunities.
+https://ero.ontario.ca/notice/026-0437
+https://ero.ontario.ca/notice/026-0434
+https://ero.ontario.ca/notice/026-0436
+Material risk: sewage approval ECA 6839-DU3JAW request for leave to appeal posted Nov 10, updated Nov 25 to clarify approval number. Allegations in appeal notice are not findings; result of appeal and impact on schedule not verified. No claim that work has stopped. 
+Public operator route: Chatham distillery, 275 Bloomfield Road, 519-436-1130, Chatham.info@greenfield.com, https://greenfield.com/about-us/locations . Not a verified procurement or project manager contact. Potential supplier categories (inferences only): digesters, pumps, piping, gas upgrading, electrical, containment, monitoring, civil works. Current EPC, awards, remaining work packages and procurement dates unverified. Priority: lifecycle follow-up, not five-day feed.
+
+## Cabot Canada — boiler replacement
+800 Tashmoo Avenue, Sarnia, Ontario. ERO 025-1358, proposal Dec 8 2025, decision Nov 24 2026. Approval amendment covers rental boiler replacing two coil-tube boilers. https://ero.ontario.ca/notice/025-1358 . Status of installation, awarded vendor and outstanding work unknown. Do not claim a boiler purchase contract. Possible follow-up for maintenance, rental services or related mechanical work only with further evidence.
+Official company location page https://www.cabotcorp.com/company/worldwide-locations/north-america/canada-ontario-sarnia lists Dean Pearson as facility general manager, dean.pearson@cabotcorp.com, 519-339-8250 as public community/inquiry contact; role recency and purchasing authority unconfirmed. Company directory main plant number 519-336-2261 https://www.cabotcorp.com/company/worldwide-locations/north-america . Do not conflate government permit staff with buyer. Decision outside five-day window; no outreach.
+
+## Origin Materials — chemical manufacturing renewal
+1265 Vidal Street South, Sarnia, Ontario. ERO 026-1183, proposal Nov 17 2026, public comment period ends Jan 1 2027. https://ero.ontario.ca/notice/026-1183 . Renewal for existing facility; not evidence of expansion or equipment procurement. No independently confirmed business contact or outstanding work package yet. Lower research priority, not dated five-day candidate.
+
+## Source recovery status
+Sarnia GeoHub and Chatham-Kent Open Data portals have not yielded a verified project-level industrial permit dataset. Existing ERO channel can provide independent site-specific industrial signals; avoid duplicate collection. Sarnia official planning office planning@sarnia.ca and building office building@sarnia.ca are potential authorized export contacts; request only after verifying use terms and exact data scope. No municipal data extraction or new paid AI. London live worklist 104 priority inventory features, run 46535772203. County GP revised collector validation still running at last check. 

@@ -1,0 +1,57 @@
+name: Windsor open-data diagnostic
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches: [main]
+    paths:
+      - 'gta_windsor_open_data_diagnostic.py'
+      - 'gta_windsor_open_data_pilot.py'
+      - 'gta_windsor_property_join_diagnostic.py'
+      - 'gta_ontario_ministry_planning_diagnostic.py'
+      - 'gta_london_vacant_land_pilot.py'
+      - 'tests/test_gta_london_vacant_land_pilot.py'
+      - 'tests/test_gta_ontario_ministry_planning_diagnostic.py'
+      - 'tests/test_gta_windsor_open_data*.py'
+      - '.github/workflows/windsor-open-data-diagnostic.yml'
+permissions:
+  contents: read
+jobs:
+  probe:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'feature/alberta-municipal-pilot-20261130'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests
+      - run: python -m unittest discover -s tests -p 'test_gta_windsor_open_data*.py' -v
+      - run: python gta_windsor_open_data_diagnostic.py
+      - name: Windsor commercial research intake (counts only)
+        run: python gta_windsor_open_data_pilot.py --output "$RUNNER_TEMP/windsor-pilot"
+      - name: Windsor property identifier overlap (counts only)
+        continue-on-error: true
+        run: python gta_windsor_property_join_diagnostic.py --input "$RUNNER_TEMP/windsor-pilot/WINDSOR_OPEN_DATA_RESEARCH.json" --output "$RUNNER_TEMP/windsor-pilot"
+      - name: Remove temporary research rows
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/windsor-pilot"
+      - name: Ontario provincial planning coverage tests
+        if: success() || failure()
+        run: python -m unittest discover -s tests -p 'test_gta_ontario_ministry_planning_diagnostic.py' -v
+      - name: Ontario ministry planning source coverage (counts only)
+        if: success() || failure()
+        continue-on-error: true
+        run: python gta_ontario_ministry_planning_diagnostic.py
+      - name: London land inventory tests
+        if: success() || failure()
+        run: python -m unittest discover -s tests -p 'test_gta_london_vacant_land_pilot.py' -v
+      - name: London industrial land inventory (counts only)
+        if: success() || failure()
+        continue-on-error: true
+        run: python gta_london_vacant_land_pilot.py --output "$RUNNER_TEMP/london-vli"
+      - name: Remove temporary London inventory rows
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/london-vli"

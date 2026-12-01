@@ -1,0 +1,79 @@
+name: Alberta pilot validation
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches: [main]
+    paths:
+      - 'gta_alberta_municipal_pilot.py'
+      - 'gta_alberta_csv_diagnostic.py'
+      - 'gta_alberta_major_projects.py'
+      - 'gta_alberta_research_queue.py'
+      - 'gta_alberta_county_gp_diagnostic.py'
+      - 'gta_alberta_county_gp_pilot.py'
+      - 'gta_alberta_grande_prairie_staged.py'
+      - 'gta_alberta_airdrie_diagnostic.py'
+      - 'tests/test_gta_alberta*.py'
+      - '.github/workflows/alberta-pilot-validation.yml'
+permissions:
+  contents: read
+concurrency:
+  group: alberta-pilot-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'feature/alberta-municipal-pilot-20261130'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests tzdata
+      - name: Isolated Alberta regression tests
+        run: python -m unittest discover -s tests -p 'test_gta_alberta*.py' -v
+      - name: Official Calgary live pilot (counts only)
+        run: |
+          python gta_alberta_municipal_pilot.py --output "$RUNNER_TEMP/alberta-calgary" --source calgary_development --source calgary_building --source calgary_land_use
+      - name: Official Edmonton live pilot (counts only)
+        if: success() || failure()
+        run: |
+          python gta_alberta_municipal_pilot.py --output "$RUNNER_TEMP/alberta-edmonton" --source edmonton_development --source edmonton_building
+      - name: Official Red Deer live pilot (counts only)
+        if: success() || failure()
+        run: |
+          python gta_alberta_municipal_pilot.py --output "$RUNNER_TEMP/alberta-red-deer" --source red_deer_building
+      - name: Official CSV source diagnostics (schemas and counts only)
+        if: success() || failure()
+        run: python gta_alberta_csv_diagnostic.py --output "$RUNNER_TEMP/alberta-csv"
+      - name: Official Lethbridge mapped pilot (counts only)
+        if: success() || failure()
+        run: python gta_alberta_municipal_pilot.py --output "$RUNNER_TEMP/alberta-lethbridge" --source lethbridge_development --source lethbridge_building
+      - name: Provincial major project lifecycle (counts only)
+        if: success() || failure()
+        run: python gta_alberta_major_projects.py --output "$RUNNER_TEMP/alberta-major"
+      - name: Combined research queues (counts only)
+        if: success() || failure()
+        run: |
+          python gta_alberta_research_queue.py --output "$RUNNER_TEMP/alberta-queue" --major-dir "$RUNNER_TEMP/alberta-major" --municipal-dir "$RUNNER_TEMP/alberta-calgary" --municipal-dir "$RUNNER_TEMP/alberta-edmonton" --municipal-dir "$RUNNER_TEMP/alberta-red-deer" --municipal-dir "$RUNNER_TEMP/alberta-lethbridge"
+      - name: County of Grande Prairie official metadata and count diagnostic
+        if: success() || failure()
+        continue-on-error: true
+        run: python gta_alberta_county_gp_diagnostic.py
+      - name: City of Grande Prairie official metadata and count diagnostic
+        if: success() || failure()
+        continue-on-error: true
+        run: python gta_alberta_grande_prairie_staged.py
+      - name: County Grande Prairie permit research intake (counts only)
+        if: success() || failure()
+        continue-on-error: true
+        run: python gta_alberta_county_gp_pilot.py --output "$RUNNER_TEMP/alberta-county-gp"
+      - name: Airdrie official permit metadata and count diagnostic
+        if: success() || failure()
+        continue-on-error: true
+        run: python gta_alberta_airdrie_diagnostic.py
+      - name: Remove temporary source records
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/alberta-calgary" "$RUNNER_TEMP/alberta-edmonton" "$RUNNER_TEMP/alberta-red-deer" "$RUNNER_TEMP/alberta-csv" "$RUNNER_TEMP/alberta-lethbridge" "$RUNNER_TEMP/alberta-major" "$RUNNER_TEMP/alberta-queue" "$RUNNER_TEMP/alberta-county-gp"
