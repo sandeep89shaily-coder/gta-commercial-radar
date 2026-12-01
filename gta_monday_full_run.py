@@ -1485,6 +1485,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
             "outreach_authorized": False,
         }
 
+    expansion = None
     if not skip_collection and runner is None:
         try:
             from gta_ontario_expansion_daily import run as run_ontario_expansion
@@ -1500,13 +1501,14 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
 
     # Local research is optional evidence, never a publication or collection gate.
     report["local_qwen"] = {"status": "NOT_RUN_HISTORICAL_OR_TEST_MODE"}
-    if not skip_collection and runner is None and report.get("fresh_collection_verified"):
+    if not skip_collection and runner is None and (report.get("fresh_collection_verified") or (expansion and expansion.get("new_live_verified"))):
         try:
             import os
             from gta_comintel_local_ai import run as local_research
             local_out = results / "LOCAL_QWEN_REVIEW" / dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
             local_research(results, local_out, key=os.environ.get("TAVILY_API_KEY") if tavily_enabled else None,
-                           not_before=dt.datetime.fromisoformat(started)-dt.timedelta(seconds=3))
+                           not_before=dt.datetime.fromisoformat(started)-dt.timedelta(seconds=3),
+                           expansion_report=expansion,radar_enabled=bool(report.get("fresh_collection_verified")))
             report["local_qwen"] = json.loads((local_out / "status.json").read_text(encoding="utf-8"))
         except (OSError, ValueError, TypeError, ImportError) as exc:
             report["local_qwen"] = {"status": "LOCAL_RESEARCH_HELD", "error_type": type(exc).__name__}
