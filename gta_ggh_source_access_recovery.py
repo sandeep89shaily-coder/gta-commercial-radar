@@ -79,6 +79,45 @@ ONTARIO_CONTACTS = {
         "source":"https://quintewest.ca/planning-development-business/general-development-inquiries/",
         "blocked":"Exact development application map service not verified.",
         "option":"Development inquiry for map dataset and approved CSV/API."},
+
+    "Oxford County (Woodstock, Ingersoll, Tillsonburg)": {
+        "cities": ("Woodstock", "Ingersoll", "Tillsonburg"),
+        "email":"planning@oxfordcounty.ca",
+        "source":"https://www.oxfordcounty.ca/services-for-you/planning-and-development/contact-a-planner/",
+        "blocked":"Shared application index exists; automated access and reuse not established.",
+        "option":"One county-approved recurring feed or export for all three municipalities, with explicit municipality and notice dates."},
+    "Orillia": {"email":"planning@orillia.ca",
+        "source":"https://www.orillia.ca/build-and-invest/planning-and-development/current-development-activity/",
+        "blocked":"Public register and project map available; licensed application-level feed not established.",
+        "option":"Authorized project register, map export or planning-notice feed."},
+    "Fort Erie": {"email":"",
+        "source":"https://www.forterie.ca/build-and-invest/planning-and-development/development-approval-staff-contact/",
+        "blocked":"Public application register has detail links but automated collection rights not confirmed.",
+        "option":"Official approved application register export with exact file numbers and original dates."},
+    "Port Colborne": {"email":"planning@portcolborne.ca",
+        "source":"https://www.portcolborne.ca/planning-building-infrastructure/planning-development/current-applications",
+        "blocked":"Application IDs available in public register; automated reuse terms and first publication dates unresolved.",
+        "option":"Authorized register export or planning notices subscription/feed with original dates."},
+    "Cornwall": {"email":"planning@cornwall.ca",
+        "source":"https://www.cornwall.ca/en/build-invest/planning-and-development/site-plan-approval/",
+        "blocked":"Planning notice pages and subscription available; dataset-specific open licence not established.",
+        "option":"Approved planning and permits notification ingestion or recurring application export."},
+    "St. Thomas": {"email":"planning@stthomas.ca",
+        "source":"https://www.stthomas.ca/business-development/planning-and-development/submitting-a-planning-application/",
+        "blocked":"Public register has site plans and other application IDs; permitted automated collection not established.",
+        "option":"Authorized current application register export including SPC and other exact file numbers."},
+    "Stratford": {"email":"planning@stratford.ca",
+        "source":"https://www.stratford.ca/live-here/building-and-planning-services/planning/",
+        "blocked":"Planning register available; approved machine-readable recurring access not confirmed.",
+        "option":"Authorized planning export with status, including withdrawals."},
+    "Sault Ste. Marie": {"email":"planning@cityssm.on.ca",
+        "source":"https://saultstemarie.ca/government/city-departments/community-development-and-enterprise-services/",
+        "blocked":"City website terms restrict reproduction; SooMaps data explicitly non-commercial.",
+        "option":"Written permission for factual summaries and approved public-notice RSS access or application/permit export."},
+    "Leamington": {"email":"planning@leamington.ca",
+        "source":"https://www.leamington.ca/municipal-services/licences-and-permits/planning-applications-and-process/",
+        "blocked":"Public notices and Cloudpermit portal exist; no approved application-level public export confirmed.",
+        "option":"Approved Cloudpermit public metadata export or planning notification feed."},
 }
 CSV = "GTA_RADAR_GGH_SOURCE_ACCESS_REQUESTS.csv"
 MARKDOWN = "GTA_RADAR_GGH_SOURCE_ACCESS_REQUESTS.md"
@@ -182,9 +221,13 @@ def run(results, *, today=None, expansion_report=None, output=None):
     if expansion_report is not None:
         current={v["city"]:v for v in expansion_report.get("coverage",[]) if isinstance(v,dict) and v.get("city")}
         for city, data in ONTARIO_CONTACTS.items():
-            state=current.get(city,{})
-            live=state.get("live_collection") is True
-            snapshots=int(state.get("snapshot_records",0) or 0)
+            members=data.get("cities",(city,))
+            states=[current.get(member,{}) for member in members]
+            live=all(state.get("live_collection") is True for state in states)
+            snapshots=sum(int(state.get("snapshot_records",0) or 0) for state in states)
+            state=states[0] if len(members)==1 else {
+                "status":"; ".join(member+": "+str(item.get("status","NO_LIVE_STATUS"))
+                                   for member,item in zip(members,states))}
             need=("VERIFY_COVERAGE_AND_FIRST_PUBLICATION_DATES" if live else
                   "VALIDATE_PUBLISHER_PROVENANCE_AND_REQUEST_RECURRING_FEED" if snapshots else
                   "REVIEW_SOURCE_ACCESS_AND_REQUEST_PERMITTED_EXPORT")
