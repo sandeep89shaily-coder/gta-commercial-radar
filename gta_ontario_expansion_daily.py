@@ -100,6 +100,13 @@ def run(results, workspace):
             "attempt_date":infrastructure.get("attempt_date",""),
             "source_status":infrastructure.get("status","UNKNOWN"),
             "complete_local_coverage":False,"publication":False}
+    # Optional alternative document lane; source-specific permission manifest only.
+    # Keep reference records separate from local application coverage and publication.
+    alternative_manifest=root/"alternative_document_permissions.json"
+    alternative_args=["--output",out/"ALTERNATIVE_DOCUMENTS"]
+    if alternative_manifest.is_file():
+        alternative_args.extend(["--approvals",alternative_manifest])
+    alternative_documents=lane("alternative_documents","gta_ontario_alternative_documents.py",alternative_args)
     # Licensed Ontario research pilots; separate outputs, never merged as fresh leads.
     lane("Windsor","gta_windsor_open_data_pilot.py",["--output",out])
     lane("London","gta_london_vacant_land_pilot.py",["--output",out])
@@ -168,7 +175,7 @@ def run(results, workspace):
                 live_review_rows=len(live_rows),authorized_snapshot_rows=len(unique),
                 verified_first_publications=0,verified_buyers=0,publication=False,
                 lanes=lanes,coverage=list(status.values()),input_errors=errors,
-                infrastructure_reference=infrastructure)
+                infrastructure_reference=infrastructure,alternative_documents=alternative_documents)
     # Use the existing municipal request generator, not a second contact registry.
     try:
         from gta_ggh_source_access_recovery import run as access_requests
