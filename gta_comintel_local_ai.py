@@ -4,7 +4,6 @@ import csv
 import datetime as dt
 import json
 import os
-import re
 from pathlib import Path
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
@@ -246,7 +245,7 @@ def run(results, output, key=None, day=None, not_before=None, call=post, expansi
             row["id"]="R"+str(len(radar)+1)
             radar.append(row)
         sources, attempts, failures = discover(key, day, call) if key else ([], 0, 0)
-        targeted, targeted_attempts, targeted_failures = targeted_expansion_evidence(extra,key,call) if key else ({},0,0)
+        targeted, targeted_attempts, targeted_failures = targeted_expansion_evidence(extra,key,call) if key and not failures else ({},0,0)
         evidence = {"radar": radar, "search": sources, "targeted_expansion": targeted}
         (output/"evidence.json").write_text(json.dumps(evidence, indent=2), encoding="utf-8")
         status.update(search_attempts=attempts+targeted_attempts, search_failures=failures+targeted_failures,
