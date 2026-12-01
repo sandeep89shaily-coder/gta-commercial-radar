@@ -20,6 +20,12 @@ jobs:
       - name: Oxford County regression tests
         if: always()
         run: python -m unittest discover -s tests -p 'test_gta_ontario_oxford_index_pilot.py' -v
+      - name: Orillia register regression tests
+        if: always()
+        run: python -m unittest discover -s tests -p 'test_gta_ontario_orillia_register_pilot.py' -v
+      - name: Clarington and Innisfil regression tests
+        if: always()
+        run: python -m unittest discover -s tests -p 'test_gta_ontario_batch4_register_pilot.py' -v
       - name: Thunder Bay and Belleville metadata only
         if: always()
         run: python gta_ontario_batch3_gis_diagnostic.py
