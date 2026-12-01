@@ -55,7 +55,10 @@ def parse(city,text,today):
                 continue
             ids=tuple(sorted(set(re.findall(r"D\d{2}-\d{2}-\d{2}",m[2].upper()))))
             key=ids
-            row=dict(address="",project_or_location_label=m[1],application_ids=list(ids),source_event_date="",
+            label=m[1]
+            location=re.sub(r"\s*\([^()]+\)$","",label)
+            address=location if re.match(r"^(?:\d+\s|VL\s)",location,re.I) else ""
+            row=dict(address=address,project_or_location_label=label,application_ids=list(ids),source_event_date="",
                      date_basis="UNKNOWN",identity_state="EXACT_FILE_IDS")
         row.update(city=city,province="ON",source_url=detail or SOURCES[city],index_source_url=SOURCES[city],source_publication_date="",
                    commercial_candidate=False,procurement_state="UNVERIFIED",publication=False)
