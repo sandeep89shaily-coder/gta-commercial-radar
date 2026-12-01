@@ -16,7 +16,7 @@ SOURCES = {
     "Ottawa": dict(url="https://maps.ottawa.ca/arcgis/rest/services/Development_Applications/MapServer/0",
         ident="APPLICATION_NUMBER", address="ADDRESS_NUMBER_ROAD_NAME", category="APPLICATION_TYPE_EN",
         status="OBJECT_CURRENT_STATUS_EN", dates=("APPLICATION_DATE","OBJECT_CURRENT_STATUS_DATE"),
-        licence="https://ottawa.ca/en/open-data-ottawa"),
+        licence="https://ottawa.ca/en/city-hall/open-transparent-and-accountable-government/open-data/open-data-licence-version-20"),
     "Kingston": dict(url="https://api.cityofkingston.ca/gis_unfed/rest/services/Planning/PlanningApplications_FGDB/MapServer/0",
         ident="RECORD_ID", address="ADDR_FULL", category="RECORD_TYPE", status="RECORD_STATUS",
         desc="DESCRIPTION", dates=("PUBLIC_MEETING_DATE",),
@@ -82,7 +82,7 @@ def research(city, rows):
     candidates=[]
     conflicts=0
     for ident, group in sorted(groups.items()):
-        keys=[s[k] for k in ("address","category","status")]+list(s["dates"])
+        keys=[s[k] for k in (("category","status") if city=="Ottawa" else ("address","category","status"))]+list(s["dates"])
         keys.extend(s.get("extra", ()))
         if s.get("desc"):
             keys.append(s["desc"])
@@ -93,7 +93,8 @@ def research(city, rows):
         description=clean(row.get(s.get("desc","")))
         category=clean(row.get(s["category"]))
         status=clean(row.get(s["status"]))
-        address=clean(row.get(s["address"]))
+        addresses=sorted({clean(r.get(s["address"])) for r in group if clean(r.get(s["address"]))})
+        address="; ".join(addresses) if city=="Ottawa" else clean(row.get(s["address"]))
         scope=description+" "+category
         if not address or RESIDENTIAL.search(scope) or CLOSED.search(status):
             continue
@@ -106,10 +107,12 @@ def research(city, rows):
             continue
         candidates.append(dict(city=city,province="ON",record_id=ident,address=address,
             description=description,category=category,source_status=status,
+            parcel_addresses=addresses,
             raw_source_dates={k:row.get(k) for k in s["dates"]},source_publication_date="",
             source_url=s["url"],licence_url=s["licence"],
             source_reference_fields={k:row.get(k) for k in s.get("extra", ())},
             rights_state=s.get("rights_state","OPERATOR_CONFIRMATION_REQUIRED"),
+            attribution=("Contains information licensed under the Open Government Licence – City of Ottawa." if city=="Ottawa" else ""),
             commercial_candidate=commercial, scope_verification_required=scope_unknown,
             procurement_state="UNVERIFIED",publication=False))
     return candidates,conflicts
