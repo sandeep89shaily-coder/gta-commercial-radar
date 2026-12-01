@@ -7,6 +7,11 @@ from urllib.parse import urlsplit
 from gta_alberta_municipal_pilot import check_robots, read_response, clean, save_json, COMMERCIAL, RESIDENTIAL, CLOSED
 
 SOURCES = {
+    "Welland": dict(url="https://arcgisweb.welland.ca/serverprodpub/rest/services/OpenData/OPENDATA_Plan_SitePlans_Parcels/FeatureServer/0",
+        ident="OBJECTID",address="CivicAddr",category="MajorUse",status="Status",desc="IntendUse",
+        dates=("DateRecd",),extra=("ConstType",),
+        licence="https://niagaraopendata.ca/dataset/city-of-welland-site-plan-applications",
+        rights_state="OPEN_DATA_CATALOGUE_LICENSED_PARCEL_REVIEW_ONLY"),
     "Belleville": dict(url="https://gis.belleville.ca/arcgis/rest/services/BV_GIS/Development_Applications/MapServer/0",
         ident="Application_Number", address="Location", category="Application_Type",
         status="Application_Status", desc="Proposal",
@@ -112,8 +117,9 @@ def research(city, rows):
             source_url=s["url"],licence_url=s["licence"],
             source_reference_fields={k:row.get(k) for k in s.get("extra", ())},
             rights_state=s.get("rights_state","OPERATOR_CONFIRMATION_REQUIRED"),
-            attribution=("Contains information licensed under the Open Government Licence – City of Ottawa." if city=="Ottawa" else "Contains information licensed under the Open Data Licence – City of Kingston." if city=="Kingston" else ""),
+            attribution=("Contains information licensed under the Open Government Licence – City of Ottawa." if city=="Ottawa" else "Contains information licensed under the Open Data Licence – City of Kingston." if city=="Kingston" else "Contains information licensed under the Open Government Licence – City of Welland." if city=="Welland" else ""),
             commercial_candidate=commercial, scope_verification_required=scope_unknown,
+            identity_state="PARCEL_ROW_ID_NOT_APPLICATION_ID" if city=="Welland" else "APPLICATION_ID",
             procurement_state="UNVERIFIED",publication=False))
     return candidates,conflicts
 

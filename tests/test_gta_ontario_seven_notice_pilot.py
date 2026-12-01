@@ -29,6 +29,21 @@ class NoticeTests(unittest.TestCase):
         self.assertEqual(row["source_notice_date"],"")
         with self.assertRaises(ValueError):
             parse("Stratford",url,"Zoning Z08-26\nPosted: December 1, 2026",dt.date(2026,11,30))
+    def test_observed_notice_formats(self):
+        today=dt.date(2026,12,1)
+        cornwall="https://www.cornwall.ca/en/news/posts/notice-of-the-passing-of-by-law-2026-103-1700-mcconnell-avenue/"
+        row=parse("Cornwall",cornwall,"NOTICE OF THE PASSING OF BY-LAW 2026-103 - 1700 McConnell Avenue\nNov 19, 2026\nTAKE NOTICE THAT Council passed Zoning By-law Amendment.",today)
+        self.assertEqual(row["source_notice_date"],"2026-11-19")
+        self.assertEqual(row["source_publication_date"],"")
+        st="https://www.stthomas.ca/business-development/planning-and-development/current-planning-applications/"
+        row=parse("St. Thomas",st,"Proposed Zoning By-law Amendment - Warehouse Street - File No. 2-04-26",today)
+        self.assertEqual(row["application_ids"],["2-04-26"])
+        row=parse("St. Thomas",st,"File No. 34-T-26503 - Proposed Draft Plan of Subdivision - Moore Street",today)
+        self.assertEqual(row["application_ids"],["34-T-26503"])
+        strat="https://www.stratford.ca/live-here/building-and-planning-services/planning"
+        row=parse("Stratford",strat,"Official Plan Amendment and Zoning 31T26-001 & OPA1-26 & Z10-26",today)
+        self.assertEqual(row["application_ids"],["31T26-001","OPA1-26","Z10-26"])
+        self.assertFalse(row["publication"])
     def test_wrong_host(self):
         with self.assertRaises(ValueError):
             parse("Cornwall","https://example.com/en/news/posts/test/","Zoning Z-05-26",dt.date(2026,11,30))
