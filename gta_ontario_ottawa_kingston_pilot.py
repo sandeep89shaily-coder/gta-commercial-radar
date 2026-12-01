@@ -95,7 +95,14 @@ def research(city, rows):
         status=clean(row.get(s["status"]))
         address=clean(row.get(s["address"]))
         scope=description+" "+category
-        if not address or not COMMERCIAL.search(scope) or RESIDENTIAL.search(scope) or CLOSED.search(status):
+        if not address or RESIDENTIAL.search(scope) or CLOSED.search(status):
+            continue
+        commercial = bool(COMMERCIAL.search(scope))
+        # Ottawa map metadata does not expose a description. Generic application
+        # types must remain in a scope-verification queue, not disappear or
+        # be labelled commercial without supporting evidence.
+        scope_unknown = city == "Ottawa" and not description and not commercial
+        if not commercial and not scope_unknown:
             continue
         candidates.append(dict(city=city,province="ON",record_id=ident,address=address,
             description=description,category=category,source_status=status,
@@ -103,6 +110,7 @@ def research(city, rows):
             source_url=s["url"],licence_url=s["licence"],
             source_reference_fields={k:row.get(k) for k in s.get("extra", ())},
             rights_state=s.get("rights_state","OPERATOR_CONFIRMATION_REQUIRED"),
+            commercial_candidate=commercial, scope_verification_required=scope_unknown,
             procurement_state="UNVERIFIED",publication=False))
     return candidates,conflicts
 
@@ -114,7 +122,8 @@ def run(output, authorized=()):
             raw=fetch(city,authorized=city in authorized)
             rows,conflicts=research(city,raw)
             save_json(output/(city.upper()+"_PLANNING_RESEARCH_ONLY.json"),rows)
-            reports[city]=dict(status="OK",source_rows=len(raw),commercial_candidates=len(rows),
+            reports[city]=dict(status="OK",source_rows=len(raw),commercial_candidates=sum(r["commercial_candidate"] for r in rows),
+                scope_verification_queue=sum(r["scope_verification_required"] for r in rows),
                 conflicting_id_groups=conflicts,dated_five_day_candidates=0,verified_buyer_ready=0,publication=False)
         except Exception as e:
             reports[city]=dict(status="FAILED_OR_HELD",error=str(e),prior_output_not_current=True,publication=False)
