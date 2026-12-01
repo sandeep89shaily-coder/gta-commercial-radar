@@ -61,3 +61,22 @@ def test_only_exact_official_source_statuses_determine_next_action(tmp_path):
 def test_corrupt_diagnostics_still_produce_actionable_request(tmp_path):
     (tmp_path/"GTA_RADAR_GGH_OFFICIAL_GIS_STATUS.json").write_text("{")
     assert run(tmp_path)["ready_to_send_requests"]==6
+
+
+def test_expansion_requests_keep_web_routes_and_same_run_status_separate(tmp_path):
+    dest=tmp_path/"ONTARIO_EXPANSION_REVIEW"/"ACCESS_REQUESTS"
+    report=run(tmp_path,today=dt.date(2026,12,1),output=dest,expansion_report={"coverage":[
+        {"city":"Kingston","status":"LIVE_ATTEMPT_HELD_OR_EMPTY","live_collection":False,"snapshot_records":2},
+        {"city":"Belleville","status":"PERMISSION_REQUIRED_NONCOMMERCIAL_TERMS","live_collection":False,"snapshot_records":0}]})
+    assert report["municipalities"]==11
+    assert report["ready_to_send_requests"]==8
+    assert report["web_request_routes"]==3
+    assert report["emails_sent"]==0
+    with (dest/CSV).open(encoding="utf-8-sig",newline="") as f:
+        rows={r["municipality"]:r for r in csv.DictReader(f)}
+    assert rows["Kingston"]["action"]=="VALIDATE_PUBLISHER_PROVENANCE_AND_REQUEST_RECURRING_FEED"
+    assert rows["Belleville"]["automated_status"]=="PERMISSION_REQUIRED_NONCOMMERCIAL_TERMS"
+    assert not rows["Thunder Bay"]["recipient"]
+    assert rows["Thunder Bay"]["official_source"].startswith("https://www.thunderbay.ca/")
+    assert "commercial" in rows["Belleville"]["email_body"]
+    assert not (tmp_path/CSV).exists()
