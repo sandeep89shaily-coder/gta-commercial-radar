@@ -60,6 +60,24 @@ class ExpansionTest(unittest.TestCase):
             self.assertFalse(coverage["Belleville"]["live_collection"])
 
     @patch("gta_ontario_expansion_daily.subprocess.run")
+    def test_welland_independent_live_count(self,call):
+        from types import SimpleNamespace
+        def fake(cmd,**kwargs):
+            if "gta_ontario_ottawa_kingston_pilot.py" in Path(cmd[1]).name:
+                self.assertIn("Welland",cmd)
+                target=Path(cmd[cmd.index("--output")+1])
+                (target/"WELLAND_PLANNING_RESEARCH_ONLY.json").write_text(json.dumps([{"city":"Welland","publication":False,"identity_state":"PARCEL_ROW_ID_NOT_APPLICATION_ID"}]))
+                return SimpleNamespace(returncode=1,stdout=json.dumps({"Welland":{"status":"OK","source_rows":6,"commercial_candidates":1}}))
+            return SimpleNamespace(returncode=0,stdout="{}")
+        call.side_effect=fake
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp); r=run(root/"results",root)
+            self.assertEqual(r["new_live_verified"],1)
+            self.assertEqual(r["live_review_rows"],1)
+            self.assertFalse(r["publication"])
+            self.assertTrue(next(c for c in r["coverage"] if c["city"]=="Welland")["live_collection"])
+
+    @patch("gta_ontario_expansion_daily.subprocess.run")
     def test_unauthorized_snapshot_held(self,call):
         call.return_value.stdout="{}"
         call.return_value.returncode=0
