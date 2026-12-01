@@ -4,11 +4,22 @@ import datetime as dt
 import json
 import re
 from pathlib import Path
+from urllib.parse import urlsplit, parse_qs, urljoin
 
 SOURCES={"Fort Erie":"https://www2.forterie.ca/resource/planningApplications.xsp",
 "Port Colborne":"https://www.portcolborne.ca/planning-building-infrastructure/planning-development/current-applications"}
 FORT=re.compile(r"^(\w{3} \d{1,2}, \d{4}) (Official Plan Amendment|Zoning Amendment|Subdivision|Site Plan|Consent) - (.+)$")
-PORT=re.compile(r"^(.+?)\s+-\s+File No\.\s+((?:D\d{2}-\d{2}-\d{2})(?:\s*/\s*D\d{2}-\d{2}-\d{2})*)$",re.I)
+PORT=re.compile(r"^(.+?)\s+-\s+(?:File No\.\s+)?((?:D\d{2}-\d{2}-\d{2})(?:\s*/\s*D\d{2}-\d{2}-\d{2})*)$",re.I)
+
+def fort_detail(value):
+    u=urlsplit(urljoin(SOURCES["Fort Erie"],value))
+    params=parse_qs(u.query)
+    if (u.scheme=="https" and u.netloc=="www2.forterie.ca" and
+        u.path=="/resource/eservicesPlanning.xsp" and not u.fragment and
+        set(params)=={"s1"} and len(params["s1"])==1 and
+        re.fullmatch(r"[A-Z0-9-]{8,60}",params["s1"][0])):
+        return u.geturl()
+    return ""
 
 def parse(city,text,today):
     if city not in SOURCES or len(text)>2_000_000:
@@ -18,7 +29,13 @@ def parse(city,text,today):
     for line in text.splitlines():
         line=re.sub(r"^#{1,6}\s+","",line.strip())
         line=" ".join(line.split())
+        detail=""
         if city=="Fort Erie":
+            # Authorized markdown rendering retains the real application link.
+            linked=re.fullmatch(r"(\w{3} \d{1,2}, \d{4}) \[([^\]]+)\]\(([^\s)]+)\)",line)
+            if linked:
+                detail=fort_detail(linked[3])
+                line=linked[1]+" "+linked[2]
             m=FORT.fullmatch(line)
             if not m:
                 continue
@@ -38,12 +55,19 @@ def parse(city,text,today):
                 continue
             ids=tuple(sorted(set(re.findall(r"D\d{2}-\d{2}-\d{2}",m[2].upper()))))
             key=ids
-            row=dict(address=m[1],application_ids=list(ids),source_event_date="",
+            label=m[1]
+            location=re.sub(r"\s*\([^()]+\)$","",label)
+            address=location if re.match(r"^(?:\d+\s|VL\s)",location,re.I) else ""
+            row=dict(address=address,project_or_location_label=label,application_ids=list(ids),source_event_date="",
                      date_basis="UNKNOWN",identity_state="EXACT_FILE_IDS")
-        row.update(city=city,province="ON",source_url=SOURCES[city],source_publication_date="",
+        row.update(city=city,province="ON",source_url=detail or SOURCES[city],index_source_url=SOURCES[city],source_publication_date="",
                    commercial_candidate=False,procurement_state="UNVERIFIED",publication=False)
         if key in rows and rows[key]!=row:
-            conflicts.add(key)
+            old=rows[key]
+            if city=="Fort Erie" and all(old[k]==v for k,v in row.items() if k!="source_url") and (old["source_url"]==SOURCES[city] or row["source_url"]==SOURCES[city]):
+                row=row if detail else old
+            else:
+                conflicts.add(key)
         rows[key]=row
     counts={}
     for r in rows.values():
