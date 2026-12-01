@@ -93,7 +93,7 @@ def stages(workspace, results, *, industrial_limit=10, skip_collection=False, al
 
 
 def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
-            runner=None, allow_paid=True, package_pilot=False):
+            runner=None, allow_paid=True, package_pilot=False, tavily_enabled=True):
     if not 0 <= int(industrial_limit) <= 10:
         raise ValueError("industrial_limit must be between 0 and 10")
     ws = Path(find_workspace(workspace))
@@ -110,7 +110,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
         "collection_performed": not skip_collection,
         "fresh_collection_verified": False,
         "industrial_official_fetch_maximum": industrial_limit,
-        "ai_harness_mode": "ADAPTIVE_RESEARCH_SHARED_BUDGET" if allow_paid and not skip_collection else "FREE_PREFLIGHT",
+        "ai_harness_mode": "ADAPTIVE_RESEARCH_SHARED_BUDGET" if allow_paid and not skip_collection else "LOCAL_QWEN_PRIMARY",
         "paid_ai_enabled": allow_paid and not skip_collection,
         "buyer_verified_by_integration": False,
         "open_supplier_contract_verified_by_integration": False,
@@ -1504,7 +1504,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
             import os
             from gta_comintel_local_ai import run as local_research
             local_out = results / "LOCAL_QWEN_REVIEW" / dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
-            local_research(results, local_out, key=os.environ.get("TAVILY_API_KEY") if allow_paid else None,
+            local_research(results, local_out, key=os.environ.get("TAVILY_API_KEY") if tavily_enabled else None,
                            not_before=dt.datetime.fromisoformat(started)-dt.timedelta(seconds=3))
             report["local_qwen"] = json.loads((local_out / "status.json").read_text(encoding="utf-8"))
         except (OSError, ValueError, TypeError, ImportError) as exc:
@@ -1610,15 +1610,20 @@ def main():
                         help="Explicit historical-only review; cannot claim fresh run")
     parser.add_argument("--unattended", action="store_true",
                         help="Accepted for the batch shortcut; controls console pause only")
-    parser.add_argument("--no-paid-ai", action="store_true",
-                        help="Run live collection and research queues without paid AI")
+    paid = parser.add_mutually_exclusive_group()
+    paid.add_argument("--no-paid-ai", action="store_true",
+                      help="Disable paid model calls and Tavily; local Qwen still runs")
+    paid.add_argument("--paid-ai", action="store_true",
+                      help="Explicitly enable legacy paid DeepSeek research")
+    parser.add_argument("--no-tavily", action="store_true", help="Disable optional Tavily search")
     parser.add_argument("--package-pilot", action="store_true",
                         help="Build the private ten-project equipment and HVAC worklist")
     args = parser.parse_args()
     try:
         return execute(args.workspace, industrial_limit=args.industrial_limit,
-                       skip_collection=args.skip_collection, allow_paid=not args.no_paid_ai,
-                       package_pilot=args.package_pilot)
+                       skip_collection=args.skip_collection, allow_paid=args.paid_ai,
+                       package_pilot=args.package_pilot,
+                       tavily_enabled=not (args.no_paid_ai or args.no_tavily))
     except (OSError, ValueError, FileNotFoundError) as exc:
         print("Cannot start Radar: " + type(exc).__name__ + ": " + str(exc))
         return 3
