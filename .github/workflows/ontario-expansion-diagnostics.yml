@@ -35,6 +35,9 @@ jobs:
       - name: Bradford and Thunder Bay export regression tests
         if: always()
         run: python -m unittest discover -s tests -p 'test_gta_ontario_bradford_thunder_export_pilot.py' -v
+      - name: Ottawa Kingston Belleville operational schema validation
+        if: always()
+        run: python gta_ontario_operational_schema_check.py
       - name: Thunder Bay and Belleville metadata only
         if: always()
         run: python gta_ontario_batch3_gis_diagnostic.py
