@@ -1,5 +1,5 @@
 """Authorized municipal CSV research intake. No network or publication.
-Bradford uses an explicit operator-verified column mapping; Thunder Bay uses
+All municipalities except Thunder Bay use an explicit operator-verified column mapping; Thunder Bay uses
 the previously identified permit schema. Neither is a live collector.
 """
 import argparse
@@ -16,7 +16,10 @@ REQUIRED={"id","address","description","category","status"}
 OPTIONAL={"value","application_date","issue_date","completion_date"}
 SOURCE={
 "Thunder Bay":"https://services5.arcgis.com/h9xShea49ZANgOtx/arcgis/rest/services/Building_Permits/FeatureServer",
-"Bradford West Gwillimbury":"https://www.townofbwg.com/living-in-bwg/interactive-web-apps-and-static-maps/"}
+"Bradford West Gwillimbury":"https://www.townofbwg.com/living-in-bwg/interactive-web-apps-and-static-maps/",
+"Kingston":"https://www.cityofkingston.ca/building-and-renovating/building-permits/",
+"Belleville":"https://gis.belleville.ca/arcgis/rest/services/BV_GIS/Development_Applications/MapServer/0",
+"Quinte West":"https://quintewest.ca/planning-development-business/"}
 def parse(city,path,mapping):
     if city not in SOURCE or not REQUIRED.issubset(mapping) or set(mapping)-REQUIRED-OPTIONAL:
         raise ValueError("Invalid city or mapping")
@@ -60,8 +63,8 @@ def main():
     a=p.parse_args()
     if not a.authorized:
         p.error("Authorized export required")
-    if a.city=="Bradford West Gwillimbury" and not a.mapping:
-        p.error("Bradford requires verified export schema mapping")
+    if a.city!="Thunder Bay" and not a.mapping:
+        p.error("Explicit verified export schema mapping required")
     mapping=json.loads(a.mapping.read_text(encoding="utf-8")) if a.mapping else THUNDER
     print(json.dumps(parse(a.city,a.snapshot,mapping),indent=2))
 if __name__=="__main__":
