@@ -44,6 +44,17 @@ class NoticeTests(unittest.TestCase):
         row=parse("Stratford",strat,"Official Plan Amendment and Zoning 31T26-001 & OPA1-26 & Z10-26",today)
         self.assertEqual(row["application_ids"],["31T26-001","OPA1-26","Z10-26"])
         self.assertFalse(row["publication"])
+    def test_st_thomas_site_plan_register(self):
+        url="https://www.stthomas.ca/business-development/planning-and-development/current-planning-applications/"
+        today=dt.date(2026,12,1)
+        for heading, ident in (("SPC 15-26 – 115 Edward Street","SPC-15-26"),
+                               ("SPC-11-26 - 1055 Talbot Street","SPC-11-26"),
+                               ("SPC 14-26 – Centre Street (Lots 8-14)","SPC-14-26")):
+            row=parse("St. Thomas",url,heading+"\nPublic Hearing Notice December 15, 2026",today)
+            self.assertEqual(row["application_ids"],[ident])
+            self.assertEqual(row["source_notice_date"],"")
+            self.assertFalse(row["publication"])
+        self.assertIsNone(parse("St. Thomas",url,"Council meeting\nSPC 15-26",today))
     def test_wrong_host(self):
         with self.assertRaises(ValueError):
             parse("Cornwall","https://example.com/en/news/posts/test/","Zoning Z-05-26",dt.date(2026,11,30))
