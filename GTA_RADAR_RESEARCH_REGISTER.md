@@ -253,3 +253,15 @@ The user's real Windows ZIP exposed failures in **IESO, Ajax, Brampton PDC and B
 - `AI_spend_usd_per_day`: at or below **$0.25**.
 
 **Do not confuse sourced possibility, implementation, and verified lead. The research register is complete as a catalogue, not a guarantee that every public page has a tested feed.**
+
+
+### December 1, 2026 — Niagara regional alternative research
+
+Fort Erie and Port Colborne remain unresolved for municipal application collection. Niagara Open Data's [capital budget catalogue](https://niagaraopendata.ca/dataset/niagara-region-capital-budget) was located, but direct access returned HTTP 403; do not retry through bypasses. The [Fort Erie publisher catalogue](https://niagaraopendata.ca/organization/town-of-fort-erie) also returned HTTP 403. Niagara Falls and Welland datasets are municipality-specific and must not be presented as coverage of Fort Erie or Port Colborne.
+
+The Region's [current website terms](https://www.niagararegion.ca/government-and-council/accountability-and-transparency/disclaimers-and-terms-of-use/) restrict commercial use of website content absent consent. Keep the following URL pointers for permission requests or independent verification through licensed sources; do not ingest the underlying pages into the commercial platform or publish them based on this review:
+
+- Fort Erie: [wastewater servicing strategy](https://www.niagararegion.ca/projects-and-priorities/construction-projects/fort-erie-long-term-wastewater-servicing-strategy/), [Lakeshore pumping station](https://www.niagararegion.ca/projects-and-priorities/construction-projects/lakeshore-road-sewage-pumping-station/).
+- Port Colborne: [Fares Street pumping station](https://www.niagararegion.ca/projects-and-priorities/construction-projects/fares-street-sewage-pumping-station/), [Arena pumping station](https://www.niagararegion.ca/projects-and-priorities/construction-projects/arena-sewage-pumping-station/), [Eastside employment lands servicing](https://www.niagararegion.ca/projects-and-priorities/construction-projects/eastside-employment-lands-water-and-wastewater-servicing/).
+
+Prioritize the already implemented, licensed Ontario Builds reference lane for these municipalities. The daily coverage report now exposes its per-city current and retained reference counts separately from live municipal collection, without increasing requests or claiming new leads. Next acceptance: a successful licensed download with actual municipality counts and independent procurement-stage checks; request a permitted regional capital-project export separately. No source permissions, fresh publication dates or municipal activation established.

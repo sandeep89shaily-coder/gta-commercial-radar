@@ -84,6 +84,22 @@ def run(results, workspace):
         "complete_local_coverage":False,"publication":False}
     # Provincial infrastructure is supplementary reference evidence, not local application collection.
     infrastructure=lane("Ontario_infrastructure_reference","gta_ontario_infrastructure_reference.py",["--output",out/"ONTARIO_INFRASTRUCTURE_REFERENCE"])
+    # Expose licensed provincial reference coverage per municipality, independently
+    # of municipal GIS status. Monthly retained data is not a fresh retrieval.
+    counts=infrastructure.get("city_counts",{})
+    if not isinstance(counts,dict):
+        counts={}
+    for city,count in counts.items():
+        if city not in status or type(count) is not int or count<0:
+            continue
+        current=(infrastructure.get("current_snapshot") is True and
+                 infrastructure.get("status")=="COLLECTED_REFERENCE_ONLY")
+        status[city]["provincial_infrastructure_reference"]={
+            "retained_rows":count,
+            "current_snapshot_rows":count if current else 0,
+            "attempt_date":infrastructure.get("attempt_date",""),
+            "source_status":infrastructure.get("status","UNKNOWN"),
+            "complete_local_coverage":False,"publication":False}
     # Licensed Ontario research pilots; separate outputs, never merged as fresh leads.
     lane("Windsor","gta_windsor_open_data_pilot.py",["--output",out])
     lane("London","gta_london_vacant_land_pilot.py",["--output",out])
