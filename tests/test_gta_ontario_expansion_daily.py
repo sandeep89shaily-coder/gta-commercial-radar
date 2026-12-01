@@ -18,8 +18,25 @@ class ExpansionTest(unittest.TestCase):
             self.assertEqual(r["new_live_verified"],0)
             self.assertEqual(r["authorized_snapshot_rows"],0)
             self.assertFalse(r["publication"])
-            self.assertEqual(call.call_count,4)
+            self.assertEqual(call.call_count,5)
             self.assertTrue((root/"results"/"ONTARIO_EXPANSION_REVIEW"/"EXPANSION_STATUS.json").exists())
+    @patch("gta_ontario_expansion_daily.subprocess.run")
+    def test_live_ottawa_count_and_output_are_independent_of_snapshot(self,call):
+        from types import SimpleNamespace
+        def fake(cmd,**kwargs):
+            if "gta_ontario_ottawa_kingston_pilot.py" in Path(cmd[1]).name:
+                target=Path(cmd[cmd.index("--output")+1])
+                (target/"OTTAWA_PLANNING_RESEARCH_ONLY.json").write_text(json.dumps([{"city":"Ottawa","publication":False,"scope_verification_required":True}]))
+                return SimpleNamespace(returncode=1,stdout=json.dumps({"Ottawa":{"status":"OK","source_rows":12,"commercial_candidates":0,"scope_verification_queue":1}}))
+            return SimpleNamespace(returncode=0,stdout="{}")
+        call.side_effect=fake
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp); r=run(root/"results",root)
+            self.assertEqual(r["new_live_verified"],1)
+            self.assertEqual(r["live_review_rows"],1)
+            self.assertEqual(r["authorized_snapshot_rows"],0)
+            self.assertFalse(r["publication"])
+
     @patch("gta_ontario_expansion_daily.subprocess.run")
     def test_unauthorized_snapshot_held(self,call):
         call.return_value.stdout="{}"
