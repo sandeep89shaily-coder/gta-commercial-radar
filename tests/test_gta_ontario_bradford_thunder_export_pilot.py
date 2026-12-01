@@ -57,5 +57,29 @@ class ExportTests(unittest.TestCase):
                 self.assertFalse(result["live_collection"])
             with self.assertRaises(ValueError):
                 parse("Woodstock",p,{k:v for k,v in mapping.items() if k!="municipality"})
+    def test_innisfil_report_identity_and_issue_month(self):
+        import datetime as dt
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/"report.csv"
+            header="Permit #,Address,Title,Proposed Use,Status *,Date Issued,Construction Value\n"
+            p.write_text(header+"2025-1234,10 Example Rd,New school,Institutional,Issued,2026-10-19,500000\n"
+                         "2026-1235,20 Example Rd,Office renovation,Commercial,Occupancy,2026-10-03,10000\n"
+                         "2026-1236,30 Example Rd,New house,Residential,Issued,2026-10-03,10000\n",encoding="utf-8")
+            mapping={"id":"Permit #","address":"Address","description":"Title","category":"Proposed Use","status":"Status *","issue_date":"Date Issued","value":"Construction Value"}
+            url="https://eservices.innisfil.ca/BuildingIssuedReports/GetReport/10/2026"
+            today=dt.date(2026,12,1)
+            result=parse("Innisfil",p,mapping,source_url=url,today=today)
+            self.assertEqual(result["source_rows"],3)
+            self.assertEqual(len(result["records"]),1)
+            row=result["records"][0]
+            self.assertEqual(row["record_id"],"2025-1234")
+            self.assertEqual(row["source_url"],url)
+            self.assertEqual(row["date_basis"],"PERMIT_ISSUE_DATE_NOT_PUBLICATION")
+            self.assertEqual(row["source_publication_date"],"")
+            self.assertFalse(row["publication"])
+            self.assertFalse(result["live_collection"])
+            for bad in (None,url.replace("innisfil.ca","example.ca"),url.replace("/10/","/9/")):
+                with self.assertRaises(ValueError):
+                    parse("Innisfil",p,mapping,source_url=bad,today=today)
 if __name__=="__main__":
     unittest.main()
