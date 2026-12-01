@@ -45,3 +45,9 @@ The mapping must identify the actual CSV headers, e.g. `{"id":"PermitNumber","ad
 - Bradford: https://www.townofbwg.com/living-in-bwg/interactive-web-apps-and-static-maps/
 - Thunder Bay: https://www.thunderbay.ca/city-hall/thunder-bay-open-data/
 - Quinte West: https://quintewest.ca/quinte-west-maps/ and https://quintewest.ca/planning-development-business/general-development-inquiries/ .
+
+## Shared Oxford County export (Woodstock, Ingersoll, Tillsonburg)
+
+The County's [GIS data request terms](https://www.oxfordcounty.ca/services-for-you/mapping/data-requests/) require express permission for commercial products and restrict external posting. Contact planning@oxfordcounty.ca and the GIS team at gis@oxfordcounty.ca for a permitted public, non-personal planning export. The generic open-data catalogue does not prove the specific industrial development or draft-plan layers are licensed. Do not query or publish them automatically until the applicable rights and access are confirmed.
+
+A single approved county CSV can now be referenced by three manifest entries, one per municipality, each with `format: csv` and an explicit `municipality` column mapping in addition to the required ID, address, description, category and status mapping. Only exact case-insensitive municipality names are accepted; other or blank municipalities are excluded. A county file must not be relabelled as a municipality-wide file. The existing dated text-index intake remains available. Snapshot records are review-only, not live collection or verified first-publication dates.

@@ -124,6 +124,31 @@ class ExpansionTest(unittest.TestCase):
             self.assertEqual(len(result["input_errors"]),1)
 
     @patch("gta_ontario_expansion_daily.subprocess.run")
+    def test_oxford_county_csv_shared_authorized_snapshot(self,call):
+        call.return_value.stdout="{}"
+        call.return_value.returncode=0
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp); inbox=root/"ONTARIO_AUTHORIZED_INPUTS"; inbox.mkdir()
+            cities=("Woodstock","Ingersoll","Tillsonburg")
+            (inbox/"county.csv").write_text("id,municipality,address,description,category,status\n"+"".join(f"A-1,{city},10 Example Road,Warehouse expansion,Industrial,Active\n" for city in cities),encoding="utf-8")
+            (inbox/"mapping.json").write_text(json.dumps({k:k for k in ("id","municipality","address","description","category","status")}),encoding="utf-8")
+            entries=[dict(city=city,format="csv",authorized=True,rights_evidence="Synthetic test only",snapshot="county.csv",mapping="mapping.json") for city in cities]
+            (inbox/"manifest.json").write_text(json.dumps(entries),encoding="utf-8")
+            report=run(root/"results",root)
+            self.assertEqual(report["authorized_snapshot_rows"],3)
+            self.assertEqual(report["new_live_verified"],0)
+            self.assertFalse(report["publication"])
+            coverage={v["city"]:v for v in report["coverage"]}
+            for city in cities:
+                self.assertEqual(coverage[city]["snapshot_records"],1)
+                self.assertFalse(coverage[city]["live_collection"])
+            entries[0]["authorized"]=False
+            (inbox/"manifest.json").write_text(json.dumps(entries),encoding="utf-8")
+            report=run(root/"results",root)
+            self.assertEqual(report["authorized_snapshot_rows"],2)
+            self.assertEqual(len(report["input_errors"]),1)
+
+    @patch("gta_ontario_expansion_daily.subprocess.run")
     def test_unauthorized_snapshot_held(self,call):
         call.return_value.stdout="{}"
         call.return_value.returncode=0

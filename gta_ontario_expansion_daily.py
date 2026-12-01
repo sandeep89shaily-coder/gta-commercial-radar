@@ -108,7 +108,7 @@ def run(results, workspace):
                 if c=="Ottawa":
                     from gta_ontario_ottawa_open_export import parse
                     rows=parse(p,json.loads(local(e["mapping"]).read_text(encoding="utf-8")))["records"]
-                elif c in ("Bradford West Gwillimbury","Thunder Bay","Kingston","Belleville") or (c=="Quinte West" and e.get("format")=="csv"):
+                elif c in ("Bradford West Gwillimbury","Thunder Bay","Kingston","Belleville") or (c in ("Quinte West","Woodstock","Ingersoll","Tillsonburg") and e.get("format")=="csv"):
                     from gta_ontario_bradford_thunder_export_pilot import parse, THUNDER
                     mapping=json.loads(local(e["mapping"]).read_text(encoding="utf-8")) if "mapping" in e else THUNDER if c=="Thunder Bay" else None
                     if mapping is None: raise ValueError("mapping required")
