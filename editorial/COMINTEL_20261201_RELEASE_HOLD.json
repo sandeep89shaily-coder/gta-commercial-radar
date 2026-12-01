@@ -1,0 +1,118 @@
+{
+  "as_of": "2026-12-01",
+  "original_feed_commit": "7822f63c12f14301ce65f89c730fd4a6515a124c",
+  "original_feed_path": "website/data/opportunities.json",
+  "held": [
+    {
+      "id": "ontario-newsroom:1008328",
+      "source_date": "2026-11-30",
+      "source_url": "https://www.atlasengineeredproducts.com/news/atlas-engineered-products-reports-q3-2026-financial-and-operating-results",
+      "reason": "REVISED_RECORD_REQUIRES_NEW_REVIEW"
+    },
+    {
+      "id": "canadabuys:ws6003769993-doc6003799161",
+      "source_date": "2026-11-27",
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6003769993-doc6003799161",
+      "reason": "REVISED_RECORD_REQUIRES_NEW_REVIEW"
+    },
+    {
+      "id": "ontario-newsroom:1008330",
+      "source_date": "2026-11-27",
+      "source_url": "https://news.ontario.ca/en/release/1008330",
+      "reason": "MISSING_RECORD_SPECIFIC_APPROVAL"
+    },
+    {
+      "id": "toronto-active-permit:26-116670",
+      "source_date": "2026-11-27",
+      "source_url": "https://open.toronto.ca/dataset/building-permits-active-permits/",
+      "reason": "MISSING_RECORD_SPECIFIC_APPROVAL"
+    },
+    {
+      "id": "toronto-active-permit:26-189764",
+      "source_date": "2026-11-27",
+      "source_url": "https://open.toronto.ca/dataset/building-permits-active-permits/",
+      "reason": "MISSING_RECORD_SPECIFIC_APPROVAL"
+    },
+    {
+      "id": "toronto-active-permit:26-231005",
+      "source_date": "2026-11-27",
+      "source_url": "https://open.toronto.ca/dataset/building-permits-active-permits/",
+      "reason": "MISSING_RECORD_SPECIFIC_APPROVAL"
+    },
+    {
+      "id": "toronto-active-permit:26-252535",
+      "source_date": "2026-11-27",
+      "source_url": "https://open.toronto.ca/dataset/building-permits-active-permits/",
+      "reason": "MISSING_RECORD_SPECIFIC_APPROVAL"
+    },
+    {
+      "id": "toronto-active-permit:26-265861",
+      "source_date": "2026-11-27",
+      "source_url": "https://open.toronto.ca/dataset/building-permits-active-permits/",
+      "reason": "MISSING_RECORD_SPECIFIC_APPROVAL"
+    },
+    {
+      "id": "ontario-ero:026-0054",
+      "source_date": "2026-11-26",
+      "source_url": "https://ero.ontario.ca/notice/026-0054",
+      "reason": "EXPIRED_FIVE_DAY_WINDOW"
+    },
+    {
+      "id": "canadabuys:ws6003445778-doc6003484500",
+      "source_date": "2026-11-26",
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6003445778-doc6003484500",
+      "reason": "EXPIRED_FIVE_DAY_WINDOW"
+    },
+    {
+      "id": "ontario-ero:026-1225",
+      "source_date": "2026-11-26",
+      "source_url": "https://ero.ontario.ca/notice/026-1225",
+      "reason": "EXPIRED_FIVE_DAY_WINDOW"
+    },
+    {
+      "id": "ontario-ero:025-0211",
+      "source_date": "2026-11-26",
+      "source_url": "https://ero.ontario.ca/notice/025-0211",
+      "reason": "EXPIRED_FIVE_DAY_WINDOW"
+    },
+    {
+      "id": "toronto-active-permit:26-275521",
+      "source_date": "2026-11-26",
+      "source_url": "https://open.toronto.ca/dataset/building-permits-active-permits/",
+      "reason": "EXPIRED_FIVE_DAY_WINDOW"
+    },
+    {
+      "id": "toronto-active-permit:26-275602",
+      "source_date": "2026-11-26",
+      "source_url": "https://open.toronto.ca/dataset/building-permits-active-permits/",
+      "reason": "EXPIRED_FIVE_DAY_WINDOW"
+    },
+    {
+      "id": "toronto-active-permit:26-275746",
+      "source_date": "2026-11-26",
+      "source_url": "https://open.toronto.ca/dataset/building-permits-active-permits/",
+      "reason": "EXPIRED_FIVE_DAY_WINDOW"
+    },
+    {
+      "id": "ontario-ero:026-1135",
+      "source_date": "2026-11-26",
+      "source_url": "https://ero.ontario.ca/notice/026-1135",
+      "reason": "EXPIRED_FIVE_DAY_WINDOW"
+    },
+    {
+      "id": "ontario-ero:026-1222",
+      "source_date": "2026-11-26",
+      "source_url": "https://ero.ontario.ca/notice/026-1222",
+      "reason": "EXPIRED_FIVE_DAY_WINDOW"
+    }
+  ],
+  "retained_ids": [
+    "canadabuys:cb-353-35065580",
+    "opening:shoppers-175-burnhamthorpe-w",
+    "oeb:eb-2026-0018",
+    "opening:hoja-995-bay",
+    "opening:miniso-land-eaton-centre",
+    "ontario-ero:025-1440"
+  ],
+  "note": "Full original rows preserved in Git history. No new publication approvals granted."
+}
