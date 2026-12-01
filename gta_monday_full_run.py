@@ -119,6 +119,11 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
         "status": "RUNNING",
         "stages": [],
     }
+    try:
+        from desktop_update import installed_commit
+        report["installed_commit"] = installed_commit(Path(__file__).resolve().parent) or "UNKNOWN"
+    except (OSError,ImportError):
+        report["installed_commit"] = "UNKNOWN"
     manifest = out / REPORT
     index = out / INDEX
 
@@ -1492,7 +1497,8 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
             expansion = run_ontario_expansion(results, ws)
             report["ontario_expansion"] = {k: expansion[k] for k in (
                 "status", "configured_total", "configured_new", "new_live_verified",
-                "authorized_snapshot_rows", "verified_first_publications", "verified_buyers")}
+                "authorized_snapshot_rows", "live_review_rows", "verified_first_publications", "verified_buyers")}
+            report["ontario_expansion"]["access_requests"] = expansion.get("access_requests",{})
         except Exception as exc:
             report["ontario_expansion"] = {"status": "EXPANSION_FAILED",
                                            "error": str(exc)[:200]}
