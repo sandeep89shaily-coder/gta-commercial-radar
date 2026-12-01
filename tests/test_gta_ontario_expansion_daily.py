@@ -16,6 +16,7 @@ class ExpansionTest(unittest.TestCase):
             self.assertEqual(len(GROUPS),20)
             self.assertEqual(r["configured_total"],51)
             self.assertEqual(r["new_live_verified"],0)
+            self.assertEqual(next(c for c in r["coverage"] if c["city"]=="Belleville")["status"],"PERMISSION_REQUIRED_NONCOMMERCIAL_TERMS")
             self.assertEqual(r["authorized_snapshot_rows"],0)
             self.assertFalse(r["publication"])
             self.assertEqual(call.call_count,5)
@@ -36,6 +37,27 @@ class ExpansionTest(unittest.TestCase):
             self.assertEqual(r["live_review_rows"],1)
             self.assertEqual(r["authorized_snapshot_rows"],0)
             self.assertFalse(r["publication"])
+
+    @patch("gta_ontario_expansion_daily.subprocess.run")
+    def test_kingston_independent_of_ottawa_and_belleville_held(self,call):
+        from types import SimpleNamespace
+        def fake(cmd,**kwargs):
+            if "gta_ontario_ottawa_kingston_pilot.py" in Path(cmd[1]).name:
+                self.assertIn("Kingston",cmd)
+                self.assertNotIn("Belleville",cmd)
+                target=Path(cmd[cmd.index("--output")+1])
+                (target/"KINGSTON_PLANNING_RESEARCH_ONLY.json").write_text(json.dumps([{"city":"Kingston","publication":False}]))
+                return SimpleNamespace(returncode=1,stdout=json.dumps({"Ottawa":{"status":"FAILED_OR_HELD"},"Kingston":{"status":"OK","source_rows":7,"commercial_candidates":1}}))
+            return SimpleNamespace(returncode=0,stdout="{}")
+        call.side_effect=fake
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp); r=run(root/"results",root)
+            coverage={c["city"]:c for c in r["coverage"]}
+            self.assertEqual(r["new_live_verified"],1)
+            self.assertEqual(r["live_review_rows"],1)
+            self.assertFalse(coverage["Ottawa"]["live_collection"])
+            self.assertTrue(coverage["Kingston"]["live_collection"])
+            self.assertFalse(coverage["Belleville"]["live_collection"])
 
     @patch("gta_ontario_expansion_daily.subprocess.run")
     def test_unauthorized_snapshot_held(self,call):
