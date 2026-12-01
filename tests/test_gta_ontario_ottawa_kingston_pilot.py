@@ -29,6 +29,17 @@ class OttawaKingstonTests(unittest.TestCase):
         self.assertEqual(records[0]["raw_source_dates"]["APPLICATION_DATE"],1000)
         self.assertEqual(records[0]["source_publication_date"],"")
 
+    def test_generic_ottawa_application_retained_without_commercial_claim(self):
+        row=dict(APPLICATION_NUMBER="A-2",ADDRESS_NUMBER_ROAD_NAME="10 Example Road",
+                 APPLICATION_TYPE_EN="Site Plan Control",OBJECT_CURRENT_STATUS_EN="Active",
+                 APPLICATION_DATE=1000,OBJECT_CURRENT_STATUS_DATE=2000)
+        records, conflicts=research("Ottawa",[row])
+        self.assertEqual((len(records), conflicts),(1,0))
+        self.assertFalse(records[0]["commercial_candidate"])
+        self.assertTrue(records[0]["scope_verification_required"])
+        self.assertFalse(records[0]["publication"])
+        self.assertEqual(research("Ottawa",[dict(row,OBJECT_CURRENT_STATUS_EN="Withdrawn")])[0],[])
+
     def test_pagination(self):
         row=dict(OBJECTID=1,APPLICATION_NUMBER="A-1",ADDRESS_NUMBER_ROAD_NAME="1 Industrial Road",
                  APPLICATION_TYPE_EN="Industrial",OBJECT_CURRENT_STATUS_EN="Active",
