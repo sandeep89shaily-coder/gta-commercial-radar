@@ -12,7 +12,7 @@ import re
 import tempfile
 import time
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import urljoin, urlsplit, unquote
 from urllib.robotparser import RobotFileParser
 
 from gta_24_city_combined import CITIES as BASE
@@ -64,9 +64,12 @@ def allowed_document(url, approval):
     """Exact URLs or explicitly approved host/path boundaries; not host suffixes."""
     if approval.get("automated_document_allowed") is not True or approval.get("internal_research_reuse_allowed") is not True:
         return False
+    p=urlsplit(safe_url(url))
+    decoded=unquote(p.path)
+    if decoded!=p.path or "\\" in decoded or any(part in (".","..") for part in decoded.split("/")):
+        return False
     if url in approval.get("document_urls",[]):
         return True
-    p=urlsplit(url)
     for route in approval.get("document_routes",[]):
         prefix=route.get("path_prefix","")
         if (p.hostname==route.get("host") and prefix.startswith("/") and prefix!="/"
@@ -220,11 +223,19 @@ def run(output, approvals, *, extra=(), fetcher=None, extractor=extract_pdf, now
                     pages=pages,ocr_pending_pages=missing,publication=False,
                     verified_project=False,verified_buyer=False,
                     status="DOCUMENT_TEXT_REVIEW_ONLY" if text_present else "OCR_REQUIRED")
-                if (city,sha) not in seen_content:
-                    pending.append(evidence);seen_content.add((city,sha))
                 # Durable per-revision evidence for later analysis/retry.
                 cache=out/"evidence";cache.mkdir(exist_ok=True)
+                # Retain exact approved PDF bytes for the deferred OCR lane.
+                pdf_cache=cache/(ident+"_"+sha+".pdf")
+                if missing and not pdf_cache.exists():
+                    with tempfile.NamedTemporaryFile(dir=cache,delete=False) as tmp:
+                        tmp.write(raw);tmp_path=Path(tmp.name)
+                    tmp_path.replace(pdf_cache)
+                if missing:
+                    evidence["ocr_input_path"]=str(pdf_cache)
                 write(cache/(ident+"_"+sha+".json"),evidence)
+                if (city,sha) not in seen_content:
+                    pending.append(evidence);seen_content.add((city,sha))
                 ledger[ident]=dict(sha256=sha,first_seen=evidence["first_seen"],last_seen=at,
                     extracted=True,text_present=text_present,ocr_pages=len(missing),city=city,url=url)
             except Exception as e:
