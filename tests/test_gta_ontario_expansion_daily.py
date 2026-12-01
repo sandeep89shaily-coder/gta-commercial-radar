@@ -95,6 +95,31 @@ class ExpansionTest(unittest.TestCase):
             self.assertEqual(report["new_live_verified"],0)
 
     @patch("gta_ontario_expansion_daily.subprocess.run")
+    def test_approved_csv_alternatives_remain_snapshot_only(self,call):
+        call.return_value.stdout="{}"
+        call.return_value.returncode=0
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp); inbox=root/"ONTARIO_AUTHORIZED_INPUTS"; inbox.mkdir()
+            (inbox/"export.csv").write_text("ref,address,description,category,status,private_contact\nA-1,10 Example Road,Warehouse expansion,Industrial,Active,NOT_FOR_EXPORT\n",encoding="utf-8")
+            (inbox/"mapping.json").write_text(json.dumps({"id":"ref","address":"address","description":"description","category":"category","status":"status"}),encoding="utf-8")
+            entries=[dict(city=c,format="csv",authorized=True,rights_evidence="Test authorization only",
+                          snapshot="export.csv",mapping="mapping.json") for c in ("Kingston","Belleville","Quinte West")]
+            (inbox/"manifest.json").write_text(json.dumps(entries),encoding="utf-8")
+            result=run(root/"results",root)
+            self.assertEqual(result["authorized_snapshot_rows"],3)
+            self.assertEqual(result["new_live_verified"],0)
+            self.assertFalse(result["publication"])
+            out=(root/"results"/"ONTARIO_EXPANSION_REVIEW"/"EXPANSION_RECORDS_REVIEW_ONLY.json").read_text()
+            self.assertNotIn("NOT_FOR_EXPORT",out)
+            self.assertEqual({r["city"] for r in json.loads(out)},{"Kingston","Belleville","Quinte West"})
+            self.assertTrue(all(r["input_provenance"]=="AUTHORIZED_LOCAL_SNAPSHOT" and not r["publication"] for r in json.loads(out)))
+            entries[0].pop("mapping")
+            (inbox/"manifest.json").write_text(json.dumps(entries),encoding="utf-8")
+            result=run(root/"results",root)
+            self.assertEqual(result["authorized_snapshot_rows"],2)
+            self.assertEqual(len(result["input_errors"]),1)
+
+    @patch("gta_ontario_expansion_daily.subprocess.run")
     def test_unauthorized_snapshot_held(self,call):
         call.return_value.stdout="{}"
         call.return_value.returncode=0
