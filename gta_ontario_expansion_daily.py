@@ -82,6 +82,8 @@ def run(results, workspace):
         "current_snapshot_rows":regional.get("clarington_current_snapshot_rows",0),
         "source_statuses":regional.get("sources",[]),
         "complete_local_coverage":False,"publication":False}
+    # Provincial infrastructure is supplementary reference evidence, not local application collection.
+    infrastructure=lane("Ontario_infrastructure_reference","gta_ontario_infrastructure_reference.py",["--output",out/"ONTARIO_INFRASTRUCTURE_REFERENCE"])
     # Licensed Ontario research pilots; separate outputs, never merged as fresh leads.
     lane("Windsor","gta_windsor_open_data_pilot.py",["--output",out])
     lane("London","gta_london_vacant_land_pilot.py",["--output",out])
@@ -149,7 +151,8 @@ def run(results, workspace):
                 new_live_verified=sum(v["live_collection"] for v in status.values()),
                 live_review_rows=len(live_rows),authorized_snapshot_rows=len(unique),
                 verified_first_publications=0,verified_buyers=0,publication=False,
-                lanes=lanes,coverage=list(status.values()),input_errors=errors)
+                lanes=lanes,coverage=list(status.values()),input_errors=errors,
+                infrastructure_reference=infrastructure)
     # Use the existing municipal request generator, not a second contact registry.
     try:
         from gta_ggh_source_access_recovery import run as access_requests
