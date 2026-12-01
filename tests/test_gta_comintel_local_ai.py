@@ -33,12 +33,14 @@ class LocalResearchTests(unittest.TestCase):
                     return {"results":[{"url":"https://example.com/s","content":"sample evidence"}]}
                 self.assertEqual(url, CHAT)
                 self.assertIsNone(key)
-                return {"message":{"content":"Research only: check source."},"done_reason":"stop"}
+                return {"model":"qwen3:8b","message":{"content":"Research only: check source."},"done_reason":"stop","eval_count":10,"prompt_eval_count":20,"eval_duration":1000}
             out=root/"out"
             self.assertEqual(run(results,out,"test-secret",today,call=fake),0)
             status=json.loads((out/"status.json").read_text())
             self.assertEqual(status["radar_rows"],1)
             self.assertEqual(status["search_sources"],1)
+            self.assertEqual(status["reported_models"],["qwen3:8b"])
+            self.assertEqual(status["generated_tokens"],20)
             self.assertFalse(status["verified_for_publication"])
             self.assertEqual(status["verified_buyers"],0)
             for p in out.iterdir():
@@ -60,7 +62,7 @@ class LocalResearchTests(unittest.TestCase):
                 calls.append(body)
                 return {"message":{"content":"Internal review"},"done_reason":"stop"}
             out=root/"out"
-            self.assertEqual(run(results,out,None,today,call=fake),0)
+            self.assertEqual(run(results,out,None,today,call=fake),2)
             status=json.loads((out/"status.json").read_text())
             self.assertEqual(status["radar_rows"],25)
             self.assertEqual(status["missing_source_links"],25)
