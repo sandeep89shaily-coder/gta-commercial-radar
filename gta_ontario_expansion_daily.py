@@ -5,7 +5,6 @@ import json
 import subprocess
 import sys
 from pathlib import Path
-import csv
 import tempfile
 from zoneinfo import ZoneInfo
 
@@ -100,6 +99,8 @@ def run(results, workspace):
             except Exception as ex:
                 errors.append({"entry":i,"error":str(ex)[:200]})
     unique={json.dumps(r,sort_keys=True):r for r in records}
+    for c in status:
+        status[c]["records"]=sum(r.get("city")==c for r in unique.values())
     write(out/"EXPANSION_RECORDS_REVIEW_ONLY.json",list(unique.values()))
     write(out/"EXPANSION_COVERAGE.json",list(status.values()))
     report=dict(status="PARTIAL_EXPANSION_RESEARCH_ONLY",as_of=str(today),
