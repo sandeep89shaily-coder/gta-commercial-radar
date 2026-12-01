@@ -20,7 +20,7 @@ SOURCES = {
     "Kingston": dict(url="https://api.cityofkingston.ca/gis_unfed/rest/services/Planning/PlanningApplications_FGDB/MapServer/0",
         ident="RECORD_ID", address="ADDR_FULL", category="RECORD_TYPE", status="RECORD_STATUS",
         desc="DESCRIPTION", dates=("PUBLIC_MEETING_DATE",),
-        licence="https://api.cityofkingston.ca/gis_unfed/rest/services/Planning/PlanningApplications_FGDB/MapServer/0/iteminfo"),
+        licence="https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf"),
 }
 
 def fetch(city, *, authorized=False, download=read_response, robots=check_robots):
@@ -112,7 +112,7 @@ def research(city, rows):
             source_url=s["url"],licence_url=s["licence"],
             source_reference_fields={k:row.get(k) for k in s.get("extra", ())},
             rights_state=s.get("rights_state","OPERATOR_CONFIRMATION_REQUIRED"),
-            attribution=("Contains information licensed under the Open Government Licence – City of Ottawa." if city=="Ottawa" else ""),
+            attribution=("Contains information licensed under the Open Government Licence – City of Ottawa." if city=="Ottawa" else "Contains information licensed under the Open Data Licence – City of Kingston." if city=="Kingston" else ""),
             commercial_candidate=commercial, scope_verification_required=scope_unknown,
             procurement_state="UNVERIFIED",publication=False))
     return candidates,conflicts
