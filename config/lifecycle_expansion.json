@@ -706,55 +706,77 @@
       "name": "Trillium Mississauga Peter Gilgan and Shah Family hospitals",
       "location": "Mississauga",
       "search_name": "Trillium Mississauga Peter Gilgan and Shah Family hospitals",
-      "scope_hint": "Trillium Mississauga Peter Gilgan and Shah Family hospitals",
+      "scope_hint": "22 storeys, 2.8 million square feet according to prime contractor; 950+ beds, diagnostic imaging, pharmacy, clinical laboratory, emergency department",
       "record_kind": "PROJECT",
       "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
       "source_urls": [
         "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/trillium-health-partners-broader-redevelopment-the-peter-gilgan-mississauga-hospital/",
-        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://www.infrastructureontario.ca/en/news-and-media/news/trillium-health-partners-broader-redevelopment-the-peter-gilgan-mississauga-hospital/Contract-Awarded-Trillium-Health-Partners-Peter-Gilgan-Mississauga-Hospital-Shah-Family-Hospital-for-Women-Children/",
+        "https://www.pcl.com/ca/en/newsroom/press-releases/ed-pcl-healthcare-partners-reach-financial-close-on-the-peter-gilgan-mississauga-hospital-and-shah-family-hospital-for-women-and-children",
+        "https://www.trilliumhealthpartners.ca/newsroom/Pages/2026/THP-marks-major-milestone-laying-the-foundation-at-Mississauga%E2%80%99s-future-hospital.aspx",
+        "https://www.plan-group.com/project/trillium-mississauga-hospital",
+        "https://www.trilliumhealthworks.ca/economic-impact-for-the-region.html"
       ],
-      "reported_stage": "UNKNOWN",
+      "reported_stage": "Construction; foundation concrete underway June 19 2026",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-142"
+      "project_id": "LC-142",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-hospital-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-hospital-deep-research.json"
     },
     {
       "name": "Trillium Gilgan Family Queensway Health Centre",
       "location": "Toronto",
       "search_name": "Trillium Gilgan Family Queensway Health Centre",
-      "scope_hint": "Trillium Gilgan Family Queensway Health Centre",
+      "scope_hint": "New inpatient tower, existing-space renovation; rehabilitation and complex continuing care; Contractor identifies interior rooms, mechanical spaces and electrical work as subsequent construction activities",
       "record_kind": "PROJECT",
       "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
       "source_urls": [
         "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/trillium-health-partners-broader-redevelopment-project--the-future-home-of-the-gilgan-family-queensway-health-centre/",
-        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://www.trilliumhealthpartners.ca/newsroom/Pages/2026/Final-Beam-Raised-at-The-Future-Home-of-The-Gilgan-Family-Queensway-Health-Centre.aspx",
+        "https://staging.ellisdon.com/news/final-structural-beam-placed-at-the-future-home-of-the-gilgan-family-queensway-health-centre",
+        "https://www.ellisdon.com/subcontractors-and-bid-list"
       ],
-      "reported_stage": "UNKNOWN",
+      "reported_stage": "Construction; structural steel topped out January 16 2026; interior work described by contractor",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-143"
+      "project_id": "LC-143",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-hospital-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-hospital-deep-research.json"
     },
     {
       "name": "Lakeridge Bowmanville Hospital",
       "location": "Bowmanville",
       "search_name": "Lakeridge Bowmanville Hospital",
-      "scope_hint": "Lakeridge Bowmanville Hospital",
+      "scope_hint": "Critical care expansion; Ambulatory care; Haemodialysis centre; Rooftop helipad",
       "record_kind": "PROJECT",
       "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
       "source_urls": [
         "https://www-prod.infrastructureontario.ca/en/what-we-do/projectssearch/bowmanville-hospital-redevelopment-project/",
-        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://www-prod.infrastructureontario.ca/en/news-and-media/news/bowmanville-hospital-redevelopment/contract-awarded-for-lakeridge-health-bowmanville-hospital/",
+        "https://www.pcl.com/ca/en/newsroom/press-releases/contract-awarded-for-the-bowmanville-hospital-redevelopment-project"
       ],
-      "reported_stage": "UNKNOWN",
+      "reported_stage": "Awarded November 3 2026; construction expected early 2027, actual start unverified",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-144"
+      "project_id": "LC-144",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-hospital-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-hospital-deep-research.json"
     },
     {
       "name": "Ontario Place landscape and public realm",
