@@ -22,6 +22,24 @@ REPORT = "MONDAY_FULL_RADAR_STATUS.json"
 INDEX = "MONDAY_FULL_RADAR_REPORT.html"
 
 
+def partial_collection_usable(exit_code, diagnostics):
+    """Admit current partial evidence to research, not release or paid gates."""
+    d = diagnostics.get("discovery", {})
+    i = diagnostics.get("integrated", {})
+    c = diagnostics.get("collector", {})
+    return (exit_code == 1
+            and d.get("status") == "INTEGRATED_PARTIAL_REVIEW_REQUIRED"
+            and d.get("collection_exit_code") == 1
+            and d.get("collector_status") == "PARTIAL"
+            and d.get("code_check_status") in ("OK_UP_TO_DATE", "OK_FAST_FORWARDED")
+            and d.get("meeting_document_pipeline_complete") is True
+            and d.get("required_stage_failures") == []
+            and i.get("status") == "PARTIAL_REVIEW_REQUIRED"
+            and i.get("required_failed_stages") == []
+            and c.get("status") == "PARTIAL"
+            and type(c.get("projects")) is int and c["projects"] > 0)
+
+
 def stages(workspace, results, *, industrial_limit=10, skip_collection=False, allow_paid=True):
     ws, out = str(workspace), str(results)
     paid = allow_paid and not skip_collection
@@ -109,6 +127,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
         "workspace": str(ws),
         "collection_performed": not skip_collection,
         "fresh_collection_verified": False,
+        "partial_collection_usable": False,
         "industrial_official_fetch_maximum": industrial_limit,
         "ai_harness_mode": ("FREE_PREFLIGHT" if skip_collection else
                             "ADAPTIVE_RESEARCH_SHARED_BUDGET" if allow_paid else "LOCAL_QWEN_PRIMARY"),
@@ -446,6 +465,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
             # does not mean evidence/commercial gates have been satisfied.
             report["fresh_collection_verified"] = exit_code == 0
             report["daily_radar_diagnostics"] = inspect_daily_stage()
+            report["partial_collection_usable"] = partial_collection_usable(exit_code, report["daily_radar_diagnostics"])
         save()
         print(name + ": " + row["status"] + " | " + str(log), flush=True)
 
@@ -454,7 +474,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
     # behind the Mississauga index's 30-row history and blocked ArcGIS feeds.
     # Only the user's actual run may fetch source pages; injected test runners
     # and historical replays perform NO network access.
-    if not skip_collection and report.get("fresh_collection_verified") and runner is None:
+    if not skip_collection and (report.get("fresh_collection_verified") or report.get("partial_collection_usable")) and runner is None:
         try:
             from gta_mississauga_detail_recovery import run as get_mississauga_details
             details = get_mississauga_details(results)
@@ -525,7 +545,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
     # Experimental expansion pilots are separate from the sixteen-city
     # measured core. Run once AFTER the daily GGH and next-four index stages.
     # Historical replay and injected CI runners must not make web requests.
-    if not skip_collection and runner is None and report.get("fresh_collection_verified"):
+    if not skip_collection and runner is None and (report.get("fresh_collection_verified") or report.get("partial_collection_usable")):
         try:
             from gta_three_city_evidence_pilots import run as run_three_city
             exp = run_three_city(results)
@@ -559,7 +579,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
     # the original sixteen-city coverage denominator and prior GGH Barrie
     # baseline. Run ONLY in a real manual collection; injected CI/historical
     # reviews must not unexpectedly fetch external websites.
-    if not skip_collection and runner is None and report.get("fresh_collection_verified"):
+    if not skip_collection and runner is None and (report.get("fresh_collection_verified") or report.get("partial_collection_usable")):
         try:
             from gta_northern_major_cities import run as northern_city_review
             north = northern_city_review(results)
@@ -617,7 +637,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
     # Four NEW municipalities run automatically, independently, after the
     # established 24-city collection and before the combined paid model.
     # Robots/HTTP/terms blocks are counted, not bypassed or treated as live.
-    if not skip_collection and runner is None and report.get("fresh_collection_verified"):
+    if not skip_collection and runner is None and (report.get("fresh_collection_verified") or report.get("partial_collection_usable")):
         try:
             from gta_four_city_live_daily import run as run_four_live
             four = run_four_live(results)
@@ -639,7 +659,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
     # Prefer independently published legal alternative data rather than
     # repeatedly hitting restricted municipal GIS endpoints. Failures are
     # visible per city and cannot replace the original 24-city archive.
-    if not skip_collection and runner is None and report.get("fresh_collection_verified"):
+    if not skip_collection and runner is None and (report.get("fresh_collection_verified") or report.get("partial_collection_usable")):
         try:
             from gta_approved_alternative_feeds import run as alternative_feeds
             alt=alternative_feeds(results)
@@ -659,7 +679,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
     # Vaughan, Markham and Richmond Hill, plus Hamilton's published GIS.
     # These are independent optional source lanes, not attempts to bypass
     # any blocked municipal source or claims of full local coverage.
-    if not skip_collection and runner is None and report.get("fresh_collection_verified"):
+    if not skip_collection and runner is None and (report.get("fresh_collection_verified") or report.get("partial_collection_usable")):
         try:
             from gta_york_hamilton_open_data import run as recover_regional
             recovery=recover_regional(results)
@@ -682,7 +702,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
     # Brampton's official published open-data planning layers 9/10/11 and
     # Mississauga's separate 2026 site-plan dataset are independent recovery
     # lanes. Licence/publisher robots failures remain explicit, not bypassed.
-    if not skip_collection and runner is None and report.get("fresh_collection_verified"):
+    if not skip_collection and runner is None and (report.get("fresh_collection_verified") or report.get("partial_collection_usable")):
         try:
             from gta_brampton_mississauga_open_data import run as recover_peel
             peel=recover_peel(results)
@@ -704,7 +724,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
     # Independent authorized St. Catharines permit feed and Oakville's
     # official civic publications / trust-store diagnostics. Does not
     # substitute permits for new applications or pretend eSCRIBE was opened.
-    if not skip_collection and runner is None and report.get("fresh_collection_verified"):
+    if not skip_collection and runner is None and (report.get("fresh_collection_verified") or report.get("partial_collection_usable")):
         try:
             from gta_stc_oak_official_recovery import run as recover_stc_oak
             recovery=recover_stc_oak(results)
@@ -727,7 +747,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
     # Official published planning notices, more timely than St Catharines
     # historical permits and independent of blocked Oakville eSCRIBE.
     # Source evidence remains research-only until publisher reuse verified.
-    if not skip_collection and runner is None and report.get("fresh_collection_verified"):
+    if not skip_collection and runner is None and (report.get("fresh_collection_verified") or report.get("partial_collection_usable")):
         try:
             from gta_stc_oak_planning_notices import run as run_official_notices
             notices=run_official_notices(results)
@@ -750,7 +770,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
     # universe. The individual collectors already ran above (and in daily_radar)
     # but were previously NOT joined, so the final Top 10 excluded regions.
     # This post-collection join is deterministic, offline and no added AI spend.
-    if not skip_collection and runner is None and report.get("fresh_collection_verified"):
+    if not skip_collection and runner is None and (report.get("fresh_collection_verified") or report.get("partial_collection_usable")):
         try:
             from gta_24_city_combined import run as build_24_city
             together = build_24_city(results)
@@ -964,7 +984,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
         save()
 
     # Regional collectors must finish before the five-day AI queue is built.
-    if not skip_collection and runner is None and report["fresh_collection_verified"]:
+    if not skip_collection and runner is None and (report["fresh_collection_verified"] or report["partial_collection_usable"]):
         try:
             from gta_unified_municipal_daily import run as run_municipal_changes
             from gta_freshness_first_daily_selection import run as run_fresh
@@ -984,7 +1004,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
                 "ai_queue_file":str(results/"GTA_RADAR_FIVE_DAY_ALL_AI_CANDIDATES.csv"),
                 "outreach_authorized":False,
             }
-            if allow_paid and all_ai["eligible_for_source_backed_ai"]>0:
+            if allow_paid and report["fresh_collection_verified"] and all_ai["eligible_for_source_backed_ai"]>0:
                 ai_result=investigate_all(
                     results/"GTA_RADAR_FIVE_DAY_ALL_AI_CANDIDATES.csv",
                     results,results/"FRESH_AI_INVESTIGATIONS",
@@ -1042,7 +1062,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
         try:
             from gta_project_lifecycle_50 import run as run_lifecycle
             lifecycle = run_lifecycle(results, collected_since=run_threshold
-                                      if report["fresh_collection_verified"] or (expansion and (expansion.get("document_enrichment",{}).get("rows") or expansion.get("meeting_media",{}).get("rows"))) else None)
+                                      if report["fresh_collection_verified"] or report["partial_collection_usable"] or (expansion and (expansion.get("document_enrichment",{}).get("rows") or expansion.get("meeting_media",{}).get("rows"))) else None)
             report["project_lifecycle_50"] = lifecycle
             print(f"PROJECT LIFECYCLE: {lifecycle['watchlist_count']} tracked, "
                   f"{lifecycle['projects_compared_against_collected_sources']} compared with current collected evidence, "
@@ -1093,7 +1113,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
             use31=(use28 and
                    western.get("status")=="COMBINED_31_CITY_SOURCE_RIGHTS_GATED_RESEARCH"
                    and qualified_western>0)
-            combined_ai = review_deepseek_24(results, paid=allow_paid,
+            combined_ai = review_deepseek_24(results, paid=allow_paid and report["fresh_collection_verified"],
                                 combined_24=not use28,
                                 combined_28=use28 and not use31,
                                 combined_31=use31)
@@ -1516,14 +1536,14 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
 
     # Local research is optional evidence, never a publication or collection gate.
     report["local_qwen"] = {"status": "NOT_RUN_HISTORICAL_OR_TEST_MODE"}
-    if not skip_collection and runner is None and (report.get("fresh_collection_verified") or (expansion and (expansion.get("new_live_verified") or expansion.get("document_enrichment",{}).get("rows") or expansion.get("meeting_media",{}).get("rows")))):
+    if not skip_collection and runner is None and (report.get("fresh_collection_verified") or report.get("partial_collection_usable") or (expansion and (expansion.get("new_live_verified") or expansion.get("document_enrichment",{}).get("rows") or expansion.get("meeting_media",{}).get("rows")))):
         try:
             import os
             from gta_comintel_local_ai import run as local_research
             local_out = results / "LOCAL_QWEN_REVIEW" / dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
             local_research(results, local_out, key=os.environ.get("TAVILY_API_KEY") if tavily_enabled else None,
                            not_before=dt.datetime.fromisoformat(started)-dt.timedelta(seconds=3),
-                           expansion_report=expansion,radar_enabled=bool(report.get("fresh_collection_verified")))
+                           expansion_report=expansion,radar_enabled=bool(report.get("fresh_collection_verified") or report.get("partial_collection_usable")))
             report["local_qwen"] = json.loads((local_out / "status.json").read_text(encoding="utf-8"))
         except (OSError, ValueError, TypeError, ImportError) as exc:
             report["local_qwen"] = {"status": "LOCAL_RESEARCH_HELD", "error_type": type(exc).__name__}
