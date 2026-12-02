@@ -12,8 +12,12 @@ from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent
 REQUIRED = ("id","city","url","system","source_type","priority","evidence","status","publish")
-ALLOWED = {"Toronto","Brampton","Mississauga","Hamilton","Burlington","Oakville","Vaughan","Kitchener"}
-PREFIX = "OFFICIAL_INDEX_CONFIRMED_"
+from gta_ontario_municipal_document_collector import CITIES
+ALLOWED = set(CITIES)
+VALID_STATUSES = {"OFFICIAL_INDEX_CONFIRMED_DOCUMENT_FETCH_UNTESTED",
+                  "OFFICIAL_INDEX_CONFIRMED_AGENDA_FETCH_BLOCKED_PREVIOUSLY",
+                  "OFFICIAL_INDEX_DISCOVERED_PERMISSION_PENDING",
+                  "CANDIDATE_INDEX_PERMISSION_AND_ACCESS_UNVERIFIED"}
 
 
 def validate(source):
@@ -35,7 +39,7 @@ def validate(source):
             uri=urlparse(item[key])
             if uri.scheme != "https" or not uri.netloc or uri.username or uri.password:
                 raise ValueError("Official link must use HTTPS")
-        if not item["status"].startswith(PREFIX):
+        if item["status"] not in VALID_STATUSES:
             raise ValueError("Do not imply retrieval or commercial reuse approval")
         try:
             priority=int(item["priority"])
