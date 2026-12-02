@@ -1,0 +1,129 @@
+{
+  "as_of": "2026-12-01",
+  "status": "INTERNAL_RESEARCH_REVIEW_ONLY",
+  "batch": 2,
+  "projects": [
+    {
+      "project_id": "LC-018",
+      "company": "Electra Battery Materials Corporation",
+      "location": "Temiskaming Shores, Ontario",
+      "construction_budget_cad": 100000000,
+      "committed_contracts_cad": 46000000,
+      "uncommitted_budget_arithmetic_cad": 54000000,
+      "stage": "Construction and commissioning readiness, November 9 update",
+      "confirmed_awarded": [
+        {
+          "organization": "EXP Services",
+          "role": "Engineering/project/construction management"
+        },
+        {
+          "organization": "Kilmarnock Enterprises",
+          "package": "Structural mechanical piping",
+          "value_cad": 12400000
+        },
+        {
+          "organization": "FRP Systems",
+          "package": "FRP process piping"
+        }
+      ],
+      "specific_signal": {
+        "package": "Third-party commissioning services",
+        "status": "TENDER_PREPARATION_REPORTED_2026-11-09_CURRENT_STATUS_UNKNOWN",
+        "verified_open": false
+      },
+      "contacts": [
+        {
+          "name": "Garzon Duenas",
+          "role": "General manager and commissioning leader"
+        },
+        {
+          "name": "Renee Barrette",
+          "role": "Commissioning lead"
+        },
+        {
+          "name": "Heather Smiles",
+          "role": "VP External Affairs and Corporate Development; corporate referral only",
+          "email": "info@electrabmc.com",
+          "phone": "416-900-3891"
+        }
+      ],
+      "potential_unverified": [
+        "commissioning consumables",
+        "instrument calibration",
+        "maintenance"
+      ],
+      "sources": [
+        "https://electrabmc.com/news-releases/news/electra-reports-third-quarter-2026-results-as-it-builds-north-americas-battery-grade-cobalt-refinery",
+        "https://www.sec.gov/Archives/edgar/data/1907184/000117184326007252/exh_992.htm",
+        "https://electrabmc.com/news-releases/news/electra-awards-structural-mechanical-and-piping-contract"
+      ]
+    },
+    {
+      "project_id": "LC-015",
+      "company": "Vianode Canada Inc.",
+      "location": "St. Thomas, Ontario",
+      "anticipated_investment_cad": 3200000000,
+      "initial_phase_investment_cad": 1000000000,
+      "stage": "Site preparation confirmed November 20 2025; construction target 2026 not independently verified; production target 2028",
+      "project_parties": [
+        {
+          "organization": "Hatch",
+          "role": "FEED 2024-2025, later procurement authority unverified",
+          "address": "2800 Speakman Drive, Mississauga, ON L5K 2R7"
+        },
+        {
+          "organization": "Blue-Con Construction",
+          "role": "Site preparation participation, contractor self-report"
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Emanuele Tricca",
+          "role": "Managing director, purchasing authority unknown",
+          "url": "https://www.vianode.com/contact"
+        }
+      ],
+      "potential_unverified": [
+        "hybrid cooling and air coolers",
+        "water circulation and treatment",
+        "induction furnace utilities",
+        "bulk material handling",
+        "automation and controls",
+        "dust extraction"
+      ],
+      "sources": [
+        "https://www.vianode.com/welcome-to-via-two-2",
+        "https://www.investinontario.com/press-release/vianode-plans-build-north-americas-first-large-scale-clean-synthetic-graphite-plant-ontario",
+        "https://www.hatch.com/Projects/Metals-And-Minerals/Vianode-Large-Scale-VILS-Project",
+        "https://www.linkedin.com/posts/blue-con-construction_flashback-to-a-big-moment-for-the-city-of-activity-7438305942091341824-I2uk",
+        "https://www.hatch.com/fr-CA/About-Us/Office-Locations/Canada"
+      ]
+    },
+    {
+      "project_id": "LC-001",
+      "company": "Ford Motor Company of Canada",
+      "location": "1400 The Canadian Road, Oakville, Ontario",
+      "investment_cad_approx": 5000000000,
+      "stage": "Assembly retooling complete; production operational; stamping facility added per November 2026 company announcement",
+      "municipal_file": "1508.027/01",
+      "stamping_facility_m2": 26800,
+      "commercial_classification": "OPERATIONS_AND_MRO_RESEARCH_NOT_NEW_CONSTRUCTION",
+      "potential_unverified": [
+        "press maintenance",
+        "robot servicing",
+        "die repair",
+        "hydraulics",
+        "industrial filtration"
+      ],
+      "supplier_route": "https://www.aribaindirectsupplierhelp.ford.com/",
+      "sources": [
+        "https://news.ontario.ca/en/release/1008308/ontario_welcomes_nearly_5_billion_investment_from_ford_of_canada_to_support_next_generation_auto_production",
+        "https://www.fromtheroad.ford.com/ca/en/articles/2026/oakville-transformation-strengthens-canadian-manufacturing",
+        "https://www.oakville.ca/business-development/planning-development/active-development-applications/ward-3-development-and-site-plan-applications/ford-motor-company-1400-the-canadian-road-1508-027-01/"
+      ]
+    }
+  ],
+  "verified_open_packages": 0,
+  "verified_individual_purchasing_contacts": 0,
+  "publication": false
+}
