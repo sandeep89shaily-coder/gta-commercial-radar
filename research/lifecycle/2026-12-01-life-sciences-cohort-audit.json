@@ -1,0 +1,96 @@
+{
+  "audit_date": "2026-12-01",
+  "region": "Ontario",
+  "source": "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+  "source_date": "2026-06-22",
+  "scope": "Remaining nine of eleven announced recipients; no fresh-publication or procurement claim; earlier contact details require separate re-verification",
+  "records": [
+    {
+      "company": "Baylis Medical Technologies",
+      "reported_investment_cad": 13100000,
+      "city": "Mississauga",
+      "scope": "Medical device production and development",
+      "source": "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+      "stage": "ANNOUNCED_FUNDING_COHORT",
+      "award_status": "UNKNOWN"
+    },
+    {
+      "company": "Cosm Medical",
+      "reported_investment_cad": 7400000,
+      "city": "Toronto",
+      "scope": "Personalized medical devices and production scale-up",
+      "source": "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+      "stage": "ANNOUNCED_FUNDING_COHORT",
+      "award_status": "UNKNOWN"
+    },
+    {
+      "company": "Flosonics Medical",
+      "reported_investment_cad": 7100000,
+      "city": "Sudbury",
+      "scope": "Wearable ultrasound production and supply chain",
+      "source": "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+      "stage": "ANNOUNCED_FUNDING_COHORT",
+      "award_status": "UNKNOWN"
+    },
+    {
+      "company": "Genomadix",
+      "reported_investment_cad": 6000000,
+      "city": "Kanata",
+      "scope": "Rapid genetic testing production",
+      "source": "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+      "stage": "ANNOUNCED_FUNDING_COHORT",
+      "award_status": "UNKNOWN"
+    },
+    {
+      "company": "Octane Clinical Systems",
+      "reported_investment_cad": 5200000,
+      "city": "Kingston",
+      "scope": "Diagnostic imaging product manufacturing",
+      "source": "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+      "stage": "ANNOUNCED_FUNDING_COHORT",
+      "award_status": "UNKNOWN"
+    },
+    {
+      "company": "Vital Biosciences",
+      "reported_investment_cad": 5000000,
+      "city": "Oakville",
+      "scope": "Diagnostic equipment production; investment approximate",
+      "source": "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+      "stage": "ANNOUNCED_FUNDING_COHORT",
+      "award_status": "UNKNOWN"
+    },
+    {
+      "company": "IDENTOS",
+      "reported_investment_cad": 3000000,
+      "city": "Ontario",
+      "scope": "Digital health software; not industrial capex",
+      "source": "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+      "stage": "ANNOUNCED_FUNDING_COHORT",
+      "award_status": "UNKNOWN"
+    },
+    {
+      "company": "MolecuLight",
+      "reported_investment_cad": 1150000,
+      "city": "Toronto",
+      "scope": "Wound imaging platform development",
+      "source": "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+      "stage": "ANNOUNCED_FUNDING_COHORT",
+      "award_status": "UNKNOWN"
+    },
+    {
+      "company": "Epineuron Technologies",
+      "reported_investment_cad": 699660,
+      "city": "Mississauga",
+      "scope": "Local production of nerve care devices",
+      "source": "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+      "stage": "ANNOUNCED_FUNDING_COHORT",
+      "award_status": "UNKNOWN"
+    }
+  ],
+  "known_overlap": [
+    "Piramal",
+    "Traferox"
+  ],
+  "verified_open_packages": 0,
+  "publication": false
+}
