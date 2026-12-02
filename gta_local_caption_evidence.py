@@ -29,9 +29,12 @@ CUE = re.compile(
     r"^((?:\d{2}:)?\d{2}:\d{2}:\d{2}[.]\d{3})\s+-->\s+"
     r"((?:\d{2}:)?\d{2}:\d{2}:\d{2}[.]\d{3})(?:\s+.*)?$"
 )
-CITIES = {"Toronto", "Brampton", "Mississauga", "Hamilton", "Burlington",
-          "Oakville", "Vaughan", "Kitchener", "Markham", "Oshawa", "Milton",
-          "Halton Hills", "Caledon", "Cambridge", "Waterloo", "Guelph"}
+from gta_24_city_combined import CITIES as BASE_CITIES
+from gta_four_city_live_daily import CITIES as FOUR_CITIES
+from gta_western_corridor_source_audit import NEW as WEST_CITIES
+from gta_ontario_expansion_daily import GROUPS as ONTARIO_GROUPS
+
+CITIES = set((*BASE_CITIES, *FOUR_CITIES, *WEST_CITIES, *ONTARIO_GROUPS))
 
 
 def _ms(value):

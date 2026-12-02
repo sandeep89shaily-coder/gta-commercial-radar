@@ -19,7 +19,7 @@ class ExpansionTest(unittest.TestCase):
             self.assertEqual(next(c for c in r["coverage"] if c["city"]=="Belleville")["status"],"PERMISSION_REQUIRED_NONCOMMERCIAL_TERMS")
             self.assertEqual(r["authorized_snapshot_rows"],0)
             self.assertFalse(r["publication"])
-            self.assertEqual(call.call_count,7)
+            self.assertEqual(call.call_count,10)
             self.assertIn("infrastructure_reference",r)
             self.assertEqual(r["access_requests"]["municipalities"],20)
             self.assertEqual(r["access_requests"]["emails_sent"],0)

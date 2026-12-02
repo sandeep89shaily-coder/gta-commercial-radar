@@ -32,10 +32,10 @@ def run(results, workspace):
     status={c:dict(city=c,source_type=t,status="AUTHORIZED_INPUT_REQUIRED",records=0,
                    live_collection=False,publication=False) for c,t in GROUPS.items()}
     records=[]; errors=[]; lanes={}
-    def lane(name,script,args=()):
+    def lane(name,script,args=(),timeout=360):
         try:
             p=subprocess.run([sys.executable,str(ROOT/script),*map(str,args)],cwd=ROOT,
-                             capture_output=True,text=True,encoding="utf-8",errors="replace",timeout=360)
+                             capture_output=True,text=True,encoding="utf-8",errors="replace",timeout=timeout)
             data=json.loads(p.stdout)
             lanes[name]={"exit_code":p.returncode,"result":data}
             return data
@@ -100,6 +100,27 @@ def run(results, workspace):
             "attempt_date":infrastructure.get("attempt_date",""),
             "source_status":infrastructure.get("status","UNKNOWN"),
             "complete_local_coverage":False,"publication":False}
+    # Optional alternative document lane; source-specific permission manifest only.
+    # Keep reference records separate from local application coverage and publication.
+    alternative_manifest=root/"alternative_document_permissions.json"
+    alternative_args=["--output",out/"ALTERNATIVE_DOCUMENTS"]
+    if alternative_manifest.is_file():
+        alternative_args.extend(["--approvals",alternative_manifest])
+    alternative_documents=lane("alternative_documents","gta_ontario_alternative_documents.py",alternative_args)
+    # Shared document-intelligence lane for the entire existing 31+20 roster.
+    doc_args=["--output",out/"ALL_MUNICIPAL_DOCUMENTS"]
+    for flag,filename in (("--permissions","municipal_document_permissions.json"),
+                          ("--sources","municipal_document_additional_sources.json")):
+        if (root/filename).is_file():
+            doc_args.extend([flag,root/filename])
+    all_documents=lane("all_municipal_documents","gta_ontario_municipal_document_collector.py",doc_args)
+    document_enrichment={}
+    if all_documents.get("configured_municipalities")==51:
+        document_enrichment=lane("municipal_document_enrichment","gta_ontario_document_enrichment.py",doc_args)
+
+    media=lane("municipal_meeting_media","gta_ontario_meeting_media_daily.py",
+               ["--workspace",root,"--output",out/"ALL_MUNICIPAL_MEDIA"],timeout=1800)
+
     # Licensed Ontario research pilots; separate outputs, never merged as fresh leads.
     lane("Windsor","gta_windsor_open_data_pilot.py",["--output",out])
     lane("London","gta_london_vacant_land_pilot.py",["--output",out])
@@ -168,7 +189,8 @@ def run(results, workspace):
                 live_review_rows=len(live_rows),authorized_snapshot_rows=len(unique),
                 verified_first_publications=0,verified_buyers=0,publication=False,
                 lanes=lanes,coverage=list(status.values()),input_errors=errors,
-                infrastructure_reference=infrastructure)
+                infrastructure_reference=infrastructure,alternative_documents=alternative_documents,
+                all_municipal_documents=all_documents,document_enrichment=document_enrichment,meeting_media=media)
     # Use the existing municipal request generator, not a second contact registry.
     try:
         from gta_ggh_source_access_recovery import run as access_requests

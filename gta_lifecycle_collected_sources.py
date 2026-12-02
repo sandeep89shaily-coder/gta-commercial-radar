@@ -1,6 +1,7 @@
 """Check the watchlist against public evidence already collected by Radar today."""
 
 import csv
+import json
 import datetime as dt
 import re
 from urllib.parse import urlsplit
@@ -57,6 +58,32 @@ def scan(root, projects, day, not_before):
                     "source_url": url, "source_event_date": date.isoformat(),
                     "source_feed": filename, "source_excerpt": scope[:500],
                 }))
+    for filename in (
+        "ONTARIO_EXPANSION_REVIEW/ALL_MUNICIPAL_DOCUMENTS/DOCUMENT_ENRICHMENT_REVIEW.json",
+        "ONTARIO_EXPANSION_REVIEW/ALL_MUNICIPAL_MEDIA/MEETING_MEDIA_REVIEW.json",
+    ):
+        path=root/filename
+        if (not path.is_file() or path.is_symlink() or path.stat().st_mtime<not_before
+                or path.stat().st_size>20_000_000):
+            continue
+        try:
+            report=json.loads(path.read_text(encoding="utf-8"))
+            if report.get("status")!="REVIEW_ONLY" or report.get("publication") is not False:
+                continue
+            files[filename]=0
+            for row in report.get("rows",[])[:24]:
+                url=row.get("source_url","")
+                p=urlsplit(url)
+                if row.get("publication") is not False or p.scheme!="https" or not p.hostname or p.username or p.password:
+                    continue
+                scope=" ".join([str(row.get("city","")),str(row.get("title",""))]+
+                               [str(e.get("text","")) for e in row.get("excerpts",[])[:12]])
+                files[filename]+=1
+                evidence.append((_normalize(scope),{"source_url":url,"source_event_date":"",
+                    "source_feed":filename,"source_excerpt":scope[:500],
+                    "date_status":"UNKNOWN_VERIFICATION_TASK_ONLY","publication":False}))
+        except (OSError,ValueError,TypeError,AttributeError):
+            continue
     results = {}
     for project in projects:
         names = {_normalize(project.get(field) or "") for field in ("name", "search_name")}
