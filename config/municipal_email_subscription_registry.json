@@ -48,9 +48,10 @@
       "city": "Ingersoll",
       "official_route": "https://ingersoll.ca/forms/contact-us",
       "topics": "Local public notices and agendas",
-      "status": "EMAIL_REQUEST_SENT",
+      "status": "CONTACT_ROUTE_FAILED",
       "subscription_confirmed": false,
-      "delivery_verified": false
+      "delivery_verified": false,
+      "note": "Mailbox no longer monitored per automatic response 2026-12-02; use official contact form."
     },
     {
       "city": "Tillsonburg",
@@ -120,9 +121,10 @@
       "city": "Sault Ste. Marie",
       "official_route": "https://saultstemarie.ca/government/city-departments/corporate-services/city-clerk/",
       "topics": "Council and planning updates",
-      "status": "EMAIL_REQUEST_SENT",
+      "status": "REQUEST_ACKNOWLEDGED",
       "subscription_confirmed": false,
-      "delivery_verified": false
+      "delivery_verified": false,
+      "note": "Automatic acknowledgement received 2026-12-02; activation not confirmed."
     },
     {
       "city": "Leamington",
@@ -152,9 +154,10 @@
       "city": "Sarnia",
       "official_route": "https://www.sarnia.ca/comment/",
       "topics": "Non-emergency public notices and planning alerts",
-      "status": "EMAIL_REQUEST_SENT",
+      "status": "REQUEST_ACKNOWLEDGED",
       "subscription_confirmed": false,
-      "delivery_verified": false
+      "delivery_verified": false,
+      "note": "Automatic acknowledgement received 2026-12-02; activation not confirmed."
     },
     {
       "city": "Chatham-Kent",
@@ -220,6 +223,8 @@
     "municipalities": 25,
     "email_requests_sent": 4,
     "confirmed": 0,
-    "delivery_verified": 0
+    "delivery_verified": 0,
+    "requests_acknowledged": 2,
+    "failed_contact_routes": 1
   }
 }
