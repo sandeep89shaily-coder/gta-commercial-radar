@@ -1150,14 +1150,25 @@
       "source_urls": [
         "https://www.opg.com/projects-services/projects/nuclear/smr/darlington-smr/",
         "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
-        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf",
+        "https://www.opg.com/release/opg-reports-2026-third-quarter-financial-results/",
+        "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+        "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/",
+        "https://news.ontario.ca/en/release/1008259/province-awards-contracts-to-eastern-ontario-manufacturers-to-build-g7s-first-small-modular-reactor",
+        "https://news.ontario.ca/en/release/1008248/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+        "https://www.aecon.com/our-expertise/our-projects/current/darlington-new-nuclear-project",
+        "https://www.gevernova.com/news/press-releases/ge-hitachi-awards-contract-bwrx-300-reactor-pressure-vessel-bwxt"
       ],
-      "reported_stage": "Construction",
+      "reported_stage": "First SMR construction underway; November 10 2026 cost and schedule reset",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-165"
+      "project_id": "LC-165",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json"
     },
     {
       "name": "OPG Napanee gas generation expansion",
@@ -1284,14 +1295,21 @@
       "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
       "source_urls": [
         "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
-        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf",
+        "https://www.hydroone.com/abouthydroone/CorporateInformation/majorprojects/saint-clair/Pages/default.aspx",
+        "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx",
+        "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx"
       ],
-      "reported_stage": "DEVELOPMENT_REPORTED_Q3",
+      "reported_stage": "OEB construction approval; contractor identified; target 2028 in service",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-172"
+      "project_id": "LC-172",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json"
     },
     {
       "name": "Hydro One Centennial Transmission Station",
@@ -1356,14 +1374,22 @@
       "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
       "source_urls": [
         "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
-        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf",
+        "https://www.hydroone.com/about/corporate-information/major-projects/northeast-power-line",
+        "https://www.hydroone.com/abouthydroone/RegulatoryInformation/oebapplications",
+        "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx",
+        "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx"
       ],
-      "reported_stage": "DEVELOPMENT_REPORTED_Q3",
+      "reported_stage": "Planning and regulatory approval; construction target 2027, completion 2029",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-176"
+      "project_id": "LC-176",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json"
     },
     {
       "name": "Hydro One North Shore Link",
@@ -1374,14 +1400,22 @@
       "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
       "source_urls": [
         "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
-        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf",
+        "https://www.hydroone.com/about/corporate-information/major-projects/north-shore-link",
+        "https://www.sec.gov/Archives/edgar/data/1114445/000119312526389449/d28931dex991.htm",
+        "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx",
+        "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx"
       ],
-      "reported_stage": "DEVELOPMENT_REPORTED_Q3",
+      "reported_stage": "OEB approval application September 2026; target construction 2027, service 2029 pending approvals",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-177"
+      "project_id": "LC-177",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json"
     },
     {
       "name": "Hydro One Durham Kawartha",
@@ -1648,14 +1682,22 @@
         "https://mayfairgold.ca/news-investors/mayfair-gold-reports-q3-2026-operating-and-financial-results/",
         "https://mayfairgold.ca/fenn-gib-gold-project/",
         "https://mayfairgold.ca/corporate/",
-        "https://news.ontario.ca/en/release/1008319/ontario_announces_bold_plan_to_build_mines_faster"
+        "https://news.ontario.ca/en/release/1008319/ontario_announces_bold_plan_to_build_mines_faster",
+        "https://mayfairgold.ca/",
+        "https://mayfairgold.ca/news-investors/mayfair-golds-fenn-gib-gold-project-designated-under-ontarios-one-project-one-process-streamlined-permitting-framework/",
+        "https://mayfairgold.ca/contact/",
+        "https://www.newswire.ca/news-releases/mayfair-gold-appoints-chief-projects-officer-and-senior-vice-president-sustainability-as-fenn-gib-advances-toward-development-807114976.html"
       ],
-      "reported_stage": "Detailed engineering and permitting; target construction 2028, production 2030",
+      "reported_stage": "Engineering and streamlined permitting; construction targeted 2028, production 2030",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-191"
+      "project_id": "LC-191",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json"
     },
     {
       "name": "PAK Lithium – Frontier Lithium",
@@ -1667,14 +1709,21 @@
       "source_urls": [
         "https://www.frontierlithium.com/path-to-production",
         "https://www.frontierlithium.com/news",
-        "https://news.ontario.ca/en/release/1008319/ontario_announces_bold_plan_to_build_mines_faster"
+        "https://news.ontario.ca/en/release/1008319/ontario_announces_bold_plan_to_build_mines_faster",
+        "https://www.paklithiumproject.com/",
+        "https://www.newswire.ca/news-releases/frontier-lithium-reports-results-for-the-six-months-ended-september-30-2026-and-highlights-recent-developments-895317633.html",
+        "https://www.newswire.ca/news-releases/frontier-lithium-initiates-mine-and-mill-feasibility-study-update-for-the-pak-lithium-project-836072816.html"
       ],
-      "reported_stage": "Mine and mill permitting and test work targeted 2027 ahead of construction decision",
+      "reported_stage": "Permitting and revised mine/mill feasibility work; no construction decision confirmed",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-192"
+      "project_id": "LC-192",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json"
     },
     {
       "name": "Springpole – First Mining Gold",
@@ -1686,14 +1735,20 @@
       "source_urls": [
         "https://firstmininggold.com/news/2026/first-mining-secures-provincial-environmental-assessment-approval-for-springpole-gold-project-marking-landmark-milestone-toward-development",
         "https://firstmininggold.com/news/first-mining-files-pre-feasibility-study-technical-report--for-the-springpole-gold-project-ontario-canada",
-        "https://news.ontario.ca/en/release/1008319/ontario_announces_bold_plan_to_build_mines_faster"
+        "https://news.ontario.ca/en/release/1008319/ontario_announces_bold_plan_to_build_mines_faster",
+        "https://www.firstmininggold.com/news/first-mining-announces-updated-pre-feasibility-study-for-the-springpole-gold-project-ontario-canada",
+        "https://www.firstmininggold.com/corporate/corporate-governance/governance-documents/slate-falls-nation-and-first-mining-sign-project-agreement-for-the-development-of-the-springpole-gold-project"
       ],
-      "reported_stage": "Provincial environmental assessment approval announced November 23 2026; federal approval June; feasibility and finance targeted 2027; phased construction planning started",
+      "reported_stage": "Federal and provincial environmental assessment approvals obtained; feasibility and construction decision pending",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-193"
+      "project_id": "LC-193",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json"
     },
     {
       "name": "Deep Geological Repository",
@@ -2015,14 +2070,19 @@
         "https://udcsdatacentres.com/services/item/toronto-dc5/",
         "https://udcsdatacentres.com/contact-us/",
         "https://www.newswire.ca/news-releases/-320-million-secured-by-urbacon-data-centre-solutions-udcs-to-accelerate-data-centre-expansion-850238052.html",
-        "https://underthehardhat.org/infrastructure/urbacon-data-center-campus/"
+        "https://underthehardhat.org/infrastructure/urbacon-data-center-campus/",
+        "https://udcsdatacentres.com/available-sites/"
       ],
-      "reported_stage": "DC4 under construction per October 2026 trade article, planned 2027 opening; DC5 development availability, current construction status unverified",
+      "reported_stage": "Owner lists DC4 under construction with power on site; trade report anticipates 2027 opening. DC5 marketing active; construction not independently confirmed.",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-211"
+      "project_id": "LC-211",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
     },
     {
       "name": "King Jane Business Park",
@@ -2035,14 +2095,21 @@
         "https://nicolawealth.com/our-team/minesh-dave",
         "https://www.globenewswire.com/news-release/2026/08/24/3349769/0/en/lg-electronics-canada-signs-nearly-one-million-square-foot-lease-in-one-of-canada-s-largest-distribution-developments.html",
         "https://nicolawealth.com/real-estate/our-properties/2955-king-future-development",
-        "https://www.kingjanebusinesspark.com/"
+        "https://www.kingjanebusinesspark.com/",
+        "https://www.king.ca/your-local-government/news-and-notices/news-releases/king-jane-business-park-drives-economic-growth",
+        "https://triaxis.ca/projects/king-jane-industrial/",
+        "https://triaxis.ca/contact/"
       ],
-      "reported_stage": "Building A complete; B and C leased to LG target completion 2027; two later buildings planned",
+      "reported_stage": "Building A completed and available; B/C leased to LG with target completion 2027; campus extends to 2030 per owner.",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-212"
+      "project_id": "LC-212",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
     },
     {
       "name": "Highbury Industrial Park",
@@ -2055,12 +2122,16 @@
         "https://ero.ontario.ca/notice/026-0014",
         "https://dancor.ca/contact"
       ],
-      "reported_stage": "Zoning order 007-2026 decision posted September 15 2026; first two phases eight buildings; construction and tenant commitments unverified",
+      "reported_stage": "Zoning order 007-2026 signed September 14 and decision posted September 15; detailed permitting and construction not confirmed.",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-213"
+      "project_id": "LC-213",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
     },
     {
       "name": "Peel Region – GE Booth outfall",
@@ -2070,14 +2141,20 @@
       "record_kind": "PROJECT",
       "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
       "source_urls": [
-        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf"
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+        "https://peelregion.ca/construction/project-22-2944",
+        "https://peelregion.ca/business/procurement/how-do-business-us"
       ],
-      "reported_stage": "UNKNOWN",
+      "reported_stage": "2026 geotechnical investigation for design; construction award unknown",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-214"
+      "project_id": "LC-214",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
     },
     {
       "name": "Peel Region – Clarkson expansion 350 to 500 ML/day",
@@ -2087,14 +2164,19 @@
       "record_kind": "PROJECT",
       "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
       "source_urls": [
-        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf"
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+        "https://peelregion.ca/business/procurement/how-do-business-us"
       ],
-      "reported_stage": "UNKNOWN",
+      "reported_stage": "Capital plan; current design and construction award unverified",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-215"
+      "project_id": "LC-215",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
     },
     {
       "name": "Peel Region – Queensway East trunk sewer",
@@ -2104,14 +2186,21 @@
       "record_kind": "PROJECT",
       "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
       "source_urls": [
-        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf"
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+        "https://peelregion.ca/construction/project-22-2255",
+        "https://peelregion.ca/construction/project-22-2255-march-27-2026-update",
+        "https://peelregion.ca/business/procurement/how-do-business-us"
       ],
-      "reported_stage": "UNKNOWN",
+      "reported_stage": "Related watermain work underway in March 2026; main sewer procurement status not verified",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-216"
+      "project_id": "LC-216",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
     },
     {
       "name": "Peel Region – Cawthra trunk sewer phase 4",
@@ -2121,14 +2210,19 @@
       "record_kind": "PROJECT",
       "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
       "source_urls": [
-        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf"
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+        "https://peelregion.ca/business/procurement/how-do-business-us"
       ],
-      "reported_stage": "UNKNOWN",
+      "reported_stage": "2028 capital forecast only; do not conflate with phase 3 environmental assessment",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-217"
+      "project_id": "LC-217",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
     },
     {
       "name": "Peel Region – GE Booth odor control",
@@ -2138,14 +2232,20 @@
       "record_kind": "PROJECT",
       "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
       "source_urls": [
-        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf"
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+        "https://www.watercanada.net/top50-project/g-e-booth-water-resource-recovery-facility/",
+        "https://peelregion.ca/business/procurement/how-do-business-us"
       ],
-      "reported_stage": "UNKNOWN",
+      "reported_stage": "Capital forecast; overlaps previously reported Plant 2/3 liquids upgrade Contract 4; exact residual scope unknown",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-218"
+      "project_id": "LC-218",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
     },
     {
       "name": "Peel Region – GE Booth replace 8 blowers with 14 high-efficiency units",
@@ -2155,14 +2255,20 @@
       "record_kind": "PROJECT",
       "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
       "source_urls": [
-        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf"
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+        "https://www.watercanada.net/top50-project/g-e-booth-water-resource-recovery-facility/",
+        "https://peelregion.ca/business/procurement/how-do-business-us"
       ],
-      "reported_stage": "UNKNOWN",
+      "reported_stage": "Budget contains replacement scope; prior Contract 4 includes site-wide blower renewal. Unawarded equipment scope not verified.",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-219"
+      "project_id": "LC-219",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
     },
     {
       "name": "Peel Region Brampton environmental assessment 25-2158",
@@ -2172,14 +2278,20 @@
       "record_kind": "PROJECT",
       "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
       "source_urls": [
-        "https://www.peelregion.ca/construction/environmental-assessments/notice-public-information-centre-no-2-november-25-2026"
+        "https://www.peelregion.ca/construction/environmental-assessments/notice-public-information-centre-no-2-november-25-2026",
+        "https://peelregion.ca/construction/environmental-assessments/notice-public-information-centre-no-2-november-25-2026",
+        "https://peelregion.ca/business/procurement/how-do-business-us"
       ],
-      "reported_stage": "EA",
+      "reported_stage": "Schedule B municipal EA; public survey through December 10, 2026; project file report pending",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-220"
+      "project_id": "LC-220",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
     },
     {
       "name": "York Region – Leslie pumping station",
@@ -2189,14 +2301,20 @@
       "record_kind": "PROJECT",
       "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
       "source_urls": [
-        "https://www.york.ca/environment/water-and-wastewater/water-and-wastewater-construction-projects"
+        "https://www.york.ca/environment/water-and-wastewater/water-and-wastewater-construction-projects",
+        "https://www.york.ca/newsroom/public-notice/leslie-street-sewage-pumping-station-upgrades",
+        "https://www.york.ca/form/supplier-registration-low-dollar-value"
       ],
-      "reported_stage": "UNKNOWN",
+      "reported_stage": "Construction period March 2025–fall 2027 (owner notice)",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-221"
+      "project_id": "LC-221",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
     },
     {
       "name": "York Region – South Maple reservoir",
@@ -2206,14 +2324,20 @@
       "record_kind": "PROJECT",
       "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
       "source_urls": [
-        "https://www.york.ca/environment/water-and-wastewater/water-and-wastewater-construction-projects"
+        "https://www.york.ca/environment/water-and-wastewater/water-and-wastewater-construction-projects",
+        "https://www.york.ca/newsroom/public-notice/notice-construction-south-maple-reservoir",
+        "https://www.york.ca/form/supplier-registration-low-dollar-value"
       ],
-      "reported_stage": "UNKNOWN",
+      "reported_stage": "Construction September 2025–fall 2027 (owner notice)",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-222"
+      "project_id": "LC-222",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
     },
     {
       "name": "York Region – Humber–Black Creek forcemain",
@@ -2223,14 +2347,20 @@
       "record_kind": "PROJECT",
       "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
       "source_urls": [
-        "https://www.york.ca/environment/water-and-wastewater/water-and-wastewater-construction-projects"
+        "https://www.york.ca/environment/water-and-wastewater/water-and-wastewater-construction-projects",
+        "https://www.york.ca/newsroom/public-notice/construction-begins-humber-sewage-forcemain-rehabilitation",
+        "https://www.york.ca/form/supplier-registration-low-dollar-value"
       ],
-      "reported_stage": "UNKNOWN",
+      "reported_stage": "Construction start notice March 11, 2026; target November 2027 per portfolio audit",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-223"
+      "project_id": "LC-223",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
     },
     {
       "name": "York Region – West Vaughan sewage servicing",
@@ -2240,14 +2370,43 @@
       "record_kind": "PROJECT",
       "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
       "source_urls": [
-        "https://www.york.ca/environment/water-and-wastewater/water-and-wastewater-construction-projects"
+        "https://www.york.ca/environment/water-and-wastewater/water-and-wastewater-construction-projects",
+        "https://www.york.ca/westvaughan",
+        "https://www.york.ca/newsroom/public-notice/west-vaughan-sewage-servicing",
+        "https://www.york.ca/form/supplier-registration-low-dollar-value"
       ],
-      "reported_stage": "UNKNOWN",
+      "reported_stage": "Construction notices since August 2024; completion target fall 2029",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-224"
+      "project_id": "LC-224",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
+    },
+    {
+      "project_id": "LC-225",
+      "name": "Peel Region – Clarkson biosolids expansion",
+      "search_name": "Clarkson biosolids expansion",
+      "location": "Mississauga, Ontario",
+      "scope_hint": "Expansion of biosolids process; capital plan project 232952; distinct from liquids expansion LC-215",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+      "source_urls": [
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+        "https://peelregion.ca/business/procurement/how-do-business-us"
+      ],
+      "reported_stage": "2026–29 capital forecast; individual procurement status unknown",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
     }
   ],
   "watch_items": [
