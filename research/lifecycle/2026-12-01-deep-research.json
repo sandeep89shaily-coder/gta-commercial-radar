@@ -1,0 +1,140 @@
+{
+  "as_of": "2026-12-01",
+  "status": "INTERNAL_RESEARCH_REVIEW_ONLY",
+  "projects": [
+    {
+      "project_id": "LC-007",
+      "company": "Generation Mining Limited",
+      "location": "Marathon, Ontario",
+      "stage": "Construction",
+      "financing_cad": 1300000000,
+      "procurement_committed_cad_min": 500000000,
+      "confirmed_awarded": [
+        "Ausenco Engineering Canada ULC EPCM",
+        "CAT mining fleet",
+        "transformers",
+        "grinding mills",
+        "high-voltage substation",
+        "thickener",
+        "primary crusher",
+        "hydrocyclones",
+        "pre-engineered process plant building"
+      ],
+      "potential_unverified": [
+        "installation",
+        "commissioning",
+        "consumables",
+        "spares",
+        "maintenance"
+      ],
+      "contact": {
+        "organization": "Ausenco",
+        "phone": "905-319-1698",
+        "address": "100 - 1016B Sutton Drive, Burlington, Ontario L7L 6B8",
+        "role": "General office, request project procurement team"
+      },
+      "sources": [
+        {
+          "date": "2026-12-01",
+          "url": "https://genmining.com/news/2026/generation-mining-closes-marathon-project-financin-23236/"
+        },
+        {
+          "date": "2026-11-24",
+          "url": "https://genmining.com/news/2026/generation-mining-secures-all-major-long-lead-equi-21206/"
+        },
+        {
+          "url": "https://ausenco.com/contact-us/our-offices/"
+        }
+      ]
+    },
+    {
+      "project_id": "LC-003",
+      "company": "Hitachi Energy Canada",
+      "location": "London, Ontario",
+      "investment_cad": 479000000,
+      "stage": "New plant development; completion expected 2028",
+      "scope": "Transformer insulation pressboard and laminates; 21000 square metres; four formers; up to 20000 tonnes annually",
+      "potential_unverified": [
+        "process piping",
+        "pumps",
+        "drying systems",
+        "water treatment",
+        "automation",
+        "material handling",
+        "electrical distribution",
+        "ventilation"
+      ],
+      "contact": {
+        "organization": "Hitachi Energy",
+        "role": "Prospective supplier registration, not project RFQ",
+        "url": "https://supplier-interest-registry.hitachienergy.com/"
+      },
+      "sources": [
+        {
+          "date": "2026-10-16",
+          "url": "https://www.hitachienergy.com/ca/en/news-and-events/press-releases/2026/10/hitachi-energy-invests-479-million-cad-to-bring-critical-transformer-manufacturing-capability-to-canada"
+        },
+        {
+          "date": "2026-10-16",
+          "url": "https://news.ontario.ca/en/release/1008149/ontario_welcomes_479_million_advanced_manufacturing_investment_in_london"
+        },
+        {
+          "url": "https://www.hitachienergy.com/ca/en/company/supplying"
+        }
+      ]
+    },
+    {
+      "project_id": "LC-017",
+      "company": "Northern Transformer Corporation",
+      "location": "Innisfil, Ontario",
+      "investment_cad": 206800000,
+      "stage": "Construction underway per August 25, 2026 update",
+      "scope": "Power transformers up to 750 MVA and 500 kV",
+      "confirmed_project_parties": [
+        "Metrus Construction",
+        "Baldassarra Architects"
+      ],
+      "potential_unverified": [
+        "heavy lifting",
+        "testing",
+        "winding equipment",
+        "vacuum drying",
+        "ventilation",
+        "electrical installation"
+      ],
+      "contacts": [
+        {
+          "organization": "Northern Transformer",
+          "phone": "905-669-1853",
+          "email": "info@northerntransformer.com",
+          "role": "Corporate contact, not verified buyer"
+        },
+        {
+          "organization": "Metrus",
+          "phone": "905-669-9714",
+          "email": "info@metrusproperties.com",
+          "role": "Corporate office, not verified construction procurement contact"
+        }
+      ],
+      "sources": [
+        {
+          "date": "2025-09-18",
+          "url": "https://investinontario.com/press-release/northern-transformer-enters-large-power-transformer-market-expansion-ontario-canada"
+        },
+        {
+          "url": "https://www.northerntransformer.com/post/northern-transformer-breaks-ground-on-large-power-transformer-facility"
+        },
+        {
+          "date": "2026-08-25",
+          "url": "https://www.northerntransformer.com/news"
+        },
+        {
+          "url": "https://www.metrusproperties.com/index.php?o=contact"
+        }
+      ]
+    }
+  ],
+  "verified_open_packages": 0,
+  "verified_individual_purchasing_contacts": 0,
+  "publication": false
+}
