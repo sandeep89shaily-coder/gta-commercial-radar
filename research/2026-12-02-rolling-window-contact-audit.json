@@ -1,0 +1,452 @@
+{
+  "as_of": "2026-12-02",
+  "window_start": "2026-11-28",
+  "window_end": "2026-12-02",
+  "archive": "GTA_RADAR_RESULTS_2026-12-02_084416.zip/GTA_RADAR_RESULTS/GTA_RADAR_FRESH_GENERAL_RESEARCH_ALL.csv",
+  "feed_audit": {
+    "published_on": "2026-12-01",
+    "existing": 40,
+    "expired_today": 19,
+    "within_window": 21,
+    "archive_general": 17,
+    "duplicate_general": 1,
+    "archive_equipment": 2,
+    "existing_feddev": 12
+  },
+  "permit_review": [
+    {
+      "permit_id": "25 216335",
+      "address": "61 Yorkville Avenue, Toronto",
+      "archive_scope": "Restaurant alteration and revision to remove window sprinklers; on hold",
+      "company": "STOCK T.C. / Minto REIT",
+      "contact": "Cosimo Mammoliti and Stephen Alexander, founders; purchasing authority unknown",
+      "phone": null,
+      "email": null,
+      "source_urls": [
+        "https://stocktc.com/contact",
+        "https://www.linkedin.com/posts/minto-group-inc-_exciting-news-for-minto-yorkville-a-minto-activity-7416479164054286336-9Gww",
+        "https://whatnow.com/toronto/restaurants/stock-tc-coming-to-yorkville-in-spring-2027/"
+      ],
+      "limitation": "Operator confirms spring 2027 Yorkville opening; direct professional contact and exact revision proof needed.",
+      "source_event_date": "2026-11-30",
+      "source_event_basis": "Archive source record date; not first publication",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "permit_id": "26 276638",
+      "address": "96 Spadina Avenue, Suite 400, Toronto",
+      "archive_scope": "Office interior alterations including mechanical, electrical and plumbing; application acceptable",
+      "company": "Allied REIT, property manager; tenant unknown",
+      "contact": "Emma Turner, property team manager",
+      "phone": "416-304-9180",
+      "email": null,
+      "source_urls": [
+        "https://alliedreit.com/properties/96-spadina-avenue/"
+      ],
+      "limitation": "Email link masked in retrieved text; do not guess; tenant and exact permit verification missing.",
+      "source_event_date": "2026-11-30",
+      "source_event_basis": "Archive source record date; not first publication",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "permit_id": "26 276641",
+      "address": "1597 Bayview Avenue, Toronto",
+      "archive_scope": "Restaurant façade, interior, plumbing/mechanical; new basement access, separate basement fit-out; on hold",
+      "company": null,
+      "contact": null,
+      "phone": null,
+      "email": null,
+      "source_urls": [
+        "https://bayview-news.com/2026/01/bayview-biz-new-openings-closures-transitions.html/"
+      ],
+      "limitation": "Former Zzavia reported closed in January; do not assign to old tenant.",
+      "source_event_date": "2026-11-30",
+      "source_event_basis": "Archive source record date; not first publication",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "permit_id": "26 276712",
+      "address": "3431 Sheppard Avenue East, R01, Toronto",
+      "archive_scope": "Retail unit plumbing design; on hold",
+      "company": null,
+      "contact": null,
+      "phone": null,
+      "email": null,
+      "source_urls": [
+        "https://www.realtor.ca/real-estate/29741145/r01-3431-sheppard-avenue-e-toronto-tam-oshanter-sullivan"
+      ],
+      "limitation": "Unit-specific leasing listing found; tenant and exact current permit not verified.",
+      "source_event_date": "2026-11-30",
+      "source_event_basis": "Archive source record date; not first publication",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "permit_id": "26 276746",
+      "address": "4020 Dundas Street West, units 10/11, Toronto",
+      "archive_scope": "Merge two commercial units into medical clinic; on hold",
+      "company": null,
+      "contact": null,
+      "phone": null,
+      "email": null,
+      "source_urls": [],
+      "limitation": "Clinic identity not established.",
+      "source_event_date": "2026-11-30",
+      "source_event_basis": "Archive source record date; not first publication",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "permit_id": "26 276809",
+      "address": "3401 Dufferin Street, unit L108, Toronto",
+      "archive_scope": "Create Miu Miu shop within Holt Renfrew; interior alterations",
+      "company": "Miu Miu / Holt Renfrew",
+      "contact": null,
+      "phone": null,
+      "email": null,
+      "source_urls": [
+        "https://yorkdale.com/store/holt-renfrew",
+        "https://www.miumiu.cn/cn/en/store-detail.S776.html"
+      ],
+      "limitation": "Brand and site matched; not proof of GC or procurement contact.",
+      "source_event_date": "2026-11-30",
+      "source_event_basis": "Archive source record date; not first publication",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "permit_id": "26 276820",
+      "address": "70 York Street, unit 1600, Toronto",
+      "archive_scope": "Office renovation and partition walls",
+      "company": "Desjardins Global Asset Management (buyer of building per KingSett); BGO management; tenant unknown",
+      "contact": "Kyle Wilson, BGO senior director leasing; Mackenzie Sharpe, CBRE senior vice president",
+      "phone": "416-554-6887 (Wilson); 416-815-2382 (Sharpe)",
+      "email": null,
+      "source_urls": [
+        "https://www.bentallgreenoakleasing.com/commercial-property/ca/on/toronto/70-york-2/",
+        "https://www.kingsettcapital.com/post/disposition-of-70-york-office-tower-to-desjardins"
+      ],
+      "limitation": "Leasing contacts are not buyers; direct email unverified.",
+      "source_event_date": "2026-11-30",
+      "source_event_basis": "Archive source record date; not first publication",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "permit_id": "26 276853",
+      "address": "54 Rexdale Boulevard, Toronto",
+      "archive_scope": "Restaurant alteration to increase seating",
+      "company": "Del Ludo restaurant listed at site; exact permit applicant unknown",
+      "contact": null,
+      "phone": null,
+      "email": null,
+      "source_urls": [
+        "https://del-ludo.com/about-us"
+      ],
+      "limitation": "Named contact and project scope attribution missing.",
+      "source_event_date": "2026-11-30",
+      "source_event_basis": "Archive source record date; not first publication",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "permit_id": "26 276855",
+      "address": "0 Dance Smartly Boulevard, Toronto",
+      "archive_scope": "SKA Thermal Spa fit-out: hydrotherapy pools, treatment/change rooms, lounge, MEP and fire protection",
+      "company": "SKA Thermal Spa (name in archive); Calgary operator independently identified",
+      "contact": null,
+      "phone": null,
+      "email": null,
+      "source_urls": [
+        "https://skathermalspa.com/"
+      ],
+      "limitation": "Official exact permit query unavailable; placeholder zero civic number and Toronto expansion/contacts require confirmation.",
+      "source_event_date": "2026-11-30",
+      "source_event_basis": "Archive source record date; not first publication",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "permit_id": "26 276864",
+      "address": "880 Ellesmere Road, Toronto",
+      "archive_scope": "Medical office alteration; application acceptable",
+      "company": null,
+      "contact": null,
+      "phone": null,
+      "email": null,
+      "source_urls": [
+        "https://www.dentistryonellesmere.com/contact/",
+        "https://www.realtor.ca/real-estate/30069441/n11-880-ellesmere-road-toronto-dorset-park"
+      ],
+      "limitation": "Multiple occupants; no suite-level identity, do not assign to existing dentist.",
+      "source_event_date": "2026-11-30",
+      "source_event_basis": "Archive source record date; not first publication",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "permit_id": "26 276885",
+      "address": "1 Roslin Avenue, Toronto",
+      "archive_scope": "Rear structural repair including new steel posts, footings and LVL beams; application acceptable",
+      "company": null,
+      "contact": null,
+      "phone": null,
+      "email": null,
+      "source_urls": [],
+      "limitation": "Mixed-use property; commercial owner/tenant not established.",
+      "source_event_date": "2026-11-30",
+      "source_event_basis": "Archive source record date; not first publication",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "permit_id": "26 276945",
+      "address": "2889 Bloor Street West, Toronto",
+      "archive_scope": "Dental/wellness fit-out, façade and enlarged windows; on hold",
+      "company": null,
+      "contact": null,
+      "phone": null,
+      "email": null,
+      "source_urls": [],
+      "limitation": "No current clinic identity verified.",
+      "source_event_date": "2026-11-30",
+      "source_event_basis": "Archive source record date; not first publication",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "permit_id": "26 277074",
+      "address": "585 Bloor Street West, unit 2, Toronto",
+      "archive_scope": "Retail/office alterations; application acceptable",
+      "company": null,
+      "contact": null,
+      "phone": null,
+      "email": null,
+      "source_urls": [],
+      "limitation": "No current tenant verified; do not confuse with Bloor East.",
+      "source_event_date": "2026-11-30",
+      "source_event_basis": "Archive source record date; not first publication",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "permit_id": "26 277106",
+      "address": "461 King Street West, third floor, Toronto",
+      "archive_scope": "Office partitions; application acceptable",
+      "company": "Allied REIT, property team; tenant unknown",
+      "contact": "Sam Carr, director",
+      "phone": "647-409-5454",
+      "email": null,
+      "source_urls": [
+        "https://alliedreit.com/properties/461-king-street-w/"
+      ],
+      "limitation": "Official contact email masked; procurement authority not verified.",
+      "source_event_date": "2026-11-30",
+      "source_event_basis": "Archive source record date; not first publication",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "permit_id": "26 277150",
+      "address": "77 Peter Street, fourth floor, Toronto",
+      "archive_scope": "Interior office stair to enclosed roof access; on hold",
+      "company": null,
+      "contact": null,
+      "phone": null,
+      "email": null,
+      "source_urls": [
+        "https://urbanretailtoronto.com/property/77-peter-street/"
+      ],
+      "limitation": "Property marketed for lease; current tenant unknown.",
+      "source_event_date": "2026-11-30",
+      "source_event_basis": "Archive source record date; not first publication",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "permit_id": "26-179844-000-00",
+      "address": "5 Intermodal Drive, Brampton",
+      "archive_scope": "Industrial renovation; applied",
+      "company": "Embassy Ingredients Ltd. site operator",
+      "contact": "Martino Brambilla, president; Alexia Brambilla, COO",
+      "phone": "905-789-3200",
+      "email": "info@embassyingredients.com",
+      "source_urls": [
+        "https://www.embassyingredients.com/functional-ingredients/",
+        "https://ca.linkedin.com/company/embassyingredients",
+        "https://www.bbb.org/ca/on/brampton/profile/bakery/embassy-ingredients-ltd-0107-1375736"
+      ],
+      "limitation": "Already published under brampton-permit:26-179844-000-00; no new disclosure. No process machinery claim.",
+      "source_event_date": "2026-11-30",
+      "source_event_basis": "Archive source record date; not first publication",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "permit_id": "26-198972-000-00",
+      "address": "725 Intermodal Drive, unit 1, Brampton",
+      "archive_scope": "Industrial renovation; applied",
+      "company": "Give & Go Prepared Foods Corp., site operator",
+      "contact": "Joel Flatt, listed president/CEO; current purchasing lead not verified",
+      "phone": "416-675-0114",
+      "email": "info@giveandgo.com",
+      "source_urls": [
+        "https://giveandgo.com/contact-us/",
+        "https://giveandgo.com/about/",
+        "https://canada.constructconnect.com/dcn/certificates-and-notices/B57A3DCE-2C09-459B-B548-E901AB756817"
+      ],
+      "limitation": "Official Brampton permit endpoint inaccessible; historic site evidence not new scope; no specific equipment or contractor established.",
+      "source_event_date": "2026-12-01",
+      "source_event_basis": "Archive source record date; not first publication",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    }
+  ],
+  "existing_feed_enrichment": [
+    {
+      "id": "feddev-20261130:acier-duval",
+      "company": "Acier Duval Steel",
+      "contact": "Nathalie Duval, directory-listed contact; French directory identifies president",
+      "phone": "613-673-4574",
+      "email": "info@adsindustries.com",
+      "address": "5888 County Road 17, Plantagenet",
+      "investment_cad": 2150418,
+      "funding_cad": 800000,
+      "scope": "Company currently states new facility by end 2026 and several new specialized equipment units early 2027; machine models and order status unknown.",
+      "sources": [
+        "https://www.adsindustries.com/",
+        "https://sdcpr-prcdc.ca/en/business-directory/manufacturing/",
+        "https://www.sdcpr-prcdc.ca/repertoire-entreprises/fabrication-/"
+      ],
+      "funding_source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/twenty-five-businesses-and-organizations-in-ottawa-and-the-surrounding-area-receive-support-to-scale-commercialize-and-grow.html",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication_update": false
+    },
+    {
+      "id": "feddev-20261130:grain",
+      "company": "Ottawa Valley Grain Products",
+      "contact": "Kevin Stewart, listed corporate director; buying authority unverified",
+      "phone": "613-839-2802",
+      "email": "operations@ovgp.ca",
+      "address": "405 Donald B. Munro Drive, Carp",
+      "investment_cad": 675000,
+      "funding_cad": 335000,
+      "scope": "Packaging modernization, quality control, new package sizes. Exact machine list unknown; separate Almonte proposal not automatically part of this investment.",
+      "sources": [
+        "https://www.ottawavalleygrain.ca/pages/contact",
+        "https://www.ottawavalleygrain.ca/pages/faqs",
+        "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=2929911&lang=eng"
+      ],
+      "funding_source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/twenty-five-businesses-and-organizations-in-ottawa-and-the-surrounding-area-receive-support-to-scale-commercialize-and-grow.html",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication_update": false
+    },
+    {
+      "id": "feddev-20261130:twin",
+      "company": "Twin Equipment Limited",
+      "contact": "Marc Cousineau, listed president; project buyer unverified",
+      "phone": "613-745-7095",
+      "email": "marc@twinequipment.com",
+      "investment_cad": 1666656,
+      "funding_cad": 700000,
+      "scope": "Facility expansion and advanced equipment; order list and installation site require verification.",
+      "sources": [
+        "https://www.bbb.org/ca/on/ottawa/profile/truck-accessories/twin-equipment-limited-0117-13538",
+        "https://www.lawnandgardenmarketing.org/store/m/13223-Twin-Equipment.aspx"
+      ],
+      "funding_source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/twenty-five-businesses-and-organizations-in-ottawa-and-the-surrounding-area-receive-support-to-scale-commercialize-and-grow.html",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication_update": false
+    },
+    {
+      "id": "feddev-20261130:jsquared",
+      "company": "J-Squared Technologies",
+      "contact": "Jeff Gibson, founder and CEO per November 30 announcement",
+      "phone": "1-855-365-2188",
+      "email": null,
+      "investment_cad": 3036401,
+      "funding_cad": 2000000,
+      "scope": "Modernization of manufacturing and environmental testing capacity; buying authority and machinery list unverified.",
+      "sources": [
+        "https://jsquared.com/general-inquiries",
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/government-of-canada-invests-nearly-52-million-to-support-businesses-and-organizations-in-ottawa-and-surrounding-area.html"
+      ],
+      "funding_source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/twenty-five-businesses-and-organizations-in-ottawa-and-the-surrounding-area-receive-support-to-scale-commercialize-and-grow.html",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication_update": false
+    },
+    {
+      "id": "feddev-20261130:equispheres",
+      "company": "Equispheres",
+      "contact": "Kevin Nicholds, president and CEO; Sascha Rudolph appointed COO in 2024, current role to recheck",
+      "phone": "613-903-5855",
+      "email": null,
+      "investment_cad": 16968223,
+      "funding_cad": 4000000,
+      "scope": "Metal powder production scale-up; earlier atomization reactors are historical not new orders.",
+      "sources": [
+        "https://equispheres.com/about/",
+        "https://equispheres.com/contact/",
+        "https://equispheres.com/metal-am-executive-sascha-rudolph-joins-equispheres-as-chief-operating-officer/"
+      ],
+      "funding_source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/twenty-five-businesses-and-organizations-in-ottawa-and-the-surrounding-area-receive-support-to-scale-commercialize-and-grow.html",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication_update": false
+    },
+    {
+      "id": "feddev-20261130:abic",
+      "company": "ABIC Manufacturing",
+      "contact": "Frank Cairo, Caivan Group CEO, not confirmed ABIC project buyer",
+      "phone": "613-518-1864",
+      "email": null,
+      "investment_cad": 3149990,
+      "funding_cad": 1574995,
+      "scope": "Automation of floors, wall panels and roof trusses production; specific integrator and PO status unknown.",
+      "sources": [
+        "https://abicbuilds.com/contact/",
+        "https://www.abicbuilds.com/news/"
+      ],
+      "funding_source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/twenty-five-businesses-and-organizations-in-ottawa-and-the-surrounding-area-receive-support-to-scale-commercialize-and-grow.html",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication_update": false
+    }
+  ],
+  "equipment_signals": [
+    {
+      "source": "November 30 FedDev Ottawa announcement",
+      "disposition": "12 individual projects already on current feed; enrich rather than duplicate; other funded projects require site and industrial scope verification."
+    },
+    {
+      "source": "November 30 Ontario AI industrial strategy and data centre playbook",
+      "disposition": "Policy announcement, no specific purchase package established; hold."
+    }
+  ],
+  "publication": false,
+  "reason": "Exact permit proof, source reuse review, contact completeness and verified location must precede feed changes. No claims of publication or new buying authority."
+}
