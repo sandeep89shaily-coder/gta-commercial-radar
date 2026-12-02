@@ -18,7 +18,7 @@ from urllib.request import Request, urlopen
 from urllib.robotparser import RobotFileParser
 
 KITCHENER="https://services1.arcgis.com/qAo1OsXi67t7XgmS/arcgis/rest/services/Planning_Applications_Active/FeatureServer/0"
-CALEDON="https://www.caledon.ca/en/town-services/current-applications"
+CALEDON="https://www.caledon.ca/current-development-applications"
 CITIES=("Kitchener","Caledon")
 OUT="GTA_RADAR_ALTERNATIVE_OFFICIAL_APPLICATIONS.csv"
 STATUS="GTA_RADAR_ALTERNATIVE_OFFICIAL_STATUS.json"
@@ -29,7 +29,7 @@ FIELDS=("city","application_id","address","scope","applicant","stage",
 MAX_BYTES=2_000_000
 MAX_ROWS=300
 PAGE=100
-FILE=re.compile(r"(?<![A-Z0-9])(?:POPA|SPA|RZ|21CDM|21T|SP)\s*[- ]?\s*(?:\d{4}[-/]\d{3,5}|\d{2}[-/]\d{2,5}[A-Z]?)(?![A-Z0-9])",re.I)
+FILE=re.compile(r"(?<![A-Z0-9])(?:POPA|OPA|SPA|RZ|21CDM|21T|SP)\s*[- ]?\s*(?:\d{4}[-/]\d{3,5}|\d{2}[-/]\d{2,5}[A-Z]?|\d{5}[A-Z])(?![A-Z0-9])",re.I)
 ADDRESS=re.compile(r"\b\d{1,6}\s+(?:[A-Za-z][\w.'-]*\s+){0,6}(?:Road|Street|Avenue|Drive|Boulevard|Highway|Lane|Court|Way|Sideroad|Trail|Crescent)\b",re.I)
 
 def clean(x,cap=500):
@@ -125,8 +125,23 @@ def caledon_rows(html):
     if not isinstance(html,str) or len(html.encode("utf-8"))>MAX_BYTES:
         raise ValueError("HTML_TOO_LARGE_OR_INVALID")
     links=Links();links.feed(html)
+    # New town website separates application headings from generic "View application" links.
+    # Associate a link only with its preceding h3, stopping at the next heading.
+    from bs4 import BeautifulSoup
+    soup=BeautifulSoup(html,"html.parser")
+    pairs=list(links.links)
+    for heading in soup.find_all("h3"):
+        title=clean(heading.get_text(" ",strip=True),1000)
+        if not FILE.search(title):
+            continue
+        for node in heading.find_all_next(["h1","h2","h3","h4","a"]):
+            if node.name!="a":
+                break
+            if clean(node.get_text(" ",strip=True)).casefold()=="view application":
+                pairs.append((title,node.get("href","")))
+                break
     rows=[];seen=set()
-    for title,href in links.links:
+    for title,href in pairs:
         ids=list(dict.fromkeys(m.group().strip() for m in FILE.finditer(title)))
         address=ADDRESS.search(title)
         if not ids or address is None:continue
@@ -136,10 +151,12 @@ def caledon_rows(html):
         if parsed.hostname not in ("caledon.ca","www.caledon.ca","haveyoursaycaledon.ca"):
             # External source links require their own source contract.
             continue
-        key=ids[0].upper().replace(" ","")
-        if key in seen:continue
-        seen.add(key)
-        rows.append({"city":"Caledon","application_id":ids[0],
+        if not href or parsed.path==urlsplit(CALEDON).path:continue
+        for ident in ids:
+            key=re.sub(r"[^A-Z0-9]","",ident.upper())
+            if key in seen:continue
+            seen.add(key)
+            rows.append({"city":"Caledon","application_id":ident,
             "address":address.group().strip(),"scope":title,
             "applicant":"","stage":"CURRENT_INDEX_NOT_PROJECT_STATUS_VERIFIED",
             "category":"PLANNING_APPLICATION","date":"",
