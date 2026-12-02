@@ -1,0 +1,235 @@
+{
+  "as_of": "2026-12-02",
+  "projects": [
+    {
+      "project_id": "LC-142",
+      "name": "Peter Gilgan Mississauga Hospital and Shah Family Hospital",
+      "location": "Mississauga",
+      "contract_cad": 13900000000,
+      "contract_basis": "DBFM fixed-price award; not equipment budget",
+      "stage": "Construction; foundation concrete underway June 19 2026",
+      "milestones": [
+        {
+          "date": "2025-07-10",
+          "event": "Financial close and award"
+        },
+        {
+          "date": "2026-06-19",
+          "event": "Foundation concrete placement announced"
+        },
+        {
+          "date": "2033-04",
+          "event": "Target substantial completion; not actual completion"
+        },
+        {
+          "date": "2033 summer",
+          "event": "Target hospital opening"
+        }
+      ],
+      "documented_scope": [
+        "22 storeys, 2.8 million square feet according to prime contractor",
+        "950+ beds, diagnostic imaging, pharmacy, clinical laboratory, emergency department"
+      ],
+      "participants": [
+        {
+          "company": "ED+PCL Healthcare Partners",
+          "role": "Construction prime; manages construction procurement and supplier engagement"
+        },
+        {
+          "company": "EllisDon Facilities Services",
+          "role": "Facilities management prime"
+        },
+        {
+          "company": "H.H. Angus & Associates; Smith+Andersen",
+          "role": "Mechanical design consultants"
+        },
+        {
+          "company": "Mulvey & Banani; Smith+Andersen",
+          "role": "Electrical and ICAT design consultants"
+        },
+        {
+          "company": "Plan Group",
+          "role": "Electrical and technology delivery contractor"
+        }
+      ],
+      "documented_assigned_scope": [
+        {
+          "company": "Plan Group",
+          "scope": "Power distribution, backup power, generators, UPS, lighting, fire alarm, nurse call, data cabling, wireless and clinical technology infrastructure",
+          "quantities_reported_by_contractor": {
+            "receptacles": 60000,
+            "light_fixtures": 50000,
+            "data_drops": 60000,
+            "fire_alarm_devices": 15000,
+            "nurse_call_devices": 13000
+          },
+          "source": "https://www.plan-group.com/project/trillium-mississauga-hospital",
+          "caution": "Trade scope assigned; individual OEM orders or unawarded packages not verified"
+        }
+      ],
+      "supplier_contacts": [
+        {
+          "organization": "ED+PCL Healthcare Partners",
+          "email": "THPM-JV-Administration@edpcl.com",
+          "role": "Official project-specific construction procurement inquiry route, not an individual purchasing authority",
+          "source": "https://www.trilliumhealthworks.ca/economic-impact-for-the-region.html"
+        },
+        {
+          "organization": "Plan Group",
+          "phone": "416-635-9040",
+          "address": "2740 Steeles Avenue West, Vaughan, ON L4K 4T4",
+          "role": "Corporate contact for assigned electrical and technology scope; exact purchasing contact unknown",
+          "source": "https://ww4.yorkmaps.ca/locateit/BusinessDirectory/Vaughan/23/96119.html",
+          "contact_url": "https://www.plan-group.com/contact"
+        }
+      ],
+      "potential_unverified": [
+        "Mechanical plant and HVAC equipment",
+        "Medical gas and plumbing systems",
+        "Electrical OEM component orders through assigned trade contractor",
+        "Testing, commissioning and calibration",
+        "Long-term facilities maintenance through named FM prime"
+      ],
+      "sources": [
+        "https://www.infrastructureontario.ca/en/news-and-media/news/trillium-health-partners-broader-redevelopment-the-peter-gilgan-mississauga-hospital/Contract-Awarded-Trillium-Health-Partners-Peter-Gilgan-Mississauga-Hospital-Shah-Family-Hospital-for-Women-Children/",
+        "https://www.pcl.com/ca/en/newsroom/press-releases/ed-pcl-healthcare-partners-reach-financial-close-on-the-peter-gilgan-mississauga-hospital-and-shah-family-hospital-for-women-and-children",
+        "https://www.trilliumhealthpartners.ca/newsroom/Pages/2026/THP-marks-major-milestone-laying-the-foundation-at-Mississauga%E2%80%99s-future-hospital.aspx",
+        "https://www.plan-group.com/project/trillium-mississauga-hospital",
+        "https://www.trilliumhealthworks.ca/economic-impact-for-the-region.html"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-143",
+      "name": "Gilgan Family Queensway Health Centre",
+      "location": "Etobicoke, Toronto",
+      "contract_cad": 1300000000,
+      "contract_basis": "Build-finance fixed-price award",
+      "stage": "Construction; structural steel topped out January 16 2026; interior work described by contractor",
+      "milestones": [
+        {
+          "date": "2024-02",
+          "event": "Financial close"
+        },
+        {
+          "date": "2024-04",
+          "event": "Construction underway per hospital release"
+        },
+        {
+          "date": "2026-01-16",
+          "event": "Final structural beam raised"
+        },
+        {
+          "date": "2029",
+          "event": "Target opening"
+        }
+      ],
+      "participants": [
+        {
+          "company": "EllisDon",
+          "role": "Build-finance prime"
+        }
+      ],
+      "documented_scope": [
+        "New inpatient tower, existing-space renovation; rehabilitation and complex continuing care",
+        "Contractor identifies interior rooms, mechanical spaces and electrical work as subsequent construction activities"
+      ],
+      "supplier_contacts": [
+        {
+          "organization": "EllisDon",
+          "role": "Corporate subcontractor bid list and registration route; not project-specific open solicitation",
+          "source": "https://www.ellisdon.com/subcontractors-and-bid-list"
+        }
+      ],
+      "potential_unverified": [
+        "Mechanical and electrical fit-out",
+        "Building controls",
+        "Clinical furnishings and rehabilitation equipment",
+        "Commissioning and maintenance"
+      ],
+      "sources": [
+        "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/trillium-health-partners-broader-redevelopment-project--the-future-home-of-the-gilgan-family-queensway-health-centre/",
+        "https://www.trilliumhealthpartners.ca/newsroom/Pages/2026/Final-Beam-Raised-at-The-Future-Home-of-The-Gilgan-Family-Queensway-Health-Centre.aspx",
+        "https://staging.ellisdon.com/news/final-structural-beam-placed-at-the-future-home-of-the-gilgan-family-queensway-health-centre",
+        "https://www.ellisdon.com/subcontractors-and-bid-list"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-144",
+      "name": "Lakeridge Bowmanville Hospital redevelopment",
+      "location": "Bowmanville",
+      "contract_cad": 861400000,
+      "contract_basis": "Design-build-finance fixed-price award",
+      "stage": "Awarded November 3 2026; construction expected early 2027, actual start unverified",
+      "milestones": [
+        {
+          "date": "2026-11-03",
+          "event": "Prime awarded"
+        },
+        {
+          "date": "2027 early",
+          "event": "Anticipated construction start"
+        }
+      ],
+      "participants": [
+        {
+          "company": "PCL Investments",
+          "role": "Development lead"
+        },
+        {
+          "company": "PCL Constructors Canada",
+          "role": "Design builder"
+        },
+        {
+          "company": "Diamond Schmitt Architects; Cumulus Architects",
+          "role": "Design team"
+        },
+        {
+          "company": "TD Securities",
+          "role": "Financial advisor"
+        }
+      ],
+      "documented_scope": [
+        "Critical care expansion",
+        "Ambulatory care",
+        "Haemodialysis centre",
+        "Rooftop helipad"
+      ],
+      "supplier_contacts": [
+        {
+          "organization": "PCL Toronto",
+          "role": "Corporate district contact; ask for project estimating team",
+          "source": "https://www.pcl.com/ca/en/who-we-are/our-offices/toronto-buildings-and-civil"
+        }
+      ],
+      "potential_unverified": [
+        "Mechanical plant",
+        "Electrical distribution and standby power",
+        "Dialysis water treatment",
+        "Medical gas",
+        "Building automation",
+        "Helipad systems and commissioning"
+      ],
+      "sources": [
+        "https://www-prod.infrastructureontario.ca/en/news-and-media/news/bowmanville-hospital-redevelopment/contract-awarded-for-lakeridge-health-bowmanville-hospital/",
+        "https://www-prod.infrastructureontario.ca/en/what-we-do/projectssearch/bowmanville-hospital-redevelopment-project/",
+        "https://www.pcl.com/ca/en/newsroom/press-releases/contract-awarded-for-the-bowmanville-hospital-redevelopment-project"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    }
+  ],
+  "verified_open_packages": 0,
+  "verified_individual_purchasing_contacts": 0,
+  "verified_project_supplier_inquiry_routes": 1,
+  "qualification": "Awarded trade scope and possible sub-tier purchases must remain distinct; no outreach authorized."
+}
