@@ -1,0 +1,569 @@
+{
+  "as_of": "2026-12-02",
+  "projects": [
+    {
+      "project_id": "LC-211",
+      "name": "Urbacon Barker Business Park DC4 and DC5",
+      "owner": "Urbacon Data Centre Solutions",
+      "location": "Richmond Hill",
+      "stage": "Owner lists DC4 under construction with power on site; trade report anticipates 2027 opening. DC5 marketing active; construction not independently confirmed.",
+      "documented_scope": [
+        "DC4: 36 MW critical power, 203,000 sq ft, power and cooling N+1/2N, high-density racks; free-air, liquid and hybrid cooling options",
+        "DC5: 65 MW critical power, 305,000 sq ft, N+1 redundancy, evaporative, liquid and hybrid cooling"
+      ],
+      "financing_cad": 320000000,
+      "financing_basis": "Previously reported financing for DC4–6; not individual contract value",
+      "contacts": [
+        {
+          "organization": "Urbacon Data Centre Solutions",
+          "email": "info@udcsdatacentres.com",
+          "phone": "416-342-1359",
+          "address": "750 Lake Shore Blvd East Unit 3, Toronto ON M4M 3M3",
+          "role": "General developer inquiry, not procurement authority",
+          "source": "https://udcsdatacentres.com/contact-us/"
+        }
+      ],
+      "potential_unverified": [
+        "Cooling distribution units, heat exchangers and pumps",
+        "High-density power systems, switchgear and commissioning",
+        "Clarify tenant-selected versus base-building equipment"
+      ],
+      "next_verification": "Identify mechanical/electrical prime, cooling OEM orders and DC5 notice to proceed; source does not specify direct-to-chip OEM.",
+      "sources": [
+        "https://udcsdatacentres.com/available-sites/",
+        "https://udcsdatacentres.com/services/item/toronto-dc4/",
+        "https://udcsdatacentres.com/services/item/toronto-dc5/",
+        "https://udcsdatacentres.com/contact-us/",
+        "https://underthehardhat.org/infrastructure/urbacon-data-center-campus/",
+        "https://www.newswire.ca/news-releases/-320-million-secured-by-urbacon-data-centre-solutions-udcs-to-accelerate-data-centre-expansion-850238052.html"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-212",
+      "name": "King Jane Business Park",
+      "owner": "Nicola Value Add Real Estate LP and institutional partners",
+      "location": "2955 King Road, King City",
+      "stage": "Building A completed and available; B/C leased to LG with target completion 2027; campus extends to 2030 per owner.",
+      "documented_scope": [
+        "984,176 sq ft reported LG lease for distribution hub, not a factory",
+        "Approximately 1.7 million sq ft five-building campus"
+      ],
+      "participants": [
+        {
+          "company": "TriAxis Construction Limited",
+          "role": "Lists two King Jane zero-carbon industrial buildings totalling 823,000 sq ft on project page; exact B/C scope and subcontract awards not independently established",
+          "source": "https://triaxis.ca/projects/king-jane-industrial/"
+        },
+        {
+          "company": "LG Electronics Canada",
+          "role": "Anchor tenant; tenant fitout purchasing distinct from developer"
+        }
+      ],
+      "contacts": [
+        {
+          "organization": "TriAxis Construction",
+          "phone": "416-613-1333",
+          "address": "2 Queen Elizabeth Blvd Suite 100 Toronto ON M8Z 1L8",
+          "url": "https://triaxis.ca/contact/",
+          "role": "Corporate construction inquiry; individual estimator not verified"
+        },
+        {
+          "name": "Minesh Dave",
+          "organization": "Nicola Real Estate",
+          "role": "VP Development, not verified buyer",
+          "source": "https://nicolawealth.com/our-team/minesh-dave"
+        }
+      ],
+      "potential_unverified": [
+        "Material handling and racking",
+        "Dock equipment and warehouse controls",
+        "Tenant electrical and mechanical fitout"
+      ],
+      "next_verification": "Confirm exact construction manager scope and LG fitout integrator; do not treat lease as equipment order.",
+      "sources": [
+        "https://www.king.ca/your-local-government/news-and-notices/news-releases/king-jane-business-park-drives-economic-growth",
+        "https://www.globenewswire.com/news-release/2026/08/24/3349769/0/en/lg-electronics-canada-signs-nearly-one-million-square-foot-lease-in-one-of-canada-s-largest-distribution-developments.html",
+        "https://nicolawealth.com/real-estate/our-properties/2955-king-future-development",
+        "https://triaxis.ca/projects/king-jane-industrial/",
+        "https://triaxis.ca/contact/",
+        "https://nicolawealth.com/our-team/minesh-dave"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-213",
+      "name": "Highbury Industrial Park",
+      "owner": "Dancor Construction Limited (proponent)",
+      "location": "4423 Highbury Avenue South and 2105 Green Valley Road, London",
+      "stage": "Zoning order 007-2026 signed September 14 and decision posted September 15; detailed permitting and construction not confirmed.",
+      "documented_scope": [
+        "23.1 ha north of Dingman Creek; phases 1 and 2 planned eight buildings",
+        "Original proposal reported approximately 76,000 m² across first two phases"
+      ],
+      "contacts": [
+        {
+          "organization": "Dancor",
+          "phone": "905-790-2333",
+          "address": "Suite 101, 16 Melanie Drive, Brampton ON L6T 4K9",
+          "role": "General company contact, not purchasing authority",
+          "source": "https://dancor.ca/contact"
+        }
+      ],
+      "potential_unverified": [
+        "Site servicing, industrial electrical, ventilation and loading infrastructure"
+      ],
+      "next_verification": "Track site plan, servicing approvals, tenants and building permits; MZO is not construction commencement.",
+      "sources": [
+        "https://ero.ontario.ca/notice/026-0014",
+        "https://dancor.ca/contact"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-214",
+      "name": "G.E. Booth new outfall",
+      "stage": "2026 geotechnical investigation for design; construction award unknown",
+      "documented_scope": [
+        "Proposed 3 km outfall; design peak flow 2,000 ML/day"
+      ],
+      "budget_cad": 447000000,
+      "annual_budget_cad": {
+        "2026": 10000000,
+        "2027": 437000000
+      },
+      "owner_project_id": "22-2944",
+      "potential_unverified": [
+        "Marine civil, pipe fabrication, diffusers, testing"
+      ],
+      "sources": [
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+        "https://peelregion.ca/construction/project-22-2944",
+        "https://peelregion.ca/business/procurement/how-do-business-us"
+      ],
+      "owner": "Peel Region",
+      "supplier_routes": [
+        {
+          "organization": "Peel Region procurement",
+          "email": "procurement@peelregion.ca",
+          "url": "https://peelregion.ca/business/procurement/how-do-business-us",
+          "role": "General procurement inquiry; not project buyer"
+        }
+      ],
+      "location": "Mississauga",
+      "budget_basis": "Gross forward capital plan, not contract amount or outstanding spend; printed page 25-99",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-215",
+      "name": "Clarkson liquids treatment expansion",
+      "stage": "Capital plan; current design and construction award unverified",
+      "documented_scope": [
+        "Rated capacity increase 350 to 500 ML/day"
+      ],
+      "budget_cad": 406000000,
+      "annual_budget_cad": {
+        "2026": 52000000,
+        "2027": 77000000,
+        "2028": 277000000
+      },
+      "owner_project_id": "22-2950",
+      "potential_unverified": [
+        "Process pumps, aeration, electrical and controls, commissioning"
+      ],
+      "sources": [
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+        "https://peelregion.ca/business/procurement/how-do-business-us"
+      ],
+      "owner": "Peel Region",
+      "supplier_routes": [
+        {
+          "organization": "Peel Region procurement",
+          "email": "procurement@peelregion.ca",
+          "url": "https://peelregion.ca/business/procurement/how-do-business-us",
+          "role": "General procurement inquiry; not project buyer"
+        }
+      ],
+      "location": "Mississauga",
+      "budget_basis": "Gross forward capital plan, not contract amount or outstanding spend; printed page 25-99",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-216",
+      "name": "Queensway East trunk sewer",
+      "stage": "Related watermain work underway in March 2026; main sewer procurement status not verified",
+      "documented_scope": [
+        "1,800 mm trunk sewer, Hurontario to East Sanitary Trunk Sewer"
+      ],
+      "budget_cad": 163250000,
+      "annual_budget_cad": {
+        "2026": 1000000,
+        "2027": 2250000,
+        "2028": 160000000
+      },
+      "owner_project_id": "22-2255",
+      "potential_unverified": [
+        "Pipe supply, tunnelling, shafts, testing"
+      ],
+      "sources": [
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+        "https://peelregion.ca/construction/project-22-2255",
+        "https://peelregion.ca/construction/project-22-2255-march-27-2026-update",
+        "https://peelregion.ca/business/procurement/how-do-business-us"
+      ],
+      "owner": "Peel Region",
+      "supplier_routes": [
+        {
+          "organization": "Peel Region procurement",
+          "email": "procurement@peelregion.ca",
+          "url": "https://peelregion.ca/business/procurement/how-do-business-us",
+          "role": "General procurement inquiry; not project buyer"
+        }
+      ],
+      "location": "Mississauga",
+      "budget_basis": "Gross forward capital plan, not contract amount or outstanding spend; printed page 25-99",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-217",
+      "name": "Cawthra trunk sewer phase 4",
+      "stage": "2028 capital forecast only; do not conflate with phase 3 environmental assessment",
+      "documented_scope": [
+        "1,500 mm sanitary trunk sewer, Dundas to Queensway East"
+      ],
+      "budget_cad": 30000000,
+      "annual_budget_cad": {
+        "2028": 30000000
+      },
+      "owner_project_id": "22-2256",
+      "potential_unverified": [
+        "Pipe, excavation, civil, inspection"
+      ],
+      "sources": [
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+        "https://peelregion.ca/business/procurement/how-do-business-us"
+      ],
+      "owner": "Peel Region",
+      "supplier_routes": [
+        {
+          "organization": "Peel Region procurement",
+          "email": "procurement@peelregion.ca",
+          "url": "https://peelregion.ca/business/procurement/how-do-business-us",
+          "role": "General procurement inquiry; not project buyer"
+        }
+      ],
+      "location": "Mississauga",
+      "budget_basis": "Gross forward capital plan, not contract amount or outstanding spend; printed page 25-99",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-218",
+      "name": "G.E. Booth odour control",
+      "stage": "Capital forecast; overlaps previously reported Plant 2/3 liquids upgrade Contract 4; exact residual scope unknown",
+      "documented_scope": [
+        "Odour study recommendations and anticipated additional odour controls"
+      ],
+      "budget_cad": 5250000,
+      "annual_budget_cad": {
+        "2026": 3000000,
+        "2028": 2250000
+      },
+      "owner_project_id": "20-2961",
+      "related_project_ids": [
+        "LC-219"
+      ],
+      "potential_unverified": [
+        "Odour treatment media, ductwork, fan servicing, instrumentation"
+      ],
+      "caution": "Do not count Contract 4 as two awards or infer the remaining purchase balance.",
+      "sources": [
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+        "https://www.watercanada.net/top50-project/g-e-booth-water-resource-recovery-facility/",
+        "https://peelregion.ca/business/procurement/how-do-business-us"
+      ],
+      "owner": "Peel Region",
+      "supplier_routes": [
+        {
+          "organization": "Peel Region procurement",
+          "email": "procurement@peelregion.ca",
+          "url": "https://peelregion.ca/business/procurement/how-do-business-us",
+          "role": "General procurement inquiry; not project buyer"
+        }
+      ],
+      "location": "Mississauga",
+      "budget_basis": "Gross forward capital plan, not contract amount or outstanding spend; printed page 25-99",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-219",
+      "name": "G.E. Booth blower replacement",
+      "stage": "Budget contains replacement scope; prior Contract 4 includes site-wide blower renewal. Unawarded equipment scope not verified.",
+      "documented_scope": [
+        "Replace 8 existing blowers with 14 high-efficiency units at Plants 2 and 3 according to capital plan"
+      ],
+      "budget_cad": 1250000,
+      "annual_budget_cad": {
+        "2026": 500000,
+        "2028": 750000
+      },
+      "owner_project_id": "22-2923",
+      "related_project_ids": [
+        "LC-218"
+      ],
+      "potential_unverified": [
+        "Installation support, controls integration, vibration monitoring and maintenance"
+      ],
+      "caution": "Do not treat budget line as full equipment procurement; reconcile installed/awarded quantities with current asset plan.",
+      "sources": [
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+        "https://www.watercanada.net/top50-project/g-e-booth-water-resource-recovery-facility/",
+        "https://peelregion.ca/business/procurement/how-do-business-us"
+      ],
+      "owner": "Peel Region",
+      "supplier_routes": [
+        {
+          "organization": "Peel Region procurement",
+          "email": "procurement@peelregion.ca",
+          "url": "https://peelregion.ca/business/procurement/how-do-business-us",
+          "role": "General procurement inquiry; not project buyer"
+        }
+      ],
+      "location": "Mississauga",
+      "budget_basis": "Gross forward capital plan, not contract amount or outstanding spend; printed page 25-99",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-220",
+      "name": "Downtown Brampton water and wastewater capacity improvements",
+      "stage": "Schedule B municipal EA; public survey through December 10, 2026; project file report pending",
+      "owner_project_id": "25-2158",
+      "documented_scope": [
+        "Watermain and trunk sewer route and shaft selection to support downtown growth"
+      ],
+      "contacts": [
+        {
+          "name": "Nadeem Dean",
+          "organization": "Peel Region",
+          "role": "Project manager, environmental assessment; not purchasing authority",
+          "email": "nadeem.dean@peelregion.ca",
+          "phone": "416-529-3137"
+        },
+        {
+          "name": "Paul Adams",
+          "organization": "AECOM",
+          "role": "Environmental planner, not buyer",
+          "email": "paul.adams2@aecom.com",
+          "phone": "519-636-6448"
+        }
+      ],
+      "potential_unverified": [
+        "Engineering, civil, pipe and shaft works after design and approvals"
+      ],
+      "sources": [
+        "https://peelregion.ca/construction/environmental-assessments/notice-public-information-centre-no-2-november-25-2026",
+        "https://peelregion.ca/business/procurement/how-do-business-us"
+      ],
+      "owner": "Peel Region",
+      "supplier_routes": [
+        {
+          "organization": "Peel Region procurement",
+          "email": "procurement@peelregion.ca",
+          "url": "https://peelregion.ca/business/procurement/how-do-business-us",
+          "role": "General procurement inquiry; not project buyer"
+        }
+      ],
+      "location": "Brampton",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-221",
+      "name": "Leslie Street sewage pumping station",
+      "stage": "Construction period March 2025–fall 2027 (owner notice)",
+      "location": "7033 Leslie Street, Markham",
+      "documented_scope": [
+        "Electrical infrastructure and facility upgrades"
+      ],
+      "potential_unverified": [
+        "Electrical service, controls, testing and maintenance; equipment orders not disclosed"
+      ],
+      "sources": [
+        "https://www.york.ca/newsroom/public-notice/leslie-street-sewage-pumping-station-upgrades",
+        "https://www.york.ca/environment/water-and-wastewater/water-and-wastewater-construction-projects",
+        "https://www.york.ca/form/supplier-registration-low-dollar-value"
+      ],
+      "owner": "York Region",
+      "supplier_routes": [
+        {
+          "organization": "York Region",
+          "url": "https://www.york.ca/form/supplier-registration-low-dollar-value",
+          "role": "Low-dollar-value supplier registration; major construction follows separate competitive procurement"
+        }
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-222",
+      "name": "South Maple reservoir",
+      "stage": "Construction September 2025–fall 2027 (owner notice)",
+      "location": "Vaughan",
+      "documented_scope": [
+        "Two access-house replacements, waterproofing, perimeter drainage and reservoir cell upgrades"
+      ],
+      "potential_unverified": [
+        "Waterproofing, drainage, structural rehabilitation and inspection"
+      ],
+      "sources": [
+        "https://www.york.ca/newsroom/public-notice/notice-construction-south-maple-reservoir",
+        "https://www.york.ca/environment/water-and-wastewater/water-and-wastewater-construction-projects",
+        "https://www.york.ca/form/supplier-registration-low-dollar-value"
+      ],
+      "owner": "York Region",
+      "supplier_routes": [
+        {
+          "organization": "York Region",
+          "url": "https://www.york.ca/form/supplier-registration-low-dollar-value",
+          "role": "Low-dollar-value supplier registration; major construction follows separate competitive procurement"
+        }
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-223",
+      "name": "Humber–Black Creek forcemain rehabilitation",
+      "stage": "Construction start notice March 11, 2026; target November 2027 per portfolio audit",
+      "location": "Vaughan",
+      "documented_scope": [
+        "Twin sewage forcemain and chambers rehabilitation"
+      ],
+      "potential_unverified": [
+        "Pipe rehabilitation, valves, chambers and inspection; current contract award not confirmed"
+      ],
+      "sources": [
+        "https://www.york.ca/newsroom/public-notice/construction-begins-humber-sewage-forcemain-rehabilitation",
+        "https://www.york.ca/environment/water-and-wastewater/water-and-wastewater-construction-projects",
+        "https://www.york.ca/form/supplier-registration-low-dollar-value"
+      ],
+      "owner": "York Region",
+      "supplier_routes": [
+        {
+          "organization": "York Region",
+          "url": "https://www.york.ca/form/supplier-registration-low-dollar-value",
+          "role": "Low-dollar-value supplier registration; major construction follows separate competitive procurement"
+        }
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-224",
+      "name": "West Vaughan sewage servicing",
+      "stage": "Construction notices since August 2024; completion target fall 2029",
+      "location": "Vaughan",
+      "documented_scope": [
+        "11 km gravity sewer, tunnelling and eight construction compounds"
+      ],
+      "potential_unverified": [
+        "Tunnel maintenance and site services, inspection, concrete and reinstatement; prime and residual awards not verified"
+      ],
+      "sources": [
+        "https://www.york.ca/westvaughan",
+        "https://www.york.ca/newsroom/public-notice/west-vaughan-sewage-servicing",
+        "https://www.york.ca/form/supplier-registration-low-dollar-value"
+      ],
+      "owner": "York Region",
+      "supplier_routes": [
+        {
+          "organization": "York Region",
+          "url": "https://www.york.ca/form/supplier-registration-low-dollar-value",
+          "role": "Low-dollar-value supplier registration; major construction follows separate competitive procurement"
+        }
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-225",
+      "name": "Clarkson biosolids expansion",
+      "stage": "2026–29 capital forecast; individual procurement status unknown",
+      "location": "Mississauga",
+      "documented_scope": [
+        "Expansion of biosolids processing capacity at Clarkson; distinct from liquids expansion LC-215"
+      ],
+      "budget_cad": 915844000,
+      "annual_budget_cad": {
+        "2026": 50000000,
+        "2027": 200000000,
+        "2028": 542000000,
+        "2029": 123844000
+      },
+      "owner_project_id": "23-2952",
+      "related_project_ids": [
+        "LC-215"
+      ],
+      "potential_unverified": [
+        "Dewatering, solids handling, pumps, process controls, energy recovery and commissioning; exact technology and supplier selection unknown"
+      ],
+      "sources": [
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+        "https://peelregion.ca/business/procurement/how-do-business-us"
+      ],
+      "owner": "Peel Region",
+      "supplier_routes": [
+        {
+          "organization": "Peel Region procurement",
+          "email": "procurement@peelregion.ca",
+          "url": "https://peelregion.ca/business/procurement/how-do-business-us",
+          "role": "General procurement inquiry; not project buyer"
+        }
+      ],
+      "budget_basis": "Gross forward capital plan, not contract amount or outstanding spend; printed page 25-100",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    }
+  ],
+  "verified_open_packages": 0,
+  "verified_individual_purchasing_contacts": 0,
+  "notes": "15 investigated records, including one new project. No restricted tender-platform content admitted; historical overlap from independent trade article and official capital plan. Budget forecasts and potentially unawarded scope distinct."
+}
