@@ -1,0 +1,225 @@
+{
+  "as_of": "2026-12-02",
+  "scope": "Ontario 25-municipality subscription recovery",
+  "status": "REGISTRATION_INCOMPLETE",
+  "policy": "Free official email updates only; use operator's dedicated mailbox. Submission, confirmation and actual delivery tracked separately; receiving email does not grant publication/reuse rights. No paid subscription, invented confirmation or claim of complete municipal coverage.",
+  "municipalities": [
+    {
+      "city": "Kingston",
+      "official_route": "https://www.cityofkingston.ca/subscribe/",
+      "topics": "Notices and planning alerts",
+      "status": "FORM_PENDING",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "Belleville",
+      "official_route": "https://citybellevilleon.civicweb.net/Portal/Subscribe.aspx",
+      "topics": "Planning Advisory Committee and council agendas",
+      "status": "FORM_PENDING",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "Thunder Bay",
+      "official_route": "https://subscription.thunderbay.ca/Subscribe",
+      "topics": "Public notices and council meetings",
+      "status": "FORM_PENDING",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "Bradford West Gwillimbury",
+      "official_route": "https://www.townofbwg.com/living-in-bwg/staying-informed/",
+      "topics": "Municipal communications and planning notices",
+      "status": "EMAIL_REQUEST_SENT",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "Woodstock",
+      "official_route": "https://www.cityofwoodstock.ca/subscribe?newsId=b4fce914-a9ff-480d-89ee-9886698a64b3",
+      "topics": "City news; confirm category selection",
+      "status": "FORM_PENDING",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "Ingersoll",
+      "official_route": "https://ingersoll.ca/forms/contact-us",
+      "topics": "Local public notices and agendas",
+      "status": "EMAIL_REQUEST_SENT",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "Tillsonburg",
+      "official_route": "https://www.tillsonburg.ca/subscribe/",
+      "topics": "Town news and public notices",
+      "status": "FORM_PENDING",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "Orillia",
+      "official_route": "https://orillia.civicweb.net/Portal/Subscribe.aspx",
+      "topics": "Council and planning meetings",
+      "status": "FORM_PENDING",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "Innisfil",
+      "official_route": "https://www.innisfil.ca/government-administration/council-committees/council-meetings",
+      "topics": "Council e-updates; follow subscription link",
+      "status": "FORM_PENDING",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "Fort Erie",
+      "official_route": "https://www.forterie.ca/",
+      "topics": "Subscribe to eMail List; exact form needs interactive verification",
+      "status": "FORM_ROUTE_PENDING",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "Port Colborne",
+      "official_route": "https://subscribe.portcolborne.ca/Subscribe",
+      "topics": "City news and notices",
+      "status": "FORM_PENDING",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "Cornwall",
+      "official_route": "https://www.cornwall.ca/en/subscribe/",
+      "topics": "Notices and municipal news",
+      "status": "FORM_PENDING",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "St. Thomas",
+      "official_route": "https://www.stthomas.ca/subscribe/",
+      "topics": "News and notices",
+      "status": "FORM_PENDING",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "Stratford",
+      "official_route": "https://www.stratford.ca/subscribe/",
+      "topics": "News releases and public notices",
+      "status": "FORM_PENDING",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "Sault Ste. Marie",
+      "official_route": "https://saultstemarie.ca/government/city-departments/corporate-services/city-clerk/",
+      "topics": "Council and planning updates",
+      "status": "EMAIL_REQUEST_SENT",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "Leamington",
+      "official_route": "https://www.leamington.ca/news/alerts-and-public-notices/",
+      "topics": "Public notices, media releases and council matters",
+      "status": "FORM_ROUTE_PENDING",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "Quinte West",
+      "official_route": "https://getinvolved.quintewest.ca/register",
+      "topics": "Free community newsletter; account registration",
+      "status": "FORM_PENDING",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "London",
+      "official_route": "https://london.ca/public-notices",
+      "topics": "Our City newsletter; planning-specific alerts not confirmed",
+      "status": "FORM_ROUTE_PENDING",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "Sarnia",
+      "official_route": "https://www.sarnia.ca/comment/",
+      "topics": "Non-emergency public notices and planning alerts",
+      "status": "EMAIL_REQUEST_SENT",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "Chatham-Kent",
+      "official_route": "https://www.chatham-kent.ca/services/digitalresources/Pages/Subscription-Services.aspx",
+      "topics": "Local government and media updates; exact planning coverage unconfirmed",
+      "status": "FORM_PENDING",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "Kitchener",
+      "official_route": "https://www.kitchener.ca/news/",
+      "topics": "Municipal news subscriptions",
+      "status": "FORM_PENDING",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "Clarington",
+      "official_route": "https://www.clarington.net/subscribe/",
+      "topics": "Growing Clarington Together planning and infrastructure newsletter",
+      "status": "FORM_PENDING",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "Vaughan",
+      "official_route": "https://www.vaughan.ca/about-city-vaughan/departments/office-city-clerk/public-notices",
+      "topics": "Public Notification Registry for development applications",
+      "status": "FORM_PENDING",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "Richmond Hill",
+      "official_route": "https://www.richmondhill.ca/subscribe/",
+      "topics": "Public notices and relevant newsfeed topics; new site",
+      "status": "FORM_PENDING",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    },
+    {
+      "city": "Newmarket",
+      "official_route": "https://www.newmarket.ca/local-government/news-notices/newmarket-now",
+      "topics": "Newmarket Now including council highlights",
+      "status": "FORM_PENDING",
+      "subscription_confirmed": false,
+      "delivery_verified": false
+    }
+  ],
+  "shared_regional_route": {
+    "covers": [
+      "Woodstock",
+      "Ingersoll",
+      "Tillsonburg"
+    ],
+    "url": "https://www.oxfordcounty.ca/your-government/manage-subscriptions",
+    "topics": "Oxford County e-alerts; enter email, check within 24 hours, then select alerts",
+    "status": "FORM_PENDING",
+    "subscription_confirmed": false
+  },
+  "counts": {
+    "municipalities": 25,
+    "email_requests_sent": 4,
+    "confirmed": 0,
+    "delivery_verified": 0
+  }
+}
