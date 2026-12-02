@@ -36,7 +36,8 @@ SUCCESS = (LIVE, "COLLECTED", "BASELINED", "OK_BASELINE", "OK_MONITORED",
            "DATED_NOTICE_REVIEW_ONLY",
            "OFFICIAL_LAYER_RECORDS_REVIEW_ONLY",
            "GIS_ROWS_FETCHED_NOT_FRESH_VERIFIED",
-           "BOUNDED_GIS_SAMPLE_NOT_CITYWIDE")
+           "BOUNDED_GIS_SAMPLE_NOT_CITYWIDE", "EXACT_PUBLIC_APPLICATIONS_FOR_REVIEW",
+           "LIVE_EXACT_IDS_PARTIAL")
 FAILED = ("FAILED", "BLOCK", "DENIED", "SOURCE_HELD", "SOURCE_FETCH_FAILED",
           "NO_PUBLISHED_PERMIT_NUMBER_HOLD", "FETCH_FAILED",
           "PARTIAL_OR_HELD", "INCOMPLETE_SOURCE", "ROBOTS", "HTTP_403")
@@ -177,6 +178,29 @@ def _sources(root, *, not_before):
             "Niagara Falls","St. Catharines") else 0
         add(city,x.get("source_lane","THREE_CITY"),
             x.get("status"),count,x.get("failures",""))
+    # Alternative feed health is not a commercial reuse authorization.
+    alternatives = current("GTA_RADAR_ALTERNATIVE_OFFICIAL_STATUS.json")
+    alternate_ids = defaultdict(set)
+    for row in _rows(root/"GTA_RADAR_ALTERNATIVE_OFFICIAL_APPLICATIONS.csv",
+                     not_before=not_before):
+        city = row.get("city")
+        ident = str(row.get("application_id") or "").strip().upper()
+        if city in ("Caledon", "Kitchener") and ident:
+            alternate_ids[city].add(ident)
+    for city, item in alternatives.get("cities", {}).items():
+        if city in ("Caledon", "Kitchener") and isinstance(item, dict):
+            count = min(len(alternate_ids[city]), _number(item.get("valid_application_rows")))
+            add(city, "ALTERNATIVE_OFFICIAL", item.get("status"), count,
+                item.get("error", "") or ("Internal review only; reuse unverified" if city=="Caledon" else "Open data; not citywide coverage"))
+
+    northern_ids = defaultdict(set)
+    for row in _rows(root/"GTA_RADAR_NORTHERN_MAJOR_CITY_EVIDENCE.csv",
+                     not_before=not_before):
+        city = row.get("city")
+        ident = str(row.get("application_id") or "").strip().upper()
+        kind = str(row.get("record_kind") or "")
+        if city in ("Greater Sudbury","North Bay") and ident and kind.startswith("OFFICIAL_") and "PERMIT" not in kind:
+            northern_ids[city].add(ident)
     northern = current("GTA_RADAR_NORTHERN_MAJOR_CITY_STATUS.json")
     for x in northern.get("source_details",[]):
         if not isinstance(x,dict):
@@ -184,6 +208,8 @@ def _sources(root, *, not_before):
         city=x.get("city")
         lane=x.get("lane")
         count=x.get("records") if (city=="Barrie" and lane=="PLANNING") else 0
+        if (city,lane) in (("Greater Sudbury","PENDING_PLANNING"),("North Bay","PUBLIC_PLANNING_NOTICES")):
+            count=min(_number(x.get("records")),len(northern_ids[city]))
         add(city,"NORTHERN_"+str(lane),x.get("status"),count,x.get("error",""))
     nxt = current("GTA_RADAR_NEXT_FOUR_MUNICIPALITIES_STATUS.json")
     for x in nxt.get("source_status",[]):
