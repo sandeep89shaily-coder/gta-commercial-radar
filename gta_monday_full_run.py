@@ -27,7 +27,7 @@ def partial_collection_usable(exit_code, diagnostics):
     d = diagnostics.get("discovery", {})
     i = diagnostics.get("integrated", {})
     c = diagnostics.get("collector", {})
-    return (exit_code == 1
+    return (exit_code == 2
             and d.get("status") == "INTEGRATED_PARTIAL_REVIEW_REQUIRED"
             and d.get("collection_exit_code") == 1
             and d.get("collector_status") == "PARTIAL"

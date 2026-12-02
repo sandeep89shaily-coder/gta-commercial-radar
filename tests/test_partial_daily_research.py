@@ -10,9 +10,10 @@ class PartialDailyTest(unittest.TestCase):
              "required_stage_failures":[]},
              "integrated":{"status":"PARTIAL_REVIEW_REQUIRED","required_failed_stages":[]},
              "collector":{"status":"PARTIAL","projects":331}}
-        self.assertTrue(partial_collection_usable(1,d))
-        self.assertFalse(partial_collection_usable(2,d))
+        self.assertTrue(partial_collection_usable(2,d))
+        self.assertFalse(partial_collection_usable(1,d))
         for section, field, value in (
+            ("discovery","collection_exit_code",2),
             ("discovery","required_stage_failures",["collector"]),
             ("discovery","code_check_status","REFUSED_OUTDATED_RELEASE"),
             ("integrated","required_failed_stages",["required"]),
@@ -22,5 +23,5 @@ class PartialDailyTest(unittest.TestCase):
             with self.subTest(section=section,field=field):
                 bad=deepcopy(d)
                 bad[section][field]=value
-                self.assertFalse(partial_collection_usable(1,bad))
-        self.assertFalse(partial_collection_usable(1,{}))
+                self.assertFalse(partial_collection_usable(2,bad))
+        self.assertFalse(partial_collection_usable(2,{}))
