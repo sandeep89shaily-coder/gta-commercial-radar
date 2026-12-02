@@ -1037,7 +1037,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
     if not skip_collection and runner is None:
         try:
             from gta_ontario_expansion_daily import run as run_ontario_expansion
-            expansion = run_ontario_expansion(results, ws)
+            expansion = run_ontario_expansion(results, ws, not_before=run_threshold)
             report["ontario_expansion"] = {k: expansion[k] for k in (
                 "status", "configured_total", "configured_new", "new_live_verified",
                 "authorized_snapshot_rows", "live_review_rows", "verified_first_publications", "verified_buyers")}
@@ -1047,6 +1047,8 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
                 "status": enrichment.get("status","NOT_RUN"),
                 "review_documents": len(enrichment.get("rows",[])),
                 "ocr_attempted": enrichment.get("ocr_attempted",0),
+                "captured_pdf_rows_added": enrichment.get("captured_pdf_rows_added",0),
+                "captured_pdf_permission_held": enrichment.get("captured_pdf_permission_held",0),
                 "publication": False,
             }
             media = expansion.get("meeting_media",{})
