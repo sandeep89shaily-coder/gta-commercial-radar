@@ -3,6 +3,150 @@
   "updated_on": "2026-12-02",
   "coordinate_system": "WGS84 latitude/longitude",
   "records": {
+    "canadabuys:cb-353-35065580": {
+      "map_latitude": 44.96192,
+      "map_longitude": -79.29856,
+      "map_precision": "address",
+      "map_note": "Facility-level point for 2000 Beaver Creek Drive, from Mapcarta/OpenStreetMap (way 430208302); not a delivery-dock coordinate.",
+      "map_source_name": "Mapcarta / OpenStreetMap — Beaver Creek Institution",
+      "map_source_url": "https://mapcarta.com/W430208302",
+      "expected_address": "2000 Beaver Creek Drive",
+      "expected_city": "Gravenhurst"
+    },
+    "vaughan-planning:op-26-005": {
+      "map_latitude": 43.815882,
+      "map_longitude": -79.452004,
+      "map_precision": "address",
+      "map_note": "Address-level coordinate for 8000 Bathurst Street from York Region YorkMaps address directory; exact civic-address match.",
+      "map_source_name": "York Region YorkMaps address directory — 8000 Bathurst Street",
+      "map_source_url": "https://ww4.yorkmaps.ca/locateit/AddressDirectory/Vaughan/Bathurst-/index.html",
+      "expected_address": "8000 Bathurst St",
+      "expected_city": "Vaughan"
+    },
+    "brampton-building-permit:26-196369-000-00": {
+      "map_latitude": 43.71133,
+      "map_longitude": -79.71117,
+      "map_precision": "address",
+      "map_note": "Facility-level point for St. John Fisher Catholic School, 330 Balmoral Drive, from Mapcarta/OpenStreetMap (way 97303144).",
+      "map_source_name": "Mapcarta / OpenStreetMap — St. John Fisher Catholic School",
+      "map_source_url": "https://mapcarta.com/W97303144",
+      "expected_address": "330 Balmoral Dr",
+      "expected_city": "Brampton"
+    },
+    "ontario-ero:025-0211": {
+      "map_latitude": 43.70262,
+      "map_longitude": -79.57539,
+      "map_precision": "address",
+      "map_note": "Facility-level point for Manac at 130 Belfield Road from Mapcarta/OpenStreetMap (way 58745912); not a precise stormwater asset location.",
+      "map_source_name": "Mapcarta / OpenStreetMap — Manac industrial building",
+      "map_source_url": "https://mapcarta.com/W58745912",
+      "expected_address": "130 Belfield Rd",
+      "expected_city": "Toronto"
+    },
+    "opening:miniso-land-eaton-centre": {
+      "map_latitude": 43.6542,
+      "map_longitude": -79.3808,
+      "map_precision": "address",
+      "map_note": "Facility-level point for CF Toronto Eaton Centre, 220 Yonge Street, from Mapcarta/OpenStreetMap (way 4321312); not the exact MINISO tenant entrance.",
+      "map_source_name": "Mapcarta / OpenStreetMap — CF Toronto Eaton Centre",
+      "map_source_url": "https://mapcarta.com/26953820",
+      "expected_address": "220 Yonge Street, CF Toronto Eaton Centre",
+      "expected_city": "Toronto"
+    },
+    "ontario-ero:026-0421": {
+      "map_precision": "address",
+      "map_note": "York Region civic address point, 3143 19th Avenue; not an equipment installation point.",
+      "map_source_name": "YorkMaps address directory",
+      "map_source_url": "https://ww4.yorkmaps.ca/locateit/AddressDirectory/Markham/19th-/index.html",
+      "map_latitude": 43.921609,
+      "map_longitude": -79.369697,
+      "expected_address": "3143 19th Ave",
+      "expected_city": "Markham"
+    },
+    "toronto-active-permit:26-274463": {
+      "map_precision": "address",
+      "map_note": "LuCliff Place building footprint, 77 Gerrard Street West / 700 Bay Street; not a specific office entrance.",
+      "map_source_name": "OpenStreetMap building via Mapcarta",
+      "map_source_url": "https://mapcarta.com/W55763690",
+      "map_latitude": 43.65812,
+      "map_longitude": -79.38553,
+      "expected_address": "700 Bay St",
+      "expected_city": "Toronto"
+    },
+    "ontario-ero:025-1440": {
+      "map_precision": "site_vicinity",
+      "map_note": "Ontario registry's approximate activity pin for 12131 Woodbine Avenue; treatment plant footprint not confirmed.",
+      "map_source_name": "Environmental Registry of Ontario",
+      "map_source_url": "https://prd-0120-lrcero-0000-fdp-g5cahtd2g8esckba.a03.azurefd.net/notice/025-1440",
+      "map_latitude": 43.939258,
+      "map_longitude": -79.37399,
+      "expected_address": "12131 Woodbine Avenue",
+      "expected_city": "Whitchurch-Stouffville"
+    },
+    "ontario-ero:026-1220": {
+      "map_precision": "site_vicinity",
+      "map_note": "Ontario registry's approximate activity pin for Lot 9, Concession B; parcel boundaries not verified.",
+      "map_source_name": "Environmental Registry of Ontario",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1220",
+      "map_latitude": 46.34417,
+      "map_longitude": -79.59353,
+      "expected_address": "Lot 9, Concession B; registry address lists Commanda",
+      "expected_city": "North Bay area"
+    },
+    "ontario-ero:026-1213": {
+      "map_precision": "site_vicinity",
+      "map_note": "Ontario registry's approximate activity pin for the Milton plant; company spells street Hannant Court.",
+      "map_source_name": "Environmental Registry of Ontario",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1213",
+      "map_latitude": 43.518046,
+      "map_longitude": -79.90217,
+      "expected_address": "70 Hannan Ct",
+      "expected_city": "Milton"
+    },
+    "canadabuys:ws6003769993-doc6003799161": {
+      "map_precision": "site_vicinity",
+      "map_note": "Published research-site coordinates for Jordan Research Station; not Building 30's surveyed position.",
+      "map_source_name": "Published research station coordinates",
+      "map_source_url": "https://www.mdpi.com/2079-7737/15/15/1226",
+      "map_latitude": 43.1615,
+      "map_longitude": -79.3676,
+      "expected_address": "Jordan Research Farm, Building 30",
+      "expected_city": "Jordan, Niagara"
+    },
+    "toronto-active-permit:26-274270": {
+      "map_precision": "site_vicinity",
+      "map_note": "Mapped point at unit B, 81 Maybrook Drive; HSP's particular work area is unverified.",
+      "map_source_name": "OpenStreetMap address via Mapcarta",
+      "map_source_url": "https://mapcarta.com/N9679844113",
+      "map_latitude": 43.8261,
+      "map_longitude": -79.26077,
+      "expected_address": "81 Maybrook Dr",
+      "expected_city": "Toronto"
+    },
+    "canadabuys:ws6003445778-doc6003484500": {
+      "map_precision": "unmapped",
+      "map_note": "Tender title says Kingston, scope says Bracebridge; do not plot until contracting authority resolves the conflict.",
+      "map_source_name": "Tender notice",
+      "map_source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6003445778-doc6003484500",
+      "expected_address": "446–466 Union Street",
+      "expected_city": "Kingston"
+    },
+    "ontario-ero:026-1135": {
+      "map_precision": "unmapped",
+      "map_note": "Mobile water-treatment facility; no fixed Ontario operating site.",
+      "map_source_name": "Environmental Registry of Ontario",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1135",
+      "expected_address": "Vaughan, Ontario; mobile facility intended for deployment across Ontario. Exact street address not published.",
+      "expected_city": "Vaughan"
+    },
+    "ontario-ero:026-0008": {
+      "map_precision": "unmapped",
+      "map_note": "Mobile crushing facility; Waterdown address is the proponent, not a confirmed operating site.",
+      "map_source_name": "Environmental Registry of Ontario",
+      "map_source_url": "https://ero.ontario.ca/notice/026-0008",
+      "expected_address": "Proponent address: 797 5th Concession West, Waterdown, ON L8B 1L1, Canada. Mobile crushing plant operates across Ontario; no fixed operating-site address published.",
+      "expected_city": "Waterdown"
+    },
     "ontario-ero:025-0950": {
       "map_latitude": 43.453736,
       "map_longitude": -80.1335,
