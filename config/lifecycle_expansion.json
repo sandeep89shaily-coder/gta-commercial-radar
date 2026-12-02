@@ -2507,6 +2507,64 @@
         "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
       ],
       "latest_research_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
+    },
+    {
+      "project_id": "LC-227",
+      "name": "PowerCo St. Thomas battery gigafactory",
+      "location": "Yarmouth Yards, St. Thomas, Ontario",
+      "search_name": "PowerCo St. Thomas battery gigafactory",
+      "scope_hint": "Production shell, mechanical/electrical/plumbing, energy and utilities, site services",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json",
+      "source_urls": [
+        "https://www.st-thomas.org/megasite/powerco-advances-st-thomas-gigafactory-with-ellisdon-appointment-and-phased-development-approach",
+        "https://budget.ontario.ca/2026/fallstatement/chapter-1a.html",
+        "https://stthomaschamber.ca/list/member/powerco-canada-inc-92015"
+      ],
+      "reported_stage": "Core structural and infrastructure construction; September 24 appointment of EllisDon; 2029 operations target",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "latest_research_file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json"
+    },
+    {
+      "project_id": "LC-228",
+      "name": "Axiom Plastics lightweight materials project",
+      "location": "Aurora, Ontario",
+      "search_name": "Axiom Plastics lightweight materials project",
+      "scope_hint": "Advanced lightweight materials for automotive applications; injection moulded components",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json",
+      "source_urls": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://business.aurorachamber.on.ca/directory/Details/axiom-plastics-inc-1422053"
+      ],
+      "reported_stage": "Funded automotive materials development; factory expansion and equipment purchases unconfirmed",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "latest_research_file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json"
+    },
+    {
+      "project_id": "LC-229",
+      "name": "Barocco Coffee processing automation",
+      "location": "Mississauga, Ontario",
+      "search_name": "Barocco Coffee processing automation",
+      "scope_hint": "Coffee processing automation and domestic capacity expansion",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json",
+      "source_urls": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://baroccocoffee.com/pages/contact-us"
+      ],
+      "reported_stage": "Funded automated food processing technology; current orders unknown",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "latest_research_file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json"
     }
   ],
   "watch_items": [
@@ -3700,6 +3758,97 @@
         "https://www.constructioncanada.net/coke-canada-bottling-begins-brampton-facility-expansion/",
         "https://renx.ca/broccolini-makes-141m-expansion-to-coke-canada-bottlings-brampton-facility",
         "https://canada.constructconnect.com/dcn/news/projects/2026/09/coke-canada-broccolini-break-ground-on-major-expansion"
+      ],
+      "qualification": "AUDIT_UPDATE_REVIEW_ONLY",
+      "publication": false
+    },
+    {
+      "project_id": "LC-021",
+      "audit_file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json",
+      "source_urls": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00047,current",
+        "https://daybar.com/contact"
+      ],
+      "qualification": "AUDIT_UPDATE_REVIEW_ONLY",
+      "publication": false
+    },
+    {
+      "project_id": "LC-022",
+      "audit_file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json",
+      "source_urls": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q2-00069,current",
+        "https://oxygen8.ca/contact/"
+      ],
+      "qualification": "AUDIT_UPDATE_REVIEW_ONLY",
+      "publication": false
+    },
+    {
+      "project_id": "LC-023",
+      "audit_file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json",
+      "source_urls": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q1-00010,current",
+        "https://www.dytechinc.com/",
+        "https://www.dytechinc.com/engagement-partnerships"
+      ],
+      "qualification": "AUDIT_UPDATE_REVIEW_ONLY",
+      "publication": false
+    },
+    {
+      "project_id": "LC-024",
+      "audit_file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json",
+      "source_urls": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00184,current",
+        "https://www.durhamradionews.com/archives/212475",
+        "https://nelsonii.com/contact"
+      ],
+      "qualification": "AUDIT_UPDATE_REVIEW_ONLY",
+      "publication": false
+    },
+    {
+      "project_id": "LC-026",
+      "audit_file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json",
+      "source_urls": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://dawngallaghermurphympp.ca/ontario-investing-1700800-to-protect-tariff-impacted-workers-and-businesses-in-newmarket/",
+        "https://www.excoeng.com/"
+      ],
+      "qualification": "AUDIT_UPDATE_REVIEW_ONLY",
+      "publication": false
+    },
+    {
+      "project_id": "LC-028",
+      "audit_file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json",
+      "source_urls": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00167,current",
+        "https://www.pulpmouldedproducts.com/contact-us",
+        "https://www.pulpmouldedproducts.com/request-a-quote"
+      ],
+      "qualification": "AUDIT_UPDATE_REVIEW_ONLY",
+      "publication": false
+    },
+    {
+      "project_id": "LC-029",
+      "audit_file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json",
+      "source_urls": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q2-00085,current",
+        "https://maxxitgroup.com/contact"
+      ],
+      "qualification": "AUDIT_UPDATE_REVIEW_ONLY",
+      "publication": false
+    },
+    {
+      "project_id": "LC-034",
+      "audit_file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json",
+      "source_urls": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q2-00072,current",
+        "https://brannonsteel.com/contact-brannon/"
       ],
       "qualification": "AUDIT_UPDATE_REVIEW_ONLY",
       "publication": false
