@@ -1,0 +1,458 @@
+{
+  "as_of": "2026-12-02",
+  "projects": [
+    {
+      "project_id": "LC-199",
+      "name": "Baylis Medical Technologies",
+      "investment_cad": 13100000,
+      "stage": "June 2026 expansion funding; manufacturing operations and supplier qualification activities documented; purchase dates unknown",
+      "location": "2645 Matheson Blvd East, Mississauga ON L4W 5S4",
+      "documented_scope": [
+        "Neurovascular access and vascular intervention devices; $2.5M provincial support",
+        "Quality engineering recruitment refers to supplier audits"
+      ],
+      "contacts": [
+        {
+          "organization": "Baylis Medical Technologies",
+          "url": "https://baylismedtech.com/contact/",
+          "role": "Corporate inquiry; purchasing authority not verified",
+          "email": "info@baylismedtech.com",
+          "phone": "1-888-505-4885"
+        }
+      ],
+      "potential_unverified": [
+        "Precision tooling, catheter assembly fixtures, inspection, supplier qualification and calibration"
+      ],
+      "next_verification": "Ask strategic sourcing team for approved vendor process; do not confuse Baylis Medical Technologies with Boston Scientific's Baylis Medical Company.",
+      "sources": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://news.ontario.ca/en/release/1007649/ontario-supporting-over-1000-good-paying-jobs-in-life-science-sector",
+        "https://baylismedtech.com/contact/",
+        "https://ca.linkedin.com/jobs/view/quality-engineer-iii-at-baylis-medical-technologies-4473560211"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY",
+      "award_status": "UNKNOWN"
+    },
+    {
+      "project_id": "LC-200",
+      "name": "Cosm Medical",
+      "investment_cad": 7400000,
+      "stage": "Funded scale-up; additive manufacturing method documented; new equipment awards not found",
+      "location": "101 College Street, Suites 230-4, 240, 241 and 242, Toronto ON M5G 1L7",
+      "documented_scope": [
+        "Personalized gynecological medical devices; centralized 3D printing production or contract manufacturing described by Autodesk"
+      ],
+      "contacts": [
+        {
+          "organization": "Cosm Medical",
+          "url": "https://www.cosm.care/about-ourstory/contact",
+          "role": "Corporate inquiry; purchasing authority not verified",
+          "email": "info@cosm.care"
+        }
+      ],
+      "potential_unverified": [
+        "Validated additive manufacturing, post-processing, inspection, fixtures, polymer handling"
+      ],
+      "next_verification": "Determine in-house vs outsourced production share and qualified material/contract manufacturing requirements.",
+      "sources": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://www.autodesk.com/technology-centers/projects/cosm-medical",
+        "https://www.cosm.care/about-ourstory/contact",
+        "https://techjobs.marsdd.com/companies/cosm-medical/jobs/60525416-manufacturing-technician"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY",
+      "award_status": "UNKNOWN"
+    },
+    {
+      "project_id": "LC-201",
+      "name": "Flosonics Medical",
+      "investment_cad": 7100000,
+      "stage": "Commercial scale-up; Denka strategic investment July 9 and BARDA development contract September 1, 2026",
+      "location": "56 Walford Road, Sudbury ON P3E 2H2 (main office; production site to confirm)",
+      "documented_scope": [
+        "FloPatch wearable wireless Doppler ultrasound; production expansion and supply chain optimization"
+      ],
+      "participants": [
+        {
+          "company": "Denka",
+          "role": "Strategic investor, not equipment supplier"
+        },
+        {
+          "company": "BARDA",
+          "role": "Development contract counterparty, not purchasing authority for local manufacturing"
+        }
+      ],
+      "contacts": [
+        {
+          "organization": "Flosonics Medical",
+          "url": "https://flosonicsmedical.com/contact-us/",
+          "role": "Corporate inquiry; purchasing authority not verified"
+        }
+      ],
+      "potential_unverified": [
+        "Electronics assembly, acoustic components, calibration and testing, packaging"
+      ],
+      "next_verification": "Confirm Sudbury versus Toronto manufacturing location and contracted production partners.",
+      "sources": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://flosonicsmedical.com/flosonics-medical-secures-strategic-investment-from-denka/",
+        "https://flosonicsmedical.com/flosonics-medical-partners-with-barda-to-develop-ai-enabled-trauma-capability-for-flopatch/",
+        "https://flosonicsmedical.com/contact-us/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY",
+      "award_status": "UNKNOWN"
+    },
+    {
+      "project_id": "LC-202",
+      "name": "Genomadix",
+      "investment_cad": 6000000,
+      "stage": "Funded production scale-up; licensed diagnostic platform; equipment award dates unknown",
+      "location": "340 Legget Dr Suite 180, Kanata ON K2K 1Y6",
+      "documented_scope": [
+        "Rapid genetic testing production; Cube platform and associated diagnostic kits"
+      ],
+      "contacts": [
+        {
+          "organization": "Genomadix",
+          "url": "https://genomadix.com/contact-us/",
+          "role": "Corporate inquiry; purchasing authority not verified",
+          "phone": "613-228-7756"
+        }
+      ],
+      "potential_unverified": [
+        "Diagnostic cartridge assembly, precision plastic parts, automated dispensing and quality testing"
+      ],
+      "next_verification": "Identify cartridge manufacturing model and qualified supplier requirements.",
+      "sources": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://genomadix.com/contact-us/",
+        "https://genomadix.com/cube-platform/",
+        "https://health-products.canada.ca/mdall-limh/information?companyId=173098&lang=eng"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY",
+      "award_status": "UNKNOWN"
+    },
+    {
+      "project_id": "LC-203",
+      "name": "Octane Clinical Systems",
+      "investment_cad": 5200000,
+      "stage": "June 2026 funded development; existing Kingston manufacturing floor documented historically; current award status unknown",
+      "location": "Kingston; group office at 369 Dalton Ave, Kingston ON K7K 6Z1",
+      "documented_scope": [
+        "PET imaging consumables production (not whole PET scanner manufacturing); Octane group reported existing regulated labs and cleanroom manufacturing in 2020"
+      ],
+      "contacts": [
+        {
+          "organization": "Octane Medical Group",
+          "url": "https://www.octane.bio/contact",
+          "role": "Group-level inquiry; confirm Clinical Systems entity and purchasing authority",
+          "email": "info@octane.bio",
+          "phone": "613-634-6345"
+        }
+      ],
+      "potential_unverified": [
+        "Consumable production tooling, cleanroom supplies, validation, inspection"
+      ],
+      "next_verification": "Confirm recipient entity, exact production line and commissioning dates; historical assets are not new orders.",
+      "sources": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://www.octaneco.com/news/octane-completes-major-expansion-of-state-of-the-art-facility-in-kingston-ontario",
+        "https://www.octane.bio/contact"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY",
+      "award_status": "UNKNOWN"
+    },
+    {
+      "project_id": "LC-204",
+      "name": "Vital Biosciences",
+      "investment_cad_approx": 5000000,
+      "stage": "Production scale-up supported by October/November 2026 recruitment; specific order status unknown",
+      "location": "400 Iroquois Shore Road, Oakville ON L6H 1M5",
+      "documented_scope": [
+        "VitalOne diagnostic platform; instrument and module assembly scale-up, transfer into regulated production",
+        "Automation controls recruitment references robotics, machine vision and equipment performance"
+      ],
+      "contacts": [
+        {
+          "organization": "Vital Bio",
+          "url": "https://vitalbio.com/careers",
+          "role": "Company careers site as manufacturing signal; do not use recruitment as supplier contact; corporate buying contact not found"
+        }
+      ],
+      "potential_unverified": [
+        "Automation programming, vision inspection, precision fixtures, calibration, machine troubleshooting"
+      ],
+      "next_verification": "Find supply chain manager and determine which equipment is installed, in qualification, or not yet ordered.",
+      "sources": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://vitalbio.com/careers",
+        "https://vitalbio.na.teamtailor.com/jobs/722416-manufacturing-engineer-ii",
+        "https://myburlingtonontario.ca/jobs/assembly-technician-contract-3043204",
+        "https://ca.linkedin.com/jobs/view/automation-controls-engineer-at-vital-bio-4495108142"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY",
+      "award_status": "UNKNOWN"
+    },
+    {
+      "project_id": "LC-205",
+      "name": "IDENTOS",
+      "investment_cad": 3000000,
+      "stage": "Digital health software investment; no industrial equipment procurement substantiated",
+      "location": "Toronto",
+      "documented_scope": [
+        "Digital identity, access and health data security"
+      ],
+      "contacts": [
+        {
+          "organization": "IDENTOS",
+          "url": "https://www.identos.com/contact-us",
+          "role": "Corporate inquiry; purchasing authority not verified"
+        }
+      ],
+      "potential_unverified": [],
+      "industrial_relevance": "LOW_SOFTWARE_ONLY",
+      "next_verification": "Keep historical ID; exclude from physical-equipment lead prioritization unless independent hardware procurement evidence emerges.",
+      "sources": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://www.identos.com/contact-us",
+        "https://www.identos.com/about-us"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY",
+      "award_status": "UNKNOWN"
+    },
+    {
+      "project_id": "LC-206",
+      "name": "MolecuLight",
+      "investment_cad": 1150000,
+      "stage": "Funded wound imaging platform development; no production expansion or new equipment award independently confirmed",
+      "location": "425 University Avenue Suite 700 Toronto ON M5G 1T6 (headquarters only)",
+      "documented_scope": [
+        "Wound imaging product platform; existing sales and technical support network"
+      ],
+      "contacts": [
+        {
+          "organization": "MolecuLight",
+          "url": "https://us.moleculight.com/contact-us/",
+          "role": "Corporate inquiry; purchasing authority not verified"
+        }
+      ],
+      "potential_unverified": [
+        "Optical assemblies, electronics, testing and calibration if local manufacturing confirmed"
+      ],
+      "next_verification": "Identify actual manufacturing site and contract manufacturer before classifying as equipment buyer.",
+      "sources": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://us.moleculight.com/contact-us/",
+        "https://moleculight.com/distributors/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY",
+      "award_status": "UNKNOWN"
+    },
+    {
+      "project_id": "LC-207",
+      "name": "Epineuron Technologies",
+      "investment_cad": 699660,
+      "stage": "Funded device development; factory award status unknown",
+      "location": "1875 Buckhorn Gate Suite 602, Mississauga ON L4W 5P1 (corporate office)",
+      "documented_scope": [
+        "Nerve regeneration and evaluation devices; local production objective requires actual production site confirmation"
+      ],
+      "contacts": [
+        {
+          "organization": "Epineuron",
+          "url": "https://www.epineurontech.com/contact-us",
+          "role": "Corporate inquiry; purchasing authority not verified",
+          "email": "info@epineurontech.com",
+          "phone": "905-206-0466"
+        }
+      ],
+      "potential_unverified": [
+        "Precision electrodes and assemblies, testing fixtures, validation"
+      ],
+      "next_verification": "Confirm production location, qualified suppliers and device assembly outsourcing.",
+      "sources": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://www.epineurontech.com/contact-us"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY",
+      "award_status": "UNKNOWN"
+    },
+    {
+      "project_id": "LC-208",
+      "name": "Moyer's Apple Products",
+      "investment_cad": 12000000,
+      "stage": "Groundbreaking and March 2026 investment confirmed; municipal construction listing in previous audit; completion and remaining orders unknown",
+      "location": "4758 Christie Drive, Beamsville",
+      "documented_scope": [
+        "69,000 sq ft facility, automated processing and packing, industrial kitchen for caramel and chocolate production"
+      ],
+      "participants": [
+        {
+          "company": "Brouwer Building Systems",
+          "role": "Construction coordinator"
+        },
+        {
+          "name": "Adrian Dominguez",
+          "role": "General manager named in March announcement, not verified buyer"
+        }
+      ],
+      "contacts": [
+        {
+          "organization": "Brouwer Building Systems",
+          "url": "https://www.brouwerbuildingsystems.ca/contact",
+          "role": "Corporate inquiry; purchasing authority not verified",
+          "email": "info@bbson.ca",
+          "phone": "905-228-6510",
+          "address": "895 Tice Road, Fenwick (phone/address from prior audit)"
+        }
+      ],
+      "potential_unverified": [
+        "Food-grade conveyors, packing automation, refrigeration, hygienic piping and sanitation"
+      ],
+      "next_verification": "Confirm process line integrator and outstanding machinery scope separately from shell construction.",
+      "sources": [
+        "https://samoosterhoffmpp.ca/mpp-oosterhoff-welcomes-groundbreaking-of-moyers-apple-products-in-beamsville/",
+        "https://samoosterhoffmpp.ca/mpp-oosterhoff-welcomes-12-million-agri-food-manufacturing-investment-in-beamsville/",
+        "https://www.morefm.ca/news/local-news/moyer-farms-making-12m-investment/",
+        "https://www.brouwerbuildingsystems.ca/contact",
+        "https://speakuplincoln.ca/penaltysystem/4758-christie-drive"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY",
+      "award_status": "UNKNOWN"
+    },
+    {
+      "project_id": "LC-209",
+      "name": "Piramal Healthcare Canada",
+      "investment_cad": 5314000,
+      "provincial_support_cad": 1753620,
+      "stage": "September 29 2026 infrastructure modernization reaffirmed; vendor selection unknown",
+      "location": "110 Industrial Parkway North, Aurora ON L4G 3H4",
+      "documented_scope": [
+        "API production infrastructure improvements; existing multipurpose reactor suites for potent and non-potent products"
+      ],
+      "contacts": [
+        {
+          "organization": "Piramal",
+          "url": "https://vendorconnect.piramal.com/",
+          "role": "Official sourcing and supplier collaboration portal; Canadian facility participation to confirm"
+        }
+      ],
+      "potential_unverified": [
+        "Process instrumentation, containment, reactor maintenance, utilities, validation and calibration"
+      ],
+      "next_verification": "Confirm facility-specific equipment list and supplier onboarding; existing reactors are not new orders.",
+      "sources": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://www.prnewswire.com/in/news-releases/ontario-contributes-1-7-million-investment-to-advance-life-sciences-innovation-at-piramal-pharmas-aurora-facility-302893371.html",
+        "https://www.piramalpharmasolutions.com/facilities/gmp-api-development-and-manufacturing-aurora",
+        "https://vendorconnect.piramal.com/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY",
+      "award_status": "UNKNOWN"
+    },
+    {
+      "project_id": "LC-210",
+      "name": "Traferox Technologies",
+      "investment_cad": 7400000,
+      "provincial_support_cad": 2449013,
+      "stage": "Manufacturing onshoring and scale-up; October 2026 recruitment supports production transfer; no new factory award",
+      "location": "2400 Skymark Ave Unit 3 Mississauga ON L4W 5K5",
+      "documented_scope": [
+        "Organ transplantation devices; manufacturing engineering role includes tooling, fixtures, process improvement and assembly transfer"
+      ],
+      "contacts": [
+        {
+          "organization": "Traferox",
+          "url": "https://traferox.com/contact-us/",
+          "role": "Corporate inquiry; purchasing authority not verified",
+          "email": "info@traferox.com"
+        }
+      ],
+      "potential_unverified": [
+        "Custom fixtures, assembly tooling, test jigs, calibration and validation"
+      ],
+      "next_verification": "Confirm local sourcing and capital equipment purchasing lead; job posting proves workstream not a live solicitation.",
+      "sources": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000154450848-senior-manufacturing-engineer",
+        "https://traferox.com/company/careers/",
+        "https://traferox.com/contact-us/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY",
+      "award_status": "UNKNOWN"
+    },
+    {
+      "project_id": "LC-226",
+      "name": "Sanofi Charles Best Building vaccine facility",
+      "investment_cad": 925000000,
+      "capital_basis": "Owner-reported total project investment, inclusive of public partnership; not available procurement",
+      "stage": "Inaugurated September 16 2026; facility operational; vaccine production targeted early 2027 pending regulatory approval",
+      "location": "Connaught Campus, North York, Toronto",
+      "documented_scope": [
+        "End-to-end influenza vaccine manufacturing; distinct from 2024 vaccine plant and $294M AI centre"
+      ],
+      "contacts": [
+        {
+          "organization": "Sanofi",
+          "url": "https://suppliers.sanofi.com/en",
+          "role": "Official supplier hub; project-specific approval and purchase authority not verified"
+        }
+      ],
+      "potential_unverified": [
+        "GMP maintenance, calibration, clean utilities, HVAC qualification, process equipment service and spares"
+      ],
+      "next_verification": "Identify site maintenance and engineering sourcing categories; track regulatory production start rather than presenting completed construction as fresh.",
+      "sources": [
+        "https://news.ontario.ca/en/release/1008009/ontario-celebrates-grand-opening-of-sanofis-newest-biomanufacturing-facility",
+        "https://sanoficanada.mediaroom.com/2026-09-16-Sanofi-inaugurates-new-flu-vaccine-facility,-Canadas-largest-biomanufacturing-investment",
+        "https://suppliers.sanofi.com/en",
+        "https://news.ontario.ca/en/release/1007396/ontario_welcomes_294_million_investment_in_the_life_sciences_sector"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY",
+      "award_status": "UNKNOWN"
+    }
+  ],
+  "verified_open_packages": 0,
+  "verified_individual_purchasing_contacts": 0,
+  "corporate_supplier_portals": 2,
+  "notes": "13 reviewed records: 12 existing, including one software-only low-fit record, and one new commissioning/MRO asset. Cohort amounts are reported project investments, not available purchase budgets. Historical assets and hiring signals not proof of open orders."
+}
