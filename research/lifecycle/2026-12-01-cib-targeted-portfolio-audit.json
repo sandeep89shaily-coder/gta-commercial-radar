@@ -1,0 +1,132 @@
+{
+  "audit_date": "2026-12-01",
+  "status": "TARGETED_CIB_PORTFOLIO_AUDIT_INTERNAL_RESEARCH_ONLY",
+  "scope": "Seven selected programs/projects including one known duplicate, not an exhaustive Ontario or Canadian portfolio audit.",
+  "market_update": {
+    "published": "2026-11-26",
+    "as_of": "2026-09-30",
+    "financial_close_projects": 116,
+    "under_construction": 83,
+    "completed": 21,
+    "capital_value_cad": 58000000000,
+    "cib_investment_cad": 19800000000,
+    "sources": [
+      "https://cib-bic.ca/en/medias/articles/the-cibs-2026-27-q2-market-update/",
+      "https://cib-bic.ca/en/investments/"
+    ]
+  },
+  "records": [
+    {
+      "name": "Morguard ReNew Fund",
+      "region": "Ontario and Quebec; individual properties not identified",
+      "cib_loan_cad": 100000000,
+      "fund_cad": 145000000,
+      "property_count_approx": 30,
+      "financial_close": "2026-09-16",
+      "delivery_partner": "NERVA Energy",
+      "documented_scope": [
+        "mechanical upgrades",
+        "heat pumps",
+        "low carbon heating and hot water",
+        "district energy"
+      ],
+      "contact": {
+        "organization": "NERVA Energy",
+        "email": "info@nervaenergy.com",
+        "phone": "289-856-9717",
+        "address": "41A Brockley Drive Unit 1 Hamilton ON L8E 3C3",
+        "source": "https://www.nervaenergy.com/get-in-touch",
+        "role": "General business inquiry; purchasing authority unverified"
+      },
+      "source": "https://cib-bic.ca/en/medias/articles/cib-closes-100-million-loan-with-morguard-to-advance-building-energy-upgrades/"
+    },
+    {
+      "name": "GDI Integrated Facility Services Retrofits",
+      "region": "Canada-wide; Ontario project sites not identified",
+      "cib_loan_cad": 100000000,
+      "financial_close": "2026-05",
+      "delivery_partners": [
+        "GDI",
+        "Ainsworth",
+        "Énergère"
+      ],
+      "documented_scope": [
+        "HVAC modernization",
+        "fuel switching",
+        "solar",
+        "EV charging",
+        "energy storage"
+      ],
+      "source": "https://cib-bic.ca/en/projects/clean-energy/gdi-integrated-facility-services-retrofits/"
+    },
+    {
+      "name": "Enbridge Sustain–Blackstone retrofits",
+      "region": "Ontario",
+      "cib_financing_cad": 200000000,
+      "documented_scope": "Deep energy retrofits for large energy users including hospitals, universities and municipalities",
+      "source": "https://cib-bic.ca/en/projects/clean-energy/enbridge-sustain-blackstone-retrofits/",
+      "current_individual_sites": "UNVERIFIED"
+    },
+    {
+      "name": "Markham District Energy expansion",
+      "region": "Markham, Ontario",
+      "cib_financing_cad": 135000000,
+      "source": "https://cib-bic.ca/en/projects/clean-energy/markham-district-energy/",
+      "specific_project": {
+        "name": "Wastewater energy transfer facility",
+        "site": "8080–8100 Warden Avenue, Markham ON",
+        "structural_package_substantial_performance": "2026-11-12",
+        "certificate_publication": "2026-11-23",
+        "certificate_id": "F9-150637",
+        "contractor": "GHD Contractors Limited",
+        "engineer": "FVB Energy Inc.",
+        "design_heat_mw": 18.75,
+        "design_cooling_refrigeration_tons": 3600,
+        "scope_limit": "Only foundation, structure and building envelope certified; whole facility and procurement status unknown",
+        "sources": [
+          "https://canada.constructconnect.com/dcn/certificates-and-notices/152C0511-C467-4E19-AB13-BD48F286552A",
+          "https://fvbenergy.com/astra-portfolio/markham-sewer-heat-recovery/"
+        ]
+      },
+      "contact": {
+        "phone": "905-513-7930",
+        "source": "https://www.markhamdistrictenergy.com/contact-us/"
+      }
+    },
+    {
+      "name": "University of Toronto Project LEAP",
+      "region": "St. George campus Toronto",
+      "cib_financing_cad": 50000000,
+      "documented_scope": [
+        "electric boilers",
+        "industrial high temperature heat pumps",
+        "building automation",
+        "ventilation optimization",
+        "exhaust heat recovery"
+      ],
+      "source": "https://cib-bic.ca/en/projects/clean-energy/university-of-toronto-retrofits/",
+      "milestone": "LEAP 2.0 governance approval in principle March 26 2026",
+      "milestone_source": "https://governingcouncil.utoronto.ca/secretariat/page/governance-bodies/governing-council/reports/mar-26-2026",
+      "supplier_route": "https://www.procurement.utoronto.ca/doing-business-with-us/prospective-suppliers"
+    },
+    {
+      "name": "Enwave district energy",
+      "region": "Toronto and Mississauga",
+      "documented_scope": "District energy system expansion",
+      "source": "https://cib-bic.ca/en/projects/clean-energy/enwave-district-energy/",
+      "current_phase": "UNVERIFIED"
+    },
+    {
+      "name": "Generation Mining Marathon",
+      "region": "Marathon, Ontario",
+      "cib_financing_cad": 250000000,
+      "financial_close_announcement": "2026-12-01",
+      "source": "https://cib-bic.ca/en/medias/articles/cib-backs-ontario-critical-minerals-mine-with-cad-250-million-investment/",
+      "known_overlap": "LC-007; record financing milestone only, not a new project"
+    }
+  ],
+  "verified_open_packages": 0,
+  "verified_individual_purchasing_contacts": 0,
+  "full_baseline_deduplication": "PENDING",
+  "publication": false
+}

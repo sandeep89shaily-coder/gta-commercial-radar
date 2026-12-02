@@ -1,0 +1,32 @@
+{
+  "as_of": "2026-12-01",
+  "scope": "Selected CIB financing programs, not exhaustive",
+  "source": "https://cib-bic.ca/en/medias/articles/the-cibs-2026-27-q2-market-update/",
+  "snapshot_date": "2026-09-30",
+  "financial_close_projects": 116,
+  "construction_projects": 83,
+  "completed_projects": 21,
+  "records": [
+    {
+      "name": "Morguard & NERVA Energy retrofits",
+      "loan_cad": 100000000,
+      "program_cad": 145000000,
+      "properties_approx": 30,
+      "scope": "Mechanical modernization, heat pumps, district energy",
+      "source": "https://cib-bic.ca/en/medias/articles/cib-closes-100-million-loan-with-morguard-to-advance-building-energy-upgrades/"
+    },
+    {
+      "name": "GDI Integrated Facility Services retrofits",
+      "investment_agreement": "2026-05",
+      "scope": "Deep energy retrofits across Canada",
+      "source": "https://cib-bic.ca/en/projects/clean-energy/gdi-integrated-facility-services-retrofits/"
+    },
+    {
+      "name": "Markham District Energy",
+      "scope": "District energy expansion",
+      "source": "https://cib-bic.ca/en/projects/clean-energy/markham-district-energy/"
+    }
+  ],
+  "qualification": "Financing does not establish open equipment orders",
+  "publication": false
+}

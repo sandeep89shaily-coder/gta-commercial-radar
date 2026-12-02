@@ -20,6 +20,7 @@ FOLDER = "PROJECT_LIFECYCLE_REVIEW"
 STATUS = "GTA_RADAR_PROJECT_LIFECYCLE_STATUS.json"
 CSV = "GTA_RADAR_PROJECT_LIFECYCLE_50.csv"
 MODEL_RESERVE = 0.018
+EXPANSION_FILE = ROOT / "config/lifecycle_expansion.json"
 STAGES = {"UNKNOWN", "ANNOUNCED", "APPROVALS", "DESIGN", "PROCUREMENT",
           "CONSTRUCTION", "COMMISSIONING", "OPERATIONS", "MAINTENANCE",
           "ON_HOLD", "CANCELLED", "COMPLETED"}
@@ -39,6 +40,31 @@ def load_seeds():
     if not all(re.fullmatch(r"LC-\d{3}", p["project_id"]) for p in seeds):
         raise ValueError("Invalid lifecycle project ID")
     return seeds
+
+
+def load_expansion(path=EXPANSION_FILE):
+    if path is None:
+        return {"projects": [], "watch_items": [], "baseline_updates": []}
+    data = json.loads(Path(path).read_text(encoding="utf-8"))
+    if data.get("schema") != 1 or data.get("baseline_count") != 100:
+        raise ValueError("Invalid lifecycle expansion schema")
+    seen = set()
+    for row in data["projects"]:
+        pid = row["project_id"]
+        if not re.fullmatch(r"LC-\d{3,}", pid) or int(pid[3:]) <= 100 or pid in seen:
+            raise ValueError("Invalid or duplicate expansion project ID")
+        seen.add(pid)
+        if row["record_kind"] not in {"PROJECT", "PROJECT_PHASE"}:
+            raise ValueError("Non-project record in lifecycle expansion")
+        for field in ("name", "location", "search_name", "scope_hint", "audit_file"):
+            if not isinstance(row.get(field), str) or not row[field].strip():
+                raise ValueError("Missing expansion field: " + field)
+        if not row.get("source_urls") or not all(native.safe_url(url) for url in row["source_urls"]):
+            raise ValueError("Missing or invalid expansion source")
+        if any(row.get(field) is not False for field in (
+                "buyer_verified", "open_supplier_package_verified", "publication")):
+            raise ValueError("Expansion must remain review-only")
+    return data
 
 
 def queries(p, day):
@@ -211,7 +237,8 @@ def safe_cell(x):
 
 
 def run(results, *, paid=False, key=None, transport=None, today=None,
-        baseline_path=BASELINE_FILE, paid_imported=False, collected_since=None):
+        baseline_path=BASELINE_FILE, paid_imported=False, collected_since=None,
+        expansion_path=EXPANSION_FILE):
     root = Path(results)
     root.mkdir(parents=True, exist_ok=True)
     dest = root / FOLDER
@@ -228,6 +255,18 @@ def run(results, *, paid=False, key=None, transport=None, today=None,
             for pid, row in baseline_rows.items() if pid not in original_ids]
         for project in projects:
             project["location"] = baseline_rows[project["project_id"]]["location"]
+    expansion = load_expansion(expansion_path)
+    # Preserve the original immutable 100-project archive; only activate additions
+    # when the complete original baseline is installed.
+    added_projects = expansion["projects"] if baseline_rows else []
+    projects += added_projects
+    audit_rows = {p["project_id"]: p for p in added_projects}
+    audit_updates = {p["project_id"]: p for p in expansion["baseline_updates"]}
+    atomic_json(dest / ("portfolio-watch-" + day + ".json"), {
+        "review_date": day, "watch_items": expansion["watch_items"],
+        "baseline_updates": expansion["baseline_updates"],
+        "qualification": "AUDIT_RESEARCH_ONLY", "publication": False,
+    })
     prompt = (ROOT / "config/lifecycle_investigator_prompt.txt").read_text(encoding="utf-8")
     prior = {p["project_id"]: last_review(dest / p["project_id"], day) for p in projects}
     # Rotate oldest successful review first so budget holds do not permanently starve later projects.
@@ -280,7 +319,12 @@ def run(results, *, paid=False, key=None, transport=None, today=None,
                            "NO_MATCH_IN_COLLECTED_FEEDS" if any(source_files.values()) else
                            "NO_CURRENT_DATED_FEED_EVIDENCE" if collected_since is not None else
                            "NOT_REQUESTED")
+            audit = audit_rows.get(pid, audit_updates.get(pid, {}))
             rows.append({"project_id": pid, "project": project["name"], "location": project["location"],
+                         "record_kind": audit.get("record_kind", "PROJECT"),
+                         "portfolio_audit_file": audit.get("audit_file", ""),
+                         "portfolio_audit_stage": audit.get("reported_stage", ""),
+                         "portfolio_audit_urls": " | ".join(audit.get("source_urls", [])),
                          "run_status": record["status"], "review_date": day,
                          "last_successful_ai_review": day if record["status"] == "AI_REVIEW_SAVED" else last_day,
                          "baseline_date": baseline_date if pid in baseline_rows else "",
@@ -313,6 +357,11 @@ def run(results, *, paid=False, key=None, transport=None, today=None,
     report = {"status": "REVIEW_ONLY_COMPLETE" if count == len(projects) else "REVIEW_ONLY_PARTIAL",
               "review_date": day, "watchlist_count": len(projects),
               "baseline_date": baseline_date, "baseline_project_count": len(baseline_rows), "ai_reviewed_today": count,
+              "audit_expansion_registered": len(expansion["projects"]),
+              "audit_expansion_active": len(added_projects),
+              "audit_expansion_pending_baseline": len(expansion["projects"]) - len(added_projects),
+              "portfolio_watch_items": len(expansion["watch_items"]),
+              "portfolio_baseline_updates": len(expansion["baseline_updates"]),
               "not_reviewed_today": len(projects)-count, "shared_budget_used_or_held_usd": budget,
               "collected_source_check_performed": bool(any(source_files.values())),
               "projects_compared_against_collected_sources": len(projects) if any(source_files.values()) else 0,

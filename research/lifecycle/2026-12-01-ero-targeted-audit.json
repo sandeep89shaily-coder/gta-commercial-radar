@@ -1,0 +1,72 @@
+{
+  "audit_date": "2026-12-01",
+  "scope": "Targeted review of selected November 18–26 notices; not exhaustive",
+  "status": "INTERNAL_RESEARCH_ONLY",
+  "records": [
+    {
+      "id": "026-1200",
+      "source": "https://ero.ontario.ca/notice/026-1200",
+      "company": "Glencore Canada Corporation",
+      "site": "Nickel Rim South Mine Road, Greater Sudbury, ON P0M 1H0",
+      "proponent_address": "3259 Skead Rural Road 86, PO Box 340, Greater Sudbury, ON P3L 1S5",
+      "event_date": "2026-11-18",
+      "stage": "PROPOSAL",
+      "consultation_closes": "2027-01-02",
+      "documented_scope": "New surface refrigeration facility and upgraded electrical substation with collection works for underground mine extension",
+      "potential_unverified": [
+        "refrigeration",
+        "compressors",
+        "pumps",
+        "switchgear",
+        "transformers",
+        "electrical installation"
+      ],
+      "supplier_route": "https://www.glencore.ca/en/service/coupa-onboarding-for-suppliers",
+      "priority": "HIGH"
+    },
+    {
+      "id": "026-0421",
+      "source": "https://ero.ontario.ca/notice/026-0421",
+      "company": "Times 3143 GP Inc. on behalf of Times 3143 Limited Partnership",
+      "site": "3143 19th Avenue, Markham, ON",
+      "proponent_address": "3985 Highway 7 East, Markham, ON L3R 2A2",
+      "event_date": "2026-11-24",
+      "original_proposal_date": "2026-04-17",
+      "stage": "DECISION_POSTED",
+      "documented_scope": "Two proposed industrial buildings for window manufacturing and warehousing; tertiary sewage treatment at 48000 L/day, six raised Type A dispersal beds",
+      "contact_route": "https://timesgroup.ca/contact/",
+      "contact_phone": "905-940-1573",
+      "contact_phone_source": "https://obd.hcraontario.ca/profile/B46475",
+      "priority": "HIGH"
+    },
+    {
+      "id": "026-1196",
+      "source": "https://ero.ontario.ca/notice/026-1196",
+      "company": "Trojan Technologies Group ULC",
+      "proponent_address": "3020 Gore Road, London, ON N5V 4T7",
+      "site": "Mobile Ontario operations; no fixed new factory site",
+      "event_date": "2026-11-23",
+      "stage": "PROPOSAL",
+      "consultation_closes": "2027-01-07",
+      "documented_scope": "Mobile treatment of contaminated water including industrial wastewater",
+      "priority": "REVIEW_ONLY"
+    },
+    {
+      "id": "026-1225",
+      "source": "https://ero.ontario.ca/notice/026-1225",
+      "company": "Magna International Inc. operating as Presstran Industries",
+      "site": "170 Edward Street, St. Thomas, ON N5P 1G6",
+      "event_date": "2026-11-26",
+      "stage": "PROPOSAL",
+      "consultation_closes": "2027-01-10",
+      "documented_scope": "Consolidated air approval including new or historically unapproved emission sources; welding, cooling towers, heating and generator",
+      "supplier_route": "https://www.magna.com/company/suppliers",
+      "priority": "LOW_MONITORING",
+      "caution": "Existing equipment or historical approval gaps are not proof of capex"
+    }
+  ],
+  "verified_open_supplier_packages": 0,
+  "verified_individual_buyers": 0,
+  "publication": false,
+  "rights": "Public factual summaries for internal research; commercial redistribution rights not assessed"
+}

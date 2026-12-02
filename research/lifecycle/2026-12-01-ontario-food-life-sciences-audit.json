@@ -1,0 +1,161 @@
+{
+  "audit_date": "2026-12-01",
+  "geography": "Ontario only",
+  "scope": "Targeted review of four manufacturing projects; not an exhaustive sector census",
+  "records": [
+    {
+      "company": "Coca-Cola Canada Bottling Limited",
+      "site": "15 Westcreek Boulevard, Brampton, Ontario",
+      "investment_cad": 141000000,
+      "stage": "Construction commenced September 2026; late 2027 target reported",
+      "scope": "62000 square foot addition with high-speed canning line; at least 20 million incremental cases annually",
+      "contractor": "Broccolini",
+      "potential_unverified": [
+        "sanitary process piping",
+        "conveyors",
+        "automation",
+        "compressed air",
+        "packaging",
+        "electrical installation"
+      ],
+      "contact_route": "https://www.broccolini.com/en/media/broccolini-selected-to-deliver-major-expansion-for-coke-canada-bottling-in-brampton",
+      "evidence": [
+        {
+          "date": "2026-02-17",
+          "url": "https://news.ontario.ca/en/release/1007050/ontario-welcomes-141-million-investment-in-brampton-from-coca-cola-canada-bottling"
+        },
+        {
+          "date": "2026-03-09",
+          "url": "https://www.broccolini.com/en/media/broccolini-selected-to-deliver-major-expansion-for-coke-canada-bottling-in-brampton"
+        },
+        {
+          "date": "2026-09-16",
+          "url": "https://www.constructioncanada.net/coke-canada-bottling-begins-brampton-facility-expansion/"
+        },
+        {
+          "url": "https://renx.ca/broccolini-makes-141m-expansion-to-coke-canada-bottlings-brampton-facility"
+        },
+        {
+          "date": "2026-09-11",
+          "url": "https://canada.constructconnect.com/dcn/news/projects/2026/09/coke-canada-broccolini-break-ground-on-major-expansion"
+        }
+      ]
+    },
+    {
+      "company": "Moyer's Apple Products Inc.",
+      "site": "4758 Christie Drive, Beamsville, Ontario",
+      "investment_cad": 12000000,
+      "stage": "Municipal listing under construction; completion unknown",
+      "scope": "69000 square foot new facility, automated processing and packaging",
+      "contractor": "Brouwer Building Systems",
+      "contact": {
+        "role": "General contractor inquiry, purchasing authority unknown",
+        "email": "info@bbson.ca",
+        "phone": "905-228-6510",
+        "address": "895 Tice Road, Fenwick, Ontario",
+        "url": "https://www.brouwerbuildingsystems.ca/contact"
+      },
+      "potential_unverified": [
+        "refrigeration",
+        "sanitation",
+        "food-grade equipment"
+      ],
+      "evidence": [
+        {
+          "url": "https://speakuplincoln.ca/penaltysystem/4758-christie-drive"
+        },
+        {
+          "url": "https://samoosterhoffmpp.ca/mpp-oosterhoff-welcomes-groundbreaking-of-moyers-apple-products-in-beamsville/"
+        },
+        {
+          "date": "2026-03-13",
+          "url": "https://samoosterhoffmpp.ca/mpp-oosterhoff-welcomes-12-million-agri-food-manufacturing-investment-in-beamsville/"
+        },
+        {
+          "url": "https://www.jobbank.gc.ca/trend-analysis/labour-market-news/0/ON/%2A/%2A?wbdisable=true"
+        }
+      ]
+    },
+    {
+      "company": "Piramal Healthcare Canada Ltd.",
+      "site": "110 Industrial Parkway North, Aurora, Ontario L4G 3H4",
+      "investment_cad": 5314000,
+      "provincial_support_cad": 1753620,
+      "stage": "Infrastructure investment reaffirmed September 29; execution and awards unknown",
+      "scope": "Upgrade existing API manufacturing infrastructure; existing site has 18 stainless and glass-lined reactors from 200 to 4000 L; these are installed assets, not new orders",
+      "potential_unverified": [
+        "process instrumentation",
+        "reactor servicing",
+        "containment",
+        "validation",
+        "utilities"
+      ],
+      "contact": {
+        "role": "Corporate sourcing platform; Aurora-specific procurement eligibility unconfirmed",
+        "url": "https://vendorconnect.piramal.com/"
+      },
+      "evidence": [
+        {
+          "date": "2026-09-29",
+          "url": "https://www.newswire.ca/news-releases/ontario-contributes-1-7-million-investment-to-advance-life-sciences-innovation-at-piramal-pharma-s-aurora-facility-883601501.html"
+        },
+        {
+          "url": "https://www.piramalpharmasolutions.com/facilities/gmp-api-development-and-manufacturing-aurora"
+        }
+      ]
+    },
+    {
+      "company": "Traferox Technologies Inc.",
+      "site": "2400 Skymark Avenue Unit 3, Mississauga, Ontario L4W 5K5",
+      "investment_cad": 7400000,
+      "provincial_support_cad": 2449013,
+      "stage": "Manufacturing expansion and operational scale-up; cleanroom reported complete; no new construction claim",
+      "scope": "Onshore medical device production; October 2026 recruitment specified equipment, tooling, fixtures and assembly processes",
+      "potential_unverified": [
+        "fixtures",
+        "assembly tooling",
+        "manufacturing automation",
+        "cleanroom qualification",
+        "calibration"
+      ],
+      "contact": {
+        "role": "General business and partnership inquiries, not purchasing authority",
+        "email": "info@traferox.com",
+        "url": "https://traferox.com/contact-us/"
+      },
+      "evidence": [
+        {
+          "date": "2026-06-22",
+          "url": "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector"
+        },
+        {
+          "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000154450848-senior-manufacturing-engineer"
+        },
+        {
+          "url": "https://search.open.canada.ca/grants/record/feddevontario%2C062-2024-2025-Q3-00010%2Ccurrent"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/town-of-georgina_townofgeorgina-keswickbusinesspark-choosegeorgina-activity-7437968765159436288-rRaB"
+        }
+      ]
+    }
+  ],
+  "additional_discovery": {
+    "name": "Ontario Life Sciences Scale-Up Fund June 2026 cohort",
+    "company_count": 11,
+    "total_investment_cad": 61000000,
+    "source": "https://news.ontario.ca/en/release/1007649/ontario-supporting-over-1000-good-paying-jobs-in-life-science-sector",
+    "note": "Piramal and Traferox included; do not add aggregate to project values. Remaining cohort not reviewed."
+  },
+  "excluded_as_new_construction": [
+    {
+      "company": "Nestle Canada",
+      "reason": "Toronto expansion completed September 16 2026; maintenance only",
+      "source": "https://www.corporate.nestle.ca/en/media/pressreleases/allpressreleases/nestl%C3%A9-canada-invests-over-50-million-grow-strengthen-historic-toronto"
+    }
+  ],
+  "verified_open_packages": 0,
+  "verified_individual_purchasing_contacts": 0,
+  "full_baseline_deduplication": "PENDING",
+  "publication": false
+}

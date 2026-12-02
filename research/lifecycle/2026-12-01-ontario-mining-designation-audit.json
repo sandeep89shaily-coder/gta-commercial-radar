@@ -1,0 +1,91 @@
+{
+  "audit_date": "2026-12-01",
+  "region": "Ontario",
+  "scope": "All four designated projects under November 24 One Project One Process announcement plus Springpole; not exhaustive mining sector census",
+  "source": "https://news.ontario.ca/en/release/1008319/ontario_announces_bold_plan_to_build_mines_faster",
+  "records": [
+    {
+      "company": "Kinross Gold",
+      "project": "Great Bear",
+      "location": "Red Lake",
+      "stage": "Advanced exploration construction; main project engineering, permitting and procurement progressing",
+      "documented_procurement": "Initial process plant and surface infrastructure procurement; awards progressing",
+      "contact": {
+        "email": "GreatBearProcurement@kinross.com",
+        "role": "Project procurement team",
+        "url": "https://greatbear.kinross.com/suppliers"
+      },
+      "potential_unverified": [
+        "process equipment",
+        "pumps",
+        "electrical installations",
+        "material handling",
+        "ventilation"
+      ],
+      "evidence": [
+        "https://www.kinross.com/English/news-and-investors/news-releases/press-release-details/2026/Kinross-reports-2026-third-quarter-results/default.aspx",
+        "https://www.kinross.com/Acquisition-of-Great-Bear-Resources-Ltd/"
+      ],
+      "priority": "HIGH"
+    },
+    {
+      "company": "Canada Nickel Company",
+      "project": "Crawford",
+      "location": "42 km north of Timmins",
+      "stage": "Federal impact assessment approval July 31 2026; FEED completed; construction decision pending",
+      "documented_scope": "Open pit nickel cobalt mine and on-site mill",
+      "evidence": [
+        "https://www.canada.ca/en/impact-assessment-agency/news/2026/07/the-federal-government-announces-major-milestone-for-the-crawford-nickel-project.html",
+        "https://canadanickel.com/document/canada-nickel-successfully-completes-front-end-engineering-design-for-the-crawford-project-and-provides-corporate-update/",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83857"
+      ],
+      "known_overlap": "MPO audit",
+      "priority": "DEVELOPMENT"
+    },
+    {
+      "company": "Mayfair Gold",
+      "project": "Fenn-Gib",
+      "location": "East of Timmins",
+      "stage": "Detailed engineering and permitting; target construction 2028, production 2030",
+      "pfs_initial_capex_cad": 450000000,
+      "engineering_participants": [
+        "Ausenco (PFS process design)"
+      ],
+      "evidence": [
+        "https://mayfairgold.ca/news-investors/mayfair-gold-reports-q3-2026-operating-and-financial-results/",
+        "https://mayfairgold.ca/fenn-gib-gold-project/",
+        "https://mayfairgold.ca/corporate/"
+      ],
+      "priority": "DEVELOPMENT"
+    },
+    {
+      "company": "Frontier Lithium",
+      "project": "PAK Lithium",
+      "location": "Northwestern Ontario",
+      "stage": "Mine and mill permitting and test work targeted 2027 ahead of construction decision",
+      "documented_scope": "Mine, mill and downstream lithium chemicals plant proposal",
+      "evidence": [
+        "https://www.frontierlithium.com/path-to-production",
+        "https://www.frontierlithium.com/news"
+      ],
+      "priority": "DEVELOPMENT"
+    },
+    {
+      "company": "First Mining Gold",
+      "project": "Springpole",
+      "location": "Northwestern Ontario",
+      "stage": "Provincial environmental assessment approval announced November 23 2026; federal approval June; feasibility and finance targeted 2027; phased construction planning started",
+      "engineering_participants": [
+        "Ausenco (PFS author, not established EPC award)"
+      ],
+      "evidence": [
+        "https://firstmininggold.com/news/2026/first-mining-secures-provincial-environmental-assessment-approval-for-springpole-gold-project-marking-landmark-milestone-toward-development",
+        "https://firstmininggold.com/news/first-mining-files-pre-feasibility-study-technical-report--for-the-springpole-gold-project-ontario-canada"
+      ],
+      "priority": "DEVELOPMENT"
+    }
+  ],
+  "verified_open_packages": 0,
+  "verified_individual_buyers": 0,
+  "publication": false
+}

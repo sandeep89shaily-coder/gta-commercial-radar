@@ -43,8 +43,8 @@ class LifecycleTest(unittest.TestCase):
             self.assertEqual(install_baseline(archive_path, active), imported)
             self.assertEqual(Path(imported["snapshot_file"]).read_bytes(), archive_path.read_bytes())
             with patch.object(lc.native, "request", side_effect=AssertionError("No paid call")):
-                result = lc.run(root, baseline_path=active, today=dt.date(2026, 11, 27))
-                routine = lc.run(root, baseline_path=active, paid=True, key="", today=dt.date(2026, 11, 27))
+                result = lc.run(root, baseline_path=active, today=dt.date(2026, 11, 27), expansion_path=None)
+                routine = lc.run(root, baseline_path=active, paid=True, key="", today=dt.date(2026, 11, 27), expansion_path=None)
             self.assertEqual(result["watchlist_count"], 100)
             self.assertEqual(result["ai_reviewed_today"], 0)
             self.assertEqual(routine["counts"], {"BASELINE_IMPORTED_REVIEW_PENDING": 50, "MISSING_API_KEY": 50})
@@ -55,6 +55,27 @@ class LifecycleTest(unittest.TestCase):
             self.assertEqual(output[-1]["baseline_date"], "2026-11-26")
             self.assertEqual(output[-1]["baseline_equipment"], "Forming press")
             self.assertEqual(output[-1]["verified_open_contract"], "False")
+
+            expansion = lc.load_expansion()
+            with patch.object(lc.native, "request", side_effect=AssertionError("No paid call")):
+                expanded = lc.run(root, baseline_path=active, today=dt.date(2026, 12, 2))
+            self.assertEqual(expanded["watchlist_count"], 100 + len(expansion["projects"]))
+            self.assertEqual(expanded["audit_expansion_active"], len(expansion["projects"]))
+            self.assertEqual(expanded["portfolio_watch_items"], len(expansion["watch_items"]))
+            with (root / lc.CSV).open(encoding="utf-8-sig", newline="") as handle:
+                expanded_rows = {row["project_id"]: row for row in csv.DictReader(handle)}
+            self.assertEqual(set(expanded_rows), PROJECT_IDS | {p["project_id"] for p in expansion["projects"]})
+            self.assertIn("Trillium", " ".join(row["project"] for row in expanded_rows.values()))
+            self.assertTrue(expanded_rows["LC-101"]["portfolio_audit_urls"])
+            self.assertTrue(expanded_rows["LC-099"]["portfolio_audit_urls"])
+            self.assertTrue(all(row["verified_open_contract"] == "False" for row in expanded_rows.values()))
+
+    def test_expansion_waits_for_original_baseline(self):
+        with tempfile.TemporaryDirectory() as root:
+            result = lc.run(root, baseline_path=None, today=dt.date(2026, 12, 2))
+            self.assertEqual(result["watchlist_count"], 50)
+            self.assertEqual(result["audit_expansion_active"], 0)
+            self.assertEqual(result["audit_expansion_pending_baseline"], len(lc.load_expansion()["projects"]))
 
     def test_unsupported_quote_and_identity_cannot_promote(self):
         pages = [{"id": 1, "text": "Company opened a facility."}]
