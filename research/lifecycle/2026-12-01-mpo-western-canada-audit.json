@@ -1,0 +1,141 @@
+{
+  "as_of": "2026-12-01",
+  "source": "https://budget.canada.ca/2026/report-rapport/chap2-en.html",
+  "source_index": "https://www.canada.ca/en/privy-council/major-projects-office/projects/national.html",
+  "scope": "November budget portfolio of 28 initiatives; not a complete current referral audit",
+  "budget_project_count": 18,
+  "budget_strategy_count": 10,
+  "budget_referred_investment_cad_min": 194000000000,
+  "western_candidates": [
+    [
+      "LNG Canada Phase 2",
+      "BC"
+    ],
+    [
+      "Red Chris Mine Expansion",
+      "BC"
+    ],
+    [
+      "Roberts Bank Terminal 2",
+      "BC"
+    ],
+    [
+      "North Coast Transmission Line",
+      "BC"
+    ],
+    [
+      "Ksi Lisims LNG",
+      "BC"
+    ],
+    [
+      "Pacific Link Pipeline",
+      "AB/BC"
+    ],
+    [
+      "McIlvenna Bay",
+      "SK"
+    ]
+  ],
+  "ontario_candidates": [
+    "Crawford Nickel",
+    "Deep Geological Repository",
+    "Darlington New Nuclear Project (known overlap)"
+  ],
+  "projects": [
+    {
+      "name": "LNG Canada Phase 2",
+      "location": "Kitimat, BC",
+      "stage": "Final investment decision and EPC notice to proceed September 2026",
+      "epc": "JGC Fluor BC LNG II JV",
+      "source": "https://newsroom.fluor.com/news-releases/news-details/2026/Fluor-Joint-Venture-Selected-for-LNG-Canada-Phase-2-Expansion-Following-Final-Investment-Decision/default.aspx",
+      "procurement_source": "https://jfjv2kitimat.com/contracts/",
+      "awards_source": "https://jfjv2kitimat.com/contracts/awards/",
+      "forecast_source": "https://jfjv2kitimat.com/contracts/upcoming/",
+      "counts": {
+        "awarded": 14,
+        "rfp_issued": 28,
+        "rfp_to_be_issued": 23
+      },
+      "contacts": {
+        "contracts": "LNGC2.contracts@fluor.com",
+        "procurement": "LNGC2.site.procurement@fluor.com",
+        "phone": "1-888-499-5358"
+      },
+      "selected_forecasts": [
+        {
+          "scope": "Heavy haul/heavy lift",
+          "forecast_award": "2026-12-04",
+          "publisher_status": "RFP issued",
+          "verified_open": false
+        },
+        {
+          "scope": "Wastewater hauling",
+          "forecast_award": "2026-12-08",
+          "publisher_status": "RFP issued",
+          "verified_open": false
+        },
+        {
+          "scope": "Bulk fuel",
+          "forecast_award": "2026-12-15",
+          "publisher_status": "RFP issued",
+          "verified_open": false
+        },
+        {
+          "scope": "Canadian pipe fabrication",
+          "forecast_award": "2026-12-21",
+          "publisher_status": "RFP to be issued",
+          "verified_open": false
+        },
+        {
+          "scope": "Deluge system",
+          "forecast_award": "2026-12-26",
+          "publisher_status": "RFP issued",
+          "verified_open": false
+        },
+        {
+          "scope": "RFID systems",
+          "forecast_award": "2027-01-12",
+          "publisher_status": "RFP to be issued",
+          "verified_open": false
+        },
+        {
+          "scope": "Soil/concrete testing",
+          "forecast_award": "2027-05-01",
+          "publisher_status": "RFP to be issued",
+          "verified_open": false
+        },
+        {
+          "scope": "Scaffolding",
+          "forecast_award": "2027-09-24",
+          "publisher_status": "RFP to be issued",
+          "verified_open": false
+        }
+      ],
+      "known_awards": [
+        {
+          "scope": "Site water treatment",
+          "contractor": "GFL Environmental Services",
+          "date": "2026-10-08"
+        },
+        {
+          "scope": "Main automation contractor",
+          "contractor": "Yokogawa Corporation of America",
+          "date": "2026-11-04",
+          "source": "https://www.yokogawa.com/us/news/press-releases/2026/2026-11-04/"
+        }
+      ],
+      "rights": "Internal factual research only; redistribution terms not reviewed"
+    },
+    {
+      "name": "Red Chris Block Cave",
+      "location": "BC",
+      "stage": "Feasibility and approvals; construction target 2027 conditional on board approvals",
+      "federal_contribution_cad": 500000000,
+      "target_processing_tonnes_per_year": 15000000,
+      "production_target": 2033,
+      "source": "https://www.newmont.com/investors/news-release/news-details/2026/Newmont-Reports-Third-Quarter-2026-Results-with-Record-Third-Quarter-Adjusted-Net-Income-Positioned-to-Achieve-Full-Year-Guidance-Provides-Update-on-Red-Chris-Block-Cave-Project/default.aspx"
+    }
+  ],
+  "verified_open_packages": 0,
+  "publication": false
+}
