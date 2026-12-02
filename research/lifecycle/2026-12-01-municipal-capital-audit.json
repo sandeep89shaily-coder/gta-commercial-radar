@@ -1,0 +1,495 @@
+{
+  "audit_date": "2026-12-01",
+  "scope": "All 46 Toronto May forecast entries, selected Peel and York projects; not live tenders or deduplicated against register",
+  "toronto": {
+    "source": "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf",
+    "records": [
+      {
+        "row": 1,
+        "name": "Swansea Southport Ellis pumping station study",
+        "estimated_cad_range": "<=5M",
+        "target_award_year": 2026,
+        "source_page": 1,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 2,
+        "name": "Dufferin paving",
+        "estimated_cad_range": "<=5M",
+        "target_award_year": 2027,
+        "source_page": 1,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 3,
+        "name": "Dufferin compactor replacement",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2027,
+        "source_page": 1,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 4,
+        "name": "Dufferin office building",
+        "estimated_cad_range": ">50M",
+        "target_award_year": 2027,
+        "source_page": 1,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 5,
+        "name": "Flood protection phase 4 39-03/04/07/08",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2026,
+        "source_page": 1,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 6,
+        "name": "Flood protection phase 5 38-15/16/17",
+        "estimated_cad_range": ">50M",
+        "target_award_year": 2026,
+        "source_page": 2,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 7,
+        "name": "Flood protection phase 5 38-10/11/12/22",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2026,
+        "source_page": 2,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 8,
+        "name": "Mimico trunk sewer rehabilitation",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2027,
+        "source_page": 2,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 9,
+        "name": "Casebridge stormwater",
+        "estimated_cad_range": "<=5M",
+        "target_award_year": 2026,
+        "source_page": 2,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 10,
+        "name": "Black Creek sewer relief phase 1",
+        "estimated_cad_range": ">50M",
+        "target_award_year": 2027,
+        "source_page": 2,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 11,
+        "name": "Brimorton road",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2027,
+        "source_page": 3,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 12,
+        "name": "Hillside watermain",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2026,
+        "source_page": 3,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 13,
+        "name": "Don Mills bridge",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2027,
+        "source_page": 3,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 14,
+        "name": "Overlea bridge",
+        "estimated_cad_range": ">50M",
+        "target_award_year": 2026,
+        "source_page": 3,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 15,
+        "name": "Highway 27 bridge",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2027,
+        "source_page": 3,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 16,
+        "name": "Queensway St Clair bridge",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2026,
+        "source_page": 3,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 17,
+        "name": "Jane Black Creek bridge",
+        "estimated_cad_range": ">50M",
+        "target_award_year": 2026,
+        "source_page": 3,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 18,
+        "name": "Bennett bridge",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2026,
+        "source_page": 3,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 19,
+        "name": "Lawrence West Queen Elizabeth Victoria Park watermain",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2026,
+        "source_page": 3,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 20,
+        "name": "German Mills stormwater",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2026,
+        "source_page": 3,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 21,
+        "name": "Humber River Trail sewer",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2027,
+        "source_page": 3,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 22,
+        "name": "Highland Creek stormwater",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2026,
+        "source_page": 4,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 23,
+        "name": "Baby Point sewer",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2026,
+        "source_page": 4,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 24,
+        "name": "Keele Valley modular office",
+        "estimated_cad_range": "<=5M",
+        "target_award_year": 2026,
+        "source_page": 4,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 25,
+        "name": "Sloane road",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2027,
+        "source_page": 4,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 26,
+        "name": "Woodmere Trowell Scott watermain",
+        "estimated_cad_range": "<=5M",
+        "target_award_year": 2026,
+        "source_page": 4,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 27,
+        "name": "Conacher Taber Monogram Strathburn watermain",
+        "estimated_cad_range": "<=5M",
+        "target_award_year": 2026,
+        "source_page": 4,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 28,
+        "name": "King West track and watermain",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2027,
+        "source_page": 4,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 29,
+        "name": "Queen East track and sewer",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2026,
+        "source_page": 4,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 30,
+        "name": "Warwick Elderwood Hollaman Belfield Denison Thomas Clarkway road",
+        "estimated_cad_range": "<=5M",
+        "target_award_year": 2026,
+        "source_page": 4,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 31,
+        "name": "Copperfield watermain",
+        "estimated_cad_range": "<=5M",
+        "target_award_year": 2026,
+        "source_page": 4,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 32,
+        "name": "Flood protection 38-09",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2026,
+        "source_page": 4,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 33,
+        "name": "Flood protection 34-01",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2027,
+        "source_page": 5,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 34,
+        "name": "Citywide watermain sewer",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2026,
+        "source_page": 5,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 35,
+        "name": "Bellamy Belmuir Eglinton Kingston Scarborough Golf Club Yonge watermain sewer",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2026,
+        "source_page": 5,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 36,
+        "name": "Brimley sewer",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2026,
+        "source_page": 5,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 37,
+        "name": "Ashbridges nine elevators",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2026,
+        "source_page": 5,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 38,
+        "name": "Humber primary digester cleaning",
+        "estimated_cad_range": "<=5M",
+        "target_award_year": 2026,
+        "source_page": 5,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 39,
+        "name": "Wastewater appraisals",
+        "estimated_cad_range": "<=5M",
+        "target_award_year": 2026,
+        "source_page": 5,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 40,
+        "name": "Watermain lining",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2026,
+        "source_page": 5,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 41,
+        "name": "Sewer rehabilitation",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2026,
+        "source_page": 5,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 42,
+        "name": "Garrison Creek and Strachan EA",
+        "estimated_cad_range": "<=5M",
+        "target_award_year": 2026,
+        "source_page": 6,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 43,
+        "name": "Smoke dye testing",
+        "estimated_cad_range": "<=5M",
+        "target_award_year": 2026,
+        "source_page": 6,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 44,
+        "name": "12 elevators engineering",
+        "estimated_cad_range": "<=5M",
+        "target_award_year": 2026,
+        "source_page": 6,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 45,
+        "name": "Facility roofing",
+        "estimated_cad_range": "<=5M",
+        "target_award_year": 2026,
+        "source_page": 6,
+        "open_status": "UNKNOWN"
+      },
+      {
+        "row": 46,
+        "name": "Humber south primary tank collectors",
+        "estimated_cad_range": "5–50M",
+        "target_award_year": 2027,
+        "source_page": 6,
+        "open_status": "UNKNOWN"
+      }
+    ],
+    "note": "Source repeats contract number 26ECS-MI-03SW for rows 4 and 24; retain separately."
+  },
+  "peel": {
+    "source": "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+    "capital_plan_cad_thousands": [
+      1852369,
+      3334576,
+      3556323,
+      2185567
+    ],
+    "records": [
+      {
+        "id": "222944",
+        "name": "GE Booth outfall",
+        "budget_cad": 447000000,
+        "page": 99,
+        "award_status": "UNKNOWN"
+      },
+      {
+        "id": "222950",
+        "name": "Clarkson expansion 350 to 500 ML/day",
+        "budget_cad": 406000000,
+        "page": 99,
+        "award_status": "UNKNOWN"
+      },
+      {
+        "id": "222255",
+        "name": "Queensway East trunk sewer",
+        "budget_cad": 163250000,
+        "page": 99,
+        "award_status": "UNKNOWN"
+      },
+      {
+        "id": "222256",
+        "name": "Cawthra trunk sewer phase 4",
+        "budget_cad": 30000000,
+        "page": 99,
+        "award_status": "UNKNOWN"
+      },
+      {
+        "id": "202961",
+        "name": "GE Booth odor control",
+        "budget_cad": 5250000,
+        "page": 99,
+        "award_status": "UNKNOWN"
+      },
+      {
+        "id": "222923",
+        "name": "GE Booth replace 8 blowers with 14 high-efficiency units",
+        "budget_cad": 1250000,
+        "page": 99,
+        "award_status": "UNKNOWN"
+      }
+    ],
+    "brampton": {
+      "id": "25-2158",
+      "stage": "EA",
+      "event": "2026-11-25",
+      "feedback_deadline": "2026-12-10",
+      "source": "https://www.peelregion.ca/construction/environmental-assessments/notice-public-information-centre-no-2-november-25-2026",
+      "contacts": [
+        {
+          "name": "Nadeem Dean",
+          "role": "Project manager, not procurement",
+          "email": "nadeem.dean@peelregion.ca",
+          "phone": "416-529-3137"
+        },
+        {
+          "name": "Paul Adams",
+          "organization": "AECOM",
+          "role": "Environmental planner",
+          "email": "paul.adams2@aecom.com",
+          "phone": "519-636-6448"
+        }
+      ]
+    }
+  },
+  "york": {
+    "source": "https://www.york.ca/environment/water-and-wastewater/water-and-wastewater-construction-projects",
+    "records": [
+      [
+        "Leslie pumping station",
+        "Fall 2027"
+      ],
+      [
+        "South Maple reservoir",
+        "Fall 2027"
+      ],
+      [
+        "Humber–Black Creek forcemain",
+        "November 2027"
+      ],
+      [
+        "West Vaughan sewage servicing",
+        "2029"
+      ]
+    ]
+  },
+  "supplier_routes": [
+    {
+      "owner": "Peel",
+      "email": "procurement@peelregion.ca",
+      "url": "https://peelregion.ca/business/procurement/how-do-business-us"
+    },
+    {
+      "owner": "Toronto",
+      "email": "supplychain@toronto.ca",
+      "phone": "416-397-4141",
+      "url": "https://www.toronto.ca/business-economy/doing-business-with-the-city/searching-bidding-on-city-contracts/how-to-register-as-a-supplier-with-the-city/"
+    },
+    {
+      "owner": "York",
+      "url": "https://www.york.ca/form/supplier-registration-low-dollar-value",
+      "threshold_cad": 133800
+    }
+  ],
+  "verified_open_packages": 0,
+  "publication": false,
+  "rights": "Commercial redistribution not assessed; internal factual research only"
+}
