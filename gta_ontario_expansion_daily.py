@@ -21,7 +21,7 @@ def write(path,data):
         json.dump(data,f,indent=2,ensure_ascii=False)
         tmp=Path(f.name)
     tmp.replace(path)
-def run(results, workspace):
+def run(results, workspace, *, not_before=None):
     results=Path(results); workspace=Path(workspace)
     out=results/"ONTARIO_EXPANSION_REVIEW"
     out.mkdir(parents=True,exist_ok=True)
@@ -116,7 +116,13 @@ def run(results, workspace):
     all_documents=lane("all_municipal_documents","gta_ontario_municipal_document_collector.py",doc_args)
     document_enrichment={}
     if all_documents.get("configured_municipalities")==51:
-        document_enrichment=lane("municipal_document_enrichment","gta_ontario_document_enrichment.py",doc_args)
+        enrichment_args=list(doc_args)
+        if not_before is not None:
+            enrichment_args.extend(["--results",results,"--not-before",not_before])
+        capture_permissions=root/"captured_pdf_reuse_permissions.json"
+        if capture_permissions.is_file():
+            enrichment_args.extend(["--capture-permissions",capture_permissions])
+        document_enrichment=lane("municipal_document_enrichment","gta_ontario_document_enrichment.py",enrichment_args,timeout=900)
 
     media=lane("municipal_meeting_media","gta_ontario_meeting_media_daily.py",
                ["--workspace",root,"--output",out/"ALL_MUNICIPAL_MEDIA"],timeout=1800)
