@@ -2,6 +2,11 @@ name: Ontario expansion source diagnostics
 on:
   push:
     branches: ['feature/ontario-completion-20261130', 'feature/ottawa-operational-intake-20261201', 'feature/kingston-access-recovery-20261201', 'feature/welland-site-plan-intake-20261201', 'feature/clarington-regional-recovery-20261201', 'fix/kingston-permit-rebase-20261201']
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/ontario-expansion-diagnostics.yml'
+      - 'gta_ontario_infrastructure_reference.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -91,3 +96,19 @@ jobs:
       - name: Thunder Bay and Belleville metadata only
         if: always()
         run: python gta_ontario_batch3_gis_diagnostic.py
+      - name: Ontario Builds licensed infrastructure live acceptance
+        if: always()
+        run: |
+          python - <<'PY'
+          import json, tempfile
+          from pathlib import Path
+          from gta_ontario_infrastructure_reference import run
+          with tempfile.TemporaryDirectory() as tmp:
+              report=run(Path(tmp))
+              print(json.dumps(report,indent=2))
+              assert report.get("status")=="COLLECTED_REFERENCE_ONLY", "Licensed source not retrieved"
+              assert report.get("source_rows",0)>0, "Empty source"
+              assert report.get("reference_rows",0)>0, "No matching municipality records"
+              assert report.get("publication") is False
+              assert report.get("municipal_live_coverage") is False
+          PY
