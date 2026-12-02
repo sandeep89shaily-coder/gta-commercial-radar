@@ -1,5 +1,9 @@
 # GTA Commercial Radar — North Star and Unfinished Work
 
+## December 2, 2026 — uncapped Ontario lifecycle register
+
+Owner direction: expand the original 100-project lifecycle baseline without an arbitrary maximum. Add distinct audited Ontario projects and phases to the persistent review-only expansion register, retain stable original IDs and evidence, and reconcile duplicate project/asset identities before adding further records. Procurement forecasts, aggregate repair programs and ambiguous site signals belong in a separately classified watchlist until individual project identity is established. No new purchase authority, open supplier package, freshness or publication claim follows from registration. Preserve the existing five-day public release gate and shared paid-AI budget. Continue substantive lifecycle research, not only collector development.
+
 
 ## December 1, 2026 — owner-approved source recovery and responsible research policy
 
