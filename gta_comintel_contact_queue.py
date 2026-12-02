@@ -59,7 +59,12 @@ def channels(page):
         for m in pattern.finditer(body):
             value=m.group().strip()
             quote=nearby(body,m)
-            if not CONTACT.search(quote) or re.search(r"\b(?:example|placeholder|sample|email format)\b",quote,re.I):
+            # Reject explicitly labelled example contact values, not unrelated company names.
+            prefix=body[max(0,m.start()-80):m.start()]
+            suffix=body[m.end():m.end()+40]
+            placeholder=(re.search(r"\b(?:example|placeholder|sample|email format)\s*(?:(?:business|office|contact|phone|telephone|tel|email|e-mail|number|address)\s*){0,3}[:=\-]?\s*$",prefix,re.I)
+                         or re.match(r"\s*\((?:example|placeholder|sample)\)",suffix,re.I))
+            if not CONTACT.search(quote) or placeholder:
                 continue
             if kind=="business_email" and not business_email(value,page["url"]):
                 continue
