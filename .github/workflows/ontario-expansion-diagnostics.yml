@@ -2,6 +2,15 @@ name: Ontario expansion source diagnostics
 on:
   push:
     branches: ['feature/ontario-completion-20261130', 'feature/ottawa-operational-intake-20261201', 'feature/kingston-access-recovery-20261201', 'feature/welland-site-plan-intake-20261201', 'feature/clarington-regional-recovery-20261201', 'fix/kingston-permit-rebase-20261201']
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/ontario-expansion-diagnostics.yml'
+      - 'gta_ontario_*.py'
+      - 'gta_staged_durham_sources.py'
+      - 'gta_ggh_source_access_recovery.py'
+      - 'gta_alberta_municipal_pilot.py'
+      - 'tests/test_gta_ontario_*.py'
   workflow_dispatch:
 permissions:
   contents: read
