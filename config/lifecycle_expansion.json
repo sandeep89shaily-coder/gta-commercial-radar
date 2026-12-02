@@ -1,0 +1,3390 @@
+{
+  "schema": 1,
+  "audit_date": "2026-12-01",
+  "baseline_count": 100,
+  "qualification": "INTERNAL_RESEARCH_ONLY",
+  "deduplication": "Original 100 workbook company/location check; known exact overlaps consolidated. Phases remain distinct; ambiguous site and program records held separately. Further exact asset and award reconciliation required.",
+  "projects": [
+    {
+      "name": "Yonge North Subway Extension – stations, rail and systems",
+      "location": "Toronto/York",
+      "search_name": "Yonge North Subway Extension – stations, rail and systems",
+      "scope_hint": "Yonge North Subway Extension – stations, rail and systems",
+      "record_kind": "PROJECT_PHASE",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "ACTIVE_PROCUREMENT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-101"
+    },
+    {
+      "name": "North York General Hospital inpatient redevelopment",
+      "location": "Toronto",
+      "search_name": "North York General Hospital inpatient redevelopment",
+      "scope_hint": "North York General Hospital inpatient redevelopment",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "ACTIVE_PROCUREMENT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-102"
+    },
+    {
+      "name": "Oak Valley Health Uxbridge redevelopment",
+      "location": "Uxbridge",
+      "search_name": "Oak Valley Health Uxbridge redevelopment",
+      "scope_hint": "Oak Valley Health Uxbridge redevelopment",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "ACTIVE_PROCUREMENT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-103"
+    },
+    {
+      "name": "Windsor Fancsy Family Hospital contract 1 diagnostic/treatment",
+      "location": "Windsor",
+      "search_name": "Windsor Fancsy Family Hospital contract 1 diagnostic/treatment",
+      "scope_hint": "Windsor Fancsy Family Hospital contract 1 diagnostic/treatment",
+      "record_kind": "PROJECT_PHASE",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "ACTIVE_PROCUREMENT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-104"
+    },
+    {
+      "name": "Runnymede Caledon Recovery Centre",
+      "location": "Caledon",
+      "search_name": "Runnymede Caledon Recovery Centre",
+      "scope_hint": "Runnymede Caledon Recovery Centre",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "ACTIVE_PROCUREMENT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-105"
+    },
+    {
+      "name": "Runnymede Toronto ambulatory centre",
+      "location": "Toronto",
+      "search_name": "Runnymede Toronto ambulatory centre",
+      "scope_hint": "Runnymede Toronto ambulatory centre",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "ACTIVE_PROCUREMENT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-106"
+    },
+    {
+      "name": "OPP modernization phase 3 part 1",
+      "location": "Various",
+      "search_name": "OPP modernization phase 3 part 1",
+      "scope_hint": "OPP modernization phase 3 part 1",
+      "record_kind": "PROJECT_PHASE",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "ACTIVE_PROCUREMENT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-107"
+    },
+    {
+      "name": "MECP–MLITSD science facility",
+      "location": "Oakville",
+      "search_name": "MECP–MLITSD science facility",
+      "scope_hint": "MECP–MLITSD science facility",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "ACTIVE_PROCUREMENT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-108"
+    },
+    {
+      "name": "Brockville/St. Lawrence Valley correctional complex",
+      "location": "Elizabethtown-Kitley",
+      "search_name": "Brockville/St. Lawrence Valley correctional complex",
+      "scope_hint": "Brockville/St. Lawrence Valley correctional complex",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "ACTIVE_PROCUREMENT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-109"
+    },
+    {
+      "name": "OPP detachment and Ontario Place administration/maintenance complex",
+      "location": "Toronto",
+      "search_name": "OPP detachment and Ontario Place administration/maintenance complex",
+      "scope_hint": "OPP detachment and Ontario Place administration/maintenance complex",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "ACTIVE_PROCUREMENT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-110"
+    },
+    {
+      "name": "Windsor Fancsy Family Hospital contract 2 inpatient tower",
+      "location": "Windsor",
+      "search_name": "Windsor Fancsy Family Hospital contract 2 inpatient tower",
+      "scope_hint": "Windsor Fancsy Family Hospital contract 2 inpatient tower",
+      "record_kind": "PROJECT_PHASE",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PRE_PROCUREMENT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-111"
+    },
+    {
+      "name": "Collingwood General and Marine Hospital",
+      "location": "Collingwood",
+      "search_name": "Collingwood General and Marine Hospital",
+      "scope_hint": "Collingwood General and Marine Hospital",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PRE_PROCUREMENT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-112"
+    },
+    {
+      "name": "SickKids Project Horizon ambulatory care tower",
+      "location": "Toronto",
+      "search_name": "SickKids Project Horizon ambulatory care tower",
+      "scope_hint": "SickKids Project Horizon ambulatory care tower",
+      "record_kind": "PROJECT_PHASE",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PRE_PROCUREMENT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-113"
+    },
+    {
+      "name": "Juravinski Hospital redevelopment",
+      "location": "Hamilton",
+      "search_name": "Juravinski Hospital redevelopment",
+      "scope_hint": "Juravinski Hospital redevelopment",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PRE_PROCUREMENT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-114"
+    },
+    {
+      "name": "Muskoka Algonquin Healthcare redevelopment",
+      "location": "Bracebridge/Huntsville",
+      "search_name": "Muskoka Algonquin Healthcare redevelopment",
+      "scope_hint": "Muskoka Algonquin Healthcare redevelopment",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PRE_PROCUREMENT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-115"
+    },
+    {
+      "name": "Unity Health Toronto St. Joseph's redevelopment",
+      "location": "Toronto",
+      "search_name": "Unity Health Toronto St. Joseph's redevelopment",
+      "scope_hint": "Unity Health Toronto St. Joseph's redevelopment",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PRE_PROCUREMENT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-116"
+    },
+    {
+      "name": "Scarborough Birchmount redevelopment phase 1A",
+      "location": "Toronto",
+      "search_name": "Scarborough Birchmount redevelopment phase 1A",
+      "scope_hint": "Scarborough Birchmount redevelopment phase 1A",
+      "record_kind": "PROJECT_PHASE",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PRE_PROCUREMENT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-117"
+    },
+    {
+      "name": "Lakeridge broader redevelopment",
+      "location": "TBD",
+      "search_name": "Lakeridge broader redevelopment",
+      "scope_hint": "Lakeridge broader redevelopment",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PRE_PROCUREMENT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-118"
+    },
+    {
+      "name": "OPP modernization phase 3 part 2",
+      "location": "Various",
+      "search_name": "OPP modernization phase 3 part 2",
+      "scope_hint": "OPP modernization phase 3 part 2",
+      "record_kind": "PROJECT_PHASE",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PRE_PROCUREMENT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-119"
+    },
+    {
+      "name": "Eastern Ontario correctional complex",
+      "location": "Kemptville",
+      "search_name": "Eastern Ontario correctional complex",
+      "scope_hint": "Eastern Ontario correctional complex",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PRE_PROCUREMENT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-120"
+    },
+    {
+      "name": "St. Thomas OPP complex",
+      "location": "St. Thomas",
+      "search_name": "St. Thomas OPP complex",
+      "scope_hint": "St. Thomas OPP complex",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PRE_PROCUREMENT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-121"
+    },
+    {
+      "name": "Eglinton Crosstown West airport extension",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Eglinton Crosstown West airport extension",
+      "scope_hint": "Eglinton Crosstown West airport extension",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PLANNING",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-122"
+    },
+    {
+      "name": "Hamilton LRT stops, rail and systems",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Hamilton LRT stops, rail and systems",
+      "scope_hint": "Hamilton LRT stops, rail and systems",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PLANNING",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-123"
+    },
+    {
+      "name": "Line 4 Sheppard East extension",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Line 4 Sheppard East extension",
+      "scope_hint": "Line 4 Sheppard East extension",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PLANNING",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-124"
+    },
+    {
+      "name": "Brant Community Healthcare redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Brant Community Healthcare redevelopment",
+      "scope_hint": "Brant Community Healthcare redevelopment",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PLANNING",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-125"
+    },
+    {
+      "name": "Hotel Dieu Shaver",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Hotel Dieu Shaver",
+      "scope_hint": "Hotel Dieu Shaver",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PLANNING",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-126"
+    },
+    {
+      "name": "Kingston General Hospital redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Kingston General Hospital redevelopment",
+      "scope_hint": "Kingston General Hospital redevelopment",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PLANNING",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-127"
+    },
+    {
+      "name": "Lake of the Woods District Hospital redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Lake of the Woods District Hospital redevelopment",
+      "scope_hint": "Lake of the Woods District Hospital redevelopment",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PLANNING",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-128"
+    },
+    {
+      "name": "Lansdowne Children's Treatment Centre redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Lansdowne Children's Treatment Centre redevelopment",
+      "scope_hint": "Lansdowne Children's Treatment Centre redevelopment",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PLANNING",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-129"
+    },
+    {
+      "name": "Orillia Soldiers' Memorial Hospital redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Orillia Soldiers' Memorial Hospital redevelopment",
+      "scope_hint": "Orillia Soldiers' Memorial Hospital redevelopment",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PLANNING",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-130"
+    },
+    {
+      "name": "Royal Victoria Health Centre phase 1",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Royal Victoria Health Centre phase 1",
+      "scope_hint": "Royal Victoria Health Centre phase 1",
+      "record_kind": "PROJECT_PHASE",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PLANNING",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-131"
+    },
+    {
+      "name": "Southlake Regional Health Sciences phase 1",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Southlake Regional Health Sciences phase 1",
+      "scope_hint": "Southlake Regional Health Sciences phase 1",
+      "record_kind": "PROJECT_PHASE",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PLANNING",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-132"
+    },
+    {
+      "name": "Sunnybrook critical care tower",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Sunnybrook critical care tower",
+      "scope_hint": "Sunnybrook critical care tower",
+      "record_kind": "PROJECT_PHASE",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PLANNING",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-133"
+    },
+    {
+      "name": "SickKids Project Horizon critical care tower",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "SickKids Project Horizon critical care tower",
+      "scope_hint": "SickKids Project Horizon critical care tower",
+      "record_kind": "PROJECT_PHASE",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PLANNING",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-134"
+    },
+    {
+      "name": "UHN proton beam therapy facility",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "UHN proton beam therapy facility",
+      "scope_hint": "UHN proton beam therapy facility",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PLANNING",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-135"
+    },
+    {
+      "name": "Waterloo Regional Health Network redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Waterloo Regional Health Network redevelopment",
+      "scope_hint": "Waterloo Regional Health Network redevelopment",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PLANNING",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-136"
+    },
+    {
+      "name": "William Osler radiation oncology",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "William Osler radiation oncology",
+      "scope_hint": "William Osler radiation oncology",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PLANNING",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-137"
+    },
+    {
+      "name": "New Halton Region Courthouse",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "New Halton Region Courthouse",
+      "scope_hint": "New Halton Region Courthouse",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PLANNING",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-138"
+    },
+    {
+      "name": "Ontario emergency preparedness and response headquarters",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Ontario emergency preparedness and response headquarters",
+      "scope_hint": "Ontario emergency preparedness and response headquarters",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PLANNING",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-139"
+    },
+    {
+      "name": "OPP Academy",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "OPP Academy",
+      "scope_hint": "OPP Academy",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PLANNING",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-140"
+    },
+    {
+      "name": "Ontario Police College",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Ontario Police College",
+      "scope_hint": "Ontario Police College",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "PLANNING",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-141"
+    },
+    {
+      "name": "Trillium Mississauga Peter Gilgan and Shah Family hospitals",
+      "location": "Mississauga",
+      "search_name": "Trillium Mississauga Peter Gilgan and Shah Family hospitals",
+      "scope_hint": "Trillium Mississauga Peter Gilgan and Shah Family hospitals",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/trillium-health-partners-broader-redevelopment-the-peter-gilgan-mississauga-hospital/",
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-142"
+    },
+    {
+      "name": "Trillium Gilgan Family Queensway Health Centre",
+      "location": "Toronto",
+      "search_name": "Trillium Gilgan Family Queensway Health Centre",
+      "scope_hint": "Trillium Gilgan Family Queensway Health Centre",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/trillium-health-partners-broader-redevelopment-project--the-future-home-of-the-gilgan-family-queensway-health-centre/",
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-143"
+    },
+    {
+      "name": "Lakeridge Bowmanville Hospital",
+      "location": "Bowmanville",
+      "search_name": "Lakeridge Bowmanville Hospital",
+      "scope_hint": "Lakeridge Bowmanville Hospital",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www-prod.infrastructureontario.ca/en/what-we-do/projectssearch/bowmanville-hospital-redevelopment-project/",
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-144"
+    },
+    {
+      "name": "Ontario Place landscape and public realm",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Ontario Place landscape and public realm",
+      "scope_hint": "Ontario Place landscape and public realm",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "CONTRACT_EXECUTED_REPORTED",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-145"
+    },
+    {
+      "name": "Ottawa Hospital Civic campus redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Ottawa Hospital Civic campus redevelopment",
+      "scope_hint": "Ottawa Hospital Civic campus redevelopment",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "CONTRACT_EXECUTED_REPORTED",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-146"
+    },
+    {
+      "name": "Quinte Detention Centre",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Quinte Detention Centre",
+      "scope_hint": "Quinte Detention Centre",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "CONTRACT_EXECUTED_REPORTED",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-147"
+    },
+    {
+      "name": "Chatsworth Solar Project",
+      "location": "Chatsworth",
+      "search_name": "Chatsworth Solar Project",
+      "scope_hint": "solar; 15.75 MW contracted capacity; supplier orders unverified",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ieso-lt2-portfolio-audit.json",
+      "source_urls": [
+        "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-148"
+    },
+    {
+      "name": "CarbonFree Fort Frances",
+      "location": "Fort Frances",
+      "search_name": "CarbonFree Fort Frances",
+      "scope_hint": "solar; 167.2 MW contracted capacity; supplier orders unverified",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ieso-lt2-portfolio-audit.json",
+      "source_urls": [
+        "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-149"
+    },
+    {
+      "name": "CarbonFree Kynoch",
+      "location": "Iron Bridge",
+      "search_name": "CarbonFree Kynoch",
+      "scope_hint": "solar; 154 MW contracted capacity; supplier orders unverified",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ieso-lt2-portfolio-audit.json",
+      "source_urls": [
+        "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-150"
+    },
+    {
+      "name": "CarbonFree Rainy River",
+      "location": "Barwick",
+      "search_name": "CarbonFree Rainy River",
+      "scope_hint": "solar; 60 MW contracted capacity; supplier orders unverified",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ieso-lt2-portfolio-audit.json",
+      "source_urls": [
+        "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-151"
+    },
+    {
+      "name": "Dunns Valley Solar",
+      "location": "Searchmont",
+      "search_name": "Dunns Valley Solar",
+      "scope_hint": "solar; 200 MW contracted capacity; supplier orders unverified",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ieso-lt2-portfolio-audit.json",
+      "source_urls": [
+        "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-152"
+    },
+    {
+      "name": "Elmbrook Agrivoltaics",
+      "location": "Picton",
+      "search_name": "Elmbrook Agrivoltaics",
+      "scope_hint": "solar; 19.2 MW contracted capacity; supplier orders unverified",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ieso-lt2-portfolio-audit.json",
+      "source_urls": [
+        "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-153"
+    },
+    {
+      "name": "Fort Frances Solar",
+      "location": "Fort Frances",
+      "search_name": "Fort Frances Solar",
+      "scope_hint": "solar; 57.2 MW contracted capacity; supplier orders unverified",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ieso-lt2-portfolio-audit.json",
+      "source_urls": [
+        "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-154"
+    },
+    {
+      "name": "Golden Leaf Agrivoltaics",
+      "location": "Perth",
+      "search_name": "Golden Leaf Agrivoltaics",
+      "scope_hint": "solar; 9 MW contracted capacity; supplier orders unverified",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ieso-lt2-portfolio-audit.json",
+      "source_urls": [
+        "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-155"
+    },
+    {
+      "name": "Cedar Agrivoltaics",
+      "location": "Hanover",
+      "search_name": "Cedar Agrivoltaics",
+      "scope_hint": "solar; 17.6 MW contracted capacity; supplier orders unverified",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ieso-lt2-portfolio-audit.json",
+      "source_urls": [
+        "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-156"
+    },
+    {
+      "name": "Massey Solar",
+      "location": "Massey",
+      "search_name": "Massey Solar",
+      "scope_hint": "solar; 141.25 MW contracted capacity; supplier orders unverified",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ieso-lt2-portfolio-audit.json",
+      "source_urls": [
+        "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-157"
+    },
+    {
+      "name": "Paradis Bay Solar",
+      "location": "North Cobalt",
+      "search_name": "Paradis Bay Solar",
+      "scope_hint": "solar; 50 MW contracted capacity; supplier orders unverified",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ieso-lt2-portfolio-audit.json",
+      "source_urls": [
+        "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-158"
+    },
+    {
+      "name": "Northern Breeze Wind Project",
+      "location": "Thunder Bay",
+      "search_name": "Northern Breeze Wind Project",
+      "scope_hint": "wind; 200 MW contracted capacity; supplier orders unverified",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ieso-lt2-portfolio-audit.json",
+      "source_urls": [
+        "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-159"
+    },
+    {
+      "name": "Timmins Mountjoy Solar Project",
+      "location": "Timmins",
+      "search_name": "Timmins Mountjoy Solar Project",
+      "scope_hint": "solar; 23.9 MW contracted capacity; supplier orders unverified",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ieso-lt2-portfolio-audit.json",
+      "source_urls": [
+        "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-160"
+    },
+    {
+      "name": "Napanee Battery Energy Storage System Phase 2",
+      "location": "Bath",
+      "search_name": "Napanee Battery Energy Storage System Phase 2",
+      "scope_hint": "storage; 300 MW contracted capacity; supplier orders unverified",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ieso-lt2-portfolio-audit.json",
+      "source_urls": [
+        "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/capacity/LT2c-1-20260702-Public-Result-Table-With-Individual-Prices.pdf",
+        "https://www.aturapower.com/our-projects/battery-energy-storage/napaneebess2/",
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-161",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json"
+      ]
+    },
+    {
+      "name": "Eagle Lake Power Reserve",
+      "location": "Oxdrift",
+      "search_name": "Eagle Lake Power Reserve",
+      "scope_hint": "storage; 190 MW contracted capacity; supplier orders unverified",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ieso-lt2-portfolio-audit.json",
+      "source_urls": [
+        "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/capacity/LT2c-1-20260702-Public-Result-Table-With-Individual-Prices.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-162"
+    },
+    {
+      "name": "Simcoe Battery Project",
+      "location": "Simcoe",
+      "search_name": "Simcoe Battery Project",
+      "scope_hint": "storage; 150 MW contracted capacity; supplier orders unverified",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ieso-lt2-portfolio-audit.json",
+      "source_urls": [
+        "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/capacity/LT2c-1-20260702-Public-Result-Table-With-Individual-Prices.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-163"
+    },
+    {
+      "name": "OPG Pickering refurbishment",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Pickering refurbishment",
+      "scope_hint": "Pickering refurbishment",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/news-resources/newsroom/our-stories/story/a-new-era-set-to-begin-at-opgs-pickering-nuclear-station/",
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "Definition; execution target January 2027 conditional on licence renewal",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-164"
+    },
+    {
+      "name": "OPG Darlington New Nuclear Project",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Darlington New Nuclear Project",
+      "scope_hint": "Darlington New Nuclear Project",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/projects-services/projects/nuclear/smr/darlington-smr/",
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "Construction",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-165"
+    },
+    {
+      "name": "OPG Napanee gas generation expansion",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Napanee gas generation expansion",
+      "scope_hint": "Napanee gas generation expansion",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "Construction; gas turbine, generator and two transformers installed",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-166"
+    },
+    {
+      "name": "OPG Niagara Hydrogen Centre",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Niagara Hydrogen Centre",
+      "scope_hint": "Niagara Hydrogen Centre",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "Construction, testing and commissioning; ventilation modification permitting",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-167"
+    },
+    {
+      "name": "OPG Kakabeka Falls hydroelectric redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Kakabeka Falls hydroelectric redevelopment",
+      "scope_hint": "Kakabeka Falls hydroelectric redevelopment",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "Powerhouse and surge building work; penstock bifurcation installed",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-168"
+    },
+    {
+      "name": "OPG R.H. Saunders refurbishment",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "R.H. Saunders refurbishment",
+      "scope_hint": "R.H. Saunders refurbishment",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "2 of 16 units completed",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-169"
+    },
+    {
+      "name": "OPG Otto Holden refurbishment",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Otto Holden refurbishment",
+      "scope_hint": "Otto Holden refurbishment",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "4 of 8 units substantially completed",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-170"
+    },
+    {
+      "name": "Hydro One Waasigan",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Hydro One Waasigan",
+      "scope_hint": "Transmission development; procurement status unknown",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-171"
+    },
+    {
+      "name": "Hydro One St. Clair",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Hydro One St. Clair",
+      "scope_hint": "Transmission development; procurement status unknown",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-172"
+    },
+    {
+      "name": "Hydro One Centennial Transmission Station",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Hydro One Centennial Transmission Station",
+      "scope_hint": "Transmission development; procurement status unknown",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-173"
+    },
+    {
+      "name": "Hydro One Holt Transmission Station",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Hydro One Holt Transmission Station",
+      "scope_hint": "Transmission development; procurement status unknown",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-174"
+    },
+    {
+      "name": "Hydro One Keith Intertie Upgrade",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Hydro One Keith Intertie Upgrade",
+      "scope_hint": "Transmission development; procurement status unknown",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-175"
+    },
+    {
+      "name": "Hydro One Northeast Power Line",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Hydro One Northeast Power Line",
+      "scope_hint": "Transmission development; procurement status unknown",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-176"
+    },
+    {
+      "name": "Hydro One North Shore Link",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Hydro One North Shore Link",
+      "scope_hint": "Transmission development; procurement status unknown",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-177"
+    },
+    {
+      "name": "Hydro One Durham Kawartha",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Hydro One Durham Kawartha",
+      "scope_hint": "Transmission development; procurement status unknown",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-178"
+    },
+    {
+      "name": "Hydro One Welland Thorold",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Hydro One Welland Thorold",
+      "scope_hint": "Transmission development; procurement status unknown",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-179"
+    },
+    {
+      "name": "Hydro One Orléans Area Reinforcement",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Hydro One Orléans Area Reinforcement",
+      "scope_hint": "Transmission development; procurement status unknown",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-180"
+    },
+    {
+      "name": "Hydro One Longwood to Lakeshore",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Hydro One Longwood to Lakeshore",
+      "scope_hint": "Transmission development; procurement status unknown",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-181"
+    },
+    {
+      "name": "Hydro One Wawa Timmins",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Hydro One Wawa Timmins",
+      "scope_hint": "Transmission development; procurement status unknown",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-182"
+    },
+    {
+      "name": "Hydro One Sudbury Barrie",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Hydro One Sudbury Barrie",
+      "scope_hint": "Transmission development; procurement status unknown",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-183"
+    },
+    {
+      "name": "Hydro One Windsor Lakeshore",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Hydro One Windsor Lakeshore",
+      "scope_hint": "Transmission development; procurement status unknown",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-184"
+    },
+    {
+      "name": "Hydro One Greenstone",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Hydro One Greenstone",
+      "scope_hint": "Transmission development; procurement status unknown",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-185"
+    },
+    {
+      "name": "Hydro One Bowmanville to East GTA",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Hydro One Bowmanville to East GTA",
+      "scope_hint": "Transmission development; procurement status unknown",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-186"
+    },
+    {
+      "name": "Hydro One Waterloo Wellington",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Hydro One Waterloo Wellington",
+      "scope_hint": "Transmission development; procurement status unknown",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-187"
+    },
+    {
+      "name": "Hydro One Red Lake",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Hydro One Red Lake",
+      "scope_hint": "Transmission development; procurement status unknown",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "source_urls": [
+        "https://www.hydroone.com/about/corporate-information/major-projects/red-lake-transmission-line",
+        "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+      ],
+      "reported_stage": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-188"
+    },
+    {
+      "name": "Great Bear – Kinross Gold",
+      "location": "Red Lake",
+      "search_name": "Great Bear",
+      "scope_hint": "Mine development and equipment research",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ontario-mining-designation-audit.json",
+      "source_urls": [
+        "https://greatbear.kinross.com/suppliers",
+        "https://www.kinross.com/English/news-and-investors/news-releases/press-release-details/2026/Kinross-reports-2026-third-quarter-results/default.aspx",
+        "https://www.kinross.com/Acquisition-of-Great-Bear-Resources-Ltd/",
+        "https://news.ontario.ca/en/release/1008319/ontario_announces_bold_plan_to_build_mines_faster"
+      ],
+      "reported_stage": "Advanced exploration construction; main project engineering, permitting and procurement progressing",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-189"
+    },
+    {
+      "name": "Crawford – Canada Nickel Company",
+      "location": "42 km north of Timmins",
+      "search_name": "Crawford",
+      "scope_hint": "Open pit nickel cobalt mine and on-site mill",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ontario-mining-designation-audit.json",
+      "source_urls": [
+        "https://www.canada.ca/en/impact-assessment-agency/news/2026/07/the-federal-government-announces-major-milestone-for-the-crawford-nickel-project.html",
+        "https://canadanickel.com/document/canada-nickel-successfully-completes-front-end-engineering-design-for-the-crawford-project-and-provides-corporate-update/",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83857",
+        "https://news.ontario.ca/en/release/1008319/ontario_announces_bold_plan_to_build_mines_faster"
+      ],
+      "reported_stage": "Federal impact assessment approval July 31 2026; FEED completed; construction decision pending",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-190"
+    },
+    {
+      "name": "Fenn-Gib – Mayfair Gold",
+      "location": "East of Timmins",
+      "search_name": "Fenn-Gib",
+      "scope_hint": "Mine development and equipment research",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ontario-mining-designation-audit.json",
+      "source_urls": [
+        "https://mayfairgold.ca/news-investors/mayfair-gold-reports-q3-2026-operating-and-financial-results/",
+        "https://mayfairgold.ca/fenn-gib-gold-project/",
+        "https://mayfairgold.ca/corporate/",
+        "https://news.ontario.ca/en/release/1008319/ontario_announces_bold_plan_to_build_mines_faster"
+      ],
+      "reported_stage": "Detailed engineering and permitting; target construction 2028, production 2030",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-191"
+    },
+    {
+      "name": "PAK Lithium – Frontier Lithium",
+      "location": "Northwestern Ontario",
+      "search_name": "PAK Lithium",
+      "scope_hint": "Mine, mill and downstream lithium chemicals plant proposal",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ontario-mining-designation-audit.json",
+      "source_urls": [
+        "https://www.frontierlithium.com/path-to-production",
+        "https://www.frontierlithium.com/news",
+        "https://news.ontario.ca/en/release/1008319/ontario_announces_bold_plan_to_build_mines_faster"
+      ],
+      "reported_stage": "Mine and mill permitting and test work targeted 2027 ahead of construction decision",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-192"
+    },
+    {
+      "name": "Springpole – First Mining Gold",
+      "location": "Northwestern Ontario",
+      "search_name": "Springpole",
+      "scope_hint": "Mine development and equipment research",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ontario-mining-designation-audit.json",
+      "source_urls": [
+        "https://firstmininggold.com/news/2026/first-mining-secures-provincial-environmental-assessment-approval-for-springpole-gold-project-marking-landmark-milestone-toward-development",
+        "https://firstmininggold.com/news/first-mining-files-pre-feasibility-study-technical-report--for-the-springpole-gold-project-ontario-canada",
+        "https://news.ontario.ca/en/release/1008319/ontario_announces_bold_plan_to_build_mines_faster"
+      ],
+      "reported_stage": "Provincial environmental assessment approval announced November 23 2026; federal approval June; feasibility and finance targeted 2027; phased construction planning started",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-193"
+    },
+    {
+      "name": "Deep Geological Repository",
+      "location": "Ontario (exact site to verify)",
+      "search_name": "Deep Geological Repository",
+      "scope_hint": "Ontario nuclear waste repository; project milestones and procurement to verify",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-mpo-western-canada-audit.json",
+      "source_urls": [
+        "https://budget.canada.ca/2026/report-rapport/chap2-en.html",
+        "https://www.canada.ca/en/privy-council/major-projects-office/projects/national.html"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-194"
+    },
+    {
+      "name": "Markham District Energy expansion",
+      "location": "Markham, Ontario",
+      "search_name": "Markham District Energy expansion",
+      "scope_hint": "Financed energy retrofit program; site-level scope to verify",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-cib-targeted-portfolio-audit.json",
+      "source_urls": [
+        "https://cib-bic.ca/en/projects/clean-energy/markham-district-energy/",
+        "https://canada.constructconnect.com/dcn/certificates-and-notices/152C0511-C467-4E19-AB13-BD48F286552A",
+        "https://fvbenergy.com/astra-portfolio/markham-sewer-heat-recovery/",
+        "https://www.markhamdistrictenergy.com/contact-us/"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-195"
+    },
+    {
+      "name": "University of Toronto Project LEAP",
+      "location": "St. George campus Toronto",
+      "search_name": "University of Toronto Project LEAP",
+      "scope_hint": "electric boilers; industrial high temperature heat pumps; building automation; ventilation optimization; exhaust heat recovery",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-cib-targeted-portfolio-audit.json",
+      "source_urls": [
+        "https://cib-bic.ca/en/projects/clean-energy/university-of-toronto-retrofits/",
+        "https://governingcouncil.utoronto.ca/secretariat/page/governance-bodies/governing-council/reports/mar-26-2026",
+        "https://www.procurement.utoronto.ca/doing-business-with-us/prospective-suppliers"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-196"
+    },
+    {
+      "name": "Glencore Canada Corporation – 026-1200",
+      "location": "Nickel Rim South Mine Road, Greater Sudbury, ON P0M 1H0",
+      "search_name": "Glencore Canada Corporation",
+      "scope_hint": "New surface refrigeration facility and upgraded electrical substation with collection works for underground mine extension",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ero-targeted-audit.json",
+      "source_urls": [
+        "https://ero.ontario.ca/notice/026-1200",
+        "https://www.glencore.ca/en/service/coupa-onboarding-for-suppliers"
+      ],
+      "reported_stage": "PROPOSAL",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-197"
+    },
+    {
+      "name": "Times 3143 GP Inc. on behalf of Times 3143 Limited Partnership – 026-0421",
+      "location": "3143 19th Avenue, Markham, ON",
+      "search_name": "Times 3143 GP Inc. on behalf of Times 3143 Limited Partnership",
+      "scope_hint": "Two proposed industrial buildings for window manufacturing and warehousing; tertiary sewage treatment at 48000 L/day, six raised Type A dispersal beds",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ero-targeted-audit.json",
+      "source_urls": [
+        "https://ero.ontario.ca/notice/026-0421",
+        "https://timesgroup.ca/contact/",
+        "https://obd.hcraontario.ca/profile/B46475"
+      ],
+      "reported_stage": "DECISION_POSTED",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-198"
+    },
+    {
+      "name": "Baylis Medical Technologies",
+      "location": "Mississauga",
+      "search_name": "Baylis Medical Technologies",
+      "scope_hint": "Medical device production and development",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-life-sciences-cohort-audit.json",
+      "source_urls": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector"
+      ],
+      "reported_stage": "ANNOUNCED_FUNDING_COHORT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-199"
+    },
+    {
+      "name": "Cosm Medical",
+      "location": "Toronto",
+      "search_name": "Cosm Medical",
+      "scope_hint": "Personalized medical devices and production scale-up",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-life-sciences-cohort-audit.json",
+      "source_urls": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector"
+      ],
+      "reported_stage": "ANNOUNCED_FUNDING_COHORT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-200"
+    },
+    {
+      "name": "Flosonics Medical",
+      "location": "Sudbury",
+      "search_name": "Flosonics Medical",
+      "scope_hint": "Wearable ultrasound production and supply chain",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-life-sciences-cohort-audit.json",
+      "source_urls": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector"
+      ],
+      "reported_stage": "ANNOUNCED_FUNDING_COHORT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-201"
+    },
+    {
+      "name": "Genomadix",
+      "location": "Kanata",
+      "search_name": "Genomadix",
+      "scope_hint": "Rapid genetic testing production",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-life-sciences-cohort-audit.json",
+      "source_urls": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector"
+      ],
+      "reported_stage": "ANNOUNCED_FUNDING_COHORT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-202"
+    },
+    {
+      "name": "Octane Clinical Systems",
+      "location": "Kingston",
+      "search_name": "Octane Clinical Systems",
+      "scope_hint": "Diagnostic imaging product manufacturing",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-life-sciences-cohort-audit.json",
+      "source_urls": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector"
+      ],
+      "reported_stage": "ANNOUNCED_FUNDING_COHORT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-203"
+    },
+    {
+      "name": "Vital Biosciences",
+      "location": "Oakville",
+      "search_name": "Vital Biosciences",
+      "scope_hint": "Diagnostic equipment production; investment approximate",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-life-sciences-cohort-audit.json",
+      "source_urls": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector"
+      ],
+      "reported_stage": "ANNOUNCED_FUNDING_COHORT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-204"
+    },
+    {
+      "name": "IDENTOS",
+      "location": "Ontario",
+      "search_name": "IDENTOS",
+      "scope_hint": "Digital health software; not industrial capex",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-life-sciences-cohort-audit.json",
+      "source_urls": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector"
+      ],
+      "reported_stage": "ANNOUNCED_FUNDING_COHORT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-205"
+    },
+    {
+      "name": "MolecuLight",
+      "location": "Toronto",
+      "search_name": "MolecuLight",
+      "scope_hint": "Wound imaging platform development",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-life-sciences-cohort-audit.json",
+      "source_urls": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector"
+      ],
+      "reported_stage": "ANNOUNCED_FUNDING_COHORT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-206"
+    },
+    {
+      "name": "Epineuron Technologies",
+      "location": "Mississauga",
+      "search_name": "Epineuron Technologies",
+      "scope_hint": "Local production of nerve care devices",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-life-sciences-cohort-audit.json",
+      "source_urls": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector"
+      ],
+      "reported_stage": "ANNOUNCED_FUNDING_COHORT",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-207"
+    },
+    {
+      "name": "Moyer's Apple Products Inc.",
+      "location": "4758 Christie Drive, Beamsville, Ontario",
+      "search_name": "Moyer's Apple Products Inc.",
+      "scope_hint": "69000 square foot new facility, automated processing and packaging",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ontario-food-life-sciences-audit.json",
+      "source_urls": [
+        "https://www.brouwerbuildingsystems.ca/contact",
+        "https://speakuplincoln.ca/penaltysystem/4758-christie-drive",
+        "https://samoosterhoffmpp.ca/mpp-oosterhoff-welcomes-groundbreaking-of-moyers-apple-products-in-beamsville/",
+        "https://samoosterhoffmpp.ca/mpp-oosterhoff-welcomes-12-million-agri-food-manufacturing-investment-in-beamsville/",
+        "https://www.jobbank.gc.ca/trend-analysis/labour-market-news/0/ON/%2A/%2A?wbdisable=true"
+      ],
+      "reported_stage": "Municipal listing under construction; completion unknown",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-208"
+    },
+    {
+      "name": "Piramal Healthcare Canada Ltd.",
+      "location": "110 Industrial Parkway North, Aurora, Ontario L4G 3H4",
+      "search_name": "Piramal Healthcare Canada Ltd.",
+      "scope_hint": "Upgrade existing API manufacturing infrastructure; existing site has 18 stainless and glass-lined reactors from 200 to 4000 L; these are installed assets, not new orders",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ontario-food-life-sciences-audit.json",
+      "source_urls": [
+        "https://vendorconnect.piramal.com/",
+        "https://www.newswire.ca/news-releases/ontario-contributes-1-7-million-investment-to-advance-life-sciences-innovation-at-piramal-pharma-s-aurora-facility-883601501.html",
+        "https://www.piramalpharmasolutions.com/facilities/gmp-api-development-and-manufacturing-aurora"
+      ],
+      "reported_stage": "Infrastructure investment reaffirmed September 29; execution and awards unknown",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-209"
+    },
+    {
+      "name": "Traferox Technologies Inc.",
+      "location": "2400 Skymark Avenue Unit 3, Mississauga, Ontario L4W 5K5",
+      "search_name": "Traferox Technologies Inc.",
+      "scope_hint": "Onshore medical device production; October 2026 recruitment specified equipment, tooling, fixtures and assembly processes",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-ontario-food-life-sciences-audit.json",
+      "source_urls": [
+        "https://traferox.com/contact-us/",
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000154450848-senior-manufacturing-engineer",
+        "https://search.open.canada.ca/grants/record/feddevontario%2C062-2024-2025-Q3-00010%2Ccurrent",
+        "https://www.linkedin.com/posts/town-of-georgina_townofgeorgina-keswickbusinesspark-choosegeorgina-activity-7437968765159436288-rRaB"
+      ],
+      "reported_stage": "Manufacturing expansion and operational scale-up; cleanroom reported complete; no new construction claim",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-210"
+    },
+    {
+      "name": "Urbacon Barker Business Park DC4 and DC5",
+      "location": "Richmond Hill, Ontario",
+      "search_name": "Urbacon Barker Business Park DC4 and DC5",
+      "scope_hint": "Urbacon Barker Business Park DC4 and DC5",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-private-development-audit.json",
+      "source_urls": [
+        "https://udcsdatacentres.com/services/item/toronto-dc4/",
+        "https://udcsdatacentres.com/services/item/toronto-dc5/",
+        "https://udcsdatacentres.com/contact-us/",
+        "https://www.newswire.ca/news-releases/-320-million-secured-by-urbacon-data-centre-solutions-udcs-to-accelerate-data-centre-expansion-850238052.html",
+        "https://underthehardhat.org/infrastructure/urbacon-data-center-campus/"
+      ],
+      "reported_stage": "DC4 under construction per October 2026 trade article, planned 2027 opening; DC5 development availability, current construction status unverified",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-211"
+    },
+    {
+      "name": "King Jane Business Park",
+      "location": "2955 King Road, King City, Ontario",
+      "search_name": "King Jane Business Park",
+      "scope_hint": "King Jane Business Park",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-private-development-audit.json",
+      "source_urls": [
+        "https://nicolawealth.com/our-team/minesh-dave",
+        "https://www.globenewswire.com/news-release/2026/08/24/3349769/0/en/lg-electronics-canada-signs-nearly-one-million-square-foot-lease-in-one-of-canada-s-largest-distribution-developments.html",
+        "https://nicolawealth.com/real-estate/our-properties/2955-king-future-development",
+        "https://www.kingjanebusinesspark.com/"
+      ],
+      "reported_stage": "Building A complete; B and C leased to LG target completion 2027; two later buildings planned",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-212"
+    },
+    {
+      "name": "Highbury Industrial Park",
+      "location": "4423 Highbury Avenue South and 2105 Green Valley Road, London, Ontario",
+      "search_name": "Highbury Industrial Park",
+      "scope_hint": "Highbury Industrial Park",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-private-development-audit.json",
+      "source_urls": [
+        "https://ero.ontario.ca/notice/026-0014",
+        "https://dancor.ca/contact"
+      ],
+      "reported_stage": "Zoning order 007-2026 decision posted September 15 2026; first two phases eight buildings; construction and tenant commitments unverified",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-213"
+    },
+    {
+      "name": "Peel Region – GE Booth outfall",
+      "location": "Peel Region",
+      "search_name": "Peel Region – GE Booth outfall",
+      "scope_hint": "GE Booth outfall",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-214"
+    },
+    {
+      "name": "Peel Region – Clarkson expansion 350 to 500 ML/day",
+      "location": "Peel Region",
+      "search_name": "Peel Region – Clarkson expansion 350 to 500 ML/day",
+      "scope_hint": "Clarkson expansion 350 to 500 ML/day",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-215"
+    },
+    {
+      "name": "Peel Region – Queensway East trunk sewer",
+      "location": "Peel Region",
+      "search_name": "Peel Region – Queensway East trunk sewer",
+      "scope_hint": "Queensway East trunk sewer",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-216"
+    },
+    {
+      "name": "Peel Region – Cawthra trunk sewer phase 4",
+      "location": "Peel Region",
+      "search_name": "Peel Region – Cawthra trunk sewer phase 4",
+      "scope_hint": "Cawthra trunk sewer phase 4",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-217"
+    },
+    {
+      "name": "Peel Region – GE Booth odor control",
+      "location": "Peel Region",
+      "search_name": "Peel Region – GE Booth odor control",
+      "scope_hint": "GE Booth odor control",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-218"
+    },
+    {
+      "name": "Peel Region – GE Booth replace 8 blowers with 14 high-efficiency units",
+      "location": "Peel Region",
+      "search_name": "Peel Region – GE Booth replace 8 blowers with 14 high-efficiency units",
+      "scope_hint": "GE Booth replace 8 blowers with 14 high-efficiency units",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-219"
+    },
+    {
+      "name": "Peel Region Brampton environmental assessment 25-2158",
+      "location": "Brampton",
+      "search_name": "Peel Region Brampton environmental assessment 25-2158",
+      "scope_hint": "Environmental assessment; exact work package and procurement to verify",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.peelregion.ca/construction/environmental-assessments/notice-public-information-centre-no-2-november-25-2026"
+      ],
+      "reported_stage": "EA",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-220"
+    },
+    {
+      "name": "York Region – Leslie pumping station",
+      "location": "York Region",
+      "search_name": "York Region – Leslie pumping station",
+      "scope_hint": "Water/wastewater project; reported target Fall 2027",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.york.ca/environment/water-and-wastewater/water-and-wastewater-construction-projects"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-221"
+    },
+    {
+      "name": "York Region – South Maple reservoir",
+      "location": "York Region",
+      "search_name": "York Region – South Maple reservoir",
+      "scope_hint": "Water/wastewater project; reported target Fall 2027",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.york.ca/environment/water-and-wastewater/water-and-wastewater-construction-projects"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-222"
+    },
+    {
+      "name": "York Region – Humber–Black Creek forcemain",
+      "location": "York Region",
+      "search_name": "York Region – Humber–Black Creek forcemain",
+      "scope_hint": "Water/wastewater project; reported target November 2027",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.york.ca/environment/water-and-wastewater/water-and-wastewater-construction-projects"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-223"
+    },
+    {
+      "name": "York Region – West Vaughan sewage servicing",
+      "location": "York Region",
+      "search_name": "York Region – West Vaughan sewage servicing",
+      "scope_hint": "Water/wastewater project; reported target 2029",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.york.ca/environment/water-and-wastewater/water-and-wastewater-construction-projects"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "project_id": "LC-224"
+    }
+  ],
+  "watch_items": [
+    {
+      "name": "Infrastructure Ontario capital repair program",
+      "location": "Ontario",
+      "search_name": "Infrastructure Ontario capital repair program",
+      "scope_hint": "141 near-term repair projects in aggregate; individual sites not published",
+      "record_kind": "AGGREGATE_PROGRAM",
+      "audit_file": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+      "source_urls": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-001"
+    },
+    {
+      "name": "Morguard ReNew Fund",
+      "location": "Ontario and Quebec; individual properties not identified",
+      "search_name": "Morguard ReNew Fund",
+      "scope_hint": "mechanical upgrades; heat pumps; low carbon heating and hot water; district energy",
+      "record_kind": "AGGREGATE_PROGRAM",
+      "audit_file": "research/lifecycle/2026-12-01-cib-targeted-portfolio-audit.json",
+      "source_urls": [
+        "https://www.nervaenergy.com/get-in-touch",
+        "https://cib-bic.ca/en/medias/articles/cib-closes-100-million-loan-with-morguard-to-advance-building-energy-upgrades/"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-002"
+    },
+    {
+      "name": "GDI Integrated Facility Services Retrofits",
+      "location": "Canada-wide; Ontario project sites not identified",
+      "search_name": "GDI Integrated Facility Services Retrofits",
+      "scope_hint": "HVAC modernization; fuel switching; solar; EV charging; energy storage",
+      "record_kind": "AGGREGATE_PROGRAM",
+      "audit_file": "research/lifecycle/2026-12-01-cib-targeted-portfolio-audit.json",
+      "source_urls": [
+        "https://cib-bic.ca/en/projects/clean-energy/gdi-integrated-facility-services-retrofits/"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-003"
+    },
+    {
+      "name": "Enbridge Sustain–Blackstone retrofits",
+      "location": "Ontario",
+      "search_name": "Enbridge Sustain–Blackstone retrofits",
+      "scope_hint": "Deep energy retrofits for large energy users including hospitals, universities and municipalities",
+      "record_kind": "AGGREGATE_PROGRAM",
+      "audit_file": "research/lifecycle/2026-12-01-cib-targeted-portfolio-audit.json",
+      "source_urls": [
+        "https://cib-bic.ca/en/projects/clean-energy/enbridge-sustain-blackstone-retrofits/"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-004"
+    },
+    {
+      "name": "Enwave district energy",
+      "location": "Toronto and Mississauga",
+      "search_name": "Enwave district energy",
+      "scope_hint": "District energy system expansion",
+      "record_kind": "AGGREGATE_PROGRAM",
+      "audit_file": "research/lifecycle/2026-12-01-cib-targeted-portfolio-audit.json",
+      "source_urls": [
+        "https://cib-bic.ca/en/projects/clean-energy/enwave-district-energy/"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-005"
+    },
+    {
+      "name": "Trojan Technologies Group ULC – 026-1196",
+      "location": "Mobile Ontario operations; no fixed new factory site",
+      "search_name": "Trojan Technologies Group ULC",
+      "scope_hint": "Mobile treatment of contaminated water including industrial wastewater",
+      "record_kind": "MONITORING_SIGNAL",
+      "audit_file": "research/lifecycle/2026-12-01-ero-targeted-audit.json",
+      "source_urls": [
+        "https://ero.ontario.ca/notice/026-1196"
+      ],
+      "reported_stage": "PROPOSAL",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-006"
+    },
+    {
+      "name": "Magna International Inc. operating as Presstran Industries – 026-1225",
+      "location": "170 Edward Street, St. Thomas, ON N5P 1G6",
+      "search_name": "Magna International Inc. operating as Presstran Industries",
+      "scope_hint": "Consolidated air approval including new or historically unapproved emission sources; welding, cooling towers, heating and generator",
+      "record_kind": "MONITORING_SIGNAL",
+      "audit_file": "research/lifecycle/2026-12-01-ero-targeted-audit.json",
+      "source_urls": [
+        "https://ero.ontario.ca/notice/026-1225",
+        "https://www.magna.com/company/suppliers"
+      ],
+      "reported_stage": "PROPOSAL",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-007"
+    },
+    {
+      "name": "Ontario Life Sciences Scale-Up Fund June 2026 cohort",
+      "location": "Ontario",
+      "search_name": "Ontario Life Sciences Scale-Up Fund June 2026 cohort",
+      "scope_hint": "Aggregate cohort; remaining individual companies require research",
+      "record_kind": "AGGREGATE_PROGRAM",
+      "audit_file": "research/lifecycle/2026-12-01-ontario-food-life-sciences-audit.json",
+      "source_urls": [
+        "https://news.ontario.ca/en/release/1007649/ontario-supporting-over-1000-good-paying-jobs-in-life-science-sector"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-008"
+    },
+    {
+      "name": "Nestle Canada",
+      "location": "Ontario (site to verify)",
+      "search_name": "Nestle Canada",
+      "scope_hint": "Toronto expansion completed September 16 2026; maintenance only",
+      "record_kind": "MONITORING_SIGNAL",
+      "audit_file": "research/lifecycle/2026-12-01-ontario-food-life-sciences-audit.json",
+      "source_urls": [
+        "https://www.corporate.nestle.ca/en/media/pressreleases/allpressreleases/nestl%C3%A9-canada-invests-over-50-million-grow-strengthen-historic-toronto"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-009"
+    },
+    {
+      "name": "PowerBank first modular data centre",
+      "location": "Ontario, exact site not disclosed in cited announcement",
+      "search_name": "PowerBank first modular data centre",
+      "scope_hint": "PowerBank first modular data centre",
+      "record_kind": "MONITORING_SIGNAL",
+      "audit_file": "research/lifecycle/2026-12-01-private-development-audit.json",
+      "source_urls": [
+        "https://powerbankcorp.com/news/powerbank-announces-first-2-mw-modular-data-center-in-ontario-with-potential-annual-lease-revenue-of-approximately-c-2-million"
+      ],
+      "reported_stage": "Site lease executed; tenant, zoning, permits and financing conditional",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-010"
+    },
+    {
+      "name": "Toronto – Swansea Southport Ellis pumping station study",
+      "location": "Toronto",
+      "search_name": "Toronto – Swansea Southport Ellis pumping station study",
+      "scope_hint": "Swansea Southport Ellis pumping station study",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-011"
+    },
+    {
+      "name": "Toronto – Dufferin paving",
+      "location": "Toronto",
+      "search_name": "Toronto – Dufferin paving",
+      "scope_hint": "Dufferin paving",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-012"
+    },
+    {
+      "name": "Toronto – Dufferin compactor replacement",
+      "location": "Toronto",
+      "search_name": "Toronto – Dufferin compactor replacement",
+      "scope_hint": "Dufferin compactor replacement",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-013"
+    },
+    {
+      "name": "Toronto – Dufferin office building",
+      "location": "Toronto",
+      "search_name": "Toronto – Dufferin office building",
+      "scope_hint": "Dufferin office building",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-014"
+    },
+    {
+      "name": "Toronto – Flood protection phase 4 39-03/04/07/08",
+      "location": "Toronto",
+      "search_name": "Toronto – Flood protection phase 4 39-03/04/07/08",
+      "scope_hint": "Flood protection phase 4 39-03/04/07/08",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-015"
+    },
+    {
+      "name": "Toronto – Flood protection phase 5 38-15/16/17",
+      "location": "Toronto",
+      "search_name": "Toronto – Flood protection phase 5 38-15/16/17",
+      "scope_hint": "Flood protection phase 5 38-15/16/17",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-016"
+    },
+    {
+      "name": "Toronto – Flood protection phase 5 38-10/11/12/22",
+      "location": "Toronto",
+      "search_name": "Toronto – Flood protection phase 5 38-10/11/12/22",
+      "scope_hint": "Flood protection phase 5 38-10/11/12/22",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-017"
+    },
+    {
+      "name": "Toronto – Mimico trunk sewer rehabilitation",
+      "location": "Toronto",
+      "search_name": "Toronto – Mimico trunk sewer rehabilitation",
+      "scope_hint": "Mimico trunk sewer rehabilitation",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-018"
+    },
+    {
+      "name": "Toronto – Casebridge stormwater",
+      "location": "Toronto",
+      "search_name": "Toronto – Casebridge stormwater",
+      "scope_hint": "Casebridge stormwater",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-019"
+    },
+    {
+      "name": "Toronto – Black Creek sewer relief phase 1",
+      "location": "Toronto",
+      "search_name": "Toronto – Black Creek sewer relief phase 1",
+      "scope_hint": "Black Creek sewer relief phase 1",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-020"
+    },
+    {
+      "name": "Toronto – Brimorton road",
+      "location": "Toronto",
+      "search_name": "Toronto – Brimorton road",
+      "scope_hint": "Brimorton road",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-021"
+    },
+    {
+      "name": "Toronto – Hillside watermain",
+      "location": "Toronto",
+      "search_name": "Toronto – Hillside watermain",
+      "scope_hint": "Hillside watermain",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-022"
+    },
+    {
+      "name": "Toronto – Don Mills bridge",
+      "location": "Toronto",
+      "search_name": "Toronto – Don Mills bridge",
+      "scope_hint": "Don Mills bridge",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-023"
+    },
+    {
+      "name": "Toronto – Overlea bridge",
+      "location": "Toronto",
+      "search_name": "Toronto – Overlea bridge",
+      "scope_hint": "Overlea bridge",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-024"
+    },
+    {
+      "name": "Toronto – Highway 27 bridge",
+      "location": "Toronto",
+      "search_name": "Toronto – Highway 27 bridge",
+      "scope_hint": "Highway 27 bridge",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-025"
+    },
+    {
+      "name": "Toronto – Queensway St Clair bridge",
+      "location": "Toronto",
+      "search_name": "Toronto – Queensway St Clair bridge",
+      "scope_hint": "Queensway St Clair bridge",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-026"
+    },
+    {
+      "name": "Toronto – Jane Black Creek bridge",
+      "location": "Toronto",
+      "search_name": "Toronto – Jane Black Creek bridge",
+      "scope_hint": "Jane Black Creek bridge",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-027"
+    },
+    {
+      "name": "Toronto – Bennett bridge",
+      "location": "Toronto",
+      "search_name": "Toronto – Bennett bridge",
+      "scope_hint": "Bennett bridge",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-028"
+    },
+    {
+      "name": "Toronto – Lawrence West Queen Elizabeth Victoria Park watermain",
+      "location": "Toronto",
+      "search_name": "Toronto – Lawrence West Queen Elizabeth Victoria Park watermain",
+      "scope_hint": "Lawrence West Queen Elizabeth Victoria Park watermain",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-029"
+    },
+    {
+      "name": "Toronto – German Mills stormwater",
+      "location": "Toronto",
+      "search_name": "Toronto – German Mills stormwater",
+      "scope_hint": "German Mills stormwater",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-030"
+    },
+    {
+      "name": "Toronto – Humber River Trail sewer",
+      "location": "Toronto",
+      "search_name": "Toronto – Humber River Trail sewer",
+      "scope_hint": "Humber River Trail sewer",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-031"
+    },
+    {
+      "name": "Toronto – Highland Creek stormwater",
+      "location": "Toronto",
+      "search_name": "Toronto – Highland Creek stormwater",
+      "scope_hint": "Highland Creek stormwater",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-032"
+    },
+    {
+      "name": "Toronto – Baby Point sewer",
+      "location": "Toronto",
+      "search_name": "Toronto – Baby Point sewer",
+      "scope_hint": "Baby Point sewer",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-033"
+    },
+    {
+      "name": "Toronto – Keele Valley modular office",
+      "location": "Toronto",
+      "search_name": "Toronto – Keele Valley modular office",
+      "scope_hint": "Keele Valley modular office",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-034"
+    },
+    {
+      "name": "Toronto – Sloane road",
+      "location": "Toronto",
+      "search_name": "Toronto – Sloane road",
+      "scope_hint": "Sloane road",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-035"
+    },
+    {
+      "name": "Toronto – Woodmere Trowell Scott watermain",
+      "location": "Toronto",
+      "search_name": "Toronto – Woodmere Trowell Scott watermain",
+      "scope_hint": "Woodmere Trowell Scott watermain",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-036"
+    },
+    {
+      "name": "Toronto – Conacher Taber Monogram Strathburn watermain",
+      "location": "Toronto",
+      "search_name": "Toronto – Conacher Taber Monogram Strathburn watermain",
+      "scope_hint": "Conacher Taber Monogram Strathburn watermain",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-037"
+    },
+    {
+      "name": "Toronto – King West track and watermain",
+      "location": "Toronto",
+      "search_name": "Toronto – King West track and watermain",
+      "scope_hint": "King West track and watermain",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-038"
+    },
+    {
+      "name": "Toronto – Queen East track and sewer",
+      "location": "Toronto",
+      "search_name": "Toronto – Queen East track and sewer",
+      "scope_hint": "Queen East track and sewer",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-039"
+    },
+    {
+      "name": "Toronto – Warwick Elderwood Hollaman Belfield Denison Thomas Clarkway road",
+      "location": "Toronto",
+      "search_name": "Toronto – Warwick Elderwood Hollaman Belfield Denison Thomas Clarkway road",
+      "scope_hint": "Warwick Elderwood Hollaman Belfield Denison Thomas Clarkway road",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-040"
+    },
+    {
+      "name": "Toronto – Copperfield watermain",
+      "location": "Toronto",
+      "search_name": "Toronto – Copperfield watermain",
+      "scope_hint": "Copperfield watermain",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-041"
+    },
+    {
+      "name": "Toronto – Flood protection 38-09",
+      "location": "Toronto",
+      "search_name": "Toronto – Flood protection 38-09",
+      "scope_hint": "Flood protection 38-09",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-042"
+    },
+    {
+      "name": "Toronto – Flood protection 34-01",
+      "location": "Toronto",
+      "search_name": "Toronto – Flood protection 34-01",
+      "scope_hint": "Flood protection 34-01",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-043"
+    },
+    {
+      "name": "Toronto – Citywide watermain sewer",
+      "location": "Toronto",
+      "search_name": "Toronto – Citywide watermain sewer",
+      "scope_hint": "Citywide watermain sewer",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-044"
+    },
+    {
+      "name": "Toronto – Bellamy Belmuir Eglinton Kingston Scarborough Golf Club Yonge watermain sewer",
+      "location": "Toronto",
+      "search_name": "Toronto – Bellamy Belmuir Eglinton Kingston Scarborough Golf Club Yonge watermain sewer",
+      "scope_hint": "Bellamy Belmuir Eglinton Kingston Scarborough Golf Club Yonge watermain sewer",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-045"
+    },
+    {
+      "name": "Toronto – Brimley sewer",
+      "location": "Toronto",
+      "search_name": "Toronto – Brimley sewer",
+      "scope_hint": "Brimley sewer",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-046"
+    },
+    {
+      "name": "Toronto – Ashbridges nine elevators",
+      "location": "Toronto",
+      "search_name": "Toronto – Ashbridges nine elevators",
+      "scope_hint": "Ashbridges nine elevators",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-047"
+    },
+    {
+      "name": "Toronto – Humber primary digester cleaning",
+      "location": "Toronto",
+      "search_name": "Toronto – Humber primary digester cleaning",
+      "scope_hint": "Humber primary digester cleaning",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-048"
+    },
+    {
+      "name": "Toronto – Wastewater appraisals",
+      "location": "Toronto",
+      "search_name": "Toronto – Wastewater appraisals",
+      "scope_hint": "Wastewater appraisals",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-049"
+    },
+    {
+      "name": "Toronto – Watermain lining",
+      "location": "Toronto",
+      "search_name": "Toronto – Watermain lining",
+      "scope_hint": "Watermain lining",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-050"
+    },
+    {
+      "name": "Toronto – Sewer rehabilitation",
+      "location": "Toronto",
+      "search_name": "Toronto – Sewer rehabilitation",
+      "scope_hint": "Sewer rehabilitation",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-051"
+    },
+    {
+      "name": "Toronto – Garrison Creek and Strachan EA",
+      "location": "Toronto",
+      "search_name": "Toronto – Garrison Creek and Strachan EA",
+      "scope_hint": "Garrison Creek and Strachan EA",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-052"
+    },
+    {
+      "name": "Toronto – Smoke dye testing",
+      "location": "Toronto",
+      "search_name": "Toronto – Smoke dye testing",
+      "scope_hint": "Smoke dye testing",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-053"
+    },
+    {
+      "name": "Toronto – 12 elevators engineering",
+      "location": "Toronto",
+      "search_name": "Toronto – 12 elevators engineering",
+      "scope_hint": "12 elevators engineering",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-054"
+    },
+    {
+      "name": "Toronto – Facility roofing",
+      "location": "Toronto",
+      "search_name": "Toronto – Facility roofing",
+      "scope_hint": "Facility roofing",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-055"
+    },
+    {
+      "name": "Toronto – Humber south primary tank collectors",
+      "location": "Toronto",
+      "search_name": "Toronto – Humber south primary tank collectors",
+      "scope_hint": "Humber south primary tank collectors",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-municipal-capital-audit.json",
+      "source_urls": [
+        "https://www.toronto.ca/wp-content/uploads/2026/05/9630-ECCD-Upcoming-Capital-Projects-May-2026-Release-2026-Only.pdf"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-056"
+    },
+    {
+      "name": "Metrolinx – St. Catharines radio site generator",
+      "location": "St. Catharines",
+      "search_name": "Metrolinx – St. Catharines radio site generator",
+      "scope_hint": "St. Catharines radio site generator",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-metrolinx-procurement-forecast-audit.json",
+      "source_urls": [
+        "https://assets.metrolinx.com/image/upload/v1796151745/Documents/Metrolinx/Procurement_Pipeline_-_Asset_Management_and_Maintenance_Services_26_27.pdf",
+        "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-057"
+    },
+    {
+      "name": "Metrolinx – Ajax, Pickering and Whitby station retrofits",
+      "location": "Durham",
+      "search_name": "Metrolinx – Ajax, Pickering and Whitby station retrofits",
+      "scope_hint": "Ajax, Pickering and Whitby station retrofits",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-metrolinx-procurement-forecast-audit.json",
+      "source_urls": [
+        "https://assets.metrolinx.com/image/upload/v1796151847/Documents/Metrolinx/Procurement_Pipeline_-_Construction_Delivery_Professional_Support_Services_for_Rapid_Transit_and_GO_UP_26_27.pdf",
+        "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-058"
+    },
+    {
+      "name": "Metrolinx – Project delivery vendor framework",
+      "location": "Toronto",
+      "search_name": "Metrolinx – Project delivery vendor framework",
+      "scope_hint": "Project delivery vendor framework",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-metrolinx-procurement-forecast-audit.json",
+      "source_urls": [
+        "https://assets.metrolinx.com/image/upload/v1796151847/Documents/Metrolinx/Procurement_Pipeline_-_Construction_Delivery_Professional_Support_Services_for_Rapid_Transit_and_GO_UP_26_27.pdf",
+        "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-059"
+    },
+    {
+      "name": "Metrolinx – HVAC installation at ten radio facilities",
+      "location": "Multiple sites",
+      "search_name": "Metrolinx – HVAC installation at ten radio facilities",
+      "scope_hint": "HVAC installation at ten radio facilities",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-metrolinx-procurement-forecast-audit.json",
+      "source_urls": [
+        "https://assets.metrolinx.com/image/upload/v1796151745/Documents/Metrolinx/Procurement_Pipeline_-_Asset_Management_and_Maintenance_Services_26_27.pdf",
+        "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-060"
+    },
+    {
+      "name": "Metrolinx – Replacement bus engines",
+      "location": "Mississauga",
+      "search_name": "Metrolinx – Replacement bus engines",
+      "scope_hint": "Replacement bus engines",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-metrolinx-procurement-forecast-audit.json",
+      "source_urls": [
+        "https://assets.metrolinx.com/image/upload/v1796151745/Documents/Metrolinx/Procurement_Pipeline_-_Asset_Management_and_Maintenance_Services_26_27.pdf",
+        "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-061"
+    },
+    {
+      "name": "Metrolinx – Replacement bus transmissions",
+      "location": "Mississauga",
+      "search_name": "Metrolinx – Replacement bus transmissions",
+      "scope_hint": "Replacement bus transmissions",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-metrolinx-procurement-forecast-audit.json",
+      "source_urls": [
+        "https://assets.metrolinx.com/image/upload/v1796151745/Documents/Metrolinx/Procurement_Pipeline_-_Asset_Management_and_Maintenance_Services_26_27.pdf",
+        "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-062"
+    },
+    {
+      "name": "Metrolinx – Rail bridge steel rehabilitation vendor framework",
+      "location": "GTHA",
+      "search_name": "Metrolinx – Rail bridge steel rehabilitation vendor framework",
+      "scope_hint": "Rail bridge steel rehabilitation vendor framework",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-metrolinx-procurement-forecast-audit.json",
+      "source_urls": [
+        "https://assets.metrolinx.com/image/upload/v1796151745/Documents/Metrolinx/Procurement_Pipeline_-_Asset_Management_and_Maintenance_Services_26_27.pdf",
+        "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-063"
+    },
+    {
+      "name": "Metrolinx – Generator inspection and preventive servicing",
+      "location": "Multiple bus facilities",
+      "search_name": "Metrolinx – Generator inspection and preventive servicing",
+      "scope_hint": "Generator inspection and preventive servicing",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-metrolinx-procurement-forecast-audit.json",
+      "source_urls": [
+        "https://assets.metrolinx.com/image/upload/v1796152273/Documents/Metrolinx/Procurement_Pipeline_-_Operations_for_Rapid_Transit_and_GO_UP_26_27.pdf",
+        "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-064"
+    },
+    {
+      "name": "Metrolinx – Plumbing preventive maintenance",
+      "location": "Union Station",
+      "search_name": "Metrolinx – Plumbing preventive maintenance",
+      "scope_hint": "Plumbing preventive maintenance",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-metrolinx-procurement-forecast-audit.json",
+      "source_urls": [
+        "https://assets.metrolinx.com/image/upload/v1796152273/Documents/Metrolinx/Procurement_Pipeline_-_Operations_for_Rapid_Transit_and_GO_UP_26_27.pdf",
+        "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-065"
+    },
+    {
+      "name": "Metrolinx – Lakeshore West station retrofits",
+      "location": "Port Credit, Clarkson, Bronte, Appleby, Burlington",
+      "search_name": "Metrolinx – Lakeshore West station retrofits",
+      "scope_hint": "Lakeshore West station retrofits",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-metrolinx-procurement-forecast-audit.json",
+      "source_urls": [
+        "https://assets.metrolinx.com/image/upload/v1796151847/Documents/Metrolinx/Procurement_Pipeline_-_Construction_Delivery_Professional_Support_Services_for_Rapid_Transit_and_GO_UP_26_27.pdf",
+        "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-066"
+    },
+    {
+      "name": "Metrolinx – Mount Pleasant station renovations",
+      "location": "Brampton",
+      "search_name": "Metrolinx – Mount Pleasant station renovations",
+      "scope_hint": "Mount Pleasant station renovations",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-metrolinx-procurement-forecast-audit.json",
+      "source_urls": [
+        "https://assets.metrolinx.com/image/upload/v1796151847/Documents/Metrolinx/Procurement_Pipeline_-_Construction_Delivery_Professional_Support_Services_for_Rapid_Transit_and_GO_UP_26_27.pdf",
+        "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-067"
+    },
+    {
+      "name": "Metrolinx – Georgetown station and track modifications",
+      "location": "Georgetown",
+      "search_name": "Metrolinx – Georgetown station and track modifications",
+      "scope_hint": "Georgetown station and track modifications",
+      "record_kind": "PACKAGE_FORECAST",
+      "audit_file": "research/lifecycle/2026-12-01-metrolinx-procurement-forecast-audit.json",
+      "source_urls": [
+        "https://assets.metrolinx.com/image/upload/v1796151847/Documents/Metrolinx/Procurement_Pipeline_-_Construction_Delivery_Professional_Support_Services_for_Rapid_Transit_and_GO_UP_26_27.pdf",
+        "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline"
+      ],
+      "reported_stage": "UNKNOWN",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "watch_id": "LW-068"
+    }
+  ],
+  "baseline_updates": [
+    {
+      "project_id": "LC-007",
+      "audit_file": "research/lifecycle/2026-12-01-cib-targeted-portfolio-audit.json",
+      "source_urls": [
+        "https://cib-bic.ca/en/medias/articles/cib-backs-ontario-critical-minerals-mine-with-cad-250-million-investment/"
+      ],
+      "qualification": "AUDIT_UPDATE_REVIEW_ONLY",
+      "publication": false
+    },
+    {
+      "project_id": "LC-099",
+      "audit_file": "research/lifecycle/2026-12-01-ontario-food-life-sciences-audit.json",
+      "source_urls": [
+        "https://www.broccolini.com/en/media/broccolini-selected-to-deliver-major-expansion-for-coke-canada-bottling-in-brampton",
+        "https://news.ontario.ca/en/release/1007050/ontario-welcomes-141-million-investment-in-brampton-from-coca-cola-canada-bottling",
+        "https://www.constructioncanada.net/coke-canada-bottling-begins-brampton-facility-expansion/",
+        "https://renx.ca/broccolini-makes-141m-expansion-to-coke-canada-bottlings-brampton-facility",
+        "https://canada.constructconnect.com/dcn/news/projects/2026/09/coke-canada-broccolini-break-ground-on-major-expansion"
+      ],
+      "qualification": "AUDIT_UPDATE_REVIEW_ONLY",
+      "publication": false
+    }
+  ]
+}
