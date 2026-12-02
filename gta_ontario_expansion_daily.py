@@ -55,24 +55,29 @@ def run(results, workspace, *, not_before=None):
     live_rows=[]
     with tempfile.TemporaryDirectory(prefix="ontario-gis-intake-") as tmp:
         live=lane("Ottawa_live","gta_ontario_ottawa_kingston_pilot.py",
-                  ["--output",tmp,"--authorized-city","Ottawa","--authorized-city","Kingston","--authorized-city","Welland"])
-        for city in ("Ottawa","Kingston","Welland"):
-            item=live.get(city,{})
-            status[city]["live_result"]=item
+                  ["--output",tmp,"--authorized-city","Ottawa","--authorized-city","Kingston","--authorized-city","Kingston permits","--authorized-city","Welland"])
+        for source in ("Ottawa","Kingston","Kingston permits","Welland"):
+            city="Kingston" if source=="Kingston permits" else source
+            item=live.get(source,{})
+            status[city].setdefault("live_source_results",{})[source]=item
+            if source!="Kingston permits":
+                status[city]["live_result"]=item
             try:
                 if item.get("status")=="OK" and type(item.get("source_rows")) is int and item["source_rows"]>0:
-                    rows=json.loads((Path(tmp)/(city.upper()+"_PLANNING_RESEARCH_ONLY.json")).read_text(encoding="utf-8"))
+                    rows=json.loads((Path(tmp)/(source.upper()+"_PLANNING_RESEARCH_ONLY.json")).read_text(encoding="utf-8"))
                     if not isinstance(rows,list) or any(not isinstance(r,dict) or r.get("city")!=city or r.get("publication") is not False for r in rows):
                         raise ValueError("Invalid GIS review output")
                     live_rows.extend(rows)
                     status[city].update(status="LIVE_RECORDS_RETRIEVED_REVIEW_ONLY",live_collection=True,
-                        source_rows=item["source_rows"],commercial_candidates=item.get("commercial_candidates",0),
-                        scope_verification_queue=item.get("scope_verification_queue",0))
-                else:
+                        source_rows=status[city].get("source_rows",0)+item["source_rows"],
+                        commercial_candidates=status[city].get("commercial_candidates",0)+item.get("commercial_candidates",0),
+                        scope_verification_queue=status[city].get("scope_verification_queue",0)+item.get("scope_verification_queue",0))
+                elif not status[city]["live_collection"]:
                     status[city]["status"]="LIVE_ATTEMPT_HELD_OR_EMPTY"
             except (OSError,ValueError,TypeError) as exc:
                 errors.append({"city":city,"error":str(exc)[:200]})
-                status[city]["status"]="LIVE_OUTPUT_INVALID"
+                if not status[city]["live_collection"]:
+                    status[city]["status"]="LIVE_OUTPUT_INVALID"
     write(out/"EXPANSION_LIVE_RECORDS_REVIEW_ONLY.json",live_rows)
     # Supplemental regional records are reference-only and never counted as full local coverage.
     regional=lane("Durham_planning_reference","gta_staged_durham_sources.py",
@@ -115,7 +120,9 @@ def run(results, workspace, *, not_before=None):
             doc_args.extend([flag,root/filename])
     all_documents=lane("all_municipal_documents","gta_ontario_municipal_document_collector.py",doc_args)
     document_enrichment={}
-    if all_documents.get("configured_municipalities")==51:
+    if all_documents.get("configured_municipalities")==51 or not_before is not None:
+        # Current captured PDFs are an independent source, even if the shared
+        # document index collector crashed. The capture reuse gate remains.
         enrichment_args=list(doc_args)
         if not_before is not None:
             enrichment_args.extend(["--results",results,"--not-before",not_before])

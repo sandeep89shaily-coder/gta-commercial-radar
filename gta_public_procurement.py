@@ -18,6 +18,8 @@ from toronto_current_open_ckan import API, DATASET
 
 INVENTORY = "GTA_RADAR_PUBLIC_PROCUREMENT.csv"
 FIVE_DAY = "GTA_RADAR_PUBLIC_PROCUREMENT_FIVE_DAY.csv"
+COMMERCIAL_INVENTORY = "GTA_RADAR_PUBLIC_PROCUREMENT_COMMERCIAL_INVENTORY.csv"
+COMMERCIAL_FIVE_DAY = "GTA_RADAR_PUBLIC_PROCUREMENT_COMMERCIAL_FIVE_DAY.csv"
 STATUS = "GTA_RADAR_PUBLIC_PROCUREMENT_STATUS.json"
 STATE = "GTA_RADAR_PUBLIC_PROCUREMENT_STATE.json"
 CANADA_BASE = "https://canadabuys.canada.ca/opendata/pub/"
@@ -34,13 +36,31 @@ EQUIPMENT = re.compile(
     r"water treatment|wastewater|dust collect(?:or|ion)|scrubbers?|"
     r"industrial refrigeration|industrial equipment|lift stations?|forklifts?|"
     r"boom lifts?|scissor lifts?|cranes?|hoists?)\b", re.I)
+COMMERCIAL_WORK = re.compile(
+    r"\b(?:construct(?:ion|or)|roof(?:ing| replacement| repairs?)|electrical|mechanical|"
+    r"plumbing|fire protection|fire alarm|life safety|demolition|renovation|"
+    r"fit.out|building envelope|sewer|watermain|stormwater|drainage|"
+    r"bridge rehabilitation|civil works|site servicing|SCADA|"
+    r"building maintenance|facility maintenance|facilities maintenance|"
+    r"general contractor|trade contractor|commissioning)\b", re.I)
+ADVANCE_NOTICE = re.compile(
+    r"\b(?:advance procurement notice|advance notice|advance contract award notice|"
+    r"request for information|request for expressions? of interest|ACAN|APN|RFI|RFEI)\b",re.I)
+
+def scope_lane(text, expanded=False):
+    if EQUIPMENT.search(text):
+        return "EQUIPMENT"
+    if expanded and COMMERCIAL_WORK.search(text):
+        return "COMMERCIAL_INFRASTRUCTURE"
+    return ""
+
 FIELDS = (
     "source", "record_id", "solicitation_id", "buyer", "city", "delivery_region",
     "title", "scope", "category", "notice_type", "commodity_codes", "supplier",
     "amount", "currency", "publication_date", "amendment_number", "amendment_date", "closing_at",
     "award_date", "award_notice_date", "source_status", "source_url", "source_url_basis",
     "source_event_date", "source_event_type", "first_observed_on", "observed_on",
-    "procurement_state", "in_new_notices_feed",
+    "procurement_state", "in_new_notices_feed", "scope_lane",
 )
 
 
@@ -106,7 +126,7 @@ def _toronto_rows(dataset, download, required):
     return _csv_rows(download(url), required), identity, str(snapshot or "")
 
 
-def _toronto(dataset, download, day):
+def _toronto(dataset, download, day, *, expanded=False):
     is_award = dataset == TORONTO_AWARDS
     required = {"Document Number", "Solicitation Document Description", "Division"}
     required.update({"Award"} if is_award else {"Issue Date", "Submission Deadline"})
@@ -115,13 +135,14 @@ def _toronto(dataset, download, day):
     for row in rows:
         doc = _text(row["Document Number"]).removeprefix("Doc-")
         scope = _text(row["Solicitation Document Description"])
-        if not re.fullmatch(r"\d{8,12}", doc) or not EQUIPMENT.search(scope):
+        lane = scope_lane(scope, expanded)
+        if not re.fullmatch(r"\d{8,12}", doc) or not lane:
             continue
         source_url = API + "datastore_search?" + urlencode({
             "resource_id": resource, "filters": json.dumps({"Document Number": row["Document Number"]}),
             "limit": 20,
         })
-        base = dict(source="TORONTO_BIDS", solicitation_id=doc, buyer=TORONTO_ORG,
+        base = dict(source="TORONTO_BIDS", solicitation_id=doc, buyer=TORONTO_ORG, scope_lane=lane,
                     city="Toronto", delivery_region="Toronto", title=scope[:230], scope=scope[:1400],
                     category=_text(row.get("Division")), notice_type=_text(row.get("RFx (Solicitation) Type")),
                     source_url=source_url, source_url_basis="OFFICIAL_EXACT_DOCUMENT_NUMBER_LOOKUP")
@@ -149,7 +170,7 @@ def _toronto(dataset, download, day):
     return results, snapshot
 
 
-def _canada(filename, download, is_award=False, provinces=("Ontario",)):
+def _canada(filename, download, is_award=False, provinces=("Ontario",), *, expanded=False):
     url = CANADA_BASE + filename
     required = {"referenceNumber-numeroReference", "title-titre-eng", "solicitationNumber-numeroSollicitation",
                 "publicationDate-datePublication", "regionsOfDelivery-regionsLivraison-eng"}
@@ -166,13 +187,14 @@ def _canada(filename, download, is_award=False, provinces=("Ontario",)):
         description = _text(row.get("awardDescription-descriptionAttribution-eng" if is_award
                                     else "tenderDescription-descriptionAppelOffres-eng"))
         category = _text(row.get("unspscDescription-eng"))
-        if not EQUIPMENT.search(" ".join((title, category, description[:1200]))):
+        lane = scope_lane(" ".join((title, category, description[:1200])), expanded)
+        if not lane:
             continue
         linked = urlsplit(_text(row.get("noticeURL-URLavis-eng")))
         native = (linked.scheme == "https" and linked.netloc == "canadabuys.canada.ca"
                   and linked.path.startswith("/en/tender-opportunities/tender-notice/"))
         results.append(dict(
-            source="CANADABUYS", record_id=number,
+            source="CANADABUYS", record_id=number, scope_lane=lane,
             solicitation_id=_text(row["solicitationNumber-numeroSollicitation"]),
             buyer=_text(row.get("contractingEntityName-nomEntitContractante-eng")),
             city=" / ".join(matched) + " (site unverified)", delivery_region=region, title=title[:230],
@@ -216,12 +238,13 @@ def run(results, *, today=None, download=_download, provinces=("Ontario",), incl
     year = day.year if day.month >= 4 else day.year - 1
     annual = [f"{y}-{y+1}-awardNotice-avisAttribution.csv"
               for y in range(year - (day.month == 4 and day.day <= 4), year + 1)]
+    expanded = tuple(provinces) == ("Ontario",)
     sources = {
-        "TORONTO_OPEN": lambda: _toronto(DATASET, download, day),
-        "TORONTO_AWARDS": lambda: _toronto(TORONTO_AWARDS, download, day),
-        "CANADABUYS_NEW": lambda: _canada(CANADA_NEW, download, provinces=provinces),
-        "CANADABUYS_OPEN": lambda: _canada(CANADA_OPEN, download, provinces=provinces),
-        **{f"CANADABUYS_AWARDS_{name[:9]}": lambda name=name: _canada(name, download, True, provinces=provinces)
+        "TORONTO_OPEN": lambda: _toronto(DATASET, download, day, expanded=expanded),
+        "TORONTO_AWARDS": lambda: _toronto(TORONTO_AWARDS, download, day, expanded=expanded),
+        "CANADABUYS_NEW": lambda: _canada(CANADA_NEW, download, provinces=provinces, expanded=expanded),
+        "CANADABUYS_OPEN": lambda: _canada(CANADA_OPEN, download, provinces=provinces, expanded=expanded),
+        **{f"CANADABUYS_AWARDS_{name[:9]}": lambda name=name: _canada(name, download, True, provinces=provinces, expanded=expanded)
            for name in annual},
     }
     if not include_toronto:
@@ -233,7 +256,8 @@ def run(results, *, today=None, download=_download, provinces=("Ontario",), incl
         for name, future in pending.items():
             try:
                 data[name], snapshot = future.result()
-                health[name] = {"status": "COLLECTED", "industrial_rows": len(data[name]),
+                health[name] = {"status": "COLLECTED", "industrial_rows": sum(r.get("scope_lane","EQUIPMENT")=="EQUIPMENT" for r in data[name]),
+                                "commercial_scope_rows": len(data[name]),
                                 "publisher_snapshot_metadata": snapshot}
                 if snapshot and not _recent(day, snapshot):
                     health[name]["status"] = "STALE_SNAPSHOT"
@@ -313,13 +337,35 @@ def run(results, *, today=None, download=_download, provinces=("Ontario",), incl
             open_rows.append(row)
             if trusted and closes > day and _recent(day, event_date):
                 fresh_rows.append(row)
+    # Broad commercial intake is a separate review-only output; existing
+    # equipment release gates and western pilot scope stay unchanged.
+    def advance(row):
+        return bool(ADVANCE_NOTICE.search(" ".join((row.get("title",""),row.get("notice_type","")))))
+    def commercial_row(row):
+        return dict(row,procurement_state="ADVANCE_OR_INFORMATION_NOTICE_NOT_OPEN_BID"
+                    if advance(row) and row["procurement_state"]!="AWARD_RECORDED" else row["procurement_state"])
+    if expanded:
+        _write_csv(root / COMMERCIAL_INVENTORY, [commercial_row(r) for r in open_rows + award_rows])
+        _write_csv(root / COMMERCIAL_FIVE_DAY, [commercial_row(r) for r in sorted(fresh_rows,key=lambda r:r["source_event_date"],reverse=True)])
+    commercial_count=len(fresh_rows) if expanded else 0
+    commercial_open_count=len(open_rows) if expanded else 0
+    commercial_award_count=len(award_rows) if expanded else 0
+    advance_count=sum(advance(r) for r in fresh_rows) if expanded else 0
+    open_rows=[r for r in open_rows if r.get("scope_lane","EQUIPMENT")=="EQUIPMENT"]
+    award_rows=[r for r in award_rows if r.get("scope_lane","EQUIPMENT")=="EQUIPMENT"]
+    fresh_rows=[r for r in fresh_rows if r.get("scope_lane","EQUIPMENT")=="EQUIPMENT" and not advance(r)]
     _write_csv(root / INVENTORY, open_rows + award_rows)
     _write_csv(root / FIVE_DAY, sorted(fresh_rows, key=lambda row: row["source_event_date"], reverse=True))
     _write_json(state_path, {"tenders": next_state, "awarded_identities": sorted(prior_awards.items())})
     summary = {"status": "COLLECTED" if all(h["status"] == "COLLECTED" for h in health.values())
                else "PARTIAL_PUBLIC_PROCUREMENT_COLLECTION", "as_of": stamp, "sources": health,
                "open_snapshot_rows": len(open_rows), "recent_awards": len(award_rows),
-               "five_day_review_rows": len(fresh_rows), "paid_calls": 0, "publication_approved": False}
+               "five_day_review_rows": len(fresh_rows), "commercial_review_only_five_day_rows":commercial_count,
+               "commercial_review_only_open_snapshot_rows":commercial_open_count,
+               "commercial_review_only_awards":commercial_award_count,
+               "commercial_advance_or_information_notices":advance_count,
+               "commercial_output":COMMERCIAL_FIVE_DAY if expanded else "",
+               "paid_calls": 0, "publication_approved": False}
     _write_json(root / STATUS, summary)
     return summary
 

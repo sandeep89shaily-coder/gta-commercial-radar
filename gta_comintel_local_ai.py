@@ -18,6 +18,7 @@ QUERIES = (
 )
 INPUTS = ("GTA_RADAR_FRESH_GENERAL_RESEARCH_ALL.csv",
           "GTA_RADAR_FRESH_EQUIPMENT_RESEARCH_ALL.csv")
+PROCUREMENT_INPUT = "GTA_RADAR_PUBLIC_PROCUREMENT_COMMERCIAL_FIVE_DAY.csv"
 FIELDS = ("city", "address_or_company_site_unverified", "project_or_company",
           "source_project_id", "scope", "source_event_date",
           "source_event_date_basis", "stage", "source_url",
@@ -45,7 +46,7 @@ def safe_url(value):
 
 def source_rows(results, day, not_before=None):
     rows, seen = [], set()
-    for name in INPUTS:
+    for name in (*INPUTS, PROCUREMENT_INPUT):
         p = results / name
         if not p.is_file() or p.is_symlink():
             continue
@@ -54,6 +55,21 @@ def source_rows(results, day, not_before=None):
             continue
         with p.open(encoding="utf-8-sig", newline="") as f:
             for row in csv.DictReader(f):
+                if name == PROCUREMENT_INPUT:
+                    if row.get("observed_on")!=day.isoformat() or not row.get("record_id"):
+                        continue
+                    # Public solicitation organization is an issuer, not a
+                    # verified site operator or individual buying authority.
+                    row=dict(city=row.get("city",""),
+                             project_or_company=row.get("title",""),
+                             source_project_id="PROCUREMENT:"+row.get("source","")+":"+row["record_id"],
+                             scope=row.get("scope",""),
+                             source_event_date=row.get("source_event_date",""),
+                             source_event_date_basis=row.get("source_event_type",""),
+                             stage=row.get("procurement_state",""),
+                             source_url=row.get("source_url",""),
+                             source_url_basis=row.get("source_url_basis",""),
+                             company_source_claim=row.get("buyer",""))
                 try:
                     event = dt.date.fromisoformat(row.get("source_event_date") or "")
                 except ValueError:
@@ -77,6 +93,7 @@ def source_rows(results, day, not_before=None):
 
 EXPANSION_INPUT = "ONTARIO_EXPANSION_REVIEW/EXPANSION_LIVE_RECORDS_REVIEW_ONLY.json"
 EXPANSION_DATE_FIELDS = {"Ottawa": ("APPLICATION_DATE","OBJECT_CURRENT_STATUS_DATE"),
+                         "Kingston": ("PUBLIC_MEETING_DATE","DATE_APPLICATION","DATE_ISSUE"),
                          "Welland": ("DateRecd",)}
 def expansion_rows(results, day, report, not_before=None):
     """Select recent source events, never imply first publication or buyer readiness."""
@@ -132,7 +149,7 @@ def expansion_rows(results, day, report, not_before=None):
         if not ident or not safe_url(url):
             stats["held"]+=1
             continue
-        identity=(city,ident)
+        identity=(city,item.get("identity_state",""),ident)
         if identity in seen:
             stats["held"]+=1
             continue
@@ -261,6 +278,7 @@ def run(results, output, key=None, day=None, not_before=None, call=post, expansi
                             source_status="DOCUMENT_VERIFICATION_TASK_ONLY",publication=False))
         status["municipal_document_rows"]=len(documents)
         status["base_radar_rows"]=len(radar)
+        status["procurement_review_rows"]=sum(r.get("input_file")==PROCUREMENT_INPUT for r in radar)
         for row in extra:
             row["id"]="R"+str(len(radar)+1)
             radar.append(row)

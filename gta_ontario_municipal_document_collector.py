@@ -162,7 +162,7 @@ def run(output, approvals, *, extra=(), fetcher=None, extractor=extract_pdf, now
                  "changed_documents":0,"text_documents":0,"ocr_pages":0,
                  "errors":0,"publication":False,"local_application_coverage":False}
               for c in CITIES}
-    reports={};pending=[];seen_content=set()
+    reports={};pending=[];seen_content=set();permission_tasks=[]
     fetcher=fetcher or Fetcher()
     for key,meta in sources.items():
         city=meta["city"];s=statuses[city];s["sources"]+=1
@@ -171,6 +171,9 @@ def run(output, approvals, *, extra=(), fetcher=None, extractor=extract_pdf, now
                   discovered=0,document_permission_required=0,errors=[])
         reports[key]=item
         if not permitted_source(meta,ap):
+            permission_tasks.append(dict(city=city,source_id=key,index_url=meta["url"],
+                permission_type="INDEX_ACCESS_AND_REUSE",requested_url=meta["url"],
+                status="PUBLISHER_PERMISSION_OR_LICENCE_EVIDENCE_REQUIRED",publication=False))
             continue
         s["approved"]+=1
         try:
@@ -190,7 +193,11 @@ def run(output, approvals, *, extra=(), fetcher=None, extractor=extract_pdf, now
                 continue
             visited.add(url)
             if not allowed_document(url,ap):
-                item["document_permission_required"]+=1;continue
+                item["document_permission_required"]+=1
+                permission_tasks.append(dict(city=city,source_id=key,index_url=meta["url"],
+                    permission_type="DOCUMENT_FETCH_AND_INTERNAL_REUSE",requested_url=url,title=title,
+                    status="PUBLISHER_PERMISSION_OR_LICENCE_EVIDENCE_REQUIRED",publication=False))
+                continue
             attempts+=1
             try:
                 raw,mime=fetcher(url,MAX_BYTES)
@@ -248,8 +255,13 @@ def run(output, approvals, *, extra=(), fetcher=None, extractor=extract_pdf, now
             "INDEX_PERMISSION_REQUIRED" if not s["approved"] else "NO_DOCUMENT_CONTENT_RETRIEVED")
     write(ledger_path,ledger)
     write(out/"DOCUMENT_REVIEW_QUEUE.json",pending)
+    # Explicit, unsent access worklist. No grants are inferred from public
+    # availability. Dedup exact source/URL; retain all held candidates.
+    permission_tasks=list({(r["source_id"],r["requested_url"],r["permission_type"]):r for r in permission_tasks}.values())
+    write(out/"DOCUMENT_PERMISSION_WORKLIST.json",permission_tasks)
     summary=dict(configured_municipalities=len(CITIES),registered_sources=len(sources),
         municipalities=list(statuses.values()),sources=reports,new_or_changed_documents=len(pending),
+        permission_tasks=len(permission_tasks),permission_worklist="DOCUMENT_PERMISSION_WORKLIST.json",
         publication=False,verified_projects=0,verified_buyers=0,
         qwen_status="REVIEW_QUEUE_ONLY_NOT_CONNECTED",ocr_status="PENDING_NOT_RUN")
     write(out/"MUNICIPAL_DOCUMENT_STATUS.json",summary)
