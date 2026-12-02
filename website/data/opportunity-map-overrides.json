@@ -166,6 +166,16 @@
       "map_source_url": "https://mapcarta.com/N383433075",
       "expected_address": "Bravo, Assembly Park, South Vaughan Metropolitan Centre",
       "expected_city": "Vaughan"
+    },
+    "ontario-ero:026-1141": {
+      "map_latitude": 43.519777,
+      "map_longitude": -79.620974,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate site location from ERO notice map link; not a precise installation coordinate.",
+      "map_source_name": "ERO approximate activity point",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1141",
+      "expected_address": "1639 Lakeshore Road West",
+      "expected_city": "Mississauga"
     }
   }
 }

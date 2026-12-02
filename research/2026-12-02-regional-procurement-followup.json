@@ -1,0 +1,290 @@
+{
+  "as_of": "2026-12-02",
+  "window": [
+    "2026-11-28",
+    "2026-12-02"
+  ],
+  "records": [
+    {
+      "city": "Mississauga",
+      "id": "ERO 026-1141",
+      "company": "Indwell Community Homes",
+      "address": "1639 Lakeshore Road West",
+      "date": "2026-11-30",
+      "scope": "Creekside Apartments, four storeys, 51 units per Peel (developer page says 50), under construction since June 2025. Proposed risk-management obligations include soil barriers, vapour protection, protected utility trenches and groundwater/sub-slab monitoring. Risk assessment accepted Oct 1; new notice is a proposed certificate, not a new award.",
+      "contact": "Graham Cubitt, listed Director of Projects & Development",
+      "phone": "1-866-529-0454 (main office)",
+      "email": "info@indwell.ca (general office)",
+      "map": {
+        "lat": 43.519777,
+        "lon": -79.620974,
+        "precision": "site_vicinity"
+      },
+      "sources": [
+        "https://ero.ontario.ca/notice/026-1141",
+        "https://peelregion.ca/business/housing-development/creekside-apartments",
+        "https://indwell.ca/about-us/",
+        "https://indwell.ca/contact/",
+        "https://indwell.ca/projects/1639-lakeshore-road-west/"
+      ],
+      "status": "Candidate for independent factual public summary; no open package or buyer confirmation."
+    },
+    {
+      "city": "Brampton",
+      "id": "2026-210T / 23-2465",
+      "company": "Peel Region",
+      "address": "Spring Creek trunk sewer, Cloverdale Drive to Steeles Avenue East",
+      "date": "2026-11-30",
+      "deadline": "2026-12-21 12:00 ET (secondary listing)",
+      "scope": "Rehabilitation of sanitary sewer and maintenance holes, including municipal rights-of-way and easements; specific repair method and quantities not confirmed. Project office independently verified.",
+      "contact": null,
+      "phone": "905-791-7800 ext 4409 (engineering); ext 4303 (procurement)",
+      "email": "procurement@peelregion.ca",
+      "sources": [
+        "https://peelregion.ca/construction/project-23-2465",
+        "https://peelregion.ca/business/procurement/how-do-business-us",
+        "https://muniserv.ca/rfps/cd13a746-66ba-4255-932e-8b31c61a672d",
+        "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/cd13a746-66ba-4255-932e-8b31c61a672d"
+      ],
+      "status": "HOLD: exact buyer portal inaccessible; named tender officer and independent fresh event evidence/rights not established."
+    },
+    {
+      "city": "Peel Region",
+      "id": "2026-620T",
+      "company": "Peel Region / Peel Regional Police",
+      "date": "2026-12-01",
+      "deadline": "2027-01-12 (secondary listing)",
+      "scope": "Preventive and reactive fire/life safety systems maintenance at police facilities; site list and equipment schedule not verified.",
+      "contact": null,
+      "phone": "905-791-7800 ext 4303 (procurement)",
+      "email": "procurement@peelregion.ca",
+      "sources": [
+        "https://muniserv.ca/rfps/024a926d-cab6-4d46-b2b3-930177d8d5a6",
+        "https://www.cleat.ai/government/agencies/region-of-peel-b8k3?tab=opportunities",
+        "https://peelregion.ca/business/procurement/how-do-business-us"
+      ],
+      "status": "HOLD: original notice, procurement name, sites and permitted publication evidence missing."
+    },
+    {
+      "city": "Peel Region",
+      "id": "2026-460T",
+      "company": "Peel Region",
+      "date": "2026-11-30",
+      "deadline": "2027-01-07 12:00 ET (secondary listing)",
+      "scope": "Trenchless local sanitary sewer repairs and sealing, project 2025-2300G, multiple locations; exact methods and quantities not verified.",
+      "contact": null,
+      "phone": "905-791-7800 ext 4303 (procurement)",
+      "email": "procurement@peelregion.ca",
+      "sources": [
+        "https://muniserv.ca/rfps/340f96d7-8360-4e95-bf48-1bbc6e028e1f",
+        "https://bidscopeai.com/opportunities/907dd072-0597-44e4-a3b5-3705c6a57173",
+        "https://peelregion.ca/business/procurement/how-do-business-us"
+      ],
+      "status": "HOLD: named officer, source permissions and official detail."
+    },
+    {
+      "city": "London",
+      "id": "APN_86183 / MX-243100918262",
+      "company": "Defence Construction Canada",
+      "address": "London, Ontario (program site)",
+      "date": "2026-11-30",
+      "deadline": "2026-12-30 (time conflicts among secondary sources)",
+      "scope": "Advance procurement notice for construction management. Long-term phased building and utility renewal; not a request for bids. Exact packages and schedule not established.",
+      "contact": "Allanah O'Doherty, procurement specialist (secondary notice)",
+      "phone": "519-660-5149 (DCC London office)",
+      "email": "Allanah.O’Doherty@dcc-cdc.gc.ca (secondary display; confirm actual spelling before sending)",
+      "sources": [
+        "https://canadabuys.canada.ca/en/tender-opportunities?current_tab=c&items_per_page=50&order=award_ifnot_amended&sort=desc&words=Wolseley+Canada+Inc",
+        "https://govbidalerts.org/procurements/92b1b54d-bffd-4f9c-b77e-e2c8239c4d2b",
+        "https://govmarket.ca/tender/construction-management-services-wolseley-barracks-site-enhancement-program-london-on",
+        "https://www.dcc-cdc.gc.ca/contact",
+        "https://open.canada.ca/data/en/dataset/6abd20d4-7a1c-4b38-baa2-9525d0bb2fd2"
+      ],
+      "status": "HOLD: CanadaBuys index confirms date/title, but exact official record not retrieved and not in uploaded procurement CSV; open dataset route identified. No exact site pin for military facility."
+    },
+    {
+      "city": "Kitchener",
+      "id": "T2026-248 / PQ2025-25",
+      "company": "Region of Waterloo",
+      "date": "2026-12-01",
+      "deadline": "2026-12-22 14:00 ET",
+      "scope": "Replacement of five roof sections with two-ply modified bitumen assemblies at GRT Strasburg operations centre; restricted to previously qualified prime contractors. Bothwell-Accurate is one listed firm; full list not confirmed.",
+      "contact": "Ifeyinwa Okoli (secondary tender; same email corroborated by separate official tender)",
+      "phone": "519-575-4400 (regional switchboard)",
+      "email": "iokoli@regionofwaterloo.ca",
+      "sources": [
+        "https://muniserv.ca/rfps/82241ec2-b28e-4208-86e0-fdcb54e4eda8",
+        "https://bidscopeai.com/opportunities/aed6cd4b-b6ee-400e-a05c-11a70d55025e",
+        "https://regionofwaterloo.bidsandtenders.ca/Module/Tenders/fr/Tender/Detail/f30dc11c-479a-49a6-8f33-e45a6ab6ced6",
+        "https://www.regionofwaterloo.ca/government-and-council/contact-us/"
+      ],
+      "status": "HOLD: exact official tender/eligibility list and reuse rights. Subcontracting route only for firms not prequalified."
+    },
+    {
+      "city": "Wellesley",
+      "id": "G2G Rail Trail pedestrian bridge",
+      "company": "Region of Waterloo",
+      "date": "2026-12-01 (previous shortlist; exact qualification notice not independently recovered)",
+      "deadline": "2026-12-22 (previous shortlist)",
+      "scope": "Pedestrian/cycling bridge over Conestogo River. Official project page confirms project and design stage; contractor qualification event remains unverified.",
+      "contact": null,
+      "phone": "519-575-4400 (regional switchboard)",
+      "email": "regionalinquiries@regionofwaterloo.ca",
+      "sources": [
+        "https://www.regionofwaterloo.ca/programs-and-services/roads-and-transportation/road-construction/construction-projects/g2g-rail-trail-pedestrian-bridge/",
+        "https://www.regionofwaterloo.ca/careers-and-engagement/feedback-and-complaints/"
+      ],
+      "status": "HOLD: named project contact, official qualification notice and date."
+    },
+    {
+      "city": "Hamilton",
+      "id": "C13-26-26",
+      "company": "City of Hamilton",
+      "address": "Sir Allan MacNab Recreation Centre and Park, 145 Magnolia Drive (site association, contract footprint unconfirmed)",
+      "date": "2026-11-30",
+      "deadline": "2027-01-05 15:00 ET",
+      "scope": "Removal and replacement of recreational courts. Full bid scope and specifications not accessible.",
+      "contact": "Natasha Hillman (secondary listing)",
+      "phone": "905-546-2489 (city switchboard)",
+      "email": "natasha.hillman@hamilton.ca",
+      "sources": [
+        "https://hamilton.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/823f4115-8501-4796-b2a2-2b8e9a92af2b",
+        "https://muniserv.ca/rfps/823f4115-8501-4796-b2a2-2b8e9a92af2b",
+        "https://bidscopeai.com/opportunities/2e851fc0-670f-4d6f-98f2-d76185b9ddfe",
+        "https://www.hamilton.ca/people-programs/public-health/environmental-health-hazards/heat-warnings-heat-related-illness",
+        "https://www.hamilton.ca/build-invest-grow/buying-selling-city/bids-and-tenders/medium-term-finance-procurement-solution"
+      ],
+      "status": "HOLD: exact official notice inaccessible and contact/rights not independently confirmed."
+    },
+    {
+      "city": "Niagara Falls",
+      "id": "2026-T-180",
+      "company": "Niagara Region",
+      "address": "6811 Reixinger Road",
+      "date": "2026-11-30",
+      "deadline": "2026-12-30 14:00 ET",
+      "scope": "Demolition works. Detailed scope and bid security must be confirmed in the official tender.",
+      "contact": "Riley Timmers (secondary listing)",
+      "phone": "905-980-6000 (regional switchboard)",
+      "email": "riley.timmers@niagararegion.ca",
+      "sources": [
+        "https://niagararegion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/1c67280f-ecba-4289-8459-f4476f4fb1a0",
+        "https://muniserv.ca/rfps/1c67280f-ecba-4289-8459-f4476f4fb1a0",
+        "https://bidscopeai.com/opportunities/d30ee21f-7e67-4489-aa5b-8edbf688b3fb",
+        "https://www.niagararegion.ca/government/departments/office-of-the-deputy-cao.aspx"
+      ],
+      "status": "HOLD: primary detail and reuse rights, exact contact and geocode."
+    },
+    {
+      "city": "Halton Region",
+      "id": "27-020",
+      "company": "Halton District School Board",
+      "date": "2026-12-01",
+      "deadline": "2027-01-08 14:00 ET",
+      "scope": "Electrical contractor vendor-of-record qualification, not individual guaranteed work.",
+      "contact": null,
+      "phone": null,
+      "email": "contact@hdsb.ca (general)",
+      "sources": [
+        "https://muniserv.ca/rfps/faa075e0-fdba-4f67-bfad-5997a6ceea8a",
+        "https://www.hdsb.ca/our-board/departments/business-services/purchasing/",
+        "https://www.hdsb.ca/our-board/contact-us/"
+      ],
+      "status": "HOLD: named officer, telephone, source rights."
+    },
+    {
+      "city": "Halton Region",
+      "id": "27-021",
+      "company": "Halton District School Board",
+      "date": "2026-12-01",
+      "scope": "Mechanical contractor vendor-of-record qualification, not a guaranteed contract.",
+      "contact": null,
+      "phone": null,
+      "email": "contact@hdsb.ca",
+      "sources": [
+        "https://muniserv.ca/rfps/b222ceba-14e1-47d9-bbac-287eebbc2294",
+        "https://www.hdsb.ca/our-board/departments/business-services/purchasing/"
+      ],
+      "status": "HOLD: exact official notice, deadline, named officer, rights."
+    },
+    {
+      "city": "Newmarket",
+      "id": "RFTC-1313-24",
+      "company": "York Region",
+      "address": "17150 Yonge Street",
+      "date": "2026-12-01",
+      "deadline": "2026-12-16 13:00 ET",
+      "scope": "Vaccine depot expansion at P1 level. Official portal index lists open status; detailed refrigeration and building systems requirements not recovered.",
+      "contact": null,
+      "phone": null,
+      "email": null,
+      "sources": [
+        "https://york.bidsandtenders.ca/Module/",
+        "https://tenderpipe.com/tender/rftc-1313-24-construction-of-vaccine-depot-expansion-at-17150-yonge-street-c3a2d0e7/"
+      ],
+      "status": "HOLD: specific contact, permitted source, complete scope."
+    },
+    {
+      "city": "Richmond Hill",
+      "id": "RFTC-3980-26",
+      "company": "York Region",
+      "address": "Bathurst Street, Elgin Mills Road to 770 Woodland Acres Crescent",
+      "date": "2026-12-01",
+      "deadline": "2027-01-22 13:00 ET",
+      "scope": "Segment 1 ductile iron watermain rehabilitation. Exact methods and quantities not recovered.",
+      "contact": null,
+      "phone": null,
+      "email": null,
+      "sources": [
+        "https://bidscopeai.com/opportunities/99c73040-3401-451e-bb7e-c3c4734108c7",
+        "https://opportunities.bidsandtenders.com/?dir=DESC&page=1&pageSize=25&sort=Organization&status=Open"
+      ],
+      "status": "HOLD: named contact, source rights and exact official detail."
+    },
+    {
+      "city": "St. Thomas",
+      "id": "2026-069",
+      "company": "City of St. Thomas",
+      "date": "2026-12-01",
+      "deadline": "2026-12-16 14:00 ET",
+      "scope": "SCADA servers and computer components; quantities/specifications unknown.",
+      "contact": null,
+      "phone": null,
+      "email": null,
+      "sources": [
+        "https://tenderpipe.com/tender/scada-servers-and-associated-computer-components-d53ae1b8/",
+        "https://www.stthomas.ca/business-development/bids-and-tenders/"
+      ],
+      "status": "HOLD: exact official notice, contact and scope."
+    },
+    {
+      "city": "York Region",
+      "id": "RFTC-3095-25",
+      "company": "York Region on behalf of YorkNet",
+      "date": "2026-11-20",
+      "amendment": "2026-11-30",
+      "deadline": "2026-12-15 13:00 ET",
+      "scope": "Fibre network splicing and capital upgrades. Addendum 3 posted Nov 30; no substantive change established.",
+      "contact": null,
+      "phone": null,
+      "email": null,
+      "sources": [
+        "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/67bc49a2-8eff-4b1e-bc05-6fbba2f962e1"
+      ],
+      "status": "HOLD: original older than window; verify material addendum, named contact and rights."
+    },
+    {
+      "city": "London",
+      "id": "ERO 026-1206",
+      "company": "Materials Management Canada Inc.",
+      "address": "2025 Huron Street",
+      "date": "2026-11-26",
+      "scope": "Proposed soil washing/dewatering facility in 1,350 m2 building; 1,200 m3 daily liquid soil receipt and closed loop wash water. Monitor rather than redate.",
+      "sources": [
+        "https://ero.ontario.ca/node/16984"
+      ],
+      "status": "HOLD: outside rolling window."
+    }
+  ],
+  "notes": "No source dates advanced artificially. Contact roles and general switchboard routes are separately labelled. No outreach. Portal limits not bypassed. CanadaBuys open CSV is permitted but the uploaded December 2 procurement extracts did not contain APN_86183. All tender metadata from secondary listings remains research-only pending exact source and permitted reuse."
+}
