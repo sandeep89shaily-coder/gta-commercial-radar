@@ -1543,9 +1543,12 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
             import os
             from gta_comintel_local_ai import run as local_research
             local_out = results / "LOCAL_QWEN_REVIEW" / dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
+            publisher_file = ws / "ONTARIO_AUTHORIZED_INPUTS" / "qwen_publisher_permissions.json"
+            publisher_approvals = json.loads(publisher_file.read_text(encoding="utf-8")) if publisher_file.is_file() else {}
             local_research(results, local_out, key=os.environ.get("TAVILY_API_KEY") if tavily_enabled else None,
                            not_before=dt.datetime.fromisoformat(started)-dt.timedelta(seconds=3),
-                           expansion_report=expansion,radar_enabled=bool(report.get("fresh_collection_verified") or report.get("partial_collection_usable")))
+                           expansion_report=expansion,radar_enabled=bool(report.get("fresh_collection_verified") or report.get("partial_collection_usable")),
+                           free_discovery=True,publisher_approvals=publisher_approvals)
             report["local_qwen"] = json.loads((local_out / "status.json").read_text(encoding="utf-8"))
         except (OSError, ValueError, TypeError, ImportError) as exc:
             report["local_qwen"] = {"status": "LOCAL_RESEARCH_HELD", "error_type": type(exc).__name__}
