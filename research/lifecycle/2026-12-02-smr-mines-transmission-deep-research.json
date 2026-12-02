@@ -1,0 +1,527 @@
+{
+  "as_of": "2026-12-02",
+  "projects": [
+    {
+      "project_id": "LC-165",
+      "name": "Darlington New Nuclear Project",
+      "owner": "OPG",
+      "location": "Clarington",
+      "stage": "First SMR construction underway; November 10 2026 cost and schedule reset",
+      "historic_estimate_cad": 7700000000,
+      "historic_estimate_scope": "Unit 1 plus common scope; superseded as completion cost expectation",
+      "historic_target": "October 2030; no longer expected",
+      "current_cost": null,
+      "current_completion": null,
+      "next_milestone": "Reassessment substantially complete by mid-2027 (target)",
+      "participants": [
+        {
+          "company": "Aecon",
+          "role": "Construction services and management"
+        },
+        {
+          "company": "GE Vernova Hitachi",
+          "role": "Technology, engineering and major-component procurement"
+        },
+        {
+          "company": "AtkinsRéalis",
+          "role": "Integration engineering, alliance participant"
+        }
+      ],
+      "awards": [
+        {
+          "company": "BWXT",
+          "scope": "First reactor pressure vessel manufacturing",
+          "status": "AWARDED",
+          "source": "https://www.gevernova.com/news/press-releases/ge-hitachi-awards-contract-bwrx-300-reactor-pressure-vessel-bwxt"
+        },
+        {
+          "company": "St. Marys Cement",
+          "location": "Toronto",
+          "amount_cad": 50200000,
+          "scope": "Concrete supply and batch plant",
+          "status": "AWARDED",
+          "announcement_date": "2026-11-06",
+          "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+          "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+        },
+        {
+          "company": "Smith & Long",
+          "location": "Markham",
+          "amount_cad": 14600000,
+          "scope": "Construction electrical systems",
+          "status": "AWARDED",
+          "announcement_date": "2026-11-06",
+          "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+          "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+        },
+        {
+          "company": "WillScot",
+          "location": "Gormley",
+          "amount_cad": 10700000,
+          "scope": "Temporary trailer complex",
+          "status": "AWARDED",
+          "announcement_date": "2026-11-06",
+          "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+          "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+        },
+        {
+          "company": "ASI Marine",
+          "location": "Hamilton",
+          "amount_cad": 9200000,
+          "scope": "Tunnel-boring support",
+          "status": "AWARDED",
+          "announcement_date": "2026-11-06",
+          "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+          "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+        },
+        {
+          "company": "Curtiss-Wright Nuclear Canada",
+          "location": "Newmarket",
+          "amount_cad": 8900000,
+          "scope": "Airlocks",
+          "status": "AWARDED",
+          "announcement_date": "2026-11-06",
+          "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+          "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+        },
+        {
+          "company": "Northern Transformer",
+          "location": "Maple",
+          "amount_cad": 4000000,
+          "scope": "Power transformers",
+          "status": "AWARDED",
+          "announcement_date": "2026-11-06",
+          "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+          "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+        },
+        {
+          "company": "Armstrong Fluid Technology",
+          "location": "Scarborough",
+          "amount_cad": 3900000,
+          "scope": "Pumps and enclosure",
+          "status": "AWARDED",
+          "announcement_date": "2026-11-06",
+          "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+          "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+        },
+        {
+          "company": "Promation",
+          "location": "Oakville",
+          "amount_cad": 3900000,
+          "scope": "Control rod drive platform",
+          "status": "AWARDED",
+          "announcement_date": "2026-11-06",
+          "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+          "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+        },
+        {
+          "company": "Hooper Welding",
+          "location": "Oakville",
+          "amount_cad": 1700000,
+          "scope": "Steel module material",
+          "status": "AWARDED",
+          "announcement_date": "2026-11-06",
+          "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+          "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+        },
+        {
+          "company": "Aquatec",
+          "location": "Maple",
+          "amount_cad": 1700000,
+          "scope": "Wastewater services",
+          "status": "AWARDED",
+          "announcement_date": "2026-11-06",
+          "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+          "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+        },
+        {
+          "company": "Arkbro Industries",
+          "location": "Mississauga",
+          "amount_cad": 1600000,
+          "scope": "Transformer yard gantry",
+          "status": "AWARDED",
+          "announcement_date": "2026-11-06",
+          "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+          "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+        },
+        {
+          "company": "Clyde Union Canada (Celeros Flow Technology)",
+          "location": "Burlington",
+          "amount_cad": 300000,
+          "scope": "Pump and motor",
+          "status": "AWARDED",
+          "announcement_date": "2026-11-06",
+          "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+          "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+        },
+        {
+          "company": "Gillam Construction Group",
+          "location": "Carp",
+          "amount_cad_approx": 35000000,
+          "scope": "Administration building",
+          "status": "AWARDED",
+          "announcement_date": "2026-11-09",
+          "source": "https://news.ontario.ca/en/release/1008259/province-awards-contracts-to-eastern-ontario-manufacturers-to-build-g7s-first-small-modular-reactor"
+        },
+        {
+          "company": "Mansteel Rebar",
+          "location": "Pembroke",
+          "amount_cad": 31000000,
+          "scope": "Reinforcing steel supply and installation",
+          "status": "AWARDED",
+          "announcement_date": "2026-11-09",
+          "source": "https://news.ontario.ca/en/release/1008259/province-awards-contracts-to-eastern-ontario-manufacturers-to-build-g7s-first-small-modular-reactor",
+          "caution": "Ministry figure; secondary reporting notes inconsistent quoted figure; reconcile before aggregating"
+        }
+      ],
+      "announced_contract_count": 16,
+      "count_note": "Province announced 14 GTHA and two Eastern Ontario contracts; individual rows above identify 12 GTHA recipients and two Eastern Ontario recipients, plus historic BWXT award. Not a full award ledger.",
+      "baseline_company_links": [
+        {
+          "project_id": "LC-017",
+          "company": "Northern Transformer",
+          "note": "Separate equipment order; do not treat as new factory capex"
+        },
+        {
+          "project_id": "LC-048",
+          "company": "Hooper Welding",
+          "note": "Supplier contract and potential capacity-use signal; not a new industrial expansion without proof"
+        }
+      ],
+      "supplier_routes": [
+        {
+          "organization": "DNNP procurement team",
+          "url": "https://www.opg.com/projects-services/projects/nuclear/smr/darlington-smr/",
+          "role": "Official project-specific supplier contact form"
+        }
+      ],
+      "potential_unverified": [
+        "Qualified fabrication and machining subcontracting for award recipients",
+        "Inspection, test equipment calibration and installation support",
+        "Repeat-unit procurement conditional on approvals and program decisions"
+      ],
+      "sources": [
+        "https://www.opg.com/projects-services/projects/nuclear/smr/darlington-smr/",
+        "https://www.opg.com/release/opg-reports-2026-third-quarter-financial-results/",
+        "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+        "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/",
+        "https://news.ontario.ca/en/release/1008259/province-awards-contracts-to-eastern-ontario-manufacturers-to-build-g7s-first-small-modular-reactor",
+        "https://news.ontario.ca/en/release/1008248/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+        "https://www.aecon.com/our-expertise/our-projects/current/darlington-new-nuclear-project",
+        "https://www.gevernova.com/news/press-releases/ge-hitachi-awards-contract-bwrx-300-reactor-pressure-vessel-bwxt"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-192",
+      "name": "PAK Lithium",
+      "owner": "Frontier Lithium (92.5%) / Mitsubishi (7.5%) JV",
+      "location": "North of Red Lake; downstream conversion proposed in Thunder Bay",
+      "stage": "Permitting and revised mine/mill feasibility work; no construction decision confirmed",
+      "historic_mine_mill_capex_cad": 943000000,
+      "capex_basis": "2025 feasibility estimate including contingency; updated estimate pending",
+      "milestones": [
+        {
+          "date": "2026-09-10",
+          "event": "DRA Americas engaged for updated feasibility study"
+        },
+        {
+          "date": "2026-11-26",
+          "event": "Owner financial update"
+        },
+        {
+          "date": "2027-Q1",
+          "event": "Junction Road permit target"
+        },
+        {
+          "date": "2027-Q4",
+          "event": "Broader key permit target"
+        }
+      ],
+      "awards": [
+        {
+          "company": "DRA Americas",
+          "scope": "Revised mine and mill technical study",
+          "status": "ENGAGED",
+          "source": "https://www.newswire.ca/news-releases/frontier-lithium-initiates-mine-and-mill-feasibility-study-update-for-the-pak-lithium-project-836072816.html"
+        }
+      ],
+      "documented_scope": [
+        "56 km all-season Junction Road in permitting",
+        "Phased mine and mill; proposed downstream conversion plant distinct scope"
+      ],
+      "contacts": [
+        {
+          "name": "Bora Ugurgel",
+          "role": "Senior Manager, Investor Relations, not buyer",
+          "phone": "+1 705-897-7622",
+          "address": "2614 Belisle Drive, Val Caron, Ontario P3N 1B3",
+          "source": "https://www.newswire.ca/news-releases/frontier-lithium-initiates-mine-and-mill-feasibility-study-update-for-the-pak-lithium-project-836072816.html"
+        }
+      ],
+      "potential_unverified": [
+        "Road construction and aggregate supply",
+        "Mine crushing and concentration plant equipment",
+        "Water systems and electrical infrastructure"
+      ],
+      "sources": [
+        "https://www.paklithiumproject.com/",
+        "https://www.newswire.ca/news-releases/frontier-lithium-reports-results-for-the-six-months-ended-september-30-2026-and-highlights-recent-developments-895317633.html",
+        "https://www.newswire.ca/news-releases/frontier-lithium-initiates-mine-and-mill-feasibility-study-update-for-the-pak-lithium-project-836072816.html"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-193",
+      "name": "Springpole Gold",
+      "owner": "First Mining Gold",
+      "location": "110 km northeast of Red Lake",
+      "stage": "Federal and provincial environmental assessment approvals obtained; feasibility and construction decision pending",
+      "initial_capex_usd": 1104100000,
+      "capital_basis": "2025 PFS, not committed funding or available tender value",
+      "capital_breakdown_usd": {
+        "mining": 302500000,
+        "process_plant": 348600000,
+        "site_development": 39600000,
+        "on_site_infrastructure": 75400000,
+        "off_site_infrastructure": 47000000,
+        "epcm_services_estimate": 70200000,
+        "sustaining_capital_separate": 322600000
+      },
+      "participants": [
+        {
+          "company": "Ausenco Engineering Canada",
+          "role": "PFS preparation, not awarded future EPCM"
+        },
+        {
+          "company": "WSP Canada",
+          "role": "Co-disposal facility design and studies"
+        },
+        {
+          "company": "AGP Mining Consultants",
+          "role": "Mine planning technical contribution"
+        },
+        {
+          "company": "Slate Falls Nation",
+          "role": "Project agreement partner; respect preferential participation and eligibility"
+        }
+      ],
+      "documented_scope": [
+        "30,000 t/day process plant proposed",
+        "Crushing, grinding, flotation, leaching and metal recovery circuits",
+        "Mine water management and tailings facilities"
+      ],
+      "potential_unverified": [
+        "Process mill equipment and pumps",
+        "Water treatment and civil works",
+        "Electrical systems, commissioning and spares"
+      ],
+      "sources": [
+        "https://www.firstmininggold.com/news/first-mining-announces-updated-pre-feasibility-study-for-the-springpole-gold-project-ontario-canada",
+        "https://firstmininggold.com/news/2026/first-mining-secures-provincial-environmental-assessment-approval-for-springpole-gold-project-marking-landmark-milestone-toward-development",
+        "https://www.firstmininggold.com/corporate/corporate-governance/governance-documents/slate-falls-nation-and-first-mining-sign-project-agreement-for-the-development-of-the-springpole-gold-project"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-191",
+      "name": "Fenn-Gib Gold",
+      "owner": "Mayfair Gold",
+      "location": "Timmins region",
+      "stage": "Engineering and streamlined permitting; construction targeted 2028, production 2030",
+      "initial_capex_cad": 450000000,
+      "capital_basis": "January 2026 PFS estimate",
+      "participants": [
+        {
+          "company": "Ausenco",
+          "role": "PFS compiler; not future EPCM award"
+        },
+        {
+          "name": "Des Tranquilla",
+          "role": "Chief Projects Officer appointment announced August 2026; project leadership, not verified purchasing authority",
+          "source": "https://www.newswire.ca/news-releases/mayfair-gold-appoints-chief-projects-officer-and-senior-vice-president-sustainability-as-fenn-gib-advances-toward-development-807114976.html"
+        }
+      ],
+      "contacts": [
+        {
+          "organization": "Mayfair Gold",
+          "email": "info@mayfairgold.ca",
+          "address": "2770 Plymouth Drive, Suite 101, Oakville, Ontario L6H 6Y4",
+          "role": "Corporate inquiries, not a purchasing desk",
+          "source": "https://mayfairgold.ca/contact/"
+        }
+      ],
+      "documented_scope": [
+        "Owner plans engineering followed by procurement of long-lead equipment on critical path; no exact solicitations or award dates confirmed"
+      ],
+      "potential_unverified": [
+        "Process plant equipment and controls",
+        "Mine services and electrical infrastructure",
+        "Engineering, fabrication and installation"
+      ],
+      "sources": [
+        "https://mayfairgold.ca/fenn-gib-gold-project/",
+        "https://mayfairgold.ca/",
+        "https://mayfairgold.ca/news-investors/mayfair-golds-fenn-gib-gold-project-designated-under-ontarios-one-project-one-process-streamlined-permitting-framework/",
+        "https://mayfairgold.ca/contact/",
+        "https://www.newswire.ca/news-releases/mayfair-gold-appoints-chief-projects-officer-and-senior-vice-president-sustainability-as-fenn-gib-advances-toward-development-807114976.html"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-177",
+      "name": "North Shore Link",
+      "owner": "Hydro One",
+      "location": "Wharncliffe–Sault Ste. Marie",
+      "stage": "OEB approval application September 2026; target construction 2027, service 2029 pending approvals",
+      "estimated_capex_cad": 1300000000,
+      "documented_scope": [
+        "New double-circuit 230 kV transmission connection from Mississagi to Third Line transformer station"
+      ],
+      "supplier_routes": [
+        {
+          "organization": "Hydro One",
+          "url": "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx",
+          "role": "Corporate sourcing registration, SAP Ariba; no guaranteed invitation"
+        },
+        {
+          "organization": "Hydro One",
+          "email": "NewVendorInquiries@HydroOne.com",
+          "url": "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx",
+          "role": "Vendor directory inquiries, not project buyer"
+        },
+        {
+          "organization": "Hydro One",
+          "email": "SupplierContact@HydroOne.com",
+          "url": "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx",
+          "role": "Supplier support; not purchase authority"
+        }
+      ],
+      "potential_unverified": [
+        "Tower and structural steel supply",
+        "Electrical hardware and substation equipment",
+        "Civil works, installation and testing"
+      ],
+      "sources": [
+        "https://www.hydroone.com/about/corporate-information/major-projects/north-shore-link",
+        "https://www.sec.gov/Archives/edgar/data/1114445/000119312526389449/d28931dex991.htm",
+        "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx",
+        "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-176",
+      "name": "Northeast Power Line",
+      "owner": "Hydro One",
+      "location": "Greater Sudbury–Wharncliffe",
+      "stage": "Planning and regulatory approval; construction target 2027, completion 2029",
+      "documented_scope": [
+        "500 kV transmission line linking Hanmer and Mississagi transformer stations"
+      ],
+      "supplier_routes": [
+        {
+          "organization": "Hydro One",
+          "url": "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx",
+          "role": "Corporate sourcing registration, SAP Ariba; no guaranteed invitation"
+        },
+        {
+          "organization": "Hydro One",
+          "email": "NewVendorInquiries@HydroOne.com",
+          "url": "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx",
+          "role": "Vendor directory inquiries, not project buyer"
+        },
+        {
+          "organization": "Hydro One",
+          "email": "SupplierContact@HydroOne.com",
+          "url": "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx",
+          "role": "Supplier support; not purchase authority"
+        }
+      ],
+      "potential_unverified": [
+        "Tower steel and conductors",
+        "Substation equipment and civil works",
+        "Installation, testing and future maintenance"
+      ],
+      "sources": [
+        "https://www.hydroone.com/about/corporate-information/major-projects/northeast-power-line",
+        "https://www.hydroone.com/abouthydroone/RegulatoryInformation/oebapplications",
+        "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx",
+        "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-172",
+      "name": "St. Clair Transmission Line",
+      "owner": "Hydro One",
+      "location": "Chatham-Kent and Lambton",
+      "stage": "OEB construction approval; contractor identified; target 2028 in service",
+      "participants": [
+        {
+          "company": "Forbes Bros",
+          "role": "Named construction contractor"
+        }
+      ],
+      "documented_scope": [
+        "230 kV double-circuit line; Chatham and Lambton station expansions; Wallaceburg station conversion",
+        "Temporary access road construction and heavy equipment utilization described by owner"
+      ],
+      "supplier_routes": [
+        {
+          "organization": "Hydro One",
+          "url": "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx",
+          "role": "Corporate sourcing registration, SAP Ariba; no guaranteed invitation"
+        },
+        {
+          "organization": "Hydro One",
+          "email": "NewVendorInquiries@HydroOne.com",
+          "url": "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx",
+          "role": "Vendor directory inquiries, not project buyer"
+        },
+        {
+          "organization": "Hydro One",
+          "email": "SupplierContact@HydroOne.com",
+          "url": "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx",
+          "role": "Supplier support; not purchase authority"
+        }
+      ],
+      "potential_unverified": [
+        "Civil subcontracting, access roads and equipment rental",
+        "Substation equipment and installation",
+        "Inspection, restoration and maintenance"
+      ],
+      "sources": [
+        "https://www.hydroone.com/abouthydroone/CorporateInformation/majorprojects/saint-clair/Pages/default.aspx",
+        "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx",
+        "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    }
+  ],
+  "verified_open_packages": 0,
+  "verified_individual_purchasing_contacts": 0,
+  "project_specific_procurement_routes": 1,
+  "notes": "Existing project IDs; no new project count. Do not sum historic estimates, awarded amounts and proposed investments. Preserve source and contact role."
+}
