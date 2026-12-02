@@ -157,16 +157,6 @@
       "expected_address": "299 Brock Road South",
       "expected_city": "Puslinch"
     },
-    "corporate:milhaus-5180-ninth-line": {
-      "map_latitude": 43.58555555555556,
-      "map_longitude": -79.65722222222223,
-      "map_precision": "municipality",
-      "map_note": "Natural Resources Canada Mississauga city reference point; exact development parcel coordinate unverified.",
-      "map_source_name": "Natural Resources Canada place names",
-      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FEAKO",
-      "expected_address": "5180 Ninth Line",
-      "expected_city": "Mississauga"
-    },
     "corporate:menkes-bravo-topping-off": {
       "map_latitude": 43.78964,
       "map_longitude": -79.52939,
