@@ -1,0 +1,309 @@
+{
+  "as_of": "2026-12-02",
+  "projects": [
+    {
+      "project_id": "LC-164",
+      "name": "Pickering nuclear refurbishment",
+      "owner": "Ontario Power Generation",
+      "location": "Pickering, Ontario",
+      "investment_cad": 26800000000,
+      "investment_basis": "Four-unit approved program budget including financing, escalation and contingency; not an available procurement balance",
+      "stage": "Units 5–8 offline September 2026; defueling and preparation for execution targeted January 2027",
+      "awards": [
+        {
+          "participants": [
+            "Aecon",
+            "Candu Energy (AtkinsRéalis)"
+          ],
+          "amount_cad": 1700000000,
+          "scope": "Initial Unit 5 retube, feeder and boiler replacement contract",
+          "status": "AWARDED",
+          "source": "https://www.atkinsrealisusn.com/en/media/press-releases/2026/2026-09-21"
+        },
+        {
+          "participants": [
+            "Aecon",
+            "Siemens Energy Canada"
+          ],
+          "amount_cad": 1300000000,
+          "scope": "Turbine-generator replacement",
+          "status": "AWARDED",
+          "source": "https://www.opg.com/news-resources/newsroom/our-stories/story/a-new-era-set-to-begin-at-opgs-pickering-nuclear-station/"
+        },
+        {
+          "participants": [
+            "BWXT Canada"
+          ],
+          "amount_cad_min": 1000000000,
+          "scope": "48 steam generators, Cambridge manufacturing",
+          "status": "AWARDED",
+          "source": "https://news.ontario.ca/en/release/1006771/pickering-refurbishment-supply-chain"
+        },
+        {
+          "participants": [
+            "Northern Transformer"
+          ],
+          "scope": "Medium-voltage transformers and associated electrical equipment",
+          "status": "AWARDED",
+          "source": "https://news.ontario.ca/en/release/1006771/pickering-refurbishment-supply-chain"
+        }
+      ],
+      "supplier_routes": [
+        {
+          "organization": "OPG",
+          "url": "https://www.opg.com/suppliers/",
+          "role": "Corporate qualified supplier route, not an individual project purchase order"
+        }
+      ],
+      "potential_unverified": [
+        "Qualified machining, inspection, tooling, calibration and field services supporting named primes",
+        "Later unit execution packages subject to regulatory approval",
+        "Installation and outage support"
+      ],
+      "next_verification": [
+        "Identify authorized sub-tier supplier registration for each awarded prime",
+        "Check remaining units' separate contract announcements; avoid counting existing awards as open"
+      ],
+      "sources": [
+        "https://www.opg.com/projects-services/projects/nuclear/pickering-refurbishment/",
+        "https://www.opg.com/release/opg-reports-2025-fourth-quarter-financial-results/",
+        "https://www.opg.com/news-resources/newsroom/media-releases/release/opg-reports-2026-third-quarter-financial-results/",
+        "https://www.atkinsrealisusn.com/en/media/press-releases/2026/2026-09-21",
+        "https://www.opg.com/news-resources/newsroom/our-stories/story/a-new-era-set-to-begin-at-opgs-pickering-nuclear-station/",
+        "https://news.ontario.ca/en/release/1006771/pickering-refurbishment-supply-chain",
+        "https://www.opg.com/suppliers/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-190",
+      "name": "Crawford Nickel",
+      "owner": "Canada Nickel Company",
+      "location": "Timmins–Cochrane district, Ontario",
+      "stage": "Fleet supplier selected September 14 2026; definitive agreements targeted Q1 2027 and construction decision targeted 2027",
+      "awards": [
+        {
+          "participants": [
+            "Komatsu",
+            "SMS Equipment"
+          ],
+          "amount_cad_estimate": 1500000000,
+          "scope": "Over 300 load, haul and support fleet machines expected over 40-year mine life; automation and electrification technologies",
+          "status": "SUPPLIER_SELECTED_DEFINITIVE_AGREEMENT_PENDING",
+          "caution": "Not an awarded immediate $1.5B contract or initial mine capex",
+          "source": "https://www.newswire.ca/news-releases/canada-nickel-announces-selection-of-sms-equipment-inc-and-komatsu-for-1-5-billion-load-amp-haul-fleet-purchase-853046489.html"
+        }
+      ],
+      "supplier_routes": [
+        {
+          "organization": "Canada Nickel",
+          "url": "https://canadanickel.com/contact/",
+          "role": "Corporate inquiry, not verified procurement desk"
+        },
+        {
+          "organization": "Canada Nickel",
+          "url": "https://canadanickel.com/sustainability/",
+          "role": "Local procurement policy context; eligibility and current process require confirmation"
+        }
+      ],
+      "participants": [
+        {
+          "company": "Taykwa Tagamou Nation",
+          "role": "Previously announced fleet financing arrangements referenced by owner; definitive arrangements pending"
+        }
+      ],
+      "potential_unverified": [
+        "Mine maintenance workshop equipment and service infrastructure",
+        "Fleet charging or trolley infrastructure",
+        "Wear parts, hydraulic repair and field maintenance through selected dealer",
+        "Process plant packages separate from fleet selection"
+      ],
+      "next_verification": [
+        "Confirm signed fleet and support agreements in Q1 2027",
+        "Identify purchasing authority for process plant, mine infrastructure and site services"
+      ],
+      "sources": [
+        "https://www.newswire.ca/news-releases/canada-nickel-announces-selection-of-sms-equipment-inc-and-komatsu-for-1-5-billion-load-amp-haul-fleet-purchase-853046489.html",
+        "https://www.smsequipment.com/en-us/news-resources/press-releases/2026/sms-equipment-inc-and-komatsu-selected-to-partner-with-crawford-nickel-project/",
+        "https://www.canada.ca/en/privy-council/major-projects-office/projects/national/crawford.html",
+        "https://canadanickel.com/contact/",
+        "https://canadanickel.com/sustainability/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-189",
+      "name": "Great Bear gold project",
+      "owner": "Kinross Gold",
+      "location": "Red Lake district, Ontario",
+      "stage": "Advanced exploration surface infrastructure substantially complete; main-project detailed engineering above 55% as of October 28 2026; permitting and procurement continue",
+      "milestones": [
+        {
+          "date": "2026-07-29",
+          "event": "Owner reports major process, power and paste plant equipment contracts awarded"
+        },
+        {
+          "date": "2026-10-28",
+          "event": "Owner reports manufacturing underway and camp/administration contracts awarded"
+        }
+      ],
+      "awards": [
+        {
+          "scope": "Mill motors, transformers and power plant generators",
+          "status": "MANUFACTURING_UNDERWAY",
+          "participants": [],
+          "source": "https://www.kinross.com/English/news-and-investors/news-releases/press-release-details/2026/Kinross-reports-2026-third-quarter-results/"
+        },
+        {
+          "scope": "Camp complex and administration building",
+          "status": "AWARDED",
+          "participants": [],
+          "source": "https://www.kinross.com/English/news-and-investors/news-releases/press-release-details/2026/Kinross-reports-2026-third-quarter-results/"
+        },
+        {
+          "scope": "Process, power and paste plant equipment",
+          "status": "AWARDED_CATEGORIES_ONLY",
+          "participants": [],
+          "source": "https://www.kinross.com/English/news-and-investors/news-releases/press-release-details/2026/Kinross-reports-strong-2026-second-quarter-results/default.aspx"
+        }
+      ],
+      "supplier_routes": [
+        {
+          "organization": "Kinross Great Bear procurement team",
+          "email": "GreatBearProcurement@kinross.com",
+          "url": "https://greatbear.kinross.com/suppliers",
+          "role": "Official project supplier registration and procurement inquiry"
+        }
+      ],
+      "potential_unverified": [
+        "Installation of already-ordered equipment, commissioning and calibration",
+        "Mechanical piping, controls integration and electrical field work",
+        "Operational spares and maintenance tooling"
+      ],
+      "next_verification": [
+        "Identify named equipment OEMs and construction package winners",
+        "Determine remaining scope and eligibility via official project supplier registration"
+      ],
+      "sources": [
+        "https://www.kinross.com/English/news-and-investors/news-releases/press-release-details/2026/Kinross-reports-2026-third-quarter-results/",
+        "https://www.kinross.com/English/news-and-investors/news-releases/press-release-details/2026/Kinross-reports-strong-2026-second-quarter-results/default.aspx",
+        "https://greatbear.kinross.com/suppliers"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-171",
+      "name": "Waasigan transmission line",
+      "owner": "Hydro One",
+      "location": "Shuniah–Atikokan–Dryden, Ontario",
+      "stage": "Construction; owner targets phase one in service end 2026 and phase two in 2027; actual energization not verified",
+      "documented_scope": [
+        "230 kV double circuit first phase; 230 kV single circuit second phase",
+        "350 MW additional regional capacity"
+      ],
+      "awards": [
+        {
+          "participants": [
+            "Valard Construction LP"
+          ],
+          "scope": "Engineering, procurement and construction",
+          "status": "AWARDED",
+          "date": "2023-05-03",
+          "source": "https://hydroone.mediaroom.com/2023-05-03-Hydro-One-selects-contractor-to-help-deliver-the-Waasigan-Transmission-Line-project"
+        }
+      ],
+      "supplier_routes": [
+        {
+          "organization": "Chi Mino Ozhitoowin LP",
+          "email": "chardy@cmo-fn.ca",
+          "phone": "807-577-8033",
+          "location": "Fort William First Nation, Ontario",
+          "url": "https://www.cmo-fn.ca/contact",
+          "role": "Business opportunities contact for First Nation-owned project participant; not confirmed purchase authority; respect Indigenous eligibility"
+        },
+        {
+          "organization": "Valard",
+          "url": "https://www.valard.com/contact-valard-2/",
+          "role": "General EPC contractor inquiry, not project tender channel"
+        }
+      ],
+      "potential_unverified": [
+        "Phase two field services and installation",
+        "Line inspection, maintenance, testing and restoration"
+      ],
+      "next_verification": [
+        "Check phase one actual energization",
+        "Verify unawarded phase two subcontract scope through Valard and appropriate Indigenous business channels"
+      ],
+      "sources": [
+        "https://www.hydroone.com/about/corporate-information/major-projects/waasigan-transmission-line",
+        "https://hydroone.mediaroom.com/2023-05-03-Hydro-One-selects-contractor-to-help-deliver-the-Waasigan-Transmission-Line-project",
+        "https://www.cmo-fn.ca/contact",
+        "https://www.valard.com/contact-valard-2/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-161",
+      "name": "Napanee BESS Phase 2",
+      "owner": "Napanee BESS Phase 2 Inc., Atura Power affiliate",
+      "location": "Greater Napanee, Ontario",
+      "stage": "IESO capacity award; permits and environmental assessment before targeted 2027 construction",
+      "capacity_mw": 300,
+      "duration_hours_max": 8,
+      "energy_mwh_calculated_max": 2400,
+      "awards": [
+        {
+          "participants": [
+            "Atura Power affiliate"
+          ],
+          "scope": "IESO capacity contract, not equipment supply award",
+          "status": "CAPACITY_CONTRACT_AWARDED",
+          "source": "https://www.aturapower.com/our-projects/battery-energy-storage/napaneebess2/"
+        }
+      ],
+      "supplier_routes": [
+        {
+          "organization": "Atura Power",
+          "url": "https://www.aturapower.com/suppliers/",
+          "role": "Corporate supplier information; project-specific authority not verified"
+        }
+      ],
+      "potential_unverified": [
+        "Battery enclosures and storage integration",
+        "Power conversion, transformers and switchgear",
+        "Fire protection, thermal management, civil works and commissioning"
+      ],
+      "next_verification": [
+        "Identify EPC and system integrator for phase 2; do not carry phase 1 suppliers forward without evidence",
+        "Confirm permits, construction start and specific tender status"
+      ],
+      "sources": [
+        "https://www.aturapower.com/our-projects/battery-energy-storage/napaneebess2/",
+        "https://www.aturapower.com/suppliers/",
+        "https://www.aturapower.com/news/napanee-bess-connects-to-grid/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+    }
+  ],
+  "verified_open_packages": 0,
+  "verified_individual_purchasing_contacts": 0,
+  "project_procurement_inquiry_routes": 1,
+  "project_participant_business_inquiry_routes": 1,
+  "qualification": "Separate existing awards, provisional selections and potential scope; no outreach authorized."
+}

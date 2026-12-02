@@ -1061,17 +1061,21 @@
         "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/capacity/LT2c-1-20260702-Public-Result-Table-With-Individual-Prices.pdf",
         "https://www.aturapower.com/our-projects/battery-energy-storage/napaneebess2/",
         "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
-        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf",
+        "https://www.aturapower.com/suppliers/",
+        "https://www.aturapower.com/news/napanee-bess-connects-to-grid/"
       ],
-      "reported_stage": "UNKNOWN",
+      "reported_stage": "IESO capacity award; permits and environmental assessment before targeted 2027 construction",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
       "project_id": "LC-161",
       "related_audit_files": [
-        "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json"
-      ]
+        "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+        "research/lifecycle/2026-12-02-energy-mining-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-energy-mining-deep-research.json"
     },
     {
       "name": "Eagle Lake Power Reserve",
@@ -1117,14 +1121,24 @@
       "source_urls": [
         "https://www.opg.com/news-resources/newsroom/our-stories/story/a-new-era-set-to-begin-at-opgs-pickering-nuclear-station/",
         "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
-        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf",
+        "https://www.opg.com/projects-services/projects/nuclear/pickering-refurbishment/",
+        "https://www.opg.com/release/opg-reports-2025-fourth-quarter-financial-results/",
+        "https://www.opg.com/news-resources/newsroom/media-releases/release/opg-reports-2026-third-quarter-financial-results/",
+        "https://www.atkinsrealisusn.com/en/media/press-releases/2026/2026-09-21",
+        "https://news.ontario.ca/en/release/1006771/pickering-refurbishment-supply-chain",
+        "https://www.opg.com/suppliers/"
       ],
-      "reported_stage": "Definition; execution target January 2027 conditional on licence renewal",
+      "reported_stage": "Units 5–8 offline September 2026; defueling and preparation for execution targeted January 2027",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-164"
+      "project_id": "LC-164",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-energy-mining-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-energy-mining-deep-research.json"
     },
     {
       "name": "OPG Darlington New Nuclear Project",
@@ -1244,14 +1258,22 @@
       "audit_file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
       "source_urls": [
         "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
-        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf",
+        "https://www.hydroone.com/about/corporate-information/major-projects/waasigan-transmission-line",
+        "https://hydroone.mediaroom.com/2023-05-03-Hydro-One-selects-contractor-to-help-deliver-the-Waasigan-Transmission-Line-project",
+        "https://www.cmo-fn.ca/contact",
+        "https://www.valard.com/contact-valard-2/"
       ],
-      "reported_stage": "DEVELOPMENT_REPORTED_Q3",
+      "reported_stage": "Construction; owner targets phase one in service end 2026 and phase two in 2027; actual energization not verified",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-171"
+      "project_id": "LC-171",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-energy-mining-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-energy-mining-deep-research.json"
     },
     {
       "name": "Hydro One St. Clair",
@@ -1571,14 +1593,20 @@
         "https://greatbear.kinross.com/suppliers",
         "https://www.kinross.com/English/news-and-investors/news-releases/press-release-details/2026/Kinross-reports-2026-third-quarter-results/default.aspx",
         "https://www.kinross.com/Acquisition-of-Great-Bear-Resources-Ltd/",
-        "https://news.ontario.ca/en/release/1008319/ontario_announces_bold_plan_to_build_mines_faster"
+        "https://news.ontario.ca/en/release/1008319/ontario_announces_bold_plan_to_build_mines_faster",
+        "https://www.kinross.com/English/news-and-investors/news-releases/press-release-details/2026/Kinross-reports-2026-third-quarter-results/",
+        "https://www.kinross.com/English/news-and-investors/news-releases/press-release-details/2026/Kinross-reports-strong-2026-second-quarter-results/default.aspx"
       ],
-      "reported_stage": "Advanced exploration construction; main project engineering, permitting and procurement progressing",
+      "reported_stage": "Advanced exploration surface infrastructure substantially complete; main-project detailed engineering above 55% as of October 28 2026; permitting and procurement continue",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-189"
+      "project_id": "LC-189",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-energy-mining-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-energy-mining-deep-research.json"
     },
     {
       "name": "Crawford – Canada Nickel Company",
@@ -1591,14 +1619,23 @@
         "https://www.canada.ca/en/impact-assessment-agency/news/2026/07/the-federal-government-announces-major-milestone-for-the-crawford-nickel-project.html",
         "https://canadanickel.com/document/canada-nickel-successfully-completes-front-end-engineering-design-for-the-crawford-project-and-provides-corporate-update/",
         "https://iaac-aeic.gc.ca/050/evaluations/proj/83857",
-        "https://news.ontario.ca/en/release/1008319/ontario_announces_bold_plan_to_build_mines_faster"
+        "https://news.ontario.ca/en/release/1008319/ontario_announces_bold_plan_to_build_mines_faster",
+        "https://www.newswire.ca/news-releases/canada-nickel-announces-selection-of-sms-equipment-inc-and-komatsu-for-1-5-billion-load-amp-haul-fleet-purchase-853046489.html",
+        "https://www.smsequipment.com/en-us/news-resources/press-releases/2026/sms-equipment-inc-and-komatsu-selected-to-partner-with-crawford-nickel-project/",
+        "https://www.canada.ca/en/privy-council/major-projects-office/projects/national/crawford.html",
+        "https://canadanickel.com/contact/",
+        "https://canadanickel.com/sustainability/"
       ],
-      "reported_stage": "Federal impact assessment approval July 31 2026; FEED completed; construction decision pending",
+      "reported_stage": "Fleet supplier selected September 14 2026; definitive agreements targeted Q1 2027 and construction decision targeted 2027",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-190"
+      "project_id": "LC-190",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-energy-mining-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-energy-mining-deep-research.json"
     },
     {
       "name": "Fenn-Gib – Mayfair Gold",
