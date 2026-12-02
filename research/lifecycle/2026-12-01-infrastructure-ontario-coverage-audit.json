@@ -1,0 +1,469 @@
+{
+  "audit_date": "2026-12-01",
+  "baseline": "GTA_RADAR_RESULTS_2026-12-01_211013.zip/GTA_RADAR_RESULTS/GTA_RADAR_PROJECT_LIFECYCLE_50.csv",
+  "baseline_rows": 100,
+  "method": "Manual comparison of all 100 project names and locations against November market update; separate project phases/packages; no matching infrastructure projects identified by name. Scope is market update plus selected awards, not full IO historical catalogue.",
+  "source": "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+  "source_date": "2026-11-09",
+  "scope": "Internal research intake only; reported dates and values are not open tender or outstanding procurement proof",
+  "counts": {
+    "active": 10,
+    "pre": 11,
+    "planning": 20
+  },
+  "projects": [
+    {
+      "name": "Yonge North Subway Extension – stations, rail and systems",
+      "location": "Toronto/York",
+      "stage": "ACTIVE_PROCUREMENT",
+      "cost_cad_reported_range": ">4B",
+      "milestone_forecast": "2027 Q1 alliance agreement",
+      "report_page": 4,
+      "note": "",
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "North York General Hospital inpatient redevelopment",
+      "location": "Toronto",
+      "stage": "ACTIVE_PROCUREMENT",
+      "cost_cad_reported_range": "1–2B",
+      "milestone_forecast": "2027 Q1 alliance agreement",
+      "report_page": 5,
+      "note": "",
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Oak Valley Health Uxbridge redevelopment",
+      "location": "Uxbridge",
+      "stage": "ACTIVE_PROCUREMENT",
+      "cost_cad_reported_range": "<200M",
+      "milestone_forecast": "2027 Q1",
+      "report_page": 5,
+      "note": "RFP closed 2026-11-10; five bidders",
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Windsor Fancsy Family Hospital contract 1 diagnostic/treatment",
+      "location": "Windsor",
+      "stage": "ACTIVE_PROCUREMENT",
+      "cost_cad_reported_range": ">2B",
+      "milestone_forecast": "2027 Q4",
+      "report_page": 5,
+      "note": "RFP issued 2026-10-29",
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Runnymede Caledon Recovery Centre",
+      "location": "Caledon",
+      "stage": "ACTIVE_PROCUREMENT",
+      "cost_cad_reported_range": "<200M",
+      "milestone_forecast": "2027 Q3",
+      "report_page": 5,
+      "note": "",
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Runnymede Toronto ambulatory centre",
+      "location": "Toronto",
+      "stage": "ACTIVE_PROCUREMENT",
+      "cost_cad_reported_range": "<200M",
+      "milestone_forecast": "2027 Q4",
+      "report_page": 5,
+      "note": "",
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "OPP modernization phase 3 part 1",
+      "location": "Various",
+      "stage": "ACTIVE_PROCUREMENT",
+      "cost_cad_reported_range": "500M–1B",
+      "milestone_forecast": "2027 Q2",
+      "report_page": 7,
+      "note": "",
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "MECP–MLITSD science facility",
+      "location": "Oakville",
+      "stage": "ACTIVE_PROCUREMENT",
+      "cost_cad_reported_range": "200–499M",
+      "milestone_forecast": "2027 Q4",
+      "report_page": 7,
+      "note": "RFP issued 2026-09-10",
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Brockville/St. Lawrence Valley correctional complex",
+      "location": "Elizabethtown-Kitley",
+      "stage": "ACTIVE_PROCUREMENT",
+      "cost_cad_reported_range": "500M–1B",
+      "milestone_forecast": "2027 Q3",
+      "report_page": 7,
+      "note": "",
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "OPP detachment and Ontario Place administration/maintenance complex",
+      "location": "Toronto",
+      "stage": "ACTIVE_PROCUREMENT",
+      "cost_cad_reported_range": "<200M",
+      "milestone_forecast": "2027 Q3",
+      "report_page": 7,
+      "note": "",
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Windsor Fancsy Family Hospital contract 2 inpatient tower",
+      "location": "Windsor",
+      "stage": "PRE_PROCUREMENT",
+      "cost_cad_reported_range": "1–2B",
+      "milestone_forecast": "2028 Q4 development agreement; 2030 Q1 execution",
+      "report_page": 5,
+      "note": "",
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Collingwood General and Marine Hospital",
+      "location": "Collingwood",
+      "stage": "PRE_PROCUREMENT",
+      "cost_cad_reported_range": "TBD",
+      "milestone_forecast": "2028 Q4",
+      "report_page": 5,
+      "note": "",
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "SickKids Project Horizon ambulatory care tower",
+      "location": "Toronto",
+      "stage": "PRE_PROCUREMENT",
+      "cost_cad_reported_range": "1–2B",
+      "milestone_forecast": "2029 Q2",
+      "report_page": 5,
+      "note": "",
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Juravinski Hospital redevelopment",
+      "location": "Hamilton",
+      "stage": "PRE_PROCUREMENT",
+      "cost_cad_reported_range": "500M–1B",
+      "milestone_forecast": "2029 Q3",
+      "report_page": 5,
+      "note": "",
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Muskoka Algonquin Healthcare redevelopment",
+      "location": "Bracebridge/Huntsville",
+      "stage": "PRE_PROCUREMENT",
+      "cost_cad_reported_range": "500M–1B",
+      "milestone_forecast": "2029 Q4–2030 Apr",
+      "report_page": 5,
+      "note": "",
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Unity Health Toronto St. Joseph's redevelopment",
+      "location": "Toronto",
+      "stage": "PRE_PROCUREMENT",
+      "cost_cad_reported_range": "1–2B",
+      "milestone_forecast": "2030 Q1",
+      "report_page": 6,
+      "note": "",
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Scarborough Birchmount redevelopment phase 1A",
+      "location": "Toronto",
+      "stage": "PRE_PROCUREMENT",
+      "cost_cad_reported_range": "500M–1B",
+      "milestone_forecast": "2030 Q3",
+      "report_page": 6,
+      "note": "",
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Lakeridge broader redevelopment",
+      "location": "TBD",
+      "stage": "PRE_PROCUREMENT",
+      "cost_cad_reported_range": "TBD",
+      "milestone_forecast": ">5 years",
+      "report_page": 6,
+      "note": "",
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "OPP modernization phase 3 part 2",
+      "location": "Various",
+      "stage": "PRE_PROCUREMENT",
+      "cost_cad_reported_range": "500M–1B",
+      "milestone_forecast": "2028 Q3",
+      "report_page": 7,
+      "note": "",
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Eastern Ontario correctional complex",
+      "location": "Kemptville",
+      "stage": "PRE_PROCUREMENT",
+      "cost_cad_reported_range": "500M–1B",
+      "milestone_forecast": "2029 Q4",
+      "report_page": 7,
+      "note": "",
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "St. Thomas OPP complex",
+      "location": "St. Thomas",
+      "stage": "PRE_PROCUREMENT",
+      "cost_cad_reported_range": "<100M",
+      "milestone_forecast": "TBD",
+      "report_page": 8,
+      "note": "",
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Eglinton Crosstown West airport extension",
+      "stage": "PLANNING",
+      "report_page": 4,
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Hamilton LRT stops, rail and systems",
+      "stage": "PLANNING",
+      "report_page": 4,
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Line 4 Sheppard East extension",
+      "stage": "PLANNING",
+      "report_page": 4,
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Brant Community Healthcare redevelopment",
+      "stage": "PLANNING",
+      "report_page": 6,
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Hotel Dieu Shaver",
+      "stage": "PLANNING",
+      "report_page": 6,
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Kingston General Hospital redevelopment",
+      "stage": "PLANNING",
+      "report_page": 6,
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Lake of the Woods District Hospital redevelopment",
+      "stage": "PLANNING",
+      "report_page": 6,
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Lansdowne Children's Treatment Centre redevelopment",
+      "stage": "PLANNING",
+      "report_page": 6,
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Orillia Soldiers' Memorial Hospital redevelopment",
+      "stage": "PLANNING",
+      "report_page": 6,
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Royal Victoria Health Centre phase 1",
+      "stage": "PLANNING",
+      "report_page": 6,
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Southlake Regional Health Sciences phase 1",
+      "stage": "PLANNING",
+      "report_page": 6,
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Sunnybrook critical care tower",
+      "stage": "PLANNING",
+      "report_page": 6,
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "SickKids Project Horizon critical care tower",
+      "stage": "PLANNING",
+      "report_page": 6,
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "UHN proton beam therapy facility",
+      "stage": "PLANNING",
+      "report_page": 6,
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Waterloo Regional Health Network redevelopment",
+      "stage": "PLANNING",
+      "report_page": 6,
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "William Osler radiation oncology",
+      "stage": "PLANNING",
+      "report_page": 6,
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "New Halton Region Courthouse",
+      "stage": "PLANNING",
+      "report_page": 7,
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Ontario emergency preparedness and response headquarters",
+      "stage": "PLANNING",
+      "report_page": 7,
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "OPP Academy",
+      "stage": "PLANNING",
+      "report_page": 7,
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    },
+    {
+      "name": "Ontario Police College",
+      "stage": "PLANNING",
+      "report_page": 8,
+      "baseline_match": "NO_MATCH_IN_100_PROJECT_NAMES",
+      "supplier_package_status": "UNKNOWN"
+    }
+  ],
+  "additional_awarded_construction": [
+    {
+      "name": "Trillium Mississauga Peter Gilgan and Shah Family hospitals",
+      "contract_cad": 13900000000,
+      "contractor": "ED+PCL Healthcare Partners",
+      "source": "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/trillium-health-partners-broader-redevelopment-the-peter-gilgan-mississauga-hospital/"
+    },
+    {
+      "name": "Trillium Gilgan Family Queensway Health Centre",
+      "contract_cad": 1300000000,
+      "contractor": "EllisDon",
+      "completion_target": 2029,
+      "source": "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/trillium-health-partners-broader-redevelopment-project--the-future-home-of-the-gilgan-family-queensway-health-centre/"
+    },
+    {
+      "name": "Lakeridge Bowmanville Hospital",
+      "contract_cad": 861400000,
+      "contractor": "PCL Partnerships",
+      "award_date": "2026-11-03",
+      "source": "https://www-prod.infrastructureontario.ca/en/what-we-do/projectssearch/bowmanville-hospital-redevelopment-project/"
+    },
+    {
+      "name": "Ontario Place landscape and public realm",
+      "stage": "CONTRACT_EXECUTED_REPORTED",
+      "report_page": 3
+    },
+    {
+      "name": "Ottawa Hospital Civic campus redevelopment",
+      "stage": "CONTRACT_EXECUTED_REPORTED",
+      "report_page": 3
+    },
+    {
+      "name": "Quinte Detention Centre",
+      "stage": "CONTRACT_EXECUTED_REPORTED",
+      "report_page": 3
+    }
+  ],
+  "repair_program": {
+    "budget_cad": 110000000,
+    "total_approx": 250,
+    "by_march_2027_count": 141,
+    "by_march_2027_budget_cad": 75000000,
+    "regional_counts": {
+      "Central": 16,
+      "East": 59,
+      "North": 17,
+      "Southwest": 49
+    },
+    "categories": {
+      "roofing": 65,
+      "HVAC": 23,
+      "sanitary_waste": 16,
+      "exterior_walls_windows": 14,
+      "electrical_distribution": 12,
+      "fire_life_safety": 5,
+      "exterior_work": 3,
+      "elevators": 1,
+      "floors_stairs": 1,
+      "paving": 1
+    },
+    "contacts": [
+      {
+        "organization": "BGIS",
+        "role": "Low/medium complexity; vendor prequalification ongoing",
+        "email": "ioprocurement@bgis.com"
+      },
+      {
+        "organization": "Colliers Project Leaders",
+        "role": "High complexity; vendor list refresh spring 2027",
+        "email": "copl-ioprocurement@colliersprojectleaders.com"
+      }
+    ],
+    "report_page": 10,
+    "individual_sites_not_published_in_summary": true
+  },
+  "additional_sources": [
+    "https://www.infrastructureontario.ca/en/news-and-media/news/oak-valley-health-uxbridge-redevelopment/request-for-proposals-closed-for-oak-valley-health-uxbridge-redevelopment",
+    "https://www-prod.infrastructureontario.ca/en/news-and-media/news/windsor-regional-hospital-fancsy-family-hospital-project-contract-1/request-for-proposals-issued-for-the-windsor-regional-hospital--the-fancsy-family-hospital-project-contract-1-diagnostic-and-treatment-block/",
+    "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/mecp-mlitsd-science-facility-complex/"
+  ],
+  "verified_open_supplier_packages": 0,
+  "publication": false
+}
