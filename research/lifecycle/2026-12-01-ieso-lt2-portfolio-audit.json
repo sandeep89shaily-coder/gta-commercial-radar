@@ -1,0 +1,173 @@
+{
+  "audit_date": "2026-12-01",
+  "scope": "Complete final LT2 window 1 energy and capacity award tables; other IESO programs not audited",
+  "status": "INTERNAL_RESEARCH_ONLY",
+  "records": [
+    {
+      "project": "Chatsworth Solar Project",
+      "proponent": "1001285733 Ontario Inc.",
+      "nearest_town": "Chatsworth",
+      "contract_mw": 15.75,
+      "page": 1,
+      "source": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf",
+      "source_date": "2026-05-08",
+      "technology": "solar"
+    },
+    {
+      "project": "CarbonFree Fort Frances",
+      "proponent": "CarbonFree Fort Frances Ltd.",
+      "nearest_town": "Fort Frances",
+      "contract_mw": 167.2,
+      "page": 1,
+      "source": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf",
+      "source_date": "2026-05-08",
+      "technology": "solar"
+    },
+    {
+      "project": "CarbonFree Kynoch",
+      "proponent": "CarbonFree Kynoch Ltd.",
+      "nearest_town": "Iron Bridge",
+      "contract_mw": 154,
+      "page": 2,
+      "source": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf",
+      "source_date": "2026-05-08",
+      "technology": "solar"
+    },
+    {
+      "project": "CarbonFree Rainy River",
+      "proponent": "CarbonFree Rainy River Ltd.",
+      "nearest_town": "Barwick",
+      "contract_mw": 60,
+      "page": 2,
+      "source": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf",
+      "source_date": "2026-05-08",
+      "technology": "solar"
+    },
+    {
+      "project": "Dunns Valley Solar",
+      "proponent": "Dunns Valley Solar Inc.",
+      "nearest_town": "Searchmont",
+      "contract_mw": 200,
+      "page": 2,
+      "source": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf",
+      "source_date": "2026-05-08",
+      "technology": "solar"
+    },
+    {
+      "project": "Elmbrook Agrivoltaics",
+      "proponent": "Elmbrook Agrivoltaics Inc.",
+      "nearest_town": "Picton",
+      "contract_mw": 19.2,
+      "page": 2,
+      "source": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf",
+      "source_date": "2026-05-08",
+      "technology": "solar"
+    },
+    {
+      "project": "Fort Frances Solar",
+      "proponent": "Fort Frances Solar LP",
+      "nearest_town": "Fort Frances",
+      "contract_mw": 57.2,
+      "page": 2,
+      "source": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf",
+      "source_date": "2026-05-08",
+      "technology": "solar"
+    },
+    {
+      "project": "Golden Leaf Agrivoltaics",
+      "proponent": "Golden Leaf Agrivoltaics Inc.",
+      "nearest_town": "Perth",
+      "contract_mw": 9,
+      "page": 2,
+      "source": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf",
+      "source_date": "2026-05-08",
+      "technology": "solar"
+    },
+    {
+      "project": "Cedar Agrivoltaics",
+      "proponent": "Hanover Agrivoltaics Inc.",
+      "nearest_town": "Hanover",
+      "contract_mw": 17.6,
+      "page": 3,
+      "source": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf",
+      "source_date": "2026-05-08",
+      "technology": "solar"
+    },
+    {
+      "project": "Massey Solar",
+      "proponent": "Massey Solar Inc.",
+      "nearest_town": "Massey",
+      "contract_mw": 141.25,
+      "page": 3,
+      "source": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf",
+      "source_date": "2026-05-08",
+      "technology": "solar"
+    },
+    {
+      "project": "Paradis Bay Solar",
+      "proponent": "Neoen Ontario Solar 3 Inc.",
+      "nearest_town": "North Cobalt",
+      "contract_mw": 50,
+      "page": 3,
+      "source": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf",
+      "source_date": "2026-05-08",
+      "technology": "solar"
+    },
+    {
+      "project": "Northern Breeze Wind Project",
+      "proponent": "Northern Breeze Wind Project Inc.",
+      "nearest_town": "Thunder Bay",
+      "contract_mw": 200,
+      "page": 3,
+      "source": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf",
+      "source_date": "2026-05-08",
+      "technology": "wind"
+    },
+    {
+      "project": "Timmins Mountjoy Solar Project",
+      "proponent": "Timmins Mountjoy Solar LP",
+      "nearest_town": "Timmins",
+      "contract_mw": 23.9,
+      "page": 4,
+      "source": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf",
+      "source_date": "2026-05-08",
+      "technology": "solar"
+    },
+    {
+      "project": "Napanee Battery Energy Storage System Phase 2",
+      "proponent": "Napanee BESS Phase 2 Inc.",
+      "nearest_town": "Bath",
+      "contract_mw": 300,
+      "page": 1,
+      "source": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/capacity/LT2c-1-20260702-Public-Result-Table-With-Individual-Prices.pdf",
+      "source_date": "2026-07-13",
+      "technology": "storage"
+    },
+    {
+      "project": "Eagle Lake Power Reserve",
+      "proponent": "Neoen Ontario BESS 2 Inc.",
+      "nearest_town": "Oxdrift",
+      "contract_mw": 190,
+      "page": 1,
+      "source": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/capacity/LT2c-1-20260702-Public-Result-Table-With-Individual-Prices.pdf",
+      "source_date": "2026-07-13",
+      "technology": "storage"
+    },
+    {
+      "project": "Simcoe Battery Project",
+      "proponent": "Simcoe Battery Project GP Inc.",
+      "nearest_town": "Simcoe",
+      "contract_mw": 150,
+      "page": 1,
+      "source": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/capacity/LT2c-1-20260702-Public-Result-Table-With-Individual-Prices.pdf",
+      "source_date": "2026-07-13",
+      "technology": "storage"
+    }
+  ],
+  "known_overlap": [
+    "Napanee BESS Phase 2 in OPG audit"
+  ],
+  "verified_open_supplier_packages": 0,
+  "qualification": "Executed IESO contracts are electricity supply/capacity awards, not equipment tenders",
+  "publication": false
+}
