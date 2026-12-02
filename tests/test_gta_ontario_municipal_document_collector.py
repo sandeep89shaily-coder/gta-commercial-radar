@@ -29,6 +29,7 @@ class MunicipalDocumentCollectorTests(unittest.TestCase):
     def test_roster(self):
         self.assertEqual(len(CITIES),51)
         self.assertEqual(len(set(CITIES)),51)
+        self.assertEqual({row["city"] for row in registry().values()},set(CITIES))
         self.assertIn("Ottawa",CITIES)
         self.assertIn("Toronto",CITIES)
     def test_no_approval_no_network(self):

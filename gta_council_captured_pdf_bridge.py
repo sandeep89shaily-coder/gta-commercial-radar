@@ -72,7 +72,7 @@ def _application_ids(results):
     return sorted(ids, key=len, reverse=True)
 
 
-def review(results, *, now=None):
+def review(results, *, now=None, not_before=None):
     root = Path(results)
     if not root.is_dir():
         raise FileNotFoundError("EXISTING_RESULTS_REQUIRED")
@@ -82,7 +82,7 @@ def review(results, *, now=None):
     ids = _application_ids(root)
     for audit in AUDITS:
         path = root / audit
-        if not path.is_file():
+        if not path.is_file() or path.is_symlink() or (not_before is not None and path.stat().st_mtime < not_before):
             continue
         with path.open(encoding="utf-8-sig", newline="") as fp:
             for row in csv.DictReader(fp):
@@ -115,7 +115,7 @@ def review(results, *, now=None):
                     "supplier_contract_open_verified": False,
                 }
                 entries.append(item)
-                if target is None:
+                if target is None or (not_before is not None and target.stat().st_mtime < not_before):
                     item["status"] = "CAPTURED_PDF_NOT_PRESENT"
                     continue
                 if target.stat().st_size > MAX_SIZE:
@@ -129,6 +129,7 @@ def review(results, *, now=None):
                     item["status"] = "PROCEDURAL_DOCUMENT_HELD"
                     continue
                 try:
+                    item["local_pdf_path"] = str(target.relative_to(root.resolve()))
                     reader = PdfReader(io.BytesIO(body), strict=False)
                     if reader.is_encrypted:
                         item["status"] = "ENCRYPTED_PDF_HELD"
@@ -137,6 +138,8 @@ def review(results, *, now=None):
                     for i, page in enumerate(reader.pages[:MAX_PAGES]):
                         text = " ".join((page.extract_text() or "").split())
                         item["pages_examined"] += 1
+                        if len(text) < 40:
+                            item.setdefault("text_poor_pages", []).append(i+1)
                         for match in TERMS.finditer(text):
                             if len(item["segments"]) >= MAX_SEGMENTS:
                                 break

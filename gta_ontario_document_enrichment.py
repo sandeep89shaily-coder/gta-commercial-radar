@@ -8,7 +8,7 @@ from gta_ontario_alternative_documents import write
 MAX_OCR_DOCUMENTS = 2
 MAX_REVIEW_ROWS = 24
 
-def run(output, approvals, *, extra=(), scan=None):
+def run(output, approvals, *, extra=(), scan=None, captured=None, results=None, capture_approvals=None):
     from gta_ontario_municipal_document_collector import registry, permitted_source, allowed_document
     if scan is None:
         from gta_local_pdf_ocr import scan
@@ -67,8 +67,54 @@ def run(output, approvals, *, extra=(), scan=None):
                 break
         except (OSError, ValueError, TypeError, KeyError, RuntimeError) as exc:
             errors.append({"revision":ident,"error_type":type(exc).__name__})
+    # Existing capture lane already validated source host, PDF bytes and SHA.
+    # Explicit reuse attestation is still required for a new analysis lane.
+    captured = captured or {}
+    capture_approvals = capture_approvals or {}
+    capture_held = 0
+    capture_added = 0
+    seen = {(r["city"], r["sha256"]) for r in rows}
+    for item in captured.get("documents", []):
+        if item.get("status") not in ("CAPTURED_SOURCE_TEXT_REVIEW_ONLY", "NO_RELEVANT_EXTRACTABLE_TEXT_HOLD"):
+            continue
+        url = item.get("url", "")
+        ap = capture_approvals.get(url, {})
+        if ap.get("internal_research_reuse_allowed") is not True or not str(ap.get("rights_evidence", "")).strip():
+            capture_held += 1
+            continue
+        identity = (item["city"], item["sha256"])
+        if identity in seen:
+            continue
+        excerpts = [{"page": p["page"], "text": p["excerpt"], "kind": "PDF_TEXT"}
+                    for p in item.get("segments", [])[:8]]
+        ocr_status = "NOT_RUN"
+        if item.get("text_poor_pages") and results is not None and attempted < MAX_OCR_DOCUMENTS:
+            try:
+                base = Path(results).resolve()
+                pdf = base / item["local_pdf_path"]
+                if (pdf.resolve().is_relative_to(base) and not any(p.is_symlink() for p in (pdf, *pdf.parents))
+                        and pdf.is_file() and pdf.stat().st_size <= 15_000_000
+                        and hashlib.sha256(pdf.read_bytes()).hexdigest() == item["sha256"]):
+                    attempted += 1
+                    ocr = scan(base, pdf.resolve())
+                    if ocr.get("source_sha256") != item["sha256"]:
+                        raise ValueError("OCR_HASH_MISMATCH")
+                    ocr_status = ocr.get("status", "UNKNOWN")
+                    excerpts.extend({"page": p["page"], "text": p["excerpt"], "kind": "UNVERIFIED_OCR"}
+                                    for p in ocr.get("ocr_excerpts", [])[:4])
+            except (OSError, ValueError, KeyError, RuntimeError) as exc:
+                errors.append({"revision": item["sha256"], "error_type": type(exc).__name__})
+        if excerpts:
+            rows.append(dict(city=item["city"], source_url=url, title="Official captured municipal PDF",
+                sha256=item["sha256"], excerpts=excerpts, publication_date=None, publication=False,
+                freshness="UNKNOWN_NOT_ELIGIBLE_FOR_PUBLICATION", ocr_status=ocr_status,
+                verified_project=False, verified_buyer=False))
+            seen.add(identity)
+            capture_added += 1
+    # Keep permission holds visible rather than silently ignoring existing captures.
     report={"status":"REVIEW_ONLY","rows":rows,"ocr_attempted":attempted,"errors":errors,
-            "publication":False,"verified_projects":0,"verified_buyers":0}
+            "publication":False,"verified_projects":0,"verified_buyers":0,
+            "captured_pdf_rows_added":capture_added,"captured_pdf_permission_held":capture_held}
     write(root/"DOCUMENT_ENRICHMENT_REVIEW.json",report)
     return report
 
@@ -77,10 +123,19 @@ def main():
     p.add_argument("--output",type=Path,required=True)
     p.add_argument("--permissions",type=Path)
     p.add_argument("--sources",type=Path)
+    p.add_argument("--results",type=Path)
+    p.add_argument("--not-before",type=float)
+    p.add_argument("--capture-permissions",type=Path)
     a=p.parse_args()
     approvals=json.loads(a.permissions.read_text(encoding="utf-8")) if a.permissions else {}
     extra=json.loads(a.sources.read_text(encoding="utf-8")) if a.sources else []
-    print(json.dumps(run(a.output,approvals,extra=extra),ensure_ascii=True))
+    captured={}
+    if a.results is not None and a.not_before is not None:
+        from gta_council_captured_pdf_bridge import review
+        captured=review(a.results,not_before=a.not_before)
+    capture_approvals=json.loads(a.capture_permissions.read_text(encoding="utf-8")) if a.capture_permissions else {}
+    print(json.dumps(run(a.output,approvals,extra=extra,captured=captured,results=a.results,
+                         capture_approvals=capture_approvals),ensure_ascii=True))
 
 if __name__=="__main__":
     main()
