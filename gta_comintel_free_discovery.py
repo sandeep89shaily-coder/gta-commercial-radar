@@ -39,7 +39,11 @@ def query_for(row):
     # Parcel OBJECTID is not a permit identifier.
     if row.get("city") == "Welland" or row.get("evidence_kind"):
         ident = ""
-    term = addr if len(addr)>=8 else company if len(company)>=5 else ident if len(ident)>=7 else ""
+    # Prefer a named company for contact discovery; an address is essential
+    # when the company is unknown. Generic announcement IDs are not permits.
+    if ident.upper().startswith(("OFFICIAL ANNOUNCEMENT", "FULLTEXT", "FEDDEV ALL40")):
+        ident = ""
+    term = company if len(company)>=5 else addr if len(addr)>=8 else ident if len(ident)>=7 else ""
     if not term:
         return ""
     return f'"{term[:140]}" "{city}" Ontario'
@@ -81,6 +85,9 @@ def search(rows, cache_dir, *, approvals=None, client=None, fetcher=None, now=No
                failures=0,metadata_matches=0,publisher_fetches=0,publisher_matches=0,
                publisher_permission_held=0,unsearched=0,paid_calls=0,verified_buyers=0)
     failed=False
+    consecutive_failures=0
+    stats["provider_circuit_open"]=False
+    stats["query_failures"]=[]
     queries={}
     pages={}
     for row in rows:
@@ -113,10 +120,17 @@ def search(rows, cache_dir, *, approvals=None, client=None, fetcher=None, now=No
                     tmp=path.with_suffix(".tmp")
                     tmp.write_text(json.dumps({"retrieved_at":now.isoformat(),"articles":articles}),encoding="utf-8")
                     tmp.replace(path)
-                except (OSError,RuntimeError,ValueError,TypeError,AttributeError,KeyError):
+                except (OSError,RuntimeError,ValueError,TypeError,AttributeError,KeyError) as exc:
                     stats["failures"]+=1
-                    failed=True
+                    consecutive_failures+=1
+                    reason=str(exc)[:100]
+                    stats["query_failures"].append({"candidate_id":row["id"],"error_type":type(exc).__name__,"reason":reason})
+                    # Respect explicit rate limits or access denial. A single
+                    # malformed query/timeout must not starve the whole list.
+                    failed=any(code in reason for code in ("429","403","401")) or consecutive_failures>=3
+                    stats["provider_circuit_open"]=failed
                     continue
+                consecutive_failures=0
             queries[query]=articles
         matches=[]
         seen=set()
@@ -170,4 +184,5 @@ def search(rows, cache_dir, *, approvals=None, client=None, fetcher=None, now=No
         evidence[row["id"]]=matches
     stats["candidates_searched"]=len(evidence)
     stats["candidates_with_results"]=sum(bool(v) for v in evidence.values())
+    stats["unsearched"]=len(rows)-len(evidence)
     return evidence,stats

@@ -211,7 +211,9 @@ def run(results,*,today=None,not_before=None):
                 "source_record_date":date,
                 "source_observation_original":raw_obs,
                 "source_event_date_basis_original":r.get("source_date_basis") or r.get("date_basis") or "",
-                "changed_fields":r.get("changed_fields") or "UNKNOWN",
+                "changed_fields":("description" if lane=="REGIONAL_OPEN_DATA" and r.get("changed_fields")=="scope"
+                                  else str(r.get("changed_fields") or "UNKNOWN").replace("scope|","description|").replace("|scope","|description")
+                                  if lane=="REGIONAL_OPEN_DATA" else r.get("changed_fields") or "UNKNOWN"),
                 "current_source_status":r.get("current_status") or r.get("stage") or r.get("status") or "",
                 "record_source_url":record_url,
                 "record_source_url_basis":"SOURCE_RECORD_URL_NOT_INDEPENDENTLY_RECHECKED" if record_url else "",

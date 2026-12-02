@@ -1,0 +1,6 @@
+# December 2 partial-run recovery
+Archive: GTA_RADAR_RESULTS_2026-12-02_084416.zip. Main runner classified partial (exit 2), partial_collection_usable=true; three independent zero-paid publisher lanes skipped, along with investment/contact bridge. The bridge's no-paid mode is preflight only, so it is not evidence of actual contact research. Do not enable paid calls on partial evidence.
+
+Archive 28-city master contains 16,338 rows and 3,624 research candidates, including 8,971 licensed regional records; the 24-city inventory is not the complete collection. All 8,971 were unchanged. Preserve dates and never treat unchanged inventory as new disclosure. Full research export supplements, not replaces, the legacy 250-row shortlist. Regional scope field alias must count as description for material-change review; no inferred publication dates.
+
+GDELT failures: Dec 2 had one failed request and 26 unsearched rows. Separate query errors from explicit provider denial/rate limits, cap consecutive failures at three and record error reasons. Company-aware query terms are preferred when available. Existing separate official-source monitors remain lawful discovery alternatives; none of these changes prove new external matches or buyer readiness. No public website, rights policy or paid spend change.

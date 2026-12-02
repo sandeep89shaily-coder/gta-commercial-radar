@@ -19,6 +19,7 @@ from gta_four_city_live_daily import (CITIES as ADDED, MASTER as LIVE,
 MASTER="GTA_RADAR_COMBINED_28_CITY_PROJECT_MASTER.csv"
 COVERAGE="GTA_RADAR_COMBINED_28_CITY_COVERAGE.csv"
 QUEUE="GTA_RADAR_COMBINED_28_CITY_RESEARCH_QUEUE.csv"
+ALL_QUEUE="GTA_RADAR_COMBINED_28_CITY_RESEARCH_ALL.csv"
 TOP10="GTA_RADAR_COMBINED_28_CITY_RESEARCH_TOP10.csv"
 STATUS="GTA_RADAR_COMBINED_28_CITY_STATUS.json"
 
@@ -363,6 +364,9 @@ def run(results,*,today=None):
     _write(root/MASTER,COLS,allrows)
     _write(root/COVERAGE,COVERAGE_COLS,new_coverage)
     _write(root/QUEUE,COLS,research[:250])
+    # Compatibility queue remains bounded; the complete internal inventory
+    # is available for city-specific review without a 250-row blind spot.
+    _write(root/ALL_QUEUE,COLS,research)
     _write(root/TOP10,COLS,top)
     report={
         "status":"COMBINED_28_CITY_RESEARCH_ONLY_LIVE_SOURCE_GATED",
@@ -385,12 +389,14 @@ def run(results,*,today=None):
         "alternative_source_cities":dict(Counter(x["city"] for x in fallback)),
         "combined_master_rows":len(allrows),
         "combined_research_candidates":len(research),
+        "all_research_candidates_by_city":dict(Counter(x["city"] for x in research)),
+        "regional_cities_outside_configured_28":sorted(set(x["city"] for x in regional)-set(LEGACY_CITIES)-set(ADDED)),
         "top10_cities":dict(Counter(x["city"] for x in top)),
         "full_citywide_coverage_verified":False,
         "buyer_verified":0,"open_supplier_package_verified":0,
         "first_original_publications_verified":0,
         "additional_paid_ai_calls":0,
-        "output_files":[MASTER,COVERAGE,QUEUE,TOP10,STATUS],
+        "output_files":[MASTER,COVERAGE,QUEUE,ALL_QUEUE,TOP10,STATUS],
     }
     (root/STATUS).write_text(json.dumps(report,indent=2),encoding="utf-8")
     return report

@@ -99,7 +99,11 @@ class MondayIntegrationTests(unittest.TestCase):
             with patch.object(monday, "find_workspace", return_value=ws):
                 code = monday.execute(ws, runner=fail_first)
             self.assertEqual(code, 2)
-            self.assertEqual(len(calls), 9)
+            self.assertEqual(len(calls), 12)
+            self.assertTrue(any("gta_industrial_fulltext_discovery.py" in str(c) for c in calls))
+            self.assertTrue(any("gta_feddev_all40_audit.py" in str(c) for c in calls))
+            self.assertTrue(any("gta_official_industrial_announcement_monitor.py" in str(c) for c in calls))
+            self.assertFalse(any("gta_investment_contact_daily_bridge.py" in str(c) for c in calls))
             record = json.loads((ws / "GTA_RADAR_RESULTS" /
                 "MONDAY_FULL_RADAR" / monday.REPORT).read_text(encoding="utf-8"))
             self.assertFalse(record["fresh_collection_verified"])

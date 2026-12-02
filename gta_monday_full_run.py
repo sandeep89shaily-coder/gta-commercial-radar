@@ -320,23 +320,17 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
             skip_collection=skip_collection, allow_paid=allow_paid):
         log = logs / (name + ".log")
         cmd = [sys.executable, str(ROOT / args[0]), *args[1:]]
-        # Running paid company research after a failed primary collector
-        # could re-label historical research as today's discovery. Do not.
-        # Historical-only review is allowed but MUST have no --paid flag.
-        if (name in ("official_industrial_announcements",
-                     "industrial_fulltext_news",
-                     "feddev_all40_evidence") and
-                not skip_collection and not report["fresh_collection_verified"]):
-            log.write_text("SKIPPED_NO_FRESH_COLLECTION; NO_NETWORK\n",
-                           encoding="utf-8")
-            report["stages"].append({
-                "name": name, "status": "SKIPPED_NO_FRESH_COLLECTION",
-                "exit_code": None, "critical": False,
-                "log": str(log)})
-            save()
-            continue
+        # The independent, zero-paid official announcement and FedDev lanes
+        # fetch their own dated source evidence. A municipal failure is not
+        # a dependency of these lanes. Historical replay excludes them in
+        # stages(); their own source and freshness checks remain mandatory.
+        if name == "industrial_investment_and_contacts" and not report["fresh_collection_verified"]:
+            # Paid contact discovery may not run on partial or stale evidence.
+            # A recoverable partial run can execute the no-spend preflight.
+            cmd = [arg for arg in cmd if arg != "--paid"]
         if (name == "industrial_investment_and_contacts" and
-                not skip_collection and not report["fresh_collection_verified"]):
+                not skip_collection and not report["fresh_collection_verified"]
+                and not report["partial_collection_usable"]):
             log.write_text("SKIPPED_NO_FRESH_COLLECTION; NO_SPEND\n",
                            encoding="utf-8")
             report["stages"].append({
@@ -836,6 +830,10 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
                 "added_cities_live":combined28["added_cities_with_live_application_ids"],
                 "added_application_rows":combined28["all_four_added_city_source_rows"],
                 "added_city_source_health":combined28["added_cities_source_health"],
+                "combined_master_rows":combined28["combined_master_rows"],
+                "combined_research_candidates":combined28["combined_research_candidates"],
+                "regional_open_data_rows_joined":combined28["regional_open_data_rows_joined"],
+                "regional_open_data_by_city":combined28["regional_open_data_by_city"],
                 "verified_citywide_complete":False,
             }
         except (OSError,ValueError,TypeError,KeyError,ImportError) as exc:
