@@ -1,0 +1,278 @@
+{
+  "audit_date": "2026-12-01",
+  "status": "INTERNAL_RESEARCH_ONLY_PARTIAL_PORTFOLIO_AUDIT",
+  "source_dates": {
+    "opg": "2026-11-10",
+    "hydro_one": "2026-09-30"
+  },
+  "sources": {
+    "opg": "https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf",
+    "hydro_one": "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf"
+  },
+  "opg_projects": [
+    {
+      "name": "Pickering refurbishment",
+      "stage": "Definition; execution target January 2027 conditional on licence renewal",
+      "completion_target": 2034,
+      "awards": [
+        {
+          "companies": [
+            "Aecon",
+            "Candu Energy"
+          ],
+          "scope": "Retube feeder boiler replacement",
+          "cad": 1700000000
+        },
+        {
+          "companies": [
+            "Aecon",
+            "Siemens Energy Canada"
+          ],
+          "scope": "Turbine generator replacement",
+          "cad": 1300000000
+        }
+      ],
+      "other_participants": [
+        "BWXT Canada: steam generators"
+      ],
+      "source": "https://www.opg.com/news-resources/newsroom/our-stories/story/a-new-era-set-to-begin-at-opgs-pickering-nuclear-station/"
+    },
+    {
+      "name": "Darlington New Nuclear Project",
+      "stage": "Construction",
+      "previous_budget_cad": 7700000000,
+      "previous_budget_and_2030_target_no_longer_expected": true,
+      "spent_cad": 2863000000,
+      "reassessment_target": "mid-2027",
+      "source": "https://www.opg.com/projects-services/projects/nuclear/smr/darlington-smr/"
+    },
+    {
+      "name": "Napanee BESS Phase 2",
+      "owner": "Atura Power",
+      "stage": "Definition; critical equipment procurement and engineering/permitting underway in Q3",
+      "capacity_mw": 300,
+      "duration_hours": 8,
+      "target": 2030,
+      "signal": "DOCUMENTED_PROCUREMENT_ACTIVITY_NOT_OPEN_RFQ",
+      "source": "https://www.aturapower.com/our-projects/battery-energy-storage/napaneebess2/"
+    },
+    {
+      "name": "Napanee gas generation expansion",
+      "stage": "Construction; gas turbine, generator and two transformers installed",
+      "target": 2028
+    },
+    {
+      "name": "Niagara Hydrogen Centre",
+      "stage": "Construction, testing and commissioning; ventilation modification permitting",
+      "target": 2027
+    },
+    {
+      "name": "Kakabeka Falls hydroelectric redevelopment",
+      "budget_cad": 519000000,
+      "spent_cad": 342000000,
+      "target": 2028,
+      "stage": "Powerhouse and surge building work; penstock bifurcation installed"
+    },
+    {
+      "name": "R.H. Saunders refurbishment",
+      "stage": "2 of 16 units completed"
+    },
+    {
+      "name": "Otto Holden refurbishment",
+      "stage": "4 of 8 units substantially completed"
+    }
+  ],
+  "hydro_one_projects": [
+    {
+      "name": "Waasigan",
+      "estimated_cost_cad_million": 1140,
+      "capital_cost_to_date_cad_million": 731,
+      "target_service_year": 2027,
+      "source_printed_page": 8,
+      "status": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "NOT_OPEN_PROCUREMENT"
+    },
+    {
+      "name": "St. Clair",
+      "estimated_cost_cad_million": 435,
+      "capital_cost_to_date_cad_million": 314,
+      "target_service_year": 2027,
+      "source_printed_page": 8,
+      "status": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "NOT_OPEN_PROCUREMENT"
+    },
+    {
+      "name": "Centennial Transmission Station",
+      "estimated_cost_cad_million": 403,
+      "capital_cost_to_date_cad_million": 270,
+      "target_service_year": 2027,
+      "source_printed_page": 8,
+      "status": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "NOT_OPEN_PROCUREMENT"
+    },
+    {
+      "name": "Holt Transmission Station",
+      "estimated_cost_cad_million": 137,
+      "capital_cost_to_date_cad_million": 59,
+      "target_service_year": 2027,
+      "source_printed_page": 8,
+      "status": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "NOT_OPEN_PROCUREMENT"
+    },
+    {
+      "name": "Keith Intertie Upgrade",
+      "estimated_cost_cad_million": 109,
+      "capital_cost_to_date_cad_million": 13,
+      "target_service_year": 2028,
+      "source_printed_page": 8,
+      "status": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "NOT_OPEN_PROCUREMENT"
+    },
+    {
+      "name": "Northeast Power Line",
+      "estimated_cost_cad_million": 1855,
+      "capital_cost_to_date_cad_million": 86,
+      "target_service_year": 2029,
+      "source_printed_page": 8,
+      "status": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "NOT_OPEN_PROCUREMENT"
+    },
+    {
+      "name": "North Shore Link",
+      "estimated_cost_cad_million": 1362,
+      "capital_cost_to_date_cad_million": 70,
+      "target_service_year": 2029,
+      "source_printed_page": 8,
+      "status": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "NOT_OPEN_PROCUREMENT"
+    },
+    {
+      "name": "Durham Kawartha",
+      "estimated_cost_cad_million": 433,
+      "capital_cost_to_date_cad_million": 57,
+      "target_service_year": 2029,
+      "source_printed_page": 8,
+      "status": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "NOT_OPEN_PROCUREMENT"
+    },
+    {
+      "name": "Welland Thorold",
+      "estimated_cost_cad_million": 311,
+      "capital_cost_to_date_cad_million": 69,
+      "target_service_year": 2029,
+      "source_printed_page": 8,
+      "status": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "NOT_OPEN_PROCUREMENT"
+    },
+    {
+      "name": "Orléans Area Reinforcement",
+      "estimated_cost_cad_million": 101,
+      "capital_cost_to_date_cad_million": 13,
+      "target_service_year": 2029,
+      "source_printed_page": 8,
+      "status": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "NOT_OPEN_PROCUREMENT"
+    },
+    {
+      "name": "Longwood to Lakeshore",
+      "estimated_cost_cad_million": 1166,
+      "capital_cost_to_date_cad_million": 108,
+      "target_service_year": 2030,
+      "source_printed_page": 8,
+      "status": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "NOT_OPEN_PROCUREMENT",
+      "note": "IESO August 2026 bulk plan did not identify need for second line; reconcile scope"
+    },
+    {
+      "name": "Wawa Timmins",
+      "estimated_cost_cad_million": null,
+      "capital_cost_to_date_cad_million": 24,
+      "target_service_year": null,
+      "source_printed_page": 8,
+      "status": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "NOT_OPEN_PROCUREMENT"
+    },
+    {
+      "name": "Sudbury Barrie",
+      "estimated_cost_cad_million": null,
+      "capital_cost_to_date_cad_million": 9,
+      "target_service_year": null,
+      "source_printed_page": 8,
+      "status": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "NOT_OPEN_PROCUREMENT"
+    },
+    {
+      "name": "Windsor Lakeshore",
+      "estimated_cost_cad_million": null,
+      "capital_cost_to_date_cad_million": 8,
+      "target_service_year": null,
+      "source_printed_page": 8,
+      "status": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "NOT_OPEN_PROCUREMENT"
+    },
+    {
+      "name": "Greenstone",
+      "estimated_cost_cad_million": null,
+      "capital_cost_to_date_cad_million": 4,
+      "target_service_year": null,
+      "source_printed_page": 8,
+      "status": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "NOT_OPEN_PROCUREMENT"
+    },
+    {
+      "name": "Bowmanville to East GTA",
+      "estimated_cost_cad_million": null,
+      "capital_cost_to_date_cad_million": 3,
+      "target_service_year": null,
+      "source_printed_page": 8,
+      "status": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "NOT_OPEN_PROCUREMENT"
+    },
+    {
+      "name": "Waterloo Wellington",
+      "estimated_cost_cad_million": null,
+      "capital_cost_to_date_cad_million": 2,
+      "target_service_year": null,
+      "source_printed_page": 8,
+      "status": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "NOT_OPEN_PROCUREMENT"
+    },
+    {
+      "name": "Red Lake",
+      "estimated_cost_cad_million": null,
+      "capital_cost_to_date_cad_million": 2,
+      "target_service_year": null,
+      "source_printed_page": 8,
+      "status": "DEVELOPMENT_REPORTED_Q3",
+      "qualification": "NOT_OPEN_PROCUREMENT",
+      "note": "Project web page reports completed line in September 2026 while Q3 table lists development entry; reconcile scope/phase before qualification",
+      "source": "https://www.hydroone.com/about/corporate-information/major-projects/red-lake-transmission-line"
+    }
+  ],
+  "hydro_one_disclosed_estimates_total_cad_million": 7452,
+  "supplier_routes": [
+    {
+      "owner": "OPG",
+      "url": "https://www.opg.com/suppliers/"
+    },
+    {
+      "owner": "Darlington new nuclear",
+      "url": "https://www.opg.com/projects-services/projects/nuclear/smr/darlington-smr/",
+      "role": "Project procurement contact form"
+    },
+    {
+      "owner": "Atura Power",
+      "url": "https://www.aturapower.com/suppliers/"
+    },
+    {
+      "owner": "Hydro One",
+      "email": "SupplierContact@HydroOne.com",
+      "url": "https://www.hydroone.com/about/suppliers/",
+      "role": "Ariba invitation"
+    }
+  ],
+  "verified_open_packages": 0,
+  "verified_individual_purchasing_contacts": 0,
+  "baseline_deduplication": "PENDING_FULL_100_BASELINE_AND_UTILITY_REGISTER_RECONCILIATION",
+  "publication": false
+}
