@@ -1,0 +1,164 @@
+{
+  "as_of": "2026-12-01",
+  "status": "INTERNAL_RESEARCH_REVIEW_ONLY",
+  "batch": 4,
+  "projects": [
+    {
+      "project_id": "LC-008",
+      "company": "Tenaris / Algoma Tubes Inc.",
+      "location": "547 Wallace Terrace, Sault Ste. Marie, Ontario",
+      "investment_cad": 305900000,
+      "federal_support_cad": 76200000,
+      "stage": "Modernization announced May 22 2026; September 2026 Bay 3 addition permit reported October 23",
+      "permit_value_cad": 4000000,
+      "permit_scope": "Bay 3 storage and material flow improvement; relationship to announced budget not established",
+      "documented_planned_systems": [
+        "additional pipe threading line",
+        "hot rolling and stretch reduction",
+        "heat treatment",
+        "testing and finishing",
+        "material flow"
+      ],
+      "secondary_reported_systems": [
+        "overhead crane replacement",
+        "inspection equipment replacement"
+      ],
+      "award_status": "UNKNOWN",
+      "contacts": [
+        {
+          "name": "Martín Castro",
+          "role": "President, Tenaris Canada; purchasing authority unverified"
+        },
+        {
+          "role": "facility listing phone",
+          "phone": "705-941-6728",
+          "source": "https://licensees.tenaris.com/Pages/Licensee/Details.aspx?L=13"
+        },
+        {
+          "role": "prospective supplier registration",
+          "url": "https://www.tenaris.com/en/contact/"
+        }
+      ],
+      "sources": [
+        {
+          "date": "2026-05-22",
+          "url": "https://www.tenaris.com/en/news/2026/tenaris-announces-300-million-investment-in-its-sault-ste-marie-industrial-centre"
+        },
+        {
+          "date": "2026-05-22",
+          "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/05/minister-joly-announces-major-federal-investment-of-762-million-in-tenariss-project-to-modernize-and-diversify-its-steel-production.html"
+        },
+        {
+          "date": "2026-10-23",
+          "url": "https://www.sootoday.com/local-news/tenaris-makes-4m-addition-to-mill-12929151"
+        },
+        {
+          "url": "https://www.sootoday.com/local-news/tenaris-expansion-an-important-investment-for-canada-president-says-12365320"
+        }
+      ]
+    },
+    {
+      "project_id": "LC-009",
+      "company": "Sunrise Poultry Processors Limited / Sunrise Farms",
+      "location": "700 Alyea Street, Woodstock, Ontario",
+      "investment_cad": 100500000,
+      "facility_area_sqft": 155000,
+      "stage": "Site servicing and foundation permits confirmed; current physical progress and completion date unverified",
+      "milestones": [
+        {
+          "date": "2025-07",
+          "scope": "Site servicing",
+          "permit_construction_value_cad": 2000000,
+          "url": "https://www.cityofwoodstock.ca/en/resourcesGeneral/PDFs/Engineering/Building-Reports/2025/7-July-2025-Building-Report.pdf"
+        },
+        {
+          "date": "2026-01",
+          "scope": "Poultry abattoir foundation only, 10673 square metres",
+          "permit_construction_value_cad": 6000000,
+          "url": "https://www.cityofwoodstock.ca/media/ezkactpl/2026-january-building-report.pdf"
+        },
+        {
+          "date": "2026-05-20",
+          "scope": "Investment announcement",
+          "url": "https://www.investontario.ca/press-release/invest-ontario-supports-sunrise-farms-major-expansion-woodstock"
+        }
+      ],
+      "potential_unverified": [
+        "industrial refrigeration",
+        "food-grade conveyors",
+        "stainless process equipment",
+        "wastewater treatment",
+        "sanitation",
+        "packaging"
+      ],
+      "contacts": [
+        {
+          "name": "David Shoore",
+          "role": "CEO, purchasing authority unverified"
+        },
+        {
+          "role": "corporate inquiries",
+          "address": "13538 73rd Avenue, Surrey, BC V3W 2R6",
+          "url": "https://www.sunrisefarms.ca/contact-us/"
+        }
+      ],
+      "general_contractor": "UNKNOWN",
+      "award_status": "UNKNOWN",
+      "sources": [
+        {
+          "url": "https://news.ontario.ca/en/release/1007474/ontario_welcomes_100_million_investment_in_the_agri_food_sector"
+        },
+        {
+          "url": "https://www.investontario.ca/press-release/invest-ontario-supports-sunrise-farms-major-expansion-woodstock"
+        }
+      ]
+    },
+    {
+      "project_id": "LC-010",
+      "company": "Ross Video Ltd.",
+      "location": "8 John Street, Iroquois, ON K0E 1K0; Ottawa R&D",
+      "investment_cad": 122500000,
+      "stage": "Multi-year manufacturing and R&D expansion announced May 21 2026; site-specific equipment orders and construction schedule unverified",
+      "scope": "Next-generation Ultrix platform, advanced manufacturing and R&D",
+      "potential_unverified": [
+        "electronics assembly",
+        "automated optical inspection",
+        "test equipment",
+        "precision machining",
+        "thermal management",
+        "automation"
+      ],
+      "contacts": [
+        {
+          "name": "Jeff Poapst",
+          "role": "Chief Manufacturing and Services Officer, responsibility for global manufacturing; purchasing authority unverified",
+          "email": "jpoapst@rossvideo.com",
+          "phone": "613-228-0688",
+          "source": "https://www.rossvideo.com/our-team/"
+        },
+        {
+          "role": "Iroquois headquarters",
+          "phone": "613-652-4886",
+          "source": "https://www.rossvideo.com/company/contact/"
+        }
+      ],
+      "sources": [
+        {
+          "date": "2026-05-21",
+          "url": "https://www.rossvideo.com/ross-video-expands-ontario-innovation-operations-to-advance-next-generation-of-ultrix-platform/"
+        },
+        {
+          "date": "2026-05-21",
+          "url": "https://news.ontario.ca/en/release/1007484/ontario-welcomes-1225-million-investment-in-the-media-technology-sector"
+        },
+        {
+          "url": "https://www.rossvideo.com/our-team/"
+        }
+      ],
+      "award_status": "UNKNOWN"
+    }
+  ],
+  "verified_open_packages": 0,
+  "verified_individual_purchasing_contacts": 0,
+  "publication": false
+}
