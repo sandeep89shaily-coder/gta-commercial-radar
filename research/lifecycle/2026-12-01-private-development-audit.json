@@ -1,0 +1,144 @@
+{
+  "audit_date": "2026-12-01",
+  "scope": "Targeted private sector data centre and industrial logistics review; not exhaustive; baseline deduplication pending",
+  "status": "INTERNAL_RESEARCH_ONLY",
+  "records": [
+    {
+      "name": "Meta Sturgeon Data Centre",
+      "owner": "Meta",
+      "location": "Sturgeon County, Alberta",
+      "investment_cad": 13000000000,
+      "announced_campus_mw": 1000,
+      "stage": "FID and groundbreaking July 8 2026; procurement underway according to delivery team",
+      "delivery_parties": [
+        "Clark Builders",
+        "PCL Construction",
+        "Stantec",
+        "SLB"
+      ],
+      "supplier_route": "https://www.sturgeondatacentre.com/procurement",
+      "sources": [
+        "https://www.sturgeondatacentre.com/",
+        "https://www.majorprojects.alberta.ca/details/Meta-Data-Centre/12183",
+        "https://datacenters.atmeta.com/2026/07/hello-sturgeon-county/",
+        "https://www.clarkbuilders.com/sturgeon-data-centre"
+      ],
+      "potential_unverified": [
+        "cooling systems",
+        "electrical distribution",
+        "mechanical assemblies",
+        "fire protection",
+        "commissioning"
+      ],
+      "qualification": "Project-specific supplier interest registration and documented procurement activity; no verified open package"
+    },
+    {
+      "name": "Urbacon Barker Business Park DC4 and DC5",
+      "owner": "Urbacon Data Centre Solutions",
+      "location": "Richmond Hill, Ontario",
+      "financing_cad": 320000000,
+      "financing_scope": "DC4 DC5 DC6 as reported August 2025, not individual construction value",
+      "stage": "DC4 under construction per October 2026 trade article, planned 2027 opening; DC5 development availability, current construction status unverified",
+      "dc4": {
+        "critical_mw": 36,
+        "facility_sqft": 203000,
+        "design_pue": 1.25,
+        "rack_kw_up_to": 125,
+        "redundancy": "N+1/2N"
+      },
+      "contact": {
+        "email": "info@udcsdatacentres.com",
+        "phone": "416-342-1359",
+        "address": "750 Lake Shore Blvd East Unit 3 Toronto ON M4M 3M3",
+        "role": "General developer contact; purchasing authority not verified"
+      },
+      "sources": [
+        "https://udcsdatacentres.com/services/item/toronto-dc4/",
+        "https://udcsdatacentres.com/services/item/toronto-dc5/",
+        "https://udcsdatacentres.com/contact-us/",
+        "https://www.newswire.ca/news-releases/-320-million-secured-by-urbacon-data-centre-solutions-udcs-to-accelerate-data-centre-expansion-850238052.html",
+        "https://underthehardhat.org/infrastructure/urbacon-data-center-campus/"
+      ],
+      "potential_unverified": [
+        "high density cooling",
+        "electrical systems",
+        "commissioning"
+      ]
+    },
+    {
+      "name": "King Jane Business Park",
+      "developer": "Nicola Real Estate",
+      "owner": "Nicola Value Add Real Estate LP and institutional partners",
+      "anchor_tenant": "LG Electronics Canada",
+      "location": "2955 King Road, King City, Ontario",
+      "lease_announced": "2026-08-24",
+      "lease_sqft": 984176,
+      "campus_sqft_approx": 1700000,
+      "stage": "Building A complete; B and C leased to LG target completion 2027; two later buildings planned",
+      "contacts": [
+        {
+          "name": "Minesh Dave",
+          "role": "VP Development; purchasing authority unknown",
+          "source": "https://nicolawealth.com/our-team/minesh-dave"
+        }
+      ],
+      "sources": [
+        "https://www.globenewswire.com/news-release/2026/08/24/3349769/0/en/lg-electronics-canada-signs-nearly-one-million-square-foot-lease-in-one-of-canada-s-largest-distribution-developments.html",
+        "https://nicolawealth.com/real-estate/our-properties/2955-king-future-development",
+        "https://www.kingjanebusinesspark.com/"
+      ],
+      "potential_unverified": [
+        "warehouse automation",
+        "material handling",
+        "racking",
+        "loading equipment",
+        "tenant fitout"
+      ]
+    },
+    {
+      "name": "Highbury Industrial Park",
+      "developer": "Dancor Construction Limited",
+      "location": "4423 Highbury Avenue South and 2105 Green Valley Road, London, Ontario",
+      "stage": "Zoning order 007-2026 decision posted September 15 2026; first two phases eight buildings; construction and tenant commitments unverified",
+      "ero_id": "026-0014",
+      "sources": [
+        "https://ero.ontario.ca/notice/026-0014",
+        "https://dancor.ca/contact"
+      ],
+      "contact": {
+        "phone": "905-790-2333",
+        "address": "Suite 101 – 16 Melanie Drive, Brampton ON L6T 4K9",
+        "role": "Corporate general contact"
+      },
+      "potential_unverified": [
+        "civil works",
+        "industrial electrical",
+        "HVAC",
+        "warehouse fitout"
+      ]
+    },
+    {
+      "name": "PowerBank first modular data centre",
+      "developer": "PowerBank Corporation and joint development partner",
+      "location": "Ontario, exact site not disclosed in cited announcement",
+      "stage": "Site lease executed; tenant, zoning, permits and financing conditional",
+      "announced": "2026-10-29",
+      "capacity_mw": 2,
+      "target": "Fiscal 2028 conditional",
+      "sources": [
+        "https://powerbankcorp.com/news/powerbank-announces-first-2-mw-modular-data-center-in-ontario-with-potential-annual-lease-revenue-of-approximately-c-2-million"
+      ],
+      "qualification": "Early-stage monitoring, not construction-ready"
+    }
+  ],
+  "regulatory_update": {
+    "date": "2026-11-30",
+    "source": "https://www.ontario.ca/page/ontarios-data-centre-playbook",
+    "intake": "https://www.ontario.ca/form/begin-data-centre-intake-process",
+    "note": "Proposed projects over 50 MW with connection application initiated on or after June 3 2025 subject to assessments under forthcoming regulation; do not assume all announced campuses have approved power."
+  },
+  "verified_open_packages": 0,
+  "verified_individual_purchasing_contacts": 0,
+  "publication": false,
+  "rights": "Commercial redistribution not assessed"
+}
