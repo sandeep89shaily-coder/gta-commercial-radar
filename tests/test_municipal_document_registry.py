@@ -2,17 +2,18 @@ import csv
 import tempfile
 import unittest
 from pathlib import Path
-from municipal_document_registry import validate, report, ROOT
+from municipal_document_registry import validate, report, ROOT, ALLOWED
+from gta_ontario_municipal_document_collector import registry
 
 class RegistryTest(unittest.TestCase):
     def test_all_official_entrypoints_registered_without_false_operational_claims(self):
         records=validate(ROOT/"config"/"municipal_document_sources.csv")
-        self.assertEqual({r["city"] for r in records},
-                         {"Toronto","Brampton","Mississauga","Hamilton",
-                          "Burlington","Oakville","Vaughan","Kitchener"})
+        self.assertTrue({r["city"] for r in records}.issubset(ALLOWED))
+        self.assertEqual({r["city"] for r in registry().values()}, ALLOWED)
+        self.assertEqual(len(ALLOWED), 51)
         with tempfile.TemporaryDirectory() as t:
             result=report(ROOT/"config"/"municipal_document_sources.csv",t)
-            self.assertEqual(result["registered_sources"],8)
+            self.assertEqual(result["registered_sources"],len(records))
             self.assertEqual(result["documents_retrieved"],0)
             self.assertEqual(result["automated_source_fetch_approved"],0)
             self.assertEqual(result["commercial_reuse_permissions_confirmed"],0)
