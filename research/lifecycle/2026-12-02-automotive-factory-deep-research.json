@@ -1,0 +1,400 @@
+{
+  "as_of": "2026-12-02",
+  "projects": [
+    {
+      "project_id": "LC-021",
+      "name": "Daybar Industries",
+      "location": "Brampton",
+      "investment_cad": 12475650,
+      "federal_contribution_cad": 700000,
+      "agreement": "1019320",
+      "agreement_end": "2027-12-31",
+      "stage": "Funded expansion at new manufacturing facility; purchase status unknown",
+      "documented_scope": [
+        "Increase capacity of commercial steel doors and frames at a new manufacturing facility"
+      ],
+      "contacts": [
+        {
+          "organization": "Daybar",
+          "url": "https://daybar.com/contact",
+          "role": "HQ contact; exact new facility site requires confirmation",
+          "phone": "905-625-8000",
+          "address": "50 West Drive, Brampton ON L6T 2J4"
+        }
+      ],
+      "potential_unverified": [
+        "Roll forming and fabrication tooling",
+        "Automation, weld fixtures and installation"
+      ],
+      "next_verification": "Resolve agreement postal code L4W 2M2 vs HQ L6T 2J4; do not substitute HQ as new factory site.",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00047,current",
+        "https://daybar.com/contact"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-022",
+      "name": "Oxygen8 Solutions",
+      "location": "Ontario; funded site requires confirmation",
+      "investment_cad": 15492151,
+      "federal_contribution_cad": 2532000,
+      "agreement_end": "2028-03-31",
+      "stage": "Funded Canadian HVAC manufacturing capability; equipment awards unknown",
+      "documented_scope": [
+        "Manufacture all-electric energy-efficient HVAC systems"
+      ],
+      "contacts": [
+        {
+          "organization": "Oxygen8",
+          "url": "https://oxygen8.ca/contact/",
+          "role": "Applications engineering, not procurement; company site lists Vancouver contact, verify Ontario location separately",
+          "email": "applications@oxygen8.ca"
+        }
+      ],
+      "potential_unverified": [
+        "Sheet metal processing, heat recovery assembly, fan and coil integration, test fixtures"
+      ],
+      "next_verification": "Resolve federal project address versus Scarborough founding location; identify facility capital buyer.",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q2-00069,current",
+        "https://oxygen8.ca/contact/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-023",
+      "name": "Dy-Tech",
+      "location": "7 Progress Drive, Courtice ON L1E 2T3",
+      "investment_cad": 14660000,
+      "federal_contribution_cad": 900000,
+      "agreement": "1019335",
+      "agreement_end": "2027-12-31",
+      "stage": "Funded domestic energy storage system assembly modernization; existing BESS offering confirmed",
+      "documented_scope": [
+        "Lithium-ion energy storage system assembly capability"
+      ],
+      "contacts": [
+        {
+          "organization": "Dy-Tech",
+          "url": "https://www.dytechinc.com/contact",
+          "role": "General business inquiry; purchasing authority not verified",
+          "phone": "905-404-2821",
+          "email": "info@dytechinc.com",
+          "address": "7 Progress Drive, Courtice ON L1E 2T3"
+        }
+      ],
+      "potential_unverified": [
+        "Assembly jigs, enclosures, busbars, lifting and test equipment",
+        "Controls and installation services"
+      ],
+      "next_verification": "Determine ESS assembly equipment already procured vs outstanding; no cell manufacturing claim.",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q1-00010,current",
+        "https://www.dytechinc.com/",
+        "https://www.dytechinc.com/engagement-partnerships"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-024",
+      "name": "Nelson Industrial",
+      "location": "1155 Squires Beach Road, Pickering ON L1W 3T9",
+      "investment_cad": 10032500,
+      "federal_contribution_cad": 1000000,
+      "provincial_support_cad_reported": 4000000,
+      "agreement_end": "2028-02-15",
+      "stage": "Funded automation program; president identifies automated paint line; award/install dates unknown",
+      "documented_scope": [
+        "Automated paint line at Pickering facility; production and scheduling technology"
+      ],
+      "contacts": [
+        {
+          "organization": "Nelson Industrial",
+          "url": "https://nelsonii.com/contact",
+          "role": "General business inquiry; purchasing authority not verified",
+          "phone": "905-428-2240",
+          "address": "1155 Squires Beach Road, Pickering ON L1W 3T9"
+        }
+      ],
+      "potential_unverified": [
+        "Pretreatment, ovens, conveyor systems, extraction, booths, controls, commissioning"
+      ],
+      "next_verification": "Identify paint-line OEM and whether provincial/federal funding covers overlapping project costs; do not sum automatically.",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00184,current",
+        "https://www.durhamradionews.com/archives/212475",
+        "https://nelsonii.com/contact"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-026",
+      "name": "Exco Engineering",
+      "location": "Newmarket / Markham, Ontario; project site to reconcile",
+      "investment_cad": 4252000,
+      "federal_contribution_cad": 700000,
+      "provincial_support_cad_reported": 1700800,
+      "stage": "Funded domestic tooling and nuclear manufacturing; machine orders unknown",
+      "documented_scope": [
+        "Large tooling and nuclear component production",
+        "Existing Newmarket shop includes multi-axis CNC and boring mills; existing assets not new orders"
+      ],
+      "contacts": [
+        {
+          "organization": "Exco Engineering",
+          "url": "https://www.excoeng.com/",
+          "role": "General business inquiry; purchasing authority not verified"
+        }
+      ],
+      "potential_unverified": [
+        "Heavy machining tooling, precision metrology, fixturing, cutting tools and spindle services"
+      ],
+      "next_verification": "Reconcile Newmarket and Markham funding sites; $4.252M scope may overlap provincial funding.",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://dawngallaghermurphympp.ca/ontario-investing-1700800-to-protect-tariff-impacted-workers-and-businesses-in-newmarket/",
+        "https://www.excoeng.com/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-028",
+      "name": "Pulp Moulded Products",
+      "location": "1 Logistics Court, Keswick",
+      "investment_cad": 3643000,
+      "federal_contribution_cad": 1500000,
+      "stage": "Funded production line and automated pressing cell; no installation or PO status confirmed",
+      "documented_scope": [
+        "New moulded fibre production line and automated press cell"
+      ],
+      "contacts": [
+        {
+          "organization": "Pulp Moulded Products",
+          "url": "https://www.pulpmouldedproducts.com/contact-us",
+          "role": "General business inquiry; purchasing authority not verified",
+          "phone": "905-898-1110",
+          "email": "info@pulpmouldedproducts.com",
+          "address": "1 Logistics Court, Keswick, Ontario"
+        }
+      ],
+      "potential_unverified": [
+        "Press tooling, moulds, hydraulic equipment, material handling and installation"
+      ],
+      "next_verification": "Distinguish 2026 scope from 2024 press investment; identify line integrator and press OEM.",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00167,current",
+        "https://www.pulpmouldedproducts.com/contact-us",
+        "https://www.pulpmouldedproducts.com/request-a-quote"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-029",
+      "name": "Maxxit Systems",
+      "location": "Toronto / Mississauga; funded site requires confirmation",
+      "investment_cad": 3351976,
+      "federal_contribution_cad": 900000,
+      "agreement": "1019966",
+      "agreement_end": "2027-03-31",
+      "stage": "Funded advanced digital metal printing and CNC bending acquisition; delivery status unknown",
+      "documented_scope": [
+        "Digital steel printing and CNC bending equipment to internalize outsourced work"
+      ],
+      "contacts": [
+        {
+          "organization": "Maxxit",
+          "url": "https://maxxitgroup.com/contact",
+          "role": "General business inquiry; purchasing authority not verified",
+          "phone": "416-241-5161",
+          "address": "1000 Martin Grove Road, Toronto ON M9W 4V8"
+        }
+      ],
+      "potential_unverified": [
+        "Press brake dies, printing automation, operator training, guarding, commissioning"
+      ],
+      "next_verification": "Confirm grant site versus Toronto corporate location and machine delivery before March 2027 agreement end.",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q2-00085,current",
+        "https://maxxitgroup.com/contact"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-034",
+      "name": "Brannon Steel",
+      "location": "14 Tilbury Court, Brampton ON L6T 3T4",
+      "investment_cad": 2551000,
+      "federal_contribution_cad": 900000,
+      "agreement": "1019553",
+      "agreement_end": "2028-03-31",
+      "stage": "Funded steel processing equipment acquisition; type and PO status unknown",
+      "documented_scope": [
+        "Expand steel processing capacity with equipment acquisition"
+      ],
+      "contacts": [
+        {
+          "organization": "Brannon Steel",
+          "url": "https://brannonsteel.com/contact-brannon/",
+          "role": "Company explicitly welcomes vendor inquiries; not individual purchasing authority",
+          "email": "info@brannonsteel.com",
+          "phone": "905-453-4730",
+          "address": "14 Tilbury Court, Brampton ON L6T 3T4"
+        }
+      ],
+      "potential_unverified": [
+        "Steel processing machines, material handling, tooling, installation and service"
+      ],
+      "next_verification": "Identify machine classes; do not confuse older laser investment with 2026 acquisition.",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q2-00072,current",
+        "https://brannonsteel.com/contact-brannon/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-227",
+      "name": "PowerCo St. Thomas battery gigafactory",
+      "location": "Yarmouth Yards, St. Thomas, Ontario",
+      "investment_cad": 7000000000,
+      "capital_basis": "Previously announced program investment, not available procurement balance",
+      "stage": "Core structural and infrastructure construction; September 24 appointment of EllisDon; 2029 operations target",
+      "documented_scope": [
+        "Production shell, mechanical/electrical/plumbing, energy and utilities, site services"
+      ],
+      "participants": [
+        {
+          "company": "EllisDon",
+          "role": "General contractor selected September 24, 2026; current core structural and infrastructure scope"
+        },
+        {
+          "name": "Joel Karlsberg",
+          "company": "PowerCo Canada",
+          "role": "Chief Procurement Officer, named by September announcement; direct contact and package authority not independently verified"
+        }
+      ],
+      "contacts": [
+        {
+          "organization": "PowerCo Canada",
+          "url": "https://stthomaschamber.ca/list/member/powerco-canada-inc-92015",
+          "role": "Chamber member listing has procurement inquiry email form; direct email not exposed"
+        },
+        {
+          "organization": "EllisDon",
+          "url": "https://www.ellisdon.com",
+          "role": "Prime contractor corporate route; project estimating contact unknown"
+        }
+      ],
+      "potential_unverified": [
+        "Electrical distribution, mechanical plant, process utility and clean environment installation",
+        "Later battery production machinery contingent on phased schedule"
+      ],
+      "next_verification": "Separate base-building construction procurement from cell-line equipment; identify current awarded MEP contractors; confirm exact procurement scope with named prime.",
+      "sources": [
+        "https://www.st-thomas.org/megasite/powerco-advances-st-thomas-gigafactory-with-ellisdon-appointment-and-phased-development-approach",
+        "https://budget.ontario.ca/2026/fallstatement/chapter-1a.html",
+        "https://stthomaschamber.ca/list/member/powerco-canada-inc-92015"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-228",
+      "name": "Axiom Plastics lightweight materials project",
+      "location": "Aurora, Ontario",
+      "investment_cad": 1300500,
+      "federal_contribution_cad": 650250,
+      "stage": "Funded automotive materials development; factory expansion and equipment purchases unconfirmed",
+      "documented_scope": [
+        "Advanced lightweight materials for automotive applications; injection moulded components"
+      ],
+      "contacts": [
+        {
+          "organization": "Axiom Plastics",
+          "url": "https://business.aurorachamber.on.ca/directory/Details/axiom-plastics-inc-1422053",
+          "role": "Chamber-listed corporate address; exact production site and buying contact to confirm",
+          "address": "115 Mary Street, Aurora ON L4G 1G3"
+        }
+      ],
+      "potential_unverified": [
+        "Mould tooling, material qualification and testing fixtures"
+      ],
+      "next_verification": "Determine whether this is R&D only or involves equipment acquisition; maintain lower priority until physical scope known.",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://business.aurorachamber.on.ca/directory/Details/axiom-plastics-inc-1422053"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY"
+    },
+    {
+      "project_id": "LC-229",
+      "name": "Barocco Coffee processing automation",
+      "location": "Mississauga, Ontario",
+      "investment_cad": 432060,
+      "federal_contribution_cad": 216030,
+      "stage": "Funded automated food processing technology; current orders unknown",
+      "documented_scope": [
+        "Coffee processing automation and domestic capacity expansion"
+      ],
+      "contacts": [
+        {
+          "organization": "Barocco Coffee",
+          "url": "https://baroccocoffee.com/pages/contact-us",
+          "role": "General business inquiry; purchasing authority not verified",
+          "phone": "905-696-0303"
+        }
+      ],
+      "potential_unverified": [
+        "Processing controls, packing equipment, conveyors, maintenance"
+      ],
+      "next_verification": "Identify automation equipment and actual plant address from company before site visit.",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://baroccocoffee.com/pages/contact-us"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "qualification": "INTERNAL_RESEARCH_ONLY"
+    }
+  ],
+  "verified_open_packages": 0,
+  "verified_individual_purchasing_contacts": 0,
+  "notes": "Eight existing baseline IDs and three new expansion IDs. Government contribution amounts are not open purchase budgets; agreement ends are not tender deadlines. Preserve private baseline archive. No public feed changes."
+}
