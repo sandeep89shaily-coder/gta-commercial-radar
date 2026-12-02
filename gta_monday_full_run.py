@@ -981,15 +981,17 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
                 report[name] = {"status": "COLLECTION_FAILED", "error_type": type(exc).__name__}
         save()
 
-    # Regional collectors must finish before the five-day AI queue is built.
-    if not skip_collection and runner is None and (report["fresh_collection_verified"] or report["partial_collection_usable"]):
+    # Independent official sources may still have usable current evidence
+    # after a hard municipal failure. Only admit files written in this run.
+    if not skip_collection and runner is None:
         try:
             from gta_unified_municipal_daily import run as run_municipal_changes
             from gta_freshness_first_daily_selection import run as run_fresh
             from gta_five_day_all_ai_queue import prepare as prepare_all_ai
             from gta_execute_ai_project_research import execute as investigate_all
-            daily_changes=run_municipal_changes(results, not_before=run_threshold)
-            fresh_status=run_fresh(results)
+            municipal_usable=report["fresh_collection_verified"] or report["partial_collection_usable"]
+            daily_changes=run_municipal_changes(results, not_before=run_threshold) if municipal_usable else {"status":"HELD_MUNICIPAL_COLLECTION_NOT_USABLE"}
+            fresh_status=run_fresh(results, not_before=run_threshold, include_municipal=municipal_usable)
             all_ai=prepare_all_ai(results)
             report["freshness_first_daily_selection"]=fresh_status
             report["unified_municipal_daily_changes"]=daily_changes
@@ -1536,7 +1538,9 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
 
     # Local research is optional evidence, never a publication or collection gate.
     report["local_qwen"] = {"status": "NOT_RUN_HISTORICAL_OR_TEST_MODE"}
-    if not skip_collection and runner is None and (report.get("fresh_collection_verified") or report.get("partial_collection_usable") or (expansion and (expansion.get("new_live_verified") or expansion.get("document_enrichment",{}).get("rows") or expansion.get("meeting_media",{}).get("rows")))):
+    fresh_selection=report.get("freshness_first_daily_selection",{})
+    fresh_research=bool(fresh_selection.get("equipment_all_research_count") or fresh_selection.get("general_all_research_count"))
+    if not skip_collection and runner is None and (fresh_research or (expansion and (expansion.get("new_live_verified") or expansion.get("document_enrichment",{}).get("rows") or expansion.get("meeting_media",{}).get("rows")))):
         try:
             import os
             from gta_comintel_local_ai import run as local_research
@@ -1545,7 +1549,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
             publisher_approvals = json.loads(publisher_file.read_text(encoding="utf-8")) if publisher_file.is_file() else {}
             local_research(results, local_out, key=os.environ.get("TAVILY_API_KEY") if tavily_enabled else None,
                            not_before=dt.datetime.fromisoformat(started)-dt.timedelta(seconds=3),
-                           expansion_report=expansion,radar_enabled=bool(report.get("fresh_collection_verified") or report.get("partial_collection_usable")),
+                           expansion_report=expansion,radar_enabled=fresh_research,
                            free_discovery=True,publisher_approvals=publisher_approvals)
             report["local_qwen"] = json.loads((local_out / "status.json").read_text(encoding="utf-8"))
         except (OSError, ValueError, TypeError, ImportError) as exc:

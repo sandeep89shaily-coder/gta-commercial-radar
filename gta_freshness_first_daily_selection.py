@@ -93,7 +93,7 @@ def _base(**kwargs):
         "buyer_verified":"False","open_supplier_package_verified":"False",
     }
 
-def run(results, *, today=None):
+def run(results, *, today=None, not_before=None, include_municipal=True):
     root=Path(results)
     if not root.is_dir(): raise FileNotFoundError("RESULTS_DIRECTORY_REQUIRED")
     day=_date(today) or dt.date.today()
@@ -102,14 +102,20 @@ def run(results, *, today=None):
     seen=set()
     # The full run materializes the cross-city union immediately before this
     # stage. Standalone/older exports may still use the original V6 feed.
+    def current_rows(path):
+        if not_before is not None and (not path.is_file() or path.stat().st_mtime < not_before):
+            counts["stale_or_missing_current_source_files"] += 1
+            return []
+        return _read(path)
+
     daily_path = root/UNIFIED_DAILY if (root/UNIFIED_DAILY).is_file() else root/DAILY
-    daily_rows = _read(daily_path)
+    daily_rows = current_rows(daily_path) if include_municipal else []
     daily_keys = {(str(r.get("city") or "").casefold(),
                    str(r.get("project_id") or "").casefold()) for r in daily_rows}
     # Carry recent first-observed records forward from today's live snapshot even
     # when no municipal record change occurred today (e.g. weekends).
     # They are research-only repeats, NEVER fresh disclosures or confirmed bids.
-    for carry in _read(root/"GTA_RADAR_DAILY_PUBLIC_RECORDS.csv"):
+    for carry in (current_rows(root/"GTA_RADAR_DAILY_PUBLIC_RECORDS.csv") if include_municipal else []):
         if str(carry.get("observation") or "").upper() != "UNCHANGED":
             continue
         first = _date(carry.get("first_seen_local"))
@@ -208,7 +214,7 @@ def run(results, *, today=None):
     # Recently publisher-dated industrial announcements are a separate
     # independently sourced intake. A reported RSS date is NOT authenticated
     # first publication, nor evidence of equipment procurement.
-    for r in _read(root/ANNOUNCEMENTS):
+    for r in current_rows(root/ANNOUNCEMENTS):
         counts["official_announcement_input"]+=1
         date=_date(r.get("publisher_reported_date"))
         if (not date or not 0<=(day-date).days<=RECENT_MAX_DAYS
@@ -237,7 +243,7 @@ def run(results, *, today=None):
     # Full-text dated announcements from the FedDev fallback, InvestOntario
     # and manufacturer newsrooms are research evidence, not open orders.
     existing_urls={x.get("source_url","") for x in recent_equipment}
-    for r in _read(root/FULLTEXT):
+    for r in current_rows(root/FULLTEXT):
         counts["fulltext_announcement_input"]+=1
         date=_date(r.get("publisher_reported_date"))
         url=_url(r.get("source_url"))
@@ -270,7 +276,7 @@ def run(results, *, today=None):
     # independently article-dated, recent industrial articles can enter
     # research; completed projects stay research-only and no buyer is proven.
     existing_urls={x.get("source_url","") for x in recent_equipment}
-    for r in _read(root/FEDDEV_ALL40):
+    for r in current_rows(root/FEDDEV_ALL40):
         counts["feddev_all40_rows"]+=1
         date=_date(r.get("article_reported_date"))
         url=_url(r.get("source_url"))
@@ -303,7 +309,7 @@ def run(results, *, today=None):
         existing_urls.add(url)
     # Environment/funding data is separate; no reuse of an old funding
     # agreement as a 'new' equipment disclosure.
-    for r in _read(root/EQUIPMENT):
+    for r in current_rows(root/EQUIPMENT):
         counts["equipment_input"]+=1
         scope=str(r.get("equipment_or_scope") or "").strip()
         name=str(r.get("company") or "").strip()

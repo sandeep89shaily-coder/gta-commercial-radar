@@ -135,6 +135,27 @@ class CrossMunicipalDaily(unittest.TestCase):
             os.utime(north,(1,1))
             self.assertEqual(run(root,today=day,not_before=2)["unified_change_rows"],2)
 
+    def test_regional_scope_change_is_material_but_unchanged_is_not_new(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d); day="2026-12-02"
+            base=dict(city="Brantford",address="100 Factory Road",
+                      scope="Construction of new industrial warehouse expansion building",
+                      first_seen_local="2026-11-30",date="2026-11-30",
+                      date_basis="APPLICATION_RECEIPT_NOT_PUBLICATION",
+                      source_url="https://example.org/official",source_index_url="https://example.org/official",
+                      source_permission="BRANTFORD_OPEN_DATA_COMMERCIAL_LICENCE")
+            write(root/"GTA_RADAR_REGIONAL_OPEN_DATA_OBSERVATIONS.csv",[
+                dict(base,application_id="SP26-1",observation="RECORD_CHANGED",changed_fields="scope|stage"),
+                dict(base,application_id="SP26-2",observation="UNCHANGED")])
+            (root/"GTA_RADAR_ADDITIONAL_OFFICIAL_OPEN_DATA_STATUS.json").write_text(json.dumps({"source_status":{"Brantford":{"status":"LIVE_APPLICATION_FILES_RETRIEVED"}}}))
+            stats=run(root,today=day)
+            self.assertEqual(stats["unified_change_rows"],1)
+            record=read(root/OUTPUT)[0]
+            self.assertEqual(record["changed_fields"],"description|stage")
+            self.assertEqual(record["record_source_url"],"")
+            self.assertEqual(record["official_source_portal_url"],base["source_url"])
+            self.assertEqual(fresh(root,today=day)["general_all_research_count"],1)
+
     def test_meeting_retry_uses_verified_ca_and_preserves_403(self):
         url=OFFICIAL["Oakville"]
         response=MagicMock()

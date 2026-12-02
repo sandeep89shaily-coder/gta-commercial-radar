@@ -111,6 +111,20 @@ class MondayIntegrationTests(unittest.TestCase):
                              ["daily_radar", "commercial_activation"])
             self.assertEqual(record["status"], "REVIEW_COMPLETED_WITH_FAILURES")
 
+    def test_partial_collection_runs_independent_lanes_without_paid_contact_bridge(self):
+        with tempfile.TemporaryDirectory() as td:
+            ws=Path(td); calls=[]
+            def partial(command, **kwargs):
+                calls.append(command)
+                return type("Result", (), {"returncode":2 if len(calls)==1 else 0})()
+            with patch.object(monday,"find_workspace",return_value=ws), patch.object(monday,"partial_collection_usable",return_value=True):
+                code=monday.execute(ws,runner=partial)
+            self.assertEqual(code,2)
+            self.assertEqual(len(calls),13)
+            bridge=next(c for c in calls if "gta_investment_contact_daily_bridge.py" in str(c))
+            self.assertNotIn("--paid",bridge)
+            self.assertTrue(any("gta_feddev_all40_audit.py" in str(c) for c in calls))
+
     def test_optional_stage_errors_are_in_archived_status_without_false_failure(self):
         import zipfile
         with tempfile.TemporaryDirectory() as td:
