@@ -39,3 +39,23 @@ class FreeDiscoveryTest(unittest.TestCase):
             self.assertEqual(s["queries"],1)
             self.assertEqual(s["failures"],1)
             self.assertEqual(e,{})
+            self.assertTrue(s["provider_circuit_open"])
+            self.assertEqual(s["unsearched"],2)
+
+    def test_one_query_error_does_not_stop_other_candidates(self):
+        calls=[]
+        def client(q):
+            calls.append(q)
+            if len(calls)==1:
+                raise ValueError("GDELT_INVALID_RESPONSE")
+            return [{"url":"https://example.org/second","title":"Second"}]
+        rows=[{"id":"R1","city":"Toronto","address_or_company_site_unverified":"100 Front Street"},
+              {"id":"R2","city":"Toronto","address_or_company_site_unverified":"200 Front Street"}]
+        with tempfile.TemporaryDirectory() as tmp:
+            e,s=search(rows,Path(tmp),client=client)
+            self.assertEqual(s["queries"],2)
+            self.assertEqual(s["failures"],1)
+            self.assertEqual(s["candidates_searched"],1)
+            self.assertEqual(s["unsearched"],1)
+            self.assertIn("R2",e)
+            self.assertFalse(s["provider_circuit_open"])

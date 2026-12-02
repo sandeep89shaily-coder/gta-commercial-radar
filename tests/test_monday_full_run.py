@@ -99,13 +99,31 @@ class MondayIntegrationTests(unittest.TestCase):
             with patch.object(monday, "find_workspace", return_value=ws):
                 code = monday.execute(ws, runner=fail_first)
             self.assertEqual(code, 2)
-            self.assertEqual(len(calls), 9)
+            self.assertEqual(len(calls), 12)
+            self.assertTrue(any("gta_industrial_fulltext_discovery.py" in str(c) for c in calls))
+            self.assertTrue(any("gta_feddev_all40_audit.py" in str(c) for c in calls))
+            self.assertTrue(any("gta_official_industrial_announcement_monitor.py" in str(c) for c in calls))
+            self.assertFalse(any("gta_investment_contact_daily_bridge.py" in str(c) for c in calls))
             record = json.loads((ws / "GTA_RADAR_RESULTS" /
                 "MONDAY_FULL_RADAR" / monday.REPORT).read_text(encoding="utf-8"))
             self.assertFalse(record["fresh_collection_verified"])
             self.assertEqual(record["failed_stages"],
                              ["daily_radar", "commercial_activation"])
             self.assertEqual(record["status"], "REVIEW_COMPLETED_WITH_FAILURES")
+
+    def test_partial_collection_runs_independent_lanes_without_paid_contact_bridge(self):
+        with tempfile.TemporaryDirectory() as td:
+            ws=Path(td); calls=[]
+            def partial(command, **kwargs):
+                calls.append(command)
+                return type("Result", (), {"returncode":2 if len(calls)==1 else 0})()
+            with patch.object(monday,"find_workspace",return_value=ws), patch.object(monday,"partial_collection_usable",return_value=True):
+                code=monday.execute(ws,runner=partial)
+            self.assertEqual(code,2)
+            self.assertEqual(len(calls),13)
+            bridge=next(c for c in calls if "gta_investment_contact_daily_bridge.py" in str(c))
+            self.assertNotIn("--paid",bridge)
+            self.assertTrue(any("gta_feddev_all40_audit.py" in str(c) for c in calls))
 
     def test_optional_stage_errors_are_in_archived_status_without_false_failure(self):
         import zipfile
