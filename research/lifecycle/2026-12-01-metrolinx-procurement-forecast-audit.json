@@ -1,0 +1,152 @@
+{
+  "audit_date": "2026-12-01",
+  "publisher_update_date": "2026-12-01",
+  "status": "PARTIAL_PORTFOLIO_AUDIT_INTERNAL_RESEARCH_ONLY",
+  "source_index": "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline",
+  "coverage": "Selected supplier-relevant forecasts from three of six procurement categories; not exhaustive, no verified individual solicitation status or full baseline deduplication.",
+  "procurement_contact": {
+    "organization": "Metrolinx",
+    "email": "vendors@metrolinx.com",
+    "portal": "https://www.metrolinx.merx.com/"
+  },
+  "records": [
+    {
+      "category": "asset",
+      "page": 1,
+      "scope": "St. Catharines radio site generator",
+      "location": "St. Catharines",
+      "estimated_cad_range": "<1M",
+      "forecast_publication": "2026 Q4",
+      "prequalification": null,
+      "source_url": "https://assets.metrolinx.com/image/upload/v1796151745/Documents/Metrolinx/Procurement_Pipeline_-_Asset_Management_and_Maintenance_Services_26_27.pdf",
+      "open_status": "UNVERIFIED_FORECAST_ONLY"
+    },
+    {
+      "category": "construction",
+      "page": 1,
+      "scope": "Ajax, Pickering and Whitby station retrofits",
+      "location": "Durham",
+      "estimated_cad_range": "20–49M",
+      "forecast_publication": "2026 Q4",
+      "prequalification": null,
+      "source_url": "https://assets.metrolinx.com/image/upload/v1796151847/Documents/Metrolinx/Procurement_Pipeline_-_Construction_Delivery_Professional_Support_Services_for_Rapid_Transit_and_GO_UP_26_27.pdf",
+      "open_status": "UNVERIFIED_FORECAST_ONLY"
+    },
+    {
+      "category": "construction",
+      "page": 1,
+      "scope": "Project delivery vendor framework",
+      "location": "Toronto",
+      "estimated_cad_range": "200–499M",
+      "forecast_publication": "2026 Q4",
+      "prequalification": null,
+      "source_url": "https://assets.metrolinx.com/image/upload/v1796151847/Documents/Metrolinx/Procurement_Pipeline_-_Construction_Delivery_Professional_Support_Services_for_Rapid_Transit_and_GO_UP_26_27.pdf",
+      "open_status": "UNVERIFIED_FORECAST_ONLY"
+    },
+    {
+      "category": "asset",
+      "page": 1,
+      "scope": "HVAC installation at ten radio facilities",
+      "location": "Multiple sites",
+      "estimated_cad_range": "<1M",
+      "forecast_publication": "2027 Q1",
+      "prequalification": null,
+      "source_url": "https://assets.metrolinx.com/image/upload/v1796151745/Documents/Metrolinx/Procurement_Pipeline_-_Asset_Management_and_Maintenance_Services_26_27.pdf",
+      "open_status": "UNVERIFIED_FORECAST_ONLY"
+    },
+    {
+      "category": "asset",
+      "page": 1,
+      "scope": "Replacement bus engines",
+      "location": "Mississauga",
+      "estimated_cad_range": "1–4.9M",
+      "forecast_publication": "2027 Q1",
+      "prequalification": null,
+      "source_url": "https://assets.metrolinx.com/image/upload/v1796151745/Documents/Metrolinx/Procurement_Pipeline_-_Asset_Management_and_Maintenance_Services_26_27.pdf",
+      "open_status": "UNVERIFIED_FORECAST_ONLY"
+    },
+    {
+      "category": "asset",
+      "page": 1,
+      "scope": "Replacement bus transmissions",
+      "location": "Mississauga",
+      "estimated_cad_range": "1–4.9M",
+      "forecast_publication": "2027 Q1",
+      "prequalification": null,
+      "source_url": "https://assets.metrolinx.com/image/upload/v1796151745/Documents/Metrolinx/Procurement_Pipeline_-_Asset_Management_and_Maintenance_Services_26_27.pdf",
+      "open_status": "UNVERIFIED_FORECAST_ONLY"
+    },
+    {
+      "category": "asset",
+      "page": 2,
+      "scope": "Rail bridge steel rehabilitation vendor framework",
+      "location": "GTHA",
+      "estimated_cad_range": "5–19M",
+      "forecast_publication": "2027 Q1",
+      "prequalification": "SQ-2026-RTMD-179",
+      "source_url": "https://assets.metrolinx.com/image/upload/v1796151745/Documents/Metrolinx/Procurement_Pipeline_-_Asset_Management_and_Maintenance_Services_26_27.pdf",
+      "open_status": "UNVERIFIED_FORECAST_ONLY"
+    },
+    {
+      "category": "operations",
+      "page": 1,
+      "scope": "Generator inspection and preventive servicing",
+      "location": "Multiple bus facilities",
+      "estimated_cad_range": "<1M",
+      "forecast_publication": "2027 Q1",
+      "prequalification": null,
+      "source_url": "https://assets.metrolinx.com/image/upload/v1796152273/Documents/Metrolinx/Procurement_Pipeline_-_Operations_for_Rapid_Transit_and_GO_UP_26_27.pdf",
+      "open_status": "UNVERIFIED_FORECAST_ONLY"
+    },
+    {
+      "category": "operations",
+      "page": 1,
+      "scope": "Plumbing preventive maintenance",
+      "location": "Union Station",
+      "estimated_cad_range": "<1M",
+      "forecast_publication": "2027 Q1",
+      "prequalification": null,
+      "source_url": "https://assets.metrolinx.com/image/upload/v1796152273/Documents/Metrolinx/Procurement_Pipeline_-_Operations_for_Rapid_Transit_and_GO_UP_26_27.pdf",
+      "open_status": "UNVERIFIED_FORECAST_ONLY"
+    },
+    {
+      "category": "construction",
+      "page": 1,
+      "scope": "Lakeshore West station retrofits",
+      "location": "Port Credit, Clarkson, Bronte, Appleby, Burlington",
+      "estimated_cad_range": "20–49M",
+      "forecast_publication": "2027 Q3",
+      "prequalification": null,
+      "source_url": "https://assets.metrolinx.com/image/upload/v1796151847/Documents/Metrolinx/Procurement_Pipeline_-_Construction_Delivery_Professional_Support_Services_for_Rapid_Transit_and_GO_UP_26_27.pdf",
+      "open_status": "UNVERIFIED_FORECAST_ONLY"
+    },
+    {
+      "category": "construction",
+      "page": 2,
+      "scope": "Mount Pleasant station renovations",
+      "location": "Brampton",
+      "estimated_cad_range": "5–19M",
+      "forecast_publication": "TBD",
+      "prequalification": null,
+      "source_url": "https://assets.metrolinx.com/image/upload/v1796151847/Documents/Metrolinx/Procurement_Pipeline_-_Construction_Delivery_Professional_Support_Services_for_Rapid_Transit_and_GO_UP_26_27.pdf",
+      "open_status": "UNVERIFIED_FORECAST_ONLY"
+    },
+    {
+      "category": "construction",
+      "page": 2,
+      "scope": "Georgetown station and track modifications",
+      "location": "Georgetown",
+      "estimated_cad_range": "50–199M",
+      "forecast_publication": "TBD",
+      "prequalification": null,
+      "source_url": "https://assets.metrolinx.com/image/upload/v1796151847/Documents/Metrolinx/Procurement_Pipeline_-_Construction_Delivery_Professional_Support_Services_for_Rapid_Transit_and_GO_UP_26_27.pdf",
+      "open_status": "UNVERIFIED_FORECAST_ONLY"
+    }
+  ],
+  "cross_reference": {
+    "project": "Hamilton LRT package 2",
+    "note": "Potential overlap with IO planning pipeline; reconcile package IDs before counting separately."
+  },
+  "publication": false,
+  "verified_open_packages": 0
+}
