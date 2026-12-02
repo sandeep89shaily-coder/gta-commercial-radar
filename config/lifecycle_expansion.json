@@ -1852,14 +1852,21 @@
       "record_kind": "PROJECT",
       "audit_file": "research/lifecycle/2026-12-01-life-sciences-cohort-audit.json",
       "source_urls": [
-        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector"
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://news.ontario.ca/en/release/1007649/ontario-supporting-over-1000-good-paying-jobs-in-life-science-sector",
+        "https://baylismedtech.com/contact/",
+        "https://ca.linkedin.com/jobs/view/quality-engineer-iii-at-baylis-medical-technologies-4473560211"
       ],
-      "reported_stage": "ANNOUNCED_FUNDING_COHORT",
+      "reported_stage": "June 2026 expansion funding; manufacturing operations and supplier qualification activities documented; purchase dates unknown",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-199"
+      "project_id": "LC-199",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
     },
     {
       "name": "Cosm Medical",
@@ -1869,14 +1876,21 @@
       "record_kind": "PROJECT",
       "audit_file": "research/lifecycle/2026-12-01-life-sciences-cohort-audit.json",
       "source_urls": [
-        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector"
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://www.autodesk.com/technology-centers/projects/cosm-medical",
+        "https://www.cosm.care/about-ourstory/contact",
+        "https://techjobs.marsdd.com/companies/cosm-medical/jobs/60525416-manufacturing-technician"
       ],
-      "reported_stage": "ANNOUNCED_FUNDING_COHORT",
+      "reported_stage": "Funded scale-up; additive manufacturing method documented; new equipment awards not found",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-200"
+      "project_id": "LC-200",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
     },
     {
       "name": "Flosonics Medical",
@@ -1886,14 +1900,21 @@
       "record_kind": "PROJECT",
       "audit_file": "research/lifecycle/2026-12-01-life-sciences-cohort-audit.json",
       "source_urls": [
-        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector"
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://flosonicsmedical.com/flosonics-medical-secures-strategic-investment-from-denka/",
+        "https://flosonicsmedical.com/flosonics-medical-partners-with-barda-to-develop-ai-enabled-trauma-capability-for-flopatch/",
+        "https://flosonicsmedical.com/contact-us/"
       ],
-      "reported_stage": "ANNOUNCED_FUNDING_COHORT",
+      "reported_stage": "Commercial scale-up; Denka strategic investment July 9 and BARDA development contract September 1, 2026",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-201"
+      "project_id": "LC-201",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
     },
     {
       "name": "Genomadix",
@@ -1903,14 +1924,21 @@
       "record_kind": "PROJECT",
       "audit_file": "research/lifecycle/2026-12-01-life-sciences-cohort-audit.json",
       "source_urls": [
-        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector"
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://genomadix.com/contact-us/",
+        "https://genomadix.com/cube-platform/",
+        "https://health-products.canada.ca/mdall-limh/information?companyId=173098&lang=eng"
       ],
-      "reported_stage": "ANNOUNCED_FUNDING_COHORT",
+      "reported_stage": "Funded production scale-up; licensed diagnostic platform; equipment award dates unknown",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-202"
+      "project_id": "LC-202",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
     },
     {
       "name": "Octane Clinical Systems",
@@ -1920,14 +1948,20 @@
       "record_kind": "PROJECT",
       "audit_file": "research/lifecycle/2026-12-01-life-sciences-cohort-audit.json",
       "source_urls": [
-        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector"
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://www.octaneco.com/news/octane-completes-major-expansion-of-state-of-the-art-facility-in-kingston-ontario",
+        "https://www.octane.bio/contact"
       ],
-      "reported_stage": "ANNOUNCED_FUNDING_COHORT",
+      "reported_stage": "June 2026 funded development; existing Kingston manufacturing floor documented historically; current award status unknown",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-203"
+      "project_id": "LC-203",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
     },
     {
       "name": "Vital Biosciences",
@@ -1937,14 +1971,22 @@
       "record_kind": "PROJECT",
       "audit_file": "research/lifecycle/2026-12-01-life-sciences-cohort-audit.json",
       "source_urls": [
-        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector"
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://vitalbio.com/careers",
+        "https://vitalbio.na.teamtailor.com/jobs/722416-manufacturing-engineer-ii",
+        "https://myburlingtonontario.ca/jobs/assembly-technician-contract-3043204",
+        "https://ca.linkedin.com/jobs/view/automation-controls-engineer-at-vital-bio-4495108142"
       ],
-      "reported_stage": "ANNOUNCED_FUNDING_COHORT",
+      "reported_stage": "Production scale-up supported by October/November 2026 recruitment; specific order status unknown",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-204"
+      "project_id": "LC-204",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
     },
     {
       "name": "IDENTOS",
@@ -1954,14 +1996,21 @@
       "record_kind": "PROJECT",
       "audit_file": "research/lifecycle/2026-12-01-life-sciences-cohort-audit.json",
       "source_urls": [
-        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector"
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://www.identos.com/contact-us",
+        "https://www.identos.com/about-us"
       ],
-      "reported_stage": "ANNOUNCED_FUNDING_COHORT",
+      "reported_stage": "Digital health software investment; no industrial equipment procurement substantiated",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-205"
+      "project_id": "LC-205",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+      "industrial_relevance": "LOW_SOFTWARE_ONLY"
     },
     {
       "name": "MolecuLight",
@@ -1971,14 +2020,20 @@
       "record_kind": "PROJECT",
       "audit_file": "research/lifecycle/2026-12-01-life-sciences-cohort-audit.json",
       "source_urls": [
-        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector"
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://us.moleculight.com/contact-us/",
+        "https://moleculight.com/distributors/"
       ],
-      "reported_stage": "ANNOUNCED_FUNDING_COHORT",
+      "reported_stage": "Funded wound imaging platform development; no production expansion or new equipment award independently confirmed",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-206"
+      "project_id": "LC-206",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
     },
     {
       "name": "Epineuron Technologies",
@@ -1988,14 +2043,19 @@
       "record_kind": "PROJECT",
       "audit_file": "research/lifecycle/2026-12-01-life-sciences-cohort-audit.json",
       "source_urls": [
-        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector"
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://www.epineurontech.com/contact-us"
       ],
-      "reported_stage": "ANNOUNCED_FUNDING_COHORT",
+      "reported_stage": "Funded device development; factory award status unknown",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-207"
+      "project_id": "LC-207",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
     },
     {
       "name": "Moyer's Apple Products Inc.",
@@ -2009,14 +2069,19 @@
         "https://speakuplincoln.ca/penaltysystem/4758-christie-drive",
         "https://samoosterhoffmpp.ca/mpp-oosterhoff-welcomes-groundbreaking-of-moyers-apple-products-in-beamsville/",
         "https://samoosterhoffmpp.ca/mpp-oosterhoff-welcomes-12-million-agri-food-manufacturing-investment-in-beamsville/",
-        "https://www.jobbank.gc.ca/trend-analysis/labour-market-news/0/ON/%2A/%2A?wbdisable=true"
+        "https://www.jobbank.gc.ca/trend-analysis/labour-market-news/0/ON/%2A/%2A?wbdisable=true",
+        "https://www.morefm.ca/news/local-news/moyer-farms-making-12m-investment/"
       ],
-      "reported_stage": "Municipal listing under construction; completion unknown",
+      "reported_stage": "Groundbreaking and March 2026 investment confirmed; municipal construction listing in previous audit; completion and remaining orders unknown",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-208"
+      "project_id": "LC-208",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
     },
     {
       "name": "Piramal Healthcare Canada Ltd.",
@@ -2028,14 +2093,20 @@
       "source_urls": [
         "https://vendorconnect.piramal.com/",
         "https://www.newswire.ca/news-releases/ontario-contributes-1-7-million-investment-to-advance-life-sciences-innovation-at-piramal-pharma-s-aurora-facility-883601501.html",
-        "https://www.piramalpharmasolutions.com/facilities/gmp-api-development-and-manufacturing-aurora"
+        "https://www.piramalpharmasolutions.com/facilities/gmp-api-development-and-manufacturing-aurora",
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://www.prnewswire.com/in/news-releases/ontario-contributes-1-7-million-investment-to-advance-life-sciences-innovation-at-piramal-pharmas-aurora-facility-302893371.html"
       ],
-      "reported_stage": "Infrastructure investment reaffirmed September 29; execution and awards unknown",
+      "reported_stage": "September 29 2026 infrastructure modernization reaffirmed; vendor selection unknown",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-209"
+      "project_id": "LC-209",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
     },
     {
       "name": "Traferox Technologies Inc.",
@@ -2049,14 +2120,19 @@
         "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
         "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000154450848-senior-manufacturing-engineer",
         "https://search.open.canada.ca/grants/record/feddevontario%2C062-2024-2025-Q3-00010%2Ccurrent",
-        "https://www.linkedin.com/posts/town-of-georgina_townofgeorgina-keswickbusinesspark-choosegeorgina-activity-7437968765159436288-rRaB"
+        "https://www.linkedin.com/posts/town-of-georgina_townofgeorgina-keswickbusinesspark-choosegeorgina-activity-7437968765159436288-rRaB",
+        "https://traferox.com/company/careers/"
       ],
-      "reported_stage": "Manufacturing expansion and operational scale-up; cleanroom reported complete; no new construction claim",
+      "reported_stage": "Manufacturing onshoring and scale-up; October 2026 recruitment supports production transfer; no new factory award",
       "qualification": "AUDIT_RESEARCH_ONLY",
       "buyer_verified": false,
       "open_supplier_package_verified": false,
       "publication": false,
-      "project_id": "LC-210"
+      "project_id": "LC-210",
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
     },
     {
       "name": "Urbacon Barker Business Park DC4 and DC5",
@@ -2407,6 +2483,30 @@
         "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
       ],
       "latest_research_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
+    },
+    {
+      "project_id": "LC-226",
+      "name": "Sanofi Charles Best Building vaccine facility",
+      "location": "Connaught Campus, North York, Toronto",
+      "search_name": "Sanofi Charles Best Building",
+      "scope_hint": "Inaugurated vaccine production facility; commissioning, operations and maintenance; regulatory production approval pending",
+      "record_kind": "PROJECT",
+      "audit_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+      "source_urls": [
+        "https://news.ontario.ca/en/release/1008009/ontario-celebrates-grand-opening-of-sanofis-newest-biomanufacturing-facility",
+        "https://sanoficanada.mediaroom.com/2026-09-16-Sanofi-inaugurates-new-flu-vaccine-facility,-Canadas-largest-biomanufacturing-investment",
+        "https://suppliers.sanofi.com/en",
+        "https://news.ontario.ca/en/release/1007396/ontario_welcomes_294_million_investment_in_the_life_sciences_sector"
+      ],
+      "reported_stage": "Inaugurated September 16 2026; facility operational; vaccine production targeted early 2027 pending regulatory approval",
+      "qualification": "AUDIT_RESEARCH_ONLY",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "related_audit_files": [
+        "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
+      ],
+      "latest_research_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json"
     }
   ],
   "watch_items": [
