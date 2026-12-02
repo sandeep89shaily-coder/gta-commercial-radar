@@ -36,10 +36,13 @@ FIELDS = (
     "source_project_id","scope","source_event_date","source_event_date_basis",
     "radar_first_observed","observation","stage","company_source_claim",
     "public_business_email_unverified_for_purchasing","source_url",
+    "source_dataset_url","source_record_keys","source_url_basis",
     "exact_project_source_verified","first_publication_verified",
     "buyer_verified","open_supplier_package_verified",
     "freshness_class","decision","next_verification_action",
 )
+TORONTO_ACTIVE_DATASET = "https://open.toronto.ca/dataset/building-permits-active-permits/"
+TORONTO_ACTIVE_SOURCE = "toronto_active_building_permits"
 INDUSTRIAL = re.compile(r"\b(?:industrial|manufactur|machin|cnc|automat|robot|"
     r"production|processing|packaging|fabricat|welding|equipment|scrubber|"
     r"collector|battery|extrusion|assembly|injection mould|boiler|generator|"
@@ -188,6 +191,15 @@ def run(results, *, today=None):
             decision=("RESEARCH_ONLY_PREVIOUSLY_OBSERVED" if obs=="UNCHANGED"
                       else "RESEARCH_ONLY"),
             next_verification_action="Get exact permit source and first public posting; identify owner/tenant, GC and any unawarded work.")
+        row["source_record_keys"] = str(r.get("source_keys") or "")[:1200]
+        row["source_url_basis"] = str(r.get("record_source_url_basis") or "")
+        if (city == "Toronto" and ident.startswith(TORONTO_ACTIVE_SOURCE+":")
+                and r.get("source_id") == TORONTO_ACTIVE_SOURCE):
+            row["source_dataset_url"] = TORONTO_ACTIVE_DATASET
+            if not row["source_url"]:
+                row["source_url"] = TORONTO_ACTIVE_DATASET
+                row["source_url_basis"] = "OFFICIAL_DATASET_REFERENCE_NOT_EXACT_PERMIT_PROOF"
+                counts["toronto_dataset_provenance_recovered"] += 1
         if freshness in ("RECENT_SOURCE_EVENT_NOT_PUBLICATION_PROOF",
                          "RECENT_UNCHANGED_RESEARCH_NOT_NEW_DISCLOSURE"):
             recent_general.append(row)
