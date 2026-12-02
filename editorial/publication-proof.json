@@ -3644,5 +3644,46 @@
       "dwelling_units": null,
       "commercial_area_sqm": null
     }
+  },
+  "ontario-ero:026-1141": {
+    "record_sha256": "d3ae10a8a9b6bf47d0e1a469eca141293bfbb46f0c2d61b80aba655ae556a75a",
+    "publisher": "Ontario Environmental Registry",
+    "capture_file": "captures/comintel-2026-12-02-indwell-review.json",
+    "capture_sha256": "bacf887e70fbb92517d8b2f023366db0215a677f3f7d4a6e66a5d3241c4760f8",
+    "captured_at": "2026-12-02T14:16:00.319Z",
+    "approved_at": "2026-12-02T14:16:00.319Z",
+    "stage_as_of": "2026-11-30",
+    "reviewer": "ChatGPT editorial factual review under operator publication instruction",
+    "rights_basis": "Independent factual reporting and original-source links only; no reproduction of protected expression, documents or graphics. Ontario copyright policy requires permission to reproduce materials commercially; no open licence claimed.",
+    "rights_url": "https://www.ontario.ca/page/copyright-information",
+    "independent_source_url": "https://peelregion.ca/business/housing-development/creekside-apartments",
+    "verification_limitation": "Peel reports 51 units; developer page describes 50. Construction already underway; no buyer or unawarded package confirmed. Named executive and general contact are business inquiry routes.",
+    "reviewed_claims": {
+      "source_url": "https://ero.ontario.ca/notice/026-1141",
+      "source_project_id": "ERO 026-1141 / 4116-DYFGXJ",
+      "address": "1639 Lakeshore Road West",
+      "scope": "Peel reports 51 supportive housing units in a four-storey building with energy-efficient design. The new proposed certificate describes soil isolation, vapour-intrusion protection, protected utility trenches, sub-slab vapour and groundwater monitoring, and site management measures. Construction started in June 2025. Existing installation and outstanding contract status are unknown.",
+      "source_date": "2026-11-30",
+      "date_basis": "Proposed certificate of property use notice publication date; risk assessment accepted October 1",
+      "stage": "Under construction; proposed environmental certificate",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    "metrics_reviewed": {
+      "project_value_cad": null,
+      "project_value_basis": null,
+      "construction_cost_estimate_cad": null,
+      "construction_cost_basis": null,
+      "project_area_sqft_min": null,
+      "project_area_basis": null,
+      "building_area_sqm": null,
+      "building_area_basis": null,
+      "design_capacity_lpd": null,
+      "design_capacity_basis": null,
+      "equipment_quantity_summary": null,
+      "procurement_value_status": "No unawarded supplier package confirmed.",
+      "dwelling_units": 51,
+      "commercial_area_sqm": null
+    }
   }
 }
