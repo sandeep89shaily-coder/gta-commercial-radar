@@ -321,6 +321,21 @@ def run(results, *, today=None):
         records.append(record)
         sources["CORE_16"] += 1
 
+    # Only the licensed alternate feed enters the canonical research inventory.
+    # Sources with unconfirmed reuse remain in their separate review output.
+    for r in _csv(root / "GTA_RADAR_ALTERNATIVE_OFFICIAL_APPLICATIONS.csv"):
+        if (r.get("city") != "Kitchener" or
+                r.get("source_lane") != "KITCHENER_OPEN_DATA_OFFICIAL" or
+                r.get("source_permission") != "PUBLISHED_OPEN_DATA_LICENCE_REUSE" or
+                not _clean(r.get("application_id")) or not _clean(r.get("address")) or
+                not _clean(r.get("source_url"))):
+            continue
+        records.append(_record("Kitchener", r["source_lane"], r["application_id"],
+            address=r["address"], scope=r.get("scope"), stage=r.get("stage"),
+            applicant=r.get("applicant"), date=r.get("date"),
+            date_basis=r.get("date_basis"), url=r["source_url"], core=True))
+        sources["LICENSED_ALTERNATIVE_OFFICIAL"] += 1
+
     # The 30 Mississauga detail pages enrich matching core application files;
     # they do not create duplicate "new" source records.
     for r in _csv(root / "GTA_RADAR_MISSISSAUGA_DETAIL_APPLICATIONS.csv"):
