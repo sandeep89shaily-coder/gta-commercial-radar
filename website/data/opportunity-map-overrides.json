@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-28",
+  "updated_on": "2026-12-02",
   "coordinate_system": "WGS84 latitude/longitude",
   "records": {
     "canadabuys:cb-353-35065580": {
@@ -146,6 +146,26 @@
       "map_source_url": "https://ero.ontario.ca/notice/026-0008",
       "expected_address": "Proponent address: 797 5th Concession West, Waterdown, ON L8B 1L1, Canada. Mobile crushing plant operates across Ontario; no fixed operating-site address published.",
       "expected_city": "Waterdown"
+    },
+    "ontario-ero:025-0950": {
+      "map_latitude": 43.453736,
+      "map_longitude": -80.1335,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate activity location from the ERO notice map link; not a precise installation point.",
+      "map_source_name": "ERO approximate activity point",
+      "map_source_url": "https://ero.ontario.ca/notice/025-0950",
+      "expected_address": "299 Brock Road South",
+      "expected_city": "Puslinch"
+    },
+    "corporate:menkes-bravo-topping-off": {
+      "map_latitude": 43.78964,
+      "map_longitude": -79.52939,
+      "map_precision": "site_vicinity",
+      "map_note": "Vaughan Metropolitan Centre neighbourhood reference point (OSM via Mapcarta); not the tower footprint.",
+      "map_source_name": "OSM via Mapcarta neighbourhood point",
+      "map_source_url": "https://mapcarta.com/N383433075",
+      "expected_address": "Bravo, Assembly Park, South Vaughan Metropolitan Centre",
+      "expected_city": "Vaughan"
     }
   }
 }
