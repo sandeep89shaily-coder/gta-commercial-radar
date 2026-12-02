@@ -1,0 +1,158 @@
+{
+  "as_of": "2026-12-01",
+  "status": "INTERNAL_RESEARCH_REVIEW_ONLY",
+  "batch": 3,
+  "projects": [
+    {
+      "project_id": "LC-002",
+      "company": "Honda Canada Inc.",
+      "location": "4700 Industrial Parkway, Alliston, ON L9R 1A2",
+      "stage": "Hybrid and gasoline retooling announced November 9 2026; original EV value-chain project indefinitely suspended May 2026",
+      "capital_investment_cad": 166000000,
+      "broader_commitment_cad": 867000000,
+      "federal_support_cad": 313000000,
+      "provincial_support_cad": 156000000,
+      "scope": "Engine manufacturing reintroduction, next-generation hybrid and gasoline vehicles, modernization",
+      "potential_unverified": [
+        "engine machining equipment",
+        "automated assembly",
+        "robotics",
+        "tooling",
+        "fluid systems"
+      ],
+      "contacts": [
+        {
+          "role": "General manufacturing inquiries",
+          "email": "HCMInfo@hcm.honda.com",
+          "url": "https://www.hondacanadamfg.ca/contact-us/"
+        },
+        {
+          "role": "Existing supplier portal, not open procurement",
+          "url": "https://purchasing.honda.com.b2cdns.honda.com/"
+        }
+      ],
+      "sources": [
+        {
+          "date": "2026-11-09",
+          "url": "https://global.honda/en/newsroom/news/2026/c261110ceng.html"
+        },
+        {
+          "url": "https://hondanews.ca/en-CA/releases/release-80046da63cbf9f2582c8895ecb01122d-honda-canada-statement-on-indefinite-suspension-of-canadian-value-chain-investment"
+        },
+        {
+          "date": "2026-11-13",
+          "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/canada-invests-313-million-in-honda-north-america-to-advance-next-generation-vehicle-manufacturing-in-ontario.html"
+        }
+      ]
+    },
+    {
+      "project_id": "LC-020",
+      "company": "Asahi Kasei Battery Separator Canada Corporation",
+      "location": "5088 Highway 140, Port Colborne, ON L3K 5V5",
+      "announced_investment_cad": 1700000000,
+      "stage": "Construction, environmental approval proposal",
+      "regulatory_signal": {
+        "ero_number": "026-1084",
+        "ministry_reference": "1000477556",
+        "posted": "2026-10-20",
+        "consultation_closes": "2026-12-04",
+        "scope": "Industrial wastewater treatment, boiler and cooling tower wastewater, four oil/grit separators, four stormwater ponds, possible monitoring requirements",
+        "award_status": "UNKNOWN",
+        "url": "https://ero.ontario.ca/notice/026-1084"
+      },
+      "project_parties": [
+        {
+          "organization": "EllisDon",
+          "role": "General contractor, reported by Niagara economic development",
+          "supplier_route": "https://www.ellisdon.com/subcontractors-and-bid-list",
+          "address": "1004 Middlegate Road, Suite 1000, Mississauga, ON L4Y 1M4"
+        },
+        {
+          "organization": "Peters Construction",
+          "role": "Separate municipal servicing project team"
+        },
+        {
+          "organization": "Rankin Construction",
+          "role": "Separate municipal servicing project team"
+        },
+        {
+          "organization": "Associated Engineering",
+          "role": "Separate municipal servicing project team"
+        }
+      ],
+      "potential_unverified": [
+        "industrial wastewater treatment",
+        "oil/grit separators",
+        "effluent monitoring",
+        "pumps and valves",
+        "piping",
+        "operating chemicals"
+      ],
+      "contact": {
+        "role": "Corporate inquiries, not verified purchaser",
+        "url": "https://www.ak-bsc.ca/contact-us"
+      },
+      "related_infrastructure": {
+        "scope": "Municipal employment lands sanitary pump station",
+        "start": "2026-10",
+        "target_completion": "2027-09",
+        "url": "https://www.portcolborne.ca/planning-building-infrastructure/infrastructure/city-infrastructure-projects/east-side-employment"
+      },
+      "sources": [
+        {
+          "url": "https://news.ontario.ca/en/release/1005335/asahi-kasei-breaks-ground-o"
+        },
+        {
+          "url": "https://niagaracanada.com/work-underway-at-1-56b-port-colborne-ev-battery-factory/"
+        },
+        {
+          "url": "https://ero.ontario.ca/notice/026-1084"
+        },
+        {
+          "url": "https://www.portcolborne.ca/planning-building-infrastructure/infrastructure/city-infrastructure-projects/east-side-employment"
+        }
+      ]
+    },
+    {
+      "project_id": "LC-014",
+      "company": "AtomVie Global Radiopharma Inc.",
+      "location": "10 Aeropark Boulevard, Hamilton, ON L0R 1W0",
+      "investment_cad_min": 160000000,
+      "facility_area_sqft": 72300,
+      "stage": "Grand opening September 2026; operational ramp-up",
+      "classification": "MRO_AND_QUALIFICATION_RESEARCH_NOT_NEW_CONSTRUCTION",
+      "potential_unverified": [
+        "cleanroom qualification",
+        "equipment calibration",
+        "HVAC maintenance",
+        "hot cell servicing",
+        "manufacturing system validation"
+      ],
+      "contacts": [
+        {
+          "role": "Corporate inquiry, not purchasing authority",
+          "email": "info@atomvie.com",
+          "url": "https://www.atomvie.com/"
+        }
+      ],
+      "sources": [
+        {
+          "date": "2026-09-04",
+          "url": "https://www.newswire.ca/news-releases/atomvie-global-radiopharma-celebrates-the-grand-opening-of-its-new-state-of-the-art-radiopharmaceutical-manufacturing-facility-in-hamilton-ontario-812423598.html"
+        },
+        {
+          "url": "https://investinhamilton.ca/news-resources/atomvie-opens-north-americas-largest-radiopharmaceutical-manufacturing-facility-in-hamilton"
+        },
+        {
+          "url": "https://www.canadianisotopes.ca/empowering-canadas-radiopharmaceutical-future-inside-atomvies-new-facility/"
+        },
+        {
+          "url": "https://www.atomvie.com/"
+        }
+      ]
+    }
+  ],
+  "verified_open_packages": 0,
+  "verified_individual_purchasing_contacts": 0,
+  "publication": false
+}
