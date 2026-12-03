@@ -64,6 +64,26 @@ class ExpansionTest(unittest.TestCase):
             self.assertFalse(coverage["Belleville"]["live_collection"])
 
     @patch("gta_ontario_expansion_daily.subprocess.run")
+    def test_kingston_permit_lane_can_recover_independently(self,call):
+        from types import SimpleNamespace
+        def fake(cmd,**kwargs):
+            if "gta_ontario_ottawa_kingston_pilot.py" in Path(cmd[1]).name:
+                self.assertIn("Kingston permits",cmd)
+                target=Path(cmd[cmd.index("--output")+1])
+                (target/"KINGSTON PERMITS_PLANNING_RESEARCH_ONLY.json").write_text(json.dumps([{"city":"Kingston","publication":False,"identity_state":"BUILDING_PERMIT_NUMBER"}]))
+                return SimpleNamespace(returncode=1,stdout=json.dumps({"Kingston":{"status":"FAILED_OR_HELD"},"Kingston permits":{"status":"OK","source_rows":7,"commercial_candidates":1}}))
+            return SimpleNamespace(returncode=0,stdout="{}")
+        call.side_effect=fake
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp); r=run(root/"results",root)
+            k=next(x for x in r["coverage"] if x["city"]=="Kingston")
+            self.assertEqual(r["new_live_verified"],1)
+            self.assertEqual(k["source_rows"],7)
+            self.assertEqual(k["live_source_results"]["Kingston"]["status"],"FAILED_OR_HELD")
+            self.assertTrue(k["live_collection"])
+            self.assertFalse(r["publication"])
+
+    @patch("gta_ontario_expansion_daily.subprocess.run")
     def test_welland_independent_live_count(self,call):
         from types import SimpleNamespace
         def fake(cmd,**kwargs):

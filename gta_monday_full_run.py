@@ -1063,8 +1063,10 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
     if not skip_collection and runner is None:
         try:
             from gta_project_lifecycle_50 import run as run_lifecycle
-            lifecycle = run_lifecycle(results, collected_since=run_threshold
-                                      if report["fresh_collection_verified"] or report["partial_collection_usable"] or (expansion and (expansion.get("document_enrichment",{}).get("rows") or expansion.get("meeting_media",{}).get("rows"))) else None)
+            # The lifecycle scanner independently checks each current-run
+            # source file and date. Municipal failure must not suppress official
+            # tender, announcement, or other independent collected evidence.
+            lifecycle = run_lifecycle(results, collected_since=run_threshold)
             report["project_lifecycle_50"] = lifecycle
             print(f"PROJECT LIFECYCLE: {lifecycle['watchlist_count']} tracked, "
                   f"{lifecycle['projects_compared_against_collected_sources']} compared with current collected evidence, "
@@ -1539,7 +1541,8 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
     # Local research is optional evidence, never a publication or collection gate.
     report["local_qwen"] = {"status": "NOT_RUN_HISTORICAL_OR_TEST_MODE"}
     fresh_selection=report.get("freshness_first_daily_selection",{})
-    fresh_research=bool(fresh_selection.get("equipment_all_research_count") or fresh_selection.get("general_all_research_count"))
+    fresh_research=bool(fresh_selection.get("equipment_all_research_count") or fresh_selection.get("general_all_research_count")
+                        or report.get("public_procurement",{}).get("commercial_review_only_five_day_rows"))
     if not skip_collection and runner is None and (fresh_research or (expansion and (expansion.get("new_live_verified") or expansion.get("document_enrichment",{}).get("rows") or expansion.get("meeting_media",{}).get("rows")))):
         try:
             import os
