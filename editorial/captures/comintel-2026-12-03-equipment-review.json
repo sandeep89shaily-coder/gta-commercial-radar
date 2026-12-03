@@ -1,0 +1,67 @@
+{
+  "capture_type": "Editorial observations of primary sources, independently worded",
+  "captured_at": "2026-12-03T16:10:32+00:00",
+  "records": [
+    {
+      "record_id": "ontario-ero:026-1248",
+      "source_url": "https://ero.ontario.ca/notice/026-1248",
+      "observed_facts": {
+        "notice_reference": "ERO 026-1248 / 0928-DZBLRW",
+        "proponent": "Can Art Aluminum Extrusion Canada Inc.",
+        "posted": "2026-12-02",
+        "site_address": "85 Parkshore Drive",
+        "municipality": "Brampton",
+        "stage": "Proposed air and noise approval amendment",
+        "paraphrased_scope": "The proposed permit amendment adds a chip-collection process and a maintenance dust collector, removes sandblasting and updates material and throughput figures for the extrusion plant. Equipment order and installation status are unverified.",
+        "published_contact_route": "Hans Reidl, CFO overseeing corporate supply chain. Brampton plant: 905-791-1464. Company-published general address: info@canart.com. Direct project buyer unverified.",
+        "notice_map_url": "https://maps.google.com/?q=43.73673,-79.644835"
+      },
+      "contact_and_corroboration": {
+        "site_and_phone": "https://www.canart.com/contact-us",
+        "named_supply_chain_executive": "https://www.canart.com/corporate-leadership",
+        "published_general_email": "https://www.canart.com/terms-use"
+      },
+      "source_response_sha256": "2251b74e1a8175703567f3e6f9ccaefec78af743a45abfd7537c6df98f1f7e8c"
+    },
+    {
+      "record_id": "ontario-ero:026-1250",
+      "source_url": "https://ero.ontario.ca/notice/026-1250",
+      "observed_facts": {
+        "notice_reference": "ERO 026-1250 / 9267-DZRKKV",
+        "proponent": "Can Art Aluminum Extrusion Canada Inc.",
+        "posted": "2026-12-02",
+        "site_address": "711 Gana Court",
+        "municipality": "Mississauga",
+        "stage": "Proposed air and noise approval amendment",
+        "paraphrased_scope": "The proposed permit amendment updates anodizing tank processes and emission information at the Gana Court plant and adds make-up air units. Unit count, specifications, purchasing and installation status are unverified.",
+        "published_contact_route": "Hans Reidl, CFO overseeing corporate supply chain. Mississauga plant: 905-565-9111. Company-published general address: info@canart.com. Direct project buyer unverified.",
+        "notice_map_url": "https://maps.google.com/?q=43.667334,-79.68961"
+      },
+      "contact_and_corroboration": {
+        "site_and_phone": "https://www.canart.com/contact-us",
+        "named_supply_chain_executive": "https://www.canart.com/corporate-leadership",
+        "published_general_email": "https://www.canart.com/terms-use"
+      },
+      "source_response_sha256": "7bb8be3d9080594340190550acb03cbc051460c3cf463f0154ab1c99c2e374d6"
+    },
+    {
+      "record_id": "ontario-ero:026-1243",
+      "source_url": "https://ero.ontario.ca/notice/026-1243",
+      "observed_facts": {
+        "notice_reference": "ERO 026-1243 / 1000477296",
+        "proponent": "County of Oxford",
+        "posted": "2026-12-02",
+        "site_address": "19 Van Street",
+        "municipality": "Tillsonburg",
+        "stage": "Proposed air and noise approval amendment",
+        "paraphrased_scope": "The proposed permit amendment removes ventilation fans and adds three odour-control units. Oxford County identifies ozone treatment, AECOM as design consultant, Jackson Electric for mechanical and electrical installation, and Rangar Constructors for the equipment pad. The permit notice gives no equipment award or confirmed commissioning date.",
+        "published_contact_route": "Meenu Rose Thankachan, Oxford County project engineer: 519-539-9800 ext. 3223, mrthankachan@oxfordcounty.ca.",
+        "notice_map_url": "https://maps.google.com/?q=42.855595,-80.721794"
+      },
+      "contact_and_corroboration": {
+        "county_project_stage_and_named_contact": "https://speakup.oxfordcounty.ca/tillsonburg-water-and-wastewater-projects"
+      },
+      "source_response_sha256": "0270610d370955fce2929a57aac6af7a2135804e28665e2688e8ec6a9a94fe37"
+    }
+  ]
+}
