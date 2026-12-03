@@ -3890,5 +3890,46 @@
       "dwelling_units": null,
       "commercial_area_sqm": null
     }
+  },
+  "toronto-active-permit:26-154673-drn-rev01": {
+    "record_sha256": "b1171deb51a5c8e265ed786e7a337e5827f37b757bb71689d92df856a380c8fa",
+    "publisher": "City of Toronto",
+    "capture_file": "captures/comintel-2026-12-03-gay-lea-drainage-review.json",
+    "capture_sha256": "246064317d18d8f29c450aa065a2529d2c29662fdcb8c8a27b5e9f4622d37478",
+    "captured_at": "2026-12-03T20:26:51+00:00",
+    "approved_at": "2026-12-03T20:26:51+00:00",
+    "stage_as_of": "2026-12-03",
+    "reviewer": "ComIntel editorial source review (Codex, operator authorized)",
+    "rights_basis": "Toronto active building permit facts attributed under the Open Government Licence – Toronto. Independent paraphrase and public business contact information from the owner.",
+    "rights_url": "https://open.toronto.ca/open-data-licence/",
+    "independent_source_url": "https://www.gaylea.com/news/about-us/gay-lea-foods-invests-more-than-200-million-to-help-shape-the-future-of-canadian-dairy",
+    "verification_limitation": "This permit confirms issuance of a revision. It does not disclose revised engineering requirements, installation status or any open procurement package.",
+    "reviewed_claims": {
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A%2226+154673+DRN%22%7D&limit=10",
+      "source_project_id": "26 154673 DRN / 01",
+      "address": "100 Clayson Road",
+      "scope": "Toronto issued a drain and site service permit revision for the first two phases of Gay Lea's dairy plant expansion. The permit is tied to the new building shell and exterior envelope. Gay Lea expects the wider project to finish in 2028. The register does not specify what changed in the drainage revision or identify available trade packages.",
+      "source_date": "2026-12-01",
+      "date_basis": "City of Toronto drain and site service permit revision issuance date",
+      "stage": "Drain and site service permit revision issued",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    "metrics_reviewed": {
+      "project_value_cad": 200000000,
+      "project_value_basis": "Lower bound of Gay Lea's announced investment of more than $200 million for the full expansion. The drainage package value was not disclosed.",
+      "construction_cost_estimate_cad": null,
+      "construction_cost_basis": null,
+      "project_area_sqft_min": null,
+      "project_area_basis": null,
+      "building_area_sqm": null,
+      "building_area_basis": null,
+      "design_capacity_lpd": null,
+      "design_capacity_basis": null,
+      "equipment_quantity_summary": null,
+      "procurement_value_status": "No open or unawarded supplier package verified.",
+      "dwelling_units": null,
+      "commercial_area_sqm": null
+    }
   }
 }
