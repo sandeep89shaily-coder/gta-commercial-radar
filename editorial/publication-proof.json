@@ -3931,5 +3931,46 @@
       "dwelling_units": null,
       "commercial_area_sqm": null
     }
+  },
+  "brampton-permit:26-096511-p01-01": {
+    "record_sha256": "d904a028ada436998408ef7626761504afae18376f29e66398a2e548c42bc492",
+    "publisher": "City of Brampton",
+    "capture_file": "captures/comintel-2026-12-03-gw-brampton-review.json",
+    "capture_sha256": "5d77d3576b553d2916e322b03aec8e1079c632a02c4ab2b7eadd274682d292e0",
+    "captured_at": "2026-12-03T20:28:17+00:00",
+    "approved_at": "2026-12-03T20:28:17+00:00",
+    "stage_as_of": "2026-12-03",
+    "reviewer": "ComIntel editorial source review (Codex, operator authorized)",
+    "rights_basis": "Independently worded factual reporting of municipal open permit data and public professional contact information. Publisher documents and graphics are linked.",
+    "rights_url": "https://data.urbandatacentre.ca/catalogue/building-permits-in-brampton",
+    "independent_source_url": "https://www.gwelectric.com/about-us/our-facilities/",
+    "verification_limitation": "Company site and federal facility inventory corroborate the operator and address. Permit applicant, changed work and procurement availability are unverified.",
+    "reviewed_claims": {
+      "source_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+LIKE+%2726-096511%25%27&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "source_project_id": "26-096511-P01-01",
+      "address": "7965 Heritage Road",
+      "scope": "Brampton lists a December 2 revision application for an industrial renovation at G&W Canada's manufacturing site. The city issued the original permit July 22. The permit lists 738.12 m² of gross floor area. The register does not identify the revised work, permit applicant or contractor.",
+      "source_date": "2026-12-02",
+      "date_basis": "Municipal building permit revision application date",
+      "stage": "Revision applied for; original renovation permit issued",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    "metrics_reviewed": {
+      "project_value_cad": null,
+      "project_value_basis": null,
+      "construction_cost_estimate_cad": null,
+      "construction_cost_basis": null,
+      "project_area_sqft_min": null,
+      "project_area_basis": null,
+      "building_area_sqm": null,
+      "building_area_basis": null,
+      "design_capacity_lpd": null,
+      "design_capacity_basis": null,
+      "equipment_quantity_summary": null,
+      "procurement_value_status": "No open or unawarded supplier package verified.",
+      "dwelling_units": null,
+      "commercial_area_sqm": null
+    }
   }
 }
