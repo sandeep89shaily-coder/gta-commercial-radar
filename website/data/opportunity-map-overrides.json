@@ -226,6 +226,26 @@
       "map_source_url": "https://mapcarta.com/26207964",
       "expected_address": "4001 Leslie Street",
       "expected_city": "Toronto"
+    },
+    "toronto-active-permit:26-154673-drn-rev01": {
+      "map_latitude": 43.722794,
+      "map_longitude": -79.526384,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate placement at the Clayson Road dairy facility, using the published address geocode.",
+      "map_source_name": "CivicBeam address geocode, via Statistics Canada National Address Register",
+      "map_source_url": "https://www.civicbeam.com/permits/26%20154673%20PLB",
+      "expected_address": "100 Clayson Road",
+      "expected_city": "Toronto"
+    },
+    "brampton-permit:26-096511-p01-01": {
+      "map_latitude": 43.616463,
+      "map_longitude": -79.783692,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate facility location from Brampton's public permit map geometry.",
+      "map_source_name": "City of Brampton GeoHub building permits",
+      "map_source_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+LIKE+%2726-096511%25%27&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "expected_address": "7965 Heritage Road",
+      "expected_city": "Brampton"
     }
   }
 }
