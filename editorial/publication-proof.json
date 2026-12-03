@@ -3808,5 +3808,87 @@
       "dwelling_units": null,
       "commercial_area_sqm": null
     }
+  },
+  "infrastructure-ontario:ontario-line-egs-target-price": {
+    "record_sha256": "34f47e36e9182b9145229a3776f1dbc1f08ce5aa97e228e25933bcae63316e6c",
+    "publisher": "Infrastructure Ontario",
+    "capture_file": "captures/comintel-2026-12-03-infrastructure-review.json",
+    "capture_sha256": "e1a74b9052b0d34e717a4b147cdc2fcb0b8be5b51fba9591d8c92dbcb8e30dc7",
+    "captured_at": "2026-12-03T19:15:07+00:00",
+    "approved_at": "2026-12-03T19:15:07+00:00",
+    "stage_as_of": "2026-12-03",
+    "reviewer": "ComIntel editorial source review (Codex, operator authorized)",
+    "rights_basis": "Original reporting of project facts with attribution and public business contact routes. No publisher prose, images or documents republished.",
+    "rights_url": "https://www.ontario.ca/page/copyright-information",
+    "independent_source_url": "https://www.wsp.com/en-ca/news/2026/ontario-line-contract",
+    "verification_limitation": "The published business contact channels do not establish individual buyer authority or a currently open trade package.",
+    "reviewed_claims": {
+      "source_url": "https://www.infrastructureontario.ca/en/news-and-media/news/subway-ontario-line-elevated-guideway-and-stations/contract-awarded-for-ontario-line-elevated-guideway-stations/",
+      "source_project_id": "Ontario Line – Elevated Guideway and Stations",
+      "address": "Overlea Boulevard and Thorncliffe Park Drive (representative station vicinity)",
+      "scope": "Metrolinx signed a target price agreement with Trillium Guideway Partners, led by Acciona Infrastructure Canada and Amico Major Projects, with WSP Canada as design lead. The package covers about 3 km of elevated guideway, five stations, an emergency exit building, a bridge and rail interfaces.",
+      "source_date": "2026-12-01",
+      "date_basis": "Infrastructure Ontario final target price award announcement",
+      "stage": "Prime contract awarded",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    "metrics_reviewed": {
+      "project_value_cad": 3000000000,
+      "project_value_basis": "Prime target price agreement value reported by Infrastructure Ontario.",
+      "construction_cost_estimate_cad": null,
+      "construction_cost_basis": null,
+      "project_area_sqft_min": null,
+      "project_area_basis": null,
+      "building_area_sqm": null,
+      "building_area_basis": null,
+      "design_capacity_lpd": null,
+      "design_capacity_basis": null,
+      "equipment_quantity_summary": null,
+      "procurement_value_status": "The prime agreement is awarded. No open downstream trade package value verified.",
+      "dwelling_units": null,
+      "commercial_area_sqm": null
+    }
+  },
+  "infrastructure-ontario:north-york-general-patient-care-tower-selection": {
+    "record_sha256": "67941f7f4fa5c24fa589e8d5ded82d5f653adb5bec328f3f0ae395a0249689ad",
+    "publisher": "Infrastructure Ontario",
+    "capture_file": "captures/comintel-2026-12-03-infrastructure-review.json",
+    "capture_sha256": "e1a74b9052b0d34e717a4b147cdc2fcb0b8be5b51fba9591d8c92dbcb8e30dc7",
+    "captured_at": "2026-12-03T19:15:07+00:00",
+    "approved_at": "2026-12-03T19:15:07+00:00",
+    "stage_as_of": "2026-12-03",
+    "reviewer": "ComIntel editorial source review (Codex, operator authorized)",
+    "rights_basis": "Original reporting of project facts with attribution and public business contact routes. No publisher prose, images or documents republished.",
+    "rights_url": "https://www.ontario.ca/page/copyright-information",
+    "independent_source_url": "https://www.nygh.on.ca/news/team-selected-to-design-of-nygs-new-patient-care-tower/",
+    "verification_limitation": "The published business contact channels do not establish individual buyer authority or a currently open trade package.",
+    "reviewed_claims": {
+      "source_url": "https://www.infrastructureontario.ca/en/news-and-media/news/north-york-general-hospital-new-patient-care-tower/successful-proponent-selected-the-north-york-general-new-patient-care/",
+      "source_project_id": "North York General – New Patient Care Tower",
+      "address": "4001 Leslie Street",
+      "scope": "EllisDon and Parkin were selected to advance design. Published plans include eleven patient-care floors, two underground parking levels and up to 317 private rooms, adding about 100 net beds. The project includes new or expanded critical care, surgery and medical imaging spaces. An alliance agreement is expected early in 2027.",
+      "source_date": "2026-11-30",
+      "date_basis": "Infrastructure Ontario successful proponent announcement",
+      "stage": "Alliance proponent selected; design development pending",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    "metrics_reviewed": {
+      "project_value_cad": null,
+      "project_value_basis": null,
+      "construction_cost_estimate_cad": null,
+      "construction_cost_basis": null,
+      "project_area_sqft_min": null,
+      "project_area_basis": null,
+      "building_area_sqm": null,
+      "building_area_basis": null,
+      "design_capacity_lpd": null,
+      "design_capacity_basis": null,
+      "equipment_quantity_summary": null,
+      "procurement_value_status": "Contract value is pending the alliance development phase. No open trade package verified.",
+      "dwelling_units": null,
+      "commercial_area_sqm": null
+    }
   }
 }
