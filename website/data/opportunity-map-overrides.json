@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-02",
+  "updated_on": "2026-12-03",
   "coordinate_system": "WGS84 latitude/longitude",
   "records": {
     "canadabuys:cb-353-35065580": {
@@ -176,6 +176,36 @@
       "map_source_url": "https://ero.ontario.ca/notice/026-1141",
       "expected_address": "1639 Lakeshore Road West",
       "expected_city": "Mississauga"
+    },
+    "ontario-ero:026-1248": {
+      "map_latitude": 43.73673,
+      "map_longitude": -79.644835,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate facility location shown in the Environmental Registry notice.",
+      "map_source_name": "Environmental Registry of Ontario notice map",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1248",
+      "expected_address": "85 Parkshore Drive",
+      "expected_city": "Brampton"
+    },
+    "ontario-ero:026-1250": {
+      "map_latitude": 43.667334,
+      "map_longitude": -79.68961,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate facility location shown in the Environmental Registry notice.",
+      "map_source_name": "Environmental Registry of Ontario notice map",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1250",
+      "expected_address": "711 Gana Court",
+      "expected_city": "Mississauga"
+    },
+    "ontario-ero:026-1243": {
+      "map_latitude": 42.855595,
+      "map_longitude": -80.721794,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate facility location shown in the Environmental Registry notice.",
+      "map_source_name": "Environmental Registry of Ontario notice map",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1243",
+      "expected_address": "19 Van Street",
+      "expected_city": "Tillsonburg"
     }
   }
 }
