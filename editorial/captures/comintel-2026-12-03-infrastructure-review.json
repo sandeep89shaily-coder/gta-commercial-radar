@@ -1,0 +1,57 @@
+{
+  "capture_type": "Original-source observations paraphrased by ComIntel",
+  "captured_at": "2026-12-03T19:15:07+00:00",
+  "records": [
+    {
+      "record_id": "infrastructure-ontario:ontario-line-egs-target-price",
+      "source_url": "https://www.infrastructureontario.ca/en/news-and-media/news/subway-ontario-line-elevated-guideway-and-stations/contract-awarded-for-ontario-line-elevated-guideway-stations/",
+      "observations": {
+        "source_project_id": "Ontario Line – Elevated Guideway and Stations",
+        "source_date": "2026-12-01",
+        "stage": "Prime contract awarded",
+        "scope": "Metrolinx signed a target price agreement with Trillium Guideway Partners, led by Acciona Infrastructure Canada and Amico Major Projects, with WSP Canada as design lead. The package covers about 3 km of elevated guideway, five stations, an emergency exit building, a bridge and rail interfaces.",
+        "company": "Metrolinx / Trillium Guideway Partners",
+        "address": "Overlea Boulevard and Thorncliffe Park Drive (representative station vicinity)",
+        "public_contact": "David Sauvé, WSP Executive Vice-President, Transportation and Infrastructure (design partner). Trade inquiries: procurement@tgp.build. Metrolinx project information line: 416-202-5100.",
+        "map_note": "Approximate Thorncliffe Park station vicinity. This pin represents one point along a multi-site contract.",
+        "map_latitude": 43.707457,
+        "map_longitude": -79.344198
+      },
+      "supporting_sources": {
+        "corroborating_source": "https://www.wsp.com/en-ca/news/2026/ontario-line-contract",
+        "named_design_partner_executive": "https://www.wsp.com/en-ca/news/2026/ontario-line-contract",
+        "procurement_inbox": "https://assets.metrolinx.com/image/upload/v1744894549/Documents/Metrolinx/CPG_Procurement_Opportunities_Pipeline_March_2025.pdf",
+        "project_information_phone": "https://www.metrolinx.com/en/projects-and-programs/ontario-line/what-were-building/thorncliffe-park-station",
+        "map_project_site": "https://www.metrolinx.com/en/projects-and-programs/ontario-line/what-were-building/thorncliffe-park-station",
+        "map_coordinate_source": "https://www.wikidata.org/wiki/Q142161187",
+        "map_coordinate_source_name": "TTC stop 4518 via Wikidata / City of Toronto GTFS"
+      }
+    },
+    {
+      "record_id": "infrastructure-ontario:north-york-general-patient-care-tower-selection",
+      "source_url": "https://www.infrastructureontario.ca/en/news-and-media/news/north-york-general-hospital-new-patient-care-tower/successful-proponent-selected-the-north-york-general-new-patient-care/",
+      "observations": {
+        "source_project_id": "North York General – New Patient Care Tower",
+        "source_date": "2026-11-30",
+        "stage": "Alliance proponent selected; design development pending",
+        "scope": "EllisDon and Parkin were selected to advance design. Published plans include eleven patient-care floors, two underground parking levels and up to 317 private rooms, adding about 100 net beds. The project includes new or expanded critical care, surgery and medical imaging spaces. An alliance agreement is expected early in 2027.",
+        "company": "North York General Hospital / EllisDon Corporation / Parkin Architects Limited",
+        "address": "4001 Leslie Street",
+        "public_contact": "Rudy Dahdal, NYG Chief Planning & Redevelopment Officer: rudy.dahdal@nygh.on.ca. Hospital main office: 416-756-6000. Procurement authority for trade packages is unverified.",
+        "map_note": "Approximate location of the main hospital campus on Leslie Street.",
+        "map_latitude": 43.76924,
+        "map_longitude": -79.36258
+      },
+      "supporting_sources": {
+        "corroborating_source": "https://www.nygh.on.ca/news/team-selected-to-design-of-nygs-new-patient-care-tower/",
+        "named_officer_role": "https://www.nygh.on.ca/about-us/leadership-team/",
+        "hospital_office_phone": "https://www.nygh.on.ca/patients-and-visitors/contact-us/",
+        "published_work_email": "https://cchl-ccls.ca/app/uploads/2025/05/2025_CCHL_Leading_Practices_Booklet-ENG-Expanded.pdf",
+        "trade_supplier_entry_point": "https://www.ellisdon.com/subcontractors-and-bid-list",
+        "map_project_site": "https://www.nygh.on.ca/patients-and-visitors/contact-us/",
+        "map_coordinate_source": "https://mapcarta.com/26207964",
+        "map_coordinate_source_name": "Mapcarta / OpenStreetMap, North York General Hospital"
+      }
+    }
+  ]
+}
