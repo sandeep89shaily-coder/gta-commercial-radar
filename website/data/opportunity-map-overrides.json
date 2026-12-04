@@ -356,6 +356,56 @@
       "map_source_url": "https://mapcarta.com/W746512812",
       "expected_address": "1655 Ernest Avenue",
       "expected_city": "London"
+    },
+    "ontario-ero:026-0899": {
+      "map_latitude": 43.602093,
+      "map_longitude": -79.541336,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate location published by the province; not a work-area boundary.",
+      "map_source_name": "Environmental Registry of Ontario",
+      "map_source_url": "https://ero.ontario.ca/notice/026-0899",
+      "expected_address": "445 Horner Avenue",
+      "expected_city": "Toronto"
+    },
+    "ontario-ero:026-1261": {
+      "map_latitude": 48.275163,
+      "map_longitude": -80.111679,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate location published by the province; not a work-area boundary.",
+      "map_source_name": "Environmental Registry of Ontario",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1261",
+      "expected_address": "Guibord and Munro townships, about 15 km east of Matheson",
+      "expected_city": "Black River-Matheson"
+    },
+    "ontario-ero:026-1253": {
+      "map_latitude": 48.29582,
+      "map_longitude": -79.775002,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate location published by the province; not a work-area boundary.",
+      "map_source_name": "Environmental Registry of Ontario",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1253",
+      "expected_address": "Clifford Township, about 22 km northwest of Virginiatown",
+      "expected_city": "Clifford Township"
+    },
+    "corporate:hitachi-guelph-fleet-manufacturing": {
+      "map_latitude": 43.554428,
+      "map_longitude": -80.290078,
+      "map_precision": "address",
+      "map_note": "Existing Guelph factory footprint; not an identified construction boundary.",
+      "map_source_name": "Mapcarta / OpenStreetMap",
+      "map_source_url": "https://mapcarta.com/W629555316",
+      "expected_address": "200 Woodlawn Road West",
+      "expected_city": "Guelph"
+    },
+    "waterloo-capital:albert-mccormick-phase2": {
+      "map_latitude": 43.488889,
+      "map_longitude": -80.544548,
+      "map_precision": "address",
+      "map_note": "Community centre footprint; not the exact work area.",
+      "map_source_name": "Mapcarta / OpenStreetMap",
+      "map_source_url": "https://mapcarta.com/W43250666",
+      "expected_address": "500 Parkside Drive",
+      "expected_city": "Waterloo"
     }
   }
 }
