@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-03",
+  "updated_on": "2026-12-04",
   "coordinate_system": "WGS84 latitude/longitude",
   "records": {
     "canadabuys:cb-353-35065580": {
@@ -246,6 +246,116 @@
       "map_source_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+LIKE+%2726-096511%25%27&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
       "expected_address": "7965 Heritage Road",
       "expected_city": "Brampton"
+    },
+    "ontario-ero:026-0100": {
+      "map_latitude": 43.318762,
+      "map_longitude": -79.855307,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate activity location published by the provincial registry; not a work-package boundary.",
+      "map_source_name": "Ontario Environmental Registry",
+      "map_source_url": "https://ero.ontario.ca/notice/026-0100",
+      "expected_address": "291 North Service Road",
+      "expected_city": "Burlington"
+    },
+    "ontario-ero:026-0180": {
+      "map_latitude": 42.72671,
+      "map_longitude": -81.04994,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate activity location published by the provincial registry; not a work-package boundary.",
+      "map_source_name": "Ontario Environmental Registry",
+      "map_source_url": "https://ero.ontario.ca/notice/026-0180",
+      "expected_address": "Ryckman Pit No. 1, approximately 1.1 km west-southwest of Jaffa",
+      "expected_city": "Central Elgin"
+    },
+    "ontario-ero:026-1247": {
+      "map_latitude": 47.56,
+      "map_longitude": -81.903889,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate activity location published by the provincial registry; not a work-package boundary.",
+      "map_source_name": "Ontario Environmental Registry",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1247",
+      "expected_address": "Chester and Yeo townships, approximately 20 km southwest of Gogama",
+      "expected_city": "Gogama area"
+    },
+    "ontario-ero:026-1123": {
+      "map_latitude": 48.508701,
+      "map_longitude": -80.280101,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate activity location published by the provincial registry; not a work-package boundary.",
+      "map_source_name": "Ontario Environmental Registry",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1123",
+      "expected_address": "Guibord and Hislop townships east of Timmins",
+      "expected_city": "Timmins area"
+    },
+    "ontario-ero:026-1256": {
+      "map_latitude": 48.93338,
+      "map_longitude": -91.45799,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate activity location published by the provincial registry; not a work-package boundary.",
+      "map_source_name": "Ontario Environmental Registry",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1256",
+      "expected_address": "Sawbill Bay / Finlayson Lake area northeast of Atikokan",
+      "expected_city": "Atikokan area"
+    },
+    "peel-tender:2026-668t": {
+      "map_latitude": 43.57638,
+      "map_longitude": -79.62048,
+      "map_precision": "address",
+      "map_note": "Approximate facility address; not the exact work area.",
+      "map_source_name": "Castlebrooke property listing",
+      "map_source_url": "https://www.apartments.com/the-castlebrooke-mississauga-on/fgyzwsv/",
+      "expected_address": "2590 Rugby Road",
+      "expected_city": "Mississauga"
+    },
+    "london-tender:rft-2026-404": {
+      "map_latitude": 42.87608,
+      "map_longitude": -81.22446,
+      "map_precision": "site_vicinity",
+      "map_note": "Published W12A landfill facility point; not an individual maintenance hole.",
+      "map_source_name": "Federal NPRI facility report",
+      "map_source_url": "https://pollution-waste.canada.ca/sradapi/v2/npri/Details/ReportPdf?language=4105&npriId=5790&reportYear=2023",
+      "expected_address": "3502 Manning Drive",
+      "expected_city": "London"
+    },
+    "york-tender:rftc-1313-24": {
+      "map_latitude": 44.046202,
+      "map_longitude": -79.480275,
+      "map_precision": "address",
+      "map_note": "Approximate facility address; not the exact work area.",
+      "map_source_name": "YorkMaps civic address directory",
+      "map_source_url": "https://ww4.yorkmaps.ca/locateit/AddressDirectory/Newmarket/Yonge-Street/17150.html",
+      "expected_address": "17150 Yonge Street, P1 level",
+      "expected_city": "Newmarket"
+    },
+    "canadabuys:cb-66-94748913": {
+      "map_latitude": 43.2479,
+      "map_longitude": -79.0621,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate location of Navy Hall; not the entrance to the specific works.",
+      "map_source_name": "Historical Marker Database, cross-checked with Parks Canada site address",
+      "map_source_url": "https://www.hmdb.org/m.asp?m=283340",
+      "expected_address": "305 Ricardo Street",
+      "expected_city": "Niagara-on-the-Lake"
+    },
+    "durham-tender:nrfp-1102-2026": {
+      "map_latitude": 43.91373,
+      "map_longitude": -78.863212,
+      "map_precision": "site_vicinity",
+      "map_note": "Point at Hillsdale Estates; the tender also includes adjacent Hillsdale Terraces.",
+      "map_source_name": "OpenStreetMap via Mapcarta",
+      "map_source_url": "https://mapcarta.com/W96742420",
+      "expected_address": "590 and 600 Oshawa Boulevard North",
+      "expected_city": "Oshawa"
+    },
+    "ldcsb-tender:rft-2026-39": {
+      "map_latitude": 42.93757,
+      "map_longitude": -81.239599,
+      "map_precision": "address",
+      "map_note": "Approximate facility address; not the exact work area.",
+      "map_source_name": "OpenStreetMap via Mapcarta",
+      "map_source_url": "https://mapcarta.com/W746512812",
+      "expected_address": "1655 Ernest Avenue",
+      "expected_city": "London"
     }
   }
 }
