@@ -1,0 +1,1765 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-02",
+  "policy": "Internal review only. Null review means weekly coverage not independently reconciled, not that historical work never occurred. Count only actual original-source investigation with dated evidence or documented project-specific unsuccessful searches. Do not overwrite past evidence. Monitoring-only items tracked separately.",
+  "baseline_expected": 100,
+  "baseline_ids_loaded": 50,
+  "baseline_archive_gap": 50,
+  "registered_project_count": 229,
+  "monitoring_count": 68,
+  "project_records": [
+    {
+      "id": "LC-001",
+      "name": "Ford Canada",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-002",
+      "name": "Honda",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-003",
+      "name": "Hitachi Energy",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-004",
+      "name": "Concast Pipe",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-005",
+      "name": "Tempel Canada",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-006",
+      "name": "New port facility",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-007",
+      "name": "Generation Mining",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-008",
+      "name": "Tenaris",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-009",
+      "name": "Sunrise Farms",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-010",
+      "name": "Ross Video",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-011",
+      "name": "SEKISUI",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-012",
+      "name": "Massilly North America",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-013",
+      "name": "Lee Li",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-014",
+      "name": "AtomVie",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-015",
+      "name": "Vianode",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-016",
+      "name": "Chapman's",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-017",
+      "name": "Northern Transformer",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-018",
+      "name": "Electra Battery Materials",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-019",
+      "name": "Sandvik",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-020",
+      "name": "Asahi Kasei",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-021",
+      "name": "Daybar Industries",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-022",
+      "name": "Oxygen8 Solutions",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-023",
+      "name": "Dy-Tech",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-024",
+      "name": "Nelson Industrial",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-025",
+      "name": "OFGO Studio",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-026",
+      "name": "Exco Engineering",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-027",
+      "name": "SinaLite",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-028",
+      "name": "Pulp Moulded Products",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-029",
+      "name": "Maxxit Systems",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-030",
+      "name": "APS Metal Industries",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-031",
+      "name": "ICON Digital Productions",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-032",
+      "name": "Future Steel Buildings",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-033",
+      "name": "Rapid Aid",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-034",
+      "name": "Brannon Steel",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-035",
+      "name": "Sierra Custom Foods",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-036",
+      "name": "Dascan Industrial Controls",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-037",
+      "name": "Feature Foods",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-038",
+      "name": "Metelix Products",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-039",
+      "name": "Technical Steel",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-040",
+      "name": "Canada Smoked Fish",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-041",
+      "name": "Scapa Tapes",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-042",
+      "name": "Continental Conveyor",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-043",
+      "name": "Soluroc Cobourg",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-044",
+      "name": "Grayler Metals",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-045",
+      "name": "Kawartha Metals",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-046",
+      "name": "Max Aicher",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-047",
+      "name": "Whitebird / Moyy",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-048",
+      "name": "Hooper Welding",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-049",
+      "name": "Canadian Metal Buildings",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-050",
+      "name": "Superior Radiant Products",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-101",
+      "name": "Yonge North Subway Extension – stations, rail and systems",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-102",
+      "name": "North York General Hospital inpatient redevelopment",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-103",
+      "name": "Oak Valley Health Uxbridge redevelopment",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-104",
+      "name": "Windsor Fancsy Family Hospital contract 1 diagnostic/treatment",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-105",
+      "name": "Runnymede Caledon Recovery Centre",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-106",
+      "name": "Runnymede Toronto ambulatory centre",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-107",
+      "name": "OPP modernization phase 3 part 1",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-108",
+      "name": "MECP–MLITSD science facility",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-109",
+      "name": "Brockville/St. Lawrence Valley correctional complex",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-110",
+      "name": "OPP detachment and Ontario Place administration/maintenance complex",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-111",
+      "name": "Windsor Fancsy Family Hospital contract 2 inpatient tower",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-112",
+      "name": "Collingwood General and Marine Hospital",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-113",
+      "name": "SickKids Project Horizon ambulatory care tower",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-114",
+      "name": "Juravinski Hospital redevelopment",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-115",
+      "name": "Muskoka Algonquin Healthcare redevelopment",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-116",
+      "name": "Unity Health Toronto St. Joseph's redevelopment",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-117",
+      "name": "Scarborough Birchmount redevelopment phase 1A",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-118",
+      "name": "Lakeridge broader redevelopment",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-119",
+      "name": "OPP modernization phase 3 part 2",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-120",
+      "name": "Eastern Ontario correctional complex",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-121",
+      "name": "St. Thomas OPP complex",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-122",
+      "name": "Eglinton Crosstown West airport extension",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-123",
+      "name": "Hamilton LRT stops, rail and systems",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-124",
+      "name": "Line 4 Sheppard East extension",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-125",
+      "name": "Brant Community Healthcare redevelopment",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-126",
+      "name": "Hotel Dieu Shaver",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-127",
+      "name": "Kingston General Hospital redevelopment",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-128",
+      "name": "Lake of the Woods District Hospital redevelopment",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-129",
+      "name": "Lansdowne Children's Treatment Centre redevelopment",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-130",
+      "name": "Orillia Soldiers' Memorial Hospital redevelopment",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-131",
+      "name": "Royal Victoria Health Centre phase 1",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-132",
+      "name": "Southlake Regional Health Sciences phase 1",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-133",
+      "name": "Sunnybrook critical care tower",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-134",
+      "name": "SickKids Project Horizon critical care tower",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-135",
+      "name": "UHN proton beam therapy facility",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-136",
+      "name": "Waterloo Regional Health Network redevelopment",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-137",
+      "name": "William Osler radiation oncology",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-138",
+      "name": "New Halton Region Courthouse",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-139",
+      "name": "Ontario emergency preparedness and response headquarters",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-140",
+      "name": "OPP Academy",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-141",
+      "name": "Ontario Police College",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-142",
+      "name": "Trillium Mississauga Peter Gilgan and Shah Family hospitals",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-143",
+      "name": "Trillium Gilgan Family Queensway Health Centre",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-144",
+      "name": "Lakeridge Bowmanville Hospital",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-145",
+      "name": "Ontario Place landscape and public realm",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-146",
+      "name": "Ottawa Hospital Civic campus redevelopment",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-147",
+      "name": "Quinte Detention Centre",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-148",
+      "name": "Chatsworth Solar Project",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-149",
+      "name": "CarbonFree Fort Frances",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-150",
+      "name": "CarbonFree Kynoch",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-151",
+      "name": "CarbonFree Rainy River",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-152",
+      "name": "Dunns Valley Solar",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-153",
+      "name": "Elmbrook Agrivoltaics",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-154",
+      "name": "Fort Frances Solar",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-155",
+      "name": "Golden Leaf Agrivoltaics",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-156",
+      "name": "Cedar Agrivoltaics",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-157",
+      "name": "Massey Solar",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-158",
+      "name": "Paradis Bay Solar",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-159",
+      "name": "Northern Breeze Wind Project",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-160",
+      "name": "Timmins Mountjoy Solar Project",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-161",
+      "name": "Napanee Battery Energy Storage System Phase 2",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-162",
+      "name": "Eagle Lake Power Reserve",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-163",
+      "name": "Simcoe Battery Project",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-164",
+      "name": "OPG Pickering refurbishment",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-165",
+      "name": "OPG Darlington New Nuclear Project",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-166",
+      "name": "OPG Napanee gas generation expansion",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-167",
+      "name": "OPG Niagara Hydrogen Centre",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-168",
+      "name": "OPG Kakabeka Falls hydroelectric redevelopment",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-169",
+      "name": "OPG R.H. Saunders refurbishment",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-170",
+      "name": "OPG Otto Holden refurbishment",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-171",
+      "name": "Hydro One Waasigan",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-172",
+      "name": "Hydro One St. Clair",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-173",
+      "name": "Hydro One Centennial Transmission Station",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-174",
+      "name": "Hydro One Holt Transmission Station",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-175",
+      "name": "Hydro One Keith Intertie Upgrade",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-176",
+      "name": "Hydro One Northeast Power Line",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-177",
+      "name": "Hydro One North Shore Link",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-178",
+      "name": "Hydro One Durham Kawartha",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-179",
+      "name": "Hydro One Welland Thorold",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-180",
+      "name": "Hydro One Orléans Area Reinforcement",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-181",
+      "name": "Hydro One Longwood to Lakeshore",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-182",
+      "name": "Hydro One Wawa Timmins",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-183",
+      "name": "Hydro One Sudbury Barrie",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-184",
+      "name": "Hydro One Windsor Lakeshore",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-185",
+      "name": "Hydro One Greenstone",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-186",
+      "name": "Hydro One Bowmanville to East GTA",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-187",
+      "name": "Hydro One Waterloo Wellington",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-188",
+      "name": "Hydro One Red Lake",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-189",
+      "name": "Great Bear – Kinross Gold",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-190",
+      "name": "Crawford – Canada Nickel Company",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-191",
+      "name": "Fenn-Gib – Mayfair Gold",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-192",
+      "name": "PAK Lithium – Frontier Lithium",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-193",
+      "name": "Springpole – First Mining Gold",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-194",
+      "name": "Deep Geological Repository",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-195",
+      "name": "Markham District Energy expansion",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-196",
+      "name": "University of Toronto Project LEAP",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-197",
+      "name": "Glencore Canada Corporation – 026-1200",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-198",
+      "name": "Times 3143 GP Inc. on behalf of Times 3143 Limited Partnership – 026-0421",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-199",
+      "name": "Baylis Medical Technologies",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-200",
+      "name": "Cosm Medical",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-201",
+      "name": "Flosonics Medical",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-202",
+      "name": "Genomadix",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-203",
+      "name": "Octane Clinical Systems",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-204",
+      "name": "Vital Biosciences",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-205",
+      "name": "IDENTOS",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-206",
+      "name": "MolecuLight",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-207",
+      "name": "Epineuron Technologies",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-208",
+      "name": "Moyer's Apple Products Inc.",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-209",
+      "name": "Piramal Healthcare Canada Ltd.",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-210",
+      "name": "Traferox Technologies Inc.",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-211",
+      "name": "Urbacon Barker Business Park DC4 and DC5",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-212",
+      "name": "King Jane Business Park",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-213",
+      "name": "Highbury Industrial Park",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-214",
+      "name": "Peel Region – GE Booth outfall",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-215",
+      "name": "Peel Region – Clarkson expansion 350 to 500 ML/day",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-216",
+      "name": "Peel Region – Queensway East trunk sewer",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-217",
+      "name": "Peel Region – Cawthra trunk sewer phase 4",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-218",
+      "name": "Peel Region – GE Booth odor control",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-219",
+      "name": "Peel Region – GE Booth replace 8 blowers with 14 high-efficiency units",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-220",
+      "name": "Peel Region Brampton environmental assessment 25-2158",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-221",
+      "name": "York Region – Leslie pumping station",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-222",
+      "name": "York Region – South Maple reservoir",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-223",
+      "name": "York Region – Humber–Black Creek forcemain",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-224",
+      "name": "York Region – West Vaughan sewage servicing",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-225",
+      "name": "Peel Region – Clarkson biosolids expansion",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-226",
+      "name": "Sanofi Charles Best Building vaccine facility",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-227",
+      "name": "PowerCo St. Thomas battery gigafactory",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-228",
+      "name": "Axiom Plastics lightweight materials project",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    },
+    {
+      "id": "LC-229",
+      "name": "Barocco Coffee processing automation",
+      "status": "COVERAGE_NOT_RECONCILED",
+      "last_independent_review": null,
+      "evidence": []
+    }
+  ],
+  "monitoring_records": [
+    {
+      "id": "LW-001",
+      "registry_index": 0,
+      "name": "Infrastructure Ontario capital repair program",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-002",
+      "registry_index": 1,
+      "name": "Morguard ReNew Fund",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-003",
+      "registry_index": 2,
+      "name": "GDI Integrated Facility Services Retrofits",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-004",
+      "registry_index": 3,
+      "name": "Enbridge Sustain–Blackstone retrofits",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-005",
+      "registry_index": 4,
+      "name": "Enwave district energy",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-006",
+      "registry_index": 5,
+      "name": "Trojan Technologies Group ULC – 026-1196",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-007",
+      "registry_index": 6,
+      "name": "Magna International Inc. operating as Presstran Industries – 026-1225",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-008",
+      "registry_index": 7,
+      "name": "Ontario Life Sciences Scale-Up Fund June 2026 cohort",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-009",
+      "registry_index": 8,
+      "name": "Nestle Canada",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-010",
+      "registry_index": 9,
+      "name": "PowerBank first modular data centre",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-011",
+      "registry_index": 10,
+      "name": "Toronto – Swansea Southport Ellis pumping station study",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-012",
+      "registry_index": 11,
+      "name": "Toronto – Dufferin paving",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-013",
+      "registry_index": 12,
+      "name": "Toronto – Dufferin compactor replacement",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-014",
+      "registry_index": 13,
+      "name": "Toronto – Dufferin office building",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-015",
+      "registry_index": 14,
+      "name": "Toronto – Flood protection phase 4 39-03/04/07/08",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-016",
+      "registry_index": 15,
+      "name": "Toronto – Flood protection phase 5 38-15/16/17",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-017",
+      "registry_index": 16,
+      "name": "Toronto – Flood protection phase 5 38-10/11/12/22",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-018",
+      "registry_index": 17,
+      "name": "Toronto – Mimico trunk sewer rehabilitation",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-019",
+      "registry_index": 18,
+      "name": "Toronto – Casebridge stormwater",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-020",
+      "registry_index": 19,
+      "name": "Toronto – Black Creek sewer relief phase 1",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-021",
+      "registry_index": 20,
+      "name": "Toronto – Brimorton road",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-022",
+      "registry_index": 21,
+      "name": "Toronto – Hillside watermain",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-023",
+      "registry_index": 22,
+      "name": "Toronto – Don Mills bridge",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-024",
+      "registry_index": 23,
+      "name": "Toronto – Overlea bridge",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-025",
+      "registry_index": 24,
+      "name": "Toronto – Highway 27 bridge",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-026",
+      "registry_index": 25,
+      "name": "Toronto – Queensway St Clair bridge",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-027",
+      "registry_index": 26,
+      "name": "Toronto – Jane Black Creek bridge",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-028",
+      "registry_index": 27,
+      "name": "Toronto – Bennett bridge",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-029",
+      "registry_index": 28,
+      "name": "Toronto – Lawrence West Queen Elizabeth Victoria Park watermain",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-030",
+      "registry_index": 29,
+      "name": "Toronto – German Mills stormwater",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-031",
+      "registry_index": 30,
+      "name": "Toronto – Humber River Trail sewer",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-032",
+      "registry_index": 31,
+      "name": "Toronto – Highland Creek stormwater",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-033",
+      "registry_index": 32,
+      "name": "Toronto – Baby Point sewer",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-034",
+      "registry_index": 33,
+      "name": "Toronto – Keele Valley modular office",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-035",
+      "registry_index": 34,
+      "name": "Toronto – Sloane road",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-036",
+      "registry_index": 35,
+      "name": "Toronto – Woodmere Trowell Scott watermain",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-037",
+      "registry_index": 36,
+      "name": "Toronto – Conacher Taber Monogram Strathburn watermain",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-038",
+      "registry_index": 37,
+      "name": "Toronto – King West track and watermain",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-039",
+      "registry_index": 38,
+      "name": "Toronto – Queen East track and sewer",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-040",
+      "registry_index": 39,
+      "name": "Toronto – Warwick Elderwood Hollaman Belfield Denison Thomas Clarkway road",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-041",
+      "registry_index": 40,
+      "name": "Toronto – Copperfield watermain",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-042",
+      "registry_index": 41,
+      "name": "Toronto – Flood protection 38-09",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-043",
+      "registry_index": 42,
+      "name": "Toronto – Flood protection 34-01",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-044",
+      "registry_index": 43,
+      "name": "Toronto – Citywide watermain sewer",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-045",
+      "registry_index": 44,
+      "name": "Toronto – Bellamy Belmuir Eglinton Kingston Scarborough Golf Club Yonge watermain sewer",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-046",
+      "registry_index": 45,
+      "name": "Toronto – Brimley sewer",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-047",
+      "registry_index": 46,
+      "name": "Toronto – Ashbridges nine elevators",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-048",
+      "registry_index": 47,
+      "name": "Toronto – Humber primary digester cleaning",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-049",
+      "registry_index": 48,
+      "name": "Toronto – Wastewater appraisals",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-050",
+      "registry_index": 49,
+      "name": "Toronto – Watermain lining",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-051",
+      "registry_index": 50,
+      "name": "Toronto – Sewer rehabilitation",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-052",
+      "registry_index": 51,
+      "name": "Toronto – Garrison Creek and Strachan EA",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-053",
+      "registry_index": 52,
+      "name": "Toronto – Smoke dye testing",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-054",
+      "registry_index": 53,
+      "name": "Toronto – 12 elevators engineering",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-055",
+      "registry_index": 54,
+      "name": "Toronto – Facility roofing",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-056",
+      "registry_index": 55,
+      "name": "Toronto – Humber south primary tank collectors",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-057",
+      "registry_index": 56,
+      "name": "Metrolinx – St. Catharines radio site generator",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-058",
+      "registry_index": 57,
+      "name": "Metrolinx – Ajax, Pickering and Whitby station retrofits",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-059",
+      "registry_index": 58,
+      "name": "Metrolinx – Project delivery vendor framework",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-060",
+      "registry_index": 59,
+      "name": "Metrolinx – HVAC installation at ten radio facilities",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-061",
+      "registry_index": 60,
+      "name": "Metrolinx – Replacement bus engines",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-062",
+      "registry_index": 61,
+      "name": "Metrolinx – Replacement bus transmissions",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-063",
+      "registry_index": 62,
+      "name": "Metrolinx – Rail bridge steel rehabilitation vendor framework",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-064",
+      "registry_index": 63,
+      "name": "Metrolinx – Generator inspection and preventive servicing",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-065",
+      "registry_index": 64,
+      "name": "Metrolinx – Plumbing preventive maintenance",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-066",
+      "registry_index": 65,
+      "name": "Metrolinx – Lakeshore West station retrofits",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-067",
+      "registry_index": 66,
+      "name": "Metrolinx – Mount Pleasant station renovations",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    },
+    {
+      "id": "LW-068",
+      "registry_index": 67,
+      "name": "Metrolinx – Georgetown station and track modifications",
+      "last_independent_review": null,
+      "status": "COVERAGE_NOT_RECONCILED"
+    }
+  ],
+  "next_batch": {
+    "scheduled_local": "2026-12-02T19:30:00",
+    "ids": [
+      "LC-101",
+      "LC-102",
+      "LC-103",
+      "LC-104",
+      "LC-105",
+      "LC-106",
+      "LC-107",
+      "LC-108",
+      "LC-109",
+      "LC-110",
+      "LC-111",
+      "LC-112",
+      "LC-113",
+      "LC-114",
+      "LC-115"
+    ],
+    "status": "PLANNED_NOT_COMPLETED"
+  },
+  "runs": []
+}
