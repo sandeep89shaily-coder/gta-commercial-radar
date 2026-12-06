@@ -7,6 +7,11 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parent.parent / "website"
+# Same version-pinned map dependency already used by the opportunity monitor.
+MAP_ASSETS = {
+    "https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.css",
+    "https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js",
+}
 
 
 class SiteParser(HTMLParser):
@@ -48,12 +53,27 @@ class WebsiteTests(unittest.TestCase):
         self.assertIn("sample", parser.ids)
         self.assertIn("sample-form", parser.ids)
         self.assertTrue(all(anchor in parser.ids for anchor in parser.anchors))
-        self.assertTrue(all((ROOT / urlsplit(asset).path).is_file() for asset in parser.assets))
+        for asset in parser.assets:
+            parts = urlsplit(asset)
+            if parts.scheme or parts.netloc:
+                self.assertIn(asset, MAP_ASSETS)
+            else:
+                self.assertTrue((ROOT / parts.path).is_file(), asset)
+        self.assertEqual({a for a in parser.assets if urlsplit(a).netloc}, MAP_ASSETS)
         self.assertTrue(parser.mailto)
         self.assertTrue(any(f.get("id") == "sample-form" for f in parser.forms))
         self.assertTrue(any(x.get("id") == "lead-email" and
                             x.get("type") == "email" and
                             "required" in x for x in parser.inputs))
+
+    def test_homepage_uses_shared_opportunity_feed(self):
+        home = (ROOT / "index.html").read_text(encoding="utf-8")
+        monitor = (ROOT / "opportunities.html").read_text(encoding="utf-8")
+        for markup in (home, monitor):
+            self.assertIn('./opportunities.js?', markup)
+            self.assertIn('id="op-results"', markup)
+            self.assertIn('id="opportunity-map"', markup)
+        self.assertLess(home.index('id="op-results"'), home.index('class="hero premium-hero"'))
 
     def test_no_fake_live_leads_or_success_claim(self):
         text = (ROOT / "index.html").read_text(encoding="utf-8")
@@ -107,7 +127,12 @@ class WebsiteTests(unittest.TestCase):
         js = (ROOT / "app.js").read_text(encoding="utf-8")
         self.assertIn("info@comintel.ca", html)
         self.assertIn("info@comintel.ca", js)
-        self.assertNotIn("<script src=\"https://", html)
+        parser = SiteParser()
+        parser.feed(html)
+        external_scripts = {a for a in parser.assets if urlsplit(a).netloc and urlsplit(a).path.endswith(".js")}
+        self.assertEqual(external_scripts, {"https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js"})
+        self.assertNotIn("gtaradar18@gmail.com", html)
+        self.assertNotIn("gtaradar18@gmail.com", js)
         self.assertNotIn("@submit", html)
 
 
