@@ -10,7 +10,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from website.validate_public_feed import PROOF_FIELDS, record_digest, validate, validate_publication
+from website.validate_public_feed import PROOF_FIELDS, record_digest, validate, validate_publication, select_public_rows
 
 ROOT = Path(__file__).resolve().parent.parent / "website"
 
@@ -65,10 +65,11 @@ class PublicOpportunityWebsite(unittest.TestCase):
         body = json.loads((ROOT / "data" / "opportunities.json").read_text())
         self.assertEqual(metadata["records"], len(body["records"]))
         self.assertEqual(body["window_days"], 5)
+        self.assertEqual(body["minimum_records"], 50)
         self.assertEqual(len({r["id"] for r in body["records"]}), len(body["records"]))
         if body["records"]:
             issue = dt.date.fromisoformat(body["published_on"])
-            self.assertTrue(all(0 <= (issue - dt.date.fromisoformat(r["source_date"])).days <= 4
+            self.assertTrue(all(0 <= (issue - dt.date.fromisoformat(r["source_date"])).days
                                 for r in body["records"]))
         self.assertTrue(all(r["approved_for_publication"] and
                             r["rights_checked"] and r["source_checked"]
@@ -76,6 +77,34 @@ class PublicOpportunityWebsite(unittest.TestCase):
         self.assertTrue(all(not r["buyer_verified"] and
                             not r["open_supplier_package_verified"]
                             for r in body["records"]))
+
+    def test_minimum_floor_retains_only_needed_older_records(self):
+        today = dt.date(2026, 12, 6)
+        fresh = [row(id=f"fresh-{i}", source_date="2026-12-04") for i in range(31)]
+        older = [row(id=f"old-{i}", source_date="2026-12-01") for i in range(25)]
+        invalid = [row(id="closed", source_date="2026-12-01", stage="Withdrawn"),
+                   row(id="expired", source_date="2026-12-01", bid_deadline="December 5, 2026, noon ET"),
+                   row(id="unclear", source_date="2026-12-01", bid_deadline="Unknown"),
+                   row(id="future", source_date="2026-12-07")]
+        payload = {"schema_version": 1, "window_days": 5, "minimum_records": 50,
+                   "published_on": "2026-12-06", "records": fresh + older + invalid[:-1]}
+        self.assertEqual(check(payload)["records"], 59)
+        picked = select_public_rows({**payload, "records": fresh + older + invalid}, today)
+        self.assertEqual(len(picked), 50)
+        self.assertEqual(picked[:31], fresh)
+        self.assertTrue(all(r["id"].startswith("old-") for r in picked[31:]))
+        self.assertEqual(len(select_public_rows({**payload, "records": fresh[:1] + older[:2]}, today)), 3)
+        abundant = fresh + [row(id=f"extra-{i}", source_date="2026-12-03") for i in range(30)]
+        self.assertEqual(len(select_public_rows({**payload, "records": abundant + older}, today)), 61)
+        import shutil
+        import subprocess
+        node = shutil.which("node")
+        if node:
+            script = (ROOT / "opportunities.js").read_text()
+            functions = script[script.index("  function dayNumber"):script.index("  function showWindow")]
+            program = functions + "\nconsole.log(JSON.stringify(selectRecords(" + json.dumps(fresh + older + invalid) + ', "2026-12-06", 50).map(r => r.id)));'
+            result = subprocess.run([node, "-e", program], capture_output=True, text=True, check=True)
+            self.assertEqual(json.loads(result.stdout), [r["id"] for r in picked])
 
     def test_valid_published_record_and_exact_five_day_boundary(self):
         payload = {"schema_version": 1, "window_days": 5,
@@ -164,7 +193,7 @@ class PublicOpportunityWebsite(unittest.TestCase):
             self.assertIn(expected, parse.ids)
         for asset in parse.links:
             self.assertTrue((ROOT / urlsplit(asset).path).is_file(), asset)
-        self.assertIn("No approved public records in this five-day window", (ROOT / "opportunities.js").read_text())
+        self.assertIn("No approved public records available", (ROOT / "opportunities.js").read_text())
         self.assertIn('timeZone: "America/Toronto"', (ROOT / "opportunities.js").read_text())
         self.assertIn("noopener noreferrer", (ROOT / "opportunities.js").read_text())
         self.assertNotIn("innerHTML", (ROOT / "opportunities.js").read_text())
@@ -264,7 +293,7 @@ class PublicOpportunityWebsite(unittest.TestCase):
     def test_homepage_links_directly_to_opportunity_board(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('href="./opportunities.html"', html)
-        self.assertIn("Browse five-day research", html)
+        self.assertIn("Browse opportunity research", html)
         self.assertIn("No arbitrary Top 10", html)
 
 if __name__ == "__main__":

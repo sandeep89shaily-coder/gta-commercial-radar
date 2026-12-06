@@ -8,7 +8,7 @@ from pathlib import Path
 from urllib.parse import quote
 from zoneinfo import ZoneInfo
 from xml.etree.ElementTree import Element, SubElement, ElementTree
-from validate_public_feed import validate_publication
+from validate_public_feed import validate_publication, select_public_rows
 from evergreen_guides import GUIDES
 
 ROOT = Path(__file__).resolve().parent
@@ -42,7 +42,7 @@ def project_path(row):
     return "projects/" + hashlib.sha256(row["id"].encode()).hexdigest()[:24] + ".html"
 
 def active_rows(feed, today):
-    return [r for r in feed["records"] if 0 <= (today - dt.date.fromisoformat(r["source_date"])).days <= 4]
+    return select_public_rows(feed, today)
 
 def matches(row, terms):
     hay = " ".join(str(row.get(k, "")) for k in ("title", "scope", "equipment_quantity_summary")).lower()
@@ -66,7 +66,7 @@ def page(path, title, description, body, crumbs, extra=None):
 
 def cards(rows):
     if not rows:
-        return "<p>No matching approved record in the current five-day release. This does not mean there are no projects in this market. Check the live board for new research.</p>"
+        return "<p>No matching approved record in the current opportunity release. This does not mean there are no projects in this market. Check the live board for new research.</p>"
     return '<div class="seo-grid">' + "".join(f'<article class="seo-card"><p class="seo-eyebrow">{esc(r["city"])} · {esc(r["source_date"])}</p><h3>{link(project_path(r),r["title"])}</h3><p>{esc(r["scope"])}</p><p><strong>Stage:</strong> {esc(r.get("stage"))}</p></article>' for r in rows) + '</div>'
 
 def generate(out, today=None):
@@ -90,12 +90,12 @@ def generate(out, today=None):
         source_html="".join('<li><a href="'+esc(url)+'" rel="noopener noreferrer">'+esc(label)+'</a></li>' for label,url in sources)
         body='<p class="seo-eyebrow">COMINTEL RESEARCH GUIDE · REVIEWED NOVEMBER 2026</p><h1>'+esc(title)+'</h1><p class="seo-lead">'+esc(description)+'</p>'+sections_html+'<h2>Official references</h2><ul>'+source_html+'</ul><h2>Related research guides</h2><ul class="seo-links">'+guide_links+'</ul><p>'+link("opportunities.html","Browse current Ontario opportunities")+'</p>'
         write(path,title,description,body,[("","Home"),("research.html","Research directory"),(path,title)])
-    hub = '<p class="seo-eyebrow">ONTARIO RESEARCH DIRECTORY</p><h1>Commercial and industrial project research by industry and city</h1><p class="seo-lead">Find public development and procurement signals relevant to your trade. Explore the current five-day release or read how to qualify opportunities in your market.</p><h2>Browse by industry</h2><ul class="seo-links">'+sector_links+'</ul><h2>Browse by city</h2><ul class="seo-links">'+city_links+'</ul><h2>Practical supplier research guides</h2><ul class="seo-links">'+guide_links+'</ul><h2>Current approved project briefs</h2>'+cards(rows)
+    hub = '<p class="seo-eyebrow">ONTARIO RESEARCH DIRECTORY</p><h1>Commercial and industrial project research by industry and city</h1><p class="seo-lead">Find public development and procurement signals relevant to your trade. Explore the current opportunity release or read how to qualify opportunities in your market.</p><h2>Browse by industry</h2><ul class="seo-links">'+sector_links+'</ul><h2>Browse by city</h2><ul class="seo-links">'+city_links+'</ul><h2>Practical supplier research guides</h2><ul class="seo-links">'+guide_links+'</ul><h2>Current approved project briefs</h2>'+cards(rows)
     write("research.html","Ontario commercial project research directory","Browse source-linked Ontario project research by industry, city and current project.",hub,[("","Home"),("research.html","Research directory")])
     for key,(title,audience,guide,terms) in SECTORS.items():
         path="industries/"+key+".html"
         matched=[r for r in rows if matches(r,terms)]
-        body=f'<p class="seo-eyebrow">INDUSTRY RESEARCH</p><h1>{esc(title)}</h1><p class="seo-lead">For {esc(audience.lower())}. {esc(guide)}</p><h2>How to qualify a project</h2><p>Check the original notice, publication date and project stage. Confirm the buyer, procurement route and whether a relevant package remains open. The records below are keyword-matched research signals, not confirmed sales leads.</p><h2>Current matching research</h2>{cards(matched)}<p>{link("opportunities.html","Explore the full five-day opportunity map")} · {link("index.html#sample","Request a sample report")}</p><h2>Research guides</h2><ul class="seo-links">{guide_links}</ul><h2>Explore by city</h2><ul class="seo-links">{city_links}</ul>'
+        body=f'<p class="seo-eyebrow">INDUSTRY RESEARCH</p><h1>{esc(title)}</h1><p class="seo-lead">For {esc(audience.lower())}. {esc(guide)}</p><h2>How to qualify a project</h2><p>Check the original notice, publication date and project stage. Confirm the buyer, procurement route and whether a relevant package remains open. The records below are keyword-matched research signals, not confirmed sales leads.</p><h2>Current matching research</h2>{cards(matched)}<p>{link("opportunities.html","Explore the full opportunity map")} · {link("index.html#sample","Request a sample report")}</p><h2>Research guides</h2><ul class="seo-links">{guide_links}</ul><h2>Explore by city</h2><ul class="seo-links">{city_links}</ul>'
         write(path,title,guide,body,[("","Home"),("research.html","Research directory"),(path,audience)])
     for key,(city,guide) in CITIES.items():
         path="cities/"+key+".html"
@@ -106,11 +106,10 @@ def generate(out, today=None):
     for r in rows:
         path=project_path(r)
         title=r["title"]+" — "+r["city"]
-        expiry=dt.date.fromisoformat(r["source_date"])+dt.timedelta(days=5)
         facts=[("Source date",r["source_date"]),("Stage",r.get("stage")),("Organization mentioned",r.get("company")),("Project address",r.get("address")),("Public contact",r.get("public_contact")),("Bid deadline",r.get("bid_deadline")),("Supplier follow-up",r.get("supplier_follow_up")),("Equipment signal",r.get("equipment_quantity_summary")),("Procurement value",r.get("procurement_value_status"))]
         dl="".join(f"<dt>{esc(k)}</dt><dd>{esc(v)}</dd>" for k,v in facts if v)
         source='<a href="'+esc(r["source_url"])+'" rel="noopener noreferrer">Original public source</a>'
-        body=f'<p class="seo-eyebrow">PUBLIC RESEARCH BRIEF · {esc(r["source_date"])}</p><h1>{esc(title)}</h1><p class="seo-lead">{esc(r["scope"])}</p><p class="seo-notice">This is a dated research brief, not a confirmed open supplier package. It leaves the rolling feed on {expiry.isoformat()} (Toronto time). Verify current status with the source before acting.</p><h2>Project information</h2><dl class="seo-facts">{dl}</dl><h2>Evidence and next steps</h2><p>{source}. Buyer authority and unawarded supplier scope are not confirmed unless explicitly supported by the source.</p><p>{link("opportunities.html","View current opportunities")} · {link("research.html","Browse industry and city research")}</p>'
+        body=f'<p class="seo-eyebrow">PUBLIC RESEARCH BRIEF · {esc(r["source_date"])}</p><h1>{esc(title)}</h1><p class="seo-lead">{esc(r["scope"])}</p><p class="seo-notice">This is a dated research brief, not a confirmed open supplier package. Older approved research may be retained when fewer than 50 eligible signals are available. Verify current status with the source before acting.</p><h2>Project information</h2><dl class="seo-facts">{dl}</dl><h2>Evidence and next steps</h2><p>{source}. Buyer authority and unawarded supplier scope are not confirmed unless explicitly supported by the source.</p><p>{link("opportunities.html","View current opportunities")} · {link("research.html","Browse industry and city research")}</p>'
         write(path,title,r["scope"],body,[("","Home"),("research.html","Research directory"),(path,r["title"])])
     root=Element("urlset",xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
     for path in urls:

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1d2f">
-  <meta name="description" content="Browse the latest Ontario commercial and industrial projects, searchable research leads and an interactive opportunity map. Five-day source-linked research from ComIntel.">
+  <meta name="description" content="Browse the latest Ontario commercial and industrial projects, searchable research leads and an interactive opportunity map. Recent source-linked research from ComIntel.">
   <link rel="canonical" href="https://comintel.ca/">
   <title>ComIntel | Commercial &amp; Industrial Opportunity Intelligence</title>
   <link rel="stylesheet" href="./styles.css">
@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="./opportunities.css">
   <link rel="stylesheet" href="./premium-opportunities.css">
   <script src="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js" defer crossorigin=""></script>
-  <script src="./opportunities.js?v=20261201-enriched" defer></script>
+  <script src="./opportunities.js?v=20261206-minimum50" defer></script>
   <script src="./analytics.js" defer></script>
   <style>
   .nav-contact{border:1px solid #6aafa9;border-radius:7px;padding:10px 12px;white-space:nowrap}
@@ -79,7 +79,7 @@
             <h1 id="board-title">Find your next business opportunity<span class="op-mark">.</span></h1>
             <p>Browse the latest source-linked commercial and industrial project research across Ontario. Research leads are not confirmed open bids.</p>
           </div>
-          <div class="home-board-meta"><span id="window-label">Five calendar days</span><div class="op-updated" id="publication-status" role="status" aria-live="polite">Checking published research…</div><a class="home-map-link" href="#op-map-panel">Explore the Ontario project map ↘</a></div>
+          <div class="home-board-meta"><span id="window-label">Latest five days; older research retained if needed</span><div class="op-updated" id="publication-status" role="status" aria-live="polite">Checking published research…</div><a class="home-map-link" href="#op-map-panel">Explore the Ontario project map ↘</a></div>
         </div>
 
         <div class="op-explore-layout">
@@ -107,7 +107,7 @@
         <div id="op-empty" class="op-empty" hidden>
           <span class="op-empty-symbol" aria-hidden="true">⌁</span>
           <h3 id="op-empty-title">No public opportunities in this window yet</h3>
-          <p id="op-empty-description">Only explicitly reviewed, source-linked records are shown here. New findings will appear when the next five-day briefing is published.</p>
+          <p id="op-empty-description">Only explicitly reviewed, source-linked records are shown here. New findings will appear when the next briefing is published.</p>
           <a href="#sample">Request a research sample <span aria-hidden="true">↗</span></a>
           <div class="op-demo-dossier" aria-label="Illustrative dossier format, not a current opportunity">
             <div class="op-demo-thumb"><span>DEMO FORMAT<br>ONLY</span><i aria-hidden="true"></i></div>
@@ -168,10 +168,10 @@
           <div class="hero-buttons">
             <a class="btn btn-main" href="#board"><span aria-hidden="true">👉</span> View latest opportunities <span aria-hidden="true">↗</span></a>
           </div>
-          <p class="hero-sub">Explore five days of commercial and industrial project signals. Instead of sending you a pile of permits, we link each entry to its original source.</p>
+          <p class="hero-sub">Explore recent commercial and industrial project signals. Instead of sending you a pile of permits, we link each entry to its original source.</p>
           <p><a href="#report">See an example report</a></p>
           <div class="hero-proof-row" aria-label="Research approach">
-            <div><strong>05</strong><span>DAY RESEARCH<br>WINDOW</span></div>
+            <div><strong>50</strong><span>OPPORTUNITY<br>TARGET FLOOR</span></div>
             <div><strong>02</strong><span>CORE INTELLIGENCE<br>STREAMS</span></div>
             <div><strong>↗</strong><span>ORIGINAL<br>SOURCE LINKS</span></div>
           </div>
@@ -230,15 +230,15 @@
     <section class="feed-teaser premium-teaser">
       <div class="wrap feed-teaser-grid">
         <div>
-          <span class="section-number">THE FIVE-DAY OPPORTUNITY MONITOR</span>
+          <span class="section-number">THE OPPORTUNITY MONITOR</span>
           <h2>Current signals.<br><span>Original sources.</span></h2>
-          <p>Explore our curated rolling five-day research board: commercial developments and industrial equipment signals, searchable by city and industry. Every published record includes a source link and identifies procurement unknowns. Items appear only after editorial review.</p>
+          <p>Explore our curated research board (latest five days first, then older eligible research when needed to reach 50): commercial developments and industrial equipment signals, searchable by city and industry. Every published record includes a source link and identifies procurement unknowns. Items appear only after editorial review.</p>
         </div>
         <div class="feed-teaser-right">
           <span class="feed-teaser-index">A CLEARER WAY TO FIND YOUR NEXT PROJECT</span>
           <div class="feed-teaser-dates" aria-hidden="true"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span></div>
-          <p>Five calendar days. No arbitrary Top 10. No pretending that unverified opportunities are open bids.</p>
-          <a class="btn btn-main" href="#board">Browse five-day research <span aria-hidden="true">↗</span></a>
+          <p>Latest five days first. Target of at least 50 eligible signals when available. No arbitrary Top 10. No pretending that unverified opportunities are open bids.</p>
+          <a class="btn btn-main" href="#board">Browse opportunity research <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>

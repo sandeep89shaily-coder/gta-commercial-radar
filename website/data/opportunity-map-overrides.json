@@ -222,6 +222,106 @@
       "map_source_url": "https://ero.ontario.ca/notice/026-1275",
       "expected_address": "South of Ridge Lake, approximately 73 km north of Hearst",
       "expected_city": "Cochrane District"
+    },
+    "ontario-ero:026-0899": {
+      "map_latitude": 43.602093,
+      "map_longitude": -79.541336,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate location published by the province; not a work-area boundary.",
+      "map_source_name": "Environmental Registry of Ontario",
+      "map_source_url": "https://ero.ontario.ca/notice/026-0899",
+      "expected_address": "445 Horner Avenue",
+      "expected_city": "Toronto"
+    },
+    "waterloo-capital:albert-mccormick-phase2": {
+      "map_latitude": 43.488889,
+      "map_longitude": -80.544548,
+      "map_precision": "address",
+      "map_note": "Community centre footprint; not the exact work area.",
+      "map_source_name": "Mapcarta / OpenStreetMap",
+      "map_source_url": "https://mapcarta.com/W43250666",
+      "expected_address": "500 Parkside Drive",
+      "expected_city": "Waterloo"
+    },
+    "ontario-ero:026-1123": {
+      "map_latitude": 48.508701,
+      "map_longitude": -80.280101,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate activity location published by the provincial registry; not a work-package boundary.",
+      "map_source_name": "Ontario Environmental Registry",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1123",
+      "expected_address": "Guibord and Hislop townships east of Timmins",
+      "expected_city": "Timmins area"
+    },
+    "york-tender:rftc-1313-24": {
+      "map_latitude": 44.046202,
+      "map_longitude": -79.480275,
+      "map_precision": "address",
+      "map_note": "Approximate facility address; not the exact work area.",
+      "map_source_name": "YorkMaps civic address directory",
+      "map_source_url": "https://ww4.yorkmaps.ca/locateit/AddressDirectory/Newmarket/Yonge-Street/17150.html",
+      "expected_address": "17150 Yonge Street, P1 level",
+      "expected_city": "Newmarket"
+    },
+    "toronto-active-permit:26-154673-drn-rev01": {
+      "map_latitude": 43.722794,
+      "map_longitude": -79.526384,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate placement at the Clayson Road dairy facility, using the published address geocode.",
+      "map_source_name": "CivicBeam address geocode, via Statistics Canada National Address Register",
+      "map_source_url": "https://www.civicbeam.com/permits/26%20154673%20PLB",
+      "expected_address": "100 Clayson Road",
+      "expected_city": "Toronto"
+    },
+    "infrastructure-ontario:ontario-line-egs-target-price": {
+      "map_latitude": 43.707457,
+      "map_longitude": -79.344198,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate Thorncliffe Park station vicinity. This pin represents one point along a multi-site contract.",
+      "map_source_name": "TTC stop 4518 via Wikidata / City of Toronto GTFS",
+      "map_source_url": "https://www.wikidata.org/wiki/Q142161187",
+      "expected_address": "Overlea Boulevard and Thorncliffe Park Drive (representative station vicinity)",
+      "expected_city": "Toronto"
+    },
+    "ontario-ero:025-0950": {
+      "map_latitude": 43.453736,
+      "map_longitude": -80.1335,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate activity location from the ERO notice map link; not a precise installation point.",
+      "map_source_name": "ERO approximate activity point",
+      "map_source_url": "https://ero.ontario.ca/notice/025-0950",
+      "expected_address": "299 Brock Road South",
+      "expected_city": "Puslinch"
+    },
+    "infrastructure-ontario:north-york-general-patient-care-tower-selection": {
+      "map_latitude": 43.76924,
+      "map_longitude": -79.36258,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate location of the main hospital campus on Leslie Street.",
+      "map_source_name": "Mapcarta / OpenStreetMap, North York General Hospital",
+      "map_source_url": "https://mapcarta.com/26207964",
+      "expected_address": "4001 Leslie Street",
+      "expected_city": "Toronto"
+    },
+    "ontario-ero:026-1141": {
+      "map_latitude": 43.519777,
+      "map_longitude": -79.620974,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate site location from ERO notice map link; not a precise installation coordinate.",
+      "map_source_name": "ERO approximate activity point",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1141",
+      "expected_address": "1639 Lakeshore Road West",
+      "expected_city": "Mississauga"
+    },
+    "corporate:menkes-bravo-topping-off": {
+      "map_latitude": 43.78964,
+      "map_longitude": -79.52939,
+      "map_precision": "site_vicinity",
+      "map_note": "Vaughan Metropolitan Centre neighbourhood reference point (OSM via Mapcarta); not the tower footprint.",
+      "map_source_name": "OSM via Mapcarta neighbourhood point",
+      "map_source_url": "https://mapcarta.com/N383433075",
+      "expected_address": "Bravo, Assembly Park, South Vaughan Metropolitan Centre",
+      "expected_city": "Vaughan"
     }
   }
 }

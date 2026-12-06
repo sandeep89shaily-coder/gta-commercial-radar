@@ -10,6 +10,7 @@ import datetime as dt
 import hashlib
 import json
 import math
+import re
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -74,6 +75,9 @@ def validate(path=DATA):
         raise ValueError("BAD_PUBLICATION_SCHEMA")
     if obj.get("window_days") != 5:
         raise ValueError("WINDOW_MUST_BE_FIVE_CALENDAR_DAYS")
+    minimum = obj.get("minimum_records", 0)
+    if type(minimum) is not int or minimum not in (0, 50):
+        raise ValueError("INVALID_MINIMUM_RECORDS")
     entries = obj.get("records")
     if not isinstance(entries, list) or len(entries) > MAX_RECORDS:
         raise ValueError("INVALID_OR_OVERSIZED_PUBLIC_RECORDS")
@@ -151,7 +155,7 @@ def validate(path=DATA):
                 "open_supplier_package_verified")):
             raise ValueError(f"UNSUPPORTED_VERIFICATION_CLAIM:{i}")
         source_day = date(row["source_date"])
-        if day is None or not 0 <= (day - source_day).days <= 4:
+        if day is None or source_day > day or (not minimum and (day - source_day).days > 4):
             raise ValueError(f"STALE_OR_FUTURE_SOURCE_DATE:{i}")
         for field in TEXT_FIELDS:
             value = row.get(field, "")
@@ -159,6 +163,38 @@ def validate(path=DATA):
                 raise ValueError(f"INVALID_PUBLIC_TEXT:{i}:{field}")
     return {"records":len(entries), "published_on":issued,
             "window_days":5, "validated":True}
+
+def select_public_rows(feed, today):
+    """All recent records plus enough eligible older research to reach the floor."""
+    def eligible(row):
+        if date(row["source_date"]) > today:
+            return False
+        if re.match(r"^(?:cancelled|canceled|withdrawn|closed|completed|inactive)\b",
+                    row.get("stage", ""), re.I):
+            return False
+        deadline = row.get("bid_deadline")
+        if deadline:
+            iso = re.match(r"^(\d{4}-\d{2}-\d{2})\b", deadline)
+            human = re.match(r"^([A-Za-z]+) (\d{1,2}), (\d{4})\b", deadline)
+            try:
+                if iso:
+                    due = date(iso.group(1))
+                elif human:
+                    months = "january february march april may june july august september october november december".split()
+                    due = dt.date(int(human[3]), months.index(human[1].lower()) + 1, int(human[2]))
+                else:
+                    return False
+            except ValueError:
+                return False
+            if due <= today:
+                return False
+        return True
+    rows = sorted((r for r in feed["records"] if eligible(r)),
+                  key=lambda r: r["source_date"], reverse=True)
+    fresh = [r for r in rows if (today - date(r["source_date"])).days <= 4]
+    older = [r for r in rows if (today - date(r["source_date"])).days > 4]
+    return fresh + older[:max(0, feed.get("minimum_records", 0) - len(fresh))]
+
 
 def record_digest(row):
     payload = json.dumps(row, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
