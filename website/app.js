@@ -37,7 +37,7 @@
       "",
       "Please let me know which sample material is currently available.",
     ].join("\n");
-    var mailto = "mailto:gtaradar18@gmail.com?subject=" +
+    var mailto = "mailto:info@comintel.ca?subject=" +
       encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
     feedback.textContent = "Your email application should open with a draft. Please press Send there to complete your request; nothing has been submitted automatically.";
     window.location.href = mailto;

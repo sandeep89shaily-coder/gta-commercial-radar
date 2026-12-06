@@ -25,12 +25,13 @@ class ComIntelBrandTests(unittest.TestCase):
         self.assertIn("rights_checked !== true",
                       (SITE/"opportunities.js").read_text(encoding="utf-8"))
 
-    def test_no_unverified_domain_mailbox_or_unsafe_pages_dns(self):
-        for page in ("index.html","opportunities.html","publisher.html","app.js"):
+    def test_verified_domain_mailbox_and_safe_pages_dns(self):
+        for page in ("index.html","opportunities.html","app.js"):
             s=(SITE/page).read_text(encoding="utf-8")
-            self.assertNotIn("info@comintel.ca",s)
+            self.assertIn("info@comintel.ca",s)
+            self.assertNotIn("gtaradar18@gmail.com",s)
         js=(SITE/"app.js").read_text(encoding="utf-8")
-        self.assertIn("gtaradar18@gmail.com",js)
+        self.assertIn("info@comintel.ca",js)
         self.assertIn("nothing has been submitted automatically",js)
         self.assertFalse((SITE/"CNAME").exists())
 
