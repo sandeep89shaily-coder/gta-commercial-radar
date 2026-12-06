@@ -4,18 +4,49 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1d2f">
-  <meta name="description" content="ComIntel turns public commercial and industrial development records into source-linked research briefs for Southern Ontario suppliers. See how project research works and request a sample.">
+  <meta name="description" content="Browse the latest Ontario commercial and industrial projects, searchable research leads and an interactive opportunity map. Five-day source-linked research from ComIntel.">
   <link rel="canonical" href="https://comintel.ca/">
   <title>ComIntel | Commercial &amp; Industrial Opportunity Intelligence</title>
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./premium.css?v=20261128-mobile-layout">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ComIntel","url":"https://comintel.ca/","publisher":{"@type":"Organization","name":"ComIntel","url":"https://comintel.ca/"}}</script>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.css" crossorigin="">
+  <link rel="stylesheet" href="./opportunities.css">
+  <link rel="stylesheet" href="./premium-opportunities.css">
+  <script src="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js" defer crossorigin=""></script>
+  <script src="./opportunities.js?v=20261201-enriched" defer></script>
   <script src="./analytics.js" defer></script>
   <style>
   .nav-contact{border:1px solid #6aafa9;border-radius:7px;padding:10px 12px;white-space:nowrap}
   #contact{scroll-margin-top:120px}
   @media(min-width:761px){.header .header-inner{height:auto;min-height:76px;padding-block:12px}.header .nav{flex-wrap:wrap;justify-content:flex-end;gap:10px 18px}.header .brand{flex-shrink:0}}
   @media(max-width:760px){.header .nav .nav-contact{border-color:#6aafa9}}
+  </style>
+  <style>
+  .home-op-board{padding:24px 0 48px;scroll-margin-top:120px}
+  .home-op-board .op-board-intro{align-items:center;margin-bottom:20px}
+  .home-op-board #board-title{font-size:clamp(30px,4vw,52px);line-height:1.1;letter-spacing:-.045em;margin:8px 0 10px;color:#153149}
+  .home-board-meta{display:grid;gap:7px;justify-items:start;flex-shrink:0;font-size:12px;color:#536e82}
+  .home-board-meta .op-updated{margin:0}
+  .home-map-link{color:#176784;font-weight:750;text-decoration:underline;min-height:32px;display:inline-flex;align-items:center}
+  .home-op-board .op-feed-heading h2{font-size:clamp(22px,2.5vw,30px);margin:4px 0;color:#153149;letter-spacing:-.035em}
+  .home-op-board #op-map-panel{scroll-margin-top:120px}
+  .home-about-title{font-size:clamp(44px,5.6vw,82px);line-height:1.045;letter-spacing:-.065em;font-weight:760;margin:28px 0}
+  .home-about-title em{color:#8af0cb;font-style:normal}
+  @media(max-width:760px){
+    .home-op-board{padding:16px 0 32px}
+    .home-op-board .op-board-intro{margin-bottom:12px}
+    .home-board-meta{margin-top:10px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+    .home-op-board .op-filter-sidebar{padding:10px}
+    .home-op-board .op-filter-heading{display:none}
+    .home-op-board .op-filter-sidebar .op-tabs{padding:4px 0 8px}
+    .home-op-board .op-filter-sidebar .op-tab{flex:1 1 90px;padding:6px;font-size:11px}
+    .home-op-board .op-filter-sidebar .op-filter-line{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;padding-top:8px}
+    .home-op-board .op-filter-sidebar .op-search{grid-column:1/-1}
+    .home-op-board .op-filter-sidebar .op-result-meta{padding-top:6px}
+    .home-op-board .op-explore-layout{gap:12px}
+    .home-about-title{font-size:clamp(38px,9.6vw,70px)}
+  }
   </style>
 </head>
 <body>
@@ -28,7 +59,7 @@
         <span class="brand-text"><strong>COMINTEL<span class="brand-dot">.</span></strong><small>COMMERCIAL INTELLIGENCE</small></span>
       </a>
       <nav class="nav" aria-label="Main navigation">
-        <a href="./opportunities.html">Opportunities</a>
+        <a href="#board">Opportunities</a>
         <a href="./opportunities.html#industrial-watchlist">Industrial Watchlist</a>
         <a href="./opportunities.html#preview-pro">Preview Pro</a>
         <a href="#solutions">Who it's for</a>
@@ -40,15 +71,102 @@
   </header>
 
   <main id="main">
+    <section class="op-board-section op-page home-op-board" id="board" aria-labelledby="board-title">
+      <div class="wrap">
+        <div class="op-board-intro">
+          <div>
+            <div class="op-section-label">ONTARIO / COMMERCIAL &amp; INDUSTRIAL INTELLIGENCE</div>
+            <h1 id="board-title">Find your next business opportunity<span class="op-mark">.</span></h1>
+            <p>Browse the latest source-linked commercial and industrial project research across Ontario. Research leads are not confirmed open bids.</p>
+          </div>
+          <div class="home-board-meta"><span id="window-label">Five calendar days</span><div class="op-updated" id="publication-status" role="status" aria-live="polite">Checking published research…</div><a class="home-map-link" href="#op-map-panel">Explore the Ontario project map ↘</a></div>
+        </div>
+
+        <div class="op-explore-layout">
+          <aside class="op-filter-sidebar" aria-label="Opportunity filters">
+            <div class="op-filter-heading"><span>01 / RESEARCH FILTERS</span><strong>Refine your view</strong><p>Explore by category, location and original-source details.</p></div>
+        <div class="op-toolbar" aria-label="Filter opportunities">
+          <div class="op-tabs" role="group" aria-label="Opportunity category">
+            <button class="op-tab active" data-lane="all" type="button" aria-pressed="true">All research <span id="tab-all-count"></span></button>
+            <button class="op-tab" data-lane="industrial_equipment" type="button" aria-pressed="false">Industrial &amp; equipment</button>
+            <button class="op-tab" data-lane="commercial_development" type="button" aria-pressed="false">Commercial development</button>
+          </div>
+          <div class="op-filter-line">
+            <label class="op-search"><span class="sr-only">Search projects</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.7" cy="10.7" r="6.6"/><path d="m16 16 5 5"/></svg><input id="op-search-input" type="search" placeholder="Search company, city, scope or application…" autocomplete="off"></label>
+            <label class="op-select-wrap"><span class="sr-only">Filter by municipality</span><select id="op-city"><option value="all">All municipalities</option></select></label>
+            <label class="op-select-wrap"><span class="sr-only">Sort opportunity list</span><select id="op-sort"><option value="recent">Newest source date</option><option value="city">City A–Z</option></select></label>
+            <button class="op-clear" id="op-clear" type="button">Reset</button>
+          </div>
+          <div class="op-result-meta"><span id="op-result-count">Loading research…</span><span>Research candidates · Not confirmed open bids</span></div>
+        </div>
+
+          </aside>
+          <div class="op-feed-main">
+            <div class="op-feed-heading"><div><span>02 / SOURCE-LINKED INTELLIGENCE</span><h2>Latest opportunities</h2></div><span class="feed-review-stamp">PUBLIC / EDITORIALLY REVIEWED</span></div>
+        <div id="op-results" class="op-results" aria-live="polite" aria-busy="true"></div><noscript><p>Enable JavaScript to browse the live feed and map, or <a href="./research.html">browse the historical research directory</a>.</p></noscript>
+        <div id="op-empty" class="op-empty" hidden>
+          <span class="op-empty-symbol" aria-hidden="true">⌁</span>
+          <h3 id="op-empty-title">No public opportunities in this window yet</h3>
+          <p id="op-empty-description">Only explicitly reviewed, source-linked records are shown here. New findings will appear when the next five-day briefing is published.</p>
+          <a href="#sample">Request a research sample <span aria-hidden="true">↗</span></a>
+          <div class="op-demo-dossier" aria-label="Illustrative dossier format, not a current opportunity">
+            <div class="op-demo-thumb"><span>DEMO FORMAT<br>ONLY</span><i aria-hidden="true"></i></div>
+            <div><span class="op-demo-overline">ILLUSTRATIVE PROJECT RESEARCH · NOT A LIVE LEAD</span><h4>Proposed industrial facility expansion</h4><p>Illustrative Ontario location · Manufacturing / industrial<br>Possible new production space and building-service requirements.</p><div class="op-demo-details"><span>PLANNING-STAGE EXAMPLE</span><span>PURCHASING UNCONFIRMED</span></div></div>
+          </div>
+        </div>
+
+          </div>
+        </div>
+        <section class="op-map-panel" id="op-map-panel" aria-labelledby="op-map-title">
+          <div class="op-map-heading">
+            <div>
+              <span class="op-map-kicker">GEOGRAPHIC INTELLIGENCE / ONTARIO</span>
+              <h3 id="op-map-title">Explore opportunities across Ontario</h3>
+              <p>Clusters show project counts by area. Zoom in to explore individual opportunities. Solid pins indicate address or facility-level locations. Translucent pins represent approximate site vicinities or municipalities. Mobile operations and conflicting locations are not plotted as fixed sites.</p>
+            </div>
+            <div class="op-map-heading-side">
+              <div class="op-map-legend" aria-label="Map categories">
+                <span><i class="industrial-dot" aria-hidden="true"></i> Industrial &amp; equipment</span>
+                <span><i class="commercial-dot" aria-hidden="true"></i> Commercial development</span>
+              </div>
+              <div class="op-map-actions">
+                <span class="op-map-count"><strong id="map-count">—</strong> mapped</span>
+                <button type="button" id="map-fit" class="op-map-action">Fit opportunities</button>
+                <button type="button" id="map-fullscreen" class="op-map-action">Full screen</button>
+              </div>
+            </div>
+          </div>
+          <div id="opportunity-map" class="opportunity-map" role="region" aria-label="Interactive map of Ontario public opportunities"></div>
+          <div class="op-map-foot">
+            <span id="map-status" role="status" aria-live="polite">Preparing opportunity map…</span>
+            <span>Map tiles: OpenFreeMap · © OpenMapTiles · © OpenStreetMap contributors</span>
+          </div>
+        </section>
+
+        <div class="op-stats" aria-label="Published research overview">
+          <div class="op-stat"><span class="op-stat-label">Published candidates</span><strong id="metric-total">—</strong><small>Within the rolling window</small></div>
+          <div class="op-stat"><span class="op-stat-label">Industrial &amp; equipment</span><strong id="metric-industrial">—</strong><small>Manufacturing and plant signals</small></div>
+          <div class="op-stat"><span class="op-stat-label">Commercial development</span><strong id="metric-commercial">—</strong><small>Buildings and services</small></div>
+          <div class="op-stat"><span class="op-stat-label">Markets represented</span><strong id="metric-cities">—</strong><small>Not a claim of full city coverage</small></div>
+        </div>
+
+        <div class="op-disclaimer">
+          <span class="op-disclaimer-icon" aria-hidden="true">i</span>
+          <div><strong>What these records mean.</strong> Source-event dates may reflect filings, permits or announcements rather than first public disclosure. Original-publication verification, company roles, purchasing authority and supplier availability are separate checks. Records are research leads, not guaranteed tenders, and data availability differs by municipality. Permit stages reflect the official register when reviewed. See the date basis on each card for the specific milestone. Contains information licensed under the <a href="https://open.toronto.ca/open-data-licence/" target="_blank" rel="noopener noreferrer">Open Government Licence – Toronto</a>. Independent research; the City does not endorse ComIntel.</div>
+        </div>
+      </div>
+    </section>
+
+
     <section class="hero premium-hero">
       <div class="hero-atmosphere" aria-hidden="true"></div>
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <span class="kicker"><span class="kicker-dot"></span> SOUTHERN ONTARIO / DEVELOPMENT INTELLIGENCE <span class="hero-version">V1.0</span></span>
-          <h1>Know what's being built.<br><em>Find where you fit.</em></h1>
+          <h2 class="home-about-title">Know what's being built.<br><em>Find where you fit.</em></h2>
           <p class="lead">We research upcoming commercial and industrial projects across Southern Ontario—so HVAC, equipment, electrical, security and other service providers can spot relevant work to investigate.</p>
           <div class="hero-buttons">
-            <a class="btn btn-main" href="./opportunities.html#board"><span aria-hidden="true">👉</span> View latest opportunities <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-main" href="#board"><span aria-hidden="true">👉</span> View latest opportunities <span aria-hidden="true">↗</span></a>
           </div>
           <p class="hero-sub">Explore five days of commercial and industrial project signals. Instead of sending you a pile of permits, we link each entry to its original source.</p>
           <p><a href="#report">See an example report</a></p>
@@ -120,7 +238,7 @@
           <span class="feed-teaser-index">A CLEARER WAY TO FIND YOUR NEXT PROJECT</span>
           <div class="feed-teaser-dates" aria-hidden="true"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span></div>
           <p>Five calendar days. No arbitrary Top 10. No pretending that unverified opportunities are open bids.</p>
-          <a class="btn btn-main" href="./opportunities.html">Browse five-day research <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-main" href="#board">Browse five-day research <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
