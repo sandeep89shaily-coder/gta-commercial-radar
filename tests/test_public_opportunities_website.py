@@ -103,7 +103,7 @@ class PublicOpportunityWebsite(unittest.TestCase):
             script = (ROOT / "opportunities.js").read_text()
             functions = script[script.index("  function dayNumber"):script.index("  function showWindow")]
             program = functions + "\nconsole.log(JSON.stringify(selectRecords(" + json.dumps(fresh + older + invalid) + ', "2026-12-06", 50).map(r => r.id)));'
-            result = subprocess.run([node, "-e", program], capture_output=True, text=True, check=True)
+            result = subprocess.run([node, "-"], input=program, capture_output=True, text=True, check=True)
             self.assertEqual(json.loads(result.stdout), [r["id"] for r in picked])
 
     def test_valid_published_record_and_exact_five_day_boundary(self):
