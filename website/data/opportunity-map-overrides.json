@@ -1,182 +1,8 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-04",
+  "updated_on": "2026-12-06",
   "coordinate_system": "WGS84 latitude/longitude",
   "records": {
-    "canadabuys:cb-353-35065580": {
-      "map_latitude": 44.96192,
-      "map_longitude": -79.29856,
-      "map_precision": "address",
-      "map_note": "Facility-level point for 2000 Beaver Creek Drive, from Mapcarta/OpenStreetMap (way 430208302); not a delivery-dock coordinate.",
-      "map_source_name": "Mapcarta / OpenStreetMap — Beaver Creek Institution",
-      "map_source_url": "https://mapcarta.com/W430208302",
-      "expected_address": "2000 Beaver Creek Drive",
-      "expected_city": "Gravenhurst"
-    },
-    "vaughan-planning:op-26-005": {
-      "map_latitude": 43.815882,
-      "map_longitude": -79.452004,
-      "map_precision": "address",
-      "map_note": "Address-level coordinate for 8000 Bathurst Street from York Region YorkMaps address directory; exact civic-address match.",
-      "map_source_name": "York Region YorkMaps address directory — 8000 Bathurst Street",
-      "map_source_url": "https://ww4.yorkmaps.ca/locateit/AddressDirectory/Vaughan/Bathurst-/index.html",
-      "expected_address": "8000 Bathurst St",
-      "expected_city": "Vaughan"
-    },
-    "brampton-building-permit:26-196369-000-00": {
-      "map_latitude": 43.71133,
-      "map_longitude": -79.71117,
-      "map_precision": "address",
-      "map_note": "Facility-level point for St. John Fisher Catholic School, 330 Balmoral Drive, from Mapcarta/OpenStreetMap (way 97303144).",
-      "map_source_name": "Mapcarta / OpenStreetMap — St. John Fisher Catholic School",
-      "map_source_url": "https://mapcarta.com/W97303144",
-      "expected_address": "330 Balmoral Dr",
-      "expected_city": "Brampton"
-    },
-    "ontario-ero:025-0211": {
-      "map_latitude": 43.70262,
-      "map_longitude": -79.57539,
-      "map_precision": "address",
-      "map_note": "Facility-level point for Manac at 130 Belfield Road from Mapcarta/OpenStreetMap (way 58745912); not a precise stormwater asset location.",
-      "map_source_name": "Mapcarta / OpenStreetMap — Manac industrial building",
-      "map_source_url": "https://mapcarta.com/W58745912",
-      "expected_address": "130 Belfield Rd",
-      "expected_city": "Toronto"
-    },
-    "opening:miniso-land-eaton-centre": {
-      "map_latitude": 43.6542,
-      "map_longitude": -79.3808,
-      "map_precision": "address",
-      "map_note": "Facility-level point for CF Toronto Eaton Centre, 220 Yonge Street, from Mapcarta/OpenStreetMap (way 4321312); not the exact MINISO tenant entrance.",
-      "map_source_name": "Mapcarta / OpenStreetMap — CF Toronto Eaton Centre",
-      "map_source_url": "https://mapcarta.com/26953820",
-      "expected_address": "220 Yonge Street, CF Toronto Eaton Centre",
-      "expected_city": "Toronto"
-    },
-    "ontario-ero:026-0421": {
-      "map_precision": "address",
-      "map_note": "York Region civic address point, 3143 19th Avenue; not an equipment installation point.",
-      "map_source_name": "YorkMaps address directory",
-      "map_source_url": "https://ww4.yorkmaps.ca/locateit/AddressDirectory/Markham/19th-/index.html",
-      "map_latitude": 43.921609,
-      "map_longitude": -79.369697,
-      "expected_address": "3143 19th Ave",
-      "expected_city": "Markham"
-    },
-    "toronto-active-permit:26-274463": {
-      "map_precision": "address",
-      "map_note": "LuCliff Place building footprint, 77 Gerrard Street West / 700 Bay Street; not a specific office entrance.",
-      "map_source_name": "OpenStreetMap building via Mapcarta",
-      "map_source_url": "https://mapcarta.com/W55763690",
-      "map_latitude": 43.65812,
-      "map_longitude": -79.38553,
-      "expected_address": "700 Bay St",
-      "expected_city": "Toronto"
-    },
-    "ontario-ero:025-1440": {
-      "map_precision": "site_vicinity",
-      "map_note": "Ontario registry's approximate activity pin for 12131 Woodbine Avenue; treatment plant footprint not confirmed.",
-      "map_source_name": "Environmental Registry of Ontario",
-      "map_source_url": "https://prd-0120-lrcero-0000-fdp-g5cahtd2g8esckba.a03.azurefd.net/notice/025-1440",
-      "map_latitude": 43.939258,
-      "map_longitude": -79.37399,
-      "expected_address": "12131 Woodbine Avenue",
-      "expected_city": "Whitchurch-Stouffville"
-    },
-    "ontario-ero:026-1220": {
-      "map_precision": "site_vicinity",
-      "map_note": "Ontario registry's approximate activity pin for Lot 9, Concession B; parcel boundaries not verified.",
-      "map_source_name": "Environmental Registry of Ontario",
-      "map_source_url": "https://ero.ontario.ca/notice/026-1220",
-      "map_latitude": 46.34417,
-      "map_longitude": -79.59353,
-      "expected_address": "Lot 9, Concession B; registry address lists Commanda",
-      "expected_city": "North Bay area"
-    },
-    "ontario-ero:026-1213": {
-      "map_precision": "site_vicinity",
-      "map_note": "Ontario registry's approximate activity pin for the Milton plant; company spells street Hannant Court.",
-      "map_source_name": "Environmental Registry of Ontario",
-      "map_source_url": "https://ero.ontario.ca/notice/026-1213",
-      "map_latitude": 43.518046,
-      "map_longitude": -79.90217,
-      "expected_address": "70 Hannan Ct",
-      "expected_city": "Milton"
-    },
-    "canadabuys:ws6003769993-doc6003799161": {
-      "map_precision": "site_vicinity",
-      "map_note": "Published research-site coordinates for Jordan Research Station; not Building 30's surveyed position.",
-      "map_source_name": "Published research station coordinates",
-      "map_source_url": "https://www.mdpi.com/2079-7737/15/15/1226",
-      "map_latitude": 43.1615,
-      "map_longitude": -79.3676,
-      "expected_address": "Jordan Research Farm, Building 30",
-      "expected_city": "Jordan, Niagara"
-    },
-    "toronto-active-permit:26-274270": {
-      "map_precision": "site_vicinity",
-      "map_note": "Mapped point at unit B, 81 Maybrook Drive; HSP's particular work area is unverified.",
-      "map_source_name": "OpenStreetMap address via Mapcarta",
-      "map_source_url": "https://mapcarta.com/N9679844113",
-      "map_latitude": 43.8261,
-      "map_longitude": -79.26077,
-      "expected_address": "81 Maybrook Dr",
-      "expected_city": "Toronto"
-    },
-    "canadabuys:ws6003445778-doc6003484500": {
-      "map_precision": "unmapped",
-      "map_note": "Tender title says Kingston, scope says Bracebridge; do not plot until contracting authority resolves the conflict.",
-      "map_source_name": "Tender notice",
-      "map_source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6003445778-doc6003484500",
-      "expected_address": "446–466 Union Street",
-      "expected_city": "Kingston"
-    },
-    "ontario-ero:026-1135": {
-      "map_precision": "unmapped",
-      "map_note": "Mobile water-treatment facility; no fixed Ontario operating site.",
-      "map_source_name": "Environmental Registry of Ontario",
-      "map_source_url": "https://ero.ontario.ca/notice/026-1135",
-      "expected_address": "Vaughan, Ontario; mobile facility intended for deployment across Ontario. Exact street address not published.",
-      "expected_city": "Vaughan"
-    },
-    "ontario-ero:026-0008": {
-      "map_precision": "unmapped",
-      "map_note": "Mobile crushing facility; Waterdown address is the proponent, not a confirmed operating site.",
-      "map_source_name": "Environmental Registry of Ontario",
-      "map_source_url": "https://ero.ontario.ca/notice/026-0008",
-      "expected_address": "Proponent address: 797 5th Concession West, Waterdown, ON L8B 1L1, Canada. Mobile crushing plant operates across Ontario; no fixed operating-site address published.",
-      "expected_city": "Waterdown"
-    },
-    "ontario-ero:025-0950": {
-      "map_latitude": 43.453736,
-      "map_longitude": -80.1335,
-      "map_precision": "site_vicinity",
-      "map_note": "Approximate activity location from the ERO notice map link; not a precise installation point.",
-      "map_source_name": "ERO approximate activity point",
-      "map_source_url": "https://ero.ontario.ca/notice/025-0950",
-      "expected_address": "299 Brock Road South",
-      "expected_city": "Puslinch"
-    },
-    "corporate:menkes-bravo-topping-off": {
-      "map_latitude": 43.78964,
-      "map_longitude": -79.52939,
-      "map_precision": "site_vicinity",
-      "map_note": "Vaughan Metropolitan Centre neighbourhood reference point (OSM via Mapcarta); not the tower footprint.",
-      "map_source_name": "OSM via Mapcarta neighbourhood point",
-      "map_source_url": "https://mapcarta.com/N383433075",
-      "expected_address": "Bravo, Assembly Park, South Vaughan Metropolitan Centre",
-      "expected_city": "Vaughan"
-    },
-    "ontario-ero:026-1141": {
-      "map_latitude": 43.519777,
-      "map_longitude": -79.620974,
-      "map_precision": "site_vicinity",
-      "map_note": "Approximate site location from ERO notice map link; not a precise installation coordinate.",
-      "map_source_name": "ERO approximate activity point",
-      "map_source_url": "https://ero.ontario.ca/notice/026-1141",
-      "expected_address": "1639 Lakeshore Road West",
-      "expected_city": "Mississauga"
-    },
     "ontario-ero:026-1248": {
       "map_latitude": 43.73673,
       "map_longitude": -79.644835,
@@ -206,36 +32,6 @@
       "map_source_url": "https://ero.ontario.ca/notice/026-1243",
       "expected_address": "19 Van Street",
       "expected_city": "Tillsonburg"
-    },
-    "infrastructure-ontario:ontario-line-egs-target-price": {
-      "map_latitude": 43.707457,
-      "map_longitude": -79.344198,
-      "map_precision": "site_vicinity",
-      "map_note": "Approximate Thorncliffe Park station vicinity. This pin represents one point along a multi-site contract.",
-      "map_source_name": "TTC stop 4518 via Wikidata / City of Toronto GTFS",
-      "map_source_url": "https://www.wikidata.org/wiki/Q142161187",
-      "expected_address": "Overlea Boulevard and Thorncliffe Park Drive (representative station vicinity)",
-      "expected_city": "Toronto"
-    },
-    "infrastructure-ontario:north-york-general-patient-care-tower-selection": {
-      "map_latitude": 43.76924,
-      "map_longitude": -79.36258,
-      "map_precision": "site_vicinity",
-      "map_note": "Approximate location of the main hospital campus on Leslie Street.",
-      "map_source_name": "Mapcarta / OpenStreetMap, North York General Hospital",
-      "map_source_url": "https://mapcarta.com/26207964",
-      "expected_address": "4001 Leslie Street",
-      "expected_city": "Toronto"
-    },
-    "toronto-active-permit:26-154673-drn-rev01": {
-      "map_latitude": 43.722794,
-      "map_longitude": -79.526384,
-      "map_precision": "site_vicinity",
-      "map_note": "Approximate placement at the Clayson Road dairy facility, using the published address geocode.",
-      "map_source_name": "CivicBeam address geocode, via Statistics Canada National Address Register",
-      "map_source_url": "https://www.civicbeam.com/permits/26%20154673%20PLB",
-      "expected_address": "100 Clayson Road",
-      "expected_city": "Toronto"
     },
     "brampton-permit:26-096511-p01-01": {
       "map_latitude": 43.616463,
@@ -277,16 +73,6 @@
       "expected_address": "Chester and Yeo townships, approximately 20 km southwest of Gogama",
       "expected_city": "Gogama area"
     },
-    "ontario-ero:026-1123": {
-      "map_latitude": 48.508701,
-      "map_longitude": -80.280101,
-      "map_precision": "site_vicinity",
-      "map_note": "Approximate activity location published by the provincial registry; not a work-package boundary.",
-      "map_source_name": "Ontario Environmental Registry",
-      "map_source_url": "https://ero.ontario.ca/notice/026-1123",
-      "expected_address": "Guibord and Hislop townships east of Timmins",
-      "expected_city": "Timmins area"
-    },
     "ontario-ero:026-1256": {
       "map_latitude": 48.93338,
       "map_longitude": -91.45799,
@@ -316,16 +102,6 @@
       "map_source_url": "https://pollution-waste.canada.ca/sradapi/v2/npri/Details/ReportPdf?language=4105&npriId=5790&reportYear=2023",
       "expected_address": "3502 Manning Drive",
       "expected_city": "London"
-    },
-    "york-tender:rftc-1313-24": {
-      "map_latitude": 44.046202,
-      "map_longitude": -79.480275,
-      "map_precision": "address",
-      "map_note": "Approximate facility address; not the exact work area.",
-      "map_source_name": "YorkMaps civic address directory",
-      "map_source_url": "https://ww4.yorkmaps.ca/locateit/AddressDirectory/Newmarket/Yonge-Street/17150.html",
-      "expected_address": "17150 Yonge Street, P1 level",
-      "expected_city": "Newmarket"
     },
     "canadabuys:cb-66-94748913": {
       "map_latitude": 43.2479,
@@ -357,16 +133,6 @@
       "expected_address": "1655 Ernest Avenue",
       "expected_city": "London"
     },
-    "ontario-ero:026-0899": {
-      "map_latitude": 43.602093,
-      "map_longitude": -79.541336,
-      "map_precision": "site_vicinity",
-      "map_note": "Approximate location published by the province; not a work-area boundary.",
-      "map_source_name": "Environmental Registry of Ontario",
-      "map_source_url": "https://ero.ontario.ca/notice/026-0899",
-      "expected_address": "445 Horner Avenue",
-      "expected_city": "Toronto"
-    },
     "ontario-ero:026-1261": {
       "map_latitude": 48.275163,
       "map_longitude": -80.111679,
@@ -397,15 +163,65 @@
       "expected_address": "200 Woodlawn Road West",
       "expected_city": "Guelph"
     },
-    "waterloo-capital:albert-mccormick-phase2": {
-      "map_latitude": 43.488889,
-      "map_longitude": -80.544548,
-      "map_precision": "address",
-      "map_note": "Community centre footprint; not the exact work area.",
-      "map_source_name": "Mapcarta / OpenStreetMap",
-      "map_source_url": "https://mapcarta.com/W43250666",
-      "expected_address": "500 Parkside Drive",
-      "expected_city": "Waterloo"
+    "ontario-ero:026-0249": {
+      "map_latitude": 43.110422,
+      "map_longitude": -79.193968,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate site point linked by the provincial notice; not a surveyed project boundary.",
+      "map_source_name": "Environmental Registry of Ontario — approximate notice location",
+      "map_source_url": "https://ero.ontario.ca/notice/026-0249",
+      "expected_address": "3363 Davis Road",
+      "expected_city": "Thorold"
+    },
+    "ontario-ero:026-1255": {
+      "map_latitude": 45.043437,
+      "map_longitude": -74.832521,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate site point linked by the provincial notice; not a surveyed project boundary.",
+      "map_source_name": "Environmental Registry of Ontario — approximate notice location",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1255",
+      "expected_address": "5650 Richmond Drive",
+      "expected_city": "South Stormont"
+    },
+    "ontario-ero:026-1264": {
+      "map_latitude": 43.519961,
+      "map_longitude": -79.896951,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate site point linked by the provincial notice; not a surveyed project boundary.",
+      "map_source_name": "Environmental Registry of Ontario — approximate notice location",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1264",
+      "expected_address": "105 Steeles Avenue East",
+      "expected_city": "Milton"
+    },
+    "ontario-ero:026-1260": {
+      "map_latitude": 44.068652,
+      "map_longitude": -78.649706,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate site point linked by the provincial notice; not a surveyed project boundary.",
+      "map_source_name": "Environmental Registry of Ontario — approximate notice location",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1260",
+      "expected_address": "3565 Regional Road 20",
+      "expected_city": "Clarington"
+    },
+    "ontario-ero:026-1052": {
+      "map_latitude": 48.50135,
+      "map_longitude": -89.11662,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate site point linked by the provincial notice; not a surveyed project boundary.",
+      "map_source_name": "Environmental Registry of Ontario — approximate notice location",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1052",
+      "expected_address": "Onion Lake area, approximately 19 km northeast of Thunder Bay",
+      "expected_city": "Thunder Bay District"
+    },
+    "ontario-ero:026-1275": {
+      "map_latitude": 50.316996017674,
+      "map_longitude": -83.419777035664,
+      "map_precision": "site_vicinity",
+      "map_note": "Approximate site point linked by the provincial notice; not a surveyed project boundary.",
+      "map_source_name": "Environmental Registry of Ontario — approximate notice location",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1275",
+      "expected_address": "South of Ridge Lake, approximately 73 km north of Hearst",
+      "expected_city": "Cochrane District"
     }
   }
 }
