@@ -19,7 +19,7 @@
   function dayNumber(date) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(date || "")) return NaN;
     var value = Date.parse(date + "T00:00:00Z");
-    return Number.isFinite(value) ? Math.floor(value / 86400000) : NaN;
+    return Number.isFinite(value) && new Date(value).toISOString().slice(0, 10) === date ? Math.floor(value / 86400000) : NaN;
   }
   function pretty(date, short) {
     var parts = (date || "").split("-");
@@ -53,17 +53,42 @@
     if (!record || typeof record !== "object") return null;
     if (record.approved_for_publication !== true || record.rights_checked !== true ||
         record.source_checked !== true) return null;
-    if (!current(record, today) || !validUrl(record.source_url)) return null;
+    var age = dayNumber(today) - dayNumber(record.source_date);
+    if (!Number.isFinite(age) || age < 0 || !validUrl(record.source_url)) return null;
+    if (/^(?:cancelled|canceled|withdrawn|closed|completed|inactive)\b/i.test(record.stage || "")) return null;
+    if (record.bid_deadline) {
+      var iso = /^(\d{4}-\d{2}-\d{2})\b/.exec(record.bid_deadline);
+      var human = /^([A-Za-z]+) (\d{1,2}), (\d{4})\b/.exec(record.bid_deadline);
+      var months = "january february march april may june july august september october november december".split(" ");
+      var due = iso ? iso[1] : human && months.includes(human[1].toLowerCase()) ? human[3] + "-" + String(months.indexOf(human[1].toLowerCase()) + 1).padStart(2,"0") + "-" + human[2].padStart(2,"0") : "";
+      if (!(dayNumber(due) > dayNumber(today))) return null;
+    }
     if (record.lane !== "industrial_equipment" && record.lane !== "commercial_development") return null;
     if (typeof record.city !== "string" || !record.city.trim() ||
         typeof record.title !== "string" || !record.title.trim() ||
         typeof record.scope !== "string" || !record.scope.trim()) return null;
     return record;
   }
-  function showWindow(today) {
+  function selectRecords(list, today, minimum) {
+    var seen = new Set();
+    var eligible = list.map(function (r) { return normalized(r, today); }).filter(Boolean)
+      .sort(function (a,b) { return b.source_date.localeCompare(a.source_date); })
+      .filter(function (r) {
+        var id = String(r.id || r.lane + ":" + r.city + ":" + r.source_project_id);
+        if (seen.has(id)) return false;
+        seen.add(id); return true;
+      });
+    var fresh = eligible.filter(function (r) { return current(r, today); });
+    var older = eligible.filter(function (r) { return !current(r, today); });
+    return fresh.concat(older.slice(0, Math.max(0, minimum - fresh.length)));
+  }
+  function showWindow(today, records) {
     var end = dayNumber(today);
     var begin = new Date((end - 4) * 86400000).toISOString().slice(0, 10);
-    byId("window-label").textContent = pretty(begin, true) + " — " + pretty(today, false);
+    var older = (records || []).filter(function (r) { return !current(r, today); });
+    if (older.length) begin = older[older.length - 1].source_date;
+    byId("window-label").textContent = pretty(begin, true) + " — " + pretty(today, false) +
+      (older.length ? " · " + older.length + " older research signals retained" : "");
   }
   function makeCard(rec) {
     var card = textEl("article", "op-card " + rec.lane, "");
@@ -72,7 +97,7 @@
     var top = textEl("div", "op-card-top", "");
     var laneName = rec.lane === "industrial_equipment" ? "Industrial & equipment" : "Commercial development";
     top.appendChild(textEl("span", "op-card-lane " + rec.lane, laneName));
-    top.appendChild(textEl("span", "op-card-date", pretty(rec.source_date, false)));
+    top.appendChild(textEl("span", "op-card-date", pretty(rec.source_date, false) + (current(rec, today) ? "" : " · Older research")));
     card.appendChild(top);
 
     var body = textEl("div", "op-card-content", "");
@@ -167,7 +192,7 @@
     byId("op-empty").hidden = !empty;
     if (!empty) return;
     byId("op-empty-title").textContent = filtered ?
-      "Nothing matches those filters" : "No approved public records in this five-day window";
+      "Nothing matches those filters" : "No approved public records available";
     byId("op-empty-description").textContent = filtered ?
       "Try changing the municipality, category or search terms. The underlying public feed may have fewer reviewed records than the private research queue." :
       "Only manually approved, source-checked records are published. A quiet or unpublished day is not evidence that no projects exist.";
@@ -461,6 +486,7 @@
   }
   function initialize(records, published, today) {
     state.records = records;
+    showWindow(today, records);
     state.loaded = true;
     initializeMap();
     byId("metric-total").textContent = String(records.length);
@@ -528,14 +554,7 @@
     })
     .then(function (payload) {
       var list = Array.isArray(payload.records) ? payload.records : [];
-      var seen = new Set();
-      var items = list.map(function (r) { return normalized(r, today); })
-        .filter(Boolean).filter(function (r) {
-          var id = String(r.id || r.lane + ":" + r.city + ":" + r.source_project_id);
-          if (seen.has(id)) return false;
-          seen.add(id);
-          return true;
-        });
+      var items = selectRecords(list, today, payload.minimum_records === 50 ? 50 : 0);
       fetch("./data/opportunity-map-overrides.json", { cache: "no-store" })
         .then(function (response) { if (!response.ok) throw Error("Map override file unavailable"); return response.json(); })
         .catch(function () { return { records: {} }; })
