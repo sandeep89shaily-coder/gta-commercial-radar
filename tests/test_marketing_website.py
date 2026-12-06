@@ -61,7 +61,7 @@ class WebsiteTests(unittest.TestCase):
         self.assertIn("Source coverage is not uniform", text)
         self.assertIn("does not automatically store your address", text)
         js = (ROOT / "app.js").read_text(encoding="utf-8")
-        self.assertIn("mailto:gtaradar18@gmail.com", js)
+        self.assertIn("mailto:info@comintel.ca", js)
         self.assertIn("nothing has been submitted automatically", js)
         self.assertNotIn("fetch(", js)
         self.assertNotIn("localStorage", js)
@@ -105,8 +105,8 @@ class WebsiteTests(unittest.TestCase):
     def test_mail_client_contact_uses_only_public_business_inbox(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         js = (ROOT / "app.js").read_text(encoding="utf-8")
-        self.assertIn("gtaradar18@gmail.com", html)
-        self.assertIn("gtaradar18@gmail.com", js)
+        self.assertIn("info@comintel.ca", html)
+        self.assertIn("info@comintel.ca", js)
         self.assertNotIn("<script src=\"https://", html)
         self.assertNotIn("@submit", html)
 
