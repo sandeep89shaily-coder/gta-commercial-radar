@@ -1076,6 +1076,20 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
         report["project_lifecycle_50"] = {"status": "HISTORICAL_OR_STUB_RUN_NO_PAID_RESEARCH"}
     save()
 
+    # Read only the approved public release; identity candidates never become live leads.
+    if not skip_collection and runner is None:
+        try:
+            from gta_lifecycle_public_review import run_daily as run_public_lifecycle_review
+            report["public_lifecycle_review"] = run_public_lifecycle_review(results)
+        except (OSError, ValueError, TypeError, KeyError, ImportError, RuntimeError) as exc:
+            report["public_lifecycle_review"] = {
+                "status": "REVIEW_QUEUE_HELD", "error_type": type(exc).__name__,
+                "publication": False, "outreach_authorized": False}
+    else:
+        report["public_lifecycle_review"] = {"status": "NOT_RUN_HISTORICAL_OR_TEST_MODE",
+                                             "publication": False}
+    save()
+
     if package_pilot:
         try:
             from gta_package_pilot import run as prepare_package_pilot
