@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-07",
+  "scope": "Gap-only review; baseline workbook GTA_Radar_100_Industrial_Projects.xlsx dated 2026-11-27, LC-012 through LC-041 inclusive. Exact earlier 17-record exclusion list not recovered; do not treat all 30 as assigned or fully researched.",
+  "baseline": {
+    "records_with_project_rows": 30,
+    "records_with_contact_rows": 30,
+    "verified_project_purchasing_authority": 0,
+    "open_solicitations_verified_in_workbook": 0,
+    "tender_preparation": [
+      "LC-018"
+    ]
+  },
+  "updates": [
+    {
+      "id": "LC-017",
+      "name": "Northern Transformer",
+      "finding": "Owner identifies Baldassarra Architects and Metrus Construction as development team; CEO Alexei Miecznikowski. Owner August 25 2026 confirms construction underway. Existing workbook did not extract development team names.",
+      "sources": [
+        "https://www.northerntransformer.com/post/northern-transformer-breaks-ground-on-large-power-transformer-facility",
+        "https://www.northerntransformer.com/news"
+      ],
+      "gap": "Equipment awards, package availability and buying contacts unverified."
+    },
+    {
+      "id": "LC-016",
+      "name": "Chapman's",
+      "finding": "CWB site report dated 2025-03-10 for ice cream factory extension at 100 Chapman's Crescent lists Ashley David Chapman as GC/site superintendent, Shannon Steel and Profile Deck & Shear Studs for steel decking work. Do not assume this covers every phase of the $200M expansion.",
+      "sources": [
+        "https://www.cwbgroup.org/directory/job-site-visits/f506e5d7-d8fd-ef11-bae3-002248adb7ed"
+      ],
+      "gap": "Current completion, refrigeration and process equipment awards unverified."
+    },
+    {
+      "id": "LC-028",
+      "name": "Pulp Moulded Products",
+      "finding": "Official site identifies 1 Logistics Court, Keswick, 905-898-1110, and 140000 sq ft operating facility. Industry association names Jason Kinder as president; listing retains older Newmarket address. Federal agreement confirms Keswick project location.",
+      "sources": [
+        "https://www.pulpmouldedproducts.com/contact-us",
+        "https://www.pulpmouldedproducts.com/about-us",
+        "https://members.imfa.org/directory/Details/pulp-moulded-products-2635170",
+        "https://search.open.canada.ca/grants/record/feddevontario%2C062-2025-2026-Q4-00167%2Ccurrent"
+      ],
+      "gap": "Press vendor and buying authority unverified."
+    },
+    {
+      "id": "LC-041",
+      "name": "Scapa Tapes",
+      "finding": "ERO decision 2026-03-13 specifies cooling tower, two extruder/calenders, storage silos, mill room processes and dust collector at 609 Barnet Blvd Renfrew. Local chamber lists plant reception 613-432-8545. October 8 2026 quality analyst posting indicates calibration and supplier audits. Permit is not proof of unplaced orders.",
+      "sources": [
+        "https://ero.ontario.ca/notice/025-0790",
+        "https://renfrewareachamber.ca/our-members/658/scapa-north-america/",
+        "https://ovjobs.ca/index.php?cat=UXVhbGl0eSBBc3N1cmFuY2U%3D&id=15133&p=jobs"
+      ],
+      "gap": "OEMs, awarded packages, and procurement officer unverified."
+    },
+    {
+      "id": "LC-024",
+      "name": "Nelson Industrial",
+      "finding": "Jeff Nelson identified as president in May 19 2026 reporting. Existing source already in workbook; extract role into contact row; 905-428-2240, 1155 Squires Beach Rd Pickering. No new award evidence.",
+      "sources": [
+        "https://www.durhamradionews.com/archives/212475",
+        "https://nelsonii.com/contact"
+      ],
+      "gap": "Paint line integrator and purchasing authority unverified."
+    },
+    {
+      "id": "LC-027",
+      "name": "SinaLite",
+      "finding": "Owner publishes existing equipment inventory, including Kornit Storm HD6 DTG printer. Do not associate installed assets with new funded acquisition without evidence.",
+      "sources": [
+        "https://sinalite.com/en_ca/aboutus-equipment"
+      ],
+      "gap": "New funded equipment awards and timing unverified."
+    }
+  ],
+  "production_changes": false
+}
