@@ -6,8 +6,8 @@
   "index_size": 231,
   "counts": {
     "index_matches": 32,
-    "archive_matches_without_index": 8,
-    "remaining_candidates": 25
+    "archive_matches_without_index": 17,
+    "remaining_candidates": 16
   },
   "limitations": [
     "Conversation-derived identity labels only; claims, contacts, dates and tender status require primary-source revalidation before publication.",
@@ -88,10 +88,11 @@
       "location": "Brampton",
       "index_id": null,
       "index_name": null,
-      "existing_research_file": null,
-      "disposition": "CHECK_REMAINING_ARCHIVE_AND_SOURCE",
+      "existing_research_file": "editorial/captures/comintel-2026-12-06-peel-and-tender-observations.json",
+      "disposition": "RECONCILE_EXISTING_RESEARCH",
       "source_revalidation_required": true,
-      "publication": false
+      "publication": false,
+      "existing_record_pointer": "$.records[0].observed"
     },
     {
       "ordinal": 43,
@@ -110,10 +111,11 @@
       "location": "Brampton",
       "index_id": null,
       "index_name": null,
-      "existing_research_file": null,
-      "disposition": "CHECK_REMAINING_ARCHIVE_AND_SOURCE",
+      "existing_research_file": "editorial/captures/comintel-2026-12-06-peel-and-tender-observations.json",
+      "disposition": "RECONCILE_EXISTING_RESEARCH",
       "source_revalidation_required": true,
-      "publication": false
+      "publication": false,
+      "existing_record_pointer": "$.records[1].observed"
     },
     {
       "ordinal": 45,
@@ -121,10 +123,11 @@
       "location": "Mississauga",
       "index_id": null,
       "index_name": null,
-      "existing_research_file": null,
-      "disposition": "CHECK_REMAINING_ARCHIVE_AND_SOURCE",
+      "existing_research_file": "editorial/captures/comintel-2026-12-06-peel-and-tender-observations.json",
+      "disposition": "RECONCILE_EXISTING_RESEARCH",
       "source_revalidation_required": true,
-      "publication": false
+      "publication": false,
+      "existing_record_pointer": "$.records[3].observed"
     },
     {
       "ordinal": 46,
@@ -143,10 +146,11 @@
       "location": "Mississauga",
       "index_id": null,
       "index_name": null,
-      "existing_research_file": null,
-      "disposition": "CHECK_REMAINING_ARCHIVE_AND_SOURCE",
+      "existing_research_file": "editorial/captures/comintel-2026-12-06-peel-and-tender-observations.json",
+      "disposition": "RECONCILE_EXISTING_RESEARCH",
       "source_revalidation_required": true,
-      "publication": false
+      "publication": false,
+      "existing_record_pointer": "$.records[2].observed"
     },
     {
       "ordinal": 48,
@@ -154,10 +158,11 @@
       "location": "Mississauga",
       "index_id": null,
       "index_name": null,
-      "existing_research_file": null,
-      "disposition": "CHECK_REMAINING_ARCHIVE_AND_SOURCE",
+      "existing_research_file": "editorial/captures/comintel-2026-12-06-peel-and-tender-observations.json",
+      "disposition": "RECONCILE_EXISTING_RESEARCH",
       "source_revalidation_required": true,
-      "publication": false
+      "publication": false,
+      "existing_record_pointer": "$.records[4].observed"
     },
     {
       "ordinal": 49,
@@ -176,10 +181,11 @@
       "location": "Brampton",
       "index_id": null,
       "index_name": null,
-      "existing_research_file": null,
-      "disposition": "CHECK_REMAINING_ARCHIVE_AND_SOURCE",
+      "existing_research_file": "editorial/captures/comintel-2026-12-06-peel-and-tender-observations.json",
+      "disposition": "RECONCILE_EXISTING_RESEARCH",
       "source_revalidation_required": true,
-      "publication": false
+      "publication": false,
+      "existing_record_pointer": "$.records[6].observed"
     },
     {
       "ordinal": 51,
@@ -198,10 +204,11 @@
       "location": "Mississauga",
       "index_id": null,
       "index_name": null,
-      "existing_research_file": null,
-      "disposition": "CHECK_REMAINING_ARCHIVE_AND_SOURCE",
+      "existing_research_file": "editorial/captures/comintel-2026-12-06-peel-and-tender-observations.json",
+      "disposition": "RECONCILE_EXISTING_RESEARCH",
       "source_revalidation_required": true,
-      "publication": false
+      "publication": false,
+      "existing_record_pointer": "$.records[5].observed"
     },
     {
       "ordinal": 53,
@@ -418,10 +425,11 @@
       "location": "Dundalk",
       "index_id": null,
       "index_name": null,
-      "existing_research_file": null,
-      "disposition": "CHECK_REMAINING_ARCHIVE_AND_SOURCE",
+      "existing_research_file": "research/lifecycle/2026-12-06-ontario-water-infrastructure-review.json",
+      "disposition": "RECONCILE_EXISTING_RESEARCH",
       "source_revalidation_required": true,
-      "publication": false
+      "publication": false,
+      "existing_record_pointer": "$.projects[0]"
     },
     {
       "ordinal": 73,
@@ -693,10 +701,11 @@
       "location": "Kitchener",
       "index_id": null,
       "index_name": null,
-      "existing_research_file": null,
-      "disposition": "CHECK_REMAINING_ARCHIVE_AND_SOURCE",
+      "existing_research_file": "research/lifecycle/2026-12-06-ontario-water-infrastructure-review.json",
+      "disposition": "RECONCILE_EXISTING_RESEARCH",
       "source_revalidation_required": true,
-      "publication": false
+      "publication": false,
+      "existing_record_pointer": "$.projects[2]"
     },
     {
       "ordinal": 98,
@@ -731,5 +740,29 @@
       "source_revalidation_required": true,
       "publication": false
     }
-  ]
+  ],
+  "reconciliation_pass_2": {
+    "review_date": "2026-12-07",
+    "additional_files_checked": 28,
+    "additional_matches": 9,
+    "qualification": "Selected archive, editorial release and watch-list checks; full archive not exhausted. Unmatched does not prove novelty.",
+    "remaining_ordinals": [
+      37,
+      40,
+      60,
+      63,
+      71,
+      75,
+      77,
+      79,
+      80,
+      83,
+      90,
+      91,
+      93,
+      95,
+      96,
+      98
+    ]
+  }
 }
