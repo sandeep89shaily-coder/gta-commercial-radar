@@ -95,6 +95,17 @@
         "corporate:hitachi-guelph-fleet-manufacturing": "d0a487a70f3401cf396be742e8aafad6199d70506ad13531dc6e10e3ff6aafdd",
         "peel-tender:2026-005p": "87f66e86c5bb60105888a7dbde22d2230441481fc1aac04bb02f876a378411cf"
       }
+    },
+    {
+      "snapshot": "release-2026-12-07-four-industrial-profiles",
+      "archive_approved_on": "2026-12-07",
+      "archive_reviewer": "ComIntel operator directed permanent lifecycle publication",
+      "record_digests": {
+        "lifecycle:LC-227": "6bfcfd8c0bf921be926818a8b109b85062aba1beb8bfcb4217df90aee0587217",
+        "lifecycle:LC-007": "63e0bf7c76a0665bf5dbc7534eb7968cda892abc46dc8976301ead6d9997a521",
+        "lifecycle:LC-189": "7f663b273c3f6cb7a724abca04ca5ca1b7e57f0d47fe15abad01145a1e077fc3",
+        "lifecycle:LC-211": "94e76ff5ecced60a5b9da43fc4cf3ebf5a10bc366c2decac3828686981cdbe64"
+      }
     }
   ],
   "revoked_record_ids": []

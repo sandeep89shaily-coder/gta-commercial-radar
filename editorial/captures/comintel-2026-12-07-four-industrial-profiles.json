@@ -1,0 +1,59 @@
+{
+  "reviewed_at": "2026-12-07T11:58:58-05:00",
+  "kind": "Independent factual notes; no republished source text or proprietary documents",
+  "records": [
+    {
+      "id": "lifecycle:LC-227",
+      "source_url": "https://www.st-thomas.org/megasite/full-speed-ahead-at-the-powerco-gigafactory-with-ellisdon-from-the-beehive-e157",
+      "contact_source_url": "https://www.ellisdon.com/leadership",
+      "publisher": "St. Thomas Economic Development",
+      "rights_url": "https://www.st-thomas.org/megasite/full-speed-ahead-at-the-powerco-gigafactory-with-ellisdon-from-the-beehive-e157",
+      "independent_source_url": "https://www.st-thomas.org/megasite/powerco-advances-st-thomas-gigafactory-with-ellisdon-appointment-and-phased-development-approach",
+      "verification_limitation": "Dated municipal economic development reports checked; no independent trade package availability established.",
+      "observations": [
+        "Dec 2 report identifies two buildings, GC, steel participant and next construction workstreams; Sept 25 page reproduces Sept 24 PowerCo GC appointment.",
+        "EllisDon general contact verified on official leadership page."
+      ]
+    },
+    {
+      "id": "lifecycle:LC-007",
+      "source_url": "https://genmining.com/news/2026/generation-mining-closes-marathon-project-financin-23236/",
+      "contact_source_url": "https://genmining.com/contact/procurement/",
+      "publisher": "Generation Mining Limited",
+      "rights_url": "https://genmining.com/corporate/legal-notice/",
+      "independent_source_url": "https://genmining.com/news/2026/generation-mining-secures-all-major-long-lead-equi-21206/",
+      "verification_limitation": "Two distinct owner releases, not independent third-party corroboration; figures are financing and committed procurement, not unawarded spend. Supplier contact page invites expressions of interest but no open order.",
+      "observations": [
+        "Dec 1 release reports approx CAD 1.3bn financing.",
+        "Nov 24 release reports major long-lead commitments exceeding CAD 500m and supplier roles; Metso additional scope under discussion.",
+        "Owner procurement page accepts expressions of interest."
+      ]
+    },
+    {
+      "id": "lifecycle:LC-189",
+      "source_url": "https://www.kinross.com/English/news-and-investors/news-releases/press-release-details/2026/Kinross-reports-2026-third-quarter-results/",
+      "contact_source_url": "https://greatbear.kinross.com/suppliers",
+      "publisher": "Kinross Gold Corporation",
+      "rights_url": "https://www.kinross.com/home/legal/default.aspx",
+      "independent_source_url": "https://greatbear.kinross.com/suppliers",
+      "verification_limitation": "Quarterly owner report and project supplier page are distinct but same corporate group; no claim of recent tender or newer milestone.",
+      "observations": [
+        "Oct 28 release lines 251 and 366 establish engineering progress, advanced exploration construction and equipment/contract status.",
+        "Supplier page explicitly lists GreatBearProcurement@kinross.com."
+      ]
+    },
+    {
+      "id": "lifecycle:LC-211",
+      "source_url": "https://www.newswire.ca/news-releases/-320-million-secured-by-urbacon-data-centre-solutions-udcs-to-accelerate-data-centre-expansion-850238052.html",
+      "contact_source_url": "https://udcsdatacentres.com/contact-us/",
+      "publisher": "Urbacon Data Centre Solutions via CNW",
+      "rights_url": "https://udcsdatacentres.com/available-sites/",
+      "independent_source_url": "https://www.renx.ca/udcs-completes-320-million-financing-for-data-centres",
+      "verification_limitation": "Dated issuer announcement from 2025, corroborated by RENX. Current undated owner pages checked Dec 7; no artificial new milestone. No procurement or available spend claimed.",
+      "observations": [
+        "Aug 28 2025 financing release covers DC4–6; independent industry reporting confirms Richmond Hill site.",
+        "Owner sites page confirms current marketed capacity and differing DC4/DC5 stages. Contact page lists general business phone and email."
+      ]
+    }
+  ]
+}
