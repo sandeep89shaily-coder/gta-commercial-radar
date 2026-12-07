@@ -1,0 +1,289 @@
+{
+  "review_date": "2026-12-07",
+  "scope": "Final 19 baseline coverage records LC-077–095. Master index and eight selected research files checked by ID and name. Crosswalk identifies LC-082 prior conversation research requiring revalidation. Full archive scan exceeded tool limit; no claims of entirely new research. Existing IDs retained.",
+  "status": "SOURCE_BACKED_INITIAL_COVERAGE_NOT_FULLY_VALIDATED",
+  "publication": false,
+  "qualification": "Company homepage routes are not verified purchasing contacts. Funding end dates are not tender deadlines. All open packages and individual purchasing authority remain unverified. No outreach.",
+  "projects": [
+    {
+      "id": "LC-077",
+      "name": "Corwin Metal Products",
+      "location": "North York",
+      "project_cost_cad": 2950000,
+      "federal_contribution_cad": 900000,
+      "documented_scope_and_gap": "Steel framing automation and digital production integration; agreement 1019537 ends 2027-03-31.",
+      "contact_route": "https://www.corwinmetal.com",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/nine-greater-toronto-area-businesses-and-organizations-receive-support-to-innovate-grow-and-compete.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q1-00055,current"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-078",
+      "name": "SLACAN Industries",
+      "location": "Brantford",
+      "project_cost_cad": 3560100,
+      "federal_contribution_cad": 1000000,
+      "documented_scope_and_gap": "Utility hardware manufacturing automation and digital systems; machinery and award not disclosed.",
+      "contact_route": "https://www.slacan.com",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-079",
+      "name": "XLTool",
+      "location": "Kitchener",
+      "project_cost_cad": 4263058,
+      "federal_contribution_cad": 1000000,
+      "documented_scope_and_gap": "Modernize precision tooling operations and diversify markets; machine list unconfirmed.",
+      "contact_route": "https://www.xltool.com",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-080",
+      "name": "NV Piping Systems",
+      "location": "Cambridge",
+      "project_cost_cad": 4817710,
+      "federal_contribution_cad": 450000,
+      "documented_scope_and_gap": "Increase fabrication capacity for steel and alloy piping; specific equipment unconfirmed.",
+      "contact_route": "https://www.nvps.ca",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-081",
+      "name": "Canada Perforating",
+      "location": "Fort Erie",
+      "project_cost_cad": 5247000,
+      "federal_contribution_cad": 1000000,
+      "documented_scope_and_gap": "Advanced machinery acquisition for perforated metal products; OEM and order status unknown.",
+      "contact_route": "https://canadaperforating.com",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/thirteen-niagara-region-businesses-receive-support-to-strengthen-resiliency-and-grow.html"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-082",
+      "name": "Bernie McGlynn Lumber",
+      "location": "Mildmay",
+      "project_cost_cad": 5300000,
+      "federal_contribution_cad": null,
+      "documented_scope_and_gap": "June 2026 provincial funding $1.6m; 30,000 sq ft new building, thermal treatment kiln and double-bladed bandsaw; installation status unknown.",
+      "contact_route": "sawmill@wightman.ca; 1563 Hwy 9, Mildmay",
+      "sources": [
+        "https://budget.ontario.ca/2026/fallstatement/chapter-1a.html",
+        "https://berniemcglynnlumber.ca/products-services/lumber"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-083",
+      "name": "CMI Heavy Industries",
+      "location": "Stevensville",
+      "project_cost_cad": 5950000,
+      "federal_contribution_cad": 1000000,
+      "documented_scope_and_gap": "Heavy machining equipment acquisition and integration; address 2677 Winger Road; exact machine supplier unknown.",
+      "contact_route": "https://cmihi.com/contact/",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/thirteen-niagara-region-businesses-receive-support-to-strengthen-resiliency-and-grow.html",
+        "https://cmihi.com/contact/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-084",
+      "name": "VTR Feeder Solutions",
+      "location": "Grimsby",
+      "project_cost_cad": 6015717,
+      "federal_contribution_cad": 3500000,
+      "documented_scope_and_gap": "Facility modernization, precision machining, additive manufacturing and automated inspection; agreement record identified; current awards unknown.",
+      "contact_route": "https://vtrfeedersolutions.com",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/thirteen-niagara-region-businesses-receive-support-to-strengthen-resiliency-and-grow.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00147,current"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-085",
+      "name": "AlumaPower",
+      "location": "Sarnia",
+      "project_cost_cad": 8000000,
+      "federal_contribution_cad": 4000000,
+      "documented_scope_and_gap": "Commercialization of aluminum-fueled portable energy systems; specific facility and purchasing packages unknown.",
+      "contact_route": "Corporate route not verified",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/government-of-canada-supports-growth-and-competitiveness-of-two-businesses-in-sarnia.html"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-086",
+      "name": "Valbruna ASW",
+      "location": "Welland",
+      "project_cost_cad": 8607935,
+      "federal_contribution_cad": 1000000,
+      "documented_scope_and_gap": "Steelmaking modernization; disclosed agreement ends 2026-12-31; completion not verified.",
+      "contact_route": "https://www.asw-steel.com",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/thirteen-niagara-region-businesses-receive-support-to-strengthen-resiliency-and-grow.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00102,current"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-087",
+      "name": "Accuenergy Canada",
+      "location": "Toronto",
+      "project_cost_cad": 10000000,
+      "federal_contribution_cad": 2600000,
+      "documented_scope_and_gap": "Expand production of meters, sensors, transformers and building automation products; manufacturing equipment orders unknown.",
+      "contact_route": "https://www.accuenergy.com",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/nine-greater-toronto-area-businesses-and-organizations-receive-support-to-innovate-grow-and-compete.html"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-088",
+      "name": "Canadian Strategic Missions Corporation",
+      "location": "Waterloo",
+      "project_cost_cad": 10095066,
+      "federal_contribution_cad": 4500000,
+      "documented_scope_and_gap": "Research and technology commercialization; no confirmed general industrial equipment purchasing package; regulatory and project maturity unknown.",
+      "contact_route": "https://strategicmissions.ca",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-089",
+      "name": "Ostia Sciences",
+      "location": "Toronto",
+      "project_cost_cad": 12000000,
+      "federal_contribution_cad": null,
+      "documented_scope_and_gap": "April 20 three-year expansion of microbiome R&D and scale-up; separate NRC project end 2026-12-11 not equivalent to overall expansion deadline; equipment orders unknown.",
+      "contact_route": "Corporate route not verified",
+      "sources": [
+        "https://investontario.ca/press-release/ostia-sciences-accelerates-growth-new-12-million-expansion-ontario",
+        "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q1-1042498,current"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-090",
+      "name": "A. Berger Precision",
+      "location": "Brampton",
+      "project_cost_cad": null,
+      "federal_contribution_cad": 700000,
+      "documented_scope_and_gap": "Separate current agreement 1019418 for machining and automated inspection ends 2026-12-31. Earlier $13.5m-plus project with $4.7m-plus support announced 2023; do not combine or call historical investment new.",
+      "contact_route": "28 Regan Road per job posting; corporate procurement route not verified",
+      "sources": [
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00104,current",
+        "https://feddev-ontario.canada.ca/en/transparency/departmental-results-report/federal-economic-development-agency-southern-ontarios-2025-26-departmental-results-report",
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2023/09/government-of-canada-invests-in-brampton-based-manufacturer-to-grow-domestic-supply-chains.html",
+        "https://ca.indeed.com/viewjob?jk=756c844595ff197a"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-091",
+      "name": "Eclipse Automation",
+      "location": "Cambridge",
+      "project_cost_cad": 13665620,
+      "federal_contribution_cad": 6000000,
+      "documented_scope_and_gap": "Innovation centre and digital manufacturing integration; physical capital scope unknown.",
+      "contact_route": "https://www.eclipseautomation.com",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-092",
+      "name": "Koolatron",
+      "location": "Brantford",
+      "project_cost_cad": 14321666,
+      "federal_contribution_cad": 5009433,
+      "documented_scope_and_gap": "Advanced appliance manufacturing equipment, compact laundry and refrigeration production; recycling program; line suppliers unknown.",
+      "contact_route": "https://www.koolatron.com",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-093",
+      "name": "EnerQuest",
+      "location": "Harrow",
+      "project_cost_cad": 15800000,
+      "federal_contribution_cad": null,
+      "documented_scope_and_gap": "March 17 Ontario announcement: approximately $15.8m switchgear subassembly reshoring, confirmed customer demand; Malena Marshall director; $1.5m provincial grant per legislative record; no specific supplier awards identified.",
+      "contact_route": "https://enerquestservices.com/email-us/",
+      "sources": [
+        "https://news.ontario.ca/en/release/1007173/ontario_welcomes_158_million_manufacturing_investment_in_southwestern_ontario",
+        "https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-03-24/hansard",
+        "https://enerquestservices.com/email-us/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-094",
+      "name": "Mariposa Dairy",
+      "location": "Lindsay",
+      "project_cost_cad": 19500000,
+      "federal_contribution_cad": null,
+      "documented_scope_and_gap": "August 17 facility expansion with processing, packaging and shipping automation; federal contribution over $6.5m; separate AAFC automation agreement through 2028-03-31, overlap not established; Bruce and Sharon Vandenberg co-owners.",
+      "contact_route": "Corporate purchasing route not verified",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/government-of-canada-investment-supports-growth-and-innovation-for-two-businesses-in-lindsay.html",
+        "https://search.open.canada.ca/grants/record/aafc-aac,235-2026-2027-Q2-00053,current",
+        "https://www.foodincanada.com/food-business/feddev-ontario-loans-mariposa-dairy-6-5m-164352/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-095",
+      "name": "Ascension Automation Solutions",
+      "location": "Cambridge",
+      "project_cost_cad": 21225000,
+      "federal_contribution_cad": 1000000,
+      "documented_scope_and_gap": "Automated housing production hub; agreement 1019300 ends 2028-02-15; site, integrator and procurement unknown.",
+      "contact_route": "https://www.ascensionas.ca",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00098,current"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    }
+  ]
+}
