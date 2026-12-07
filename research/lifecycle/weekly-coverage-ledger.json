@@ -1800,6 +1800,18 @@
       }
     ],
     "completed": 0,
-    "note": "Recovered chat leads only; original sources require reopening. Existing review dates and counts unchanged. Newer checkpoints not reconciled."
+    "note": "Recovered chat leads only; original sources require reopening. Existing review dates and counts unchanged. Newer checkpoints not reconciled.",
+    "partial_primary_reviews": [
+      {
+        "name": "North York General New Patient Care Tower",
+        "path": "research/lifecycle/recovery-20261206/nygh-patient-tower.json",
+        "registry_id": null
+      },
+      {
+        "name": "Yonge North Subway Extension",
+        "path": "research/lifecycle/recovery-20261206/yonge-north-subway.json",
+        "registry_id": null
+      }
+    ]
   }
 }
