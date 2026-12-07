@@ -1,0 +1,288 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-07",
+  "qualification": "RESEARCH_ONLY",
+  "publication": false,
+  "projects": [
+    {
+      "buyer_verified": true,
+      "open_supplier_package_verified": true,
+      "project_id": "LC-225",
+      "name": "Clarkson Water Resource Recovery Facility biosolids expansion",
+      "city": "Mississauga",
+      "owner": "Region of Peel",
+      "stage": "Equipment RFP listed open; construction management prequalification closed",
+      "milestones": [
+        {
+          "date": "2026-07-21",
+          "event": "Construction management prequalification 2026-207PQ issued",
+          "source": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/8ae627ed-3da9-44e2-af9d-4a9eddc12809"
+        },
+        {
+          "date": "2026-08-07",
+          "event": "Thermal hydrolysis equipment RFP 2026-005P published",
+          "source": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ed7fcb93-f479-44de-8d53-cc9a8451d7fa/"
+        },
+        {
+          "date": "2026-11-02",
+          "event": "Construction management prequalification closed",
+          "source": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/8ae627ed-3da9-44e2-af9d-4a9eddc12809"
+        }
+      ],
+      "procurement": {
+        "number": "2026-005P",
+        "status": "Open on official portal checked 2026-12-07; original issue August 7, not a new December posting",
+        "deadline": "2027-03-25T12:00:00-04:00",
+        "question_deadline": "2027-03-19T12:00:00-04:00",
+        "duration_months": 18,
+        "scope": "Thermal hydrolysis process equipment and auxiliary components",
+        "document_availability": "Portal indicates bid documents will be posted when available; verify participation terms and amendments",
+        "source": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ed7fcb93-f479-44de-8d53-cc9a8451d7fa/"
+      },
+      "contacts": [
+        {
+          "role": "Peel Region Procurement",
+          "email": "procurement@peelregion.ca",
+          "phone": "905-791-7800",
+          "source": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ed7fcb93-f479-44de-8d53-cc9a8451d7fa/"
+        }
+      ],
+      "sources": [
+        "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ed7fcb93-f479-44de-8d53-cc9a8451d7fa/",
+        "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/8ae627ed-3da9-44e2-af9d-4a9eddc12809"
+      ]
+    },
+    {
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "project_id": "LC-211",
+      "name": "Urbacon Barker Business Park DC4 and DC5",
+      "city": "Richmond Hill",
+      "owner": "Urbacon Data Centre Solutions",
+      "stage": "DC4 construction; DC5 development",
+      "documented_scope": "DC4 36 MW critical power, 203000 sq ft, civil works complete and permit approved; DC5 65 MW critical power, 305000 sq ft, zoning approved and 80 MW total power secured; flexible cooling designs",
+      "date_basis": "Undated owner status page observed 2026-12-07, not a new milestone",
+      "contacts": [
+        {
+          "role": "General corporate contact",
+          "phone": "416-342-1359",
+          "email": "info@udcsdatacentres.com",
+          "source": "https://udcsdatacentres.com/contact-us/"
+        }
+      ],
+      "potential_requirements": [
+        "Chillers, pumps, heat exchangers, liquid cooling distribution, UPS, switchgear, generators and controls; no separate open package verified"
+      ],
+      "sources": [
+        "https://udcsdatacentres.com/available-sites/",
+        "https://udcsdatacentres.com/services/item/toronto-dc4/",
+        "https://udcsdatacentres.com/contact-us/"
+      ]
+    },
+    {
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "project_id": "LC-164",
+      "name": "Pickering Nuclear Refurbishment",
+      "city": "Pickering",
+      "owner": "OPG",
+      "stage": "Defueling and preparatory work; early 2027 refurbishment construction subject to regulatory approval",
+      "milestones": [
+        {
+          "date": "2026-09-21",
+          "event": "Approximately CAD1.7bn retube/feeder/boiler contract and CAD1.3bn turbine-generator replacement contract announced",
+          "source": "https://www.opg.com/news-resources/newsroom/our-stories/story/a-new-era-set-to-begin-at-opgs-pickering-nuclear-station/"
+        },
+        {
+          "date": "2026-09-30",
+          "event": "Last of four units removed from service",
+          "source": "https://www.opg.com/power-generation/our-power/nuclear/pickering-nuclear/"
+        }
+      ],
+      "parties": [
+        "Aecon and Candu Energy — retube, feeder and boiler replacement",
+        "Aecon and Siemens Energy Canada — turbine-generator replacement"
+      ],
+      "contacts": [
+        {
+          "name": "Zeina Elhami",
+          "role": "OPG Chief Supply Officer; no individual contact verified",
+          "url": "https://www.opg.com/suppliers/"
+        }
+      ],
+      "potential_requirements": [
+        "Qualified tooling, valves, lifting systems, instrumentation and maintenance; no open package verified"
+      ],
+      "sources": [
+        "https://www.opg.com/release/opg-reports-2026-third-quarter-financial-results/",
+        "https://www.opg.com/news-resources/newsroom/our-stories/story/a-new-era-set-to-begin-at-opgs-pickering-nuclear-station/",
+        "https://www.opg.com/suppliers/"
+      ]
+    },
+    {
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "project_id": "LC-195",
+      "name": "Markham District Energy wastewater energy transfer",
+      "city": "Markham",
+      "address": "8080 Warden Avenue",
+      "stage": "Building envelope package substantially performed; system commissioning status unconfirmed",
+      "milestones": [
+        {
+          "date": "2024-07",
+          "event": "Construction began",
+          "source": "https://fvbenergy.com/astra-portfolio/markham-sewer-heat-recovery/"
+        },
+        {
+          "date": "2026-11-12",
+          "event": "Foundation, structure and envelope contract substantially performed; certificate published Nov 23",
+          "source": "https://canada.constructconnect.com/dcn/certificates-and-notices/152C0511-C467-4E19-AB13-BD48F286552A"
+        }
+      ],
+      "parties": [
+        "Markham District Energy — owner",
+        "GHD Contractors Limited — building contractor",
+        "FVB Energy — payment certifier and engineering participant"
+      ],
+      "documented_scope": "18.75 MW thermal heating and 3600 refrigeration tons cooling design",
+      "contacts": [
+        {
+          "role": "General owner contact",
+          "phone": "905-513-7930",
+          "email": "mde@mdei.ca",
+          "source": "https://www.markhamdistrictenergy.com/contact-us/"
+        }
+      ],
+      "potential_requirements": [
+        "Heat pump service, controls, exchanger maintenance, water treatment, commissioning support; package status unknown"
+      ],
+      "sources": [
+        "https://fvbenergy.com/astra-portfolio/markham-sewer-heat-recovery/",
+        "https://canada.constructconnect.com/dcn/certificates-and-notices/152C0511-C467-4E19-AB13-BD48F286552A",
+        "https://www.markhamdistrictenergy.com/contact-us/"
+      ]
+    },
+    {
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "project_id": "LC-226",
+      "name": "Sanofi Charles Best vaccine facility",
+      "city": "Toronto",
+      "stage": "Inaugurated and facility operational; production targeted early 2027 pending approval",
+      "investment_cad": 925000000,
+      "investment_basis": "Owner-reported expansion investment, not available procurement spend",
+      "milestones": [
+        {
+          "date": "2021",
+          "event": "Groundbreaking"
+        },
+        {
+          "date": "2026-09-16",
+          "event": "Inauguration"
+        }
+      ],
+      "documented_scope": "263000 sq ft vaccine manufacturing, formulation, filling and packaging",
+      "contacts": [
+        {
+          "name": "James Guy",
+          "role": "Canada Country Lead; not a purchasing contact"
+        },
+        {
+          "role": "Supplier registration",
+          "url": "https://suppliers.sanofi.com/en/contact"
+        }
+      ],
+      "potential_requirements": [
+        "Cleanroom maintenance, calibration, filtration, process pumping, refrigeration, validation and spare parts; hypotheses"
+      ],
+      "sources": [
+        "https://sanoficanada.mediaroom.com/2026-09-16-Sanofi-inaugurates-new-flu-vaccine-facility,-Canadas-largest-biomanufacturing-investment",
+        "https://news.ontario.ca/en/release/1008009/ontario-celebrates-grand-opening-of-sanofis-newest-biomanufacturing-facility",
+        "https://suppliers.sanofi.com/en/contact"
+      ]
+    },
+    {
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "project_id": "LC-228",
+      "name": "Axiom Plastics advanced lightweight materials",
+      "city": "Aurora",
+      "address": "115 Mary Street",
+      "stage": "Funding disclosed; specific equipment orders not established",
+      "latest_milestone_date": "2026-10-02",
+      "investment_cad": 1300500,
+      "federal_contribution_cad": 650250,
+      "investment_basis": "FedDev disclosed total project cost and contribution",
+      "documented_scope": "Develop lightweight automotive materials",
+      "contacts": [
+        {
+          "role": "Corporate line from Nov 2023 company release; reconfirm",
+          "phone": "905-727-2878",
+          "email": "info@axiomgroup.ca",
+          "source": "https://axiomgroup.ca/wp-content/uploads/2023/11/Nov-14_Rivian-ECV-Press-Release.pdf"
+        },
+        {
+          "name": "Parveen Kumar",
+          "role": "Purchasing Manager in Dec 2020 manual",
+          "email": "parveen.kumar@axiomgroup.ca",
+          "historical": true
+        },
+        {
+          "name": "Matthew Leroux",
+          "role": "Engineering Manager in Dec 2020 manual",
+          "email": "matthew.leroux@axiomgroup.ca",
+          "historical": true
+        },
+        {
+          "name": "Tom Gucciardi",
+          "role": "Aurora Plant Manager in Dec 2020 manual",
+          "email": "tom.gucciardi@axiomgroup.ca",
+          "historical": true
+        }
+      ],
+      "contact_limitation": "All historical named contacts require current-role verification before public use",
+      "potential_requirements": [
+        "Tooling, material testing, automation, fixtures and engineering services; no confirmed purchase"
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://axiomgroup.ca/wp-content/uploads/2022/05/AGI-SM-Rev10-Axiom-Group-Supplier-Manual.pdf",
+        "https://axiomgroup.ca/wp-content/uploads/2023/11/Nov-14_Rivian-ECV-Press-Release.pdf"
+      ]
+    },
+    {
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "project_id": "LC-229",
+      "name": "Barocco Coffee processing automation",
+      "city": "Mississauga",
+      "address": "1020 Meyerside Drive",
+      "stage": "Funding disclosed; orders unknown",
+      "latest_milestone_date": "2026-10-02",
+      "investment_cad": 432060,
+      "federal_contribution_cad": 216030,
+      "investment_basis": "FedDev reported total project cost and contribution",
+      "documented_scope": "Automated food processing technology and domestic processing capacity",
+      "contacts": [
+        {
+          "role": "General business contact; not confirmed purchasing",
+          "phone": "905-696-0303",
+          "email": "info@baroccocoffee.com",
+          "sources": [
+            "https://baroccocoffee.com/pages/contact-us",
+            "https://baroccocoffee.com/policies/refund-policy"
+          ]
+        }
+      ],
+      "potential_requirements": [
+        "Packaging automation, weighing, conveyors, roasting equipment, dust extraction and controls; hypotheses"
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://baroccocoffee.com/pages/contact-us",
+        "https://baroccocoffee.com/policies/privacy-policy",
+        "https://baroccocoffee.com/policies/refund-policy"
+      ]
+    }
+  ]
+}
