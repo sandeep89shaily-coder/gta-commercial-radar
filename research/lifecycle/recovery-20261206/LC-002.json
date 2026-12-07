@@ -1,0 +1,15 @@
+{
+  "id": "LC-002",
+  "name": "Honda Alliston",
+  "status": "RECOVERED_CHAT_NOTES_UNVERIFIED",
+  "review_date": null,
+  "publication": false,
+  "completed": false,
+  "note": "Reported EV suspension; separate existing operations",
+  "source_urls_to_reopen": [],
+  "missing": [
+    "current original-source verification",
+    "named purchasing contact",
+    "open package verification"
+  ]
+}
