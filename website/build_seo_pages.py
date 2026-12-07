@@ -8,7 +8,7 @@ from pathlib import Path
 from urllib.parse import quote
 from zoneinfo import ZoneInfo
 from xml.etree.ElementTree import Element, SubElement, ElementTree
-from validate_public_feed import validate_publication, select_public_rows
+from validate_public_feed import validate_publication, select_live_rows
 from evergreen_guides import GUIDES
 from project_archive import project_rows
 
@@ -43,7 +43,7 @@ def project_path(row):
     return "projects/" + hashlib.sha256(row["id"].encode()).hexdigest()[:24] + ".html"
 
 def active_rows(feed, today):
-    return select_public_rows(feed, today)
+    return select_live_rows(feed, today)
 
 def matches(row, terms):
     hay = " ".join(str(row.get(k, "")) for k in ("title", "scope", "equipment_quantity_summary")).lower()
@@ -61,9 +61,9 @@ def page(path, title, description, body, crumbs, extra=None):
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{esc(BASE+path)}"><meta property="og:type" content="website">
 <link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/premium.css"><link rel="stylesheet" href="/seo.css">
 <script type="application/ld+json">{ld}</script></head><body><a class="skip-link" href="#main">Skip to content</a>
-<header class="seo-header"><div class="wrap seo-nav">{link("", "COMINTEL.")}<nav aria-label="Main navigation">{link("opportunities.html","Live opportunities")} {link("research.html","Industries and cities")} {link("index.html#sample","Request sample")}</nav></div></header>
+<header class="seo-header"><div class="wrap seo-nav">{link("", "COMINTEL.")}<nav aria-label="Main navigation">{link("opportunities.html","Live opportunities")} {link("project-lifecycles.html","Project lifecycles")} {link("research.html","Industries and cities")} {link("index.html#sample","Request sample")}</nav></div></header>
 <main id="main" class="wrap seo-main"><nav class="seo-crumbs" aria-label="Breadcrumb">{" / ".join(link(p,n) for p,n in crumbs[:-1])} / {esc(crumbs[-1][1])}</nav>{body}</main>
-<footer class="seo-footer"><div class="wrap">ComIntel · Ontario commercial and industrial research. Public evidence does not guarantee open supplier packages. {link("","Home")} · {link("opportunities.html","Five-day opportunity feed")}</div></footer></body></html>"""
+<footer class="seo-footer"><div class="wrap">ComIntel · Ontario commercial and industrial research. Public evidence does not guarantee open supplier packages. {link("","Home")} · {link("opportunities.html","Live procurement feed")}</div></footer></body></html>"""
 
 def cards(rows):
     if not rows:
@@ -111,6 +111,12 @@ def generate(out, today=None):
         write(path,title,guide,body,[("","Home"),("research.html","Research directory"),(path,city)])
     archive_body = '<p class="seo-eyebrow">DATED ONTARIO RESEARCH</p><h1>Ontario project research archive</h1><p>Historical source-linked records, not a list of open bids or current supplier opportunities. Dates and stages refer to the original research; verify current status before acting.</p><h2>Historical project briefs</h2>' + (cards(historical_rows) if historical_rows else "<p>No historical records currently approved for display.</p>") + '<p>' + link("opportunities.html","Browse current opportunities") + '</p>'
     write("project-archive.html","Ontario project research archive","Historical, source-linked Ontario commercial and industrial project research.",archive_body,[("","Home"),("research.html","Research directory"),("project-archive.html","Project archive")])
+    lifecycle_examples = ROOT / "lifecycle_examples.html"
+    lifecycle_body = '<p class="seo-eyebrow">ONTARIO INDUSTRIAL &amp; COMMERCIAL INTELLIGENCE</p><h1>Project lifecycles</h1><p class="seo-lead">Follow dated investment announcements, approvals, procurement milestones, awards, construction and maintenance signals. These are approved source-linked briefs, not a claim that every project has a complete lifecycle or an open supplier package.</p><p>' + link("opportunities.html","View active procurement separately") + '</p><h2>Approved project and milestone briefs</h2>' + cards(archive_rows)
+    if lifecycle_examples.is_file():
+        lifecycle_body += '<h2>Industrial watchlist and sample briefs</h2>' + lifecycle_examples.read_text(encoding="utf-8")
+    lifecycle_body += '<p>' + link("project-archive.html","Browse the historical archive") + '</p>'
+    write("project-lifecycles.html","Ontario industrial and commercial project lifecycles","Dated investment, development, awards and equipment intelligence across Ontario; separate from live procurement.",lifecycle_body,[("","Home"),("project-lifecycles.html","Project lifecycles")])
     for r in archive_rows:
         path=project_path(r)
         title=r["title"]+" — "+r["city"]
@@ -130,7 +136,7 @@ def generate(out, today=None):
         source='<a href="'+esc(r["source_url"])+'" rel="noopener noreferrer">Original public source</a>'
         if r["id"] in active_ids and r.get("contact_source_url"):
             source += ' · <a href="' + esc(r["contact_source_url"]) + '" rel="noopener noreferrer">Public contact source</a>'
-        status_notice = "Historical research: this record is outside the current opportunity selection. Its deadline or project stage may have changed." if r["id"] not in active_ids else "Current opportunity-board research: verify its original source and current purchasing status."
+        status_notice = "Historical research: this dated project brief is outside the live procurement selection. Its deadline or stage may have changed." if r["id"] not in active_ids else "Current opportunity-board research: verify its original source and current purchasing status."
         body=f'<p class="seo-eyebrow">PUBLIC RESEARCH BRIEF · {esc(r["source_date"])}</p><h1>{esc(title)}</h1><p class="seo-lead">{esc(r["scope"])}</p><p class="seo-notice">{esc(status_notice)} This is a dated research brief, not a confirmed open supplier package. Verify current status with the source before acting.</p><h2>Project information</h2><dl class="seo-facts">{dl}</dl><h2>Evidence and next steps</h2><p>{source}. Buyer authority and unawarded supplier scope are not confirmed unless explicitly supported by the source.</p><p>{link("opportunities.html","View current opportunities")} · {link("research.html","Browse industry and city research")} · {link("project-archive.html","Historical project archive")}</p>'
         write(path,title,r["scope"],body,[("","Home"),("research.html","Research directory"),(path,r["title"])])
     root=Element("urlset",xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
