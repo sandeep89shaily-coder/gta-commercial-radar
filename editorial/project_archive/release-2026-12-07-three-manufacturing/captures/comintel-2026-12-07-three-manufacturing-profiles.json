@@ -1,0 +1,30 @@
+{
+  "reviewed_at": "2026-12-07T13:51:12-05:00",
+  "kind": "Independent factual observations; original source links retained",
+  "records": [
+    {
+      "id": "lifecycle:LC-230",
+      "source_url": "https://info.westinghousenuclear.com/en-ca/news-insights/westinghouse-canada-awards-bwxt-ap1000-manufacturing-qualification-contracts",
+      "corroboration": "https://www.bwxt.com/bwxt-completes-cambridge-facility-expansion-prepares-for-future-nuclear-new-build/",
+      "contact_source_url": "https://www.bwxt.com/who-we-are/locations/",
+      "observed_facts": "BWXT reported completion of an approximately CAD 80 million facility expansion on November 12, adding 55,000 square feet. On November 23, Westinghouse announced qualification purchase orders for steam-generator demonstration pieces at Cambridge. Commercial production orders depend on qualification and future projects; reactor vessel internal demonstration work is at York, Pennsylvania, outside Ontario.",
+      "limitations": "No specific open purchase package or named purchasing authority verified."
+    },
+    {
+      "id": "lifecycle:LC-004",
+      "source_url": "https://www.connectcre.ca/stories/concast-opens-100k-sf-oakville-plant-to-supply-telecom-industry/",
+      "corroboration": "https://news.ontario.ca/en/release/1008266/ontario_welcomes_more_than_44_million_advanced_manufacturing_investment_in_oakville",
+      "contact_source_url": "https://www.concastpipe.com/contact/",
+      "observed_facts": "Ontario announced CAD 44 million of investment in a 100,000 sq ft Oakville plant on November 10. The new facility produces composite infrastructure enclosure boxes using structural foam and injection production technology. November 25 trade reporting and a company social post identify the opening. Specific equipment vendors and open orders are not established.",
+      "limitations": "No specific open purchase package or named purchasing authority verified."
+    },
+    {
+      "id": "lifecycle:LC-231",
+      "source_url": "https://www.atlasengineeredproducts.com/news/atlas-engineered-products-reports-q3-2026-financial-and-operating-results",
+      "corroboration": "https://news.ontario.ca/en/release/1008328/ontario-investing-more-than-36-million-to-grow-made-in-ontario-wood-manufacturing",
+      "contact_source_url": "https://www.clintonbuildingcomponents.ca/contact",
+      "observed_facts": "Atlas reported on November 30 that integrated saw and robotic roof-truss system commissioning was nearly complete following system upgrades. The company held an October 21 open house. Federal funding of CAD 4 million was received; Ontario signed a conditional loan for up to CAD 3.6 million, potentially partly forgivable. Core robotic equipment is already installed.",
+      "limitations": "No specific open purchase package or named purchasing authority verified."
+    }
+  ]
+}

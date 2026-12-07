@@ -74,6 +74,9 @@ def cards(rows):
 # Explicit editorial histories for exact approved record IDs. Dates are source
 # events, not inferred dates or automated private-register identity matches.
 LIFECYCLE_HISTORY = {
+    "lifecycle:LC-230": [("2026-11-12", "Cambridge facility expansion completed", "https://www.bwxt.com/bwxt-completes-cambridge-facility-expansion-prepares-for-future-nuclear-new-build/")],
+    "lifecycle:LC-004": [("2026-11-10", "Ontario announced manufacturing investment", "https://news.ontario.ca/en/release/1008266/ontario_welcomes_more_than_44_million_advanced_manufacturing_investment_in_oakville")],
+    "lifecycle:LC-231": [("2026-10-21", "Open house marked building completion and integrated line commissioning", "https://www.atlasengineeredproducts.com/news/atlas-engineered-products-reports-q3-2026-financial-and-operating-results"), ("2026-11-26", "Ontario announced conditional funding support", "https://news.ontario.ca/en/release/1008328/ontario-investing-more-than-36-million-to-grow-made-in-ontario-wood-manufacturing")],
     "lifecycle:LC-165": [("2026-11-10", "OPG disclosed Unit 1 schedule and cost reassessment", "https://www.opg.com/news-resources/newsroom/media-releases/release/opg-reports-2026-third-quarter-financial-results/")],
     "lifecycle:LC-164": [("2026-09-21", "Two major refurbishment contracts announced", "https://www.opg.com/news-resources/newsroom/our-stories/story/a-new-era-set-to-begin-at-opgs-pickering-nuclear-station/"), ("2026-09-30", "Last of four units removed from service", "https://www.opg.com/power-generation/our-power/nuclear/pickering-nuclear/")],
     "lifecycle:LC-144": [("2026-06-23", "Prime RFP closed", "https://www.infrastructureontario.ca/en/news-and-media/news/bowmanville-hospital-redevelopment/request-for-proposals-closed-lakeridge-health-bowmanville-hospital-redevelopment/")],

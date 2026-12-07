@@ -121,6 +121,32 @@
         "lifecycle:LC-228": "10f4577e3840348d4130ec707ac0ca73a7803269f45b9bb61e7b5192cf99c3b7",
         "lifecycle:LC-229": "9fdefd9f93b3bca6234c74a10db9ae771044430dae524ac765fd8f60b7f174ca"
       }
+    },
+    {
+      "snapshot": "release-2026-12-07-expanded-nine",
+      "archive_approved_on": "2026-12-07",
+      "archive_reviewer": "ComIntel operator directed permanent publication",
+      "record_digests": {
+        "waterloo-tender:p2026-18": "1425743acdf457c18c56cd76402a44e0ce9ccb927df5e6eeb21d2072691245da",
+        "peel-tender:2026-656t": "1179fa158a219c564bd6ca34a26af823edbe7021b14a0a58450a73b2bd67fe16",
+        "guelph-tender:26-109": "94c7513a3ca0b3ebd769ffee2eb1becab015e2d781192fb87e416977f1fe3ce8",
+        "niagara-tender:2026-rfp-159": "199ac66e7031929078bc728487fcfe71d7067e04d3db552378667e48c67db005",
+        "kawartha-tender:2026-102-cp": "1337f5c165c94e4238c4a984e7ed57affda21a0d5d5599a5bc0e218015b2c2b5",
+        "lifecycle:LC-001": "9dc031ea5c65835117f4a1e5d5a73525b9100326a9ceca89a6360e560bca905f",
+        "lifecycle:LC-002": "d5fc9176da43e2dd7be5620a817c3fa06768747b2dc98c4d0b4ccf94be8a8881",
+        "lifecycle:LC-003": "81e3f909cec8052652074f4b58d2aa3fd26c25ec93c08264f6699c580e69124f",
+        "lifecycle:LC-006": "508338203295f8ec9a9adfe3f58b8f749fa81d2c94d60c50672e6ff84f0b6866"
+      }
+    },
+    {
+      "snapshot": "release-2026-12-07-three-manufacturing",
+      "archive_approved_on": "2026-12-07",
+      "archive_reviewer": "ComIntel operator directed permanent publication",
+      "record_digests": {
+        "lifecycle:LC-230": "3eda326c5cf8db5140963e62054de42faee221a8656bd28a9a6013ff5a3d9a20",
+        "lifecycle:LC-004": "5aac80e651cb0575a70db9c01f786489b9fac4c1e1a7115a6d7c7e1492b1fc66",
+        "lifecycle:LC-231": "72b9e47278b1339703db41a9f1117d00e281361b77c7db070c34af063cea7dde"
+      }
     }
   ],
   "revoked_record_ids": []

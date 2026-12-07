@@ -1,0 +1,78 @@
+{
+  "reviewed_at": "2026-12-07T13:35:21-05:00",
+  "kind": "Source observations",
+  "records": [
+    {
+      "id": "waterloo-tender:p2026-18",
+      "source_url": "https://regionofwaterloo.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/d55a6180-922f-44f9-b47d-67ca45871e75",
+      "corroboration": "https://opportunities.bidsandtenders.com/?dir=DESC&page=23&pageSize=25&sort=BidType&status=Open",
+      "contact_source_url": "https://www.regionofwaterloo.ca/business-and-development/bids-and-tenders/",
+      "observed_facts": "Purchase of three dissolved air flotation trains and associated equipment for Mannheim WTP. Questions due December 15 at 4 p.m. Eastern. Original issue date corroborated through the platform-wide public bid listing.",
+      "limitation": "Independent factual notes, no source text or images copied; no access to secured bid documents; no named purchasing authority or unawarded package inferred. Evidence metadata corrected: equipment counts are not corroboration URLs."
+    },
+    {
+      "id": "peel-tender:2026-656t",
+      "source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/cf8612c4-d25b-4ea3-af9f-2b336c4a4767",
+      "corroboration": null,
+      "contact_source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/cf8612c4-d25b-4ea3-af9f-2b336c4a4767",
+      "observed_facts": "Four-month subsurface utility engineering investigation for water and wastewater infrastructure rehabilitation. Invitation restricted to firms qualified under 2023-436PQ. Questions close December 16 at noon.",
+      "limitation": "Independent factual notes, no source text or images copied; no access to secured bid documents; no named purchasing authority or unawarded package inferred."
+    },
+    {
+      "id": "guelph-tender:26-109",
+      "source_url": "https://guelph.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/95b0ce5f-9490-49e1-859f-f0b85f41763d",
+      "corroboration": null,
+      "contact_source_url": "https://guelph.ca/business/bids-and-tenders/",
+      "observed_facts": "Engineering design for watermain infrastructure improvements at 50 sites, including contract administration and inspections. Anticipated work completion November 2028; questions close December 10 at noon. This is consulting procurement, not a current construction-material supply order.",
+      "limitation": "Independent factual notes, no source text or images copied; no access to secured bid documents; no named purchasing authority or unawarded package inferred. Evidence metadata corrected: equipment counts are not corroboration URLs."
+    },
+    {
+      "id": "niagara-tender:2026-rfp-159",
+      "source_url": "https://niagararegion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/de47b0fe-62d1-43e4-8be8-f89ec0d7d963",
+      "corroboration": null,
+      "contact_source_url": "https://www.niagararegion.ca/business/fpr/eft-contact-update.aspx",
+      "observed_facts": "Twelve-month industrial asset management assignment: validate data for approximately 40,000–60,000 assets, field inspections and condition assessments, with recommendations for repair, replacement and maintenance. Question deadline passed December 1. Future replacement orders are not confirmed.",
+      "limitation": "Independent factual notes, no source text or images copied; no access to secured bid documents; no named purchasing authority or unawarded package inferred. Evidence metadata corrected: equipment counts are not corroboration URLs."
+    },
+    {
+      "id": "kawartha-tender:2026-102-cp",
+      "source_url": "https://kawarthalakes.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/c839b003-2245-49e0-a186-b264c7d9a33d",
+      "corroboration": null,
+      "contact_source_url": "https://www.kawarthalakes.ca/business-development/doing-business-with-the-city/procurement/",
+      "observed_facts": "Seven-month pumping-station upgrade covering design, labour, equipment and materials. Questions closed December 1. Detailed equipment schedule is not established from the public preview.",
+      "limitation": "Independent factual notes, no source text or images copied; no access to secured bid documents; no named purchasing authority or unawarded package inferred."
+    },
+    {
+      "id": "lifecycle:LC-001",
+      "source_url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-announces-major-investment-in-ford-motor-company-of-canada-that-will-strengthen-auto-manufacturing-in-ontario-and-canada.html",
+      "corroboration": "https://www.oakville.ca/business-development/planning-development/active-development-applications/ward-3-development-and-site-plan-applications/ford-motor-company-1400-the-canadian-road-1508-027-01/",
+      "contact_source_url": "https://www.oakville.ca/business-development/planning-development/active-development-applications/ward-3-development-and-site-plan-applications/ford-motor-company-1400-the-canadian-road-1508-027-01/",
+      "observed_facts": "Federal announcement supports Ford's nearly CAD 5 billion project including assembly retooling for Super Duty trucks and a new stamping plant. Federal contribution CAD 464.5 million; Ontario CAD 464 million. Municipal site plan 1508.027/01 identifies a 26,800 square metre stamping building. Specific equipment awards remain unverified.",
+      "limitation": "Independent factual notes, no source text or images copied; no access to secured bid documents; no named purchasing authority or unawarded package inferred."
+    },
+    {
+      "id": "lifecycle:LC-002",
+      "source_url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/canada-invests-313-million-in-honda-north-america-to-advance-next-generation-vehicle-manufacturing-in-ontario.html",
+      "corroboration": "https://global.honda/en/newsroom/news/2026/c261110ceng.html",
+      "contact_source_url": null,
+      "observed_facts": "Federal government announced CAD 313 million and Ontario CAD 156 million toward Honda's CAD 867 million modernization plan. Honda separately announced CAD 166 million in capital investment within its broader commitment. Next-generation Civic and CR-V production, hybrid systems and factory modernization are included. Dave Jamieson is Honda Canada CEO, not an identified purchaser.",
+      "limitation": "Independent factual notes, no source text or images copied; no access to secured bid documents; no named purchasing authority or unawarded package inferred."
+    },
+    {
+      "id": "lifecycle:LC-003",
+      "source_url": "https://www.hitachienergy.com/us/en/news-and-events/press-releases/2026/10/hitachi-energy-invests-479-million-cad-to-bring-critical-transformer-manufacturing-capability-to-canada",
+      "corroboration": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/10/the-government-of-canada-announces-significant-investment-to-strengthen-canadas-electricity-and-forest-products-supply-chains.html",
+      "contact_source_url": null,
+      "observed_facts": "Hitachi Energy announced a CAD 479 million investment in a new electrical insulation pressboard and laminates factory, targeting completion in 2028. Helmut Bockshammer leads the global insulation and components product group; Carla Vicente is Canada Managing Country Director. Specific contractor and equipment awards not established.",
+      "limitation": "Independent factual notes, no source text or images copied; no access to secured bid documents; no named purchasing authority or unawarded package inferred."
+    },
+    {
+      "id": "lifecycle:LC-006",
+      "source_url": "https://www.canada.ca/en/transport-canada/news/2026/11/the-government-of-canada-together-with-the-province-of-ontario-invests-in-strengthening-trade-capacity-and-supply-chain-resilience-through-the-port.html",
+      "corroboration": "https://www.sootoday.com/local-business/sault-port-developer-sees-strong-commercial-demand-13078135",
+      "contact_source_url": null,
+      "observed_facts": "Transport Canada announced up to CAD 125 million to support port development led by HOPA. December 1 reporting identifies CAD 250 million combined federal and provincial funding, a prospective lease of brownfield land from Algoma Steel, anticipated pre-engineering and environmental review, construction in 2028–29 and opening in 2031. HOPA leads contractor selection; no individual award established.",
+      "limitation": "Independent factual notes, no source text or images copied; no access to secured bid documents; no named purchasing authority or unawarded package inferred."
+    }
+  ]
+}
