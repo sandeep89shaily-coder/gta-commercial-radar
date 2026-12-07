@@ -150,7 +150,7 @@ class WebsiteTests(unittest.TestCase):
             sys.path.remove(str(ROOT))
         fresh = {"id":"fresh", "title":"Fresh research", "city":"Ottawa",
                  "scope":"New facility", "source_date":"2026-12-05",
-                 "stage":"Planning", "source_url":"https://example.org/fresh"}
+                 "stage":"Open public tender", "bid_deadline":"2026-12-20", "source_url":"https://example.org/fresh"}
         old = {"id":"old", "title":"Expired research", "city":"Ottawa",
                "scope":"Historical equipment tender", "source_date":"2026-11-20",
                "stage":"Open public prime tender", "bid_deadline":"2026-12-01",
@@ -166,6 +166,10 @@ class WebsiteTests(unittest.TestCase):
             self.assertIn(seo.project_path(old), paths)
             self.assertIn(seo.project_path(fresh), paths)
             self.assertIn("project-archive.html", paths)
+            self.assertIn("project-lifecycles.html", paths)
+            lifecycle = (out / "project-lifecycles.html").read_text(encoding="utf-8")
+            self.assertIn(seo.project_path(old), lifecycle)
+            self.assertIn(seo.project_path(fresh), lifecycle)
             self.assertIn("Historical research:", (out / seo.project_path(old)).read_text(encoding="utf-8"))
             archive = (out / "project-archive.html").read_text(encoding="utf-8")
             self.assertIn(seo.project_path(old), archive)
