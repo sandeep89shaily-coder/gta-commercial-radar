@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-07",
+  "qualification": "RESEARCH_ONLY",
+  "publication": false,
+  "projects": [
+    {
+      "existing_public_id": "ontario-ero:026-0249",
+      "name": "CHAR Technologies Thorold renewable energy facility",
+      "city": "Thorold",
+      "kind": "EXISTING_PROJECT_PROCUREMENT_ENRICHMENT",
+      "latest_milestone_date": "2026-12-03",
+      "announcement_date": "2026-12-07",
+      "phase2": {
+        "status": "OWNER_PLANNED_CONDITIONAL_ON_PHASE1",
+        "announced": "2026-01-29",
+        "equipment": [
+          "Second high-temperature pyrolysis kiln",
+          "Methanation equipment",
+          "On-site renewable natural gas pipeline injection point"
+        ],
+        "limitations": "No Phase 2 financing close, contractor selection, package tender, procurement date or outstanding order confirmed."
+      },
+      "sources": [
+        "https://www.chartechnologies.com/post/char-tech-commences-commissioning-at-thorold-renewable-energy-facility",
+        "https://www.canadianbiomassmagazine.ca/char-tech-announces-thorold-facility-receives-784000-ontario-reimbursement-payment-and-provides-thorold-facility-update/"
+      ],
+      "contacts": [
+        {
+          "name": "Andrew White",
+          "role": "CEO, previously verified corporate contact; not purchasing officer",
+          "email": "andrew.white@chartechnologies.com"
+        }
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "existing_public_id": "corporate:hitachi-guelph-fleet-manufacturing",
+      "name": "Hitachi Construction Truck Manufacturing Ltd.",
+      "city": "Guelph",
+      "kind": "EXISTING_PROJECT_PROCUREMENT_ENRICHMENT",
+      "latest_milestone_date": "2026-12-03",
+      "documented_scope": "Owner's March 28 2024 production announcement explicitly identifies local sourcing of mainframes, welded structures, engines and radiators. December 3 2026 fleet letter of award expected to support expansion of Guelph production; Wajax parts, service and maintenance framework; estimated CAD455m fleet investment and CAD1.9bn life-of-mine value relate to Quebec customer, not Ontario factory capex.",
+      "contact": {
+        "role": "Guelph main factory telephone; individual buyer unverified",
+        "phone": "519-823-2000",
+        "source": "https://www.hitachicm.com/global/en/global-network/"
+      },
+      "sources": [
+        "https://www.hitachicm.com/global/en/news/press-releases/2024/24-03-28/",
+        "https://www.hitachicm.com/us/en/news/2026/troilus--hitachi-and-wajax-announce-mining-fleet-partnership-to-/",
+        "https://www.troilusmining.com/news-and-media/news-releases/troilus-hitachi-and-wajax-announce-mining-fleet-partnership-to-advance-quebec-gold-copper-project-toward-construction"
+      ],
+      "limitations": "Local sourcing strategy established, but new supplier award, specific open RFQ, factory capex, and current purchasing manager unconfirmed.",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "project_id": "LC-229",
+      "name": "Barocco Coffee Company",
+      "city": "Mississauga",
+      "kind": "EXISTING_PROJECT_PROCUREMENT_ENRICHMENT",
+      "contacts": [
+        {
+          "name": "Bruno Colozza",
+          "role": "Co-owner, identified on equipment partner site; current purchasing authority unverified",
+          "source": "https://zuccarini.ca/partner-with-us"
+        },
+        {
+          "name": "Phil Lanzarotta",
+          "role": "Partner in 2023 interview, current role unconfirmed",
+          "source": "https://www.collabs.io/mag/barocco-coffee-company/"
+        },
+        {
+          "role": "Company general line",
+          "phone": "905-696-0303",
+          "source": "https://baroccocoffee.com/pages/contact-us"
+        }
+      ],
+      "parties": [
+        {
+          "company": "Zuccarini",
+          "role": "Longstanding coffee equipment partner; award for current funded automation project not established",
+          "source": "https://zuccarini.ca/partner-with-us"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://baroccocoffee.com/pages/about-us"
+      ],
+      "limitations": "No current named buyer or open equipment package verified.",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "name": "BWXT Canada Cambridge manufacturing expansion",
+      "city": "Cambridge",
+      "kind": "NEW_REGISTER_CANDIDATE",
+      "latest_milestone_date": "2026-11-23",
+      "milestones": [
+        {
+          "date": "2026-11-12",
+          "event": "Completed manufacturing expansion, approximately CAD80m, 55000 sq ft additional space and increased cleanroom capacity.",
+          "source": "https://www.bwxt.com/bwxt-completes-cambridge-facility-expansion-prepares-for-future-nuclear-new-build/"
+        },
+        {
+          "date": "2026-11-23",
+          "event": "Westinghouse AP1000 manufacturing qualification contracts; not production orders.",
+          "source": "https://www.bwxt.com/westinghouse-canada-awards-bwxt-ap1000-manufacturing-qualification-contracts/"
+        }
+      ],
+      "contacts": [
+        {
+          "name": "John MacQuarrie",
+          "role": "President, BWXT Commercial Operations; not buyer",
+          "source": "https://www.bwxt.com/westinghouse-canada-awards-bwxt-ap1000-manufacturing-qualification-contracts/"
+        },
+        {
+          "role": "Cambridge headquarters general line",
+          "phone": "519-621-2130",
+          "address": "581 Coronation Boulevard, Cambridge",
+          "source": "https://www.bwxt.com/who-we-are/locations/"
+        }
+      ],
+      "potential_requirements": [
+        "Nuclear-grade machining, fabrication, inspection, tooling and components; future procurement subject to qualification."
+      ],
+      "limitations": "No open purchase order established; no exact match by name found in 229-entry index or current feed; reconcile before assigning ID.",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "project_id": "LC-004",
+      "name": "Concast Pipe Oakville composites facility",
+      "city": "Oakville",
+      "kind": "EXISTING_REGISTER_PROJECT_REVIEW",
+      "milestones": [
+        {
+          "date": "2026-11-10",
+          "event": "Ontario announced more than CAD44m plant investment, 100000 sq ft, composite enclosures, structural foam and web injection equipment.",
+          "source": "https://news.ontario.ca/en/release/1008266/ontario_welcomes_more_than_44_million_advanced_manufacturing_investment_in_oakville"
+        },
+        {
+          "date": "2026-11-25",
+          "event": "Trade reporting describes new plant as opened; owner corporate social post corroborates opening, precise opening date not asserted.",
+          "source": "https://www.connectcre.ca/stories/concast-opens-100k-sf-oakville-plant-to-supply-telecom-industry/"
+        }
+      ],
+      "contacts": [
+        {
+          "role": "Oakville office",
+          "phone": "905-825-2691",
+          "email": "sales@concastpipe.com",
+          "address": "3300 Superior Court, Oakville (office, not verified new production site)",
+          "source": "https://www.concastpipe.com/contact/"
+        }
+      ],
+      "potential_requirements": [
+        "Injection machine service, tooling, cooling, automation, material handling and replacement components; not confirmed orders."
+      ],
+      "sources": [
+        "https://ca.linkedin.com/company/concastpipe"
+      ],
+      "limitations": "Treat as ramp-up, not unstarted construction; exact production site and procurement contact unverified.",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "name": "Atlas Engineered Products — Clinton Building Components automation facility",
+      "city": "Clinton / Vanastra",
+      "kind": "NEW_REGISTER_CANDIDATE",
+      "latest_milestone_date": "2026-11-30",
+      "milestones": [
+        {
+          "date": "2026-10-21",
+          "event": "Company celebrated building completion and integrated saw/robotic roof truss system commissioning.",
+          "source": "https://www.atlasengineeredproducts.com/news/atlas-engineered-products-reports-q3-2026-financial-and-operating-results"
+        },
+        {
+          "date": "2026-11-26",
+          "event": "Province announced more than CAD3.6m government support for 45000 sq ft automated facility.",
+          "source": "https://news.ontario.ca/en/release/1008328/ontario_investing_more_than_36_million_to_grow_made_in_ontario_wood_manufacturing"
+        },
+        {
+          "date": "2026-11-30",
+          "event": "Owner Q3 update says commissioning nearly complete after system upgrade delays.",
+          "source": "https://www.atlasengineeredproducts.com/news/atlas-engineered-products-reports-q3-2026-financial-and-operating-results"
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Hadi Abassi",
+          "role": "CEO and founder, parent company; not verified purchaser",
+          "source": "https://www.clintonbuildingcomponents.ca/contact"
+        },
+        {
+          "role": "Local plant general contact",
+          "phone": "519-482-5970",
+          "address": "27 Fifth Avenue, Vanastra",
+          "source": "https://www.clintonbuildingcomponents.ca/contact"
+        }
+      ],
+      "potential_requirements": [
+        "Robotic systems servicing, automated saw maintenance, conveyors and controls; not confirmed purchases."
+      ],
+      "limitations": "No exact match by name in index or current feed, reconcile before ID assignment. Government contribution not total project investment; original robot and saw already installed.",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    }
+  ]
+}
