@@ -1,0 +1,186 @@
+{
+  "reviewed_at": "2026-12-07T22:25:09+00:00",
+  "evidence_type": "Independent factual summaries and official notice links; no copied procurement documents.",
+  "records": [
+    {
+      "id": "kitchener-tender:q26-155",
+      "title": "Kitchener gas distribution polyethylene pipe",
+      "current_status": "Open public RFQ",
+      "buyer_or_project_contact": "City procurement through the bid portal; no named buyer verified.",
+      "contact_source_url": "https://www.kitchener.ca/business-in-kitchener/procurement/",
+      "bid_deadline": "December 15, 2026, 1:00:59 p.m. ET",
+      "observed": {
+        "source_url": "https://kitchener.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/1987cf3b-827a-4384-99af-552f92efd4d1",
+        "source_project_id": "Q26-155",
+        "address": "Kitchener distribution network; delivery points per Appendix B",
+        "scope": "Supply assorted polyethylene pipe diameters for annual natural-gas distribution replacement and new development. Appendix B controls quantities and target delivery dates; extra orders may be requested. Questions close December 7 at 11:59 p.m. ET.",
+        "source_date": "2026-11-27",
+        "date_basis": "Original publication date in official tender portal or its publisher index",
+        "stage": "Open public RFQ",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "secondary_public_evidence": "https://opportunities.bidsandtenders.com/?dir=DESC&page=7&pageSize=50&sort=Name&status=Open"
+    },
+    {
+      "id": "kitchener-tender:q26-138",
+      "title": "Kitchener manhole and catch-basin hardware",
+      "current_status": "Open public RFQ",
+      "buyer_or_project_contact": "City procurement through the bid portal; no named buyer verified.",
+      "contact_source_url": "https://www.kitchener.ca/business-in-kitchener/procurement/",
+      "bid_deadline": "December 18, 2026, 1:00:59 p.m. ET",
+      "observed": {
+        "source_url": "https://kitchener.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/fc06a2fd-860b-4ab5-bd62-7287a7da6e29",
+        "source_project_id": "Q26-138",
+        "address": "Kitchener; delivery locations in the procurement package",
+        "scope": "Supply, deliver and warrant frames, covers and related hardware for manholes and catch basins as required. Questions close December 14 at noon ET. The notice does not guarantee order volumes.",
+        "source_date": "2026-12-02",
+        "date_basis": "Original publication date in official tender portal or its publisher index",
+        "stage": "Open public RFQ",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "secondary_public_evidence": "https://opportunities.bidsandtenders.com/?dir=DESC&page=7&pageSize=50&sort=Name&status=Open"
+    },
+    {
+      "id": "kitchener-tender:q26-163",
+      "title": "Carson Drive sanitary pumping station upgrades",
+      "current_status": "Open public construction solicitation",
+      "buyer_or_project_contact": "Lou Slijepcevic, City project information contact: 519-783-8896, Lou.Slijepcevic@kitchener.ca. Not procurement authority; bid enquiries through the portal.",
+      "contact_source_url": "https://www.kitchener.ca/development-and-construction/construction/construction-projects/",
+      "bid_deadline": "January 7, 2027, 1:00:59 p.m. ET",
+      "observed": {
+        "source_url": "https://kitchener.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/4f637139-95ee-42f9-bea6-da584e54865a",
+        "source_project_id": "Q26-163",
+        "address": "Carson Drive sanitary pumping station",
+        "scope": "Replace the pump station building and standby generator, upgrade wet-well piping, valves, electrical and instrumentation, add metering and bypass chambers, and realign the force main. Questions close December 16 at noon ET. Confirm meeting and eligibility conditions in the current bid package.",
+        "source_date": "2026-12-02",
+        "date_basis": "Original publication date in official tender portal or its publisher index",
+        "stage": "Open public construction solicitation",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "secondary_public_evidence": "https://opportunities.bidsandtenders.com/?dir=DESC&page=7&pageSize=50&sort=Name&status=Open"
+    },
+    {
+      "id": "shelburne-tender:m24007",
+      "title": "Shelburne Well 9 pump and watermain connection",
+      "current_status": "Open public RFP",
+      "buyer_or_project_contact": "Connor Messner, SBA project coordinator: connor.messner@sbaengineering.com. SBA general office: 519-941-2949. Bid questions through the portal, not the general line.",
+      "contact_source_url": "https://www.shelburne.ca/town-hall/rfps-and-tenders/",
+      "bid_deadline": "December 11, 2026, 2:00 p.m. ET",
+      "observed": {
+        "source_url": "https://sbaengineering.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/09b3c123-96c1-4af5-9b72-2c9b35490fb3/",
+        "source_project_id": "M24007",
+        "address": "116138 2 Line SW, Well 7/8/9 pumphouse",
+        "scope": "Install a submersible well pump and motor, a 250 mm watermain, flow metering, dosing equipment, and variable-speed drive and controls. Startup and commissioning are included. The November 24 site visit was optional. Questions closed December 4; answers scheduled December 8.",
+        "source_date": "2026-11-12",
+        "date_basis": "Original publication date in official tender portal or its publisher index",
+        "stage": "Open public RFP",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "secondary_public_evidence": "https://opportunities.bidsandtenders.com/?dir=DESC&page=4&pageSize=50&sort=Organization&status=Open"
+    },
+    {
+      "id": "belleville-tender:es-2026-12-t-19-26",
+      "title": "Symington sewage pumping station replacement",
+      "current_status": "Open public construction tender",
+      "buyer_or_project_contact": "City Purchasing Services through bid portal; City general line 613-968-6481. No named buying contact verified.",
+      "contact_source_url": "https://www.belleville.ca/council-and-administration/bids-tenders-and-purchasing/",
+      "bid_deadline": "December 14, 2026, 1:00 p.m. ET",
+      "observed": {
+        "source_url": "https://belleville.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/fee741f7-2024-4775-8735-6017f03f92fb",
+        "source_project_id": "ES-2026-12 T-19-26",
+        "address": "Symington sewage pumping station; exact work limits in bid package",
+        "scope": "Replace a municipal sewage pumping station. The tender lists nine months. The city capital justification describes a permanent bypass and backup-power reliability; current equipment specifications and meeting conditions are not available in the free tender summary. Questions closed December 3.",
+        "source_date": "2026-11-12",
+        "date_basis": "Original publication date in official tender portal or its publisher index",
+        "stage": "Open public construction tender",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "secondary_public_evidence": "https://opportunities.bidsandtenders.com/?dir=DESC&page=10&pageSize=50&sort=Name&status=Open"
+    },
+    {
+      "id": "cornwall-tender:26-q55",
+      "title": "Cornwall wastewater plant emergency shower replacement",
+      "current_status": "Open public RFQ",
+      "buyer_or_project_contact": "City Purchasing Supervisor is the listed role, not a named individual. General City line 613-930-2787.",
+      "contact_source_url": "https://www.cornwall.ca/en/build-invest/bids-and-tenders/",
+      "bid_deadline": "January 11, 2027, 4:30:59 p.m. ET",
+      "observed": {
+        "source_url": "https://cornwall.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/2d0998b2-8a2d-45c6-91c4-9cadb8fb71bd",
+        "source_project_id": "26-Q55",
+        "address": "2800 Montreal Road, Wastewater Treatment Plant",
+        "scope": "Remove the old station and install a tempered-water emergency shower and eyewash with drainage. Optional site review December 10 at 1:30 p.m. ET; questions close December 16 at 4:30 p.m. ET. Follow the bid package for the permitted submission methods.",
+        "source_date": "2026-12-04",
+        "date_basis": "Original publication date in official tender portal or its publisher index",
+        "stage": "Open public RFQ",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "secondary_public_evidence": "https://www.cornwall.ca/en/build-invest/bids-and-tenders/"
+    },
+    {
+      "id": "peel-tender:2026-218t",
+      "title": "Peel facilities HVAC maintenance and demand repairs",
+      "current_status": "Open public services tender",
+      "buyer_or_project_contact": "Peel Procurement general line 905-791-7800; procurement@peelregion.ca. Use the portal for solicitation questions.",
+      "contact_source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/641d17f9-d54c-46c3-840c-751b63875f7b",
+      "bid_deadline": "December 18, 2026, noon ET",
+      "observed": {
+        "source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/641d17f9-d54c-46c3-840c-751b63875f7b",
+        "source_project_id": "2026-218T",
+        "address": "Various Region of Peel facilities; specific sites in bid package",
+        "scope": "Provide HVAC preventive maintenance and reactive repairs across regional facilities for a listed 60-month term. Questions close December 14 at noon ET. The equipment schedule and number of vendors are not confirmed in the public summary.",
+        "source_date": "2026-12-04",
+        "date_basis": "Original publication date in official tender portal or its publisher index",
+        "stage": "Open public services tender",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "secondary_public_evidence": null
+    },
+    {
+      "id": "peel-tender:2026-275t",
+      "title": "Peel recycling and curing facility pumping station upgrades",
+      "current_status": "Open public tender",
+      "buyer_or_project_contact": "Peel Procurement general line 905-791-7800; procurement@peelregion.ca. Use the portal for solicitation questions.",
+      "contact_source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ede7a570-df40-40b7-9027-a2aa02eb1cc5",
+      "bid_deadline": "December 18, 2026, noon ET",
+      "observed": {
+        "source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ede7a570-df40-40b7-9027-a2aa02eb1cc5",
+        "source_project_id": "2026-275T",
+        "address": "Heart Lake Community Recycling Centre and Peel Curing Facility",
+        "scope": "Upgrade pumping stations at two facilities while keeping operations running. Questions close December 14 at noon ET. Specific pump and controls quantities, service continuity requirements and construction limits should be verified in the bid package.",
+        "source_date": "2026-11-23",
+        "date_basis": "Original publication date in official tender portal or its publisher index",
+        "stage": "Open public tender",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "secondary_public_evidence": null
+    },
+    {
+      "id": "york-tender:rfp-3870-26",
+      "title": "York Region standby generator maintenance",
+      "current_status": "Open public services RFP",
+      "buyer_or_project_contact": "Kim Froats (Kim.Froats@york.ca) is listed for accommodation requests. York general procurement line: 1-877-464-9675. Submit bid questions through the portal.",
+      "contact_source_url": "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/40670530-fb6f-43c5-9399-38f128e8a0be",
+      "bid_deadline": "December 14, 2026, 1:00 p.m. ET",
+      "observed": {
+        "source_url": "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/40670530-fb6f-43c5-9399-38f128e8a0be",
+        "source_project_id": "RFP-3870-26",
+        "address": "Various regional facilities; equipment and sites in bid package",
+        "scope": "Five years of standby generator inspection, testing, preventive maintenance and emergency and demand repairs. A digital bid bond of at least 10% is required. No site meeting; formal questions closed December 7 at 5 p.m. ET.",
+        "source_date": "2026-11-20",
+        "date_basis": "Original publication date in official tender portal or its publisher index",
+        "stage": "Open public services RFP",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "secondary_public_evidence": "https://www.york.ca/business/doing-business-york-region"
+    }
+  ]
+}
