@@ -70,6 +70,56 @@ def cards(rows):
         return "<p>No matching approved record in the current opportunity release. This does not mean there are no projects in this market. Check the live board for new research.</p>"
     return '<div class="seo-grid">' + "".join(f'<article class="seo-card"><p class="seo-eyebrow">{esc(r["city"])} · {esc(r["source_date"])}</p><h3>{link(project_path(r),r["title"])}</h3><p>{esc(r["scope"])}</p><p><strong>Stage:</strong> {esc(r.get("stage"))}</p></article>' for r in rows) + '</div>'
 
+# Explicit editorial histories for exact approved record IDs. Dates are source
+# events, not inferred dates or automated private-register identity matches.
+LIFECYCLE_HISTORY = {
+    "infrastructure-ontario:north-york-general-patient-care-tower-selection": [
+        ("2025-01-06", "Qualifications requested", "https://www-prod.infrastructureontario.ca/en/what-we-do/projectssearch/north-york-general-hospital-patient-care-tower/"),
+        ("2025-08-28", "Proposals invited", "https://www-prod.infrastructureontario.ca/en/what-we-do/projectssearch/north-york-general-hospital-patient-care-tower/"),
+        ("2026-03-05", "Proposal submission closed", "https://www-prod.infrastructureontario.ca/en/what-we-do/projectssearch/north-york-general-hospital-patient-care-tower/"),
+    ],
+    "infrastructure-ontario:ontario-line-egs-target-price": [
+        ("2024-02", "Trillium Guideway Partners selected for the development phase", "https://www.infrastructureontario.ca/en/news-and-media/news/subway-ontario-line-elevated-guideway-and-stations/agreement-signed-for-ontario-line-elevated-guideway-and-stations/"),
+    ],
+}
+
+def evidence(url, label):
+    if not url or not url.startswith("https://"):
+        return ""
+    return '<a href="' + esc(url) + '" rel="noopener noreferrer">' + esc(label) + '</a>'
+
+def lifecycle_dossiers(rows, release_ids):
+    """Only approved named non-tender records; no raw private research imported."""
+    items = [r for r in rows if r.get("company") and not r.get("bid_deadline")
+             and not r.get("stage","").lower().startswith(("open ", "restricted "))]
+    if not items:
+        return "<p>No named non-tender project briefs approved yet.</p>"
+    def facts(r):
+        contact = (r.get("public_contact") if r["id"] in release_ids and r.get("contact_source_url") else None)
+        contact_html = (esc(contact) + " · " + evidence(r["contact_source_url"], "Contact source")
+                        if contact else "Named contact or current business route not verified.")
+        events = [(r["source_date"], r.get("stage") or "Source milestone", r["source_url"])]
+        events += [event for event in LIFECYCLE_HISTORY.get(r["id"], []) if event[0] < r["source_date"]]
+        timeline = "".join('<li><time>' + esc(d) + '</time><span>' + esc(event) + ' · ' + evidence(url,"Source") + '</span></li>'
+                           for d,event,url in sorted(events, reverse=True))
+        value = ""
+        if r.get("project_value_cad") is not None and r.get("project_value_basis"):
+            value = f'<dt>Reported investment / contract</dt><dd>CAD {r["project_value_cad"]:,} — {esc(r["project_value_basis"])}</dd>'
+        return (f'<article class="lc-dossier"><header><p class="seo-eyebrow">Latest recorded milestone · {esc(r["source_date"])}</p>'
+                f'<h3>{esc(r["company"])}</h3><p class="lc-project">{link(project_path(r),r["title"])}</p>'
+                f'<p>{esc(r["city"])} · {esc(r.get("address") or "Exact site not established")}</p></header>'
+                f'<dl class="lc-facts"><dt>Current recorded stage</dt><dd>{esc(r.get("stage") or "Not established")}</dd>{value}'
+                f'<dt>What changed / confirmed scope</dt><dd>{esc(r["scope"])}</dd>'
+                f'<dt>Public business contact</dt><dd>{contact_html}<br>Verify current role; purchasing authority is not confirmed.</dd>'
+                f'<dt>Next supplier action</dt><dd>{esc(r.get("supplier_follow_up") or "Verify next milestone and procurement route with the original source.")}</dd>'
+                f'<dt>Outstanding packages</dt><dd>{esc(r.get("procurement_value_status") or "No separate open supplier package verified.")}</dd></dl>'
+                f'<h4>Recorded lifecycle history</h4><ol class="lc-timeline">{timeline}</ol>'
+                + ('<p class="lc-note">Only one dated milestone established so far; earlier history still requires research.</p>' if len(events)==1 else '')
+                + '<p class="lc-note">Dated evidence, not a live RFQ. ' + evidence(r["source_url"],"Original project source") + '</p></article>')
+    # Put fully investigated multi-event dossiers first, then newest named updates.
+    items.sort(key=lambda r:(r["id"] in LIFECYCLE_HISTORY, r["source_date"],r["id"]), reverse=True)
+    return '<div class="lc-dossiers">' + "".join(facts(r) for r in items) + '</div>'
+
 def generate(out, today=None):
     validate_publication()
     today = today or dt.datetime.now(ZoneInfo("America/Toronto")).date()
@@ -111,16 +161,13 @@ def generate(out, today=None):
         write(path,title,guide,body,[("","Home"),("research.html","Research directory"),(path,city)])
     archive_body = '<p class="seo-eyebrow">DATED ONTARIO RESEARCH</p><h1>Ontario project research archive</h1><p>Historical source-linked records, not a list of open bids or current supplier opportunities. Dates and stages refer to the original research; verify current status before acting.</p><h2>Historical project briefs</h2>' + (cards(historical_rows) if historical_rows else "<p>No historical records currently approved for display.</p>") + '<p>' + link("opportunities.html","Browse current opportunities") + '</p>'
     write("project-archive.html","Ontario project research archive","Historical, source-linked Ontario commercial and industrial project research.",archive_body,[("","Home"),("research.html","Research directory"),("project-archive.html","Project archive")])
-    lifecycle_examples = ROOT / "lifecycle_examples.html"
-    lifecycle_body = '<p class="seo-eyebrow">ONTARIO INDUSTRIAL &amp; COMMERCIAL INTELLIGENCE</p><h1>Project lifecycles</h1><p class="seo-lead">Follow dated investment announcements, approvals, procurement milestones, awards, construction and maintenance signals. These are approved source-linked briefs, not a claim that every project has a complete lifecycle or an open supplier package.</p><p>' + link("opportunities.html","View active procurement separately") + '</p><h2>Approved project and milestone briefs</h2>' + cards(archive_rows)
-    if lifecycle_examples.is_file():
-        lifecycle_body += '<h2>Industrial watchlist and sample briefs</h2>' + lifecycle_examples.read_text(encoding="utf-8")
-    lifecycle_body += '<p>' + link("project-archive.html","Browse the historical archive") + '</p>'
-    write("project-lifecycles.html","Ontario industrial and commercial project lifecycles","Dated investment, development, awards and equipment intelligence across Ontario; separate from live procurement.",lifecycle_body,[("","Home"),("project-lifecycles.html","Project lifecycles")])
+    release_ids = {r["id"] for r in feed["records"]}
+    lifecycle_body = '<p class="seo-eyebrow">ONTARIO INDUSTRIAL &amp; COMMERCIAL INTELLIGENCE</p><h1>Project lifecycle intelligence</h1><p class="seo-lead">Named investments and projects, their latest documented developments, business contacts and what suppliers should verify next. Dates refer to recorded source milestones, not necessarily recent changes.</p><p>' + link("opportunities.html","Live procurement") + ' · ' + link("project-archive.html","All dated research and past tenders") + '</p><h2>Named project dossiers</h2>' + lifecycle_dossiers(archive_rows, release_ids)
+    write("project-lifecycles.html","Ontario industrial and commercial project lifecycles","Named project updates, documented milestones, public business contacts and supplier next steps.",lifecycle_body,[("","Home"),("project-lifecycles.html","Project lifecycles")])
     for r in archive_rows:
         path=project_path(r)
-        title=r["title"]+" — "+r["city"]
-        facts=[("Source date",r["source_date"]),("Stage",r.get("stage")),("Organization mentioned",r.get("company")),("Project address",r.get("address")),("Public contact",r.get("public_contact") if r["id"] in active_ids else None),("Bid deadline",r.get("bid_deadline") if r["id"] in active_ids else None),("Supplier follow-up",r.get("supplier_follow_up") if r["id"] in active_ids else None),("Equipment signal",r.get("equipment_quantity_summary")),("Procurement value",r.get("procurement_value_status"))]
+        title=(r.get("company")+" — " if r.get("company") else "")+r["title"]+" — "+r["city"]
+        facts=[("Source date",r["source_date"]),("Stage",r.get("stage")),("Organization mentioned",r.get("company")),("Project address",r.get("address")),("Public contact",r.get("public_contact") if r["id"] in release_ids and r.get("contact_source_url") else None),("Bid deadline",r.get("bid_deadline") if r["id"] in active_ids else None),("Supplier follow-up",r.get("supplier_follow_up") if r["id"] in release_ids else None),("Equipment signal",r.get("equipment_quantity_summary")),("Procurement value",r.get("procurement_value_status"))]
         # Render only source-reviewed release fields, never internal lifecycle guesses.
         for key, basis, label, unit in (
             ("project_value_cad", "project_value_basis", "Reported project value", "CAD"),
@@ -134,7 +181,7 @@ def generate(out, today=None):
         facts.append(("Date meaning", r.get("date_basis")))
         dl="".join(f"<dt>{esc(k)}</dt><dd>{esc(v)}</dd>" for k,v in facts if v)
         source='<a href="'+esc(r["source_url"])+'" rel="noopener noreferrer">Original public source</a>'
-        if r["id"] in active_ids and r.get("contact_source_url"):
+        if r["id"] in release_ids and r.get("contact_source_url"):
             source += ' · <a href="' + esc(r["contact_source_url"]) + '" rel="noopener noreferrer">Public contact source</a>'
         status_notice = "Historical research: this dated project brief is outside the live procurement selection. Its deadline or stage may have changed." if r["id"] not in active_ids else "Current opportunity-board research: verify its original source and current purchasing status."
         body=f'<p class="seo-eyebrow">PUBLIC RESEARCH BRIEF · {esc(r["source_date"])}</p><h1>{esc(title)}</h1><p class="seo-lead">{esc(r["scope"])}</p><p class="seo-notice">{esc(status_notice)} This is a dated research brief, not a confirmed open supplier package. Verify current status with the source before acting.</p><h2>Project information</h2><dl class="seo-facts">{dl}</dl><h2>Evidence and next steps</h2><p>{source}. Buyer authority and unawarded supplier scope are not confirmed unless explicitly supported by the source.</p><p>{link("opportunities.html","View current opportunities")} · {link("research.html","Browse industry and city research")} · {link("project-archive.html","Historical project archive")}</p>'
