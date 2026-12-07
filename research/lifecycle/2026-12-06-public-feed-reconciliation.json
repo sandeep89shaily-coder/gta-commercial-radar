@@ -1,0 +1,128 @@
+{
+  "as_of": "2026-12-06",
+  "baseline": "website/data/opportunities.json",
+  "baseline_inventory": 78,
+  "baseline_recent_dec_2_to_6": 39,
+  "baseline_minimum": 50,
+  "conversation_candidates": 50,
+  "known_existing_public_matches": [
+    {
+      "sequence": 5,
+      "id": "infrastructure-ontario:north-york-general-patient-care-tower-selection"
+    },
+    {
+      "sequence": 12,
+      "id": "feddev-peel-20261204:van-der-graaf"
+    },
+    {
+      "sequence": 13,
+      "id": "feddev-peel-20261204:tsubaki"
+    },
+    {
+      "sequence": 14,
+      "id": "feddev-peel-20261204:mtd-metro"
+    },
+    {
+      "sequence": 15,
+      "id": "feddev-peel-20261204:produce-counter"
+    },
+    {
+      "sequence": 16,
+      "id": "corporate:hitachi-guelph-fleet-manufacturing"
+    },
+    {
+      "sequence": 25,
+      "id": "kawartha-lakes-tender:2027-007-cq"
+    },
+    {
+      "sequence": 30,
+      "id": "tcdsb-tender:t-011-27"
+    },
+    {
+      "sequence": 32,
+      "id": "feddev-peel-20261204:as-precision"
+    },
+    {
+      "sequence": 33,
+      "id": "feddev-peel-20261204:cube"
+    },
+    {
+      "sequence": 34,
+      "id": "feddev-peel-20261204:temspec"
+    }
+  ],
+  "repeated_candidate": {
+    "sequence": 35,
+    "name": "Avion Technologies",
+    "note": "Already exists in internal Peel industrial equipment review part 2; not found in current approved feed. Reconcile against earlier research, not a new discovery."
+  },
+  "reverified_tenders": [
+    {
+      "sequence": 36,
+      "reference": "P2026-18",
+      "name": "Mannheim WTP DAF equipment supply",
+      "source_date": "2026-11-18",
+      "date_basis": "Official platform index",
+      "deadline": "2026-12-22 14:00 ET",
+      "questions": "2026-12-15 16:00 ET",
+      "scope": "Three dissolved-air flotation trains and associated equipment.",
+      "contact": "Alex Albrecht, AAlbrecht@regionofwaterloo.ca; Region general line 519-575-4400, not direct phone. Formal tender channel is authoritative.",
+      "source": "https://regionofwaterloo.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/d55a6180-922f-44f9-b47d-67ca45871e75",
+      "date_source": "https://opportunities.bidsandtenders.com/?dir=DESC&page=4&pageSize=50&sort=Organization&status=Open",
+      "phone_source": "https://www.regionofwaterloo.ca/government-and-council/contact-us/"
+    },
+    {
+      "sequence": 37,
+      "reference": "RFP2026-9",
+      "name": "Clarington facility assessments",
+      "source_date": "2026-11-17",
+      "date_basis": "Official platform index; third-party mirror conflicts",
+      "deadline": "2026-12-21 14:00 ET",
+      "questions": "2026-12-15 12:00 ET",
+      "scope": "Condition, electrical load and decarbonization studies for 40 municipal facilities.",
+      "contact": "Toni Anderson, tanderson@clarington.net, 905-623-3379 ext 2210; contact in notice of intended procurement and indexed RFP.",
+      "source": "https://clarington.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/af5e1f6f-19d7-4416-9a9a-72e533f22d06",
+      "contact_source": "https://clarington.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/d5c5640a-ba00-45e0-b894-56e1c6a68003",
+      "date_source": "https://opportunities.bidsandtenders.com/?dir=DESC&page=23&pageSize=25&sort=BidType&status=Open"
+    },
+    {
+      "sequence": 17,
+      "reference": "LOI-WWW-2026-759",
+      "name": "Oxford County SCADA integrator qualification",
+      "source_date": "2026-11-23",
+      "deadline": "2026-12-18 14:00 ET",
+      "questions": "2026-12-15 12:00 ET",
+      "scope": "Water and wastewater SCADA integrator qualification for 2027-2029.",
+      "contact": "Mackenzie Schultz, mschultz@oxfordcounty.ca, technical services contact from master-plan site; not verified tender buyer. Formal questions through portal.",
+      "source": "https://oxfordcounty.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/23b67a1d-2ab4-4733-be45-45ae32b0e3cb",
+      "contact_source": "https://speakup.oxfordcounty.ca/wwwmp"
+    }
+  ],
+  "new_funding_cohort": {
+    "sequences": [
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "source_date": "2026-12-04",
+    "source": "https://news.ontario.ca/en/release/1008360/ontario-invests-more-than-11-million-to-advance-hydrogen-innovation-across-the-province",
+    "status": "Official funding announcement verified; buyer and open procurement package not verified. Hold for contact and identity reconciliation.",
+    "additional_contact": {
+      "name": "Wendy Franks",
+      "role": "CEO, Canadian Power-to-X Partners",
+      "email": "info@canadianptx.com",
+      "source": "https://www.canadianptx.com/contact",
+      "limitation": "General corporate email, not named purchasing address; phone not verified."
+    }
+  },
+  "publication_status": "REVIEW_ONLY",
+  "limitations": [
+    "No full lifecycle register deduplication completed; public feed comparison is not the full register.",
+    "Current public-feed validator selects freshest records and only enough older records to meet floor; November tenders may be valid but not visible in current 50.",
+    "Do not re-date older tender listings as newly published.",
+    "No production files or approvals changed. Live data URL inaccessible during check.",
+    "Review remaining candidates against original sources, buyer/contact requirements, addenda and record-specific proof before release."
+  ]
+}
