@@ -6,6 +6,7 @@ on:
       - 'website/lifecycle-dashboard.js'
       - 'website/seo.css'
       - 'website/index.html'
+      - 'website/app.js'
       - 'website/opportunities.html'
       - 'website/opportunities.js'
       - 'website/validate_public_feed.py'
@@ -34,4 +35,5 @@ jobs:
       - run: python -m unittest discover -s tests -p test_marketing_website.py
       - run: python -m unittest discover -s tests -p test_public_opportunities_website.py
       - run: node --check website/lifecycle-dashboard.js
+      - run: node --check website/app.js
       - run: python website/build_seo_pages.py --out "${{ runner.temp }}/comintel-archive-preview"

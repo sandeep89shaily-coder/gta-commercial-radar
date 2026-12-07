@@ -64,7 +64,7 @@
         <a href="./research.html">Industry Intelligence</a>
         <a href="#solutions">Who it's for</a>
         <a href="#report">What you get</a>
-        <a href="#sample" class="nav-button">Request sample <span aria-hidden="true">↗</span></a>
+        <a href="./request-sample.html" class="nav-button">Request sample <span aria-hidden="true">↗</span></a>
         <a href="#contact" class="nav-contact">Contact</a>
       </nav>
     </div>
@@ -108,7 +108,7 @@
           <span class="op-empty-symbol" aria-hidden="true">⌁</span>
           <h3 id="op-empty-title">No public opportunities in this window yet</h3>
           <p id="op-empty-description">Only explicitly reviewed, source-linked records are shown here. New findings will appear when the next briefing is published.</p>
-          <a href="#sample">Request a research sample <span aria-hidden="true">↗</span></a>
+          <a href="./request-sample.html">Request a research sample <span aria-hidden="true">↗</span></a>
           <div class="op-demo-dossier" aria-label="Illustrative dossier format, not a current opportunity">
             <div class="op-demo-thumb"><span>DEMO FORMAT<br>ONLY</span><i aria-hidden="true"></i></div>
             <div><span class="op-demo-overline">ILLUSTRATIVE PROJECT RESEARCH · NOT A LIVE LEAD</span><h4>Proposed industrial facility expansion</h4><p>Illustrative Ontario location · Manufacturing / industrial<br>Possible new production space and building-service requirements.</p><div class="op-demo-details"><span>PLANNING-STAGE EXAMPLE</span><span>PURCHASING UNCONFIRMED</span></div></div>
@@ -312,7 +312,7 @@
           <div class="contact-mini"><span aria-hidden="true">✓</span> Research suited to your trade or service</div>
           <div class="contact-mini"><span aria-hidden="true">✓</span> Source and uncertainty clearly identified</div>
         </div>
-        <form class="sample-form" id="sample-form" novalidate>
+        <form class="sample-form" id="sample-form" novalidate method="post">
           <p class="form-overline">SAMPLE REPORT REQUEST</p>
           <h3>What are you looking for?</h3>
           <label for="lead-email">Work email *</label>
@@ -321,15 +321,15 @@
           <select id="lead-sector" name="sector"><option value="General commercial intelligence">Select a sector</option><option>Industrial equipment</option><option>HVAC / mechanical</option><option>Electrical</option><option>Security / fire systems</option><option>Insurance</option><option>Facility services</option><option>Other</option></select>
           <label for="lead-market">Area of interest</label>
           <select id="lead-market" name="market"><option>Southern Ontario</option><option>Toronto</option><option>Peel Region</option><option>Halton Region</option><option>York Region</option><option>Durham Region</option><option>Waterloo Region</option><option>Hamilton</option></select>
-          <button class="btn btn-main submit-btn" type="submit">Request example by email <span aria-hidden="true">↗</span></button>
+          <button class="btn btn-main submit-btn" type="submit" disabled>Prepare email request <span aria-hidden="true">↗</span></button>
           <p id="request-feedback" class="feedback" role="status" aria-live="polite"></p>
-          <p class="form-disclosure">This opens an email draft in your email app; please press Send there. The website does not automatically store your address or send a download. We'll reply through email.</p>
-        </form>
+          <div id="request-draft" hidden><label for="request-message">Prepared request (copy if your email app does not open)</label><textarea id="request-message" rows="8" readonly></textarea><button type="button" id="request-copy">Copy request text</button></div><p class="form-disclosure">This opens an email draft in your email app; please press Send there. The website does not automatically store your address or send a download. If your email app does not open, copy the prepared request and send it to info@comintel.ca.</p>
+        <noscript><p>JavaScript is disabled. Use the direct email link instead.</p></noscript><p class="sample-direct">Prefer email? <a href="mailto:info@comintel.ca?subject=ComIntel%20sample%20report%20request">Email info@comintel.ca directly</a>, or copy the address into your webmail.</p></form>
       </div>
     </section>
   </main>
   <footer class="footer">
-    <div class="wrap footer-top" id="contact"><div><a href="#top" class="footer-brand">COMINTEL<span>.</span></a><p>Commercial &amp; industrial development research<br>for suppliers in Southern Ontario.</p></div><div class="footer-links"><a href="./research.html">Research by industry and city</a><a href="#report">What you get</a><a href="./opportunities.html">Opportunities</a><a href="./project-lifecycles.html">Project Lifecycles</a><a href="#solutions">Industries</a><a href="#sample">Sample report</a><a href="mailto:info@comintel.ca?subject=ComIntel%20inquiry">info@comintel.ca</a><a href="tel:+16473549898">647-354-9898</a></div></div>
+    <div class="wrap footer-top" id="contact"><div><a href="#top" class="footer-brand">COMINTEL<span>.</span></a><p>Commercial &amp; industrial development research<br>for suppliers in Southern Ontario.</p></div><div class="footer-links"><a href="./research.html">Research by industry and city</a><a href="#report">What you get</a><a href="./opportunities.html">Opportunities</a><a href="./project-lifecycles.html">Project Lifecycles</a><a href="#solutions">Industries</a><a href="./request-sample.html">Sample report</a><a href="mailto:info@comintel.ca?subject=ComIntel%20inquiry">info@comintel.ca</a><a href="tel:+16473549898">647-354-9898</a></div></div>
     <div class="wrap footer-bottom"><span>© <span id="year">2026</span> ComIntel · comintel.ca</span><span>ComIntel.ca · Research is subject to source availability and verification. No guaranteed open tenders or purchasing authority.</span></div>
   </footer>
   <script src="./app.js" defer></script>

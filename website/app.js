@@ -6,6 +6,21 @@
 
   var form = document.getElementById("sample-form");
   if (!form) return;
+  var submit = form.querySelector('button[type="submit"]');
+  if (submit) submit.disabled = false;
+  var draft = document.getElementById("request-draft");
+  var message = document.getElementById("request-message");
+  var copy = document.getElementById("request-copy");
+  var feedback = document.getElementById("request-feedback");
+  if (copy && message && feedback) copy.addEventListener("click", async function () {
+    try {
+      await navigator.clipboard.writeText(message.value);
+      feedback.textContent = "Request text copied. Paste it into an email to info@comintel.ca and send it.";
+    } catch (_) {
+      message.focus(); message.select();
+      feedback.textContent = "Request text selected. Copy it manually and email info@comintel.ca.";
+    }
+  });
   form.addEventListener("submit", function (event) {
     event.preventDefault();
     var emailField = document.getElementById("lead-email");
@@ -39,7 +54,11 @@
     ].join("\n");
     var mailto = "mailto:info@comintel.ca?subject=" +
       encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-    feedback.textContent = "Your email application should open with a draft. Please press Send there to complete your request; nothing has been submitted automatically.";
+    if (message && draft) {
+      message.value = "Subject: " + subject + "\n\n" + body;
+      draft.hidden = false;
+    }
+    feedback.textContent = "Your email application should open with a draft. Please press Send there to complete your request; nothing has been submitted automatically. If no email app opens, copy the text below and send it to info@comintel.ca.";
     window.location.href = mailto;
   });
 })();
