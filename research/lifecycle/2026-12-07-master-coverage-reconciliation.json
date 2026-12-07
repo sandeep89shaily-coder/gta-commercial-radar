@@ -1,0 +1,3563 @@
+{
+  "as_of": "2026-12-07",
+  "scope": "Repository-first reconciliation of all permanent IDs; selected lifecycle research files and captures read. This is a coverage locator, not verification of source claims or commercial completeness.",
+  "index_count": 231,
+  "distinct_ids": 231,
+  "counts": {
+    "REVIEW_FILE_LOCATED": 208,
+    "DETAILED_FILE_NOT_LOCATED_IN_CHECKED_SET": 8,
+    "PRIOR_AUDIT_NEEDS_ENRICHMENT": 15
+  },
+  "remaining_ids": [
+    "LC-005",
+    "LC-011",
+    "LC-019",
+    "LC-096",
+    "LC-097",
+    "LC-098",
+    "LC-099",
+    "LC-100",
+    "LC-178",
+    "LC-179",
+    "LC-180",
+    "LC-181",
+    "LC-182",
+    "LC-183",
+    "LC-184",
+    "LC-185",
+    "LC-186",
+    "LC-187",
+    "LC-188",
+    "LC-194",
+    "LC-196",
+    "LC-197",
+    "LC-198"
+  ],
+  "limitations": [
+    "Not an exhaustive scan of every archive or private original 100-project report. Original workbook located in Library but row-level retrieval unsuccessful. Local archive intentionally git-ignored per docs/industrial-lifecycle-baseline.md; no private data reproduced.",
+    "145 target batch IDs include 10 references to previous investigations; counts are based on unique index IDs, not additive prior tally.",
+    "Research file existence is not primary-source verification, live tender or confirmed buyer. Recent batch assertions need source verification before publication.",
+    "Potential phase/asset overlaps require manual reconciliation; no automatic merges. Review Hydro One Red Lake completed line versus development disclosure, Longwood–Lakeshore scope, LC-118 versus LC-144, LC-113 versus LC-134, and same-town Fort Frances records."
+  ],
+  "publication": false,
+  "entries": [
+    {
+      "id": "LC-001",
+      "name": "Ford Canada",
+      "location": "Oakville",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-deep-research-batch-2.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        },
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-industrial-batch-4.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-002",
+      "name": "Honda",
+      "location": "Alliston",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-deep-research-batch-3.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        },
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-industrial-batch-4.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-003",
+      "name": "Hitachi Energy",
+      "location": "London",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        },
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-industrial-batch-4.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-004",
+      "name": "Concast Pipe",
+      "location": "Oakville",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-procurement-enrichment-batch-3.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-005",
+      "name": "Tempel Canada",
+      "location": "Burlington",
+      "coverage": "DETAILED_FILE_NOT_LOCATED_IN_CHECKED_SET",
+      "matches": [
+        {
+          "file": "config/lifecycle_50.json",
+          "status": "BASELINE_INDEX_ONLY_IN_CHECKED_FILES",
+          "notes": "Original private workbook located in Library; not read at row level in this reconciliation."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-006",
+      "name": "New port facility",
+      "location": "Sault Ste. Marie",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-industrial-batch-4.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-007",
+      "name": "Generation Mining",
+      "location": "Marathon",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-008",
+      "name": "Tenaris",
+      "location": "Sault Ste. Marie",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-deep-research-batch-4.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-009",
+      "name": "Sunrise Farms",
+      "location": "Woodstock",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-deep-research-batch-4.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-010",
+      "name": "Ross Video",
+      "location": "Ottawa / Iroquois",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-deep-research-batch-4.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-011",
+      "name": "SEKISUI",
+      "location": "Burlington",
+      "coverage": "DETAILED_FILE_NOT_LOCATED_IN_CHECKED_SET",
+      "matches": [
+        {
+          "file": "config/lifecycle_50.json",
+          "status": "BASELINE_INDEX_ONLY_IN_CHECKED_FILES",
+          "notes": "Original private workbook located in Library; not read at row level in this reconciliation."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-012",
+      "name": "Massilly North America",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-01-17.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-013",
+      "name": "Lee Li",
+      "location": "Mississauga",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-01-17.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-014",
+      "name": "AtomVie",
+      "location": "Hamilton",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-deep-research-batch-3.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-015",
+      "name": "Vianode",
+      "location": "St. Thomas",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-deep-research-batch-2.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-016",
+      "name": "Chapman's",
+      "location": "Markdale",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-01-17.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-017",
+      "name": "Northern Transformer",
+      "location": "Innisfil",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-018",
+      "name": "Electra Battery Materials",
+      "location": "Temiskaming Shores",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-deep-research-batch-2.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-019",
+      "name": "Sandvik",
+      "location": "Sudbury",
+      "coverage": "DETAILED_FILE_NOT_LOCATED_IN_CHECKED_SET",
+      "matches": [
+        {
+          "file": "config/lifecycle_50.json",
+          "status": "BASELINE_INDEX_ONLY_IN_CHECKED_FILES",
+          "notes": "Original private workbook located in Library; not read at row level in this reconciliation."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-020",
+      "name": "Asahi Kasei",
+      "location": "Port Colborne",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-deep-research-batch-3.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-021",
+      "name": "Daybar Industries",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-022",
+      "name": "Oxygen8 Solutions",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-023",
+      "name": "Dy-Tech",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-024",
+      "name": "Nelson Industrial",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-025",
+      "name": "OFGO Studio",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-01-17.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-026",
+      "name": "Exco Engineering",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-027",
+      "name": "SinaLite",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-01-17.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-028",
+      "name": "Pulp Moulded Products",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-029",
+      "name": "Maxxit Systems",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-030",
+      "name": "APS Metal Industries",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-01-17.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-031",
+      "name": "ICON Digital Productions",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-01-17.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-032",
+      "name": "Future Steel Buildings",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-01-17.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-033",
+      "name": "Rapid Aid",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-01-17.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-034",
+      "name": "Brannon Steel",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-035",
+      "name": "Sierra Custom Foods",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-01-17.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-036",
+      "name": "Dascan Industrial Controls",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-01-17.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-037",
+      "name": "Feature Foods",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-01-17.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-038",
+      "name": "Metelix Products",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-01-17.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-039",
+      "name": "Technical Steel",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-01-17.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-040",
+      "name": "Canada Smoked Fish",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-01-17.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-041",
+      "name": "Scapa Tapes",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-01-17.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-042",
+      "name": "Continental Conveyor",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-01-17.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-043",
+      "name": "Soluroc Cobourg",
+      "location": "Cobourg",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-18-34.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-044",
+      "name": "Grayler Metals",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-18-34.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-045",
+      "name": "Kawartha Metals",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-18-34.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-046",
+      "name": "Max Aicher",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-18-34.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-047",
+      "name": "Whitebird / Moyy",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-18-34.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-048",
+      "name": "Hooper Welding",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-18-34.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-049",
+      "name": "Canadian Metal Buildings",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-18-34.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-050",
+      "name": "Superior Radiant Products",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-18-34.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-051",
+      "name": "Brentwood Classics",
+      "location": "Concord, Vaughan",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-18-34.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-052",
+      "name": "Niko Apparel Systems",
+      "location": "Hamilton",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-18-34.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-053",
+      "name": "Dieform Automation",
+      "location": "Mississauga",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-18-34.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-054",
+      "name": "Rawcology",
+      "location": "Etobicoke / Niagara partner",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-18-34.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-055",
+      "name": "Fowler Metal Industries",
+      "location": "Burford",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-18-34.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-056",
+      "name": "Ranfar Steel",
+      "location": "Courtice",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-18-34.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-057",
+      "name": "Qualified Metal Fabricators",
+      "location": "Etobicoke",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-18-34.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-058",
+      "name": "Canada Steel Corporation",
+      "location": "Brantford",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-18-34.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-059",
+      "name": "MAS Precision Parts",
+      "location": "Woodbridge, Vaughan",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-18-34.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-060",
+      "name": "Ricci Food Group",
+      "location": "Etobicoke",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-061",
+      "name": "Bock North America",
+      "location": "Cambridge",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-062",
+      "name": "Blade Air",
+      "location": "Scarborough / North York",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-063",
+      "name": "Merit Precision",
+      "location": "Peterborough",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-064",
+      "name": "Benmet Steel & Metal",
+      "location": "Guelph",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-065",
+      "name": "Cello Products",
+      "location": "Cambridge",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-066",
+      "name": "CABN",
+      "location": "Brockville",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-067",
+      "name": "Emtek Processed Alloys",
+      "location": "Cambridge",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-068",
+      "name": "Automation Design and Installation",
+      "location": "Stoney Creek",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-069",
+      "name": "Armour Alloys",
+      "location": "Cambridge",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-070",
+      "name": "Promart Industrial Products",
+      "location": "Sarnia",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-071",
+      "name": "FELLFAB",
+      "location": "Hamilton",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-072",
+      "name": "Biederman Enterprises",
+      "location": "Dundas",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-073",
+      "name": "VueReal",
+      "location": "Waterloo",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-074",
+      "name": "Navitas Vehicle Systems",
+      "location": "Waterloo",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-075",
+      "name": "Trylon TSF",
+      "location": "Elmira",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-076",
+      "name": "Walters Inc.",
+      "location": "Princeton; Hamilton headquarters",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-077",
+      "name": "Corwin Metal Products",
+      "location": "North York",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-078",
+      "name": "SLACAN Industries",
+      "location": "Brantford",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-079",
+      "name": "XLTool",
+      "location": "Kitchener",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-080",
+      "name": "NV Piping Systems",
+      "location": "Cambridge",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-081",
+      "name": "Canada Perforating",
+      "location": "Fort Erie",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-082",
+      "name": "Bernie McGlynn Lumber",
+      "location": "Mildmay",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-083",
+      "name": "CMI Heavy Industries",
+      "location": "Stevensville",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-084",
+      "name": "VTR Feeder Solutions",
+      "location": "Grimsby",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-085",
+      "name": "AlumaPower",
+      "location": "Sarnia",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-086",
+      "name": "Valbruna ASW",
+      "location": "Welland",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-087",
+      "name": "Accuenergy Canada",
+      "location": "Toronto",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-088",
+      "name": "Canadian Strategic Missions",
+      "location": "Waterloo",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-089",
+      "name": "Ostia Sciences",
+      "location": "Toronto",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-090",
+      "name": "A. Berger",
+      "location": "Brampton",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-091",
+      "name": "Eclipse Automation",
+      "location": "Cambridge",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-092",
+      "name": "Koolatron",
+      "location": "Brantford",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-093",
+      "name": "EnerQuest",
+      "location": "Harrow",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-094",
+      "name": "Mariposa Dairy",
+      "location": "Lindsay",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-095",
+      "name": "Ascension Automation Solutions",
+      "location": "Cambridge",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+          "status": "TARGETED_REVIEW",
+          "notes": "Related procurement follow-up file exists; detailed fields not audited for completeness in this pass."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-096",
+      "name": "Daiken",
+      "location": "Huntsville",
+      "coverage": "DETAILED_FILE_NOT_LOCATED_IN_CHECKED_SET",
+      "matches": [],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-097",
+      "name": "Siemens Canada",
+      "location": "Oakville",
+      "coverage": "DETAILED_FILE_NOT_LOCATED_IN_CHECKED_SET",
+      "matches": [],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-098",
+      "name": "Hammond Manufacturing",
+      "location": "Fergus and Guelph",
+      "coverage": "DETAILED_FILE_NOT_LOCATED_IN_CHECKED_SET",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-conversation-series-crosswalk-36-100.json",
+          "status": "CROSSWALK_ONLY_IN_CHECKED_FILES",
+          "notes": "Index mapping is not proof of detailed research."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-099",
+      "name": "Coca-Cola Canada Bottling",
+      "location": "Brampton",
+      "coverage": "PRIOR_AUDIT_NEEDS_ENRICHMENT",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-ontario-food-life-sciences-audit.json",
+          "status": "PRIOR_PROJECT_AUDIT",
+          "notes": "Substantive project-specific record exists; reuse Broccolini and construction milestone; seek only missing award and buyer evidence."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-100",
+      "name": "Ferrero",
+      "location": "Brantford",
+      "coverage": "DETAILED_FILE_NOT_LOCATED_IN_CHECKED_SET",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-conversation-series-crosswalk-36-100.json",
+          "status": "CROSSWALK_ONLY_IN_CHECKED_FILES",
+          "notes": "Index mapping is not proof of detailed research."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-101",
+      "name": "Yonge North Subway Extension – stations, rail and systems",
+      "location": "Toronto/York",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-industrial-infrastructure-batch-2.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-102",
+      "name": "North York General Hospital inpatient redevelopment",
+      "location": "Toronto",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-06-toronto-infrastructure-milestone-review.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-103",
+      "name": "Oak Valley Health Uxbridge redevelopment",
+      "location": "Uxbridge",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-104",
+      "name": "Windsor Fancsy Family Hospital contract 1 diagnostic/treatment",
+      "location": "Windsor",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-105",
+      "name": "Runnymede Caledon Recovery Centre",
+      "location": "Caledon",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-106",
+      "name": "Runnymede Toronto ambulatory centre",
+      "location": "Toronto",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-107",
+      "name": "OPP modernization phase 3 part 1",
+      "location": "Various",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-108",
+      "name": "MECP–MLITSD science facility",
+      "location": "Oakville",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-109",
+      "name": "Brockville/St. Lawrence Valley correctional complex",
+      "location": "Elizabethtown-Kitley",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-110",
+      "name": "OPP detachment and Ontario Place administration/maintenance complex",
+      "location": "Toronto",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-111",
+      "name": "Windsor Fancsy Family Hospital contract 2 inpatient tower",
+      "location": "Windsor",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-112",
+      "name": "Collingwood General and Marine Hospital",
+      "location": "Collingwood",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-113",
+      "name": "SickKids Project Horizon ambulatory care tower",
+      "location": "Toronto",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-114",
+      "name": "Juravinski Hospital redevelopment",
+      "location": "Hamilton",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-115",
+      "name": "Muskoka Algonquin Healthcare redevelopment",
+      "location": "Bracebridge/Huntsville",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-116",
+      "name": "Unity Health Toronto St. Joseph's redevelopment",
+      "location": "Toronto",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-117",
+      "name": "Scarborough Birchmount redevelopment phase 1A",
+      "location": "Toronto",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-118",
+      "name": "Lakeridge broader redevelopment",
+      "location": "TBD",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-119",
+      "name": "OPP modernization phase 3 part 2",
+      "location": "Various",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-120",
+      "name": "Eastern Ontario correctional complex",
+      "location": "Kemptville",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-121",
+      "name": "St. Thomas OPP complex",
+      "location": "St. Thomas",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-122",
+      "name": "Eglinton Crosstown West airport extension",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-123",
+      "name": "Hamilton LRT stops, rail and systems",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-124",
+      "name": "Line 4 Sheppard East extension",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-125",
+      "name": "Brant Community Healthcare redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-126",
+      "name": "Hotel Dieu Shaver",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-127",
+      "name": "Kingston General Hospital redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-128",
+      "name": "Lake of the Woods District Hospital redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-129",
+      "name": "Lansdowne Children's Treatment Centre redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-130",
+      "name": "Orillia Soldiers' Memorial Hospital redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-131",
+      "name": "Royal Victoria Health Centre phase 1",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-132",
+      "name": "Southlake Regional Health Sciences phase 1",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-133",
+      "name": "Sunnybrook critical care tower",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-134",
+      "name": "SickKids Project Horizon critical care tower",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-135",
+      "name": "UHN proton beam therapy facility",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-136",
+      "name": "Waterloo Regional Health Network redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-137",
+      "name": "William Osler radiation oncology",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-138",
+      "name": "New Halton Region Courthouse",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-139",
+      "name": "Ontario emergency preparedness and response headquarters",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-140",
+      "name": "OPP Academy",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-141",
+      "name": "Ontario Police College",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-142",
+      "name": "Trillium Mississauga Peter Gilgan and Shah Family hospitals",
+      "location": "Mississauga",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+          "status": "REUSE_REFERENCE",
+          "notes": null
+        },
+        {
+          "file": "research/lifecycle/2026-12-02-hospital-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-143",
+      "name": "Trillium Gilgan Family Queensway Health Centre",
+      "location": "Toronto",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+          "status": "REUSE_REFERENCE",
+          "notes": null
+        },
+        {
+          "file": "research/lifecycle/2026-12-02-hospital-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-144",
+      "name": "Lakeridge Bowmanville Hospital",
+      "location": "Bowmanville",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+          "status": "REUSE_REFERENCE",
+          "notes": null
+        },
+        {
+          "file": "research/lifecycle/2026-12-02-hospital-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-145",
+      "name": "Ontario Place landscape and public realm",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-146",
+      "name": "Ottawa Hospital Civic campus redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-147",
+      "name": "Quinte Detention Centre",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-148",
+      "name": "Chatsworth Solar Project",
+      "location": "Chatsworth",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-149",
+      "name": "CarbonFree Fort Frances",
+      "location": "Fort Frances",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-150",
+      "name": "CarbonFree Kynoch",
+      "location": "Iron Bridge",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-151",
+      "name": "CarbonFree Rainy River",
+      "location": "Barwick",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-152",
+      "name": "Dunns Valley Solar",
+      "location": "Searchmont",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-153",
+      "name": "Elmbrook Agrivoltaics",
+      "location": "Picton",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-154",
+      "name": "Fort Frances Solar",
+      "location": "Fort Frances",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-155",
+      "name": "Golden Leaf Agrivoltaics",
+      "location": "Perth",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-156",
+      "name": "Cedar Agrivoltaics",
+      "location": "Hanover",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-157",
+      "name": "Massey Solar",
+      "location": "Massey",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-158",
+      "name": "Paradis Bay Solar",
+      "location": "North Cobalt",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-159",
+      "name": "Northern Breeze Wind Project",
+      "location": "Thunder Bay",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-160",
+      "name": "Timmins Mountjoy Solar Project",
+      "location": "Timmins",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-161",
+      "name": "Napanee Battery Energy Storage System Phase 2",
+      "location": "Bath",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+          "status": "REUSE_REFERENCE",
+          "notes": null
+        },
+        {
+          "file": "research/lifecycle/2026-12-02-energy-mining-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-162",
+      "name": "Eagle Lake Power Reserve",
+      "location": "Oxdrift",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-163",
+      "name": "Simcoe Battery Project",
+      "location": "Simcoe",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-164",
+      "name": "OPG Pickering refurbishment",
+      "location": "Pickering, Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+          "status": "REUSE_REFERENCE",
+          "notes": null
+        },
+        {
+          "file": "research/lifecycle/2026-12-02-energy-mining-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-165",
+      "name": "OPG Darlington New Nuclear Project",
+      "location": "Clarington, Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+          "status": "REUSE_REFERENCE",
+          "notes": null
+        },
+        {
+          "file": "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-166",
+      "name": "OPG Napanee gas generation expansion",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-167",
+      "name": "OPG Niagara Hydrogen Centre",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-168",
+      "name": "OPG Kakabeka Falls hydroelectric redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-169",
+      "name": "OPG R.H. Saunders refurbishment",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-170",
+      "name": "OPG Otto Holden refurbishment",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-171",
+      "name": "Hydro One Waasigan",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+          "status": "REUSE_REFERENCE",
+          "notes": null
+        },
+        {
+          "file": "research/lifecycle/2026-12-02-energy-mining-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-172",
+      "name": "Hydro One St. Clair",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+          "status": "REUSE_REFERENCE",
+          "notes": null
+        },
+        {
+          "file": "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-173",
+      "name": "Hydro One Centennial Transmission Station",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-174",
+      "name": "Hydro One Holt Transmission Station",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-175",
+      "name": "Hydro One Keith Intertie Upgrade",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+          "status": "TARGETED_REVIEW",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-176",
+      "name": "Hydro One Northeast Power Line",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+          "status": "REUSE_REFERENCE",
+          "notes": null
+        },
+        {
+          "file": "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-177",
+      "name": "Hydro One North Shore Link",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+          "status": "REUSE_REFERENCE",
+          "notes": null
+        },
+        {
+          "file": "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-178",
+      "name": "Hydro One Durham Kawartha",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "PRIOR_AUDIT_NEEDS_ENRICHMENT",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+          "status": "PRIOR_PROJECT_AUDIT",
+          "notes": "Portfolio financial/schedule records exist; deepen project-specific scope and procurement. Expansion config cites OPG PDF for Hydro One entries; correct source linkage before consolidation."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-179",
+      "name": "Hydro One Welland Thorold",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "PRIOR_AUDIT_NEEDS_ENRICHMENT",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+          "status": "PRIOR_PROJECT_AUDIT",
+          "notes": "Portfolio financial/schedule records exist; deepen project-specific scope and procurement. Expansion config cites OPG PDF for Hydro One entries; correct source linkage before consolidation."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-180",
+      "name": "Hydro One Orléans Area Reinforcement",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "PRIOR_AUDIT_NEEDS_ENRICHMENT",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+          "status": "PRIOR_PROJECT_AUDIT",
+          "notes": "Portfolio financial/schedule records exist; deepen project-specific scope and procurement. Expansion config cites OPG PDF for Hydro One entries; correct source linkage before consolidation."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-181",
+      "name": "Hydro One Longwood to Lakeshore",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "PRIOR_AUDIT_NEEDS_ENRICHMENT",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+          "status": "PRIOR_PROJECT_AUDIT",
+          "notes": "Portfolio financial/schedule records exist; deepen project-specific scope and procurement. Expansion config cites OPG PDF for Hydro One entries; correct source linkage before consolidation."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-182",
+      "name": "Hydro One Wawa Timmins",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "PRIOR_AUDIT_NEEDS_ENRICHMENT",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+          "status": "PRIOR_PROJECT_AUDIT",
+          "notes": "Portfolio financial/schedule records exist; deepen project-specific scope and procurement. Expansion config cites OPG PDF for Hydro One entries; correct source linkage before consolidation."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-183",
+      "name": "Hydro One Sudbury Barrie",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "PRIOR_AUDIT_NEEDS_ENRICHMENT",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+          "status": "PRIOR_PROJECT_AUDIT",
+          "notes": "Portfolio financial/schedule records exist; deepen project-specific scope and procurement. Expansion config cites OPG PDF for Hydro One entries; correct source linkage before consolidation."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-184",
+      "name": "Hydro One Windsor Lakeshore",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "PRIOR_AUDIT_NEEDS_ENRICHMENT",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+          "status": "PRIOR_PROJECT_AUDIT",
+          "notes": "Portfolio financial/schedule records exist; deepen project-specific scope and procurement. Expansion config cites OPG PDF for Hydro One entries; correct source linkage before consolidation."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-185",
+      "name": "Hydro One Greenstone",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "PRIOR_AUDIT_NEEDS_ENRICHMENT",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+          "status": "PRIOR_PROJECT_AUDIT",
+          "notes": "Portfolio financial/schedule records exist; deepen project-specific scope and procurement. Expansion config cites OPG PDF for Hydro One entries; correct source linkage before consolidation."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-186",
+      "name": "Hydro One Bowmanville to East GTA",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "PRIOR_AUDIT_NEEDS_ENRICHMENT",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+          "status": "PRIOR_PROJECT_AUDIT",
+          "notes": "Portfolio financial/schedule records exist; deepen project-specific scope and procurement. Expansion config cites OPG PDF for Hydro One entries; correct source linkage before consolidation."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-187",
+      "name": "Hydro One Waterloo Wellington",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "PRIOR_AUDIT_NEEDS_ENRICHMENT",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+          "status": "PRIOR_PROJECT_AUDIT",
+          "notes": "Portfolio financial/schedule records exist; deepen project-specific scope and procurement. Expansion config cites OPG PDF for Hydro One entries; correct source linkage before consolidation."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-188",
+      "name": "Hydro One Red Lake",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "PRIOR_AUDIT_NEEDS_ENRICHMENT",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+          "status": "PRIOR_PROJECT_AUDIT",
+          "notes": "Portfolio financial/schedule records exist; deepen project-specific scope and procurement. Expansion config cites OPG PDF for Hydro One entries; correct source linkage before consolidation."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-189",
+      "name": "Great Bear – Kinross Gold",
+      "location": "Red Lake",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-energy-mining-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-190",
+      "name": "Crawford – Canada Nickel Company",
+      "location": "42 km north of Timmins",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-energy-mining-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-191",
+      "name": "Fenn-Gib – Mayfair Gold",
+      "location": "East of Timmins",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-192",
+      "name": "PAK Lithium – Frontier Lithium",
+      "location": "Northwestern Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-193",
+      "name": "Springpole – First Mining Gold",
+      "location": "Northwestern Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-194",
+      "name": "Deep Geological Repository",
+      "location": "Ontario (exact site to verify)",
+      "coverage": "DETAILED_FILE_NOT_LOCATED_IN_CHECKED_SET",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-mpo-western-canada-audit.json",
+          "status": "PRELIMINARY_CANDIDATE",
+          "notes": "Listed as Ontario candidate; project-level investigation not located in inspected files."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-195",
+      "name": "Markham District Energy expansion",
+      "location": "Markham, Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-lifecycle-batch-3.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-196",
+      "name": "University of Toronto Project LEAP",
+      "location": "St. George campus Toronto",
+      "coverage": "PRIOR_AUDIT_NEEDS_ENRICHMENT",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-cib-targeted-portfolio-audit.json",
+          "status": "PRIOR_PROJECT_AUDIT",
+          "notes": "CIB $50M financing and documented equipment categories; check separate LEAP 2.0 scope."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-197",
+      "name": "Glencore Canada Corporation – 026-1200",
+      "location": "Nickel Rim South Mine Road, Greater Sudbury, ON P0M 1H0",
+      "coverage": "PRIOR_AUDIT_NEEDS_ENRICHMENT",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-ero-targeted-audit.json",
+          "status": "PRIOR_PROJECT_AUDIT",
+          "notes": "Existing ERO notice scope; investigate current stage and procurement; distinguish permit from order."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-198",
+      "name": "Times 3143 GP Inc. on behalf of Times 3143 Limited Partnership – 026-0421",
+      "location": "3143 19th Avenue, Markham, ON",
+      "coverage": "PRIOR_AUDIT_NEEDS_ENRICHMENT",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-01-ero-targeted-audit.json",
+          "status": "PRIOR_PROJECT_AUDIT",
+          "notes": "Existing ERO notice scope; investigate current stage and procurement; distinguish permit from order."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-199",
+      "name": "Baylis Medical Technologies",
+      "location": "Mississauga",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-200",
+      "name": "Cosm Medical",
+      "location": "Toronto",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-201",
+      "name": "Flosonics Medical",
+      "location": "Sudbury",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-202",
+      "name": "Genomadix",
+      "location": "Kanata",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-203",
+      "name": "Octane Clinical Systems",
+      "location": "Kingston",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-204",
+      "name": "Vital Biosciences",
+      "location": "Oakville",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-205",
+      "name": "IDENTOS",
+      "location": "Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-206",
+      "name": "MolecuLight",
+      "location": "Toronto",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-207",
+      "name": "Epineuron Technologies",
+      "location": "Mississauga",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-208",
+      "name": "Moyer's Apple Products Inc.",
+      "location": "4758 Christie Drive, Beamsville, Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-209",
+      "name": "Piramal Healthcare Canada Ltd.",
+      "location": "110 Industrial Parkway North, Aurora, Ontario L4G 3H4",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-210",
+      "name": "Traferox Technologies Inc.",
+      "location": "2400 Skymark Avenue Unit 3, Mississauga, Ontario L4W 5K5",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-211",
+      "name": "Urbacon Barker Business Park DC4 and DC5",
+      "location": "Richmond Hill, Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-212",
+      "name": "King Jane Business Park",
+      "location": "2955 King Road, King City, Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-213",
+      "name": "Highbury Industrial Park",
+      "location": "4423 Highbury Avenue South and 2105 Green Valley Road, London, Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-214",
+      "name": "Peel Region – GE Booth outfall",
+      "location": "Peel Region",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-215",
+      "name": "Peel Region – Clarkson expansion 350 to 500 ML/day",
+      "location": "Peel Region",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-216",
+      "name": "Peel Region – Queensway East trunk sewer",
+      "location": "Peel Region",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-217",
+      "name": "Peel Region – Cawthra trunk sewer phase 4",
+      "location": "Peel Region",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-218",
+      "name": "Peel Region – GE Booth odor control",
+      "location": "Peel Region",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-219",
+      "name": "Peel Region – GE Booth replace 8 blowers with 14 high-efficiency units",
+      "location": "Peel Region",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-220",
+      "name": "Peel Region Brampton environmental assessment 25-2158",
+      "location": "Brampton",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-221",
+      "name": "York Region – Leslie pumping station",
+      "location": "York Region",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-222",
+      "name": "York Region – South Maple reservoir",
+      "location": "York Region",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-223",
+      "name": "York Region – Humber–Black Creek forcemain",
+      "location": "York Region",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-224",
+      "name": "York Region – West Vaughan sewage servicing",
+      "location": "York Region",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-225",
+      "name": "Peel Region – Clarkson biosolids expansion",
+      "location": "Mississauga, Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-226",
+      "name": "Sanofi Charles Best Building vaccine facility",
+      "location": "Connaught Campus, North York, Toronto",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-227",
+      "name": "PowerCo St. Thomas battery gigafactory",
+      "location": "Yarmouth Yards, St. Thomas, Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-228",
+      "name": "Axiom Plastics lightweight materials project",
+      "location": "Aurora, Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-229",
+      "name": "Barocco Coffee processing automation",
+      "location": "Mississauga, Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-02-automotive-factory-deep-research.json",
+          "status": "DETAILED_ID_MATCH",
+          "notes": null
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-230",
+      "name": "BWXT Canada Cambridge manufacturing expansion",
+      "location": "Cambridge, Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-procurement-enrichment-batch-3.json",
+          "status": "NAME_MATCH_WITH_CAPTURE_ID",
+          "notes": "Name-matched research records; exact lifecycle:LC-230 and lifecycle:LC-231 keys confirmed in editorial/captures/comintel-2026-12-07-three-manufacturing-profiles.json."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    },
+    {
+      "id": "LC-231",
+      "name": "Atlas Engineered Products — Clinton Building Components automation facility",
+      "location": "Vanastra / Clinton, Ontario",
+      "coverage": "REVIEW_FILE_LOCATED",
+      "matches": [
+        {
+          "file": "research/lifecycle/2026-12-07-procurement-enrichment-batch-3.json",
+          "status": "NAME_MATCH_WITH_CAPTURE_ID",
+          "notes": "Name-matched research records; exact lifecycle:LC-230 and lifecycle:LC-231 keys confirmed in editorial/captures/comintel-2026-12-07-three-manufacturing-profiles.json."
+        }
+      ],
+      "commercial_completeness": "NOT_ASSESSED",
+      "publication": false
+    }
+  ]
+}
