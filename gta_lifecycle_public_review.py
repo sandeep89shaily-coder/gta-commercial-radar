@@ -12,7 +12,7 @@ from gta_lifecycle_baseline import BASELINE_FILE, read_baseline
 from website.validate_public_feed import DATA, validate_publication, record_digest
 
 ROOT = Path(__file__).resolve().parent
-STOP = set("the of and inc ltd limited corporation canada canadian ontario project phase expansion development construction equipment manufacturing industrial commercial city region new plant facility program procurement replacement upgrade road water hospital company systems energy".split())
+STOP = set("the of and inc ltd limited corporation canada canadian ontario project phase expansion development construction equipment manufacturing industrial commercial city region new plant facility program procurement replacement upgrade road water hospital company systems energy stations rail care tower centre center peel environmental assessment".split())
 
 
 def tokens(value):
@@ -27,8 +27,9 @@ def candidates(records, projects):
         matches = []
         for p in projects:
             name = set(tokens(p["name"]))
-            overlap = name & hay
-            same_location = bool(city & set(tokens(p.get("location"))))
+            location = set(tokens(p.get("location")))
+            overlap = (name & hay) - city - location
+            same_location = bool(city & location)
             shared_source = r["source_url"] in p.get("source_urls", [])
             # A shared portfolio PDF or a single company token is insufficient.
             if not (shared_source or (same_location and len(overlap) >= 2)):
