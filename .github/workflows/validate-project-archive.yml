@@ -3,6 +3,8 @@ on:
   pull_request:
     paths:
       - 'website/build_seo_pages.py'
+      - 'website/lifecycle-dashboard.js'
+      - 'website/seo.css'
       - 'website/index.html'
       - 'website/opportunities.html'
       - 'website/opportunities.js'
@@ -30,4 +32,5 @@ jobs:
       - run: python -m unittest discover -s tests -p test_lifecycle_public_review.py
       - run: python -m unittest discover -s tests -p test_marketing_website.py
       - run: python -m unittest discover -s tests -p test_public_opportunities_website.py
+      - run: node --check website/lifecycle-dashboard.js
       - run: python website/build_seo_pages.py --out "${{ runner.temp }}/comintel-archive-preview"
