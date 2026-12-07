@@ -74,6 +74,10 @@ def generate(out, today=None):
     today = today or dt.datetime.now(ZoneInfo("America/Toronto")).date()
     feed = json.loads((ROOT/"data/opportunities.json").read_text(encoding="utf-8"))
     rows = active_rows(feed,today)
+    active_ids = {r["id"] for r in rows}
+    # Archive only currently approved release records; explicit removal still takes effect.
+    archive_rows = sorted((r for r in feed["records"] if dt.date.fromisoformat(r["source_date"]) <= today), key=lambda r: (r["source_date"], r["id"]), reverse=True)
+    historical_rows = [r for r in archive_rows if r["id"] not in active_ids]
     out.mkdir(parents=True, exist_ok=True)
     urls = ["", "opportunities.html"]
     def write(path, title, desc, body, crumbs):
@@ -91,6 +95,7 @@ def generate(out, today=None):
         body='<p class="seo-eyebrow">COMINTEL RESEARCH GUIDE · REVIEWED NOVEMBER 2026</p><h1>'+esc(title)+'</h1><p class="seo-lead">'+esc(description)+'</p>'+sections_html+'<h2>Official references</h2><ul>'+source_html+'</ul><h2>Related research guides</h2><ul class="seo-links">'+guide_links+'</ul><p>'+link("opportunities.html","Browse current Ontario opportunities")+'</p>'
         write(path,title,description,body,[("","Home"),("research.html","Research directory"),(path,title)])
     hub = '<p class="seo-eyebrow">ONTARIO RESEARCH DIRECTORY</p><h1>Commercial and industrial project research by industry and city</h1><p class="seo-lead">Find public development and procurement signals relevant to your trade. Explore the current opportunity release or read how to qualify opportunities in your market.</p><h2>Browse by industry</h2><ul class="seo-links">'+sector_links+'</ul><h2>Browse by city</h2><ul class="seo-links">'+city_links+'</ul><h2>Practical supplier research guides</h2><ul class="seo-links">'+guide_links+'</ul><h2>Current approved project briefs</h2>'+cards(rows)
+    hub += '<h2>Historical project research</h2><p>' + link("project-archive.html","Browse the dated project archive") + '</p>'
     write("research.html","Ontario commercial project research directory","Browse source-linked Ontario project research by industry, city and current project.",hub,[("","Home"),("research.html","Research directory")])
     for key,(title,audience,guide,terms) in SECTORS.items():
         path="industries/"+key+".html"
@@ -103,19 +108,22 @@ def generate(out, today=None):
         matched=[r for r in rows if r["city"].casefold()==city.casefold()]
         body=f'<p class="seo-eyebrow">ONTARIO MUNICIPAL RESEARCH</p><h1>{esc(title)}</h1><p class="seo-lead">{esc(guide)}</p><h2>What we research in {esc(city)}</h2><p>ComIntel reviews public commercial and industrial records where available, including relevant development, permit, procurement and regulatory notices. Coverage depends on source availability; this is not a comprehensive list of every active project.</p><h2>Current matching research</h2>{cards(matched)}<p>{link("opportunities.html","Explore the full opportunity map")} · {link("index.html#sample","Request a sample report")}</p><h2>Research guides</h2><ul class="seo-links">{guide_links}</ul><h2>Research by trade</h2><ul class="seo-links">{sector_links}</ul>'
         write(path,title,guide,body,[("","Home"),("research.html","Research directory"),(path,city)])
-    for r in rows:
+    archive_body = '<p class="seo-eyebrow">DATED ONTARIO RESEARCH</p><h1>Ontario project research archive</h1><p>Historical source-linked records, not a list of open bids or current supplier opportunities. Dates and stages refer to the original research; verify current status before acting.</p><h2>Historical project briefs</h2>' + (cards(historical_rows) if historical_rows else "<p>No historical records in the currently approved release.</p>") + '<p>' + link("opportunities.html","Browse current opportunities") + '</p>'
+    write("project-archive.html","Ontario project research archive","Historical, source-linked Ontario commercial and industrial project research.",archive_body,[("","Home"),("research.html","Research directory"),("project-archive.html","Project archive")])
+    for r in archive_rows:
         path=project_path(r)
         title=r["title"]+" — "+r["city"]
         facts=[("Source date",r["source_date"]),("Stage",r.get("stage")),("Organization mentioned",r.get("company")),("Project address",r.get("address")),("Public contact",r.get("public_contact")),("Bid deadline",r.get("bid_deadline")),("Supplier follow-up",r.get("supplier_follow_up")),("Equipment signal",r.get("equipment_quantity_summary")),("Procurement value",r.get("procurement_value_status"))]
         dl="".join(f"<dt>{esc(k)}</dt><dd>{esc(v)}</dd>" for k,v in facts if v)
         source='<a href="'+esc(r["source_url"])+'" rel="noopener noreferrer">Original public source</a>'
-        body=f'<p class="seo-eyebrow">PUBLIC RESEARCH BRIEF · {esc(r["source_date"])}</p><h1>{esc(title)}</h1><p class="seo-lead">{esc(r["scope"])}</p><p class="seo-notice">This is a dated research brief, not a confirmed open supplier package. Older approved research may be retained when fewer than 50 eligible signals are available. Verify current status with the source before acting.</p><h2>Project information</h2><dl class="seo-facts">{dl}</dl><h2>Evidence and next steps</h2><p>{source}. Buyer authority and unawarded supplier scope are not confirmed unless explicitly supported by the source.</p><p>{link("opportunities.html","View current opportunities")} · {link("research.html","Browse industry and city research")}</p>'
+        status_notice = "Historical research: this record is outside the current opportunity selection. Its deadline or project stage may have changed." if r["id"] not in active_ids else "Current opportunity-board research: verify its original source and current purchasing status."
+        body=f'<p class="seo-eyebrow">PUBLIC RESEARCH BRIEF · {esc(r["source_date"])}</p><h1>{esc(title)}</h1><p class="seo-lead">{esc(r["scope"])}</p><p class="seo-notice">{esc(status_notice)} This is a dated research brief, not a confirmed open supplier package. Verify current status with the source before acting.</p><h2>Project information</h2><dl class="seo-facts">{dl}</dl><h2>Evidence and next steps</h2><p>{source}. Buyer authority and unawarded supplier scope are not confirmed unless explicitly supported by the source.</p><p>{link("opportunities.html","View current opportunities")} · {link("research.html","Browse industry and city research")} · {link("project-archive.html","Historical project archive")}</p>'
         write(path,title,r["scope"],body,[("","Home"),("research.html","Research directory"),(path,r["title"])])
     root=Element("urlset",xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
     for path in urls:
         SubElement(SubElement(root,"url"),"loc").text=BASE+path
     ElementTree(root).write(out/"sitemap.xml",encoding="utf-8",xml_declaration=True)
-    print(f"Generated {len(urls)} sitemap URLs, including {len(rows)} current project briefs")
+    print(f"Generated {len(urls)} sitemap URLs, including {len(archive_rows)} approved project briefs ({len(historical_rows)} historical)")
     return urls
 
 if __name__=="__main__":
