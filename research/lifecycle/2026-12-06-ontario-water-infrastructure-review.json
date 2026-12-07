@@ -1,0 +1,175 @@
+{
+  "as_of": "2026-12-06",
+  "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY",
+  "projects": [
+    {
+      "name": "Dundalk wastewater treatment facility expansion",
+      "owner": "Township of Southgate",
+      "location": "Dundalk, Grey County",
+      "source_project_id": "4609-26",
+      "stage": "Open general contractor tender",
+      "source_date": "2026-11-18",
+      "bid_deadline": "2026-12-10T14:00:00-05:00",
+      "question_deadline": "2026-12-03",
+      "completion_target": "2028-02-28",
+      "bid_bond_cad": 125000,
+      "documented_scope": [
+        "New pumping station and piping; modifications to filtration and aeration buildings",
+        "MBBR, NitrOx reactor, ARES aeration, UV disinfection, Aqua-Disk cloth filtration",
+        "Submersible sewage pumps, grinder, new generator, HVAC, electrical and instrumentation"
+      ],
+      "contacts": [
+        {
+          "name": "Dustin Lyttle",
+          "organization": "Triton Engineering",
+          "email": "dlyttle@tritoneng.on.ca",
+          "role": "Tender documents and technical enquiries; question period ended",
+          "source": "https://media-002-ca.cdn.govstack.com/southgate-011-ca/media/yh3nmcu4/4609-26-tender-posting.pdf"
+        },
+        {
+          "organization": "Township of Southgate",
+          "email": "waterworks@southgate.ca",
+          "phone": "519-923-2110",
+          "role": "Waterworks contact and general municipal phone",
+          "source": "https://www.southgate.ca/current-opportunities/tenders-and-rfps/"
+        }
+      ],
+      "prime_tender_verified": true,
+      "next_verification": "Identify award, selected general contractor, specified-equipment purchase status and remaining packages.",
+      "sources": [
+        "https://www.southgate.ca/news/posts/rft-dundalk-wastewater-treatment-facility-expansion/",
+        "https://media-002-ca.cdn.govstack.com/southgate-011-ca/media/yh3nmcu4/4609-26-tender-posting.pdf"
+      ],
+      "project_id": null,
+      "identity_status": "RECONCILE_WITH_FULL_REGISTER_BEFORE_ASSIGNING_ID",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "name": "Shelburne Water Pollution Control Plant upgrade and expansion",
+      "owner": "Town of Shelburne",
+      "location": "Shelburne, Dufferin County",
+      "stage": "Municipal forecast: award December 2026; actual award unverified",
+      "source_date": "2026-04-13",
+      "provincial_funding_max_cad": 35000000,
+      "documented_scope": [
+        "Increase wastewater capacity and efficiency for future development"
+      ],
+      "milestones": [
+        {
+          "date": "2026-04-13",
+          "event": "Funding announcement"
+        },
+        {
+          "date": "2026-12",
+          "event": "Planned award, unverified"
+        },
+        {
+          "date": "2027-01/2027-04",
+          "event": "Planned construction start"
+        },
+        {
+          "date": "2029-03",
+          "event": "Target commissioning"
+        }
+      ],
+      "contacts": [
+        {
+          "organization": "S. Burnett & Associates",
+          "email": "info@sbaengineering.com",
+          "phone": "519-941-2949",
+          "role": "Design consultant general office; buyer not verified",
+          "source": "https://www.sbaengineering.com/"
+        }
+      ],
+      "potential_unverified": [
+        "Pumps, controls, treatment equipment and electrical installation"
+      ],
+      "prime_tender_verified": false,
+      "next_verification": "Find current award and tender documents; establish equipment and contractor list.",
+      "sources": [
+        "https://www.shelburne.ca/town-hall/town-projects/water-pollution-control-plant-wpcp-upgrade-and-expansion/",
+        "https://www.sbaengineering.com/"
+      ],
+      "project_id": null,
+      "identity_status": "RECONCILE_WITH_FULL_REGISTER_BEFORE_ASSIGNING_ID",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "name": "Carson Drive sanitary pumping station upgrades",
+      "owner": "City of Kitchener",
+      "location": "Kitchener",
+      "source_project_id": "Q26-163",
+      "source_date": "2026-12-02",
+      "stage": "Open in official platform index; detailed buyer page inaccessible",
+      "bid_deadline": "2027-01-07T13:00:00-05:00",
+      "documented_scope": [
+        "Existing sanitary pumping station upgrade"
+      ],
+      "secondary_scope_unverified": [
+        "Process piping and valves, new building, instrumentation, replacement standby generator; reported by secondary tender listings, not confirmed from buyer detail page"
+      ],
+      "contacts": [
+        {
+          "name": "Lou Slijepcevic",
+          "organization": "City of Kitchener",
+          "email": "Lou.Slijepcevic@kitchener.ca",
+          "phone": "519-783-8896",
+          "role": "Municipal project information contact; not verified procurement authority",
+          "source": "https://www.kitchener.ca/development-and-construction/construction/construction-projects/"
+        }
+      ],
+      "prime_tender_verified": true,
+      "next_verification": "Retrieve official detailed scope and solicitation conditions through authorized access.",
+      "sources": [
+        "https://opportunities.bidsandtenders.com/?dir=DESC&page=7&pageSize=50&sort=Name&status=Open",
+        "https://www.kitchener.ca/development-and-construction/construction/construction-projects/",
+        "https://bidscopeai.com/opportunities/3ba090bc-10e6-401d-b98b-c7b94778a06c"
+      ],
+      "project_id": null,
+      "identity_status": "RECONCILE_WITH_FULL_REGISTER_BEFORE_ASSIGNING_ID",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "name": "Woodward wastewater plant dewatering polymer supply",
+      "owner": "City of Hamilton",
+      "location": "700 Woodward Avenue, Hamilton",
+      "source_project_id": "C11-82-26",
+      "source_date": "2026-11-16",
+      "stage": "Open official RFP but mandatory sample pickup November 23 already passed",
+      "bid_deadline": "2026-12-15T15:00:59-05:00",
+      "question_deadline": "2026-12-10T12:00:00-05:00",
+      "duration_months": 58,
+      "documented_scope": [
+        "Supply and delivery of dry polymer and inventory management for digested sludge dewatering"
+      ],
+      "contacts": [
+        {
+          "name": "Vicki Lafford-Field",
+          "organization": "City of Hamilton",
+          "email": "Vicki.Laffordfield@hamilton.ca",
+          "role": "Named purchasing representative on official notice; not individual award authority",
+          "source": "https://hamilton.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/2be90874-5b2e-4644-aed1-f9a31053f694"
+        }
+      ],
+      "prime_tender_verified": true,
+      "next_verification": "Monitor award and future supply needs; new proponents missing mandatory sample pickup are ineligible under current notice.",
+      "sources": [
+        "https://hamilton.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/2be90874-5b2e-4644-aed1-f9a31053f694"
+      ],
+      "project_id": null,
+      "identity_status": "RECONCILE_WITH_FULL_REGISTER_BEFORE_ASSIGNING_ID",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    }
+  ],
+  "verified_open_prime_or_direct_solicitations": 3,
+  "verified_open_separate_supplier_packages": 0,
+  "notes": "None of four project names/tender identifiers matched current 78-record feed or 179 accessible registry entries; 50 private baseline entries unavailable. No new publication, outreach or retention approval. Hamilton mandatory prerequisite passed; Kitchener scope details held pending primary confirmation. Shelburne schedule is historical forecast."
+}
