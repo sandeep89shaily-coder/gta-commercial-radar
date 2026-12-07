@@ -1761,5 +1761,45 @@
     ],
     "status": "PLANNED_NOT_COMPLETED"
   },
-  "runs": []
+  "runs": [],
+  "recovery_checkpoint": {
+    "date": "2026-12-06",
+    "status": "PRELIMINARY_NOT_COUNTED",
+    "records": [
+      {
+        "id": "LC-001",
+        "path": "research/lifecycle/recovery-20261206/LC-001.json"
+      },
+      {
+        "id": "LC-002",
+        "path": "research/lifecycle/recovery-20261206/LC-002.json"
+      },
+      {
+        "id": "LC-003",
+        "path": "research/lifecycle/recovery-20261206/LC-003.json"
+      },
+      {
+        "id": "LC-004",
+        "path": "research/lifecycle/recovery-20261206/LC-004.json"
+      },
+      {
+        "id": "LC-007",
+        "path": "research/lifecycle/recovery-20261206/LC-007.json"
+      },
+      {
+        "id": "LC-008",
+        "path": "research/lifecycle/recovery-20261206/LC-008.json"
+      },
+      {
+        "id": "LC-009",
+        "path": "research/lifecycle/recovery-20261206/LC-009.json"
+      },
+      {
+        "id": "LC-010",
+        "path": "research/lifecycle/recovery-20261206/LC-010.json"
+      }
+    ],
+    "completed": 0,
+    "note": "Recovered chat leads only; original sources require reopening. Existing review dates and counts unchanged. Newer checkpoints not reconciled."
+  }
 }
