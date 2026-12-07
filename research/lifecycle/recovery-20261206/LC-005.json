@@ -1,0 +1,47 @@
+{
+  "id": "LC-005",
+  "name": "Tempel Canada",
+  "address": "4741 Palladium Way, Burlington, Ontario",
+  "stage": "opening announced 2026-06-25",
+  "investment_cad": 132000000,
+  "area_sqft": 250000,
+  "provincial_loan_cad": 5000000,
+  "federal_equipment_loan_cad": 3500000,
+  "claims": [
+    {
+      "fact": "Ontario investment and robotics",
+      "url": "https://news.ontario.ca/en/release/1007827/ontario-welcomes-132-million-advanced-manufacturing-investment-in-burlington",
+      "date": "2026-08-04"
+    },
+    {
+      "fact": "Opening announcement; owner reports $85 million without explicit currency in retrieved excerpt",
+      "url": "https://www.tempel.com/en/events/tempel-canada-opens-new-manufacturing-facility",
+      "date": "2026-06-25"
+    },
+    {
+      "fact": "Equipment and construction financing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1968487/000196848726000026/ws-20260531.htm"
+    },
+    {
+      "fact": "ERO 026-0829 air/noise proposal, address, consultation closed 2026-09-21; decision unverified",
+      "url": "https://ero.ontario.ca/search?date%5Bmax%5D=&date%5Bmin%5D=&page=44&search="
+    }
+  ],
+  "potential_scope": [
+    "robotics maintenance",
+    "ventilation",
+    "automation",
+    "material handling"
+  ],
+  "review_date": "2026-12-06",
+  "status": "PARTIAL_PRIMARY_SOURCE_REVIEW",
+  "completed": false,
+  "publication": false,
+  "purchasing_contact": null,
+  "open_packages_verified": [],
+  "missing": [
+    "supplier awards",
+    "verified purchasing phone and email",
+    "current open packages"
+  ]
+}
