@@ -1,0 +1,17 @@
+{
+  "id": "LC-009",
+  "name": "Sunrise Farms Woodstock",
+  "status": "RECOVERED_CHAT_NOTES_UNVERIFIED",
+  "review_date": null,
+  "publication": false,
+  "completed": false,
+  "note": "Reported foundation permit at 700 Alyea Street; reopen municipal report",
+  "source_urls_to_reopen": [
+    "https://www.cityofwoodstock.ca/media/ezkactpl/2026-january-building-report.pdf"
+  ],
+  "missing": [
+    "current original-source verification",
+    "named purchasing contact",
+    "open package verification"
+  ]
+}
