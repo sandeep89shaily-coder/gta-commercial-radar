@@ -200,6 +200,13 @@ class WebsiteTests(unittest.TestCase):
                          "2026-11-30","Track procurement packages","Contact source"):
             self.assertIn(expected, result)
         self.assertNotIn("Do not include tender",result)
+        for feature in ("lc-search","lc-industry","lc-location","lc-stage","lc-sort","lc-map","lc-count","View project profile"):
+            self.assertIn(feature,result)
+        profile = seo.lifecycle_profile(row,{row["id"]})
+        for heading in ("Dated lifecycle timeline","Contact directory","Equipment &amp; awarded packages","Original source documents"):
+            self.assertIn(heading,profile)
+        self.assertIn("business@example.org",profile)
+        self.assertNotIn("business@example.org",seo.lifecycle_profile(row,set()))
         self.assertNotIn("business@example.org",seo.lifecycle_dossiers([row],set()))
         newer = {**row, "id":"newer", "company":"Recent Factory Expansion",
                  "source_date":"2026-12-06", "title":"New equipment milestone"}
