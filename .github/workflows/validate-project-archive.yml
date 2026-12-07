@@ -1,0 +1,27 @@
+name: Validate project archive and lifecycle integration
+on:
+  pull_request:
+    paths:
+      - 'website/build_seo_pages.py'
+      - 'website/project_archive.py'
+      - 'editorial/project_archive/**'
+      - 'gta_lifecycle_public_review.py'
+      - 'gta_monday_full_run.py'
+      - 'tests/test_lifecycle_public_review.py'
+      - 'tests/test_marketing_website.py'
+      - '.github/workflows/validate-project-archive.yml'
+permissions:
+  contents: read
+jobs:
+  offline-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m py_compile gta_lifecycle_public_review.py gta_monday_full_run.py website/project_archive.py website/build_seo_pages.py
+      - run: python -m unittest discover -s tests -p test_lifecycle_public_review.py
+      - run: python -m unittest discover -s tests -p test_marketing_website.py
+      - run: python -m unittest discover -s tests -p test_public_opportunities_website.py
+      - run: python website/build_seo_pages.py --out "${{ runner.temp }}/comintel-archive-preview"
