@@ -10,6 +10,7 @@ from zoneinfo import ZoneInfo
 from xml.etree.ElementTree import Element, SubElement, ElementTree
 from validate_public_feed import validate_publication, select_public_rows
 from evergreen_guides import GUIDES
+from project_archive import project_rows
 
 ROOT = Path(__file__).resolve().parent
 BASE = "https://comintel.ca/"
@@ -75,8 +76,8 @@ def generate(out, today=None):
     feed = json.loads((ROOT/"data/opportunities.json").read_text(encoding="utf-8"))
     rows = active_rows(feed,today)
     active_ids = {r["id"] for r in rows}
-    # Archive only currently approved release records; explicit removal still takes effect.
-    archive_rows = sorted((r for r in feed["records"] if dt.date.fromisoformat(r["source_date"]) <= today), key=lambda r: (r["source_date"], r["id"]), reverse=True)
+    # Only current publication and explicitly approved retained snapshots.
+    archive_rows = project_rows(feed, today)
     historical_rows = [r for r in archive_rows if r["id"] not in active_ids]
     out.mkdir(parents=True, exist_ok=True)
     urls = ["", "opportunities.html"]
@@ -108,12 +109,12 @@ def generate(out, today=None):
         matched=[r for r in rows if r["city"].casefold()==city.casefold()]
         body=f'<p class="seo-eyebrow">ONTARIO MUNICIPAL RESEARCH</p><h1>{esc(title)}</h1><p class="seo-lead">{esc(guide)}</p><h2>What we research in {esc(city)}</h2><p>ComIntel reviews public commercial and industrial records where available, including relevant development, permit, procurement and regulatory notices. Coverage depends on source availability; this is not a comprehensive list of every active project.</p><h2>Current matching research</h2>{cards(matched)}<p>{link("opportunities.html","Explore the full opportunity map")} · {link("index.html#sample","Request a sample report")}</p><h2>Research guides</h2><ul class="seo-links">{guide_links}</ul><h2>Research by trade</h2><ul class="seo-links">{sector_links}</ul>'
         write(path,title,guide,body,[("","Home"),("research.html","Research directory"),(path,city)])
-    archive_body = '<p class="seo-eyebrow">DATED ONTARIO RESEARCH</p><h1>Ontario project research archive</h1><p>Historical source-linked records, not a list of open bids or current supplier opportunities. Dates and stages refer to the original research; verify current status before acting.</p><h2>Historical project briefs</h2>' + (cards(historical_rows) if historical_rows else "<p>No historical records in the currently approved release.</p>") + '<p>' + link("opportunities.html","Browse current opportunities") + '</p>'
+    archive_body = '<p class="seo-eyebrow">DATED ONTARIO RESEARCH</p><h1>Ontario project research archive</h1><p>Historical source-linked records, not a list of open bids or current supplier opportunities. Dates and stages refer to the original research; verify current status before acting.</p><h2>Historical project briefs</h2>' + (cards(historical_rows) if historical_rows else "<p>No historical records currently approved for display.</p>") + '<p>' + link("opportunities.html","Browse current opportunities") + '</p>'
     write("project-archive.html","Ontario project research archive","Historical, source-linked Ontario commercial and industrial project research.",archive_body,[("","Home"),("research.html","Research directory"),("project-archive.html","Project archive")])
     for r in archive_rows:
         path=project_path(r)
         title=r["title"]+" — "+r["city"]
-        facts=[("Source date",r["source_date"]),("Stage",r.get("stage")),("Organization mentioned",r.get("company")),("Project address",r.get("address")),("Public contact",r.get("public_contact")),("Bid deadline",r.get("bid_deadline")),("Supplier follow-up",r.get("supplier_follow_up")),("Equipment signal",r.get("equipment_quantity_summary")),("Procurement value",r.get("procurement_value_status"))]
+        facts=[("Source date",r["source_date"]),("Stage",r.get("stage")),("Organization mentioned",r.get("company")),("Project address",r.get("address")),("Public contact",r.get("public_contact") if r["id"] in active_ids else None),("Bid deadline",r.get("bid_deadline") if r["id"] in active_ids else None),("Supplier follow-up",r.get("supplier_follow_up") if r["id"] in active_ids else None),("Equipment signal",r.get("equipment_quantity_summary")),("Procurement value",r.get("procurement_value_status"))]
         dl="".join(f"<dt>{esc(k)}</dt><dd>{esc(v)}</dd>" for k,v in facts if v)
         source='<a href="'+esc(r["source_url"])+'" rel="noopener noreferrer">Original public source</a>'
         status_notice = "Historical research: this record is outside the current opportunity selection. Its deadline or project stage may have changed." if r["id"] not in active_ids else "Current opportunity-board research: verify its original source and current purchasing status."
