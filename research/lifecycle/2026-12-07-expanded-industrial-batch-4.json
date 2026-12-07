@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-07",
+  "publication": false,
+  "qualification": "RESEARCH_ONLY",
+  "count": 12,
+  "notes": "Four tracked investments, two existing public facility records, six distinct procurement references. Five open competitive procurements and one restricted prequalified tender; exact feed identifier dedup checked. Not all are new projects. Detailed bid documents not inspected.",
+  "projects": [
+    {
+      "project_id": "LC-001",
+      "name": "Ford Oakville assembly modernization and stamping facility",
+      "city": "Oakville",
+      "status": "INVESTMENT_ANNOUNCED_RETOOLING",
+      "milestone": "2026-11-20",
+      "address": "1400 The Canadian Road",
+      "investment": "Nearly CAD 5 billion broader Ford investment, not stamping-only expenditure",
+      "documented_scope": "New 26800 m2 stamping facility, retooling for Super Duty vehicles, capacity up to 100000 vehicles annually; assembly reopening reported.",
+      "contact": {
+        "name": "Bev Goodman",
+        "role": "Ford Canada president and CEO, not buyer",
+        "route": "https://fsp.portal.covisint.com/ford_en_US/Home.page"
+      },
+      "potential_requirements": [
+        "Stamping dies, presses, robotic handling, fixtures and plant utilities; specific unawarded package unknown"
+      ],
+      "sources": [
+        "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-announces-major-investment-in-ford-motor-company-of-canada-that-will-strengthen-auto-manufacturing-in-ontario-and-canada.html",
+        "https://news.ontario.ca/en/release/1008308/ontario_welcomes_nearly_5_billion_investment_from_ford_of_canada_to_support_next_generation_auto_production",
+        "https://www.oakville.ca/business-development/planning-development/active-development-applications/ward-3-development-and-site-plan-applications/ford-motor-company-1400-the-canadian-road-1508-027-01/",
+        "https://www.oakvillenews.org/local-news/ford-visits-ford-premier-comes-to-oakville-for-funding-announcement-13042518"
+      ]
+    },
+    {
+      "project_id": "LC-002",
+      "name": "Honda Alliston hybrid production modernization",
+      "city": "Alliston",
+      "address": "4700 Industrial Parkway",
+      "status": "FUNDED_MODERNIZATION",
+      "milestone": "2026-11-13",
+      "funding_cad": 469000000,
+      "funding_basis": "Federal CAD313m and Ontario CAD156m contributions, not total project cost",
+      "documented_scope": "Next-generation Civic and CR-V, electrified production, manufacturing technology modernization; up to 400000 vehicles annually",
+      "contact": {
+        "name": "Dave Jamieson",
+        "role": "Honda Canada CEO, not verified purchaser",
+        "email": "HCMInfo@hcm.honda.com",
+        "email_role": "Manufacturing site general enquiries",
+        "source": "https://www.hondacanadamfg.ca/contact-us/"
+      },
+      "potential_requirements": [
+        "Automation, tooling, assembly and inspection equipment; specific purchase orders unknown"
+      ],
+      "sources": [
+        "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/canada-invests-313-million-in-honda-north-america-to-advance-next-generation-vehicle-manufacturing-in-ontario.html",
+        "https://global.honda/en/newsroom/news/2026/c261110ceng.html"
+      ]
+    },
+    {
+      "project_id": "LC-003",
+      "name": "Hitachi Energy transformer insulation factory",
+      "city": "London",
+      "address": "Huron Industrial Park",
+      "status": "ANNOUNCED_NEW_FACTORY",
+      "milestone": "2026-10-16",
+      "investment_cad": 478800000,
+      "documented_scope": "21000 m2 plant, four pressboard formers, capacity 20000 tonnes/year, targeted completion 2028",
+      "contact": {
+        "role": "Official supplier interest registry; no project buyer verified",
+        "route": "https://supplier-interest-registry.hitachienergy.com/"
+      },
+      "potential_requirements": [
+        "Pulp handling, drying, pumps, heat exchangers, utilities and controls; supplier selection not established"
+      ],
+      "sources": [
+        "https://www.canada.ca/en/innovation-science-economic-development/news/2026/10/the-government-of-canada-announces-significant-investment-to-strengthen-canadas-electricity-and-forest-products-supply-chains.html",
+        "https://www.hitachienergy.com/us/en/news-and-events/press-releases/2026/10/hitachi-energy-invests-479-million-cad-to-bring-critical-transformer-manufacturing-capability-to-canada",
+        "https://news.ontario.ca/en/release/1008149/ontario_welcomes_479_million_advanced_manufacturing_investment_in_london"
+      ]
+    },
+    {
+      "project_id": "LC-006",
+      "name": "HOPA Sault Ste. Marie port and industrial park",
+      "city": "Sault Ste. Marie",
+      "status": "PRE_ENGINEERING_AND_LAND_LEASE",
+      "milestone": "2026-12-01",
+      "funding_cad": 250000000,
+      "funding_basis": "Federal and provincial funding",
+      "documented_scope": "Export dock modernization, serviced industrial park on Algoma Steel brownfield land, rail transload; lease expected to precede pre-engineering and environmental review. HOPA leads contractor selection, anticipated construction 2028–29, opening 2031, according to Dec 1 reporting.",
+      "contact": {
+        "organization": "HOPA Ports",
+        "phone": "905-525-4330",
+        "route": "https://www.hopaports.ca/tenders/",
+        "source": "https://www.hopaports.ca/contact/"
+      },
+      "potential_requirements": [
+        "Marine berths, rail, bulk handling, heavy civil works and stormwater; no individual open package established"
+      ],
+      "sources": [
+        "https://www.canada.ca/en/transport-canada/news/2026/11/the-government-of-canada-together-with-the-province-of-ontario-invests-in-strengthening-trade-capacity-and-supply-chain-resilience-through-the-port.html",
+        "https://www.sootoday.com/local-business/sault-port-developer-sees-strong-commercial-demand-13078135"
+      ]
+    },
+    {
+      "existing_public_id": "ontario-ero:026-1248",
+      "name": "Can Art Brampton extrusion plant",
+      "city": "Brampton",
+      "address": "85 Parkshore Drive",
+      "status": "APPROVAL_AMENDMENT_PROPOSED",
+      "milestone": "2026-12-02",
+      "documented_scope": "Chip collection process and maintenance dust collector additions, sandblasting removal, material and process rate updates; consultation ends Jan 16 2027.",
+      "contact": {
+        "role": "Plant general line",
+        "phone": "905-791-1464",
+        "source": "https://www.canart.com/contact-us"
+      },
+      "potential_requirements": [
+        "Dust collection and ducting, chip handling; installation/order status unknown"
+      ],
+      "sources": [
+        "https://ero.ontario.ca/notice/026-1248",
+        "https://www.canart.com/contact-us"
+      ]
+    },
+    {
+      "existing_public_id": "ontario-ero:026-1250",
+      "name": "Can Art Mississauga anodizing plant",
+      "city": "Mississauga",
+      "address": "711 Gana Court",
+      "status": "APPROVAL_AMENDMENT_PROPOSED",
+      "milestone": "2026-12-02",
+      "documented_scope": "Tank emission/process updates and addition of makeup air units; consultation ends Jan 16 2027.",
+      "contact": {
+        "role": "Plant general line",
+        "phone": "905-565-9111",
+        "source": "https://www.canart.com/contact-us"
+      },
+      "potential_requirements": [
+        "Makeup air units, corrosion-resistant ventilation, tank system services; purchase status unverified"
+      ],
+      "sources": [
+        "https://ero.ontario.ca/notice/026-1250",
+        "https://www.canart.com/contact-us"
+      ]
+    },
+    {
+      "bid_id": "P2026-18",
+      "name": "Mannheim water treatment plant DAF upgrades",
+      "city": "Kitchener",
+      "owner": "Region of Waterloo",
+      "status": "OPEN_RFP",
+      "deadline": "2026-12-22 14:00 ET",
+      "questions": "2026-12-15 16:00 ET",
+      "documented_scope": "Supply three dissolved air flotation trains and associated equipment; original issue date unavailable in official public view.",
+      "contact": {
+        "role": "Regional procurement, submit question on official bid portal",
+        "source": "https://www.regionofwaterloo.ca/business-and-development/bids-and-tenders/"
+      },
+      "sources": [
+        "https://regionofwaterloo.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/d55a6180-922f-44f9-b47d-67ca45871e75"
+      ],
+      "limitation": "Specific contact, detailed specs and eligibility gated; paid bid access may apply."
+    },
+    {
+      "bid_id": "2026-656T",
+      "name": "Flow Central Brampton water/wastewater SOGR package B",
+      "city": "Brampton",
+      "owner": "Region of Peel",
+      "status": "RESTRICTED_PREQUALIFIED_TENDER",
+      "milestone": "2026-12-04",
+      "deadline": "2026-12-22 12:00 ET",
+      "questions": "2026-12-16 12:00 ET",
+      "documented_scope": "Subsurface utility engineering investigations, duration 4 months; only invited bidders prequalified under 2023-436PQ",
+      "contact": {
+        "department": "Peel Region Procurement",
+        "phone": "905-791-7800",
+        "email": "procurement@peelregion.ca"
+      },
+      "sources": [
+        "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/cf8612c4-d25b-4ea3-af9f-2b336c4a4767"
+      ]
+    },
+    {
+      "bid_id": "26-109",
+      "name": "SDR Phase 3 dead-end flushing infrastructure",
+      "city": "Guelph",
+      "owner": "City of Guelph",
+      "status": "OPEN_RFP",
+      "milestone": "2026-11-23",
+      "deadline": "2026-12-17 14:30 ET",
+      "questions": "2026-12-10 12:00 ET",
+      "documented_scope": "Preliminary/detailed design of watermain infrastructure at 50 sites; contract administration and inspection, anticipated completion Nov 2028.",
+      "contact": {
+        "department": "City Purchasing",
+        "phone": "519-822-1260 ext 2328",
+        "source": "https://guelph.bidsandtenders.ca/Module/Tenders/enOpens%20in%20New%20Window/Home/BidsHomepage"
+      },
+      "potential_requirements": [
+        "Future construction and watermain equipment not yet tendered here"
+      ],
+      "sources": [
+        "https://guelph.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/95b0ce5f-9490-49e1-859f-f0b85f41763d"
+      ]
+    },
+    {
+      "bid_id": "2026-RFP-159",
+      "name": "Industrial water/wastewater asset assessment",
+      "city": "Niagara Region",
+      "owner": "Niagara Region",
+      "status": "OPEN_RFP",
+      "milestone": "2026-11-17",
+      "deadline": "2026-12-16 14:00 ET",
+      "questions": "2026-12-01 12:00 ET (passed)",
+      "documented_scope": "Field verification and asset data corrections for 40000–60000 assets; condition assessments and recommendations for repairs, refurbishment and replacement; 12 months.",
+      "contact": {
+        "name": "Shannon Gallant",
+        "role": "Purchasing representative listed in bid search result",
+        "email": "shannon.gallant@niagararegion.ca",
+        "general_email": "procurement@niagararegion.ca",
+        "source": "https://niagararegion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/de47b0fe-62d1-43e4-8be8-f89ec0d7d963"
+      },
+      "limitation": "Specific contact shown in indexed public portal result but not in anonymous opened view; verify before use. Future replacements not confirmed orders.",
+      "sources": [
+        "https://niagararegion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/de47b0fe-62d1-43e4-8be8-f89ec0d7d963"
+      ]
+    },
+    {
+      "bid_id": "2026-102-CP",
+      "name": "Lindsay Street North sewage pumping station upgrades",
+      "city": "Lindsay / Kawartha Lakes",
+      "owner": "City of Kawartha Lakes",
+      "status": "OPEN_RFP",
+      "milestone": "2026-11-09",
+      "deadline": "2026-12-17 11:00 ET",
+      "questions": "2026-12-01 16:00 ET (passed)",
+      "documented_scope": "Design, labour, equipment and materials for station upgrades; seven month term. Official deadline takes precedence over stale aggregator.",
+      "contact": {
+        "department": "City Purchasing",
+        "email": "purchasing@kawarthalakes.ca",
+        "source": "https://kawarthalakes.bidsandtenders.ca/"
+      },
+      "sources": [
+        "https://kawarthalakes.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/c839b003-2245-49e0-a186-b264c7d9a33d"
+      ],
+      "limitation": "Detailed equipment list and named purchasing officer not visible publicly."
+    },
+    {
+      "bid_id": "2026-210T",
+      "name": "Spring Creek trunk sewer rehabilitation",
+      "city": "Brampton",
+      "owner": "Region of Peel",
+      "status": "OPEN_RFT",
+      "milestone": "2026-11-30",
+      "deadline": "2026-12-21 12:00 ET",
+      "questions": "2026-12-15 12:00 ET",
+      "documented_scope": "Construction services to rehabilitate Spring Creek trunk sewer, project 23-2465, 10 month term.",
+      "contact": {
+        "department": "Peel Region Procurement",
+        "phone": "905-791-7800",
+        "email": "procurement@peelregion.ca"
+      },
+      "sources": [
+        "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/cd13a746-66ba-4255-932e-8b31c61a672d"
+      ],
+      "limitation": "Detailed methods, separate supply packages and named purchasing officer not established."
+    }
+  ]
+}

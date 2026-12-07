@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-07",
+  "qualification": "RESEARCH_ONLY",
+  "publication": false,
+  "projects": [
+    {
+      "id": "LC-165",
+      "name": "Darlington New Nuclear Project",
+      "status": "PROCUREMENT_ACTIVITY_SIGNAL",
+      "sources": [
+        "https://jobs.aecon.com/job/Bowmanville-Senior-Purchasing-Agent-ON/606741817/",
+        "https://jobs.aecon.com/job/Bowmanville-Procurement-Engineer-ON/598370617/",
+        "https://www.aecon.com/resources",
+        "https://www.opg.com/suppliers/"
+      ],
+      "findings": [
+        "Current Aecon recruitment for DNNP describes procurement of equipment, components and subcontract services and RFQs from its approved supplier list.",
+        "Aecon-led partnership with Kiewit Nuclear Canada identified in procurement engineer posting."
+      ],
+      "routes": [
+        "https://www.aecon.com/static/Supplier_Ariba_Guide_v3_EN.html",
+        "https://www.opg.com/suppliers/"
+      ],
+      "limitations": "Recruitment evidence indicates procurement function, not an open RFQ. Current individual buyer and direct contact not verified.",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-164",
+      "name": "Pickering Nuclear Refurbishment",
+      "status": "PROCUREMENT_ACTIVITY_SIGNAL",
+      "sources": [
+        "https://jobs.aecon.com/job/Whitby-Purchasing-Agent-ON/607711917/",
+        "https://news.ontario.ca/en/release/1008028/ontario_starts_construction_on_pickering_nuclear_refurbishment",
+        "https://www.aecon.com/resources"
+      ],
+      "findings": [
+        "CanAtom (AtkinsRéalis and Aecon joint venture) purchasing-agent posting confirms sourcing and qualification activity for nuclear and conventional equipment and components.",
+        "Ontario describes already-awarded turbine-generator replacement scope: 14 turbine rotors, stator rewinds, overhaul of four generators, auxiliaries and monitoring/control system."
+      ],
+      "routes": [
+        "https://www.aecon.com/resources",
+        "https://www.opg.com/suppliers/"
+      ],
+      "limitations": "Award scope not outstanding purchase orders. Named buyer and current individual packages unverified.",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-195",
+      "name": "Markham District Energy WET",
+      "status": "AWARDED_SUPPLY_CHAIN_IDENTIFIED",
+      "sources": [
+        "https://fvbenergy.com/astra-portfolio/markham-sewer-heat-recovery/",
+        "https://www.canada.ca/en/department-finance/news/2024/07/government-of-canada-expanding-markham-district-energys-affordable-low-carbon-energy-network.html",
+        "https://ca.linkedin.com/company/huber-technology-ltd-ca",
+        "https://www.markhamdistrictenergy.com/contact-us/"
+      ],
+      "parties": [
+        {
+          "company": "Noventa",
+          "role": "WET equipment partner"
+        },
+        {
+          "company": "HUBER Technology",
+          "role": "ThermWin equipment participant, corroborated by its public corporate post"
+        },
+        {
+          "company": "GHD",
+          "role": "Construction manager"
+        },
+        {
+          "company": "RVA",
+          "role": "Wastewater/civil consultant"
+        },
+        {
+          "company": "Quasar",
+          "role": "Electrical consultant"
+        },
+        {
+          "company": "FVB",
+          "role": "Engineering consultant"
+        }
+      ],
+      "routes": [
+        "https://www.huber-se.com/en-us/contacts-huber-worldwide/",
+        "https://www.markhamdistrictenergy.com/contact-us/"
+      ],
+      "limitations": "No new individual order established; maintenance and service are qualification targets only.",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-226",
+      "name": "Sanofi Charles Best facility",
+      "status": "NAMED_OPERATIONAL_EXECUTIVE",
+      "sources": [
+        "https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/vwRg?cno=4887&regId=965846",
+        "https://suppliers.sanofi.com/en/contact",
+        "https://news.ontario.ca/en/release/1008009/ontario-celebrates-grand-opening-of-sanofis-newest-biomanufacturing-facility"
+      ],
+      "contacts": [
+        {
+          "name": "Kate Winchester",
+          "role": "Head of Manufacturing & Supply, Canada, Toronto Site Head, as identified in federal registry; no direct contact or buyer authority verified"
+        }
+      ],
+      "routes": [
+        "https://suppliers.sanofi.com/en/contact"
+      ],
+      "limitations": "Supplier Hub registration is not an invitation to bid.",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-101",
+      "name": "Yonge North Subway Extension",
+      "status": "GENERAL_FORWARD_PROCUREMENT_PIPELINE",
+      "sources": [
+        "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline",
+        "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx"
+      ],
+      "findings": [
+        "Official forward procurement pipeline updated Dec 1, 2026, covering maintenance, construction, operations, IT, payments, and transit procurement initiatives."
+      ],
+      "contacts": [
+        {
+          "department": "Metrolinx procurement enquiries",
+          "email": "vendors@metrolinx.com",
+          "phone": "416-869-3600",
+          "phone_role": "general corporate line"
+        }
+      ],
+      "limitations": "General pipeline update not Yonge North contract award; individual package documents not inspected in this pass.",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-211",
+      "name": "Urbacon DC4/DC5",
+      "status": "DEVELOPER_CONTACT_ROUTE",
+      "sources": [
+        "https://udcsdatacentres.com/about-udcs/",
+        "https://udcsdatacentres.com/what-we-do/",
+        "https://udcsdatacentres.com/available-sites/",
+        "https://udcsdatacentres.com/contact-us/"
+      ],
+      "findings": [
+        "UDCS identifies itself as integrated developer, designer, builder and operator; owner lists DC4 under construction and provides flexible cooling options."
+      ],
+      "routes": [
+        "https://udcsdatacentres.com/contact-us/"
+      ],
+      "limitations": "Undated status pages; separate GC, mechanical award and specific purchasing manager not confirmed.",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-228",
+      "name": "Axiom Plastics",
+      "status": "PROCUREMENT_ACTIVITY_SIGNAL",
+      "sources": [
+        "https://ca.linkedin.com/jobs/view/senior-manufacturing-engineer-at-axiom-group-inc-4463545172",
+        "https://www.theladders.com/job/buyer-new-product-introduction-npi-axiom-group-inc-aurora-on_89552567",
+        "https://business.aurorachamber.on.ca/directory/Details/axiom-plastics-inc-1422053"
+      ],
+      "findings": [
+        "Manufacturing engineer recruitment describes preparation of equipment specifications and supplier RFQs for automation, tooling, fixtures and assembly systems.",
+        "Third-party job listing describes new product introduction buyer reporting to corporate purchasing manager."
+      ],
+      "routes": [
+        "https://www.axiomgroup.ca/"
+      ],
+      "limitations": "Job listings not purchase orders or evidence that funded lightweight-materials project is ordering specific equipment. Current named buyer and direct contact still not verified; historical manual contacts withheld.",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    }
+  ]
+}

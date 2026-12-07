@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-07",
+  "publication": false,
+  "projects": [
+    {
+      "id": "LC-225",
+      "name": "Clarkson WRRF biosolids expansion",
+      "status": "OPEN_RFP",
+      "bid": "2026-005P",
+      "published": "2026-08-07",
+      "closing": "2027-03-25T12:00:00-04:00",
+      "questions": "2027-03-19T12:00:00-04:00",
+      "package": "THP equipment and ancillary components",
+      "contact": {
+        "department": "Peel Region Procurement",
+        "phone": "905-791-7800",
+        "email": "procurement@peelregion.ca"
+      },
+      "limitation": "Documents not established available; portal says will be posted when available; paid access may be required. Public plan-taker list empty, restricted details not inspected.",
+      "sources": [
+        "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ed7fcb93-f479-44de-8d53-cc9a8451d7fa"
+      ]
+    },
+    {
+      "id": "LC-227",
+      "name": "PowerCo St. Thomas",
+      "status": "SUPPLIER_ROUTE_ONLY",
+      "contacts": [
+        {
+          "name": "Joel Karlsberg",
+          "role": "Chief Procurement Officer, PowerCo Canada; no direct verified contact",
+          "source": "https://www.st-thomas.org/megasite/powerco-advances-st-thomas-gigafactory-with-ellisdon-appointment-and-phased-development-approach"
+        },
+        {
+          "organization": "EllisDon",
+          "role": "General contractor; headquarters general line",
+          "phone": "905-896-8900",
+          "url": "https://www.ellisdon.com/subcontractors-and-bid-list"
+        },
+        {
+          "organization": "Volkswagen Group Supplier Integration Team, Americas",
+          "role": "Portal assistance only, not project buyer",
+          "email": "b2bteam-amerika@vwgroupsupply.com",
+          "url": "https://www.vwgroupsupply.com/one-kbp-pub/en/kbp_public/support/support.html"
+        }
+      ],
+      "awards": [
+        {
+          "company": "Magil Construction Canada",
+          "scope": "Foundations for three buildings; Ontario government reports 500000 sq ft formwork, 32500 m3 concrete and about 4850 tonnes rebar",
+          "source": "https://news.ontario.ca/en/release/1006659/ontario-celebrates-powerco-construction-milestone-in-st-thomas"
+        },
+        {
+          "company": "Steelcon",
+          "scope": "Steel component installation",
+          "source": "https://news.ontario.ca/en/release/1006659/ontario-celebrates-powerco-construction-milestone-in-st-thomas"
+        }
+      ],
+      "additional_leads": [
+        {
+          "company": "Blue-Con Construction",
+          "scope": "Reported subcontract award by company representative on LinkedIn; separately identified in 2024 earthworks association reporting; exact current package requires confirmation",
+          "source": "https://ca.linkedin.com/in/adam-sammut-a84057a5",
+          "corroboration": "https://canada.constructconnect.com/dcn/news/associations/2024/07/oswca-members-begin-work-on-battery-cell-gigafactory-site-in-st-thomas"
+        }
+      ],
+      "routes": [
+        "https://www.vwgroupsupply.com/one-kbp-pub/en/kbp_public/partner_registration_1/partner_registration_17rzez8r9w7hz.html",
+        "https://www.vwgroupsupply.com/one-kbp-pub/en/kbp_public/information/procurement_conditions_new/basicpage_for_general_pages__html_33.html"
+      ],
+      "limitations": "No current project-specific open trade tender verified. Group registration not bid invitation."
+    },
+    {
+      "id": "LC-007",
+      "name": "Marathon mine",
+      "status": "NEGOTIATION_NOT_OPEN_TENDER",
+      "contacts": [
+        {
+          "name": "Clinton Swemmer",
+          "role": "Generation Mining VP Projects"
+        },
+        {
+          "name": "Vashee Mahalingasivam",
+          "role": "Metso Regional Sales Manager Central Canada; named in owner release November 24"
+        },
+        {
+          "organization": "Metso Sudbury",
+          "role": "General sales/service center",
+          "phone": "705-682-2222",
+          "url": "https://www.metso.com/contact/canada/62187/"
+        }
+      ],
+      "awards": [
+        "EPCM Ausenco",
+        "CAT fleet",
+        "Grinding mills",
+        "High-voltage substation",
+        "Thickeners",
+        "Primary crusher",
+        "Hydrocyclones",
+        "Transformers",
+        "Pre-engineered plant building"
+      ],
+      "negotiations": [
+        "Metso flotation equipment and pumps",
+        "Metso long-term service agreement for crushing and grinding circuits, possible other plant systems, wear/spare parts and maintenance, subject to final terms"
+      ],
+      "route": "https://genmining.com/contact/procurement/",
+      "limitation": "Procurement email masked in retrieved page; use original link. No claim negotiation is open to competing bidders.",
+      "sources": [
+        "https://genmining.com/news/2026/generation-mining-secures-all-major-long-lead-equi-21206/"
+      ]
+    },
+    {
+      "id": "LC-189",
+      "name": "Kinross Great Bear",
+      "status": "SUPPLIER_INTEREST_REGISTRY",
+      "contact": {
+        "department": "Project procurement",
+        "email": "GreatBearProcurement@kinross.com",
+        "address": "104 Howey Street, Red Lake, Ontario"
+      },
+      "route": "https://greatbear.kinross.com/suppliers",
+      "qualification": "Financial and quality assurance evaluation; supplier conduct standards; form is interest registry, not supplier account.",
+      "limitation": "No specific available package verified."
+    },
+    {
+      "id": "LC-144",
+      "name": "Bowmanville Hospital",
+      "status": "PRIME_AWARDED_SUBTRADE_UNKNOWN",
+      "contacts": [
+        {
+          "name": "Geoff Howe",
+          "role": "Senior VP and district manager, PCL Toronto",
+          "source": "https://www.pcl.com/ca/en/newsroom/press-releases/contract-awarded-for-the-bowmanville-hospital-redevelopment-project"
+        },
+        {
+          "organization": "PCL Oakville district management",
+          "role": "General district office; industry directory",
+          "phone": "905-276-7600",
+          "email": "torontodistrictmgmt@pcl.com",
+          "source": "https://canada.constructconnect.com/dcn/construction-directory/42f413f3-466f-4373-85f8-873e8b8b6a74"
+        }
+      ],
+      "route": "https://www.pcl.com/ca/en/who-we-are/our-offices/toronto-buildings-and-civil",
+      "limitation": "No public project-specific subcontract bidding list found; ask district office to route trade enquiry to estimating. Prime awarded CAD861.4m, not available trade spend.",
+      "source": "https://www-prod.infrastructureontario.ca/en/news-and-media/news/bowmanville-hospital-redevelopment/contract-awarded-for-lakeridge-health-bowmanville-hospital/"
+    }
+  ]
+}
