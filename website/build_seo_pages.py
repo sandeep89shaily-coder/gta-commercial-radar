@@ -115,8 +115,21 @@ def generate(out, today=None):
         path=project_path(r)
         title=r["title"]+" — "+r["city"]
         facts=[("Source date",r["source_date"]),("Stage",r.get("stage")),("Organization mentioned",r.get("company")),("Project address",r.get("address")),("Public contact",r.get("public_contact") if r["id"] in active_ids else None),("Bid deadline",r.get("bid_deadline") if r["id"] in active_ids else None),("Supplier follow-up",r.get("supplier_follow_up") if r["id"] in active_ids else None),("Equipment signal",r.get("equipment_quantity_summary")),("Procurement value",r.get("procurement_value_status"))]
+        # Render only source-reviewed release fields, never internal lifecycle guesses.
+        for key, basis, label, unit in (
+            ("project_value_cad", "project_value_basis", "Reported project value", "CAD"),
+            ("construction_cost_estimate_cad", "construction_cost_basis", "Estimated construction cost", "CAD"),
+            ("project_area_sqft_min", "project_area_basis", "Reported project area (minimum)", "sq ft"),
+            ("building_area_sqm", "building_area_basis", "Reported building area", "m²"),
+            ("design_capacity_lpd", "design_capacity_basis", "Reported design capacity", "L/day"),
+        ):
+            if key in r and r.get(basis):
+                facts.append((label, f"{r[key]:,} {unit} — {r[basis]}"))
+        facts.append(("Date meaning", r.get("date_basis")))
         dl="".join(f"<dt>{esc(k)}</dt><dd>{esc(v)}</dd>" for k,v in facts if v)
         source='<a href="'+esc(r["source_url"])+'" rel="noopener noreferrer">Original public source</a>'
+        if r["id"] in active_ids and r.get("contact_source_url"):
+            source += ' · <a href="' + esc(r["contact_source_url"]) + '" rel="noopener noreferrer">Public contact source</a>'
         status_notice = "Historical research: this record is outside the current opportunity selection. Its deadline or project stage may have changed." if r["id"] not in active_ids else "Current opportunity-board research: verify its original source and current purchasing status."
         body=f'<p class="seo-eyebrow">PUBLIC RESEARCH BRIEF · {esc(r["source_date"])}</p><h1>{esc(title)}</h1><p class="seo-lead">{esc(r["scope"])}</p><p class="seo-notice">{esc(status_notice)} This is a dated research brief, not a confirmed open supplier package. Verify current status with the source before acting.</p><h2>Project information</h2><dl class="seo-facts">{dl}</dl><h2>Evidence and next steps</h2><p>{source}. Buyer authority and unawarded supplier scope are not confirmed unless explicitly supported by the source.</p><p>{link("opportunities.html","View current opportunities")} · {link("research.html","Browse industry and city research")} · {link("project-archive.html","Historical project archive")}</p>'
         write(path,title,r["scope"],body,[("","Home"),("research.html","Research directory"),(path,r["title"])])
