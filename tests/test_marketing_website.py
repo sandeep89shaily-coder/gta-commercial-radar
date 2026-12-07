@@ -201,6 +201,11 @@ class WebsiteTests(unittest.TestCase):
             self.assertIn(expected, result)
         self.assertNotIn("Do not include tender",result)
         self.assertNotIn("business@example.org",seo.lifecycle_dossiers([row],set()))
+        newer = {**row, "id":"newer", "company":"Recent Factory Expansion",
+                 "source_date":"2026-12-06", "title":"New equipment milestone"}
+        ordered = seo.lifecycle_dossiers([row,newer], {row["id"],newer["id"]})
+        self.assertLess(ordered.index("Recent Factory Expansion"),
+                        ordered.index("North York General / EllisDon"))
 
     def test_persistent_archive_retention_and_revocation(self):
         import datetime as dt
