@@ -88,38 +88,144 @@ def evidence(url, label):
         return ""
     return '<a href="' + esc(url) + '" rel="noopener noreferrer">' + esc(label) + '</a>'
 
-def lifecycle_dossiers(rows, release_ids):
-    """Only approved named non-tender records; no raw private research imported."""
-    items = [r for r in rows if r.get("company") and not r.get("bid_deadline")
-             and not r.get("stage","").lower().startswith(("open ", "restricted "))]
+def lifecycle_items(rows):
+    """Named approved non-tender briefs, newest evidence first."""
+    return sorted((r for r in rows if r.get("company") and
+                   r["company"].casefold() not in {"unknown", "not confirmed", "tenant/operator not confirmed"}
+                   and not r.get("bid_deadline") and
+                   not r.get("stage","").lower().startswith(("open ", "restricted "))),
+                  key=lambda r: (r["source_date"], r["id"]), reverse=True)
+
+
+def lifecycle_industry(r):
+    # Broad browsing categories, not a verified industry classification.
+    hay = " ".join(str(r.get(k,"")) for k in ("company","title","scope")).casefold()
+    for category, words in (
+        ("Healthcare", ("hospital","patient care","seniors care","medical research","long-term care")),
+        ("Mining & aggregates", ("mine ","mining","quarry","aggregate","exploration permit","gold corp","tailings")),
+        ("Energy & utilities", ("renewable gas","biochar","power generation","electricity transmission","hydro one","substation")),
+        ("Infrastructure", ("watermain","wastewater","water treatment","sewage","guideway","freeway","road reconstruction","pumping station")),
+        ("Manufacturing", ("manufacturing","machining","fabrication","food processing","dairy plant","industrial production","factory","production machinery")),
+    ):
+        if any(word in hay for word in words):
+            return category
+    return "Other industrial" if r.get("lane") == "industrial_equipment" else "Commercial & institutional"
+
+
+def lifecycle_stage(r):
+    s = r.get("stage","").casefold()
+    if any(x in s for x in ("commission","operational","operations started","opened")):
+        return "Commissioning / operations"
+    if any(x in s for x in ("under construction","construction delayed","topped off","construction underway")):
+        return "Construction"
+    if any(x in s for x in ("contract awarded","prime contract","awarded")) and "not verified" not in s:
+        return "Awarded"
+    if any(x in s for x in ("design","proponent selected")):
+        return "Design"
+    if any(x in s for x in ("funding","investment","funded")):
+        return "Investment / funding"
+    if any(x in s for x in ("issued","granted","approved","approval amendment granted")):
+        return "Approvals / permits"
+    if any(x in s for x in ("proposed","requested","planning","application","announced","expected")):
+        return "Planning / proposed"
+    return "Other / unclassified"
+
+
+def lifecycle_contact(r, release_ids):
+    contact = r.get("public_contact") if r["id"] in release_ids and r.get("contact_source_url") else None
+    return (esc(contact) + " · " + evidence(r["contact_source_url"], "Contact source")
+            if contact else "Named contact or current business route not verified.")
+
+
+def lifecycle_timeline(r):
+    events = [(r["source_date"], r.get("stage") or "Source milestone", r["source_url"])]
+    events += [event for event in LIFECYCLE_HISTORY.get(r["id"], []) if event[0] < r["source_date"]]
+    timeline = "".join('<li><time>' + esc(d) + '</time><span>' + esc(event) + ' · ' + evidence(url,"Source") + '</span></li>'
+                       for d,event,url in sorted(events, reverse=True))
+    return ('<ol class="lc-timeline">' + timeline + '</ol>' +
+            ('<p class="lc-note">Only one dated milestone established so far; earlier history still requires research.</p>' if len(events)==1 else ''))
+
+
+def lifecycle_value(r):
+    for key,basis in (("project_value_cad","project_value_basis"),("construction_cost_estimate_cad","construction_cost_basis")):
+        v = r.get(key)
+        if isinstance(v,(int,float)) and not isinstance(v,bool) and v >= 0 and r.get(basis):
+            return v, r[basis]
+    return None, ""
+
+
+def lifecycle_profile(r, release_ids):
+    v, basis = lifecycle_value(r)
+    investment = f"CAD {v:,} — {basis}" if v is not None else "Not publicly established."
+    contact = lifecycle_contact(r,release_ids)
+    return (f'<p class="seo-eyebrow">LATEST RECORDED MILESTONE · {esc(r["source_date"])}</p>'
+            f'<h1>{esc(r["title"])}</h1><p class="seo-lead">{esc(r["company"])} · {esc(r["city"])}</p>'
+            f'<p>{link("project-lifecycles.html","Back to project directory")}</p>'
+            '<div class="lc-profile-grid">'
+            f'<section class="seo-card"><h2>Project overview &amp; investment</h2><dl class="lc-facts">'
+            f'<dt>Location</dt><dd>{esc(r.get("address") or "Exact site not established")}</dd>'
+            f'<dt>Recorded stage</dt><dd>{esc(r.get("stage"))}</dd><dt>Reported value</dt><dd>{esc(investment)}</dd>'
+            f'<dt>Latest development</dt><dd>{esc(r["scope"])}</dd></dl></section>'
+            '<section class="seo-card"><h2>Dated lifecycle timeline</h2>' + lifecycle_timeline(r) + '</section>'
+            f'<section class="seo-card"><h2>Owners, consultants, contractors &amp; suppliers</h2><p>{esc(r["company"])}</p>'
+            '<p class="lc-note">Organizations named in the approved brief. Individual roles, suppliers and awards are not assumed; consult the documented scope above.</p></section>'
+            f'<section class="seo-card"><h2>Equipment &amp; awarded packages</h2><p>{esc(r.get("equipment_quantity_summary") or "See documented scope; a separate equipment schedule is not established.")}</p>'
+            f'<p>{esc(r.get("procurement_value_status") or "No separately verified package award data.")}</p></section>'
+            f'<section class="seo-card"><h2>Outstanding &amp; potential requirements</h2><p>{esc(r.get("supplier_follow_up") or "Verify the next project milestone and procurement route.")}</p>'
+            '<p class="lc-note">Research direction, not proof of an open order or unawarded package.</p></section>'
+            f'<section class="seo-card"><h2>Contact directory</h2><p>{contact}</p><p class="lc-note">Verify the current role; purchasing authority is not confirmed.</p></section>'
+            '<section class="seo-card"><h2>Original source documents</h2><p>' + evidence(r["source_url"],"Original project source") +
+            (' · ' + evidence(r["contact_source_url"],"Public contact source") if r["id"] in release_ids and r.get("contact_source_url") else '') +
+            '</p><p>Individual timeline sources are linked above.</p></section></div>')
+
+
+def lifecycle_dossiers(rows, release_ids, today=None):
+    items = lifecycle_items(rows)
     if not items:
         return "<p>No named non-tender project briefs approved yet.</p>"
-    def facts(r):
-        contact = (r.get("public_contact") if r["id"] in release_ids and r.get("contact_source_url") else None)
-        contact_html = (esc(contact) + " · " + evidence(r["contact_source_url"], "Contact source")
-                        if contact else "Named contact or current business route not verified.")
-        events = [(r["source_date"], r.get("stage") or "Source milestone", r["source_url"])]
-        events += [event for event in LIFECYCLE_HISTORY.get(r["id"], []) if event[0] < r["source_date"]]
-        timeline = "".join('<li><time>' + esc(d) + '</time><span>' + esc(event) + ' · ' + evidence(url,"Source") + '</span></li>'
-                           for d,event,url in sorted(events, reverse=True))
-        value = ""
-        if r.get("project_value_cad") is not None and r.get("project_value_basis"):
-            value = f'<dt>Reported investment / contract</dt><dd>CAD {r["project_value_cad"]:,} — {esc(r["project_value_basis"])}</dd>'
-        return (f'<article class="lc-dossier"><header><p class="seo-eyebrow">Latest recorded milestone · {esc(r["source_date"])}</p>'
-                f'<h3>{esc(r["company"])}</h3><p class="lc-project">{link(project_path(r),r["title"])}</p>'
-                f'<p>{esc(r["city"])} · {esc(r.get("address") or "Exact site not established")}</p></header>'
-                f'<dl class="lc-facts"><dt>Current recorded stage</dt><dd>{esc(r.get("stage") or "Not established")}</dd>{value}'
-                f'<dt>What changed / confirmed scope</dt><dd>{esc(r["scope"])}</dd>'
-                f'<dt>Public business contact</dt><dd>{contact_html}<br>Verify current role; purchasing authority is not confirmed.</dd>'
-                f'<dt>Next supplier action</dt><dd>{esc(r.get("supplier_follow_up") or "Verify next milestone and procurement route with the original source.")}</dd>'
-                f'<dt>Outstanding packages</dt><dd>{esc(r.get("procurement_value_status") or "No separate open supplier package verified.")}</dd></dl>'
-                f'<h4>Recorded lifecycle history</h4><ol class="lc-timeline">{timeline}</ol>'
-                + ('<p class="lc-note">Only one dated milestone established so far; earlier history still requires research.</p>' if len(events)==1 else '')
-                + '<p class="lc-note">Dated evidence, not a live RFQ. ' + evidence(r["source_url"],"Original project source") + '</p></article>')
-    # Latest documented source milestone first, regardless of dossier completeness.
-    # Never use the build/review date to make unchanged projects appear new.
-    items.sort(key=lambda r:(r["source_date"],r["id"]), reverse=True)
-    return '<div class="lc-dossiers">' + "".join(facts(r) for r in items) + '</div>'
+    today = today or dt.datetime.now(ZoneInfo("America/Toronto")).date()
+    recent = sum(0 <= (today - dt.date.fromisoformat(r["source_date"])).days <= 6 for r in items)
+    def options(values, label):
+        return '<option value="">' + esc(label) + '</option>' + "".join(
+            f'<option value="{esc(v)}">{esc(v)}</option>' for v in sorted(set(values)))
+    controls = f'''<section class="lc-dashboard" aria-label="Project directory">
+      <div class="lc-stats"><div><strong>{len(items)}</strong><span>Named project briefs</span></div><div><strong>{recent}</strong><span>With milestones in the last 7 days</span></div></div>
+      <div class="lc-controls"><label>Search<input id="lc-search" type="search" placeholder="Company, project, equipment…"></label>
+      <label>Industry<select id="lc-industry">{options((lifecycle_industry(r) for r in items),"All industries")}</select></label>
+      <label>Location<select id="lc-location">{options((r["city"] for r in items),"All Ontario")}</select></label>
+      <label>Stage<select id="lc-stage">{options((lifecycle_stage(r) for r in items),"All stages")}</select></label></div>
+      <div class="lc-toolbar"><p id="lc-count" aria-live="polite">{len(items)} briefs · Latest updates first</p>
+      <label>Sort <select id="lc-sort"><option value="recent">Latest updates first</option><option value="value">Highest reported value</option><option value="name">Company A–Z</option></select></label>
+      <div class="lc-view" role="group" aria-label="Display view"><button type="button" data-view="grid" aria-pressed="true">Grid</button><button type="button" data-view="list" aria-pressed="false">List</button><button type="button" data-view="map" aria-pressed="false">Map</button></div>
+      <button type="button" id="lc-reset">Clear filters</button></div>
+      <div id="lc-map-wrap" hidden><div id="lc-map" aria-label="Map of project briefs" role="region"></div><p id="lc-map-note" role="status"></p></div>
+      <p id="lc-empty" hidden>No projects match these filters.</p>
+      <noscript><p>All projects are listed below. Enable JavaScript to use filters and the map.</p></noscript>'''
+    def card(r):
+        v,basis = lifecycle_value(r)
+        value = f"CAD {v:,.0f}" if v is not None else "Value not disclosed"
+        contact = lifecycle_contact(r, release_ids)
+        has_contact = bool(r["id"] in release_ids and r.get("contact_source_url") and r.get("public_contact"))
+        lat,lon = r.get("map_latitude"),r.get("map_longitude")
+        precision = r.get("map_precision")
+        coord = ""
+        if isinstance(lat,(int,float)) and isinstance(lon,(int,float)) and 41 <= lat <= 57 and -96 <= lon <= -74 and precision in {"address","site_vicinity","municipality"}:
+            coord = f' data-lat="{lat}" data-lon="{lon}" data-precision="{esc(precision)}"'
+        href = BASE + project_path(r)
+        search = " ".join(str(r.get(k,"")) for k in ("company","title","city","scope","equipment_quantity_summary","supplier_follow_up","address"))
+        return (f'<article class="lc-card" data-industry="{esc(lifecycle_industry(r))}" data-location="{esc(r["city"])}" data-stage="{esc(lifecycle_stage(r))}"'
+                f' data-date="{esc(r["source_date"])}" data-name="{esc(r["company"])}" data-value="{v if v is not None else -1}" data-search="{esc(search)}" data-href="{esc(href)}"{coord}>'
+                f'<div class="lc-card-top"><time datetime="{esc(r["source_date"])}">{esc(r["source_date"])}</time><span class="lc-chip">{esc(lifecycle_stage(r))}</span></div>'
+                f'<h3>{link(project_path(r),r["company"])}</h3><p class="lc-card-title">{esc(r["title"])}</p>'
+                f'<p class="lc-location">{esc(r["city"])} · {esc(lifecycle_industry(r))}</p><p class="lc-value" title="{esc(basis)}">{esc(value)}</p>'
+                f'<p class="lc-summary">{esc(r["scope"])}</p><p class="lc-note">{"Public contact available" if has_contact else "Contact not verified"}</p>'
+                '<details><summary>Quick details</summary>'
+                f'<p><strong>Recorded stage:</strong> {esc(r.get("stage"))}</p><p><strong>Contact:</strong> {contact}</p>'
+                f'<p><strong>Next action:</strong> {esc(r.get("supplier_follow_up") or "Verify the next milestone.")}</p>'
+                + lifecycle_timeline(r) + '</details>'
+                f'<a class="lc-action" href="{esc(href)}">View project profile →</a></article>')
+    return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + '</div></section><script defer src="/lifecycle-dashboard.js"></script>'
+
 
 def generate(out, today=None):
     validate_publication()
@@ -131,6 +237,8 @@ def generate(out, today=None):
     archive_rows = project_rows(feed, today)
     historical_rows = [r for r in archive_rows if r["id"] not in active_ids]
     out.mkdir(parents=True, exist_ok=True)
+    dashboard_asset = Path(__file__).resolve().parent / "lifecycle-dashboard.js"
+    (out / dashboard_asset.name).write_bytes(dashboard_asset.read_bytes())
     urls = ["", "opportunities.html"]
     def write(path, title, desc, body, crumbs):
         target=out/path
@@ -163,8 +271,28 @@ def generate(out, today=None):
     archive_body = '<p class="seo-eyebrow">DATED ONTARIO RESEARCH</p><h1>Ontario project research archive</h1><p>Historical source-linked records, not a list of open bids or current supplier opportunities. Dates and stages refer to the original research; verify current status before acting.</p><h2>Historical project briefs</h2>' + (cards(historical_rows) if historical_rows else "<p>No historical records currently approved for display.</p>") + '<p>' + link("opportunities.html","Browse current opportunities") + '</p>'
     write("project-archive.html","Ontario project research archive","Historical, source-linked Ontario commercial and industrial project research.",archive_body,[("","Home"),("research.html","Research directory"),("project-archive.html","Project archive")])
     release_ids = {r["id"] for r in feed["records"]}
-    lifecycle_body = '<p class="seo-eyebrow">ONTARIO INDUSTRIAL &amp; COMMERCIAL INTELLIGENCE</p><h1>Project lifecycle intelligence</h1><p class="seo-lead">Named investments and projects, their latest documented developments, business contacts and what suppliers should verify next. Dates refer to recorded source milestones, not necessarily recent changes.</p><p>' + link("opportunities.html","Live procurement") + ' · ' + link("project-archive.html","All dated research and past tenders") + '</p><h2>Latest project updates first</h2><p>Ordered by the latest documented source milestone, newest to oldest. Older projects remain below; a routine review does not make a project new.</p>' + lifecycle_dossiers(archive_rows, release_ids)
+    # Apply the existing editorial map corrections only to exact record/site matches.
+    # A stale override or an explicit unmapped decision never produces a pin.
+    override_file = ROOT / "data/opportunity-map-overrides.json"
+    overrides = json.loads(override_file.read_text(encoding="utf-8")).get("records", {}) if override_file.is_file() else {}
+    lifecycle_rows = []
+    for original in archive_rows:
+        r = dict(original)
+        override = overrides.get(r["id"])
+        if override:
+            r.pop("map_latitude", None)
+            r.pop("map_longitude", None)
+            r["map_precision"] = "unmapped"
+            if (override.get("expected_address") == r.get("address") and
+                override.get("expected_city") == r.get("city") and
+                str(override.get("map_source_url","")).startswith("https://") and
+                override.get("map_note") and override.get("map_precision") in {"address","site_vicinity","municipality"}):
+                for key in ("map_latitude","map_longitude","map_precision"):
+                    r[key] = override.get(key)
+        lifecycle_rows.append(r)
+    lifecycle_body = '<p class="seo-eyebrow">ONTARIO INDUSTRIAL &amp; COMMERCIAL INTELLIGENCE</p><h1>Project lifecycle intelligence</h1><p class="seo-lead">Named investments and projects, their latest documented developments, business contacts and what suppliers should verify next. Dates refer to recorded source milestones, not necessarily recent changes.</p><p>' + link("opportunities.html","Live procurement") + ' · ' + link("project-archive.html","All dated research and past tenders") + '</p><h2>Latest project updates first</h2><p>Ordered by the latest documented source milestone, newest to oldest. Older projects remain below; a routine review does not make a project new.</p>' + lifecycle_dossiers(lifecycle_rows, release_ids, today)
     write("project-lifecycles.html","Ontario industrial and commercial project lifecycles","Named project updates, documented milestones, public business contacts and supplier next steps.",lifecycle_body,[("","Home"),("project-lifecycles.html","Project lifecycles")])
+    lifecycle_ids = {r["id"] for r in lifecycle_items(archive_rows)}
     for r in archive_rows:
         path=project_path(r)
         title=(r.get("company")+" — " if r.get("company") else "")+r["title"]+" — "+r["city"]
@@ -186,6 +314,8 @@ def generate(out, today=None):
             source += ' · <a href="' + esc(r["contact_source_url"]) + '" rel="noopener noreferrer">Public contact source</a>'
         status_notice = "Historical research: this dated project brief is outside the live procurement selection. Its deadline or stage may have changed." if r["id"] not in active_ids else "Current opportunity-board research: verify its original source and current purchasing status."
         body=f'<p class="seo-eyebrow">PUBLIC RESEARCH BRIEF · {esc(r["source_date"])}</p><h1>{esc(title)}</h1><p class="seo-lead">{esc(r["scope"])}</p><p class="seo-notice">{esc(status_notice)} This is a dated research brief, not a confirmed open supplier package. Verify current status with the source before acting.</p><h2>Project information</h2><dl class="seo-facts">{dl}</dl><h2>Evidence and next steps</h2><p>{source}. Buyer authority and unawarded supplier scope are not confirmed unless explicitly supported by the source.</p><p>{link("opportunities.html","View current opportunities")} · {link("research.html","Browse industry and city research")} · {link("project-archive.html","Historical project archive")}</p>'
+        if r["id"] in lifecycle_ids:
+            body = lifecycle_profile(r, release_ids)
         write(path,title,r["scope"],body,[("","Home"),("research.html","Research directory"),(path,r["title"])])
     root=Element("urlset",xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
     for path in urls:
