@@ -136,5 +136,85 @@ class WebsiteTests(unittest.TestCase):
         self.assertNotIn("@submit", html)
 
 
+
+    def test_archive_keeps_dated_project_urls_without_reopening_expired_bids(self):
+        import datetime as dt
+        import json
+        import sys
+        import tempfile
+        from unittest.mock import patch
+        sys.path.insert(0, str(ROOT))
+        try:
+            import build_seo_pages as seo
+        finally:
+            sys.path.remove(str(ROOT))
+        fresh = {"id":"fresh", "title":"Fresh research", "city":"Ottawa",
+                 "scope":"New facility", "source_date":"2026-12-05",
+                 "stage":"Planning", "source_url":"https://example.org/fresh"}
+        old = {"id":"old", "title":"Expired research", "city":"Ottawa",
+               "scope":"Historical equipment tender", "source_date":"2026-11-20",
+               "stage":"Open public prime tender", "bid_deadline":"2026-12-01",
+               "source_url":"https://example.org/old"}
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "data").mkdir()
+            (root / "data" / "opportunities.json").write_text(
+                json.dumps({"records":[fresh,old], "minimum_records":50}), encoding="utf-8")
+            out = root / "out"
+            with patch.object(seo, "ROOT", root), patch.object(seo, "validate_publication"):
+                paths = seo.generate(out, dt.date(2026,12,6))
+            self.assertIn(seo.project_path(old), paths)
+            self.assertIn(seo.project_path(fresh), paths)
+            self.assertIn("project-archive.html", paths)
+            self.assertIn("Historical research:", (out / seo.project_path(old)).read_text(encoding="utf-8"))
+            archive = (out / "project-archive.html").read_text(encoding="utf-8")
+            self.assertIn(seo.project_path(old), archive)
+            self.assertNotIn(seo.project_path(fresh), archive)
+            city = (out / "cities/ottawa.html").read_text(encoding="utf-8")
+            self.assertIn(seo.project_path(fresh), city)
+            self.assertNotIn(seo.project_path(old), city)
+            self.assertIn(seo.project_path(old), (out / "sitemap.xml").read_text(encoding="utf-8"))
+
+
+    def test_persistent_archive_retention_and_revocation(self):
+        import datetime as dt
+        import json
+        import sys
+        import tempfile
+        from unittest.mock import patch
+        sys.path.insert(0, str(ROOT))
+        try:
+            import project_archive as archive
+        finally:
+            sys.path.remove(str(ROOT))
+        old = {"id":"historic", "source_date":"2026-11-20", "title":"Original"}
+        day = dt.date(2026,12,6)
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            folder = root / "release1"
+            folder.mkdir()
+            (folder / "opportunities.json").write_text(json.dumps(
+                {"published_on":"2026-11-21", "records":[old]}), encoding="utf-8")
+            manifest = {"schema":1, "revoked_record_ids":[], "releases":[
+                {"snapshot":"release1", "archive_approved_on":"2026-12-05",
+                 "archive_reviewer":"test reviewer",
+                 "record_digests":{"historic":archive.record_digest(old)}}]}
+            def save():
+                (root / "manifest.json").write_text(json.dumps(manifest), encoding="utf-8")
+            save()
+            with patch.object(archive, "validate_publication") as validate:
+                self.assertEqual(archive.project_rows({"records":[]}, day, root), [old])
+                validate.assert_called_with(folder / "opportunities.json", folder)
+                current = dict(old, title="Corrected")
+                self.assertEqual(archive.project_rows({"records":[current]}, day, root), [current])
+                manifest["revoked_record_ids"] = ["historic"]
+                save()
+                self.assertEqual(archive.project_rows({"records":[]}, day, root), [])
+                manifest["revoked_record_ids"] = []
+                manifest["releases"][0]["record_digests"]["historic"] = "invalid"
+                save()
+                with self.assertRaisesRegex(ValueError, "digest mismatch"):
+                    archive.retained_rows(day, root)
+
 if __name__ == "__main__":
     unittest.main()

@@ -14,6 +14,8 @@ on:
       - 'website/index.html'
       - 'website/analytics.js'
       - 'website/build_seo_pages.py'
+      - 'website/project_archive.py'
+      - 'editorial/project_archive/**'
       - 'website/evergreen_guides.py'
       - 'tests/test_marketing_website.py'
       - 'website/seo.css'
@@ -48,6 +50,7 @@ jobs:
       - name: Validate static website assets and approved five-day public feed
         run: |
           python3 -m unittest discover -s tests -p test_marketing_website.py
+          python3 -m unittest discover -s tests -p test_lifecycle_public_review.py
           python3 -m unittest discover -s tests -p test_public_opportunities_website.py
           python3 website/validate_public_feed.py
       - name: Assemble public assets without the local editorial publisher
@@ -62,6 +65,7 @@ jobs:
           cp website/seo.css _site/
           python3 website/build_seo_pages.py --out _site
           test -s _site/research.html
+          test -s _site/project-archive.html
           test -s _site/industries/hvac.html
           test -s _site/cities/toronto.html
           test -s _site/guides/environmental-approvals-equipment-signals.html

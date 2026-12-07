@@ -1,0 +1,142 @@
+{
+  "as_of": "2026-12-06",
+  "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY",
+  "projects": [
+    {
+      "name": "Vive Crop Protection Inc.",
+      "location": "6275 Northam Drive Unit 1, Mississauga (company address; funded installation site not independently confirmed)",
+      "project_value_cad": 7500000,
+      "federal_contribution_cad": 2500000,
+      "stage": "Funding announced, specialized equipment acquisition scope; order status unknown",
+      "documented_scope": [
+        "Specialized equipment acquisition and product commercialization"
+      ],
+      "historical_context": "Separate June 16 2025 company announcement describes lab/testing capacity and automation; not proof of the 2026 package.",
+      "contacts": [
+        {
+          "organization": "Vive",
+          "phone": "1-888-760-0187",
+          "email": "contactus@vivecrop.com",
+          "role": "General product support/business route",
+          "source": "https://www.vivecrop.com/contact"
+        },
+        {
+          "name": "Dr. Doug Baumann",
+          "role": "CTO overseeing manufacturing and R&D; purchasing authority unverified",
+          "source": "https://www.vivecrop.com/our-story"
+        }
+      ],
+      "potential_unverified": [
+        "Laboratory and testing instruments",
+        "Process equipment",
+        "Automation"
+      ],
+      "next_verification": "Confirm funded site, equipment list, purchasing lead and remaining RFQs; official grant-record lookup was inaccessible.",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "https://www.vivecrop.com/contact",
+        "https://www.vivecrop.com/our-story",
+        "https://www.vivecrop.com/news/vive-receives-government-of-canada-support-to-enhance-and-accelerate-its-lab-capabilities"
+      ],
+      "project_id": null,
+      "identity_status": "RECONCILE_WITH_FULL_REGISTER_BEFORE_ASSIGNING_ID",
+      "project_value_basis": "FedDev total project cost, not supplier-addressable spending",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "name": "Avion Technologies Inc.",
+      "location": "1203 Lorimar Drive, Mississauga (company site)",
+      "project_value_cad": 6415000,
+      "federal_contribution_cad": 3500000,
+      "stage": "Funded advanced manufacturing expansion; equipment orders unverified",
+      "documented_scope": [
+        "Expand advanced manufacturing capabilities"
+      ],
+      "contacts": [
+        {
+          "organization": "Avion Technologies",
+          "phone": "905-670-1570",
+          "role": "Official general phone and web form",
+          "source": "https://avion-tech.com/contact-us/"
+        }
+      ],
+      "potential_unverified": [
+        "CNC machining equipment",
+        "Metrology",
+        "Tooling and automation"
+      ],
+      "next_verification": "Obtain current manufacturing or purchasing manager via official inquiry; historical executive listings inconsistent on current title, so not promoted as verified.",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "https://avion-tech.com/contact-us/",
+        "https://avion-tech.com/about-us/"
+      ],
+      "project_id": null,
+      "identity_status": "RECONCILE_WITH_FULL_REGISTER_BEFORE_ASSIGNING_ID",
+      "project_value_basis": "FedDev total project cost, not supplier-addressable spending",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "name": "TRUELY Foods",
+      "location": "Mississauga; exact funded facility street address unverified",
+      "project_value_cad": 369800,
+      "federal_contribution_cad": 184900,
+      "stage": "Funded production capacity expansion; individual purchases unknown",
+      "documented_scope": [
+        "Increase protein-food manufacturing output and productivity"
+      ],
+      "historical_context": "Separate NRC agreement 1042022 ($120000) Apr 1 2026 to Mar 31 2027 for cereal process scale-up; do not add to FedDev project value or assume same expenditure.",
+      "contacts": [
+        {
+          "organization": "TRUELY",
+          "email": "info@truelycereal.com",
+          "role": "General customer/wholesale contact; buyer and phone unverified",
+          "source": "https://truelycereal.com/pages/contact-us"
+        }
+      ],
+      "potential_unverified": [
+        "Food processing and sanitary handling",
+        "Packaging and quality-control equipment"
+      ],
+      "next_verification": "Confirm production address, management contact, actual processing bottleneck and equipment awards.",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "https://truelycereal.com/pages/contact-us",
+        "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q1-1042022,current",
+        "https://supportontariomade.ca/fabricant/mississauga/truely-cereal"
+      ],
+      "project_id": null,
+      "identity_status": "RECONCILE_WITH_FULL_REGISTER_BEFORE_ASSIGNING_ID",
+      "project_value_basis": "FedDev total project cost, not supplier-addressable spending",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    }
+  ],
+  "watch_items": [
+    {
+      "name": "Rogers Cybersecure Catalyst",
+      "location": "Brampton",
+      "record_kind": "PROGRAM_NOT_PHYSICAL_PROJECT",
+      "project_value_cad": 4445945,
+      "federal_contribution_cad": 4000000,
+      "scope": "Cybersecurity readiness and supplier training program targeting 150 southern Ontario SMEs; future eligibility and participation details pending.",
+      "contact": {
+        "name": "Charles Finlay",
+        "role": "Founding Executive Director; no procurement authority verified"
+      },
+      "source_urls": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "https://cybersecurecatalyst.ca/rogers-cybersecure-catalyst-secures-4-million-in-federal-funding-to-advance-defence-sector-innovation-and-security-in-southern-ontario/"
+      ],
+      "publication": false
+    }
+  ],
+  "verified_open_packages": 0,
+  "verified_individual_purchasing_contacts": 0,
+  "notes": "No matching names in 78-record December 6 release or 179 accessible registry entries; private LC-051 to LC-100 not checked. No automatic publication. Three industrial candidates and one program watch item; together with seven existing feed recipients and four previously investigated companies account for all 15 announced recipients."
+}
