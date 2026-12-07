@@ -1,0 +1,4313 @@
+{
+  "as_of": "2026-12-07",
+  "scope": "Copied exact-ID original source records; source claims not revalidated",
+  "source_files": [
+    "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+    "research/lifecycle/2026-12-02-energy-mining-deep-research.json",
+    "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+    "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json",
+    "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+    "research/lifecycle/2026-12-01-mpo-western-canada-audit.json",
+    "research/lifecycle/2026-12-07-lifecycle-batch-3.json",
+    "research/lifecycle/2026-12-01-cib-targeted-portfolio-audit.json",
+    "research/lifecycle/2026-12-01-ero-targeted-audit.json",
+    "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+    "research/lifecycle/2026-12-02-industrial-water-deep-research.json"
+  ],
+  "records": [
+    {
+      "id": "LC-148",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-148",
+          "name": "Chatsworth Solar",
+          "contract_mw": 15.75,
+          "developer": "Sitka Power; legal proponent 1001285733 Ontario Inc.",
+          "stage": "Owner describes 20.17 MWdc, municipal support obtained, agrivoltaic grazing/beehive concept. Owner page gives conflicting site addresses (317098 Highway 6 & 10 vs 145 Boundary Road); verify before mapping.",
+          "contact": "Cory St. Croix; 587-437-5869; 866-467-4852; Chatsworth.Solar@sitka-power.ca",
+          "contact_role": "Project contact, not buyer",
+          "sources": [
+            "https://sitka-power.ca/chatsworth-solar/"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "potential_unverified": [
+            "PV modules",
+            "racking",
+            "inverters",
+            "transformers",
+            "electrical installation",
+            "civil works",
+            "O&M"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "equipment_award_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-149",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-149",
+          "name": "CarbonFree Fort Frances",
+          "contract_mw": 167.2,
+          "developer": "CarbonFree; Couchiching First Nation partnership",
+          "stage": "April 2026 IESO contract, owner targets operation by May 1 2030; ~210 MWdc; Miscampbell Township near Hwy 611. Separate from LC-154.",
+          "contact": "416-975-8800 ext 662; fortfrancessolar@carbonfree.com",
+          "contact_role": "Project office",
+          "sources": [
+            "https://carbonfree.com/fort-frances/",
+            "https://carbonfree.com/projects/"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "potential_unverified": [
+            "PV modules",
+            "racking",
+            "inverters",
+            "transformers",
+            "electrical installation",
+            "civil works",
+            "O&M"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "equipment_award_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-150",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-150",
+          "name": "CarbonFree Kynoch",
+          "contract_mw": 154,
+          "developer": "CarbonFree; Mississauga First Nation partnership",
+          "stage": "154 MWac/185 MWdc along Hwy 554 in Algoma; public meeting November 2025, owner group confirms 2026 contract; no EPC award found.",
+          "contact": "Doug Deeks, VP Projects named in consultation reporting; project contact form",
+          "contact_role": "Project development referral",
+          "sources": [
+            "https://carbonfreekynoch.com/",
+            "https://carbonfree.com/2026/04/10/three-solar-contracts-381-mw-in-ontario/",
+            "https://www.elliotlaketoday.com/local-news/public-meeting-set-for-proposed-solar-project-near-kynoch-11324136"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "potential_unverified": [
+            "PV modules",
+            "racking",
+            "inverters",
+            "transformers",
+            "electrical installation",
+            "civil works",
+            "O&M"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "equipment_award_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-151",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-151",
+          "name": "CarbonFree Rainy River",
+          "contract_mw": 60,
+          "developer": "CarbonFree; Rainy River First Nation partnership",
+          "stage": "April 2026 contract, 82 MWdc design, operation by May 2030; Chapple Township, Hwy 71/Mather Road vicinity.",
+          "contact": "416-975-8800 ext 663; rainyriversolar@carbonfree.com",
+          "contact_role": "Project office",
+          "sources": [
+            "https://carbonfree.com/rainy-river/",
+            "https://carbonfree.com/projects/"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "potential_unverified": [
+            "PV modules",
+            "racking",
+            "inverters",
+            "transformers",
+            "electrical installation",
+            "civil works",
+            "O&M"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "equipment_award_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-152",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-152",
+          "name": "Dunns Valley Solar",
+          "contract_mw": 200,
+          "developer": "Neoen and Garden River First Nation",
+          "stage": "Owner records public/community meetings November 2–3 2026; April 9 selection, permits and approvals still required; owner FAQ frames progression toward PPA, distinguish selection from executed agreement.",
+          "contact": "Project website inquiry channel; no individual direct contact verified",
+          "contact_role": "Project referral",
+          "sources": [
+            "https://canada.neoen.com/dunns-valley-solar/"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "potential_unverified": [
+            "PV modules",
+            "racking",
+            "inverters",
+            "transformers",
+            "electrical installation",
+            "civil works",
+            "O&M"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "equipment_award_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-153",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-153",
+          "name": "Elmbrook Agrivoltaics",
+          "contract_mw": 19.2,
+          "developer": "Compass Greenfield Development with Capstone Infrastructure",
+          "stage": "Owner project page and OEB application list establish development; OEB application listed Aug 19 2026; no equipment award established.",
+          "contact": "info@elmbrookagrivoltaics.ca",
+          "contact_role": "Project inquiry",
+          "sources": [
+            "https://elmbrookagrivoltaics.ca/",
+            "https://www.oeb.ca/applications/applications-oeb"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "potential_unverified": [
+            "PV modules",
+            "racking",
+            "inverters",
+            "transformers",
+            "electrical installation",
+            "civil works",
+            "O&M"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "equipment_award_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-154",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-154",
+          "name": "Fort Frances Solar",
+          "contract_mw": 57.2,
+          "developer": "FirstLight; Caelo Energy current project page; Lac Des Mille Lacs First Nation 50%",
+          "stage": "May 8 2026 PPA announced; Fort Frances Power Corporation connection announced June 11. Caelo lists September 29 open house, target operation 2029. Municipal/private lands north of town. Not CarbonFree LC-149. Legal relationship between FirstLight and Caelo not independently established.",
+          "contact": "FortFrancesSolar@caeloenergy.com (French owner page; English page formatting garbled; previous FirstLight address displayed separately)",
+          "contact_role": "Project inquiry",
+          "sources": [
+            "https://firstlight.energy/firstlight-executes-power-purchase-agreement-for-fort-frances-solar-project/",
+            "https://ffpc.ca/fort-frances-power-corporation-connect-and-serve-firstlight%E2%80%99s-572-mw-fort-frances-solar-project-new",
+            "https://caeloenergy.com/",
+            "https://caeloenergy.com/fr"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "potential_unverified": [
+            "PV modules",
+            "racking",
+            "inverters",
+            "transformers",
+            "electrical installation",
+            "civil works",
+            "O&M"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "equipment_award_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-155",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-155",
+          "name": "Golden Leaf Agrivoltaics",
+          "contract_mw": 9,
+          "developer": "Compass Greenfield Development and Algonquins of Pikwakanagan First Nation",
+          "stage": "April 2026 contract; engineering and permits underway. Owner specifies motorized elevated racks, modules, inverters, combiner boxes, transformers and access roads. OEB application listed Aug 19. No orders verified.",
+          "contact": "info@goldenleafagrivoltaics.ca",
+          "contact_role": "Project inquiry",
+          "sources": [
+            "https://goldenleafagrivoltaics.ca/",
+            "https://www.oeb.ca/applications/applications-oeb"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "potential_unverified": [
+            "PV modules",
+            "racking",
+            "inverters",
+            "transformers",
+            "electrical installation",
+            "civil works",
+            "O&M"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "equipment_award_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-156",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-156",
+          "name": "Cedar Agrivoltaics",
+          "contract_mw": 17.6,
+          "developer": "Compass Greenfield Development",
+          "stage": "West Grey near Hanover; owner website describes up to 20 MWac proposal, prior audit contract 17.6 MW; distinguish planned maximum from contracted capacity. Agrivoltaic design under development.",
+          "contact": "info@cedaragrivoltaics.ca",
+          "contact_role": "Project inquiry",
+          "sources": [
+            "https://cedaragrivoltaics.ca/"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "potential_unverified": [
+            "PV modules",
+            "racking",
+            "inverters",
+            "transformers",
+            "electrical installation",
+            "civil works",
+            "O&M"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "equipment_award_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-157",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-157",
+          "name": "Massey Solar",
+          "contract_mw": 141.25,
+          "developer": "Potentia Renewables",
+          "stage": "April 10 2026 selection announcement; project site 8 km northeast of Massey, Sables-Spanish Rivers; owner search snippet estimates 150 construction jobs over 1.5 years. Full project page blocked on open; no confirmed purchase award.",
+          "contact": "Potentia contact page; project team channel listed, exact email not retrieved",
+          "contact_role": "Corporate/project referral",
+          "sources": [
+            "https://www.potentiarenewables.com/2026/04/10/massey-solar-project-selected-through-ontario-lt2-procurement/",
+            "https://www.potentiarenewables.com/our-portfolio/massey-solar-project/",
+            "https://www.potentiarenewables.com/contact-us/"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "potential_unverified": [
+            "PV modules",
+            "racking",
+            "inverters",
+            "transformers",
+            "electrical installation",
+            "civil works",
+            "O&M"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "equipment_award_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-158",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-158",
+          "name": "Paradis Bay Solar",
+          "contract_mw": 50,
+          "developer": "Neoen and Matachewan First Nation (50/50)",
+          "stage": "Owner confirms 65 MWp DC design approx 30 km south of Temiskaming Shores; permitting and project development. No EPC award found.",
+          "contact": "Project page; no individual buyer verified",
+          "contact_role": "Project referral",
+          "sources": [
+            "https://canada.neoen.com/paradis-bay-solar/"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "potential_unverified": [
+            "PV modules",
+            "racking",
+            "inverters",
+            "transformers",
+            "electrical installation",
+            "civil works",
+            "O&M"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "equipment_award_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-159",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-159",
+          "name": "Northern Breeze Wind",
+          "contract_mw": 200,
+          "developer": "EDF power solutions 50%; Red Rock Indian Band 25%; Fort William First Nation 25%",
+          "stage": "May 22 2026 PPA executed; developer announces over CAD700M investment, up to 34 turbines, Jacques Township, approx 250 construction jobs. Owner portfolio lists 2029; October trade reporting differs on turbine count (35), retain owner release and flag layout evolving.",
+          "contact": "Mark Gallagher, Senior Director Development, named in release; corporate site, media email not purchasing route",
+          "contact_role": "Named executive, no direct procurement contact",
+          "sources": [
+            "https://www.edf-re.com/press-release/edf-power-solutions-north-america-red-rock-indian-band-and-fort-william-first-nation-announce-the-selection-of-northern-breeze/",
+            "https://www.edf-re.com/projects/",
+            "https://www.northernontariobusiness.com/industry-news/design-build/proposed-700m-wind-farm-targetted-for-thunder-bay-area-12900178"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "potential_unverified": [
+            "Turbines",
+            "foundations",
+            "collection system",
+            "substation",
+            "access roads",
+            "maintenance"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "equipment_award_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-160",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-160",
+          "name": "Timmins Mountjoy Solar",
+          "contract_mw": 23.9,
+          "developer": "Sitka Power and reconcept Canada",
+          "stage": "715 Dalton Road; 30.01 MWdc proposed, owner timeline 2029 commercial operations. Municipal support obtained. No order confirmed.",
+          "contact": "Cory St. Croix; 587-437-5869; 866-467-4852; Timmins.Solar@sitka-power.ca",
+          "contact_role": "Project contact",
+          "sources": [
+            "https://sitka-power.ca/timmins-mountjoy-solar/"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "potential_unverified": [
+            "PV modules",
+            "racking",
+            "inverters",
+            "transformers",
+            "electrical installation",
+            "civil works",
+            "O&M"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "equipment_award_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-161",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-161",
+          "name": "Napanee BESS Phase 2",
+          "contract_mw": 300,
+          "disposition": "REUSE_EXISTING_NO_NEW_INVESTIGATION",
+          "existing_files": [
+            "research/lifecycle/2026-12-02-energy-mining-deep-research.json"
+          ],
+          "contact": "https://www.aturapower.com/suppliers/",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-162",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-46-60.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-162",
+          "name": "Eagle Lake Power Reserve",
+          "contract_mw": 190,
+          "developer": "Neoen and Eagle Lake First Nation 50/50",
+          "stage": "June 23 2026 20-year capacity contract 190 MW/8h; installed system 200 MW/1600 MWh; west of Dryden, construction target 2028 and service 2030. No battery OEM award found.",
+          "contact": "Benoit Pinot de Villechenon, Ontario Province Director, named in owner announcement; project page (open blocked)",
+          "contact_role": "Named executive, no direct procurement contact",
+          "sources": [
+            "https://canada.neoen.com/neoen-and-eagle-lake-first-nation-awarded-a-20-year-contract-for-a-new-8-hour-battery-in-ontario/non-classe/",
+            "https://canada.neoen.com/eagle-lake-power-reserve/"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "potential_unverified": [
+            "Battery integration",
+            "PCS",
+            "transformers",
+            "fire protection",
+            "thermal management",
+            "civil and commissioning"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "equipment_award_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-161",
+      "source_file": "research/lifecycle/2026-12-02-energy-mining-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-161",
+          "name": "Napanee BESS Phase 2",
+          "owner": "Napanee BESS Phase 2 Inc., Atura Power affiliate",
+          "location": "Greater Napanee, Ontario",
+          "stage": "IESO capacity award; permits and environmental assessment before targeted 2027 construction",
+          "capacity_mw": 300,
+          "duration_hours_max": 8,
+          "energy_mwh_calculated_max": 2400,
+          "awards": [
+            {
+              "participants": [
+                "Atura Power affiliate"
+              ],
+              "scope": "IESO capacity contract, not equipment supply award",
+              "status": "CAPACITY_CONTRACT_AWARDED",
+              "source": "https://www.aturapower.com/our-projects/battery-energy-storage/napaneebess2/"
+            }
+          ],
+          "supplier_routes": [
+            {
+              "organization": "Atura Power",
+              "url": "https://www.aturapower.com/suppliers/",
+              "role": "Corporate supplier information; project-specific authority not verified"
+            }
+          ],
+          "potential_unverified": [
+            "Battery enclosures and storage integration",
+            "Power conversion, transformers and switchgear",
+            "Fire protection, thermal management, civil works and commissioning"
+          ],
+          "next_verification": [
+            "Identify EPC and system integrator for phase 2; do not carry phase 1 suppliers forward without evidence",
+            "Confirm permits, construction start and specific tender status"
+          ],
+          "sources": [
+            "https://www.aturapower.com/our-projects/battery-energy-storage/napaneebess2/",
+            "https://www.aturapower.com/suppliers/",
+            "https://www.aturapower.com/news/napanee-bess-connects-to-grid/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-164",
+      "source_file": "research/lifecycle/2026-12-02-energy-mining-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-164",
+          "name": "Pickering nuclear refurbishment",
+          "owner": "Ontario Power Generation",
+          "location": "Pickering, Ontario",
+          "investment_cad": 26800000000,
+          "investment_basis": "Four-unit approved program budget including financing, escalation and contingency; not an available procurement balance",
+          "stage": "Units 5–8 offline September 2026; defueling and preparation for execution targeted January 2027",
+          "awards": [
+            {
+              "participants": [
+                "Aecon",
+                "Candu Energy (AtkinsRéalis)"
+              ],
+              "amount_cad": 1700000000,
+              "scope": "Initial Unit 5 retube, feeder and boiler replacement contract",
+              "status": "AWARDED",
+              "source": "https://www.atkinsrealisusn.com/en/media/press-releases/2026/2026-09-21"
+            },
+            {
+              "participants": [
+                "Aecon",
+                "Siemens Energy Canada"
+              ],
+              "amount_cad": 1300000000,
+              "scope": "Turbine-generator replacement",
+              "status": "AWARDED",
+              "source": "https://www.opg.com/news-resources/newsroom/our-stories/story/a-new-era-set-to-begin-at-opgs-pickering-nuclear-station/"
+            },
+            {
+              "participants": [
+                "BWXT Canada"
+              ],
+              "amount_cad_min": 1000000000,
+              "scope": "48 steam generators, Cambridge manufacturing",
+              "status": "AWARDED",
+              "source": "https://news.ontario.ca/en/release/1006771/pickering-refurbishment-supply-chain"
+            },
+            {
+              "participants": [
+                "Northern Transformer"
+              ],
+              "scope": "Medium-voltage transformers and associated electrical equipment",
+              "status": "AWARDED",
+              "source": "https://news.ontario.ca/en/release/1006771/pickering-refurbishment-supply-chain"
+            }
+          ],
+          "supplier_routes": [
+            {
+              "organization": "OPG",
+              "url": "https://www.opg.com/suppliers/",
+              "role": "Corporate qualified supplier route, not an individual project purchase order"
+            }
+          ],
+          "potential_unverified": [
+            "Qualified machining, inspection, tooling, calibration and field services supporting named primes",
+            "Later unit execution packages subject to regulatory approval",
+            "Installation and outage support"
+          ],
+          "next_verification": [
+            "Identify authorized sub-tier supplier registration for each awarded prime",
+            "Check remaining units' separate contract announcements; avoid counting existing awards as open"
+          ],
+          "sources": [
+            "https://www.opg.com/projects-services/projects/nuclear/pickering-refurbishment/",
+            "https://www.opg.com/release/opg-reports-2025-fourth-quarter-financial-results/",
+            "https://www.opg.com/news-resources/newsroom/media-releases/release/opg-reports-2026-third-quarter-financial-results/",
+            "https://www.atkinsrealisusn.com/en/media/press-releases/2026/2026-09-21",
+            "https://www.opg.com/news-resources/newsroom/our-stories/story/a-new-era-set-to-begin-at-opgs-pickering-nuclear-station/",
+            "https://news.ontario.ca/en/release/1006771/pickering-refurbishment-supply-chain",
+            "https://www.opg.com/suppliers/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-171",
+      "source_file": "research/lifecycle/2026-12-02-energy-mining-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-171",
+          "name": "Waasigan transmission line",
+          "owner": "Hydro One",
+          "location": "Shuniah–Atikokan–Dryden, Ontario",
+          "stage": "Construction; owner targets phase one in service end 2026 and phase two in 2027; actual energization not verified",
+          "documented_scope": [
+            "230 kV double circuit first phase; 230 kV single circuit second phase",
+            "350 MW additional regional capacity"
+          ],
+          "awards": [
+            {
+              "participants": [
+                "Valard Construction LP"
+              ],
+              "scope": "Engineering, procurement and construction",
+              "status": "AWARDED",
+              "date": "2023-05-03",
+              "source": "https://hydroone.mediaroom.com/2023-05-03-Hydro-One-selects-contractor-to-help-deliver-the-Waasigan-Transmission-Line-project"
+            }
+          ],
+          "supplier_routes": [
+            {
+              "organization": "Chi Mino Ozhitoowin LP",
+              "email": "chardy@cmo-fn.ca",
+              "phone": "807-577-8033",
+              "location": "Fort William First Nation, Ontario",
+              "url": "https://www.cmo-fn.ca/contact",
+              "role": "Business opportunities contact for First Nation-owned project participant; not confirmed purchase authority; respect Indigenous eligibility"
+            },
+            {
+              "organization": "Valard",
+              "url": "https://www.valard.com/contact-valard-2/",
+              "role": "General EPC contractor inquiry, not project tender channel"
+            }
+          ],
+          "potential_unverified": [
+            "Phase two field services and installation",
+            "Line inspection, maintenance, testing and restoration"
+          ],
+          "next_verification": [
+            "Check phase one actual energization",
+            "Verify unawarded phase two subcontract scope through Valard and appropriate Indigenous business channels"
+          ],
+          "sources": [
+            "https://www.hydroone.com/about/corporate-information/major-projects/waasigan-transmission-line",
+            "https://hydroone.mediaroom.com/2023-05-03-Hydro-One-selects-contractor-to-help-deliver-the-Waasigan-Transmission-Line-project",
+            "https://www.cmo-fn.ca/contact",
+            "https://www.valard.com/contact-valard-2/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-189",
+      "source_file": "research/lifecycle/2026-12-02-energy-mining-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-189",
+          "name": "Great Bear gold project",
+          "owner": "Kinross Gold",
+          "location": "Red Lake district, Ontario",
+          "stage": "Advanced exploration surface infrastructure substantially complete; main-project detailed engineering above 55% as of October 28 2026; permitting and procurement continue",
+          "milestones": [
+            {
+              "date": "2026-07-29",
+              "event": "Owner reports major process, power and paste plant equipment contracts awarded"
+            },
+            {
+              "date": "2026-10-28",
+              "event": "Owner reports manufacturing underway and camp/administration contracts awarded"
+            }
+          ],
+          "awards": [
+            {
+              "scope": "Mill motors, transformers and power plant generators",
+              "status": "MANUFACTURING_UNDERWAY",
+              "participants": [],
+              "source": "https://www.kinross.com/English/news-and-investors/news-releases/press-release-details/2026/Kinross-reports-2026-third-quarter-results/"
+            },
+            {
+              "scope": "Camp complex and administration building",
+              "status": "AWARDED",
+              "participants": [],
+              "source": "https://www.kinross.com/English/news-and-investors/news-releases/press-release-details/2026/Kinross-reports-2026-third-quarter-results/"
+            },
+            {
+              "scope": "Process, power and paste plant equipment",
+              "status": "AWARDED_CATEGORIES_ONLY",
+              "participants": [],
+              "source": "https://www.kinross.com/English/news-and-investors/news-releases/press-release-details/2026/Kinross-reports-strong-2026-second-quarter-results/default.aspx"
+            }
+          ],
+          "supplier_routes": [
+            {
+              "organization": "Kinross Great Bear procurement team",
+              "email": "GreatBearProcurement@kinross.com",
+              "url": "https://greatbear.kinross.com/suppliers",
+              "role": "Official project supplier registration and procurement inquiry"
+            }
+          ],
+          "potential_unverified": [
+            "Installation of already-ordered equipment, commissioning and calibration",
+            "Mechanical piping, controls integration and electrical field work",
+            "Operational spares and maintenance tooling"
+          ],
+          "next_verification": [
+            "Identify named equipment OEMs and construction package winners",
+            "Determine remaining scope and eligibility via official project supplier registration"
+          ],
+          "sources": [
+            "https://www.kinross.com/English/news-and-investors/news-releases/press-release-details/2026/Kinross-reports-2026-third-quarter-results/",
+            "https://www.kinross.com/English/news-and-investors/news-releases/press-release-details/2026/Kinross-reports-strong-2026-second-quarter-results/default.aspx",
+            "https://greatbear.kinross.com/suppliers"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-190",
+      "source_file": "research/lifecycle/2026-12-02-energy-mining-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-190",
+          "name": "Crawford Nickel",
+          "owner": "Canada Nickel Company",
+          "location": "Timmins–Cochrane district, Ontario",
+          "stage": "Fleet supplier selected September 14 2026; definitive agreements targeted Q1 2027 and construction decision targeted 2027",
+          "awards": [
+            {
+              "participants": [
+                "Komatsu",
+                "SMS Equipment"
+              ],
+              "amount_cad_estimate": 1500000000,
+              "scope": "Over 300 load, haul and support fleet machines expected over 40-year mine life; automation and electrification technologies",
+              "status": "SUPPLIER_SELECTED_DEFINITIVE_AGREEMENT_PENDING",
+              "caution": "Not an awarded immediate $1.5B contract or initial mine capex",
+              "source": "https://www.newswire.ca/news-releases/canada-nickel-announces-selection-of-sms-equipment-inc-and-komatsu-for-1-5-billion-load-amp-haul-fleet-purchase-853046489.html"
+            }
+          ],
+          "supplier_routes": [
+            {
+              "organization": "Canada Nickel",
+              "url": "https://canadanickel.com/contact/",
+              "role": "Corporate inquiry, not verified procurement desk"
+            },
+            {
+              "organization": "Canada Nickel",
+              "url": "https://canadanickel.com/sustainability/",
+              "role": "Local procurement policy context; eligibility and current process require confirmation"
+            }
+          ],
+          "participants": [
+            {
+              "company": "Taykwa Tagamou Nation",
+              "role": "Previously announced fleet financing arrangements referenced by owner; definitive arrangements pending"
+            }
+          ],
+          "potential_unverified": [
+            "Mine maintenance workshop equipment and service infrastructure",
+            "Fleet charging or trolley infrastructure",
+            "Wear parts, hydraulic repair and field maintenance through selected dealer",
+            "Process plant packages separate from fleet selection"
+          ],
+          "next_verification": [
+            "Confirm signed fleet and support agreements in Q1 2027",
+            "Identify purchasing authority for process plant, mine infrastructure and site services"
+          ],
+          "sources": [
+            "https://www.newswire.ca/news-releases/canada-nickel-announces-selection-of-sms-equipment-inc-and-komatsu-for-1-5-billion-load-amp-haul-fleet-purchase-853046489.html",
+            "https://www.smsequipment.com/en-us/news-resources/press-releases/2026/sms-equipment-inc-and-komatsu-selected-to-partner-with-crawford-nickel-project/",
+            "https://www.canada.ca/en/privy-council/major-projects-office/projects/national/crawford.html",
+            "https://canadanickel.com/contact/",
+            "https://canadanickel.com/sustainability/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-163",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-163",
+          "name": "Simcoe Battery Project",
+          "location": "Norfolk County near Simcoe",
+          "capacity_mw": 150,
+          "energy_mwh": 1200,
+          "stage": "20-year IESO storage agreement executed per July 28 2026 Aecon release; 2030 commercial operation target.",
+          "participants": [
+            "NRStor",
+            "Aecon Concessions",
+            "Six Nations of the Grand River Development Corporation",
+            "Mississaugas of the Credit Business Corporation",
+            "Sitka Power"
+          ],
+          "awards": [
+            {
+              "company": "Aecon",
+              "scope": "Named exclusive intended balance-of-plant EPC provider",
+              "status": "EPC agreement expected to be finalized as of July release, not confirmed executed"
+            }
+          ],
+          "contacts": [
+            {
+              "name": "Fariha Husain",
+              "role": "NRStor Director of Project Development; project inquiries, not verified purchasing authority",
+              "email": "fhusain@nrstor.com",
+              "phone": null
+            },
+            {
+              "organization": "Aecon",
+              "role": "Supplier onboarding information",
+              "url": "https://www.aecon.com/resources"
+            }
+          ],
+          "potential_unverified": [
+            "Battery integration",
+            "Electrical balance of plant",
+            "Thermal management",
+            "Civil works",
+            "Fire protection",
+            "Commissioning"
+          ],
+          "sources": [
+            "https://www.aecon.com/press-room/news/2026/07/28/simcoe-battery-energy-storage",
+            "https://nrstor.com/simcoe-battery-project/",
+            "https://www.aecon.com/resources"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-164",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-164",
+          "name": "Pickering refurbishment",
+          "existing_files": [
+            "research/lifecycle/2026-12-02-energy-mining-deep-research.json",
+            "research/lifecycle/2026-12-07-procurement-enrichment-batch-2.json",
+            "research/lifecycle/2026-12-07-lifecycle-batch-3.json"
+          ],
+          "disposition": "REUSE_EXISTING_NO_NEW_INVESTIGATION",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-165",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-165",
+          "name": "Darlington New Nuclear",
+          "existing_files": [
+            "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json",
+            "research/lifecycle/2026-12-07-procurement-enrichment-batch-2.json",
+            "research/lifecycle/2026-12-07-industrial-infrastructure-batch-2.json"
+          ],
+          "disposition": "REUSE_EXISTING_NO_NEW_INVESTIGATION",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-166",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-166",
+          "name": "Napanee Generating Station expansion",
+          "location": "Greater Napanee",
+          "stage": "Owner describes up to 405 MW simple-cycle output; federal project description uses 430 MW. Do not conflate capacity definitions. Prior repository Q3 audit records installation of turbine, generator and two transformers; not independently rechecked in this pass. Target 2028 per prior audit.",
+          "documented_scope": [
+            "Gas turbine generator",
+            "Step-up transformer",
+            "Grid connection",
+            "Natural gas and ancillary systems"
+          ],
+          "contacts": [
+            {
+              "organization": "Atura Power",
+              "role": "Corporate supplier information",
+              "url": "https://www.aturapower.com/suppliers/"
+            }
+          ],
+          "potential_unverified": [
+            "Commissioning",
+            "Electrical testing",
+            "Maintenance and spares",
+            "Ancillary equipment"
+          ],
+          "sources": [
+            "https://www.aturapower.com/our-projects/natural-gas/napanee-generating-station-expansion/",
+            "https://iaac-aeic.gc.ca/050/evaluations/proj/90628?culture=en-CA",
+            "https://www.aturapower.com/suppliers/"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-167",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-167",
+          "name": "Niagara Hydrogen Centre",
+          "location": "2900 Whirlpool Road, Niagara Falls",
+          "stage": "Construction contract substantially performed July 16 2026; certificate published October 5. Commercial operation not established; classify as commissioning/service follow-up. Prior audit targets 2027; timing not independently revalidated.",
+          "awards": [
+            {
+              "company": "PCL Industrial Constructors",
+              "scope": "Construction contract identified in certificate"
+            },
+            {
+              "company": "Cummins",
+              "scope": "20 MW PEM electrolyzer selected in 2022; Mississauga manufacturing announced; not a new order"
+            },
+            {
+              "company": "CEM Engineering",
+              "scope": "Engineering project portfolio identifies participation"
+            }
+          ],
+          "contacts": [
+            {
+              "organization": "Atura Power",
+              "role": "Corporate supplier information",
+              "url": "https://www.aturapower.com/suppliers/"
+            }
+          ],
+          "potential_unverified": [
+            "Electrolyzer servicing",
+            "Instrumentation",
+            "Water treatment",
+            "Commissioning",
+            "Maintenance"
+          ],
+          "sources": [
+            "https://canada.constructconnect.com/dcn/certificates-and-notices/DFDC5317-5238-4710-B153-56045C969952",
+            "https://www.aturapower.com/news/atura-power-selects-electrolyzer-manufacturer/",
+            "https://cemeng.ca/portfolio-items/niagara-hydrogen-centre/",
+            "https://www.aturapower.com/our-projects/hydrogen/niagara-hydrogen-centre/",
+            "https://www.aturapower.com/suppliers/"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-168",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-168",
+          "name": "Kakabeka Falls hydro redevelopment",
+          "location": "Oliver Paipoonge near Thunder Bay",
+          "estimated_cost_cad": 519000000,
+          "cost_basis": "Prior repository Q3 audit; not independently rechecked",
+          "stage": "OPG November Q3 release reports on budget and schedule. Redevelopment underway since March 10 2025.",
+          "documented_scope": [
+            "Powerhouse extension",
+            "Surge system and penstock replacement"
+          ],
+          "awards": [
+            {
+              "company": "Stuart Olson Industrial Constructors / GDB joint venture",
+              "scope": "Construction, Bird award announcement search excerpt and local reporting; Bird full release blocked on open."
+            }
+          ],
+          "contacts": [
+            {
+              "organization": "OPG",
+              "role": "Supplier qualification",
+              "url": "https://www.opg.com/suppliers/"
+            }
+          ],
+          "potential_unverified": [
+            "Mechanical installation",
+            "Penstock and valve service",
+            "Testing and commissioning"
+          ],
+          "sources": [
+            "https://www.opg.com/releases/opg-reports-2026-third-quarter-financial-results/",
+            "https://water.opg.com/sites/kakabeka-falls-generating-station/",
+            "https://www.bird.ca/news/2023/12/19/bird-awarded-energy-power-manufacturing-and-multi-storey-modular-contracts-worth-over-530-million/",
+            "https://fftimes.com/news/district-news/power-station-upgrade-plan-to-seek-noise-rule-exemption/",
+            "https://www.opg.com/suppliers/"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-169",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-169",
+          "name": "R.H. Saunders refurbishment",
+          "location": "Cornwall",
+          "stage": "OPG Q3 2026 confirms Unit 12 completed; two of 16 units refurbished. Original program target around 2039; future schedule subject to updates.",
+          "documented_scope": [
+            "Replacement turbine runners and throat ring liners",
+            "Servo motors",
+            "Thrust bearings",
+            "Electrical upgrades",
+            "Machining, welding and coating"
+          ],
+          "participants": [
+            {
+              "company": "Hydro Tech",
+              "scope": "Multi-phase mechanical/civil support: piping and electrical work, discharge rings, machining, abatement and concrete repairs; supplier's own portfolio."
+            }
+          ],
+          "contacts": [
+            {
+              "organization": "Hydro Tech",
+              "email": "info@hydrotech-inc.ca",
+              "phone": "705-946-3182",
+              "role": "General participant inquiry; no project purchasing authority"
+            },
+            {
+              "organization": "OPG",
+              "name": "Mike Woodcock",
+              "role": "Senior Manager Maintenance and Production in historical OPG story; current position unverified",
+              "url": "https://www.opg.com/suppliers/"
+            }
+          ],
+          "potential_unverified": [
+            "Later-unit components",
+            "Field machining",
+            "Coatings and inspection",
+            "Outage support"
+          ],
+          "sources": [
+            "https://www.opg.com/releases/opg-reports-2026-third-quarter-financial-results/",
+            "https://www.opg.com/stories/16-year-overhaul-now-underway-at-r-h-saunders-hydro-station/",
+            "https://hydrotech-inc.ca/services/overhauls-maintenance/",
+            "https://hydrotech-inc.ca/contact/",
+            "https://www.opg.com/suppliers/"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-170",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-170",
+          "name": "Otto Holden generating station refurbishment",
+          "location": "Mattawa area / Ottawa River",
+          "stage": "OPG Q3 2026 confirms Unit 6 back in service, four of eight refurbished. Supplier's 2024 release projected completion 2029; current final date unverified. Distinct from Hydro One Otto Holden transmission station refurbishment.",
+          "awards": [
+            {
+              "company": "ANDRITZ Hydro",
+              "scope": "Mid-life turbine refurbishment"
+            },
+            {
+              "company": "Thordon Bearings",
+              "scope": "262 bearings per turbine, bearing and seal kits"
+            },
+            {
+              "company": "RMH Industries",
+              "scope": "Servomotors and bearing distribution"
+            },
+            {
+              "company": "Millstream Engineering",
+              "scope": "Ontario distribution and local support"
+            }
+          ],
+          "contacts": [
+            {
+              "organization": "Thordon Bearings",
+              "phone": "905-335-1440",
+              "role": "General supplier office, service extension 7",
+              "url": "https://thordonbearings.com/contact-us"
+            },
+            {
+              "name": "Greg Auger",
+              "organization": "Millstream Engineering",
+              "role": "Commercial Director per 2024 release; current role unverified"
+            }
+          ],
+          "potential_unverified": [
+            "Field installation",
+            "Inspection",
+            "Machining and maintenance support for subsequent units"
+          ],
+          "sources": [
+            "https://www.opg.com/releases/opg-reports-2026-third-quarter-financial-results/",
+            "https://thordonbearings.com/news/2024/08/20/thordon-supplies-full-suite-of-bearings-to-ontario-generating-station",
+            "https://thordonbearings.com/contact-us",
+            "https://www.opg.com/suppliers/"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-171",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-171",
+          "name": "Waasigan",
+          "existing_files": [
+            "research/lifecycle/2026-12-02-energy-mining-deep-research.json"
+          ],
+          "disposition": "REUSE_EXISTING_NO_NEW_INVESTIGATION",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-172",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-172",
+          "name": "St. Clair",
+          "existing_files": [
+            "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json"
+          ],
+          "disposition": "REUSE_EXISTING_NO_NEW_INVESTIGATION",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-173",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-173",
+          "name": "Centennial Transmission Station",
+          "location": "St. Thomas / London",
+          "estimated_cost_cad": 403000000,
+          "capital_cost_to_date_cad": 270000000,
+          "cost_as_of": "2026-09-30",
+          "target_service_year": 2027,
+          "stage": "Reported in Q3 MD&A, not proof of open procurement",
+          "documented_scope": [
+            "Two phases: station and approximately 2 km connection targeted end 2026, separate approximately 20 km 230 kV double circuit line targeted end 2027; PowerCo customer connection."
+          ],
+          "contacts": [
+            {
+              "organization": "Hydro One",
+              "email": "SupplierContact@HydroOne.com",
+              "role": "Ariba invitation/support, not project buyer",
+              "url": "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx"
+            },
+            {
+              "organization": "Hydro One",
+              "email": "NewVendorInquiries@HydroOne.com",
+              "role": "Vendor directory inquiry",
+              "url": "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx"
+            }
+          ],
+          "potential_unverified": [
+            "Electrical and civil installation",
+            "Testing and commissioning",
+            "Station maintenance"
+          ],
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1114445/000111444526000014/a2026q3hoimda.htm",
+            "https://www.hydroone.com/about/corporate-information/major-projects/st-thomas",
+            "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx",
+            "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-174",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-174",
+          "name": "Holt Transmission Station",
+          "location": "Bowmanville",
+          "estimated_cost_cad": 137000000,
+          "capital_cost_to_date_cad": 59000000,
+          "cost_as_of": "2026-09-30",
+          "target_service_year": 2027,
+          "stage": "Reported in Q3 MD&A, not proof of open procurement",
+          "documented_scope": [
+            "New transmission station and connection. Hydro One lists Holt Switching Station in EA screening projects; precise equipment orders and relation to separate Bowmanville expansion require reconciliation."
+          ],
+          "contacts": [
+            {
+              "organization": "Hydro One",
+              "email": "SupplierContact@HydroOne.com",
+              "role": "Ariba invitation/support, not project buyer",
+              "url": "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx"
+            },
+            {
+              "organization": "Hydro One",
+              "email": "NewVendorInquiries@HydroOne.com",
+              "role": "Vendor directory inquiry",
+              "url": "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx"
+            }
+          ],
+          "potential_unverified": [
+            "Electrical and civil installation",
+            "Testing and commissioning",
+            "Station maintenance"
+          ],
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1114445/000111444526000014/a2026q3hoimda.htm",
+            "https://www.hydroone.com/about/corporate-information/major-projects/class-ea-screening-projects/current-projects",
+            "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx",
+            "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-175",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-175",
+          "name": "Keith Intertie Upgrade",
+          "location": "Windsor",
+          "estimated_cost_cad": 109000000,
+          "capital_cost_to_date_cad": 13000000,
+          "cost_as_of": "2026-09-30",
+          "target_service_year": 2028,
+          "stage": "Reported in Q3 MD&A, not proof of open procurement",
+          "documented_scope": [
+            "Transmission station upgrade per Q3 financial disclosure; no project-specific equipment list, award or physical construction milestone verified."
+          ],
+          "contacts": [
+            {
+              "organization": "Hydro One",
+              "email": "SupplierContact@HydroOne.com",
+              "role": "Ariba invitation/support, not project buyer",
+              "url": "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx"
+            },
+            {
+              "organization": "Hydro One",
+              "email": "NewVendorInquiries@HydroOne.com",
+              "role": "Vendor directory inquiry",
+              "url": "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx"
+            }
+          ],
+          "potential_unverified": [
+            "Electrical and civil installation",
+            "Testing and commissioning",
+            "Station maintenance"
+          ],
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1114445/000111444526000014/a2026q3hoimda.htm",
+            "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx",
+            "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-176",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-176",
+          "name": "Northeast Power Line",
+          "existing_files": [
+            "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json"
+          ],
+          "disposition": "REUSE_EXISTING_NO_NEW_INVESTIGATION",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-177",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-61-75.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-177",
+          "name": "North Shore Link",
+          "existing_files": [
+            "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json"
+          ],
+          "disposition": "REUSE_EXISTING_NO_NEW_INVESTIGATION",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-165",
+      "source_file": "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-165",
+          "name": "Darlington New Nuclear Project",
+          "owner": "OPG",
+          "location": "Clarington",
+          "stage": "First SMR construction underway; November 10 2026 cost and schedule reset",
+          "historic_estimate_cad": 7700000000,
+          "historic_estimate_scope": "Unit 1 plus common scope; superseded as completion cost expectation",
+          "historic_target": "October 2030; no longer expected",
+          "current_cost": null,
+          "current_completion": null,
+          "next_milestone": "Reassessment substantially complete by mid-2027 (target)",
+          "participants": [
+            {
+              "company": "Aecon",
+              "role": "Construction services and management"
+            },
+            {
+              "company": "GE Vernova Hitachi",
+              "role": "Technology, engineering and major-component procurement"
+            },
+            {
+              "company": "AtkinsRéalis",
+              "role": "Integration engineering, alliance participant"
+            }
+          ],
+          "awards": [
+            {
+              "company": "BWXT",
+              "scope": "First reactor pressure vessel manufacturing",
+              "status": "AWARDED",
+              "source": "https://www.gevernova.com/news/press-releases/ge-hitachi-awards-contract-bwrx-300-reactor-pressure-vessel-bwxt"
+            },
+            {
+              "company": "St. Marys Cement",
+              "location": "Toronto",
+              "amount_cad": 50200000,
+              "scope": "Concrete supply and batch plant",
+              "status": "AWARDED",
+              "announcement_date": "2026-11-06",
+              "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+              "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+            },
+            {
+              "company": "Smith & Long",
+              "location": "Markham",
+              "amount_cad": 14600000,
+              "scope": "Construction electrical systems",
+              "status": "AWARDED",
+              "announcement_date": "2026-11-06",
+              "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+              "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+            },
+            {
+              "company": "WillScot",
+              "location": "Gormley",
+              "amount_cad": 10700000,
+              "scope": "Temporary trailer complex",
+              "status": "AWARDED",
+              "announcement_date": "2026-11-06",
+              "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+              "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+            },
+            {
+              "company": "ASI Marine",
+              "location": "Hamilton",
+              "amount_cad": 9200000,
+              "scope": "Tunnel-boring support",
+              "status": "AWARDED",
+              "announcement_date": "2026-11-06",
+              "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+              "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+            },
+            {
+              "company": "Curtiss-Wright Nuclear Canada",
+              "location": "Newmarket",
+              "amount_cad": 8900000,
+              "scope": "Airlocks",
+              "status": "AWARDED",
+              "announcement_date": "2026-11-06",
+              "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+              "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+            },
+            {
+              "company": "Northern Transformer",
+              "location": "Maple",
+              "amount_cad": 4000000,
+              "scope": "Power transformers",
+              "status": "AWARDED",
+              "announcement_date": "2026-11-06",
+              "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+              "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+            },
+            {
+              "company": "Armstrong Fluid Technology",
+              "location": "Scarborough",
+              "amount_cad": 3900000,
+              "scope": "Pumps and enclosure",
+              "status": "AWARDED",
+              "announcement_date": "2026-11-06",
+              "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+              "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+            },
+            {
+              "company": "Promation",
+              "location": "Oakville",
+              "amount_cad": 3900000,
+              "scope": "Control rod drive platform",
+              "status": "AWARDED",
+              "announcement_date": "2026-11-06",
+              "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+              "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+            },
+            {
+              "company": "Hooper Welding",
+              "location": "Oakville",
+              "amount_cad": 1700000,
+              "scope": "Steel module material",
+              "status": "AWARDED",
+              "announcement_date": "2026-11-06",
+              "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+              "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+            },
+            {
+              "company": "Aquatec",
+              "location": "Maple",
+              "amount_cad": 1700000,
+              "scope": "Wastewater services",
+              "status": "AWARDED",
+              "announcement_date": "2026-11-06",
+              "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+              "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+            },
+            {
+              "company": "Arkbro Industries",
+              "location": "Mississauga",
+              "amount_cad": 1600000,
+              "scope": "Transformer yard gantry",
+              "status": "AWARDED",
+              "announcement_date": "2026-11-06",
+              "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+              "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+            },
+            {
+              "company": "Clyde Union Canada (Celeros Flow Technology)",
+              "location": "Burlington",
+              "amount_cad": 300000,
+              "scope": "Pump and motor",
+              "status": "AWARDED",
+              "announcement_date": "2026-11-06",
+              "source": "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+              "secondary_source": "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/"
+            },
+            {
+              "company": "Gillam Construction Group",
+              "location": "Carp",
+              "amount_cad_approx": 35000000,
+              "scope": "Administration building",
+              "status": "AWARDED",
+              "announcement_date": "2026-11-09",
+              "source": "https://news.ontario.ca/en/release/1008259/province-awards-contracts-to-eastern-ontario-manufacturers-to-build-g7s-first-small-modular-reactor"
+            },
+            {
+              "company": "Mansteel Rebar",
+              "location": "Pembroke",
+              "amount_cad": 31000000,
+              "scope": "Reinforcing steel supply and installation",
+              "status": "AWARDED",
+              "announcement_date": "2026-11-09",
+              "source": "https://news.ontario.ca/en/release/1008259/province-awards-contracts-to-eastern-ontario-manufacturers-to-build-g7s-first-small-modular-reactor",
+              "caution": "Ministry figure; secondary reporting notes inconsistent quoted figure; reconcile before aggregating"
+            }
+          ],
+          "announced_contract_count": 16,
+          "count_note": "Province announced 14 GTHA and two Eastern Ontario contracts; individual rows above identify 12 GTHA recipients and two Eastern Ontario recipients, plus historic BWXT award. Not a full award ledger.",
+          "baseline_company_links": [
+            {
+              "project_id": "LC-017",
+              "company": "Northern Transformer",
+              "note": "Separate equipment order; do not treat as new factory capex"
+            },
+            {
+              "project_id": "LC-048",
+              "company": "Hooper Welding",
+              "note": "Supplier contract and potential capacity-use signal; not a new industrial expansion without proof"
+            }
+          ],
+          "supplier_routes": [
+            {
+              "organization": "DNNP procurement team",
+              "url": "https://www.opg.com/projects-services/projects/nuclear/smr/darlington-smr/",
+              "role": "Official project-specific supplier contact form"
+            }
+          ],
+          "potential_unverified": [
+            "Qualified fabrication and machining subcontracting for award recipients",
+            "Inspection, test equipment calibration and installation support",
+            "Repeat-unit procurement conditional on approvals and program decisions"
+          ],
+          "sources": [
+            "https://www.opg.com/projects-services/projects/nuclear/smr/darlington-smr/",
+            "https://www.opg.com/release/opg-reports-2026-third-quarter-financial-results/",
+            "https://news.ontario.ca/en/backgrounder/1008247/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+            "https://www.on-sitemag.com/construction/ontario-awards-contracts-to-12-gtha-companies-for-darlington-smr-project/1003988328/",
+            "https://news.ontario.ca/en/release/1008259/province-awards-contracts-to-eastern-ontario-manufacturers-to-build-g7s-first-small-modular-reactor",
+            "https://news.ontario.ca/en/release/1008248/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+            "https://www.aecon.com/our-expertise/our-projects/current/darlington-new-nuclear-project",
+            "https://www.gevernova.com/news/press-releases/ge-hitachi-awards-contract-bwrx-300-reactor-pressure-vessel-bwxt"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-172",
+      "source_file": "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-172",
+          "name": "St. Clair Transmission Line",
+          "owner": "Hydro One",
+          "location": "Chatham-Kent and Lambton",
+          "stage": "OEB construction approval; contractor identified; target 2028 in service",
+          "participants": [
+            {
+              "company": "Forbes Bros",
+              "role": "Named construction contractor"
+            }
+          ],
+          "documented_scope": [
+            "230 kV double-circuit line; Chatham and Lambton station expansions; Wallaceburg station conversion",
+            "Temporary access road construction and heavy equipment utilization described by owner"
+          ],
+          "supplier_routes": [
+            {
+              "organization": "Hydro One",
+              "url": "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx",
+              "role": "Corporate sourcing registration, SAP Ariba; no guaranteed invitation"
+            },
+            {
+              "organization": "Hydro One",
+              "email": "NewVendorInquiries@HydroOne.com",
+              "url": "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx",
+              "role": "Vendor directory inquiries, not project buyer"
+            },
+            {
+              "organization": "Hydro One",
+              "email": "SupplierContact@HydroOne.com",
+              "url": "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx",
+              "role": "Supplier support; not purchase authority"
+            }
+          ],
+          "potential_unverified": [
+            "Civil subcontracting, access roads and equipment rental",
+            "Substation equipment and installation",
+            "Inspection, restoration and maintenance"
+          ],
+          "sources": [
+            "https://www.hydroone.com/abouthydroone/CorporateInformation/majorprojects/saint-clair/Pages/default.aspx",
+            "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx",
+            "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-176",
+      "source_file": "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-176",
+          "name": "Northeast Power Line",
+          "owner": "Hydro One",
+          "location": "Greater Sudbury–Wharncliffe",
+          "stage": "Planning and regulatory approval; construction target 2027, completion 2029",
+          "documented_scope": [
+            "500 kV transmission line linking Hanmer and Mississagi transformer stations"
+          ],
+          "supplier_routes": [
+            {
+              "organization": "Hydro One",
+              "url": "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx",
+              "role": "Corporate sourcing registration, SAP Ariba; no guaranteed invitation"
+            },
+            {
+              "organization": "Hydro One",
+              "email": "NewVendorInquiries@HydroOne.com",
+              "url": "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx",
+              "role": "Vendor directory inquiries, not project buyer"
+            },
+            {
+              "organization": "Hydro One",
+              "email": "SupplierContact@HydroOne.com",
+              "url": "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx",
+              "role": "Supplier support; not purchase authority"
+            }
+          ],
+          "potential_unverified": [
+            "Tower steel and conductors",
+            "Substation equipment and civil works",
+            "Installation, testing and future maintenance"
+          ],
+          "sources": [
+            "https://www.hydroone.com/about/corporate-information/major-projects/northeast-power-line",
+            "https://www.hydroone.com/abouthydroone/RegulatoryInformation/oebapplications",
+            "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx",
+            "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-177",
+      "source_file": "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-177",
+          "name": "North Shore Link",
+          "owner": "Hydro One",
+          "location": "Wharncliffe–Sault Ste. Marie",
+          "stage": "OEB approval application September 2026; target construction 2027, service 2029 pending approvals",
+          "estimated_capex_cad": 1300000000,
+          "documented_scope": [
+            "New double-circuit 230 kV transmission connection from Mississagi to Third Line transformer station"
+          ],
+          "supplier_routes": [
+            {
+              "organization": "Hydro One",
+              "url": "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx",
+              "role": "Corporate sourcing registration, SAP Ariba; no guaranteed invitation"
+            },
+            {
+              "organization": "Hydro One",
+              "email": "NewVendorInquiries@HydroOne.com",
+              "url": "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx",
+              "role": "Vendor directory inquiries, not project buyer"
+            },
+            {
+              "organization": "Hydro One",
+              "email": "SupplierContact@HydroOne.com",
+              "url": "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx",
+              "role": "Supplier support; not purchase authority"
+            }
+          ],
+          "potential_unverified": [
+            "Tower and structural steel supply",
+            "Electrical hardware and substation equipment",
+            "Civil works, installation and testing"
+          ],
+          "sources": [
+            "https://www.hydroone.com/about/corporate-information/major-projects/north-shore-link",
+            "https://www.sec.gov/Archives/edgar/data/1114445/000119312526389449/d28931dex991.htm",
+            "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx",
+            "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-191",
+      "source_file": "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-191",
+          "name": "Fenn-Gib Gold",
+          "owner": "Mayfair Gold",
+          "location": "Timmins region",
+          "stage": "Engineering and streamlined permitting; construction targeted 2028, production 2030",
+          "initial_capex_cad": 450000000,
+          "capital_basis": "January 2026 PFS estimate",
+          "participants": [
+            {
+              "company": "Ausenco",
+              "role": "PFS compiler; not future EPCM award"
+            },
+            {
+              "name": "Des Tranquilla",
+              "role": "Chief Projects Officer appointment announced August 2026; project leadership, not verified purchasing authority",
+              "source": "https://www.newswire.ca/news-releases/mayfair-gold-appoints-chief-projects-officer-and-senior-vice-president-sustainability-as-fenn-gib-advances-toward-development-807114976.html"
+            }
+          ],
+          "contacts": [
+            {
+              "organization": "Mayfair Gold",
+              "email": "info@mayfairgold.ca",
+              "address": "2770 Plymouth Drive, Suite 101, Oakville, Ontario L6H 6Y4",
+              "role": "Corporate inquiries, not a purchasing desk",
+              "source": "https://mayfairgold.ca/contact/"
+            }
+          ],
+          "documented_scope": [
+            "Owner plans engineering followed by procurement of long-lead equipment on critical path; no exact solicitations or award dates confirmed"
+          ],
+          "potential_unverified": [
+            "Process plant equipment and controls",
+            "Mine services and electrical infrastructure",
+            "Engineering, fabrication and installation"
+          ],
+          "sources": [
+            "https://mayfairgold.ca/fenn-gib-gold-project/",
+            "https://mayfairgold.ca/",
+            "https://mayfairgold.ca/news-investors/mayfair-golds-fenn-gib-gold-project-designated-under-ontarios-one-project-one-process-streamlined-permitting-framework/",
+            "https://mayfairgold.ca/contact/",
+            "https://www.newswire.ca/news-releases/mayfair-gold-appoints-chief-projects-officer-and-senior-vice-president-sustainability-as-fenn-gib-advances-toward-development-807114976.html"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-192",
+      "source_file": "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-192",
+          "name": "PAK Lithium",
+          "owner": "Frontier Lithium (92.5%) / Mitsubishi (7.5%) JV",
+          "location": "North of Red Lake; downstream conversion proposed in Thunder Bay",
+          "stage": "Permitting and revised mine/mill feasibility work; no construction decision confirmed",
+          "historic_mine_mill_capex_cad": 943000000,
+          "capex_basis": "2025 feasibility estimate including contingency; updated estimate pending",
+          "milestones": [
+            {
+              "date": "2026-09-10",
+              "event": "DRA Americas engaged for updated feasibility study"
+            },
+            {
+              "date": "2026-11-26",
+              "event": "Owner financial update"
+            },
+            {
+              "date": "2027-Q1",
+              "event": "Junction Road permit target"
+            },
+            {
+              "date": "2027-Q4",
+              "event": "Broader key permit target"
+            }
+          ],
+          "awards": [
+            {
+              "company": "DRA Americas",
+              "scope": "Revised mine and mill technical study",
+              "status": "ENGAGED",
+              "source": "https://www.newswire.ca/news-releases/frontier-lithium-initiates-mine-and-mill-feasibility-study-update-for-the-pak-lithium-project-836072816.html"
+            }
+          ],
+          "documented_scope": [
+            "56 km all-season Junction Road in permitting",
+            "Phased mine and mill; proposed downstream conversion plant distinct scope"
+          ],
+          "contacts": [
+            {
+              "name": "Bora Ugurgel",
+              "role": "Senior Manager, Investor Relations, not buyer",
+              "phone": "+1 705-897-7622",
+              "address": "2614 Belisle Drive, Val Caron, Ontario P3N 1B3",
+              "source": "https://www.newswire.ca/news-releases/frontier-lithium-initiates-mine-and-mill-feasibility-study-update-for-the-pak-lithium-project-836072816.html"
+            }
+          ],
+          "potential_unverified": [
+            "Road construction and aggregate supply",
+            "Mine crushing and concentration plant equipment",
+            "Water systems and electrical infrastructure"
+          ],
+          "sources": [
+            "https://www.paklithiumproject.com/",
+            "https://www.newswire.ca/news-releases/frontier-lithium-reports-results-for-the-six-months-ended-september-30-2026-and-highlights-recent-developments-895317633.html",
+            "https://www.newswire.ca/news-releases/frontier-lithium-initiates-mine-and-mill-feasibility-study-update-for-the-pak-lithium-project-836072816.html"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-193",
+      "source_file": "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-193",
+          "name": "Springpole Gold",
+          "owner": "First Mining Gold",
+          "location": "110 km northeast of Red Lake",
+          "stage": "Federal and provincial environmental assessment approvals obtained; feasibility and construction decision pending",
+          "initial_capex_usd": 1104100000,
+          "capital_basis": "2025 PFS, not committed funding or available tender value",
+          "capital_breakdown_usd": {
+            "mining": 302500000,
+            "process_plant": 348600000,
+            "site_development": 39600000,
+            "on_site_infrastructure": 75400000,
+            "off_site_infrastructure": 47000000,
+            "epcm_services_estimate": 70200000,
+            "sustaining_capital_separate": 322600000
+          },
+          "participants": [
+            {
+              "company": "Ausenco Engineering Canada",
+              "role": "PFS preparation, not awarded future EPCM"
+            },
+            {
+              "company": "WSP Canada",
+              "role": "Co-disposal facility design and studies"
+            },
+            {
+              "company": "AGP Mining Consultants",
+              "role": "Mine planning technical contribution"
+            },
+            {
+              "company": "Slate Falls Nation",
+              "role": "Project agreement partner; respect preferential participation and eligibility"
+            }
+          ],
+          "documented_scope": [
+            "30,000 t/day process plant proposed",
+            "Crushing, grinding, flotation, leaching and metal recovery circuits",
+            "Mine water management and tailings facilities"
+          ],
+          "potential_unverified": [
+            "Process mill equipment and pumps",
+            "Water treatment and civil works",
+            "Electrical systems, commissioning and spares"
+          ],
+          "sources": [
+            "https://www.firstmininggold.com/news/first-mining-announces-updated-pre-feasibility-study-for-the-springpole-gold-project-ontario-canada",
+            "https://firstmininggold.com/news/2026/first-mining-secures-provincial-environmental-assessment-approval-for-springpole-gold-project-marking-landmark-milestone-toward-development",
+            "https://www.firstmininggold.com/corporate/corporate-governance/governance-documents/slate-falls-nation-and-first-mining-sign-project-agreement-for-the-development-of-the-springpole-gold-project"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-195",
+      "source_file": "research/lifecycle/2026-12-07-lifecycle-batch-3.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "project_id": "LC-195",
+          "name": "Markham District Energy wastewater energy transfer",
+          "city": "Markham",
+          "address": "8080 Warden Avenue",
+          "stage": "Building envelope package substantially performed; system commissioning status unconfirmed",
+          "milestones": [
+            {
+              "date": "2024-07",
+              "event": "Construction began",
+              "source": "https://fvbenergy.com/astra-portfolio/markham-sewer-heat-recovery/"
+            },
+            {
+              "date": "2026-11-12",
+              "event": "Foundation, structure and envelope contract substantially performed; certificate published Nov 23",
+              "source": "https://canada.constructconnect.com/dcn/certificates-and-notices/152C0511-C467-4E19-AB13-BD48F286552A"
+            }
+          ],
+          "parties": [
+            "Markham District Energy — owner",
+            "GHD Contractors Limited — building contractor",
+            "FVB Energy — payment certifier and engineering participant"
+          ],
+          "documented_scope": "18.75 MW thermal heating and 3600 refrigeration tons cooling design",
+          "contacts": [
+            {
+              "role": "General owner contact",
+              "phone": "905-513-7930",
+              "email": "mde@mdei.ca",
+              "source": "https://www.markhamdistrictenergy.com/contact-us/"
+            }
+          ],
+          "potential_requirements": [
+            "Heat pump service, controls, exchanger maintenance, water treatment, commissioning support; package status unknown"
+          ],
+          "sources": [
+            "https://fvbenergy.com/astra-portfolio/markham-sewer-heat-recovery/",
+            "https://canada.constructconnect.com/dcn/certificates-and-notices/152C0511-C467-4E19-AB13-BD48F286552A",
+            "https://www.markhamdistrictenergy.com/contact-us/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "LC-199",
+      "source_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-199",
+          "name": "Baylis Medical Technologies",
+          "investment_cad": 13100000,
+          "stage": "June 2026 expansion funding; manufacturing operations and supplier qualification activities documented; purchase dates unknown",
+          "location": "2645 Matheson Blvd East, Mississauga ON L4W 5S4",
+          "documented_scope": [
+            "Neurovascular access and vascular intervention devices; $2.5M provincial support",
+            "Quality engineering recruitment refers to supplier audits"
+          ],
+          "contacts": [
+            {
+              "organization": "Baylis Medical Technologies",
+              "url": "https://baylismedtech.com/contact/",
+              "role": "Corporate inquiry; purchasing authority not verified",
+              "email": "info@baylismedtech.com",
+              "phone": "1-888-505-4885"
+            }
+          ],
+          "potential_unverified": [
+            "Precision tooling, catheter assembly fixtures, inspection, supplier qualification and calibration"
+          ],
+          "next_verification": "Ask strategic sourcing team for approved vendor process; do not confuse Baylis Medical Technologies with Boston Scientific's Baylis Medical Company.",
+          "sources": [
+            "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+            "https://news.ontario.ca/en/release/1007649/ontario-supporting-over-1000-good-paying-jobs-in-life-science-sector",
+            "https://baylismedtech.com/contact/",
+            "https://ca.linkedin.com/jobs/view/quality-engineer-iii-at-baylis-medical-technologies-4473560211"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "INTERNAL_RESEARCH_ONLY",
+          "award_status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "LC-200",
+      "source_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-200",
+          "name": "Cosm Medical",
+          "investment_cad": 7400000,
+          "stage": "Funded scale-up; additive manufacturing method documented; new equipment awards not found",
+          "location": "101 College Street, Suites 230-4, 240, 241 and 242, Toronto ON M5G 1L7",
+          "documented_scope": [
+            "Personalized gynecological medical devices; centralized 3D printing production or contract manufacturing described by Autodesk"
+          ],
+          "contacts": [
+            {
+              "organization": "Cosm Medical",
+              "url": "https://www.cosm.care/about-ourstory/contact",
+              "role": "Corporate inquiry; purchasing authority not verified",
+              "email": "info@cosm.care"
+            }
+          ],
+          "potential_unverified": [
+            "Validated additive manufacturing, post-processing, inspection, fixtures, polymer handling"
+          ],
+          "next_verification": "Determine in-house vs outsourced production share and qualified material/contract manufacturing requirements.",
+          "sources": [
+            "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+            "https://www.autodesk.com/technology-centers/projects/cosm-medical",
+            "https://www.cosm.care/about-ourstory/contact",
+            "https://techjobs.marsdd.com/companies/cosm-medical/jobs/60525416-manufacturing-technician"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "INTERNAL_RESEARCH_ONLY",
+          "award_status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "LC-201",
+      "source_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-201",
+          "name": "Flosonics Medical",
+          "investment_cad": 7100000,
+          "stage": "Commercial scale-up; Denka strategic investment July 9 and BARDA development contract September 1, 2026",
+          "location": "56 Walford Road, Sudbury ON P3E 2H2 (main office; production site to confirm)",
+          "documented_scope": [
+            "FloPatch wearable wireless Doppler ultrasound; production expansion and supply chain optimization"
+          ],
+          "participants": [
+            {
+              "company": "Denka",
+              "role": "Strategic investor, not equipment supplier"
+            },
+            {
+              "company": "BARDA",
+              "role": "Development contract counterparty, not purchasing authority for local manufacturing"
+            }
+          ],
+          "contacts": [
+            {
+              "organization": "Flosonics Medical",
+              "url": "https://flosonicsmedical.com/contact-us/",
+              "role": "Corporate inquiry; purchasing authority not verified"
+            }
+          ],
+          "potential_unverified": [
+            "Electronics assembly, acoustic components, calibration and testing, packaging"
+          ],
+          "next_verification": "Confirm Sudbury versus Toronto manufacturing location and contracted production partners.",
+          "sources": [
+            "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+            "https://flosonicsmedical.com/flosonics-medical-secures-strategic-investment-from-denka/",
+            "https://flosonicsmedical.com/flosonics-medical-partners-with-barda-to-develop-ai-enabled-trauma-capability-for-flopatch/",
+            "https://flosonicsmedical.com/contact-us/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "INTERNAL_RESEARCH_ONLY",
+          "award_status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "LC-202",
+      "source_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-202",
+          "name": "Genomadix",
+          "investment_cad": 6000000,
+          "stage": "Funded production scale-up; licensed diagnostic platform; equipment award dates unknown",
+          "location": "340 Legget Dr Suite 180, Kanata ON K2K 1Y6",
+          "documented_scope": [
+            "Rapid genetic testing production; Cube platform and associated diagnostic kits"
+          ],
+          "contacts": [
+            {
+              "organization": "Genomadix",
+              "url": "https://genomadix.com/contact-us/",
+              "role": "Corporate inquiry; purchasing authority not verified",
+              "phone": "613-228-7756"
+            }
+          ],
+          "potential_unverified": [
+            "Diagnostic cartridge assembly, precision plastic parts, automated dispensing and quality testing"
+          ],
+          "next_verification": "Identify cartridge manufacturing model and qualified supplier requirements.",
+          "sources": [
+            "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+            "https://genomadix.com/contact-us/",
+            "https://genomadix.com/cube-platform/",
+            "https://health-products.canada.ca/mdall-limh/information?companyId=173098&lang=eng"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "INTERNAL_RESEARCH_ONLY",
+          "award_status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "LC-203",
+      "source_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-203",
+          "name": "Octane Clinical Systems",
+          "investment_cad": 5200000,
+          "stage": "June 2026 funded development; existing Kingston manufacturing floor documented historically; current award status unknown",
+          "location": "Kingston; group office at 369 Dalton Ave, Kingston ON K7K 6Z1",
+          "documented_scope": [
+            "PET imaging consumables production (not whole PET scanner manufacturing); Octane group reported existing regulated labs and cleanroom manufacturing in 2020"
+          ],
+          "contacts": [
+            {
+              "organization": "Octane Medical Group",
+              "url": "https://www.octane.bio/contact",
+              "role": "Group-level inquiry; confirm Clinical Systems entity and purchasing authority",
+              "email": "info@octane.bio",
+              "phone": "613-634-6345"
+            }
+          ],
+          "potential_unverified": [
+            "Consumable production tooling, cleanroom supplies, validation, inspection"
+          ],
+          "next_verification": "Confirm recipient entity, exact production line and commissioning dates; historical assets are not new orders.",
+          "sources": [
+            "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+            "https://www.octaneco.com/news/octane-completes-major-expansion-of-state-of-the-art-facility-in-kingston-ontario",
+            "https://www.octane.bio/contact"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "INTERNAL_RESEARCH_ONLY",
+          "award_status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "LC-204",
+      "source_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-204",
+          "name": "Vital Biosciences",
+          "investment_cad_approx": 5000000,
+          "stage": "Production scale-up supported by October/November 2026 recruitment; specific order status unknown",
+          "location": "400 Iroquois Shore Road, Oakville ON L6H 1M5",
+          "documented_scope": [
+            "VitalOne diagnostic platform; instrument and module assembly scale-up, transfer into regulated production",
+            "Automation controls recruitment references robotics, machine vision and equipment performance"
+          ],
+          "contacts": [
+            {
+              "organization": "Vital Bio",
+              "url": "https://vitalbio.com/careers",
+              "role": "Company careers site as manufacturing signal; do not use recruitment as supplier contact; corporate buying contact not found"
+            }
+          ],
+          "potential_unverified": [
+            "Automation programming, vision inspection, precision fixtures, calibration, machine troubleshooting"
+          ],
+          "next_verification": "Find supply chain manager and determine which equipment is installed, in qualification, or not yet ordered.",
+          "sources": [
+            "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+            "https://vitalbio.com/careers",
+            "https://vitalbio.na.teamtailor.com/jobs/722416-manufacturing-engineer-ii",
+            "https://myburlingtonontario.ca/jobs/assembly-technician-contract-3043204",
+            "https://ca.linkedin.com/jobs/view/automation-controls-engineer-at-vital-bio-4495108142"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "INTERNAL_RESEARCH_ONLY",
+          "award_status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "LC-205",
+      "source_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-205",
+          "name": "IDENTOS",
+          "investment_cad": 3000000,
+          "stage": "Digital health software investment; no industrial equipment procurement substantiated",
+          "location": "Toronto",
+          "documented_scope": [
+            "Digital identity, access and health data security"
+          ],
+          "contacts": [
+            {
+              "organization": "IDENTOS",
+              "url": "https://www.identos.com/contact-us",
+              "role": "Corporate inquiry; purchasing authority not verified"
+            }
+          ],
+          "potential_unverified": [],
+          "industrial_relevance": "LOW_SOFTWARE_ONLY",
+          "next_verification": "Keep historical ID; exclude from physical-equipment lead prioritization unless independent hardware procurement evidence emerges.",
+          "sources": [
+            "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+            "https://www.identos.com/contact-us",
+            "https://www.identos.com/about-us"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "INTERNAL_RESEARCH_ONLY",
+          "award_status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "LC-206",
+      "source_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-206",
+          "name": "MolecuLight",
+          "investment_cad": 1150000,
+          "stage": "Funded wound imaging platform development; no production expansion or new equipment award independently confirmed",
+          "location": "425 University Avenue Suite 700 Toronto ON M5G 1T6 (headquarters only)",
+          "documented_scope": [
+            "Wound imaging product platform; existing sales and technical support network"
+          ],
+          "contacts": [
+            {
+              "organization": "MolecuLight",
+              "url": "https://us.moleculight.com/contact-us/",
+              "role": "Corporate inquiry; purchasing authority not verified"
+            }
+          ],
+          "potential_unverified": [
+            "Optical assemblies, electronics, testing and calibration if local manufacturing confirmed"
+          ],
+          "next_verification": "Identify actual manufacturing site and contract manufacturer before classifying as equipment buyer.",
+          "sources": [
+            "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+            "https://us.moleculight.com/contact-us/",
+            "https://moleculight.com/distributors/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "INTERNAL_RESEARCH_ONLY",
+          "award_status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "LC-207",
+      "source_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-207",
+          "name": "Epineuron Technologies",
+          "investment_cad": 699660,
+          "stage": "Funded device development; factory award status unknown",
+          "location": "1875 Buckhorn Gate Suite 602, Mississauga ON L4W 5P1 (corporate office)",
+          "documented_scope": [
+            "Nerve regeneration and evaluation devices; local production objective requires actual production site confirmation"
+          ],
+          "contacts": [
+            {
+              "organization": "Epineuron",
+              "url": "https://www.epineurontech.com/contact-us",
+              "role": "Corporate inquiry; purchasing authority not verified",
+              "email": "info@epineurontech.com",
+              "phone": "905-206-0466"
+            }
+          ],
+          "potential_unverified": [
+            "Precision electrodes and assemblies, testing fixtures, validation"
+          ],
+          "next_verification": "Confirm production location, qualified suppliers and device assembly outsourcing.",
+          "sources": [
+            "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+            "https://www.epineurontech.com/contact-us"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "INTERNAL_RESEARCH_ONLY",
+          "award_status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "LC-208",
+      "source_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-208",
+          "name": "Moyer's Apple Products",
+          "investment_cad": 12000000,
+          "stage": "Groundbreaking and March 2026 investment confirmed; municipal construction listing in previous audit; completion and remaining orders unknown",
+          "location": "4758 Christie Drive, Beamsville",
+          "documented_scope": [
+            "69,000 sq ft facility, automated processing and packing, industrial kitchen for caramel and chocolate production"
+          ],
+          "participants": [
+            {
+              "company": "Brouwer Building Systems",
+              "role": "Construction coordinator"
+            },
+            {
+              "name": "Adrian Dominguez",
+              "role": "General manager named in March announcement, not verified buyer"
+            }
+          ],
+          "contacts": [
+            {
+              "organization": "Brouwer Building Systems",
+              "url": "https://www.brouwerbuildingsystems.ca/contact",
+              "role": "Corporate inquiry; purchasing authority not verified",
+              "email": "info@bbson.ca",
+              "phone": "905-228-6510",
+              "address": "895 Tice Road, Fenwick (phone/address from prior audit)"
+            }
+          ],
+          "potential_unverified": [
+            "Food-grade conveyors, packing automation, refrigeration, hygienic piping and sanitation"
+          ],
+          "next_verification": "Confirm process line integrator and outstanding machinery scope separately from shell construction.",
+          "sources": [
+            "https://samoosterhoffmpp.ca/mpp-oosterhoff-welcomes-groundbreaking-of-moyers-apple-products-in-beamsville/",
+            "https://samoosterhoffmpp.ca/mpp-oosterhoff-welcomes-12-million-agri-food-manufacturing-investment-in-beamsville/",
+            "https://www.morefm.ca/news/local-news/moyer-farms-making-12m-investment/",
+            "https://www.brouwerbuildingsystems.ca/contact",
+            "https://speakuplincoln.ca/penaltysystem/4758-christie-drive"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "INTERNAL_RESEARCH_ONLY",
+          "award_status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "LC-209",
+      "source_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-209",
+          "name": "Piramal Healthcare Canada",
+          "investment_cad": 5314000,
+          "provincial_support_cad": 1753620,
+          "stage": "September 29 2026 infrastructure modernization reaffirmed; vendor selection unknown",
+          "location": "110 Industrial Parkway North, Aurora ON L4G 3H4",
+          "documented_scope": [
+            "API production infrastructure improvements; existing multipurpose reactor suites for potent and non-potent products"
+          ],
+          "contacts": [
+            {
+              "organization": "Piramal",
+              "url": "https://vendorconnect.piramal.com/",
+              "role": "Official sourcing and supplier collaboration portal; Canadian facility participation to confirm"
+            }
+          ],
+          "potential_unverified": [
+            "Process instrumentation, containment, reactor maintenance, utilities, validation and calibration"
+          ],
+          "next_verification": "Confirm facility-specific equipment list and supplier onboarding; existing reactors are not new orders.",
+          "sources": [
+            "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+            "https://www.prnewswire.com/in/news-releases/ontario-contributes-1-7-million-investment-to-advance-life-sciences-innovation-at-piramal-pharmas-aurora-facility-302893371.html",
+            "https://www.piramalpharmasolutions.com/facilities/gmp-api-development-and-manufacturing-aurora",
+            "https://vendorconnect.piramal.com/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "INTERNAL_RESEARCH_ONLY",
+          "award_status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "LC-210",
+      "source_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-210",
+          "name": "Traferox Technologies",
+          "investment_cad": 7400000,
+          "provincial_support_cad": 2449013,
+          "stage": "Manufacturing onshoring and scale-up; October 2026 recruitment supports production transfer; no new factory award",
+          "location": "2400 Skymark Ave Unit 3 Mississauga ON L4W 5K5",
+          "documented_scope": [
+            "Organ transplantation devices; manufacturing engineering role includes tooling, fixtures, process improvement and assembly transfer"
+          ],
+          "contacts": [
+            {
+              "organization": "Traferox",
+              "url": "https://traferox.com/contact-us/",
+              "role": "Corporate inquiry; purchasing authority not verified",
+              "email": "info@traferox.com"
+            }
+          ],
+          "potential_unverified": [
+            "Custom fixtures, assembly tooling, test jigs, calibration and validation"
+          ],
+          "next_verification": "Confirm local sourcing and capital equipment purchasing lead; job posting proves workstream not a live solicitation.",
+          "sources": [
+            "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+            "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000154450848-senior-manufacturing-engineer",
+            "https://traferox.com/company/careers/",
+            "https://traferox.com/contact-us/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "INTERNAL_RESEARCH_ONLY",
+          "award_status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "LC-226",
+      "source_file": "research/lifecycle/2026-12-02-manufacturing-life-sciences-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-226",
+          "name": "Sanofi Charles Best Building vaccine facility",
+          "investment_cad": 925000000,
+          "capital_basis": "Owner-reported total project investment, inclusive of public partnership; not available procurement",
+          "stage": "Inaugurated September 16 2026; facility operational; vaccine production targeted early 2027 pending regulatory approval",
+          "location": "Connaught Campus, North York, Toronto",
+          "documented_scope": [
+            "End-to-end influenza vaccine manufacturing; distinct from 2024 vaccine plant and $294M AI centre"
+          ],
+          "contacts": [
+            {
+              "organization": "Sanofi",
+              "url": "https://suppliers.sanofi.com/en",
+              "role": "Official supplier hub; project-specific approval and purchase authority not verified"
+            }
+          ],
+          "potential_unverified": [
+            "GMP maintenance, calibration, clean utilities, HVAC qualification, process equipment service and spares"
+          ],
+          "next_verification": "Identify site maintenance and engineering sourcing categories; track regulatory production start rather than presenting completed construction as fresh.",
+          "sources": [
+            "https://news.ontario.ca/en/release/1008009/ontario-celebrates-grand-opening-of-sanofis-newest-biomanufacturing-facility",
+            "https://sanoficanada.mediaroom.com/2026-09-16-Sanofi-inaugurates-new-flu-vaccine-facility,-Canadas-largest-biomanufacturing-investment",
+            "https://suppliers.sanofi.com/en",
+            "https://news.ontario.ca/en/release/1007396/ontario_welcomes_294_million_investment_in_the_life_sciences_sector"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "INTERNAL_RESEARCH_ONLY",
+          "award_status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "id": "LC-211",
+      "source_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-211",
+          "name": "Urbacon Barker Business Park DC4 and DC5",
+          "owner": "Urbacon Data Centre Solutions",
+          "location": "Richmond Hill",
+          "stage": "Owner lists DC4 under construction with power on site; trade report anticipates 2027 opening. DC5 marketing active; construction not independently confirmed.",
+          "documented_scope": [
+            "DC4: 36 MW critical power, 203,000 sq ft, power and cooling N+1/2N, high-density racks; free-air, liquid and hybrid cooling options",
+            "DC5: 65 MW critical power, 305,000 sq ft, N+1 redundancy, evaporative, liquid and hybrid cooling"
+          ],
+          "financing_cad": 320000000,
+          "financing_basis": "Previously reported financing for DC4–6; not individual contract value",
+          "contacts": [
+            {
+              "organization": "Urbacon Data Centre Solutions",
+              "email": "info@udcsdatacentres.com",
+              "phone": "416-342-1359",
+              "address": "750 Lake Shore Blvd East Unit 3, Toronto ON M4M 3M3",
+              "role": "General developer inquiry, not procurement authority",
+              "source": "https://udcsdatacentres.com/contact-us/"
+            }
+          ],
+          "potential_unverified": [
+            "Cooling distribution units, heat exchangers and pumps",
+            "High-density power systems, switchgear and commissioning",
+            "Clarify tenant-selected versus base-building equipment"
+          ],
+          "next_verification": "Identify mechanical/electrical prime, cooling OEM orders and DC5 notice to proceed; source does not specify direct-to-chip OEM.",
+          "sources": [
+            "https://udcsdatacentres.com/available-sites/",
+            "https://udcsdatacentres.com/services/item/toronto-dc4/",
+            "https://udcsdatacentres.com/services/item/toronto-dc5/",
+            "https://udcsdatacentres.com/contact-us/",
+            "https://underthehardhat.org/infrastructure/urbacon-data-center-campus/",
+            "https://www.newswire.ca/news-releases/-320-million-secured-by-urbacon-data-centre-solutions-udcs-to-accelerate-data-centre-expansion-850238052.html"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-212",
+      "source_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-212",
+          "name": "King Jane Business Park",
+          "owner": "Nicola Value Add Real Estate LP and institutional partners",
+          "location": "2955 King Road, King City",
+          "stage": "Building A completed and available; B/C leased to LG with target completion 2027; campus extends to 2030 per owner.",
+          "documented_scope": [
+            "984,176 sq ft reported LG lease for distribution hub, not a factory",
+            "Approximately 1.7 million sq ft five-building campus"
+          ],
+          "participants": [
+            {
+              "company": "TriAxis Construction Limited",
+              "role": "Lists two King Jane zero-carbon industrial buildings totalling 823,000 sq ft on project page; exact B/C scope and subcontract awards not independently established",
+              "source": "https://triaxis.ca/projects/king-jane-industrial/"
+            },
+            {
+              "company": "LG Electronics Canada",
+              "role": "Anchor tenant; tenant fitout purchasing distinct from developer"
+            }
+          ],
+          "contacts": [
+            {
+              "organization": "TriAxis Construction",
+              "phone": "416-613-1333",
+              "address": "2 Queen Elizabeth Blvd Suite 100 Toronto ON M8Z 1L8",
+              "url": "https://triaxis.ca/contact/",
+              "role": "Corporate construction inquiry; individual estimator not verified"
+            },
+            {
+              "name": "Minesh Dave",
+              "organization": "Nicola Real Estate",
+              "role": "VP Development, not verified buyer",
+              "source": "https://nicolawealth.com/our-team/minesh-dave"
+            }
+          ],
+          "potential_unverified": [
+            "Material handling and racking",
+            "Dock equipment and warehouse controls",
+            "Tenant electrical and mechanical fitout"
+          ],
+          "next_verification": "Confirm exact construction manager scope and LG fitout integrator; do not treat lease as equipment order.",
+          "sources": [
+            "https://www.king.ca/your-local-government/news-and-notices/news-releases/king-jane-business-park-drives-economic-growth",
+            "https://www.globenewswire.com/news-release/2026/08/24/3349769/0/en/lg-electronics-canada-signs-nearly-one-million-square-foot-lease-in-one-of-canada-s-largest-distribution-developments.html",
+            "https://nicolawealth.com/real-estate/our-properties/2955-king-future-development",
+            "https://triaxis.ca/projects/king-jane-industrial/",
+            "https://triaxis.ca/contact/",
+            "https://nicolawealth.com/our-team/minesh-dave"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-213",
+      "source_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-213",
+          "name": "Highbury Industrial Park",
+          "owner": "Dancor Construction Limited (proponent)",
+          "location": "4423 Highbury Avenue South and 2105 Green Valley Road, London",
+          "stage": "Zoning order 007-2026 signed September 14 and decision posted September 15; detailed permitting and construction not confirmed.",
+          "documented_scope": [
+            "23.1 ha north of Dingman Creek; phases 1 and 2 planned eight buildings",
+            "Original proposal reported approximately 76,000 m² across first two phases"
+          ],
+          "contacts": [
+            {
+              "organization": "Dancor",
+              "phone": "905-790-2333",
+              "address": "Suite 101, 16 Melanie Drive, Brampton ON L6T 4K9",
+              "role": "General company contact, not purchasing authority",
+              "source": "https://dancor.ca/contact"
+            }
+          ],
+          "potential_unverified": [
+            "Site servicing, industrial electrical, ventilation and loading infrastructure"
+          ],
+          "next_verification": "Track site plan, servicing approvals, tenants and building permits; MZO is not construction commencement.",
+          "sources": [
+            "https://ero.ontario.ca/notice/026-0014",
+            "https://dancor.ca/contact"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-214",
+      "source_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-214",
+          "name": "G.E. Booth new outfall",
+          "stage": "2026 geotechnical investigation for design; construction award unknown",
+          "documented_scope": [
+            "Proposed 3 km outfall; design peak flow 2,000 ML/day"
+          ],
+          "budget_cad": 447000000,
+          "annual_budget_cad": {
+            "2026": 10000000,
+            "2027": 437000000
+          },
+          "owner_project_id": "22-2944",
+          "potential_unverified": [
+            "Marine civil, pipe fabrication, diffusers, testing"
+          ],
+          "sources": [
+            "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+            "https://peelregion.ca/construction/project-22-2944",
+            "https://peelregion.ca/business/procurement/how-do-business-us"
+          ],
+          "owner": "Peel Region",
+          "supplier_routes": [
+            {
+              "organization": "Peel Region procurement",
+              "email": "procurement@peelregion.ca",
+              "url": "https://peelregion.ca/business/procurement/how-do-business-us",
+              "role": "General procurement inquiry; not project buyer"
+            }
+          ],
+          "location": "Mississauga",
+          "budget_basis": "Gross forward capital plan, not contract amount or outstanding spend; printed page 25-99",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-215",
+      "source_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-215",
+          "name": "Clarkson liquids treatment expansion",
+          "stage": "Capital plan; current design and construction award unverified",
+          "documented_scope": [
+            "Rated capacity increase 350 to 500 ML/day"
+          ],
+          "budget_cad": 406000000,
+          "annual_budget_cad": {
+            "2026": 52000000,
+            "2027": 77000000,
+            "2028": 277000000
+          },
+          "owner_project_id": "22-2950",
+          "potential_unverified": [
+            "Process pumps, aeration, electrical and controls, commissioning"
+          ],
+          "sources": [
+            "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+            "https://peelregion.ca/business/procurement/how-do-business-us"
+          ],
+          "owner": "Peel Region",
+          "supplier_routes": [
+            {
+              "organization": "Peel Region procurement",
+              "email": "procurement@peelregion.ca",
+              "url": "https://peelregion.ca/business/procurement/how-do-business-us",
+              "role": "General procurement inquiry; not project buyer"
+            }
+          ],
+          "location": "Mississauga",
+          "budget_basis": "Gross forward capital plan, not contract amount or outstanding spend; printed page 25-99",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-216",
+      "source_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-216",
+          "name": "Queensway East trunk sewer",
+          "stage": "Related watermain work underway in March 2026; main sewer procurement status not verified",
+          "documented_scope": [
+            "1,800 mm trunk sewer, Hurontario to East Sanitary Trunk Sewer"
+          ],
+          "budget_cad": 163250000,
+          "annual_budget_cad": {
+            "2026": 1000000,
+            "2027": 2250000,
+            "2028": 160000000
+          },
+          "owner_project_id": "22-2255",
+          "potential_unverified": [
+            "Pipe supply, tunnelling, shafts, testing"
+          ],
+          "sources": [
+            "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+            "https://peelregion.ca/construction/project-22-2255",
+            "https://peelregion.ca/construction/project-22-2255-march-27-2026-update",
+            "https://peelregion.ca/business/procurement/how-do-business-us"
+          ],
+          "owner": "Peel Region",
+          "supplier_routes": [
+            {
+              "organization": "Peel Region procurement",
+              "email": "procurement@peelregion.ca",
+              "url": "https://peelregion.ca/business/procurement/how-do-business-us",
+              "role": "General procurement inquiry; not project buyer"
+            }
+          ],
+          "location": "Mississauga",
+          "budget_basis": "Gross forward capital plan, not contract amount or outstanding spend; printed page 25-99",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-217",
+      "source_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-217",
+          "name": "Cawthra trunk sewer phase 4",
+          "stage": "2028 capital forecast only; do not conflate with phase 3 environmental assessment",
+          "documented_scope": [
+            "1,500 mm sanitary trunk sewer, Dundas to Queensway East"
+          ],
+          "budget_cad": 30000000,
+          "annual_budget_cad": {
+            "2028": 30000000
+          },
+          "owner_project_id": "22-2256",
+          "potential_unverified": [
+            "Pipe, excavation, civil, inspection"
+          ],
+          "sources": [
+            "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+            "https://peelregion.ca/business/procurement/how-do-business-us"
+          ],
+          "owner": "Peel Region",
+          "supplier_routes": [
+            {
+              "organization": "Peel Region procurement",
+              "email": "procurement@peelregion.ca",
+              "url": "https://peelregion.ca/business/procurement/how-do-business-us",
+              "role": "General procurement inquiry; not project buyer"
+            }
+          ],
+          "location": "Mississauga",
+          "budget_basis": "Gross forward capital plan, not contract amount or outstanding spend; printed page 25-99",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-218",
+      "source_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-218",
+          "name": "G.E. Booth odour control",
+          "stage": "Capital forecast; overlaps previously reported Plant 2/3 liquids upgrade Contract 4; exact residual scope unknown",
+          "documented_scope": [
+            "Odour study recommendations and anticipated additional odour controls"
+          ],
+          "budget_cad": 5250000,
+          "annual_budget_cad": {
+            "2026": 3000000,
+            "2028": 2250000
+          },
+          "owner_project_id": "20-2961",
+          "related_project_ids": [
+            "LC-219"
+          ],
+          "potential_unverified": [
+            "Odour treatment media, ductwork, fan servicing, instrumentation"
+          ],
+          "caution": "Do not count Contract 4 as two awards or infer the remaining purchase balance.",
+          "sources": [
+            "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+            "https://www.watercanada.net/top50-project/g-e-booth-water-resource-recovery-facility/",
+            "https://peelregion.ca/business/procurement/how-do-business-us"
+          ],
+          "owner": "Peel Region",
+          "supplier_routes": [
+            {
+              "organization": "Peel Region procurement",
+              "email": "procurement@peelregion.ca",
+              "url": "https://peelregion.ca/business/procurement/how-do-business-us",
+              "role": "General procurement inquiry; not project buyer"
+            }
+          ],
+          "location": "Mississauga",
+          "budget_basis": "Gross forward capital plan, not contract amount or outstanding spend; printed page 25-99",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-219",
+      "source_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-219",
+          "name": "G.E. Booth blower replacement",
+          "stage": "Budget contains replacement scope; prior Contract 4 includes site-wide blower renewal. Unawarded equipment scope not verified.",
+          "documented_scope": [
+            "Replace 8 existing blowers with 14 high-efficiency units at Plants 2 and 3 according to capital plan"
+          ],
+          "budget_cad": 1250000,
+          "annual_budget_cad": {
+            "2026": 500000,
+            "2028": 750000
+          },
+          "owner_project_id": "22-2923",
+          "related_project_ids": [
+            "LC-218"
+          ],
+          "potential_unverified": [
+            "Installation support, controls integration, vibration monitoring and maintenance"
+          ],
+          "caution": "Do not treat budget line as full equipment procurement; reconcile installed/awarded quantities with current asset plan.",
+          "sources": [
+            "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+            "https://www.watercanada.net/top50-project/g-e-booth-water-resource-recovery-facility/",
+            "https://peelregion.ca/business/procurement/how-do-business-us"
+          ],
+          "owner": "Peel Region",
+          "supplier_routes": [
+            {
+              "organization": "Peel Region procurement",
+              "email": "procurement@peelregion.ca",
+              "url": "https://peelregion.ca/business/procurement/how-do-business-us",
+              "role": "General procurement inquiry; not project buyer"
+            }
+          ],
+          "location": "Mississauga",
+          "budget_basis": "Gross forward capital plan, not contract amount or outstanding spend; printed page 25-99",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-220",
+      "source_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-220",
+          "name": "Downtown Brampton water and wastewater capacity improvements",
+          "stage": "Schedule B municipal EA; public survey through December 10, 2026; project file report pending",
+          "owner_project_id": "25-2158",
+          "documented_scope": [
+            "Watermain and trunk sewer route and shaft selection to support downtown growth"
+          ],
+          "contacts": [
+            {
+              "name": "Nadeem Dean",
+              "organization": "Peel Region",
+              "role": "Project manager, environmental assessment; not purchasing authority",
+              "email": "nadeem.dean@peelregion.ca",
+              "phone": "416-529-3137"
+            },
+            {
+              "name": "Paul Adams",
+              "organization": "AECOM",
+              "role": "Environmental planner, not buyer",
+              "email": "paul.adams2@aecom.com",
+              "phone": "519-636-6448"
+            }
+          ],
+          "potential_unverified": [
+            "Engineering, civil, pipe and shaft works after design and approvals"
+          ],
+          "sources": [
+            "https://peelregion.ca/construction/environmental-assessments/notice-public-information-centre-no-2-november-25-2026",
+            "https://peelregion.ca/business/procurement/how-do-business-us"
+          ],
+          "owner": "Peel Region",
+          "supplier_routes": [
+            {
+              "organization": "Peel Region procurement",
+              "email": "procurement@peelregion.ca",
+              "url": "https://peelregion.ca/business/procurement/how-do-business-us",
+              "role": "General procurement inquiry; not project buyer"
+            }
+          ],
+          "location": "Brampton",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-221",
+      "source_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-221",
+          "name": "Leslie Street sewage pumping station",
+          "stage": "Construction period March 2025–fall 2027 (owner notice)",
+          "location": "7033 Leslie Street, Markham",
+          "documented_scope": [
+            "Electrical infrastructure and facility upgrades"
+          ],
+          "potential_unverified": [
+            "Electrical service, controls, testing and maintenance; equipment orders not disclosed"
+          ],
+          "sources": [
+            "https://www.york.ca/newsroom/public-notice/leslie-street-sewage-pumping-station-upgrades",
+            "https://www.york.ca/environment/water-and-wastewater/water-and-wastewater-construction-projects",
+            "https://www.york.ca/form/supplier-registration-low-dollar-value"
+          ],
+          "owner": "York Region",
+          "supplier_routes": [
+            {
+              "organization": "York Region",
+              "url": "https://www.york.ca/form/supplier-registration-low-dollar-value",
+              "role": "Low-dollar-value supplier registration; major construction follows separate competitive procurement"
+            }
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-222",
+      "source_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-222",
+          "name": "South Maple reservoir",
+          "stage": "Construction September 2025–fall 2027 (owner notice)",
+          "location": "Vaughan",
+          "documented_scope": [
+            "Two access-house replacements, waterproofing, perimeter drainage and reservoir cell upgrades"
+          ],
+          "potential_unverified": [
+            "Waterproofing, drainage, structural rehabilitation and inspection"
+          ],
+          "sources": [
+            "https://www.york.ca/newsroom/public-notice/notice-construction-south-maple-reservoir",
+            "https://www.york.ca/environment/water-and-wastewater/water-and-wastewater-construction-projects",
+            "https://www.york.ca/form/supplier-registration-low-dollar-value"
+          ],
+          "owner": "York Region",
+          "supplier_routes": [
+            {
+              "organization": "York Region",
+              "url": "https://www.york.ca/form/supplier-registration-low-dollar-value",
+              "role": "Low-dollar-value supplier registration; major construction follows separate competitive procurement"
+            }
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-223",
+      "source_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-223",
+          "name": "Humber–Black Creek forcemain rehabilitation",
+          "stage": "Construction start notice March 11, 2026; target November 2027 per portfolio audit",
+          "location": "Vaughan",
+          "documented_scope": [
+            "Twin sewage forcemain and chambers rehabilitation"
+          ],
+          "potential_unverified": [
+            "Pipe rehabilitation, valves, chambers and inspection; current contract award not confirmed"
+          ],
+          "sources": [
+            "https://www.york.ca/newsroom/public-notice/construction-begins-humber-sewage-forcemain-rehabilitation",
+            "https://www.york.ca/environment/water-and-wastewater/water-and-wastewater-construction-projects",
+            "https://www.york.ca/form/supplier-registration-low-dollar-value"
+          ],
+          "owner": "York Region",
+          "supplier_routes": [
+            {
+              "organization": "York Region",
+              "url": "https://www.york.ca/form/supplier-registration-low-dollar-value",
+              "role": "Low-dollar-value supplier registration; major construction follows separate competitive procurement"
+            }
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-224",
+      "source_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-224",
+          "name": "West Vaughan sewage servicing",
+          "stage": "Construction notices since August 2024; completion target fall 2029",
+          "location": "Vaughan",
+          "documented_scope": [
+            "11 km gravity sewer, tunnelling and eight construction compounds"
+          ],
+          "potential_unverified": [
+            "Tunnel maintenance and site services, inspection, concrete and reinstatement; prime and residual awards not verified"
+          ],
+          "sources": [
+            "https://www.york.ca/westvaughan",
+            "https://www.york.ca/newsroom/public-notice/west-vaughan-sewage-servicing",
+            "https://www.york.ca/form/supplier-registration-low-dollar-value"
+          ],
+          "owner": "York Region",
+          "supplier_routes": [
+            {
+              "organization": "York Region",
+              "url": "https://www.york.ca/form/supplier-registration-low-dollar-value",
+              "role": "Low-dollar-value supplier registration; major construction follows separate competitive procurement"
+            }
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-225",
+      "source_file": "research/lifecycle/2026-12-02-industrial-water-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-225",
+          "name": "Clarkson biosolids expansion",
+          "stage": "2026–29 capital forecast; individual procurement status unknown",
+          "location": "Mississauga",
+          "documented_scope": [
+            "Expansion of biosolids processing capacity at Clarkson; distinct from liquids expansion LC-215"
+          ],
+          "budget_cad": 915844000,
+          "annual_budget_cad": {
+            "2026": 50000000,
+            "2027": 200000000,
+            "2028": 542000000,
+            "2029": 123844000
+          },
+          "owner_project_id": "23-2952",
+          "related_project_ids": [
+            "LC-215"
+          ],
+          "potential_unverified": [
+            "Dewatering, solids handling, pumps, process controls, energy recovery and commissioning; exact technology and supplier selection unknown"
+          ],
+          "sources": [
+            "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+            "https://peelregion.ca/business/procurement/how-do-business-us"
+          ],
+          "owner": "Peel Region",
+          "supplier_routes": [
+            {
+              "organization": "Peel Region procurement",
+              "email": "procurement@peelregion.ca",
+              "url": "https://peelregion.ca/business/procurement/how-do-business-us",
+              "role": "General procurement inquiry; not project buyer"
+            }
+          ],
+          "budget_basis": "Gross forward capital plan, not contract amount or outstanding spend; printed page 25-100",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "id": "LC-178",
+      "name": "Hydro One Durham Kawartha",
+      "file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "reason": "No exact permanent ID in source rows; retain original ledger pointer and review manually",
+      "candidates": [
+        {
+          "name": "Pickering refurbishment",
+          "id": null
+        },
+        {
+          "name": "Darlington New Nuclear Project",
+          "id": null
+        },
+        {
+          "name": "Napanee BESS Phase 2",
+          "id": null
+        },
+        {
+          "name": "Napanee gas generation expansion",
+          "id": null
+        },
+        {
+          "name": "Niagara Hydrogen Centre",
+          "id": null
+        },
+        {
+          "name": "Kakabeka Falls hydroelectric redevelopment",
+          "id": null
+        },
+        {
+          "name": "R.H. Saunders refurbishment",
+          "id": null
+        },
+        {
+          "name": "Otto Holden refurbishment",
+          "id": null
+        },
+        {
+          "name": "Waasigan",
+          "id": null
+        },
+        {
+          "name": "St. Clair",
+          "id": null
+        },
+        {
+          "name": "Centennial Transmission Station",
+          "id": null
+        },
+        {
+          "name": "Holt Transmission Station",
+          "id": null
+        },
+        {
+          "name": "Keith Intertie Upgrade",
+          "id": null
+        },
+        {
+          "name": "Northeast Power Line",
+          "id": null
+        },
+        {
+          "name": "North Shore Link",
+          "id": null
+        },
+        {
+          "name": "Durham Kawartha",
+          "id": null
+        },
+        {
+          "name": "Welland Thorold",
+          "id": null
+        },
+        {
+          "name": "Orléans Area Reinforcement",
+          "id": null
+        },
+        {
+          "name": "Longwood to Lakeshore",
+          "id": null
+        },
+        {
+          "name": "Wawa Timmins",
+          "id": null
+        }
+      ]
+    },
+    {
+      "id": "LC-179",
+      "name": "Hydro One Welland Thorold",
+      "file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "reason": "No exact permanent ID in source rows; retain original ledger pointer and review manually",
+      "candidates": [
+        {
+          "name": "Pickering refurbishment",
+          "id": null
+        },
+        {
+          "name": "Darlington New Nuclear Project",
+          "id": null
+        },
+        {
+          "name": "Napanee BESS Phase 2",
+          "id": null
+        },
+        {
+          "name": "Napanee gas generation expansion",
+          "id": null
+        },
+        {
+          "name": "Niagara Hydrogen Centre",
+          "id": null
+        },
+        {
+          "name": "Kakabeka Falls hydroelectric redevelopment",
+          "id": null
+        },
+        {
+          "name": "R.H. Saunders refurbishment",
+          "id": null
+        },
+        {
+          "name": "Otto Holden refurbishment",
+          "id": null
+        },
+        {
+          "name": "Waasigan",
+          "id": null
+        },
+        {
+          "name": "St. Clair",
+          "id": null
+        },
+        {
+          "name": "Centennial Transmission Station",
+          "id": null
+        },
+        {
+          "name": "Holt Transmission Station",
+          "id": null
+        },
+        {
+          "name": "Keith Intertie Upgrade",
+          "id": null
+        },
+        {
+          "name": "Northeast Power Line",
+          "id": null
+        },
+        {
+          "name": "North Shore Link",
+          "id": null
+        },
+        {
+          "name": "Durham Kawartha",
+          "id": null
+        },
+        {
+          "name": "Welland Thorold",
+          "id": null
+        },
+        {
+          "name": "Orléans Area Reinforcement",
+          "id": null
+        },
+        {
+          "name": "Longwood to Lakeshore",
+          "id": null
+        },
+        {
+          "name": "Wawa Timmins",
+          "id": null
+        }
+      ]
+    },
+    {
+      "id": "LC-180",
+      "name": "Hydro One Orléans Area Reinforcement",
+      "file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "reason": "No exact permanent ID in source rows; retain original ledger pointer and review manually",
+      "candidates": [
+        {
+          "name": "Pickering refurbishment",
+          "id": null
+        },
+        {
+          "name": "Darlington New Nuclear Project",
+          "id": null
+        },
+        {
+          "name": "Napanee BESS Phase 2",
+          "id": null
+        },
+        {
+          "name": "Napanee gas generation expansion",
+          "id": null
+        },
+        {
+          "name": "Niagara Hydrogen Centre",
+          "id": null
+        },
+        {
+          "name": "Kakabeka Falls hydroelectric redevelopment",
+          "id": null
+        },
+        {
+          "name": "R.H. Saunders refurbishment",
+          "id": null
+        },
+        {
+          "name": "Otto Holden refurbishment",
+          "id": null
+        },
+        {
+          "name": "Waasigan",
+          "id": null
+        },
+        {
+          "name": "St. Clair",
+          "id": null
+        },
+        {
+          "name": "Centennial Transmission Station",
+          "id": null
+        },
+        {
+          "name": "Holt Transmission Station",
+          "id": null
+        },
+        {
+          "name": "Keith Intertie Upgrade",
+          "id": null
+        },
+        {
+          "name": "Northeast Power Line",
+          "id": null
+        },
+        {
+          "name": "North Shore Link",
+          "id": null
+        },
+        {
+          "name": "Durham Kawartha",
+          "id": null
+        },
+        {
+          "name": "Welland Thorold",
+          "id": null
+        },
+        {
+          "name": "Orléans Area Reinforcement",
+          "id": null
+        },
+        {
+          "name": "Longwood to Lakeshore",
+          "id": null
+        },
+        {
+          "name": "Wawa Timmins",
+          "id": null
+        }
+      ]
+    },
+    {
+      "id": "LC-181",
+      "name": "Hydro One Longwood to Lakeshore",
+      "file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "reason": "No exact permanent ID in source rows; retain original ledger pointer and review manually",
+      "candidates": [
+        {
+          "name": "Pickering refurbishment",
+          "id": null
+        },
+        {
+          "name": "Darlington New Nuclear Project",
+          "id": null
+        },
+        {
+          "name": "Napanee BESS Phase 2",
+          "id": null
+        },
+        {
+          "name": "Napanee gas generation expansion",
+          "id": null
+        },
+        {
+          "name": "Niagara Hydrogen Centre",
+          "id": null
+        },
+        {
+          "name": "Kakabeka Falls hydroelectric redevelopment",
+          "id": null
+        },
+        {
+          "name": "R.H. Saunders refurbishment",
+          "id": null
+        },
+        {
+          "name": "Otto Holden refurbishment",
+          "id": null
+        },
+        {
+          "name": "Waasigan",
+          "id": null
+        },
+        {
+          "name": "St. Clair",
+          "id": null
+        },
+        {
+          "name": "Centennial Transmission Station",
+          "id": null
+        },
+        {
+          "name": "Holt Transmission Station",
+          "id": null
+        },
+        {
+          "name": "Keith Intertie Upgrade",
+          "id": null
+        },
+        {
+          "name": "Northeast Power Line",
+          "id": null
+        },
+        {
+          "name": "North Shore Link",
+          "id": null
+        },
+        {
+          "name": "Durham Kawartha",
+          "id": null
+        },
+        {
+          "name": "Welland Thorold",
+          "id": null
+        },
+        {
+          "name": "Orléans Area Reinforcement",
+          "id": null
+        },
+        {
+          "name": "Longwood to Lakeshore",
+          "id": null
+        },
+        {
+          "name": "Wawa Timmins",
+          "id": null
+        }
+      ]
+    },
+    {
+      "id": "LC-182",
+      "name": "Hydro One Wawa Timmins",
+      "file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "reason": "No exact permanent ID in source rows; retain original ledger pointer and review manually",
+      "candidates": [
+        {
+          "name": "Pickering refurbishment",
+          "id": null
+        },
+        {
+          "name": "Darlington New Nuclear Project",
+          "id": null
+        },
+        {
+          "name": "Napanee BESS Phase 2",
+          "id": null
+        },
+        {
+          "name": "Napanee gas generation expansion",
+          "id": null
+        },
+        {
+          "name": "Niagara Hydrogen Centre",
+          "id": null
+        },
+        {
+          "name": "Kakabeka Falls hydroelectric redevelopment",
+          "id": null
+        },
+        {
+          "name": "R.H. Saunders refurbishment",
+          "id": null
+        },
+        {
+          "name": "Otto Holden refurbishment",
+          "id": null
+        },
+        {
+          "name": "Waasigan",
+          "id": null
+        },
+        {
+          "name": "St. Clair",
+          "id": null
+        },
+        {
+          "name": "Centennial Transmission Station",
+          "id": null
+        },
+        {
+          "name": "Holt Transmission Station",
+          "id": null
+        },
+        {
+          "name": "Keith Intertie Upgrade",
+          "id": null
+        },
+        {
+          "name": "Northeast Power Line",
+          "id": null
+        },
+        {
+          "name": "North Shore Link",
+          "id": null
+        },
+        {
+          "name": "Durham Kawartha",
+          "id": null
+        },
+        {
+          "name": "Welland Thorold",
+          "id": null
+        },
+        {
+          "name": "Orléans Area Reinforcement",
+          "id": null
+        },
+        {
+          "name": "Longwood to Lakeshore",
+          "id": null
+        },
+        {
+          "name": "Wawa Timmins",
+          "id": null
+        }
+      ]
+    },
+    {
+      "id": "LC-183",
+      "name": "Hydro One Sudbury Barrie",
+      "file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "reason": "No exact permanent ID in source rows; retain original ledger pointer and review manually",
+      "candidates": [
+        {
+          "name": "Pickering refurbishment",
+          "id": null
+        },
+        {
+          "name": "Darlington New Nuclear Project",
+          "id": null
+        },
+        {
+          "name": "Napanee BESS Phase 2",
+          "id": null
+        },
+        {
+          "name": "Napanee gas generation expansion",
+          "id": null
+        },
+        {
+          "name": "Niagara Hydrogen Centre",
+          "id": null
+        },
+        {
+          "name": "Kakabeka Falls hydroelectric redevelopment",
+          "id": null
+        },
+        {
+          "name": "R.H. Saunders refurbishment",
+          "id": null
+        },
+        {
+          "name": "Otto Holden refurbishment",
+          "id": null
+        },
+        {
+          "name": "Waasigan",
+          "id": null
+        },
+        {
+          "name": "St. Clair",
+          "id": null
+        },
+        {
+          "name": "Centennial Transmission Station",
+          "id": null
+        },
+        {
+          "name": "Holt Transmission Station",
+          "id": null
+        },
+        {
+          "name": "Keith Intertie Upgrade",
+          "id": null
+        },
+        {
+          "name": "Northeast Power Line",
+          "id": null
+        },
+        {
+          "name": "North Shore Link",
+          "id": null
+        },
+        {
+          "name": "Durham Kawartha",
+          "id": null
+        },
+        {
+          "name": "Welland Thorold",
+          "id": null
+        },
+        {
+          "name": "Orléans Area Reinforcement",
+          "id": null
+        },
+        {
+          "name": "Longwood to Lakeshore",
+          "id": null
+        },
+        {
+          "name": "Wawa Timmins",
+          "id": null
+        }
+      ]
+    },
+    {
+      "id": "LC-184",
+      "name": "Hydro One Windsor Lakeshore",
+      "file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "reason": "No exact permanent ID in source rows; retain original ledger pointer and review manually",
+      "candidates": [
+        {
+          "name": "Pickering refurbishment",
+          "id": null
+        },
+        {
+          "name": "Darlington New Nuclear Project",
+          "id": null
+        },
+        {
+          "name": "Napanee BESS Phase 2",
+          "id": null
+        },
+        {
+          "name": "Napanee gas generation expansion",
+          "id": null
+        },
+        {
+          "name": "Niagara Hydrogen Centre",
+          "id": null
+        },
+        {
+          "name": "Kakabeka Falls hydroelectric redevelopment",
+          "id": null
+        },
+        {
+          "name": "R.H. Saunders refurbishment",
+          "id": null
+        },
+        {
+          "name": "Otto Holden refurbishment",
+          "id": null
+        },
+        {
+          "name": "Waasigan",
+          "id": null
+        },
+        {
+          "name": "St. Clair",
+          "id": null
+        },
+        {
+          "name": "Centennial Transmission Station",
+          "id": null
+        },
+        {
+          "name": "Holt Transmission Station",
+          "id": null
+        },
+        {
+          "name": "Keith Intertie Upgrade",
+          "id": null
+        },
+        {
+          "name": "Northeast Power Line",
+          "id": null
+        },
+        {
+          "name": "North Shore Link",
+          "id": null
+        },
+        {
+          "name": "Durham Kawartha",
+          "id": null
+        },
+        {
+          "name": "Welland Thorold",
+          "id": null
+        },
+        {
+          "name": "Orléans Area Reinforcement",
+          "id": null
+        },
+        {
+          "name": "Longwood to Lakeshore",
+          "id": null
+        },
+        {
+          "name": "Wawa Timmins",
+          "id": null
+        }
+      ]
+    },
+    {
+      "id": "LC-185",
+      "name": "Hydro One Greenstone",
+      "file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "reason": "No exact permanent ID in source rows; retain original ledger pointer and review manually",
+      "candidates": [
+        {
+          "name": "Pickering refurbishment",
+          "id": null
+        },
+        {
+          "name": "Darlington New Nuclear Project",
+          "id": null
+        },
+        {
+          "name": "Napanee BESS Phase 2",
+          "id": null
+        },
+        {
+          "name": "Napanee gas generation expansion",
+          "id": null
+        },
+        {
+          "name": "Niagara Hydrogen Centre",
+          "id": null
+        },
+        {
+          "name": "Kakabeka Falls hydroelectric redevelopment",
+          "id": null
+        },
+        {
+          "name": "R.H. Saunders refurbishment",
+          "id": null
+        },
+        {
+          "name": "Otto Holden refurbishment",
+          "id": null
+        },
+        {
+          "name": "Waasigan",
+          "id": null
+        },
+        {
+          "name": "St. Clair",
+          "id": null
+        },
+        {
+          "name": "Centennial Transmission Station",
+          "id": null
+        },
+        {
+          "name": "Holt Transmission Station",
+          "id": null
+        },
+        {
+          "name": "Keith Intertie Upgrade",
+          "id": null
+        },
+        {
+          "name": "Northeast Power Line",
+          "id": null
+        },
+        {
+          "name": "North Shore Link",
+          "id": null
+        },
+        {
+          "name": "Durham Kawartha",
+          "id": null
+        },
+        {
+          "name": "Welland Thorold",
+          "id": null
+        },
+        {
+          "name": "Orléans Area Reinforcement",
+          "id": null
+        },
+        {
+          "name": "Longwood to Lakeshore",
+          "id": null
+        },
+        {
+          "name": "Wawa Timmins",
+          "id": null
+        }
+      ]
+    },
+    {
+      "id": "LC-186",
+      "name": "Hydro One Bowmanville to East GTA",
+      "file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "reason": "No exact permanent ID in source rows; retain original ledger pointer and review manually",
+      "candidates": [
+        {
+          "name": "Pickering refurbishment",
+          "id": null
+        },
+        {
+          "name": "Darlington New Nuclear Project",
+          "id": null
+        },
+        {
+          "name": "Napanee BESS Phase 2",
+          "id": null
+        },
+        {
+          "name": "Napanee gas generation expansion",
+          "id": null
+        },
+        {
+          "name": "Niagara Hydrogen Centre",
+          "id": null
+        },
+        {
+          "name": "Kakabeka Falls hydroelectric redevelopment",
+          "id": null
+        },
+        {
+          "name": "R.H. Saunders refurbishment",
+          "id": null
+        },
+        {
+          "name": "Otto Holden refurbishment",
+          "id": null
+        },
+        {
+          "name": "Waasigan",
+          "id": null
+        },
+        {
+          "name": "St. Clair",
+          "id": null
+        },
+        {
+          "name": "Centennial Transmission Station",
+          "id": null
+        },
+        {
+          "name": "Holt Transmission Station",
+          "id": null
+        },
+        {
+          "name": "Keith Intertie Upgrade",
+          "id": null
+        },
+        {
+          "name": "Northeast Power Line",
+          "id": null
+        },
+        {
+          "name": "North Shore Link",
+          "id": null
+        },
+        {
+          "name": "Durham Kawartha",
+          "id": null
+        },
+        {
+          "name": "Welland Thorold",
+          "id": null
+        },
+        {
+          "name": "Orléans Area Reinforcement",
+          "id": null
+        },
+        {
+          "name": "Longwood to Lakeshore",
+          "id": null
+        },
+        {
+          "name": "Wawa Timmins",
+          "id": null
+        }
+      ]
+    },
+    {
+      "id": "LC-187",
+      "name": "Hydro One Waterloo Wellington",
+      "file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "reason": "No exact permanent ID in source rows; retain original ledger pointer and review manually",
+      "candidates": [
+        {
+          "name": "Pickering refurbishment",
+          "id": null
+        },
+        {
+          "name": "Darlington New Nuclear Project",
+          "id": null
+        },
+        {
+          "name": "Napanee BESS Phase 2",
+          "id": null
+        },
+        {
+          "name": "Napanee gas generation expansion",
+          "id": null
+        },
+        {
+          "name": "Niagara Hydrogen Centre",
+          "id": null
+        },
+        {
+          "name": "Kakabeka Falls hydroelectric redevelopment",
+          "id": null
+        },
+        {
+          "name": "R.H. Saunders refurbishment",
+          "id": null
+        },
+        {
+          "name": "Otto Holden refurbishment",
+          "id": null
+        },
+        {
+          "name": "Waasigan",
+          "id": null
+        },
+        {
+          "name": "St. Clair",
+          "id": null
+        },
+        {
+          "name": "Centennial Transmission Station",
+          "id": null
+        },
+        {
+          "name": "Holt Transmission Station",
+          "id": null
+        },
+        {
+          "name": "Keith Intertie Upgrade",
+          "id": null
+        },
+        {
+          "name": "Northeast Power Line",
+          "id": null
+        },
+        {
+          "name": "North Shore Link",
+          "id": null
+        },
+        {
+          "name": "Durham Kawartha",
+          "id": null
+        },
+        {
+          "name": "Welland Thorold",
+          "id": null
+        },
+        {
+          "name": "Orléans Area Reinforcement",
+          "id": null
+        },
+        {
+          "name": "Longwood to Lakeshore",
+          "id": null
+        },
+        {
+          "name": "Wawa Timmins",
+          "id": null
+        }
+      ]
+    },
+    {
+      "id": "LC-188",
+      "name": "Hydro One Red Lake",
+      "file": "research/lifecycle/2026-12-01-opg-hydro-one-portfolio-audit.json",
+      "reason": "No exact permanent ID in source rows; retain original ledger pointer and review manually",
+      "candidates": [
+        {
+          "name": "Pickering refurbishment",
+          "id": null
+        },
+        {
+          "name": "Darlington New Nuclear Project",
+          "id": null
+        },
+        {
+          "name": "Napanee BESS Phase 2",
+          "id": null
+        },
+        {
+          "name": "Napanee gas generation expansion",
+          "id": null
+        },
+        {
+          "name": "Niagara Hydrogen Centre",
+          "id": null
+        },
+        {
+          "name": "Kakabeka Falls hydroelectric redevelopment",
+          "id": null
+        },
+        {
+          "name": "R.H. Saunders refurbishment",
+          "id": null
+        },
+        {
+          "name": "Otto Holden refurbishment",
+          "id": null
+        },
+        {
+          "name": "Waasigan",
+          "id": null
+        },
+        {
+          "name": "St. Clair",
+          "id": null
+        },
+        {
+          "name": "Centennial Transmission Station",
+          "id": null
+        },
+        {
+          "name": "Holt Transmission Station",
+          "id": null
+        },
+        {
+          "name": "Keith Intertie Upgrade",
+          "id": null
+        },
+        {
+          "name": "Northeast Power Line",
+          "id": null
+        },
+        {
+          "name": "North Shore Link",
+          "id": null
+        },
+        {
+          "name": "Durham Kawartha",
+          "id": null
+        },
+        {
+          "name": "Welland Thorold",
+          "id": null
+        },
+        {
+          "name": "Orléans Area Reinforcement",
+          "id": null
+        },
+        {
+          "name": "Longwood to Lakeshore",
+          "id": null
+        },
+        {
+          "name": "Wawa Timmins",
+          "id": null
+        }
+      ]
+    },
+    {
+      "id": "LC-194",
+      "name": "Deep Geological Repository",
+      "file": "research/lifecycle/2026-12-01-mpo-western-canada-audit.json",
+      "reason": "No exact permanent ID in source rows; retain original ledger pointer and review manually",
+      "candidates": [
+        {
+          "name": null,
+          "id": null
+        },
+        {
+          "name": null,
+          "id": null
+        },
+        {
+          "name": null,
+          "id": null
+        },
+        {
+          "name": null,
+          "id": null
+        },
+        {
+          "name": null,
+          "id": null
+        },
+        {
+          "name": null,
+          "id": null
+        },
+        {
+          "name": null,
+          "id": null
+        },
+        {
+          "name": "LNG Canada Phase 2",
+          "id": null
+        },
+        {
+          "name": "Red Chris Block Cave",
+          "id": null
+        }
+      ]
+    },
+    {
+      "id": "LC-196",
+      "name": "University of Toronto Project LEAP",
+      "file": "research/lifecycle/2026-12-01-cib-targeted-portfolio-audit.json",
+      "reason": "No exact permanent ID in source rows; retain original ledger pointer and review manually",
+      "candidates": [
+        {
+          "name": "Morguard ReNew Fund",
+          "id": null
+        },
+        {
+          "name": "GDI Integrated Facility Services Retrofits",
+          "id": null
+        },
+        {
+          "name": "Enbridge Sustain–Blackstone retrofits",
+          "id": null
+        },
+        {
+          "name": "Markham District Energy expansion",
+          "id": null
+        },
+        {
+          "name": "University of Toronto Project LEAP",
+          "id": null
+        },
+        {
+          "name": "Enwave district energy",
+          "id": null
+        },
+        {
+          "name": "Generation Mining Marathon",
+          "id": null
+        }
+      ]
+    },
+    {
+      "id": "LC-197",
+      "name": "Glencore Canada Corporation – 026-1200",
+      "file": "research/lifecycle/2026-12-01-ero-targeted-audit.json",
+      "reason": "No exact permanent ID in source rows; retain original ledger pointer and review manually",
+      "candidates": [
+        {
+          "name": "Glencore Canada Corporation",
+          "id": "026-1200"
+        },
+        {
+          "name": "Times 3143 GP Inc. on behalf of Times 3143 Limited Partnership",
+          "id": "026-0421"
+        },
+        {
+          "name": "Trojan Technologies Group ULC",
+          "id": "026-1196"
+        },
+        {
+          "name": "Magna International Inc. operating as Presstran Industries",
+          "id": "026-1225"
+        }
+      ]
+    },
+    {
+      "id": "LC-198",
+      "name": "Times 3143 GP Inc. on behalf of Times 3143 Limited Partnership – 026-0421",
+      "file": "research/lifecycle/2026-12-01-ero-targeted-audit.json",
+      "reason": "No exact permanent ID in source rows; retain original ledger pointer and review manually",
+      "candidates": [
+        {
+          "name": "Glencore Canada Corporation",
+          "id": "026-1200"
+        },
+        {
+          "name": "Times 3143 GP Inc. on behalf of Times 3143 Limited Partnership",
+          "id": "026-0421"
+        },
+        {
+          "name": "Trojan Technologies Group ULC",
+          "id": "026-1196"
+        },
+        {
+          "name": "Magna International Inc. operating as Presstran Industries",
+          "id": "026-1225"
+        }
+      ]
+    }
+  ],
+  "publication": false
+}
