@@ -1,0 +1,28 @@
+{
+  "key": "nygh-patient-tower",
+  "name": "North York General New Patient Care Tower",
+  "stage": "preferred proponent selected 2026-11-30",
+  "owner": "North York General / Infrastructure Ontario",
+  "contractor": "EllisDon Corporation",
+  "designer": "Parkin Architects Limited",
+  "scope": "11 patient floors, 2 underground parking levels, up to 317 rooms, approximately 100 additional beds",
+  "next": "Alliance agreement expected early 2027",
+  "value": null,
+  "source_urls": [
+    "https://www.nygh.on.ca/news/team-selected-to-design-of-nygs-new-patient-care-tower/",
+    "https://www-prod.infrastructureontario.ca/en/what-we-do/projectssearch/north-york-general-hospital-patient-care-tower/"
+  ],
+  "potential_packages": [
+    "HVAC",
+    "medical gas",
+    "electrical",
+    "medical equipment"
+  ],
+  "review_date": "2026-12-06",
+  "status": "PARTIAL_PRIMARY_SOURCE_REVIEW",
+  "registry_id": null,
+  "publication": false,
+  "completed": false,
+  "open_tenders_verified": [],
+  "purchasing_contact": null
+}
