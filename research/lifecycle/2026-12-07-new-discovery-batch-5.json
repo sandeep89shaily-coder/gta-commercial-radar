@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-07",
+  "publication": false,
+  "qualification": "RESEARCH_ONLY",
+  "deduplication": "No exact matching project names found in current 231-entry tracking index or 103-record feed; aliases still require reconciliation.",
+  "projects": [
+    {
+      "name": "Magna Mining — Crean Hill project",
+      "city": "Sudbury",
+      "status": "CONSTRUCTION_APPROVED_PLANNED_2027",
+      "milestone": "2026-12-01",
+      "investment_cad": 127000000,
+      "basis": "PFS estimated initial capex from Jan 2027 through end year 3, after timing of equipment financing; not committed purchase orders",
+      "annual_capex_cad": [
+        33000000,
+        35000000,
+        59000000
+      ],
+      "sustaining_capex_cad": 261700000,
+      "scope": "Former mine redevelopment; PFS target 2400 short tons/day, 12 years commercial mine life. Technical report filed Dec 1; commercial production projected end year 3.",
+      "contact": {
+        "department": "Corporate enquiries",
+        "email": "info@magnamining.com",
+        "phone": "705-482-9667",
+        "address": "1300 Kelly Lake Road, Sudbury (head office)",
+        "source": "https://magnamining.com/contact/"
+      },
+      "potential_requirements": [
+        "Mining machinery, ventilation, dewatering, electrical infrastructure, maintenance"
+      ],
+      "sources": [
+        "https://magnamining.com/magna-mining-announces-filing-of-the-ni-43-101-pre-feasibility-technical-report-for-the-crean-hill-project-in-sudbury-ontario/",
+        "https://magnamining.com/magna-mining-reports-results-of-crean-hill-pre-feasibility-study-with-construction-to-begin-in-2027/"
+      ],
+      "limitation": "Estimated capex not open orders; named purchasing officer and awarded packages unverified.",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "name": "FirstBlock former Sonoco paper mill data centre",
+      "city": "Quinte West / Frankford",
+      "status": "SITE_PLAN_UNDER_REVIEW",
+      "milestone": "2026-10-07",
+      "scope": "18 MW proposed data centre with heat reuse for adjacent vertical farming. Dec 2 local reporting confirms council agreed to study policies; that is a general policy action, not project approval.",
+      "contacts": [
+        {
+          "name": "Vincent Paquet",
+          "role": "Co-founder"
+        },
+        {
+          "name": "Simon Rodrigue",
+          "role": "Director of Business Development"
+        }
+      ],
+      "contact_source": "https://quintewest.ca/blog/quinte-west-council-agenda-highlights-for-oct-7-2026/",
+      "route": "https://www.firstblock.com/en/data-center",
+      "sources": [
+        "https://www.inquinte.ca/2026/10/work-continues-on-data-centres-in-quinte-west-as-council-votes-down-motion-for-moratorium/",
+        "https://www.quintenews.com/2026/10/08/quinte-west-cancels-data-centre-pause/",
+        "https://www.inquinte.ca/2026/12/quinte-west-council-votes-unanimously-for-a-study-on-data-centre-policies/"
+      ],
+      "potential_requirements": [
+        "Heat recovery, cooling, electrical systems and pumps"
+      ],
+      "limitation": "No specific equipment tender or approved construction date; site plan status based on reporting; direct buyer email and telephone not verified.",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "name": "Magna Presstran Industries air approval consolidation",
+      "city": "St. Thomas",
+      "address": "170 Edward Street",
+      "status": "PROPOSED_PERMIT_AMENDMENT",
+      "milestone": "2026-11-26",
+      "consultation_close": "2027-01-10",
+      "ero": "026-1225",
+      "scope": "Air approval replacing existing approvals including new or historically unapproved emission sources: welding stations, cooling towers, comfort heating and emergency generator. No proof equipment newly ordered.",
+      "contacts": [
+        {
+          "name": "Anthony Ciacco",
+          "role": "General Manager, chamber directory",
+          "phone": "519-633-7080"
+        },
+        {
+          "name": "Rich Bullock",
+          "role": "Assistant General Manager, chamber directory",
+          "phone": "519-633-7080"
+        }
+      ],
+      "contact_source": "https://www.stthomaschamber.on.ca/members/member/presstran-industries-509",
+      "route": "https://www.magna.com/company/suppliers",
+      "sources": [
+        "https://ero.ontario.ca/notice/026-1225"
+      ],
+      "potential_requirements": [
+        "Welding extraction, cooling tower service, HVAC and emissions controls"
+      ],
+      "limitation": "Approval covers existing or previously unapproved sources; installation timing and buying authority unverified.",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "name": "Manac Etobicoke stormwater works",
+      "city": "Etobicoke",
+      "address": "130 Belfield Road",
+      "status": "ENVIRONMENTAL_APPROVAL_GRANTED",
+      "milestone": "2026-11-26",
+      "ero": "025-0211",
+      "scope": "New industrial stormwater approval identifies on-site storm sewers, catch basins, orifice tube and oil-grit separator discharging to municipal storm sewer. Existing service facility renovation previously announced, not a new manufacturing factory.",
+      "contact": {
+        "department": "Etobicoke service centre",
+        "phone": "1-800-956-2622",
+        "source": "https://www.manac.com/ca/en/contact"
+      },
+      "sources": [
+        "https://ero.ontario.ca/notice/025-0211",
+        "https://www.manac.com/us/en/company/news/etobicoke-reopening"
+      ],
+      "potential_requirements": [
+        "Stormwater separator servicing, drainage inspection and civil maintenance"
+      ],
+      "limitation": "Approval is not tender; works may already be installed. Named buyer and direct email not verified.",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "name": "ATCO Structures Grimsby modular manufacturing expansion",
+      "city": "Grimsby",
+      "status": "EXPANDED_FACILITY_OPENED",
+      "milestone": "2026-10-29",
+      "scope": "Owner announced expanded plant opening, employing over 140 workers, serving modular housing, schools, healthcare and industrial facilities. Owner identifies existing Pickering refurbishment modular office building project.",
+      "contacts": [
+        {
+          "name": "Adam Beattie",
+          "role": "President ATCO Structures"
+        },
+        {
+          "name": "Rebecca Kalmacoff",
+          "role": "EVP and CFO ATCO Structures"
+        }
+      ],
+      "contact_source": "https://www.newswire.ca/news-releases/atco-celebrates-grand-opening-of-expanded-modular-manufacturing-facility-in-ontario-893950289.html",
+      "route": "https://structures.atco.com/en-ca/about/contact/sales-branches/structures-grimsby.html",
+      "sources": [
+        "https://www.newswire.ca/news-releases/atco-celebrates-grand-opening-of-expanded-modular-manufacturing-facility-in-ontario-893950289.html"
+      ],
+      "potential_requirements": [
+        "Manufacturing maintenance, material handling, modular building components and HVAC"
+      ],
+      "limitation": "Expansion completed; no new equipment orders verified. Branch telephone/email not accessible in opened source.",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    }
+  ]
+}
