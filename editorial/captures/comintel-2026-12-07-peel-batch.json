@@ -1,0 +1,116 @@
+{
+  "captured_at": "2026-12-07T09:23:26-05:00",
+  "method": "Independent factual observations from the federal funding backgrounder and public contact pages reviewed December 7. No publisher materials copied or redistributed.",
+  "records": [
+    {
+      "id": "feddev-peel-20261204:vive",
+      "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+      "contact_source_url": "https://www.vivecrop.com/contact",
+      "additional_contact_sources": [
+        "https://www.vivecrop.com/our-story"
+      ],
+      "observed": {
+        "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "source_project_id": "FedDev Ontario 2026-12-04 / Vive Crop Protection Inc.",
+        "address": "6275 Northam Drive, Unit 1 (public business address; precise funded installation site unconfirmed)",
+        "scope": "Acquire specialized equipment to support commercialization of crop protection technologies and domestic market growth. Federal contribution: CAD 2,500,000.",
+        "source_date": "2026-12-04",
+        "date_basis": "Federal funding announcement date; not an award or purchase order date",
+        "stage": "Funding disclosed; procurement status unconfirmed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "metrics": {
+        "project_value_cad": 7500000,
+        "project_value_basis": "Total project cost disclosed in federal backgrounder; not available supplier spend.",
+        "construction_cost_estimate_cad": null,
+        "construction_cost_basis": null,
+        "project_area_sqft_min": null,
+        "project_area_basis": null,
+        "building_area_sqm": null,
+        "building_area_basis": null,
+        "design_capacity_lpd": null,
+        "design_capacity_basis": null,
+        "equipment_quantity_summary": null,
+        "procurement_value_status": "No separate unawarded supplier package or supplier-addressable value verified.",
+        "dwelling_units": null,
+        "commercial_area_sqm": null
+      },
+      "public_contact": "Darren Anderson, co-founder and CEO (named executive); company general line 1-888-760-0187, contactus@vivecrop.com. Not a direct executive or verified buyer contact."
+    },
+    {
+      "id": "feddev-peel-20261204:avion",
+      "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+      "contact_source_url": "https://www.allbiz.ca/avion-technologies-inc-905-670-1570",
+      "additional_contact_sources": [
+        "https://avion-tech.com/contact-us/",
+        "https://avion-tech.com/about-us/"
+      ],
+      "observed": {
+        "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "source_project_id": "FedDev Ontario 2026-12-04 / Avion Technologies Inc.",
+        "address": "1203 Lorimar Drive (public business address; precise funded installation site unconfirmed)",
+        "scope": "Expand advanced production capabilities supporting aerospace, satellite and defence supply chains. Federal contribution: CAD 3,500,000.",
+        "source_date": "2026-12-04",
+        "date_basis": "Federal funding announcement date; not an award or purchase order date",
+        "stage": "Funding disclosed; procurement status unconfirmed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "metrics": {
+        "project_value_cad": 6415000,
+        "project_value_basis": "Total project cost disclosed in federal backgrounder; not available supplier spend.",
+        "construction_cost_estimate_cad": null,
+        "construction_cost_basis": null,
+        "project_area_sqft_min": null,
+        "project_area_basis": null,
+        "building_area_sqm": null,
+        "building_area_basis": null,
+        "design_capacity_lpd": null,
+        "design_capacity_basis": null,
+        "equipment_quantity_summary": null,
+        "procurement_value_status": "No separate unawarded supplier package or supplier-addressable value verified.",
+        "dwelling_units": null,
+        "commercial_area_sqm": null
+      },
+      "public_contact": "Paul Chana, publicly listed business contact (current role not independently confirmed); 905-670-1570 (company main line), pchana@avion-tech.com (public business directory). Purchasing authority not verified."
+    },
+    {
+      "id": "feddev-peel-20261204:benson-steel",
+      "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+      "contact_source_url": "https://www.caledonbusiness.ca/business-directory/benson-steel-ltd",
+      "additional_contact_sources": [
+        "https://bensonsteel.com/our-team/",
+        "https://bensonsteel.com/contact/"
+      ],
+      "observed": {
+        "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "source_project_id": "FedDev Ontario 2026-12-04 / Benson Steel Limited",
+        "address": "72 Commercial Road (public business address; precise funded installation site unconfirmed)",
+        "scope": "Upgrade welding operations to improve efficiency and environmental performance. Federal contribution: CAD 572,835.",
+        "source_date": "2026-12-04",
+        "date_basis": "Federal funding announcement date; not an award or purchase order date",
+        "stage": "Funding disclosed; procurement status unconfirmed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "metrics": {
+        "project_value_cad": 1145671,
+        "project_value_basis": "Total project cost disclosed in federal backgrounder; not available supplier spend.",
+        "construction_cost_estimate_cad": null,
+        "construction_cost_basis": null,
+        "project_area_sqft_min": null,
+        "project_area_basis": null,
+        "building_area_sqm": null,
+        "building_area_basis": null,
+        "design_capacity_lpd": null,
+        "design_capacity_basis": null,
+        "equipment_quantity_summary": null,
+        "procurement_value_status": "No separate unawarded supplier package or supplier-addressable value verified.",
+        "dwelling_units": null,
+        "commercial_area_sqm": null
+      },
+      "public_contact": "Rob Morrison, listed VP Engineering and Technology; main office 905-857-0684, bbarron@bensonsteel.com (Caledon municipal business directory contact; not Morrison's direct email). Purchasing authority not verified."
+    }
+  ]
+}
