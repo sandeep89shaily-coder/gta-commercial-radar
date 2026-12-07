@@ -10,7 +10,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from website.validate_public_feed import PROOF_FIELDS, record_digest, validate, validate_publication, select_public_rows
+from website.validate_public_feed import PROOF_FIELDS, record_digest, validate, validate_publication, select_public_rows, select_live_rows
 
 ROOT = Path(__file__).resolve().parent.parent / "website"
 
@@ -276,6 +276,15 @@ class PublicOpportunityWebsite(unittest.TestCase):
         self.assertNotIn("fetch(", script)
         self.assertNotIn("localStorage", script)
         self.assertNotIn("innerHTML", script)
+
+    def test_live_board_excludes_nonprocurement_even_when_below_floor(self):
+        today = dt.date(2026, 12, 6)
+        base = {"id":"live","source_date":"2026-12-04","stage":"Open public tender","bid_deadline":"2026-12-15"}
+        items = [base, {**base,"id":"funded","stage":"Funding announced"}, {**base,"id":"awarded","stage":"Awarded"}, {**base,"id":"expired","bid_deadline":"2026-12-05"}, {**base,"id":"unknown","bid_deadline":""}, {**base,"id":"restricted","stage":"Restricted prime tender"}]
+        picked = select_live_rows({"records":items,"minimum_records":50},today)
+        self.assertEqual([r["id"] for r in picked],["live","restricted"])
+        script = (ROOT / "opportunities.js").read_text()
+        self.assertIn("selectLiveRecords(list, today, payload.minimum_records",script)
 
     def test_both_browser_scripts_parse_in_node_when_available(self):
         import shutil
