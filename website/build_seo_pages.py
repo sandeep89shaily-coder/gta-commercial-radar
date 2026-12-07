@@ -271,7 +271,26 @@ def generate(out, today=None):
     archive_body = '<p class="seo-eyebrow">DATED ONTARIO RESEARCH</p><h1>Ontario project research archive</h1><p>Historical source-linked records, not a list of open bids or current supplier opportunities. Dates and stages refer to the original research; verify current status before acting.</p><h2>Historical project briefs</h2>' + (cards(historical_rows) if historical_rows else "<p>No historical records currently approved for display.</p>") + '<p>' + link("opportunities.html","Browse current opportunities") + '</p>'
     write("project-archive.html","Ontario project research archive","Historical, source-linked Ontario commercial and industrial project research.",archive_body,[("","Home"),("research.html","Research directory"),("project-archive.html","Project archive")])
     release_ids = {r["id"] for r in feed["records"]}
-    lifecycle_body = '<p class="seo-eyebrow">ONTARIO INDUSTRIAL &amp; COMMERCIAL INTELLIGENCE</p><h1>Project lifecycle intelligence</h1><p class="seo-lead">Named investments and projects, their latest documented developments, business contacts and what suppliers should verify next. Dates refer to recorded source milestones, not necessarily recent changes.</p><p>' + link("opportunities.html","Live procurement") + ' · ' + link("project-archive.html","All dated research and past tenders") + '</p><h2>Latest project updates first</h2><p>Ordered by the latest documented source milestone, newest to oldest. Older projects remain below; a routine review does not make a project new.</p>' + lifecycle_dossiers(archive_rows, release_ids, today)
+    # Apply the existing editorial map corrections only to exact record/site matches.
+    # A stale override or an explicit unmapped decision never produces a pin.
+    override_file = ROOT / "data/opportunity-map-overrides.json"
+    overrides = json.loads(override_file.read_text(encoding="utf-8")).get("records", {}) if override_file.is_file() else {}
+    lifecycle_rows = []
+    for original in archive_rows:
+        r = dict(original)
+        override = overrides.get(r["id"])
+        if override:
+            r.pop("map_latitude", None)
+            r.pop("map_longitude", None)
+            r["map_precision"] = "unmapped"
+            if (override.get("expected_address") == r.get("address") and
+                override.get("expected_city") == r.get("city") and
+                str(override.get("map_source_url","")).startswith("https://") and
+                override.get("map_note") and override.get("map_precision") in {"address","site_vicinity","municipality"}):
+                for key in ("map_latitude","map_longitude","map_precision"):
+                    r[key] = override.get(key)
+        lifecycle_rows.append(r)
+    lifecycle_body = '<p class="seo-eyebrow">ONTARIO INDUSTRIAL &amp; COMMERCIAL INTELLIGENCE</p><h1>Project lifecycle intelligence</h1><p class="seo-lead">Named investments and projects, their latest documented developments, business contacts and what suppliers should verify next. Dates refer to recorded source milestones, not necessarily recent changes.</p><p>' + link("opportunities.html","Live procurement") + ' · ' + link("project-archive.html","All dated research and past tenders") + '</p><h2>Latest project updates first</h2><p>Ordered by the latest documented source milestone, newest to oldest. Older projects remain below; a routine review does not make a project new.</p>' + lifecycle_dossiers(lifecycle_rows, release_ids, today)
     write("project-lifecycles.html","Ontario industrial and commercial project lifecycles","Named project updates, documented milestones, public business contacts and supplier next steps.",lifecycle_body,[("","Home"),("project-lifecycles.html","Project lifecycles")])
     lifecycle_ids = {r["id"] for r in lifecycle_items(archive_rows)}
     for r in archive_rows:
