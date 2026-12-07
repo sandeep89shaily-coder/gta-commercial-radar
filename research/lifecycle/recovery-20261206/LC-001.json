@@ -1,0 +1,15 @@
+{
+  "id": "LC-001",
+  "name": "Ford Oakville",
+  "status": "RECOVERED_CHAT_NOTES_UNVERIFIED",
+  "review_date": null,
+  "publication": false,
+  "completed": false,
+  "note": "Reported production ramp-up; verify owner announcement and maintenance packages",
+  "source_urls_to_reopen": [],
+  "missing": [
+    "current original-source verification",
+    "named purchasing contact",
+    "open package verification"
+  ]
+}
