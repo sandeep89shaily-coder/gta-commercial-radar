@@ -1,0 +1,341 @@
+{
+  "capture_type": "Independent source observations; publisher documents not redistributed",
+  "captured_at": "2026-12-04T15:25:14+00:00",
+  "records": [
+    {
+      "record_id": "kawartha-lakes-tender:2027-007-cq",
+      "source_url": "https://kawarthalakes.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/23c20cdb-af2f-4eaa-9cbc-ccecd00014db",
+      "source_response_sha256": "2ffe11479a96d6c6357e31fac499b616018eca3e5536c6dfbac46e37aa7e4fe2",
+      "observations": {
+        "source_url": "https://kawarthalakes.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/23c20cdb-af2f-4eaa-9cbc-ccecd00014db",
+        "source_project_id": "2027-007-CQ",
+        "address": "Logie Street pumping station, Lindsay",
+        "scope": "The city seeks labour, materials, fuel and equipment for force-main work serving the Logie Street sewage pumping station. The page lists 2027-007-CQ in the bid-number field but 2026-007-CQ in the description. Confirm the reference with the city through the portal; questions are due January 5 at 4 p.m. Eastern.",
+        "source_date": "2026-12-01",
+        "date_basis": "Official tender portal posting date",
+        "stage": "Open public tender",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://kawarthalakes.bidsandtenders.ca/",
+      "map_source_url": null,
+      "supporting_documents": []
+    },
+    {
+      "record_id": "peel-tender:2026-620t",
+      "source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/024a926d-cab6-4d46-b2b3-930177d8d5a6",
+      "source_response_sha256": "f955c305f49149c6b0cf08632aba7a6db81289013af56ab0a6df58bc5922e33e",
+      "observations": {
+        "source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/024a926d-cab6-4d46-b2b3-930177d8d5a6",
+        "source_project_id": "2026-620T",
+        "address": "Peel Regional Police facilities; multiple locations",
+        "scope": "Peel is seeking preventive and on-demand maintenance of police facility fire and life-safety systems. Equipment inventory and site details were not confirmed from the public abstract. Bid questions close January 6 at noon Eastern.",
+        "source_date": "2026-12-01",
+        "date_basis": "Official tender portal posting date",
+        "stage": "Open public tender",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://peelregion.ca/business/procurement/procurement-process",
+      "map_source_url": null,
+      "supporting_documents": [
+        "https://peelregion.ca/business/procurement/procurement-process"
+      ]
+    },
+    {
+      "record_id": "richmond-hill-tender:rfq-2610296",
+      "source_url": "https://richmondhill.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/58c1cf76-66fd-4592-b8cd-d135eb682da1",
+      "source_response_sha256": "0158a82a5d727519ff8d10f6c39ce488fb8d169716ca7b38f00f4bb0d623ed6b",
+      "observations": {
+        "source_url": "https://richmondhill.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/58c1cf76-66fd-4592-b8cd-d135eb682da1",
+        "source_project_id": "RFQ-2610296",
+        "address": "Enford Road, Industrial Road and Ohio Road",
+        "scope": "The package combines watermain replacement, culvert replacement and road reconstruction. Only contractors invited from prequalifications RFSQ-2510251 and RFSQ-2510274 can submit prime bids. Subcontracting is not independently verified.",
+        "source_date": "2026-11-30",
+        "date_basis": "Official tender portal posting date",
+        "stage": "Restricted prime tender",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": null,
+      "map_source_url": null,
+      "supporting_documents": []
+    },
+    {
+      "record_id": "york-tender:rftc-3980-26",
+      "source_url": "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/2ee7eb69-889c-4f21-a195-888f1a668553",
+      "source_response_sha256": "ad09e705854d72ded509aee31fd44c3889309714fad430862beb353e106b0466",
+      "observations": {
+        "source_url": "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/2ee7eb69-889c-4f21-a195-888f1a668553",
+        "source_project_id": "RFTC-3980-26",
+        "address": "Bathurst Street from Elgin Mills Road to 770 Woodland Acres Crescent",
+        "scope": "Segment 1 rehabilitates ductile-iron watermain to the North Richmond Hill Reservoir. Prime bidding is restricted to six firms prequalified under RFPQ-3738-26: Clearway, D’Orazio, KAPP, Memme, Moretti and Pachino. The notice requires health and safety certification and a 10% digital bid bond.",
+        "source_date": "2026-12-01",
+        "date_basis": "Official tender portal posting date",
+        "stage": "Restricted prime tender",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/2ee7eb69-889c-4f21-a195-888f1a668553",
+      "map_source_url": null,
+      "supporting_documents": []
+    },
+    {
+      "record_id": "oxford-tender:prequal-wmf-2026-760",
+      "source_url": "https://oxfordcounty.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/30777e95-26ef-4be4-b5aa-23ca90d916c1",
+      "source_response_sha256": "3accb0a866c3311217f34f6baf4d64bf72173c59a8ff592db13ab7d7acbd2167",
+      "observations": {
+        "source_url": "https://oxfordcounty.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/30777e95-26ef-4be4-b5aa-23ca90d916c1",
+        "source_project_id": "PREQUAL-WMF-2026-760",
+        "address": "Oxford County stormwater ponds; individual locations not verified",
+        "scope": "Oxford is qualifying general contractors for the first phase of stormwater pond sediment removal. This step is for eligibility only; the locations and detailed construction scope were not confirmed.",
+        "source_date": "2026-12-01",
+        "date_basis": "Official tender portal posting date",
+        "stage": "Open contractor prequalification",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": null,
+      "map_source_url": null,
+      "supporting_documents": []
+    },
+    {
+      "record_id": "stratford-tender:rfpq-2026-01",
+      "source_url": "https://stratford.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/6725d2ea-199c-455c-8786-0c4e9fec7f67",
+      "source_response_sha256": "c00094579421b2aba9b678fe679856fa35bd0cb11157b87a6b7e1a6c0c87ba9d",
+      "observations": {
+        "source_url": "https://stratford.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/6725d2ea-199c-455c-8786-0c4e9fec7f67",
+        "source_project_id": "RFPQ-2026-01",
+        "address": "701 West Gore Street",
+        "scope": "Stratford is qualifying general contractors for a multi-discipline rehabilitation of the wastewater plant’s primary digester, identified by the bid title as digester cover replacement. The city will assess relevant experience, technical capacity and bonding. No price submission or construction award at this stage.",
+        "source_date": "2026-12-03",
+        "date_basis": "Official tender portal posting date",
+        "stage": "Open contractor prequalification",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.stratford.ca/inside-city-hall/departments/corporate-services/purchasing/",
+      "map_source_url": null,
+      "supporting_documents": [
+        "https://www.stratford.ca/live-here/wastewater-and-stormwater/"
+      ]
+    },
+    {
+      "record_id": "niagara-tender:2026-rfsq-192",
+      "source_url": "https://niagararegion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/e9f2deda-aa6d-4ab2-b5f4-c8d640b0f742",
+      "source_response_sha256": "b4c08b987471e997c0e18439c98233e60fc6137ea1593158de398035a1843f6f",
+      "observations": {
+        "source_url": "https://niagararegion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/e9f2deda-aa6d-4ab2-b5f4-c8d640b0f742",
+        "source_project_id": "2026-RFSQ-192",
+        "address": "4267 Bridge Street, 4333 Erie Avenue and adjacent road corridors",
+        "scope": "Niagara is qualifying contractors for multiple road segments, a multimodal hub and a parking lot. The work spans parts of Bridge Street, Erie Avenue and Niagara River Parkway. Responses qualify contractors for later procurement; this is not a call for construction prices.",
+        "source_date": "2026-12-03",
+        "date_basis": "Official tender portal posting date",
+        "stage": "Open contractor prequalification",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://niagararegion.bidsandtenders.ca/Module/Tenders/en/Home/BidsHomepage",
+      "map_source_url": null,
+      "supporting_documents": []
+    },
+    {
+      "record_id": "tcdsb-tender:t-011-27",
+      "source_url": "https://tcdsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/e9dc6ae0-316f-4521-8ae0-098dd73f5db7",
+      "source_response_sha256": "806101820e95a26ccfb636243734ca2871d91460afcddfacef0cc66788819029",
+      "observations": {
+        "source_url": "https://tcdsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/e9dc6ae0-316f-4521-8ae0-098dd73f5db7",
+        "source_project_id": "T-011-27",
+        "address": "Board facilities; specific site list not verified",
+        "scope": "The board is soliciting preventive mechanical maintenance and repair services. The public summary does not establish the equipment list or individual site coverage. Questions are due December 22 at 3 p.m. Eastern.",
+        "source_date": "2026-12-03",
+        "date_basis": "December 3 public listing on the tender’s syndication partner; official notice confirms open status and scope",
+        "stage": "Open public tender",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://tcdsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/e9dc6ae0-316f-4521-8ae0-098dd73f5db7",
+      "map_source_url": null,
+      "supporting_documents": [
+        "https://muniserv.ca/rfps/e9dc6ae0-316f-4521-8ae0-098dd73f5db7"
+      ]
+    },
+    {
+      "record_id": "hamilton-tender:c11-48-26",
+      "source_url": "https://hamilton.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/13471128-331f-4680-9a32-43fc7354e330",
+      "source_response_sha256": "be778f6d9e0e647b75beba1390f8da071f3a9e6387d42f80159cbeacccf9e220",
+      "observations": {
+        "source_url": "https://hamilton.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/13471128-331f-4680-9a32-43fc7354e330",
+        "source_project_id": "C11-48-26",
+        "address": "Hamilton water distribution system; delivery points not confirmed",
+        "scope": "Hamilton seeks local water-distribution parts supply and delivery for a listed 60-month term. The public notice states a conditional price threshold for U.S. bidders. Check item specifications, delivery terms and eligibility directly in the bid package.",
+        "source_date": "2026-12-03",
+        "date_basis": "December 3 public listing on the tender’s syndication partner; official notice confirms open status and scope",
+        "stage": "Open public tender",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": null,
+      "map_source_url": null,
+      "supporting_documents": [
+        "https://muniserv.ca/rfps/13471128-331f-4680-9a32-43fc7354e330"
+      ]
+    },
+    {
+      "record_id": "ontario-ero:026-0899",
+      "source_url": "https://ero.ontario.ca/notice/026-0899",
+      "source_response_sha256": "914a18575df53047166597fb4c469b966b75d6fe2e48a28d5d1aed28dd455292",
+      "observations": {
+        "source_url": "https://ero.ontario.ca/notice/026-0899",
+        "source_project_id": "ERO 026-0899 / Certificate 2754-DVZPRK",
+        "address": "445 Horner Avenue",
+        "scope": "Ontario’s property-use certificate sets conditions for potential development at the site, including soil barriers, a soil and groundwater management plan, inspections, air monitoring, and worker protection. The certificate does not confirm a construction start or remediation procurement.",
+        "source_date": "2026-12-01",
+        "date_basis": "Environmental Registry of Ontario posting date",
+        "stage": "Certificate of Property Use issued",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": null,
+      "map_source_url": "https://ero.ontario.ca/notice/026-0899",
+      "supporting_documents": []
+    },
+    {
+      "record_id": "ontario-ero:026-0996",
+      "source_url": "https://ero.ontario.ca/notice/026-0996",
+      "source_response_sha256": "940d0810ebd2cc3a17697874ff66e658930cc7d666cfd98236f448e358a4a1b5",
+      "observations": {
+        "source_url": "https://ero.ontario.ca/notice/026-0996",
+        "source_project_id": "ERO 026-0996 / Highway 7 Phase 3",
+        "address": "Highway 85 to Highway 6 corridor",
+        "scope": "Ontario proposes a regulatory designation to advance Phase 3 of the 18-km Kitchener–Guelph freeway project. Phase 2 Grand River bridge work is already underway and separate. No new Phase 3 bid or award is established by this bulletin.",
+        "source_date": "2026-12-02",
+        "date_basis": "Environmental Registry of Ontario posting date",
+        "stage": "Special economic zone designation proposed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": null,
+      "map_source_url": null,
+      "supporting_documents": []
+    },
+    {
+      "record_id": "ontario-ero:026-1231",
+      "source_url": "https://ero.ontario.ca/notice/026-1231",
+      "source_response_sha256": "44c06804e8bea150b3b0ebf3ec4af53cfa65f48c21a79e89de2fec44de0c22e8",
+      "observations": {
+        "source_url": "https://ero.ontario.ca/notice/026-1231",
+        "source_project_id": "ERO 026-1231 / Minister’s Zoning Order request",
+        "address": "340–364 Evans Avenue and 12–16 Arnold Street",
+        "scope": "Habitat GTA requested a zoning order on behalf of the landowners for six proposed buildings of 12 to 42 storeys, approximately 4,483–4,623 homes and about 6,822 m² of retail, plus a daycare and public space. This is a request, not zoning approval or available construction work.",
+        "source_date": "2026-12-01",
+        "date_basis": "Environmental Registry of Ontario posting date",
+        "stage": "Zoning order requested; consultation open",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://habitatgta.ca/real-estate-partnerships/",
+      "map_source_url": null,
+      "supporting_documents": []
+    },
+    {
+      "record_id": "ontario-ero:026-1261",
+      "source_url": "https://ero.ontario.ca/notice/026-1261",
+      "source_response_sha256": "2888a6ef8ade34b98efa8aec3903dc2cc8237b740772fd64a5445498028ba5c0",
+      "observations": {
+        "source_url": "https://ero.ontario.ca/notice/026-1261",
+        "source_project_id": "ERO 026-1261 / PR-26-000216 / lease LEA-108908",
+        "address": "Guibord and Munro townships, about 15 km east of Matheson",
+        "scope": "Mayfair applied for mechanized drilling on the identified lease. The notice indicates possible site preparation, drill casing and water handling, but does not set a mobilization date, disclose a drilling contractor, or invite bids. Regulatory comments close January 3, 2027.",
+        "source_date": "2026-12-04",
+        "date_basis": "Environmental Registry of Ontario posting date",
+        "stage": "Exploration permit proposed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://mayfairgold.ca/contact/",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1261",
+      "supporting_documents": []
+    },
+    {
+      "record_id": "ontario-ero:026-1253",
+      "source_url": "https://ero.ontario.ca/notice/026-1253",
+      "source_response_sha256": "cc34372d50cb86a689db2a42d755835eaf6be8e67d3f89887d9c4662d28510cb",
+      "observations": {
+        "source_url": "https://ero.ontario.ca/notice/026-1253",
+        "source_project_id": "ERO 026-1253 / PR-26-000196",
+        "address": "Clifford Township, about 22 km northwest of Virginiatown",
+        "scope": "The filing covers mechanized exploration drilling on four claims. The activity may require drill pads, casing and water handling, but no awarded contractor, purchasing schedule or open work package was verified. Regulatory comments close January 2, 2027.",
+        "source_date": "2026-12-03",
+        "date_basis": "Environmental Registry of Ontario posting date",
+        "stage": "Exploration permit proposed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": null,
+      "map_source_url": "https://ero.ontario.ca/notice/026-1253",
+      "supporting_documents": []
+    },
+    {
+      "record_id": "corporate:hitachi-guelph-fleet-manufacturing",
+      "source_url": "https://troilusmining.com/news-and-media/news-releases/troilus-hitachi-and-wajax-announce-mining-fleet-partnership-to-advance-quebec-gold-copper-project-toward-construction",
+      "source_response_sha256": "359aefc17fc200585047be01e76fd1909c94d82fda9e1e116d5dc1a84396b1f6",
+      "observations": {
+        "source_url": "https://troilusmining.com/news-and-media/news-releases/troilus-hitachi-and-wajax-announce-mining-fleet-partnership-to-advance-quebec-gold-copper-project-toward-construction",
+        "source_project_id": "Hitachi / Troilus / Wajax fleet framework",
+        "address": "200 Woodlawn Road West",
+        "scope": "Troilus says the fleet agreement is expected to support an expansion of Hitachi’s existing Guelph plant. The announcement links the site to haul-truck production and Canadian steel sourcing. The fleet capital figures refer to the Québec mining project, not the Guelph facility. No Ontario capex figure or unawarded equipment package was announced.",
+        "source_date": "2026-12-03",
+        "date_basis": "Official public milestone publication date",
+        "stage": "Fleet agreement announced; Ontario factory expansion expected",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": null,
+      "map_source_url": "https://mapcarta.com/W629555316",
+      "supporting_documents": [
+        "https://www.hitachicm.com/global/en/products/parts-service/parts/remanufactured/factory/"
+      ]
+    },
+    {
+      "record_id": "waterloo-capital:albert-mccormick-phase2",
+      "source_url": "https://www.waterloo.ca/news/posts/improved-accessibility-commercial-kitchen-part-of-albert-mccormick-community-centre-and-library-renovation/",
+      "source_response_sha256": "743b51667aa93ccfe7e0acf57808b7993cfba109439f21c60ca4f77766cffe9b",
+      "observations": {
+        "source_url": "https://www.waterloo.ca/news/posts/improved-accessibility-commercial-kitchen-part-of-albert-mccormick-community-centre-and-library-renovation/",
+        "source_project_id": "Albert McCormick Community Centre renovation, Phase 2",
+        "address": "500 Parkside Drive",
+        "scope": "The renovation includes a commercial kitchen, community room and library and accessibility improvements. Waterloo says it matched a $775,000 provincial grant with another $775,000; that is funding for added work, not a verified contract price. The city gives a fall 2026 to spring 2028 construction window. An open kitchen or fit-out package was not verified.",
+        "source_date": "2026-11-30",
+        "date_basis": "Official public milestone publication date",
+        "stage": "City announces expanded renovation scope",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": null,
+      "map_source_url": "https://mapcarta.com/W43250666",
+      "supporting_documents": []
+    },
+    {
+      "record_id": "feddev-20261130:uottawa-innovation-hub",
+      "source_url": "https://www.uottawa.ca/faculty-health-sciences/news-all/university-ottawa-receives-48-million-investment-government-canada-advance-innovation",
+      "source_response_sha256": "636bb4e5a07884d4a1aeca411c0306552c75532794553e3a457da84a5e03671b",
+      "observations": {
+        "source_url": "https://www.uottawa.ca/faculty-health-sciences/news-all/university-ottawa-receives-48-million-investment-government-canada-advance-innovation",
+        "source_project_id": "Ottawa Health Innovation Hub / FedDev Ontario",
+        "address": "Advanced Medical Research Centre, 451 Smyth Road",
+        "scope": "The university announced a hub with shared scientific equipment and incubation space in the Advanced Medical Research Centre. The federal backgrounder lists $10.51 million in total project cost, including $4.8 million in federal support. This is a hub launch and fit-out signal, not a new base-building tender or an equipment bid.",
+        "source_date": "2026-12-01",
+        "date_basis": "Official public milestone publication date",
+        "stage": "Hub funding confirmed; operations planned",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": null,
+      "map_source_url": null,
+      "supporting_documents": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/twenty-five-businesses-and-organizations-in-ottawa-and-the-surrounding-area-receive-support-to-scale-commercialize-and-grow.html"
+      ]
+    }
+  ]
+}

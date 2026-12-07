@@ -1,0 +1,37 @@
+{
+  "capture_type": "Independent editorial observations of official municipal records and an owner statement",
+  "captured_at": "2026-12-03T20:26:51+00:00",
+  "records": [
+    {
+      "record_id": "toronto-active-permit:26-154673-drn-rev01",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A%2226+154673+DRN%22%7D&limit=10",
+      "source_response_sha256": "6e1afacab639a8c19b7c2c83321145541aa15fa1c36e98b9063f0eb60138a277",
+      "observed": {
+        "address": "100 Clayson Road",
+        "permit": "26 154673 DRN / 01",
+        "issued": "2026-12-01",
+        "state": "Revision Issued",
+        "scope_summary": "Toronto issued a drain and site service permit revision for the first two phases of Gay Lea's dairy plant expansion. The permit is tied to the new building shell and exterior envelope. Gay Lea expects the wider project to finish in 2028. The register does not specify what changed in the drainage revision or identify available trade packages."
+      },
+      "company_confirmation": {
+        "url": "https://www.gaylea.com/news/about-us/gay-lea-foods-invests-more-than-200-million-to-help-shape-the-future-of-canadian-dairy",
+        "announced": "2026-08-11",
+        "investment_cad_more_than": 200000000,
+        "forecast_completion_year": 2028,
+        "public_media_contact": "Robin Redstone, Director of Communications",
+        "public_media_email": "communications@gayleafoods.com"
+      },
+      "office_phone": {
+        "url": "https://www.gaylea.com/contact-us",
+        "number": "905-283-5300"
+      },
+      "map": {
+        "url": "https://www.civicbeam.com/permits/26%20154673%20PLB",
+        "latitude": 43.722794,
+        "longitude": -79.526384,
+        "source": "Statistics Canada National Address Register geocode reported by CivicBeam"
+      },
+      "limitation": "The August announcement corroborates total expansion and operator. The December release is based on the separate municipal drain permit revision."
+    }
+  ]
+}

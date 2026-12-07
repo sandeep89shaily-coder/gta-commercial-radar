@@ -1,0 +1,88 @@
+{
+  "capture_type": "Editorial factual field observations from source pages opened during this review, not raw HTML or copied publisher text",
+  "captured_at": "2026-12-02T14:06:21.562Z",
+  "records": [
+    {
+      "record_id": "ontario-ero:025-0950",
+      "source_url": "https://ero.ontario.ca/notice/025-0950",
+      "observed_facts": {
+        "decision": "2026-12-01",
+        "ministry_reference": "0086-DGWQM5",
+        "proponent": "Con-Cast Pipe Limited",
+        "site": "299 Brock Road South",
+        "scope": "Two underground infiltration storage replacements using StormTrap; four added oil-grit separators and one replacement; regrading and ditch/swale upgrades. GHD assessed existing systems.",
+        "map_link": "https://maps.google.com/?q=43.453736%2C-80.1335"
+      },
+      "contacts": [
+        {
+          "url": "https://www.concastpipe.com/team/",
+          "name": "Benoit Tanguay",
+          "role": "Director of Engineering & Sales",
+          "phone": "514-209-3188",
+          "email": "btanguay@concastpipe.com"
+        },
+        {
+          "url": "https://www.wellington.ca/business-development/business-directory/con-cast-pipe",
+          "address": "299 Brock Road South",
+          "general_phone": "519-763-8655"
+        }
+      ]
+    },
+    {
+      "record_id": "corporate:milhaus-5180-ninth-line",
+      "source_url": "https://milhaus.com/news/milhaus-srg-brings-purpose-built-rental-to-mississauga/",
+      "observed_facts": {
+        "publication_date": "2026-12-01",
+        "dateline": "2026-11-30",
+        "address": "5180 Ninth Line",
+        "project_value": 100000000,
+        "units": "200+",
+        "construction_type": "wood-frame mid-rise",
+        "financing": "RBC",
+        "lead": "Mike LaPlante, Senior VP Development",
+        "trade_base": "Ontario trades expected",
+        "land_closing": "early December anticipated"
+      },
+      "contacts": [
+        {
+          "url": "https://milhaus.com/contact/",
+          "main_phone": "317-226-9500"
+        },
+        {
+          "url": "https://broadshore.com/milhaus-announcement/",
+          "development_email": "develop@milhaus.com"
+        }
+      ],
+      "corroboration": "https://www.connectcre.ca/stories/u-s-developer-enters-canada-with-100m-mississauga-rental-project/",
+      "map": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FEAKO"
+    },
+    {
+      "record_id": "corporate:menkes-bravo-topping-off",
+      "source_url": "https://www.menkes.com/news/press/posts/menkes-and-quadreal-celebrate-ceremonial-topping-off-of-first-bravo-tower-in-south-vaughan-metropolitan-centre",
+      "observed_facts": {
+        "publication_date": "2026-11-30",
+        "project": "Bravo",
+        "partners": "Menkes and QuadReal",
+        "milestone": "first tower topping off",
+        "units": "nearly 1700",
+        "retail": "leasing begun",
+        "occupancy": "early 2028 expected"
+      },
+      "contacts": [
+        {
+          "url": "https://assemblypark.ca/shop/",
+          "name": "Meghan Stuart",
+          "role": "leasing director"
+        },
+        {
+          "url": "https://bayviewvillage.ca/wp-content/uploads/2026/01/Bayview-Village-Leasing-Brochure-V1.pdf",
+          "page": 10,
+          "name": "Meghan Stuart",
+          "phone": "416-673-7476",
+          "email": "meghan.stuart@quadreal.com"
+        }
+      ],
+      "map": "https://mapcarta.com/N383433075"
+    }
+  ]
+}

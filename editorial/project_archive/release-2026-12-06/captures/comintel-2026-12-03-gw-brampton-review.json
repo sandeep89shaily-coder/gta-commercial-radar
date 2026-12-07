@@ -1,0 +1,38 @@
+{
+  "capture_type": "Independently worded observations of municipal permit data and public operator records",
+  "captured_at": "2026-12-03T20:28:17+00:00",
+  "records": [
+    {
+      "record_id": "brampton-permit:26-096511-p01-01",
+      "source_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+LIKE+%2726-096511%25%27&outFields=%2A&returnGeometry=true&outSR=4326&f=json",
+      "source_response_sha256": "29e527a2ee6e70f49791390e61288c11ebb712e28a3956b31492f371810b9890",
+      "observed": {
+        "address": "7965 Heritage Road",
+        "permit_id": "26-096511-P01-01",
+        "parent_permit_id": "26-096511-P01-00",
+        "parent_issued": "2026-07-22",
+        "revision_applied": "2026-12-02",
+        "current_state": "Applied",
+        "scope": "Brampton lists a December 2 revision application for an industrial renovation at G&W Canada's manufacturing site. The city issued the original permit July 22. The permit lists 738.12 m² of gross floor area. The register does not identify the revised work, permit applicant or contractor.",
+        "permit_pin": {
+          "x": -79.78369212757883,
+          "y": 43.61646281689335
+        }
+      },
+      "company_site": {
+        "url": "https://www.gwelectric.com/about-us/our-facilities/",
+        "operator": "G&W Canada Corporation",
+        "local_phone": "905-542-2000"
+      },
+      "contact": {
+        "url": "https://pollution-waste.canada.ca/sradapi/v2/npri/Details/ReportPdf?language=4105&npriId=32464&reportYear=2025",
+        "reporting_year": 2025,
+        "last_update": "2026-05-14",
+        "name": "Nataliya Lukasheva",
+        "role": "Environmental Health and Safety Manager",
+        "phone": "905-285-2260",
+        "work_email": "nlukasheva@gwelec.ca"
+      }
+    }
+  ]
+}
