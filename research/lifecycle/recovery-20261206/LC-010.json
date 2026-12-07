@@ -1,0 +1,17 @@
+{
+  "id": "LC-010",
+  "name": "Ross Video",
+  "status": "RECOVERED_CHAT_NOTES_UNVERIFIED",
+  "review_date": null,
+  "publication": false,
+  "completed": false,
+  "note": "Reported manufacturing supply chain and facility contacts; verify current procurement",
+  "source_urls_to_reopen": [
+    "https://www.rossvideo.com/company/contact/"
+  ],
+  "missing": [
+    "current original-source verification",
+    "named purchasing contact",
+    "open package verification"
+  ]
+}
