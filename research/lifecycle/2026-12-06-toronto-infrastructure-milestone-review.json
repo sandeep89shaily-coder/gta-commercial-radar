@@ -1,0 +1,128 @@
+{
+  "as_of": "2026-12-06",
+  "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY",
+  "projects": [
+    {
+      "project_id": "LC-102",
+      "identity_status": "PROPOSED_LINK_REVIEW_REQUIRED",
+      "record_id": "infrastructure-ontario:north-york-general-patient-care-tower-selection",
+      "name": "North York General new patient care tower",
+      "owner": "North York General",
+      "location": "Don Valley North, Toronto",
+      "stage": "Design proponent selected; alliance agreement expected early 2027",
+      "milestones": [
+        {
+          "date": "2025-01-06",
+          "event": "RFQ issued"
+        },
+        {
+          "date": "2025-08-28",
+          "event": "RFP issued"
+        },
+        {
+          "date": "2026-03-05",
+          "event": "RFP closed"
+        },
+        {
+          "date": "2026-11-30",
+          "event": "EllisDon and Parkin selected"
+        }
+      ],
+      "documented_scope": [
+        "11 patient care floors and two underground parking levels",
+        "Up to 317 private bedrooms, approximately 100 additional beds",
+        "Critical care, emergency, surgical, imaging, laboratory and maternal/newborn services"
+      ],
+      "contacts": [
+        {
+          "organization": "EllisDon",
+          "phone": "905-896-8900",
+          "role": "Corporate switchboard, not named purchaser",
+          "source": "https://www.ellisdon.com/contact-us"
+        },
+        {
+          "organization": "EllisDon",
+          "role": "General subcontractor bid route",
+          "source": "https://www.ellisdon.com/subcontractors-and-bid-list"
+        }
+      ],
+      "potential_unverified": [
+        "HVAC and controls",
+        "Medical gas and clinical equipment",
+        "Electrical and emergency power",
+        "Fire protection and plumbing"
+      ],
+      "next_verification": "Monitor alliance agreement, design package dates, named purchasing lead and verified supplier bid packages",
+      "sources": [
+        "https://www.infrastructureontario.ca/en/news-and-media/news/north-york-general-hospital-new-patient-care-tower/successful-proponent-selected-the-north-york-general-new-patient-care/",
+        "https://www-prod.infrastructureontario.ca/en/what-we-do/projectssearch/north-york-general-hospital-patient-care-tower/",
+        "https://www.ellisdon.com/contact-us",
+        "https://www.ellisdon.com/subcontractors-and-bid-list"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "project_id": null,
+      "identity_status": "UNMATCHED_REVIEW_REQUIRED; distinct from LC-101 Yonge North Subway Extension",
+      "record_id": "infrastructure-ontario:ontario-line-egs-target-price",
+      "name": "Ontario Line elevated guideway and stations",
+      "owner": "Metrolinx",
+      "location": "Toronto",
+      "stage": "Target price agreement awarded after development; construction underway",
+      "contract_value_cad": 3000000000,
+      "contract_value_basis": "IO target price for EGS contract, not available supplier spend",
+      "milestones": [
+        {
+          "date": "2024-02-14",
+          "event": "Development partner selected"
+        },
+        {
+          "date": "2026-02-18",
+          "event": "Groundbreaking reported by TGP"
+        },
+        {
+          "date": "2026-12-01",
+          "event": "Target price agreement announced"
+        }
+      ],
+      "documented_scope": [
+        "3 km elevated guideway; five stations",
+        "Emergency exit building and Walmsley Brook Bridge",
+        "Rail and Line 5 interfaces"
+      ],
+      "participants": [
+        "ACCIONA Infrastructure Canada",
+        "Amico Major Projects",
+        "WSP Canada (designer)"
+      ],
+      "contacts": [
+        {
+          "organization": "Trillium Guideway Partners",
+          "email": "procurement@tgp.build",
+          "role": "Published team procurement inbox; current package and individual purchasing authority unverified",
+          "source": "https://www.linkedin.com/posts/trillium-guideway-partners_thank-you-for-your-interest-in-exploring-activity-7262095533924589568-Z1jk"
+        }
+      ],
+      "potential_unverified": [
+        "Precast and structural steel",
+        "Drainage and waterproofing",
+        "Station HVAC and electrical equipment",
+        "Installation and testing services"
+      ],
+      "next_verification": "Reconcile against unavailable private baseline before assigning ID; verify current package list and named procurement contact",
+      "sources": [
+        "https://www-prod.infrastructureontario.ca/en/news-and-media/news/subway-ontario-line-elevated-guideway-and-stations/contract-awarded-for-ontario-line-elevated-guideway-stations/",
+        "https://www.tgp.build/",
+        "https://www.linkedin.com/posts/trillium-guideway-partners_thank-you-for-your-interest-in-exploring-activity-7262095533924589568-Z1jk"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    }
+  ],
+  "verified_open_packages": 0,
+  "verified_individual_purchasing_contacts": 0,
+  "notes": "Two existing public records enriched for internal review; not two new opportunities. No automatic public archive retention approval."
+}
