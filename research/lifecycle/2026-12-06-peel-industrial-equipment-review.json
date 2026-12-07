@@ -1,0 +1,186 @@
+{
+  "as_of": "2026-12-06",
+  "source_announcement_date": "2026-12-04",
+  "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY",
+  "projects": [
+    {
+      "name": "Piston Automotive Canada ULC",
+      "location": "350 Hazelhurst Rd, Mississauga",
+      "stage": "Funded facility establishment; company lists opening in 2026, actual commissioning and remaining orders unverified",
+      "milestones": [
+        {
+          "date": "2025-11-10",
+          "event": "Contribution agreement begins"
+        },
+        {
+          "date": "2026-12-04",
+          "event": "Funding announcement"
+        },
+        {
+          "date": "2027-12-31",
+          "event": "Contribution agreement ends; not a confirmed commissioning deadline"
+        }
+      ],
+      "documented_scope": [
+        "210000 square foot facility",
+        "Tooling, robotics and manufacturing equipment acquisition and installation"
+      ],
+      "contacts": [
+        {
+          "organization": "Piston Automotive",
+          "phone": "313-541-8674",
+          "role": "Corporate headquarters, not local procurement",
+          "source": "https://www.pistonautomotive.com/locations/"
+        },
+        {
+          "organization": "Piston Automotive",
+          "role": "Supplier documentation, machinery terms and diversity supplier registration",
+          "source": "https://www.pistonautomotive.com/suppliers/"
+        }
+      ],
+      "potential_unverified": [
+        "Assembly fixtures",
+        "Robotic integration and controls",
+        "Equipment installation, material handling and commissioning"
+      ],
+      "next_verification": "Identify actual Mississauga plant materials or purchasing manager, installed equipment and outstanding RFQs",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00129,current",
+        "https://www.pistonautomotive.com/locations/",
+        "https://www.pistonautomotive.com/suppliers/"
+      ],
+      "project_id": null,
+      "identity_status": "RECONCILE_WITH_FULL_REGISTER_BEFORE_ASSIGNING_ID",
+      "project_value_cad": 69960000,
+      "project_value_basis": "Total project cost per federal backgrounder; not remaining supplier spend",
+      "federal_contribution_cad": 3500000,
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "name": "Custom Contract Manufacturing Services Inc.",
+      "location": "151 Parr Blvd, Bolton",
+      "stage": "Funding announced; equipment order and installation dates unknown",
+      "documented_scope": [
+        "Advanced machining and robotic equipment for a new product line"
+      ],
+      "contacts": [
+        {
+          "organization": "CCMS",
+          "phone": "647-503-2267",
+          "role": "General business phone and contact form, not purchaser",
+          "source": "https://www.customcontractmanufacturing.com/contact-us.html"
+        }
+      ],
+      "potential_unverified": [
+        "CNC machinery and workholding",
+        "Robotic cells and safety systems",
+        "Installation and integration"
+      ],
+      "next_verification": "Determine machine specifications, OEM selection, direct business email and purchasing authority",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "https://www.customcontractmanufacturing.com/contact-us.html",
+        "https://www.customcontractmanufacturing.com/about-us.html"
+      ],
+      "project_id": null,
+      "identity_status": "RECONCILE_WITH_FULL_REGISTER_BEFORE_ASSIGNING_ID",
+      "project_value_cad": 1535000,
+      "project_value_basis": "Total project cost per federal backgrounder; not remaining supplier spend",
+      "federal_contribution_cad": 690750,
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "name": "Benson Steel Limited",
+      "location": "72 Commercial Rd, Bolton",
+      "stage": "Funded welding modernization; equipment award and implementation status unknown",
+      "documented_scope": [
+        "Welding operations modernization; production and environmental performance"
+      ],
+      "contacts": [
+        {
+          "organization": "Benson Steel",
+          "phone": "905-857-0684",
+          "email": "bsl@bensonsteel.com",
+          "role": "General corporate route; no purchase authority verified",
+          "source": "https://bensonsteel.com/contact/"
+        }
+      ],
+      "potential_unverified": [
+        "Welding power supplies and automation",
+        "Fume extraction and ventilation",
+        "Positioners and fixtures"
+      ],
+      "next_verification": "Identify welding system specifications, vendor awards and plant purchasing manager",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "https://bensonsteel.com/contact/",
+        "https://bensonsteel.com/about-us/",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00072,current"
+      ],
+      "project_id": null,
+      "identity_status": "RECONCILE_WITH_FULL_REGISTER_BEFORE_ASSIGNING_ID",
+      "project_value_cad": 1145671,
+      "project_value_basis": "Total project cost per federal backgrounder; not remaining supplier spend",
+      "federal_contribution_cad": 572835,
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "name": "Integran Technologies Inc.",
+      "location": "Mississauga; specific funded installation address unconfirmed",
+      "stage": "Funding disclosed; infrastructure and production upgrades not itemized",
+      "documented_scope": [
+        "Expand in-house production capability and infrastructure; workforce development"
+      ],
+      "contacts": [
+        {
+          "name": "Dr. Jon McCrea",
+          "organization": "Integran",
+          "email": "mccrea@integran.com",
+          "role": "VP Research & Development; technical inquiry contact, not verified purchaser",
+          "source": "https://www.integran.com/contact-us"
+        },
+        {
+          "name": "Andy Robertson",
+          "organization": "Integran",
+          "role": "Director of Operations, direct contact and purchasing authority unverified",
+          "source": "https://www.integran.com/our-team"
+        },
+        {
+          "name": "Dave Limoges",
+          "organization": "Integran",
+          "role": "Advanced Manufacturing Manager, direct contact and purchasing authority unverified",
+          "source": "https://www.integran.com/our-team"
+        }
+      ],
+      "potential_unverified": [
+        "Process tanks and rectifiers",
+        "Filtration, ventilation and process monitoring",
+        "Production infrastructure and quality equipment"
+      ],
+      "next_verification": "Confirm process expansion details, precise site, business phone and purchasing responsibilities",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "https://www.integran.com/contact-us",
+        "https://www.integran.com/our-team"
+      ],
+      "project_id": null,
+      "identity_status": "RECONCILE_WITH_FULL_REGISTER_BEFORE_ASSIGNING_ID",
+      "project_value_cad": 485000,
+      "project_value_basis": "Total project cost per federal backgrounder; not remaining supplier spend",
+      "federal_contribution_cad": 200000,
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    }
+  ],
+  "verified_open_packages": 0,
+  "verified_individual_purchasing_contacts": 0,
+  "notes": "Four candidates absent from inspected 78-record public release; prior releases and private baseline not fully checked. No automatic publication or new lifecycle IDs. No outreach sent."
+}
