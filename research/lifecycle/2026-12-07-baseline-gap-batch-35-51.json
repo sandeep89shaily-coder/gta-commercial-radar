@@ -1,0 +1,276 @@
+{
+  "review_date": "2026-12-07",
+  "scope": "Third baseline coverage batch LC-060–076. Master index and previous PR changed-file list checked. Fourteen selected main-branch research files plus preceding batch checked; no matching entries in inspected arrays. Exhaustive archive and original workbook checks not completed due to tool limits. Reuse existing permanent IDs; do not infer research novelty.",
+  "status": "SOURCE_BACKED_COVERAGE_REVIEW_NOT_FULLY_VALIDATED",
+  "publication": false,
+  "projects": [
+    {
+      "id": "LC-060",
+      "name": "Ricci Food Group",
+      "project_cost_cad": 1120871,
+      "federal_contribution_cad": 500000,
+      "announcement_date": "2026-10",
+      "documented_scope_and_gap": "Automated frozen-food manufacturing improvements; equipment models unknown.",
+      "contact_route": "416-798-9900 (trade directory; not purchasing)",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://www.ctidirectory.com/search/company.cfm?company=121432"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-061",
+      "name": "Bock North America",
+      "project_cost_cad": 1124893,
+      "federal_contribution_cad": 500000,
+      "announcement_date": "2026-07-23",
+      "documented_scope_and_gap": "High-precision moulding; company confirms vertical injection moulding machine with servo rotary table commissioned in March. About 20 moulding machines and two 10-ton cranes are installed; maintenance lead, not open machine order.",
+      "contact_route": "Corporate Canada contact page",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+        "https://www.bockonline.de/en/company/canada",
+        "https://www.bockonline.de/en/contact"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-062",
+      "name": "Blade Air",
+      "project_cost_cad": 1275000,
+      "federal_contribution_cad": 446250,
+      "announcement_date": "2026-07-17",
+      "documented_scope_and_gap": "HVAC filter manufacturing automation and site improvements. Agreement ends 2027-12-31; current contact address North York, grant location Scarborough; verify site.",
+      "contact_route": "info@bladeair.com",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/nine-greater-toronto-area-businesses-and-organizations-receive-support-to-innovate-grow-and-compete.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q1-00059,current",
+        "https://www.bladeair.com/contact-us"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-063",
+      "name": "Merit Precision",
+      "project_cost_cad": 1385000,
+      "federal_contribution_cad": 600000,
+      "announcement_date": "2026-10-15",
+      "documented_scope_and_gap": "Production machinery, product development and reshoring; agreement ends 2027-12-31.",
+      "contact_route": "sales@meritprecision.com",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/ten-organizations-in-eastern-ontario-receive-support-to-grow-boost-competitiveness-and-diversify.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q2-00092,current",
+        "https://meritprecision.com/contact/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-064",
+      "name": "Benmet Steel & Metal",
+      "project_cost_cad": 1400000,
+      "federal_contribution_cad": 700000,
+      "announcement_date": "2026-07",
+      "documented_scope_and_gap": "Recycling facility improvements; exact equipment and award unknown; approximate cost as reported.",
+      "contact_route": "Company locations/contact page",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-invests-to-help-guelph-businesses-grow-innovate-and-increase-their-resilience.html",
+        "https://www.benmetsteel.com/contact-us/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-065",
+      "name": "Cello Products",
+      "project_cost_cad": 1414000,
+      "federal_contribution_cad": 500000,
+      "announcement_date": "2026-07-23",
+      "documented_scope_and_gap": "Copper/brass fitting production and dispatch automation. Company confirms modernization; older permit lists CNC and bender exhaust, parts washers, heating; not a new order.",
+      "contact_route": "custservice@celloproducts.com",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+        "https://celloproducts.com/investing-in-growth.html",
+        "https://ero.ontario.ca/notice/013-4580",
+        "https://www.celloproducts.com/contact.html"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-066",
+      "name": "CABN",
+      "project_cost_cad": 1477010,
+      "federal_contribution_cad": 521500,
+      "announcement_date": "2026-10-15",
+      "documented_scope_and_gap": "October 15 shipping/receiving infrastructure expansion. Separate March 3 provincial announcement reports $12,339,475 investment for production expansion and inventory facility; overlap unresolved, do not add. CEO Jackson Wyatt named in local report, not verified buyer.",
+      "contact_route": "1-888-751-2226; sales@cabn.co (general)",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/ten-organizations-in-eastern-ontario-receive-support-to-grow-boost-competitiveness-and-diversify.html",
+        "https://steveclarkmpp.com/ontario-welcomes-12-3-million-manufacturing-investment-in-brockville/",
+        "https://brockvilleist.com/2026/03/04/12-3m-investment-to-expand-brockville-prefab-housing-manufacturer/",
+        "https://cabn.co/pages/contact",
+        "https://cabn.co/pages/cabn-configuration"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-067",
+      "name": "Emtek Processed Alloys",
+      "project_cost_cad": 1592332,
+      "federal_contribution_cad": 597125,
+      "announcement_date": "2026-07-23",
+      "documented_scope_and_gap": "Advanced alloy processing machinery; company confirms federal-supported investment, precise package and stage unknown.",
+      "contact_route": "Company contact page",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+        "https://emtekalloys.com/emtek-receives-federal-support/",
+        "https://emtekalloys.com/get-in-touch/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-068",
+      "name": "Automation Design and Installation",
+      "project_cost_cad": 1800000,
+      "federal_contribution_cad": 675000,
+      "announcement_date": "2026-08-31",
+      "documented_scope_and_gap": "Expand custom manufacturing and robotic/CNC capabilities for mining and nuclear markets; exact purchases not disclosed.",
+      "contact_route": "info@adiinc.ca; 905-662-0006",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/nine-hamilton-businesses-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-growth.html",
+        "https://www.adiinc.ca/contact",
+        "https://ca.linkedin.com/company/automation-design-and-installation"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-069",
+      "name": "Armour Alloys",
+      "project_cost_cad": 1960000,
+      "federal_contribution_cad": 980000,
+      "announcement_date": "2026-07-23",
+      "documented_scope_and_gap": "Expand steel and aluminium processing capabilities; equipment specs unknown.",
+      "contact_route": "Company contact page",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+        "https://www.armouralloys.com/contact"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-070",
+      "name": "Promart Industrial Products",
+      "project_cost_cad": null,
+      "federal_contribution_cad": null,
+      "announcement_date": "2026-10-09",
+      "documented_scope_and_gap": "October 9 announcement: almost $2m project and nearly $900k federal funding; additional equipment and plant upgrades. Marc Parizeau, VP Operations, named; purchasing authority unverified.",
+      "contact_route": "info@promart.ca",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/government-of-canada-supports-growth-and-competitiveness-of-two-businesses-in-sarnia.html",
+        "https://www.promart.ca/contact"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-071",
+      "name": "FELLFAB",
+      "project_cost_cad": 2155808,
+      "federal_contribution_cad": 600000,
+      "announcement_date": "2026-08-31",
+      "documented_scope_and_gap": "Textile production equipment and facility improvements; funding agreement ends 2028-03-31.",
+      "contact_route": "905-560-9230; Hamilton location",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/nine-hamilton-businesses-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-growth.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q2-00094,current",
+        "https://www.fellfab.com/locations/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-072",
+      "name": "Biederman Enterprises",
+      "project_cost_cad": 2250000,
+      "federal_contribution_cad": 750000,
+      "announcement_date": "2026-08-31",
+      "documented_scope_and_gap": "Reshore manufacturing and upgrade packaging facility; exact systems unknown.",
+      "contact_route": "Company contact form",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/nine-hamilton-businesses-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-growth.html",
+        "https://biederman.ca/contact-us/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-073",
+      "name": "VueReal",
+      "project_cost_cad": 2385000,
+      "federal_contribution_cad": 750000,
+      "announcement_date": "2026-07-23",
+      "documented_scope_and_gap": "Waterloo microLED/semiconductor facility expansion and specialized production machinery; company confirms expanding line, package status unknown.",
+      "contact_route": "Company contact form; 440 Phillip St Unit 100",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+        "https://vuereal.com/faq/",
+        "https://vuereal.com/aoda/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-074",
+      "name": "Navitas Vehicle Systems",
+      "project_cost_cad": 2560000,
+      "federal_contribution_cad": 750000,
+      "announcement_date": "2026-07-23",
+      "documented_scope_and_gap": "EV drivetrain production equipment and product development; specific package status unknown.",
+      "contact_route": "Company contact page",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+        "https://navitasvs.com/connect"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-075",
+      "name": "Trylon TSF",
+      "project_cost_cad": 2660000,
+      "federal_contribution_cad": 1000000,
+      "announcement_date": "2026-07-23",
+      "documented_scope_and_gap": "Advanced equipment to raise steel infrastructure production for grid and hydro projects; company acknowledges funded equipment; no open purchase verified.",
+      "contact_route": "Company website contact section",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+        "https://trylon.com/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-076",
+      "name": "Walters Inc.",
+      "project_cost_cad": 2872000,
+      "federal_contribution_cad": 700000,
+      "announcement_date": "2026-07-23",
+      "documented_scope_and_gap": "Princeton plant improvements for structural steel and mining-related work; exact packages unknown.",
+      "contact_route": "info@waltersinc.com; Princeton plant 30 Brentwood Dr",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+        "https://www.waltersgroupinc.com/about/contact-us/",
+        "https://www.waltersgroupinc.com/project-inquiry/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    }
+  ]
+}
