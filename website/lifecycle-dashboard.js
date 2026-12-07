@@ -1,0 +1,95 @@
+/* Filter approved server-rendered project cards; no tracking or data submission. */
+(function () {
+  "use strict";
+  const el = id => document.getElementById(id);
+  const grid = el("lc-cards");
+  if (!grid) return;
+  const cards = Array.from(grid.querySelectorAll(".lc-card"));
+  const inputs = ["lc-search","lc-industry","lc-location","lc-stage","lc-sort"].map(el);
+  let view = "grid", map = null, markers = [], loading = null, selected = cards.slice();
+  let mapVersion = 0;
+  const buttons = Array.from(document.querySelectorAll(".lc-view button"));
+  function loadMapLibrary() {
+    if (window.maplibregl) return Promise.resolve();
+    if (!loading) loading = new Promise((resolve,reject) => {
+      const css = document.createElement("link");
+      css.rel = "stylesheet";
+      css.href = "https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.css";
+      document.head.appendChild(css);
+      const js = document.createElement("script");
+      js.src = "https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js";
+      js.onload = resolve;
+      js.onerror = reject;
+      document.head.appendChild(js);
+    });
+    return loading;
+  }
+  async function renderMap() {
+    const version = ++mapVersion;
+    if (view !== "map") return;
+    const note = el("lc-map-note");
+    const points = selected.filter(c => c.dataset.lat && c.dataset.lon);
+    note.textContent = points.length + " of " + selected.length + " matching briefs have source-reviewed map coordinates. Approximate markers do not identify exact project sites.";
+    if (!points.length) {
+      markers.forEach(m => m.remove()); markers = [];
+      return;
+    }
+    try {
+      await loadMapLibrary();
+      if (version !== mapVersion || view !== "map") return;
+      const lib = window.maplibregl;
+      if (!map) {
+        map = new lib.Map({container:"lc-map",style:"https://tiles.openfreemap.org/styles/positron",center:[-84,46],zoom:4});
+        map.addControl(new lib.NavigationControl(), "top-right");
+        map.on("error", () => { note.textContent = "Map tiles may be unavailable. Project profiles remain accessible in Grid or List view."; });
+      }
+      map.resize();
+      markers.forEach(m => m.remove()); markers = [];
+      const bounds = new lib.LngLatBounds();
+      points.forEach(c => {
+        const point = [Number(c.dataset.lon),Number(c.dataset.lat)];
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "lc-map-marker" + (c.dataset.precision === "address" ? "" : " approx");
+        button.setAttribute("aria-label",c.dataset.name + " — " + c.dataset.location);
+        const panel = document.createElement("div");
+        const name = document.createElement("strong");
+        name.textContent = c.dataset.name;
+        const text = document.createElement("p");
+        text.textContent = c.dataset.location + " · " + c.dataset.precision.replaceAll("_"," ");
+        const link = document.createElement("a");
+        link.href = c.dataset.href; link.textContent = "View project profile";
+        panel.append(name,text,link);
+        markers.push(new lib.Marker({element:button}).setLngLat(point).setPopup(new lib.Popup({offset:18}).setDOMContent(panel)).addTo(map));
+        bounds.extend(point);
+      });
+      map.fitBounds(bounds,{padding:45,maxZoom:11,duration:0});
+    } catch (_) {
+      note.textContent = "Map could not load. Use Grid or List to view all matching projects.";
+    }
+  }
+  function render() {
+    const [search,industry,location,stage,sort] = inputs.map(i => i.value);
+    const words = search.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    selected = cards.filter(c => {
+      const d=c.dataset;
+      return (!industry||d.industry===industry)&&(!location||d.location===location)&&(!stage||d.stage===stage)&&words.every(w=>d.search.toLowerCase().includes(w));
+    });
+    const cmp = (a,b) => b.dataset.date.localeCompare(a.dataset.date);
+    selected.sort((a,b)=> sort==="value" ? Number(b.dataset.value)-Number(a.dataset.value)||cmp(a,b) : sort==="name" ? a.dataset.name.localeCompare(b.dataset.name)||cmp(a,b) : cmp(a,b));
+    const visible = new Set(selected);
+    cards.forEach(c=>{c.hidden=!visible.has(c);});
+    selected.forEach(c=>grid.appendChild(c));
+    el("lc-count").textContent = selected.length + " of " + cards.length + " briefs";
+    el("lc-empty").hidden=selected.length!==0;
+    grid.hidden=view==="map";
+    grid.classList.toggle("lc-list",view==="list");
+    el("lc-map-wrap").hidden=view!=="map";
+    buttons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===view)));
+    renderMap();
+  }
+  inputs.forEach(i=>i.addEventListener(i.type==="search"?"input":"change",render));
+  buttons.forEach(b=>b.addEventListener("click",()=>{view=b.dataset.view;render();}));
+  el("lc-reset").addEventListener("click",()=>{inputs.forEach(i=>i.value=i.id==="lc-sort"?"recent":"");render();});
+  render();
+})();
