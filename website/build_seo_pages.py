@@ -116,8 +116,9 @@ def lifecycle_dossiers(rows, release_ids):
                 f'<h4>Recorded lifecycle history</h4><ol class="lc-timeline">{timeline}</ol>'
                 + ('<p class="lc-note">Only one dated milestone established so far; earlier history still requires research.</p>' if len(events)==1 else '')
                 + '<p class="lc-note">Dated evidence, not a live RFQ. ' + evidence(r["source_url"],"Original project source") + '</p></article>')
-    # Put fully investigated multi-event dossiers first, then newest named updates.
-    items.sort(key=lambda r:(r["id"] in LIFECYCLE_HISTORY, r["source_date"],r["id"]), reverse=True)
+    # Latest documented source milestone first, regardless of dossier completeness.
+    # Never use the build/review date to make unchanged projects appear new.
+    items.sort(key=lambda r:(r["source_date"],r["id"]), reverse=True)
     return '<div class="lc-dossiers">' + "".join(facts(r) for r in items) + '</div>'
 
 def generate(out, today=None):
@@ -162,7 +163,7 @@ def generate(out, today=None):
     archive_body = '<p class="seo-eyebrow">DATED ONTARIO RESEARCH</p><h1>Ontario project research archive</h1><p>Historical source-linked records, not a list of open bids or current supplier opportunities. Dates and stages refer to the original research; verify current status before acting.</p><h2>Historical project briefs</h2>' + (cards(historical_rows) if historical_rows else "<p>No historical records currently approved for display.</p>") + '<p>' + link("opportunities.html","Browse current opportunities") + '</p>'
     write("project-archive.html","Ontario project research archive","Historical, source-linked Ontario commercial and industrial project research.",archive_body,[("","Home"),("research.html","Research directory"),("project-archive.html","Project archive")])
     release_ids = {r["id"] for r in feed["records"]}
-    lifecycle_body = '<p class="seo-eyebrow">ONTARIO INDUSTRIAL &amp; COMMERCIAL INTELLIGENCE</p><h1>Project lifecycle intelligence</h1><p class="seo-lead">Named investments and projects, their latest documented developments, business contacts and what suppliers should verify next. Dates refer to recorded source milestones, not necessarily recent changes.</p><p>' + link("opportunities.html","Live procurement") + ' · ' + link("project-archive.html","All dated research and past tenders") + '</p><h2>Named project dossiers</h2>' + lifecycle_dossiers(archive_rows, release_ids)
+    lifecycle_body = '<p class="seo-eyebrow">ONTARIO INDUSTRIAL &amp; COMMERCIAL INTELLIGENCE</p><h1>Project lifecycle intelligence</h1><p class="seo-lead">Named investments and projects, their latest documented developments, business contacts and what suppliers should verify next. Dates refer to recorded source milestones, not necessarily recent changes.</p><p>' + link("opportunities.html","Live procurement") + ' · ' + link("project-archive.html","All dated research and past tenders") + '</p><h2>Latest project updates first</h2><p>Ordered by the latest documented source milestone, newest to oldest. Older projects remain below; a routine review does not make a project new.</p>' + lifecycle_dossiers(archive_rows, release_ids)
     write("project-lifecycles.html","Ontario industrial and commercial project lifecycles","Named project updates, documented milestones, public business contacts and supplier next steps.",lifecycle_body,[("","Home"),("project-lifecycles.html","Project lifecycles")])
     for r in archive_rows:
         path=project_path(r)
