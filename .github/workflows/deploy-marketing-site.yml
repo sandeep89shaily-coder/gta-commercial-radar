@@ -14,6 +14,8 @@ on:
       - 'website/index.html'
       - 'website/analytics.js'
       - 'website/build_seo_pages.py'
+      - 'website/project_archive.py'
+      - 'editorial/project_archive/**'
       - 'website/evergreen_guides.py'
       - 'tests/test_marketing_website.py'
       - 'website/seo.css'
@@ -62,6 +64,7 @@ jobs:
           cp website/seo.css _site/
           python3 website/build_seo_pages.py --out _site
           test -s _site/research.html
+          test -s _site/project-archive.html
           test -s _site/industries/hvac.html
           test -s _site/cities/toronto.html
           test -s _site/guides/environmental-approvals-equipment-signals.html
