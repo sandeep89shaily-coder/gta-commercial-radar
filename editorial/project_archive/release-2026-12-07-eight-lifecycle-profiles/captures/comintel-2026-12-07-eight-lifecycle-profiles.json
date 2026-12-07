@@ -1,0 +1,86 @@
+{
+  "reviewed_at": "2026-12-07T12:05:54-05:00",
+  "kind": "Original factual observations from public source pages; not reproduced articles or documents.",
+  "records": [
+    {
+      "id": "lifecycle:LC-165",
+      "source_url": "https://www.cnsc-ccsn.gc.ca/eng/reactors/new-reactor-power-plant-projects/new-reactor-power-plant-facilities/darlington-new-nuclear-project/webinar-december2026/",
+      "contact_source_url": "https://www.opg.com/suppliers/",
+      "publisher": "Canadian Nuclear Safety Commission",
+      "corroborating_source": "https://www.opg.com/news-resources/newsroom/media-releases/release/opg-reports-2026-third-quarter-financial-results/",
+      "observations": [
+        "CNSC public listing dates webinar Dec 4 and states application received March 2026; OPG Q3 release confirms cost and schedule reassessment."
+      ]
+    },
+    {
+      "id": "lifecycle:LC-164",
+      "source_url": "https://www.opg.com/news-resources/newsroom/media-releases/release/opg-reports-2026-third-quarter-financial-results/",
+      "contact_source_url": "https://www.opg.com/suppliers/",
+      "publisher": "Ontario Power Generation",
+      "corroborating_source": "https://www.opg.com/news-resources/newsroom/our-stories/story/a-new-era-set-to-begin-at-opgs-pickering-nuclear-station/",
+      "observations": [
+        "OPG Q3 results confirm defueling and planned early-2027 execution; separate September 21 owner announcement establishes two major contract values and counterparties."
+      ]
+    },
+    {
+      "id": "lifecycle:LC-144",
+      "source_url": "https://www-prod.infrastructureontario.ca/en/news-and-media/news/bowmanville-hospital-redevelopment/contract-awarded-for-lakeridge-health-bowmanville-hospital/",
+      "contact_source_url": "https://www.pcl.com/ca/en/who-we-are/our-offices/toronto-buildings-and-civil",
+      "publisher": "Infrastructure Ontario",
+      "corroborating_source": "https://www-prod.infrastructureontario.ca/en/what-we-do/projectssearch/bowmanville-hospital-redevelopment-project/",
+      "observations": [
+        "IO November 3 notice lists award value, consortium roles, hospital scope and construction timetable."
+      ]
+    },
+    {
+      "id": "lifecycle:LC-101",
+      "source_url": "https://www.infrastructureontario.ca/en/news-and-media/news/yonge-north-subway-extension-stations-rail-and-systems/request-for-proposals-closed-for-the-yonge-north-subway-extension-stations-rail-and-systems-contract/",
+      "contact_source_url": "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline",
+      "publisher": "Infrastructure Ontario",
+      "corroborating_source": "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/yonge-north-subway-extension-stations-rail-systems/",
+      "observations": [
+        "IO August 28 announcement identifies three packages, named bidders and expected 2027 selection; project page confirms scope and milestone dates; Metrolinx pipeline lists vendor email."
+      ]
+    },
+    {
+      "id": "lifecycle:LC-195",
+      "source_url": "https://canada.constructconnect.com/dcn/certificates-and-notices/152C0511-C467-4E19-AB13-BD48F286552A",
+      "contact_source_url": "https://www.markhamdistrictenergy.com/contact-us/",
+      "publisher": "Daily Commercial News construction certificate (owner and certifier identified)",
+      "corroborating_source": "https://fvbenergy.com/astra-portfolio/markham-sewer-heat-recovery/",
+      "observations": [
+        "Certificate confirms package, site, date, owner, contractor and certifier; FVB project page confirms design capacity, heat pumps and supply-chain roles."
+      ]
+    },
+    {
+      "id": "lifecycle:LC-226",
+      "source_url": "https://sanoficanada.mediaroom.com/2026-09-16-Sanofi-inaugurates-new-flu-vaccine-facility,-Canadas-largest-biomanufacturing-investment",
+      "contact_source_url": "https://suppliers.sanofi.com/en/contact",
+      "publisher": "Sanofi Canada",
+      "corroborating_source": "https://news.ontario.ca/en/release/1008009/ontario-celebrates-grand-opening-of-sanofis-newest-biomanufacturing-facility",
+      "observations": [
+        "Owner release confirms inauguration, total investment, government support and named country lead. Ontario announcement independently corroborates facility size and manufacturing scope."
+      ]
+    },
+    {
+      "id": "lifecycle:LC-228",
+      "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+      "contact_source_url": "https://axiomgroup.ca/",
+      "publisher": "FedDev Ontario",
+      "corroborating_source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/government-of-canada-to-help-greater-toronto-area-businesses-and-organizations-build-resilience.html",
+      "observations": [
+        "FedDev backgrounder identifies recipient, location, project purpose and both funding figures. Axiom corporate homepage links to contact and supplier portal; destination contact page unavailable in this review."
+      ]
+    },
+    {
+      "id": "lifecycle:LC-229",
+      "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+      "contact_source_url": "https://baroccocoffee.com/pages/contact-us",
+      "publisher": "FedDev Ontario",
+      "corroborating_source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/government-of-canada-to-help-greater-toronto-area-businesses-and-organizations-build-resilience.html",
+      "observations": [
+        "FedDev backgrounder confirms recipient, scope and both funding figures; company contact page confirms phone and contact form."
+      ]
+    }
+  ]
+}

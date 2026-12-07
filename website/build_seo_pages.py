@@ -74,6 +74,10 @@ def cards(rows):
 # Explicit editorial histories for exact approved record IDs. Dates are source
 # events, not inferred dates or automated private-register identity matches.
 LIFECYCLE_HISTORY = {
+    "lifecycle:LC-165": [("2026-11-10", "OPG disclosed Unit 1 schedule and cost reassessment", "https://www.opg.com/news-resources/newsroom/media-releases/release/opg-reports-2026-third-quarter-financial-results/")],
+    "lifecycle:LC-164": [("2026-09-21", "Two major refurbishment contracts announced", "https://www.opg.com/news-resources/newsroom/our-stories/story/a-new-era-set-to-begin-at-opgs-pickering-nuclear-station/"), ("2026-09-30", "Last of four units removed from service", "https://www.opg.com/power-generation/our-power/nuclear/pickering-nuclear/")],
+    "lifecycle:LC-144": [("2026-06-23", "Prime RFP closed", "https://www.infrastructureontario.ca/en/news-and-media/news/bowmanville-hospital-redevelopment/request-for-proposals-closed-lakeridge-health-bowmanville-hospital-redevelopment/")],
+    "lifecycle:LC-101": [("2025-10-16", "RFQ issued", "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/yonge-north-subway-extension-stations-rail-systems/"), ("2026-05-28", "RFP issued", "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/yonge-north-subway-extension-stations-rail-systems/")],
     "lifecycle:LC-227": [
         ("2026-09-24", "EllisDon appointed general contractor", "https://www.st-thomas.org/megasite/powerco-advances-st-thomas-gigafactory-with-ellisdon-appointment-and-phased-development-approach"),
     ],
