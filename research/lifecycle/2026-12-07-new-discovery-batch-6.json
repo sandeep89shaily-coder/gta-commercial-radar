@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-07",
+  "publication": false,
+  "qualification": "RESEARCH_ONLY",
+  "deduplication": "Current main tracking index matched LC-191 and LC-193. Three other candidate names absent from index and feed exact-name regex check; aliases still require reconciliation.",
+  "projects": [
+    {
+      "project_id": "LC-191",
+      "name": "Mayfair Gold Fenn-Gib",
+      "city": "Matheson / Timmins region",
+      "kind": "EXISTING_REGISTER_UPDATE",
+      "status": "EARLY_ENGINEERING_AND_PROCUREMENT",
+      "milestone": "2026-12-01",
+      "initial_capex_cad": 450000000,
+      "capital_basis": "Pre-feasibility estimate; not open purchasing value",
+      "milestones": [
+        {
+          "date": "2026-11-02",
+          "event": "One Project One Process designation"
+        },
+        {
+          "date": "2026-11-12",
+          "event": "Q3 update confirms CAD300m non-binding Macquarie financing term sheet, CAD25m early drawdown conditional on binding agreement; CAD10m strategic equity closed Oct 14"
+        },
+        {
+          "date": "2026-12-01",
+          "event": "CAD40.28795m gross equity offering closed; proceeds for project advancement and general corporate needs"
+        }
+      ],
+      "scope": "Planned mine and processing facility; 2028 construction and 2030 initial production targets. Third-party reproduction of Q3 filing identifies early long-lead electrical equipment procurement and mechanical equipment supplier discussions; verify individual packages directly.",
+      "contacts": [
+        {
+          "name": "Desmond Tranquilla",
+          "role": "Chief Projects Officer",
+          "source": "https://mayfairgold.ca/corporate/"
+        },
+        {
+          "name": "Daniel Janusauskas",
+          "role": "VP Technical Services effective Nov 1",
+          "source": "https://www.sec.gov/Archives/edgar/data/1823255/000211634026000014/mfg_ex99z1.htm"
+        },
+        {
+          "department": "Corporate enquiries",
+          "email": "info@mayfairgold.ca",
+          "phone": "1-855-350-5600",
+          "source": "https://mayfairgold.ca/contact/"
+        }
+      ],
+      "sources": [
+        "https://mayfairgold.ca/news-investors/mayfair-gold-closes-40-3-million-public-offering/",
+        "https://mayfairgold.ca/news-investors/mayfair-gold-reports-q3-2026-operating-and-financial-results/",
+        "https://mayfairgold.ca/news-investors/mayfair-golds-fenn-gib-gold-project-designated-under-ontarios-one-project-one-process-streamlined-permitting-framework/",
+        "https://www.stocktitan.net/sec-filings/MINE/6-k-mayfair-gold-corp-current-report-foreign-issuer-51df3233a316.html"
+      ],
+      "limitation": "No publicly open equipment RFQ or direct purchasing manager verified; proposed debt is non-binding as of Q3 announcement.",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "project_id": "LC-193",
+      "name": "First Mining Gold Springpole",
+      "city": "Northwestern Ontario / northeast of Red Lake",
+      "kind": "EXISTING_REGISTER_UPDATE",
+      "status": "EA_APPROVAL_PHASE_ONE_PLANNING",
+      "milestone": "2026-11-23",
+      "scope": "Provincial environmental assessment approval after June federal approval. Owner targets definitive feasibility and financing arrangements in 2027 and final construction decision in 2028. Winter-road permits received for 2026 resupply.",
+      "planned_packages": [
+        "18 km all-weather road",
+        "Construction camp",
+        "Power connection",
+        "Material laydown areas",
+        "Aggregate sourcing"
+      ],
+      "contacts": [
+        {
+          "name": "Daniel Wilton",
+          "role": "CEO, not verified buyer"
+        },
+        {
+          "department": "Corporate enquiries",
+          "phone": "1-844-306-8827",
+          "email": "info@firstmininggold.com"
+        },
+        {
+          "name": "Paul Morris",
+          "role": "Investor relations only",
+          "email": "paul@firstmininggold.com"
+        }
+      ],
+      "sources": [
+        "https://www.firstmininggold.com/news/2026/first-mining-secures-provincial-environmental-assessment-approval-for-springpole-gold-project-marking-landmark-milestone-toward-development",
+        "https://www.sec.gov/Archives/edgar/data/1641229/000127956926001093/ex991.htm"
+      ],
+      "limitation": "Planned works are not verified open tenders. Exact package awards, investment value and purchasing authority not established in this review.",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "ero": "026-0872",
+      "name": "RH Timber Inc. utility pole processing plant",
+      "city": "Mississauga First Nation / west of Blind River",
+      "kind": "NEW_REGISTER_CANDIDATE",
+      "status": "NEW_FACILITY_LICENCE_PROPOSED",
+      "milestone": "2026-11-06",
+      "consultation_close": "2026-12-07",
+      "site": "Unit 1 Old Mine Road, Township of Thompson, Algoma",
+      "scope": "New pole peeling facility with log debarker and log drying area; expected annual consumption approximately 12,000 cubic metres of red pine pole-quality wood. Utility pole supply for energy and telecom sectors.",
+      "contacts": [
+        {
+          "organization": "RH Timber Inc.",
+          "address": "32 Eley Road, Iron Bridge, ON P0R 1H0",
+          "role": "Proponent mailing address; phone/email not verified"
+        },
+        {
+          "name": "Heather Farrer",
+          "role": "Ministry regulatory enquiry only, not project purchaser",
+          "phone": "705-235-1271",
+          "email": "heather.farrer@ontario.ca"
+        }
+      ],
+      "sources": [
+        "https://ero.ontario.ca/notice/026-0872"
+      ],
+      "potential_requirements": [
+        "Log debarker, drying-area construction, conveyors and material handling subject to owner confirmation"
+      ],
+      "limitation": "No granted licence, financing, equipment order or verified direct buyer contact established.",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "ero": "026-1110",
+      "name": "Harris Brothers asphalt and concrete recycling stockyard",
+      "city": "Chatham",
+      "kind": "NEW_REGISTER_CANDIDATE",
+      "status": "AIR_APPROVAL_PROPOSED",
+      "milestone": "2026-10-27",
+      "consultation_close": "2026-12-11",
+      "site": "363 Colborne Street, Chatham",
+      "scope": "Application covers one crusher, one screener, one stacker and four material-handling operations at waste asphalt/concrete stockyard.",
+      "contacts": [
+        {
+          "organization": "Harris Brothers Ltd.",
+          "role": "Published business enquiry",
+          "phone": "519-360-0222",
+          "email": "HarrisBrosPeter@aol.com",
+          "address": "7937 Heron Line, Chatham",
+          "source": "https://harrisbrothers.ca/contact/"
+        }
+      ],
+      "sources": [
+        "https://ero.ontario.ca/notice/026-1110",
+        "https://harrisbrothers.ca/contact/"
+      ],
+      "potential_requirements": [
+        "Crusher and screen servicing, stacker/conveyor parts, dust suppression"
+      ],
+      "limitation": "Application describes equipment scope but does not establish new equipment purchases or whether equipment is installed. Individual buyer not verified.",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "ero": "026-1101",
+      "name": "Robert J. Spence Construction mobile crushing facility",
+      "city": "Chatham-Kent / mobile Ontario operations",
+      "kind": "NEW_REGISTER_CANDIDATE",
+      "status": "AIR_APPROVAL_PROPOSED",
+      "milestone": "2026-10-23",
+      "consultation_close": "2026-12-07",
+      "scope": "New air and noise approval proposed for mobile crusher loading, discharge and operation; emissions include silica, particulate matter and nitrogen oxides.",
+      "contacts": [
+        {
+          "organization": "Robert J. Spence Construction Ltd.",
+          "role": "Proponent business address",
+          "address": "14744 Cochrane Line, Chatham-Kent, ON N0L 1X0"
+        },
+        {
+          "department": "Ontario Client Services and Permissions Branch",
+          "role": "Regulatory enquiry only, not buyer",
+          "phone": "416-314-8001",
+          "email": "enviropermissions@ontario.ca"
+        }
+      ],
+      "sources": [
+        "https://ero.ontario.ca/notice/026-1101"
+      ],
+      "potential_requirements": [
+        "Crushing equipment service, wear parts, dust suppression"
+      ],
+      "limitation": "Permit proposal not proof of new machine order; direct current business phone and email not verified. Low priority until qualified.",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    }
+  ]
+}
