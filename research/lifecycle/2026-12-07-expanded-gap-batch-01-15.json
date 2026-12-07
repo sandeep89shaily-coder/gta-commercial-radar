@@ -1,0 +1,345 @@
+{
+  "review_date": "2026-12-07",
+  "scope": "15 existing infrastructure IDs LC-103–117; prior 2026-12-01 infrastructure audit reused; eight selected archive files checked. LC-101 and LC-102 already have detailed separate research; LC-096–100 not assessed here. No claim these 15 are all newly researched or deduplicated against every archive.",
+  "status": "INCREMENTAL_PUBLIC_SOURCE_ENRICHMENT",
+  "publication": false,
+  "limitations": "Cost bands are IO estimated design and construction costs, not remaining purchase budgets. Dates from November market update conditional. Bidders not award winners. Generic procurement referral only; no verified live subtrade packages or individual buyers. No outreach.",
+  "projects": [
+    {
+      "id": "LC-103",
+      "name": "Oak Valley Health Uxbridge",
+      "cost_band": "Under $200M",
+      "stage": "RFP closed November 10 2026; five proposals received; project-specific release targets spring 2027 selection (November market table estimates Q1 2027 execution; discrepancy retain).",
+      "documented_scope": "140,000 sq ft replacement hospital, beds, ambulatory care, imaging, demolition after commissioning.",
+      "participants": "EBC; EllisDon; Maystar; Multiplex; Pomerleau (bidders, not awards).",
+      "potential_unverified": "HVAC, plumbing, electrical, medical equipment, demolition (potential only).",
+      "contact_route": {
+        "organization": "Infrastructure Ontario",
+        "phone": "416-327-3937",
+        "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+        "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+      },
+      "sources": [
+        "https://www.infrastructureontario.ca/en/news-and-media/news/oak-valley-health-uxbridge-redevelopment/request-for-proposals-closed-for-oak-valley-health-uxbridge-redevelopment/",
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://www.infrastructureontario.ca/en/contactus/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-104",
+      "name": "Windsor Fancsy contract 1",
+      "cost_band": "Over $2B",
+      "stage": "RFP issued October 29 2026, restricted to two teams; fall 2027 selection targeted.",
+      "documented_scope": "Five-storey diagnostic/treatment block; DBFM.",
+      "participants": "EllisDon Capital/Corporation, Parkin, EllisDon Facilities Services; Plenary, B+H, Sacyr Canada/Amico, Johnson Controls Canada (competing teams).",
+      "potential_unverified": "Medical systems, mechanical/electrical, building controls, facilities maintenance (potential).",
+      "contact_route": {
+        "organization": "Infrastructure Ontario",
+        "phone": "416-327-3937",
+        "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+        "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+      },
+      "sources": [
+        "https://www-prod.infrastructureontario.ca/en/news-and-media/news/windsor-regional-hospital-fancsy-family-hospital-project-contract-1/request-for-proposals-issued-for-the-windsor-regional-hospital--the-fancsy-family-hospital-project-contract-1-diagnostic-and-treatment-block/",
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://www.infrastructureontario.ca/en/contactus/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-105",
+      "name": "Runnymede Caledon",
+      "cost_band": "Under $200M",
+      "stage": "Combined RFQ June 30 2026; RFP forecast Q4 2026; execution Q3 2027; actual RFP issue not independently located.",
+      "documented_scope": "About 40 residential beds; DBB.",
+      "participants": "Architect and engineers under owner contract, names not established.",
+      "potential_unverified": "HVAC, plumbing, site works, furnishings (potential).",
+      "contact_route": {
+        "organization": "Infrastructure Ontario",
+        "phone": "416-327-3937",
+        "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+        "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+      },
+      "sources": [
+        "https://www-prod.infrastructureontario.ca/en/news-and-media/news/runnymede-healthcare-centre-ptsi-centre/request-for-qualifications-issued-runnymede-healthcare-ptsi-centre-of-excellence/",
+        "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/runnymede-healthcare-centre-ptsi-centre-of-excellence-first-responders-caledon-recovery-centre/",
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://www.infrastructureontario.ca/en/contactus/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-106",
+      "name": "Runnymede Toronto Station 3434",
+      "cost_band": "Under $200M",
+      "stage": "Combined RFQ June 30 2026; RFP Q2 2027; execution Q4 2027 forecast.",
+      "documented_scope": "Five-storey ambulatory therapy centre; DBB.",
+      "participants": "Architect and engineers under owner contract; names not established.",
+      "potential_unverified": "Mechanical/electrical, clinical fitout, furnishings (potential).",
+      "contact_route": {
+        "organization": "Infrastructure Ontario",
+        "phone": "416-327-3937",
+        "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+        "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+      },
+      "sources": [
+        "https://www-prod.infrastructureontario.ca/en/news-and-media/news/runnymede-healthcare-centre-ptsi-centre/request-for-qualifications-issued-runnymede-healthcare-ptsi-centre-of-excellence/",
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://www.infrastructureontario.ca/en/contactus/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-107",
+      "name": "OPP modernization phase 3 part 1",
+      "cost_band": "$500M–$1B",
+      "stage": "RFP March 26 2026; execution forecast Q2 2027.",
+      "documented_scope": "11 detachments and regional headquarters; DBF.",
+      "participants": "Amico/Tom Jones/WZMH; Bird/NORR; Ledcor/DIALOG (bidders only).",
+      "potential_unverified": "Commercial building services and construction trades (potential).",
+      "contact_route": {
+        "organization": "Infrastructure Ontario",
+        "phone": "416-327-3937",
+        "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+        "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+      },
+      "sources": [
+        "https://www.infrastructureontario.ca/en/news-and-media/news/opp-modernization-phase-3/request-for-proposals-issued-part-1-opp-modernization-phase-3/",
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://www.infrastructureontario.ca/en/contactus/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-108",
+      "name": "MECP–MLITSD science facility Oakville",
+      "cost_band": "$200M–$499M",
+      "stage": "RFP September 10 2026; announcement anticipates late winter 2027 selection; November table Q4 2027 execution.",
+      "documented_scope": "Consolidated government science/laboratory complex; DBFM.",
+      "participants": "Fengate/PCL/Parkin/Honeywell; Amico/Allyant/HOK/WSP/Dexterra; Plenary/EBC/Plan Group/DIALOG/Bouthillette Parizeau/HIDI/Equans (bidders only).",
+      "potential_unverified": "Laboratory HVAC, fume extraction, clean utilities, controls, lab fitout (potential).",
+      "contact_route": {
+        "organization": "Infrastructure Ontario",
+        "phone": "416-327-3937",
+        "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+        "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+      },
+      "sources": [
+        "https://www-prod.infrastructureontario.ca/en/news-and-media/news/mecp-mlitsd-science-facility-complex/request-for-proposals-issued-for-new-science-facility-complex/",
+        "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/mecp-mlitsd-science-facility-complex/",
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://www.infrastructureontario.ca/en/contactus/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-109",
+      "name": "Brockville correctional complex",
+      "cost_band": "$500M–$1B",
+      "stage": "RFQ March 16 2026; RFP forecast Q4 2026, execution Q3 2027; issue and bidder names not verified.",
+      "documented_scope": "New correctional complex and expansion of treatment centre; DBB.",
+      "participants": "Design stage awarded per market table; consultant name not found.",
+      "potential_unverified": "General building trades and mechanical/electrical services (potential).",
+      "contact_route": {
+        "organization": "Infrastructure Ontario",
+        "phone": "416-327-3937",
+        "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+        "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+      },
+      "sources": [
+        "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/brockville-correctional-complex-st-lawrence-valley-correctional-and-treatment-centre/",
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://www.infrastructureontario.ca/en/contactus/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-110",
+      "name": "Ontario Place admin/maintenance and OPP",
+      "cost_band": "Under $200M",
+      "stage": "Stage-gate RFP announced April 24 2026; market table lists July 2026 RFP and Q3 2027 execution target. Current bidding status unverified.",
+      "documented_scope": "Administration/maintenance building and detachment; DB.",
+      "participants": "No confirmed bidders or awards.",
+      "potential_unverified": "Commercial HVAC, electrical, plumbing and building maintenance (potential).",
+      "contact_route": {
+        "organization": "Infrastructure Ontario",
+        "phone": "416-327-3937",
+        "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+        "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+      },
+      "sources": [
+        "https://www.infrastructureontario.ca/en/news-and-media/news/ontario-place-revitalization/request-for-proposals-issued-for-new-administrative-and-maintenance-building-and-opp-detachment-as-part-of-the-ontario-place-revitalization-project/",
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://www.infrastructureontario.ca/en/contactus/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-111",
+      "name": "Windsor Fancsy contract 2",
+      "cost_band": "$1B–$2B",
+      "stage": "Pre-procurement; RFQ Q2 2027; RFP Q4 2027; development phase agreement Q4 2028; execution Q1 2030 forecast.",
+      "documented_scope": "Separate inpatient tower; progressive design-build.",
+      "participants": "Design procurement awarded per market table; no construction award identified; contract 1 bidder list not carried over.",
+      "potential_unverified": "Clinical fitout, building systems, medical equipment (potential).",
+      "contact_route": {
+        "organization": "Infrastructure Ontario",
+        "phone": "416-327-3937",
+        "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+        "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+      },
+      "sources": [
+        "https://www-prod.infrastructureontario.ca/en/news-and-media/news/windsor-regional-hospital-fancsy-family-hospital-project-contract-1/request-for-proposals-issued-for-the-windsor-regional-hospital--the-fancsy-family-hospital-project-contract-1-diagnostic-and-treatment-block/",
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://www.infrastructureontario.ca/en/contactus/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-112",
+      "name": "Collingwood General and Marine Hospital",
+      "cost_band": "TBD",
+      "stage": "54-acre site transfer April 14 2026; November hospital update confirms 2027 procurement plans; RFQ Q2 2027; RFP Q4 2027; execution Q4 2028 forecast.",
+      "documented_scope": "Replacement hospital at Poplar Sideroad and Raglan Street.",
+      "participants": "Di Poce Management and Town involved in land transfer, not contractors; design procurement awarded per market table.",
+      "potential_unverified": "Site works and hospital building systems (potential).",
+      "contact_route": {
+        "organization": "Infrastructure Ontario",
+        "phone": "416-327-3937",
+        "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+        "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+      },
+      "sources": [
+        "https://cgmh.on.ca/news-article/cgmh-celebrates-progress-at-future-hospital-site",
+        "https://cgmh.on.ca/news-article/new-hospital-reaches-milestone-with-official-land-transfer",
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://www.infrastructureontario.ca/en/contactus/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-113",
+      "name": "SickKids Project Horizon ambulatory tower",
+      "cost_band": "$1B–$2B",
+      "stage": "November 19 2026 provincial approval and PDC RFP announced; RFQ Q3 2027; construction RFP Q2 2028; execution Q2 2029 forecast.",
+      "documented_scope": "Outpatient clinics and day surgeries; Grosvenor Street; separate from critical care tower.",
+      "participants": "PDC team selection underway; no award found.",
+      "potential_unverified": "Design consultants and future medical/building systems (potential).",
+      "contact_route": {
+        "organization": "Infrastructure Ontario",
+        "phone": "416-327-3937",
+        "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+        "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+      },
+      "sources": [
+        "https://www.sickkids.ca/en/news/archive/2026/government-of-ontario-announces-approval-of-sickkids-ambulatory-care-tower/",
+        "https://news.ontario.ca/en/release/1008299/ontario-building-new-ambulatory-care-tower-at-sickkids-hospital",
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://www.infrastructureontario.ca/en/contactus/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-114",
+      "name": "Juravinski Hospital",
+      "cost_band": "$500M–$1B",
+      "stage": "Detailed planning; design procurement awarded per November table; RFQ Q1 2028; RFP Q3 2028; execution Q3 2029 forecast.",
+      "documented_scope": "Redevelopment of aging hospital infrastructure.",
+      "participants": "Design party name not established.",
+      "potential_unverified": "HVAC, utilities, clinical fitout (potential).",
+      "contact_route": {
+        "organization": "Infrastructure Ontario",
+        "phone": "416-327-3937",
+        "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+        "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+      },
+      "sources": [
+        "https://www.hamiltonhealthsciences.ca/about-us/our-organization/hospital-redevelopment/",
+        "https://www.ontario.ca/page/published-plans-and-annual-reports-2025-2026-ministry-health",
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://www.infrastructureontario.ca/en/contactus/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-115",
+      "name": "Muskoka Algonquin Healthcare",
+      "cost_band": "$500M–$1B",
+      "stage": "Pre-procurement; October 28 reporting says awaiting Stage 1.3 approval; design procurement Q4 2026 forecast; RFQ Q3 2028; RFP H1 2029; execution Oct 2029–Apr 2030 forecast.",
+      "documented_scope": "Two replacement sites, Huntsville and Bracebridge.",
+      "participants": "Design team not established.",
+      "potential_unverified": "Site infrastructure, HVAC, electrical and medical systems (potential).",
+      "contact_route": {
+        "organization": "Infrastructure Ontario",
+        "phone": "416-327-3937",
+        "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+        "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+      },
+      "sources": [
+        "https://www.mahc.ca/get-involved/planning-for-our-future/future-model/",
+        "https://www.mymuskokanow.com/151151/news/community/muskoka-algonquin-healthcare-and-save-south-muskoka-hospital-committee-discuss-future-of-healthcare-needs/",
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://www.infrastructureontario.ca/en/contactus/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-116",
+      "name": "Unity Health St Joseph's",
+      "cost_band": "$1B–$2B",
+      "stage": "August 2026 conceptual design update; PDC Q2 2027; RFQ Q3 2028; RFP Q1 2029; execution Q1 2030 forecast.",
+      "documented_scope": "Redevelopment and expanded west-end services.",
+      "participants": "No construction award found.",
+      "potential_unverified": "Hospital building systems and clinical fitout (potential).",
+      "contact_route": {
+        "organization": "Infrastructure Ontario",
+        "phone": "416-327-3937",
+        "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+        "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+      },
+      "sources": [
+        "https://unityhealth.to/about-unity-health/redevelopment/",
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://www.infrastructureontario.ca/en/contactus/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-117",
+      "name": "Scarborough Birchmount phase 1A",
+      "cost_band": "$500M–$1B",
+      "stage": "Pre-procurement; PDC Q3 2027; RFQ Q1 2029; RFP Q3 2029; execution Q3 2030 forecast.",
+      "documented_scope": "Functional program outlines capacity, equipment and space needs; specific equipment list not retrieved.",
+      "participants": "No construction award found.",
+      "potential_unverified": "Hospital construction, medical equipment and facilities systems (potential).",
+      "contact_route": {
+        "organization": "Infrastructure Ontario",
+        "phone": "416-327-3937",
+        "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+        "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+      },
+      "sources": [
+        "https://www.shn.ca/about-us/builditforward/",
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://www.infrastructureontario.ca/en/contactus/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    }
+  ]
+}
