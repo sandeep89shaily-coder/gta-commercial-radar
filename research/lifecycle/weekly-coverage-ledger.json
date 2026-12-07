@@ -1811,6 +1811,16 @@
         "name": "Yonge North Subway Extension",
         "path": "research/lifecycle/recovery-20261206/yonge-north-subway.json",
         "registry_id": null
+      },
+      {
+        "name": "Tempel Canada",
+        "registry_id": "LC-005",
+        "path": "research/lifecycle/recovery-20261206/LC-005.json"
+      },
+      {
+        "name": "SEKISUI Canada Modular Solutions Inc.",
+        "registry_id": "LC-011",
+        "path": "research/lifecycle/recovery-20261206/LC-011.json"
       }
     ]
   }
