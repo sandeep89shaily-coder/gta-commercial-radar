@@ -1,0 +1,17 @@
+{
+  "id": "LC-004",
+  "name": "Concast Oakville",
+  "status": "RECOVERED_CHAT_NOTES_UNVERIFIED",
+  "review_date": null,
+  "publication": false,
+  "completed": false,
+  "note": "Reported conflicting commissioning status; verify owner",
+  "source_urls_to_reopen": [
+    "https://www.concastpipe.com/contact/"
+  ],
+  "missing": [
+    "current original-source verification",
+    "named purchasing contact",
+    "open package verification"
+  ]
+}
