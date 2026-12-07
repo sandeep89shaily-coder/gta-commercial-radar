@@ -1,0 +1,18 @@
+{
+  "id": "LC-008",
+  "name": "Tenaris Sault Ste. Marie",
+  "status": "RECOVERED_CHAT_NOTES_UNVERIFIED",
+  "review_date": null,
+  "publication": false,
+  "completed": false,
+  "note": "Reported modernization and historical maintenance; verify Exiros purchasing scope",
+  "source_urls_to_reopen": [
+    "https://www.exiros.com/en/being-our-supplier",
+    "https://www.tenaris.com/en/contact/"
+  ],
+  "missing": [
+    "current original-source verification",
+    "named purchasing contact",
+    "open package verification"
+  ]
+}
