@@ -63,27 +63,45 @@ def load_projects(baseline=BASELINE_FILE):
     return rows, coverage
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", type=Path, required=True)
-    args = parser.parse_args()
+def build_payload():
     validate_publication()
     feed = json.loads(DATA.read_text(encoding="utf-8-sig"))
     projects, coverage = load_projects()
     rows = candidates(feed["records"], projects)
-    payload = {"schema": 1, "qualification": "INTERNAL_REVIEW_ONLY",
-               "published_on": feed["published_on"], "baseline_coverage": coverage,
-               "registry_count": len(projects), "record_count": len(rows),
-               "candidate_record_count": sum(bool(r["candidates"]) for r in rows),
-               "records": rows}
-    # Never allow this command to write inside the public website or overwrite input.
-    target = args.output.resolve()
+    return {"schema": 1, "qualification": "INTERNAL_REVIEW_ONLY",
+            "published_on": feed["published_on"], "baseline_coverage": coverage,
+            "registry_count": len(projects), "record_count": len(rows),
+            "candidate_record_count": sum(bool(r["candidates"]) for r in rows),
+            "records": rows}
+
+
+def write_review(output):
+    payload = build_payload()
+    target = Path(output).resolve()
     if target.is_relative_to((ROOT / "website").resolve()) or target.exists():
         raise ValueError("Choose a new output path outside the public website")
     target.parent.mkdir(parents=True, exist_ok=True)
     with target.open("x", encoding="utf-8") as handle:
         json.dump(payload, handle, ensure_ascii=False, indent=2)
-    print(json.dumps({k:v for k,v in payload.items() if k != "records"}))
+    return {k:v for k,v in payload.items() if k != "records"}
+
+
+def run_daily(results):
+    import datetime as dt
+    from uuid import uuid4
+    stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    filename = "public_lifecycle_candidates_" + stamp + "_" + uuid4().hex[:8] + ".json"
+    target = Path(results) / "PROJECT_LIFECYCLE_REVIEW" / filename
+    summary = write_review(target)
+    return dict(summary, status="REVIEW_QUEUE_READY", output=filename,
+                publication=False, outreach_authorized=False)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", type=Path, required=True)
+    args = parser.parse_args()
+    print(json.dumps(write_review(args.output)))
 
 
 if __name__ == "__main__":
