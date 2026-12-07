@@ -1,0 +1,264 @@
+{
+  "as_of": "2026-12-06",
+  "qualification": "INTERNAL_REVIEW_ONLY",
+  "notes": [
+    "Candidate sequence from conversation, not persistent project IDs. Full register deduplication required.",
+    "No named purchasing authority or open separate supplier package inferred from investment announcement.",
+    "No public publication authorized from this file; check current tender addenda, eligibility, contacts and match register before approval.",
+    "Earlier batch repeated Avion Technologies."
+  ],
+  "projects": [
+    {
+      "sequence": 36,
+      "name": "Region of Waterloo – Mannheim WTP DAF upgrades",
+      "location": "Kitchener",
+      "reference": "P2026-18",
+      "stage": "open official RFP",
+      "deadline": "2026-12-22 14:00 ET",
+      "documented_scope": "Supply three DAF trains and associated equipment",
+      "contact_route": "Official tender portal; questions Dec 15 16:00 ET; paid access may be required",
+      "sources": [
+        "https://regionofwaterloo.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/d55a6180-922f-44f9-b47d-67ca45871e75"
+      ],
+      "project_id": null,
+      "buyer_verified": false,
+      "publication": false
+    },
+    {
+      "sequence": 37,
+      "name": "Clarington corporate facilities study",
+      "location": "Clarington",
+      "reference": "RFP2026-9",
+      "stage": "open official RFP",
+      "deadline": "2026-12-21 14:00 ET",
+      "documented_scope": "Condition, electrical load capacity and decarbonization assessments for 40 facilities",
+      "contact_route": "Toni Anderson, tanderson@clarington.net, 905-623-3379 ext 2210; formal portal",
+      "sources": [
+        "https://clarington.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/af5e1f6f-19d7-4416-9a9a-72e533f22d06",
+        "https://clarington.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/d5c5640a-ba00-45e0-b894-56e1c6a68003"
+      ],
+      "project_id": null,
+      "buyer_verified": false,
+      "publication": false
+    },
+    {
+      "sequence": 38,
+      "name": "Upper Canada DSB mechanical contractors",
+      "location": "Eastern Ontario",
+      "reference": "26-101",
+      "stage": "open official prequalification",
+      "deadline": "2026-12-21 15:00 ET",
+      "documented_scope": "Three-year mechanical contractor prequalification for projects over $100k",
+      "contact_route": "Tender portal; questions Dec 9 noon",
+      "sources": [
+        "https://ucdsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/1f36af28-f306-44fb-9443-6dd8052293a5"
+      ],
+      "project_id": null,
+      "buyer_verified": false,
+      "publication": false
+    },
+    {
+      "sequence": 39,
+      "name": "Brantford Greenwich wastewater pumping station",
+      "location": "Brantford",
+      "reference": "2026-83",
+      "stage": "open official prequalification",
+      "deadline": "2027-01-07 15:00 ET",
+      "documented_scope": "General contractor prequalification for station upgrades",
+      "contact_route": "Tender portal; questions Dec 14 15:00 ET; $43.73 document fee",
+      "sources": [
+        "https://brantford.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/dd25ed6d-f640-4720-9747-f499c1ff935f"
+      ],
+      "project_id": null,
+      "buyer_verified": false,
+      "publication": false
+    },
+    {
+      "sequence": 40,
+      "name": "Lindsay Street North SPS upgrades",
+      "location": "Kawartha Lakes",
+      "reference": "2026-102-CP",
+      "stage": "listed open; deadline via mirror",
+      "deadline": "2027-01-07 11:00 ET",
+      "documented_scope": "Design, labour, equipment and materials for pumping station upgrades",
+      "contact_route": "Official portal; question deadline reportedly passed",
+      "sources": [
+        "https://kawarthalakes.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/c839b003-2245-49e0-a186-b264c7d9a33d",
+        "https://muniserv.ca/rfps/c839b003-2245-49e0-a186-b264c7d9a33d"
+      ],
+      "project_id": null,
+      "buyer_verified": false,
+      "publication": false
+    },
+    {
+      "sequence": 41,
+      "name": "Halton DSB electrical vendor roster",
+      "location": "Halton",
+      "reference": "27-020",
+      "stage": "third-party listing; buyer notice not verified",
+      "deadline": "2027-01-08 14:00 ET",
+      "documented_scope": "Electrical contractor vendor of record",
+      "contact_route": "https://hdsb.bidsandtenders.ca/",
+      "sources": [
+        "https://muniserv.ca/rfps/faa075e0-fdba-4f67-bfad-5997a6ceea8a"
+      ],
+      "project_id": null,
+      "buyer_verified": false,
+      "publication": false
+    },
+    {
+      "sequence": 42,
+      "name": "Halton Belvedere wastewater pumping station",
+      "location": "Halton",
+      "reference": "P-1354-26",
+      "stage": "open official platform index; detail mirror",
+      "deadline": "2027-01-06 14:00 ET",
+      "documented_scope": "Engineering for sanitary storage and overflow",
+      "contact_route": "https://haltonregion.bidsandtenders.ca/",
+      "sources": [
+        "https://opportunities.bidsandtenders.com/?dir=DESC&page=2&pageSize=25&sort=BidHasFee&status=Open",
+        "https://muniserv.ca/rfps/49dcc5c3-86c3-428b-9c8a-4d389a53a312"
+      ],
+      "project_id": null,
+      "buyer_verified": false,
+      "publication": false
+    },
+    {
+      "sequence": 43,
+      "name": "Waterloo St Andrews pumping station",
+      "location": "Cambridge",
+      "reference": "T2026-189",
+      "stage": "open restricted prime tender",
+      "deadline": "2026-12-18 14:00 ET",
+      "documented_scope": "Station upgrades, site work and existing tank demolition",
+      "contact_route": "Portal; prior qualification PQ2026-19 required",
+      "sources": [
+        "https://regionofwaterloo.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/1927521b-53ba-43a9-9fd6-7f2e37ed21ba",
+        "https://www.regionofwaterloo.ca/programs-and-services/water-and-wastewater/projects/st-andrews-storage-and-pumping-station/"
+      ],
+      "project_id": null,
+      "buyer_verified": false,
+      "publication": false
+    },
+    {
+      "sequence": 44,
+      "name": "Oak Valley Health generator controls",
+      "location": "Markham",
+      "reference": "CW31615",
+      "stage": "third-party listing; buyer notice not verified",
+      "deadline": "2027-01-11",
+      "documented_scope": "Turnkey modernization of two standby generator control systems",
+      "contact_route": "Mohawk Medbuy; mandatory site visit reported Dec 9; verify before publishing",
+      "sources": [
+        "https://bidscopeai.com/opportunities/0d736495-3079-49c3-8e0f-ed964a28282d"
+      ],
+      "project_id": null,
+      "buyer_verified": false,
+      "publication": false
+    },
+    {
+      "sequence": 45,
+      "name": "CPXP Sarnia green hydrogen",
+      "location": "Sarnia",
+      "reference": null,
+      "stage": "pre-development funded",
+      "deadline": null,
+      "documented_scope": "100 MW proposed facility; engineering, site investigation and commercial planning",
+      "contact_route": "Wendy Franks CEO; GHD engineering partner; Gen Burgess gen.burgess@canadianptx.com MEDIA ONLY",
+      "sources": [
+        "https://www.ieso.ca/Get-Involved/Innovation/Hydrogen-Innovation-Fund/Projects-Funded",
+        "https://www.sarnialambton.on.ca/news-events/cpxp-awarded-2-3-million-through-ontario-government-hydrogen-innovation-fund-to-advance-100-mw-green-hydrogen-project-in-sarnia"
+      ],
+      "project_id": null,
+      "buyer_verified": false,
+      "publication": false
+    },
+    {
+      "sequence": 46,
+      "name": "GH Power commercial hydrogen hub",
+      "location": "Hamilton",
+      "reference": null,
+      "stage": "funded development",
+      "deadline": null,
+      "documented_scope": "Continuous hydrogen and aluminum oxide production",
+      "contact_route": "David White CEO; purchasing authority not verified",
+      "sources": [
+        "https://www.ieso.ca/Get-Involved/Innovation/Hydrogen-Innovation-Fund/Projects-Funded",
+        "https://ghpower.com/about",
+        "https://ghpower.com/hamilton-production-facility"
+      ],
+      "project_id": null,
+      "buyer_verified": false,
+      "publication": false
+    },
+    {
+      "sequence": 47,
+      "name": "MiWay hydrogen fueling station",
+      "location": "Mississauga",
+      "reference": null,
+      "stage": "funded development",
+      "deadline": null,
+      "documented_scope": "Modular fueling facility serving ten fuel-cell buses with integrated controls and safety systems",
+      "contact_route": "Enbridge prospective supplier registration",
+      "sources": [
+        "https://www.ieso.ca/Get-Involved/Innovation/Hydrogen-Innovation-Fund/Projects-Funded",
+        "https://www.enbridge.com/Work-with-Enbridge/Supplier-Information-Form.aspx"
+      ],
+      "project_id": null,
+      "buyer_verified": false,
+      "publication": false
+    },
+    {
+      "sequence": 48,
+      "name": "Niagara Transit hydrogen diesel retrofit",
+      "location": "Niagara",
+      "reference": null,
+      "stage": "funded development",
+      "deadline": null,
+      "documented_scope": "Convert existing diesel buses to dual-fuel operation",
+      "contact_route": "Niagara Region procurement services",
+      "sources": [
+        "https://www.ieso.ca/Get-Involved/Innovation/Hydrogen-Innovation-Fund/Projects-Funded",
+        "https://www.nrtransit.ca/about-niagara-transit/policies-and-by-laws/"
+      ],
+      "project_id": null,
+      "buyer_verified": false,
+      "publication": false
+    },
+    {
+      "sequence": 49,
+      "name": "Quantum Technology zero boil-off hydrogen delivery",
+      "location": "Waterloo project; site to verify",
+      "reference": null,
+      "stage": "funded prototype",
+      "deadline": null,
+      "documented_scope": "Full-scale modular prototype for liquid hydrogen storage and transfer",
+      "contact_route": "Company contact; buyer not verified",
+      "sources": [
+        "https://www.ieso.ca/Get-Involved/Innovation/Hydrogen-Innovation-Fund/Projects-Funded",
+        "https://quantum-technology.com/contact/"
+      ],
+      "project_id": null,
+      "buyer_verified": false,
+      "publication": false
+    },
+    {
+      "sequence": 50,
+      "name": "Ford Oakville retooling and stamping plant",
+      "location": "Oakville",
+      "reference": null,
+      "stage": "assembly production launched Nov 20; stamping package status unknown",
+      "deadline": null,
+      "documented_scope": "Super Duty assembly retooling and new stamping plant; maintenance and further packages to investigate",
+      "contact_route": "Ford Supplier Portal",
+      "sources": [
+        "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-announces-major-investment-in-ford-motor-company-of-canada-that-will-strengthen-auto-manufacturing-in-ontario-and-canada.html",
+        "https://www.fromtheroad.ford.com/ca/en/articles/2026/oakville-transformation-strengthens-canadian-manufacturing",
+        "https://fsp.portal.covisint.com/ford_en_US/"
+      ],
+      "project_id": null,
+      "buyer_verified": false,
+      "publication": false
+    }
+  ]
+}
