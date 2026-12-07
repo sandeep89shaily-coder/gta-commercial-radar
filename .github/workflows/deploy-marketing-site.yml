@@ -50,6 +50,7 @@ jobs:
       - name: Validate static website assets and approved five-day public feed
         run: |
           python3 -m unittest discover -s tests -p test_marketing_website.py
+          python3 -m unittest discover -s tests -p test_lifecycle_public_review.py
           python3 -m unittest discover -s tests -p test_public_opportunities_website.py
           python3 website/validate_public_feed.py
       - name: Assemble public assets without the local editorial publisher
