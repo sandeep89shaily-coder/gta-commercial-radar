@@ -1146,6 +1146,16 @@
       "id": "LC-229",
       "name": "Barocco Coffee processing automation",
       "location": "Mississauga, Ontario"
+    },
+    {
+      "id": "LC-230",
+      "name": "BWXT Canada Cambridge manufacturing expansion",
+      "location": "Cambridge, Ontario"
+    },
+    {
+      "id": "LC-231",
+      "name": "Atlas Engineered Products — Clinton Building Components automation facility",
+      "location": "Vanastra / Clinton, Ontario"
     }
   ]
 }

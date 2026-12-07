@@ -137,6 +137,16 @@
         "lifecycle:LC-003": "81e3f909cec8052652074f4b58d2aa3fd26c25ec93c08264f6699c580e69124f",
         "lifecycle:LC-006": "508338203295f8ec9a9adfe3f58b8f749fa81d2c94d60c50672e6ff84f0b6866"
       }
+    },
+    {
+      "snapshot": "release-2026-12-07-three-manufacturing",
+      "archive_approved_on": "2026-12-07",
+      "archive_reviewer": "ComIntel operator directed permanent publication",
+      "record_digests": {
+        "lifecycle:LC-230": "3eda326c5cf8db5140963e62054de42faee221a8656bd28a9a6013ff5a3d9a20",
+        "lifecycle:LC-004": "5aac80e651cb0575a70db9c01f786489b9fac4c1e1a7115a6d7c7e1492b1fc66",
+        "lifecycle:LC-231": "72b9e47278b1339703db41a9f1117d00e281361b77c7db070c34af063cea7dde"
+      }
     }
   ],
   "revoked_record_ids": []

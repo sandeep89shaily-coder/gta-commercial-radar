@@ -5,10 +5,10 @@
     {
       "id": "waterloo-tender:p2026-18",
       "source_url": "https://regionofwaterloo.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/d55a6180-922f-44f9-b47d-67ca45871e75",
-      "corroboration": "Three DAF trains and associated equipment.",
+      "corroboration": "https://opportunities.bidsandtenders.com/?dir=DESC&page=23&pageSize=25&sort=BidType&status=Open",
       "contact_source_url": "https://www.regionofwaterloo.ca/business-and-development/bids-and-tenders/",
       "observed_facts": "Purchase of three dissolved air flotation trains and associated equipment for Mannheim WTP. Questions due December 15 at 4 p.m. Eastern. Original issue date corroborated through the platform-wide public bid listing.",
-      "limitation": "Independent factual notes, no source text or images copied; no access to secured bid documents; no named purchasing authority or unawarded package inferred."
+      "limitation": "Independent factual notes, no source text or images copied; no access to secured bid documents; no named purchasing authority or unawarded package inferred. Evidence metadata corrected: equipment counts are not corroboration URLs."
     },
     {
       "id": "peel-tender:2026-656t",
@@ -21,18 +21,18 @@
     {
       "id": "guelph-tender:26-109",
       "source_url": "https://guelph.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/95b0ce5f-9490-49e1-859f-f0b85f41763d",
-      "corroboration": "50 design locations.",
+      "corroboration": null,
       "contact_source_url": "https://guelph.ca/business/bids-and-tenders/",
       "observed_facts": "Engineering design for watermain infrastructure improvements at 50 sites, including contract administration and inspections. Anticipated work completion November 2028; questions close December 10 at noon. This is consulting procurement, not a current construction-material supply order.",
-      "limitation": "Independent factual notes, no source text or images copied; no access to secured bid documents; no named purchasing authority or unawarded package inferred."
+      "limitation": "Independent factual notes, no source text or images copied; no access to secured bid documents; no named purchasing authority or unawarded package inferred. Evidence metadata corrected: equipment counts are not corroboration URLs."
     },
     {
       "id": "niagara-tender:2026-rfp-159",
       "source_url": "https://niagararegion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/de47b0fe-62d1-43e4-8be8-f89ec0d7d963",
-      "corroboration": "40,000–60,000 assets targeted for data verification; not all require replacement.",
+      "corroboration": null,
       "contact_source_url": "https://www.niagararegion.ca/business/fpr/eft-contact-update.aspx",
       "observed_facts": "Twelve-month industrial asset management assignment: validate data for approximately 40,000–60,000 assets, field inspections and condition assessments, with recommendations for repair, replacement and maintenance. Question deadline passed December 1. Future replacement orders are not confirmed.",
-      "limitation": "Independent factual notes, no source text or images copied; no access to secured bid documents; no named purchasing authority or unawarded package inferred."
+      "limitation": "Independent factual notes, no source text or images copied; no access to secured bid documents; no named purchasing authority or unawarded package inferred. Evidence metadata corrected: equipment counts are not corroboration URLs."
     },
     {
       "id": "kawartha-tender:2026-102-cp",
