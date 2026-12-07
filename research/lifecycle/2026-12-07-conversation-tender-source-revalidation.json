@@ -1,0 +1,58 @@
+{
+  "schema": "comintel.lifecycle-tender-review.v1",
+  "review_date": "2026-12-07",
+  "publication": false,
+  "notes": "Identity reconciliation is separate from source verification. Individual equipment orders, named buyers and eligibility details are not established; paid documents not accessed. Recheck status before any release.",
+  "records": [
+    {
+      "ordinal": 77,
+      "owner": "Region of Peel",
+      "reference": "2026-275T",
+      "title": "Peel Curing Facility and Heart Lake Community Recycling Centre pumping station upgrades",
+      "status": "OPEN",
+      "closing": "2026-12-18T12:00:00-05:00",
+      "question_deadline": "2026-12-14T12:00:00-05:00",
+      "scope": "Pumping station upgrades at two facilities while maintaining operations",
+      "phone": "905-791-7800",
+      "email": "procurement@peelregion.ca",
+      "source": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ede7a570-df40-40b7-9027-a2aa02eb1cc5",
+      "primary_source_verified": true
+    },
+    {
+      "ordinal": 95,
+      "owner": "City of Belleville",
+      "reference": "ES-2026-12 T-19-26",
+      "title": "Symington sewage pump station replacement",
+      "status": "OPEN",
+      "closing": "2026-12-14T13:00:00-05:00",
+      "question_deadline": "2026-12-03T16:30:00-05:00",
+      "scope": "Sewage pumping station replacement; detailed specifications and site meeting conditions not available on public summary",
+      "source": "https://belleville.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/fee741f7-2024-4775-8735-6017f03f92fb",
+      "primary_source_verified": true
+    },
+    {
+      "ordinal": 96,
+      "owner": "Region of Waterloo",
+      "reference": "T2026-189",
+      "title": "St. Andrews pump station upgrades",
+      "status": "OPEN_PREQUALIFIED_CONTRACTORS",
+      "closing": "2026-12-18T14:00:59-05:00",
+      "question_deadline": "2026-12-11T16:00:00-05:00",
+      "scope": "Pump station upgrades, site works and demolition of Standpipe 2; under PQ2026-19",
+      "source": "https://regionofwaterloo.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/1927521b-53ba-43a9-9fd6-7f2e37ed21ba",
+      "primary_source_verified": true
+    },
+    {
+      "ordinal": 98,
+      "owner": "Halton Region",
+      "reference": "S-2689B-A-26",
+      "title": "Halton Hills No. 4 wastewater pumping station general contractor prequalification",
+      "status": "SECONDARY_SOURCE_ONLY",
+      "scope": "General contractor prequalification, not a construction award or machinery order",
+      "source": "https://haltonregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/99901a14-3199-4454-957c-f3b3af4af3b5",
+      "secondary_source": "https://muniserv.ca/rfps/99901a14-3199-4454-957c-f3b3af4af3b5",
+      "primary_source_verified": false,
+      "limitation": "Official tender detail inaccessible; do not publish as verified live tender."
+    }
+  ]
+}
