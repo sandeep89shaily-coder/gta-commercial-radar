@@ -136,5 +136,44 @@ class WebsiteTests(unittest.TestCase):
         self.assertNotIn("@submit", html)
 
 
+
+    def test_archive_keeps_dated_project_urls_without_reopening_expired_bids(self):
+        import datetime as dt
+        import json
+        import sys
+        import tempfile
+        from unittest.mock import patch
+        sys.path.insert(0, str(ROOT))
+        try:
+            import build_seo_pages as seo
+        finally:
+            sys.path.remove(str(ROOT))
+        fresh = {"id":"fresh", "title":"Fresh research", "city":"Ottawa",
+                 "scope":"New facility", "source_date":"2026-12-05",
+                 "stage":"Planning", "source_url":"https://example.org/fresh"}
+        old = {"id":"old", "title":"Expired research", "city":"Ottawa",
+               "scope":"Historical equipment tender", "source_date":"2026-11-20",
+               "stage":"Open public prime tender", "bid_deadline":"2026-12-01",
+               "source_url":"https://example.org/old"}
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "data").mkdir()
+            (root / "data" / "opportunities.json").write_text(
+                json.dumps({"records":[fresh,old], "minimum_records":50}), encoding="utf-8")
+            out = root / "out"
+            with patch.object(seo, "ROOT", root), patch.object(seo, "validate_publication"):
+                paths = seo.generate(out, dt.date(2026,12,6))
+            self.assertIn(seo.project_path(old), paths)
+            self.assertIn(seo.project_path(fresh), paths)
+            self.assertIn("project-archive.html", paths)
+            self.assertIn("Historical research:", (out / seo.project_path(old)).read_text(encoding="utf-8"))
+            archive = (out / "project-archive.html").read_text(encoding="utf-8")
+            self.assertIn(seo.project_path(old), archive)
+            self.assertNotIn(seo.project_path(fresh), archive)
+            city = (out / "cities/ottawa.html").read_text(encoding="utf-8")
+            self.assertIn(seo.project_path(fresh), city)
+            self.assertNotIn(seo.project_path(old), city)
+            self.assertIn(seo.project_path(old), (out / "sitemap.xml").read_text(encoding="utf-8"))
+
 if __name__ == "__main__":
     unittest.main()
