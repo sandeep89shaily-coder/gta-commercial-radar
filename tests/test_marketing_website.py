@@ -168,8 +168,8 @@ class WebsiteTests(unittest.TestCase):
             self.assertIn("project-archive.html", paths)
             self.assertIn("project-lifecycles.html", paths)
             lifecycle = (out / "project-lifecycles.html").read_text(encoding="utf-8")
-            self.assertIn(seo.project_path(old), lifecycle)
-            self.assertIn(seo.project_path(fresh), lifecycle)
+            self.assertNotIn(seo.project_path(old), lifecycle)
+            self.assertNotIn(seo.project_path(fresh), lifecycle)
             self.assertIn("Historical research:", (out / seo.project_path(old)).read_text(encoding="utf-8"))
             archive = (out / "project-archive.html").read_text(encoding="utf-8")
             self.assertIn(seo.project_path(old), archive)
@@ -179,6 +179,33 @@ class WebsiteTests(unittest.TestCase):
             self.assertNotIn(seo.project_path(old), city)
             self.assertIn(seo.project_path(old), (out / "sitemap.xml").read_text(encoding="utf-8"))
 
+
+    def test_lifecycle_dossiers_show_identity_contacts_and_dated_history(self):
+        import sys
+        sys.path.insert(0, str(ROOT))
+        try:
+            import build_seo_pages as seo
+        finally:
+            sys.path.remove(str(ROOT))
+        row = {"id":"infrastructure-ontario:north-york-general-patient-care-tower-selection",
+               "company":"North York General / EllisDon", "title":"Patient care tower",
+               "city":"Toronto","source_date":"2026-11-30","stage":"Design team selected",
+               "scope":"Design and construction planning","source_url":"https://example.org/project",
+               "public_contact":"Project manager — business@example.org",
+               "contact_source_url":"https://example.org/contact",
+               "supplier_follow_up":"Track procurement packages"}
+        tender = {**row, "id":"tender","title":"Do not include tender","bid_deadline":"2026-12-20"}
+        result = seo.lifecycle_dossiers([row,tender], {row["id"]})
+        for expected in ("North York General / EllisDon","business@example.org","2025-01-06",
+                         "2026-11-30","Track procurement packages","Contact source"):
+            self.assertIn(expected, result)
+        self.assertNotIn("Do not include tender",result)
+        self.assertNotIn("business@example.org",seo.lifecycle_dossiers([row],set()))
+        newer = {**row, "id":"newer", "company":"Recent Factory Expansion",
+                 "source_date":"2026-12-06", "title":"New equipment milestone"}
+        ordered = seo.lifecycle_dossiers([row,newer], {row["id"],newer["id"]})
+        self.assertLess(ordered.index("Recent Factory Expansion"),
+                        ordered.index("North York General / EllisDon"))
 
     def test_persistent_archive_retention_and_revocation(self):
         import datetime as dt
