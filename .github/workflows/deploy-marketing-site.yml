@@ -18,6 +18,7 @@ on:
       - 'website/lifecycle_examples.html'
       - 'website/project_archive.py'
       - 'editorial/project_archive/**'
+      - 'editorial/lifecycle-tracking-index.json'
       - 'website/evergreen_guides.py'
       - 'tests/test_marketing_website.py'
       - 'website/seo.css'

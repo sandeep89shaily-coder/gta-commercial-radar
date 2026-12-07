@@ -213,6 +213,30 @@ class WebsiteTests(unittest.TestCase):
         ordered = seo.lifecycle_dossiers([row,newer], {row["id"],newer["id"]})
         self.assertLess(ordered.index("Recent Factory Expansion"),
                         ordered.index("North York General / EllisDon"))
+        tracker = {"id":"LC-100","name":"Ferrero","location":"Brantford"}
+        mixed = seo.lifecycle_dossiers([row],{row["id"]},tracking=[tracker])
+        self.assertIn('data-kind="tracking"',mixed)
+        self.assertIn('data-date=""',mixed)
+        self.assertIn("Ferrero",mixed)
+        self.assertIn("Tracking only",mixed)
+        self.assertIn("Brantford",mixed)
+        self.assertLess(mixed.index("North York General / EllisDon"),mixed.index("Ferrero"))
+
+    def test_full_tracking_register_and_safe_projection(self):
+        import sys
+        sys.path.insert(0,str(ROOT))
+        try:
+            import build_seo_pages as seo
+        finally:
+            sys.path.remove(str(ROOT))
+        rows = seo.load_tracking_index(ROOT.parent / "editorial/lifecycle-tracking-index.json")
+        self.assertTrue({f"LC-{i:03d}" for i in range(1,230)} <= {r["id"] for r in rows})
+        self.assertTrue(all(set(r)=={"id","name","location"} for r in rows))
+        rendered = seo.lifecycle_dossiers([],set(),tracking=rows)
+        self.assertEqual(rendered.count('data-kind="tracking"'),len(rows))
+        self.assertIn("Brentwood Classics",rendered)
+        self.assertIn("Ferrero",rendered)
+        self.assertIn("Barocco Coffee",rendered)
 
     def test_persistent_archive_retention_and_revocation(self):
         import datetime as dt
