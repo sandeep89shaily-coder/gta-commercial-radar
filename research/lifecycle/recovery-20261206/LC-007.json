@@ -1,0 +1,15 @@
+{
+  "id": "LC-007",
+  "name": "Generation Mining Marathon",
+  "status": "RECOVERED_CHAT_NOTES_UNVERIFIED",
+  "review_date": null,
+  "publication": false,
+  "completed": false,
+  "note": "Reported Ausenco EPCM and Metso awards; verify current secondary packages",
+  "source_urls_to_reopen": [],
+  "missing": [
+    "current original-source verification",
+    "named purchasing contact",
+    "open package verification"
+  ]
+}
