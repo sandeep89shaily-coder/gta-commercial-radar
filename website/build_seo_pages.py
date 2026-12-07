@@ -74,6 +74,16 @@ def cards(rows):
 # Explicit editorial histories for exact approved record IDs. Dates are source
 # events, not inferred dates or automated private-register identity matches.
 LIFECYCLE_HISTORY = {
+    "lifecycle:LC-227": [
+        ("2026-09-24", "EllisDon appointed general contractor", "https://www.st-thomas.org/megasite/powerco-advances-st-thomas-gigafactory-with-ellisdon-appointment-and-phased-development-approach"),
+    ],
+    "lifecycle:LC-007": [
+        ("2026-11-24", "Major long-lead commitments exceeded CAD 500 million", "https://genmining.com/news/2026/generation-mining-secures-all-major-long-lead-equi-21206/"),
+        ("2026-11-27", "Convertible note financing closed", "https://genmining.com/news/2026/generation-mining-completes-100-million-convertible-note-offering/"),
+    ],
+    "lifecycle:LC-189": [
+        ("2026-07-29", "Advanced exploration surface construction approximately 93% complete; detailed engineering approximately 50%", "https://kinrossworld.kinross.com/English/news-and-investors/news-releases/press-release-details/2026/Kinross-reports-strong-2026-second-quarter-results/default.aspx"),
+    ],
     "ontario-ero:026-0249": [
         ("2026-12-03", "Broader-site gas connection upgrade completed; facility equipment did not require changes", "https://www.stockwatch.com/News/Item/Z-C!YES-3890988/C/YES"),
         ("2026-12-04", "Air approval amendment published", "https://ero.ontario.ca/notice/026-0249"),
