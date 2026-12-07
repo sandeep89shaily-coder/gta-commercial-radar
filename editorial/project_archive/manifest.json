@@ -106,6 +106,21 @@
         "lifecycle:LC-189": "7f663b273c3f6cb7a724abca04ca5ca1b7e57f0d47fe15abad01145a1e077fc3",
         "lifecycle:LC-211": "94e76ff5ecced60a5b9da43fc4cf3ebf5a10bc366c2decac3828686981cdbe64"
       }
+    },
+    {
+      "snapshot": "release-2026-12-07-eight-lifecycle-profiles",
+      "archive_approved_on": "2026-12-07",
+      "archive_reviewer": "ComIntel operator directed permanent lifecycle publication",
+      "record_digests": {
+        "lifecycle:LC-165": "36702cee4be921a73eaaa94b034db7ac95d9ae86a26134a7562e3442dc846c2c",
+        "lifecycle:LC-164": "1240107a4714f5abc44f27e02f8c8898fb6e334e1a24236558c070d5ee62b746",
+        "lifecycle:LC-144": "99745d3ca786b192fbe16f1a8e4a0236e84fc74e431bb94713a4e1bff3113eb9",
+        "lifecycle:LC-101": "1179b7f2f74e5897a5f46efdcd1bb115bab0953d33f381fd41aafcd829832ef2",
+        "lifecycle:LC-195": "3c5f31124bdfb89053b305890672cb5e1a9a0e107fc0863c8ddf0878618bd274",
+        "lifecycle:LC-226": "2dc57522610b0ceb2c1f771fa21faed331039ea304ec17574be5eaab72c5a543",
+        "lifecycle:LC-228": "10f4577e3840348d4130ec707ac0ca73a7803269f45b9bb61e7b5192cf99c3b7",
+        "lifecycle:LC-229": "9fdefd9f93b3bca6234c74a10db9ae771044430dae524ac765fd8f60b7f174ca"
+      }
     }
   ],
   "revoked_record_ids": []
