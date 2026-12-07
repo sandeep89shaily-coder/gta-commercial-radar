@@ -1,0 +1,281 @@
+{
+  "capture_type": "Original-source observations, independently paraphrased; raw publisher works not redistributed",
+  "captured_at": "2026-12-04T14:58:58+00:00",
+  "records": [
+    {
+      "record_id": "ontario-ero:026-0100",
+      "source_url": "https://ero.ontario.ca/notice/026-0100",
+      "source_response_sha256": "896c470ba40dfb3ec785c41fb4ad59bcaded5b482a4c00b17687418155084cf2",
+      "observations": {
+        "source_url": "https://ero.ontario.ca/notice/026-0100",
+        "source_project_id": "ERO 026-0100",
+        "address": "291 North Service Road",
+        "scope": "The approval covers a proposed hot-mix asphalt plant. Reviewed equipment categories include aggregate handling and transfer conveyors, silos, storage tanks, a heated rotary drum and a baghouse. The City’s planning record identifies a 232 m² operations building. No installation schedule or available equipment package was confirmed.",
+        "source_date": "2026-12-03",
+        "date_basis": "ERO decision posting date",
+        "stage": "Air and noise approval issued; plant proposed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.burlington.ca/news-and-notices/posts/current-development-projects/king-paving-construction-ltd-291-north-service-rd/",
+      "map_source_url": "https://ero.ontario.ca/notice/026-0100",
+      "supporting_documents": []
+    },
+    {
+      "record_id": "ontario-ero:026-0180",
+      "source_url": "https://ero.ontario.ca/notice/026-0180",
+      "source_response_sha256": "be3c5b2fdaf78cd4586769fe471b22970d2ac08db3dc24526d459fb5de8f0d2e",
+      "observations": {
+        "source_url": "https://ero.ontario.ca/notice/026-0180",
+        "source_project_id": "ERO 026-0180 / licence 5125",
+        "address": "Ryckman Pit No. 1, approximately 1.1 km west-southwest of Jaffa",
+        "scope": "Ontario increased the permitted extraction ceiling from 300,000 to 500,000 tonnes per calendar year. This changes permitted capacity; it does not establish expected production, new machinery orders or hauling awards.",
+        "source_date": "2026-12-03",
+        "date_basis": "ERO decision posting date; approval issued November 26",
+        "stage": "Aggregate licence amended",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://j-aar.com/contact",
+      "map_source_url": "https://ero.ontario.ca/notice/026-0180",
+      "supporting_documents": []
+    },
+    {
+      "record_id": "ontario-ero:026-1247",
+      "source_url": "https://ero.ontario.ca/notice/026-1247",
+      "source_response_sha256": "5e04481f2dbdb1d663285095f5ba1c952ef50bac5e53ec51352909d6cad480f2",
+      "observations": {
+        "source_url": "https://ero.ontario.ca/notice/026-1247",
+        "source_project_id": "ERO 026-1247 / 1000486448",
+        "address": "Chester and Yeo townships, approximately 20 km southwest of Gogama",
+        "scope": "IAMGOLD applied for temporary construction dewatering from four ponds to support tailings dam work at a mine. The filing is a water permit proposal, not a pump or contractor solicitation. The regulator’s comment period runs to January 1, 2027.",
+        "source_date": "2026-12-02",
+        "date_basis": "ERO proposal posting date",
+        "stage": "Water-taking permit proposed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.cotegold.ca/en/contact-us",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1247",
+      "supporting_documents": []
+    },
+    {
+      "record_id": "ontario-ero:026-1123",
+      "source_url": "https://ero.ontario.ca/notice/026-1123",
+      "source_response_sha256": "ca590d881af14df127801fef14d1ec7afe483d08b010f0a0e4a2aac04c5575a8",
+      "observations": {
+        "source_url": "https://ero.ontario.ca/notice/026-1123",
+        "source_project_id": "ERO 026-1123 / PR-26-000186",
+        "address": "Guibord and Hislop townships east of Timmins",
+        "scope": "Published approval covers mechanized exploration, including surface stripping, drilling, line cutting and certain geophysical survey work. No mobilization date or drilling contractor was confirmed.",
+        "source_date": "2026-11-30",
+        "date_basis": "ERO permit decision posting date",
+        "stage": "Early exploration permit issued",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://ero.ontario.ca/notice/026-1123",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1123",
+      "supporting_documents": []
+    },
+    {
+      "record_id": "ontario-ero:026-1256",
+      "source_url": "https://ero.ontario.ca/notice/026-1256",
+      "source_response_sha256": "4dcd8a0eafbe3529ebd4fa24c926e3cb69bbd15d689de56bef38141a60122fbf",
+      "observations": {
+        "source_url": "https://ero.ontario.ca/notice/026-1256",
+        "source_project_id": "ERO 026-1256 and 026-1257",
+        "address": "Sawbill Bay / Finlayson Lake area northeast of Atikokan",
+        "scope": "Two adjoining claim-group notices describe proposed mechanized exploration drilling. The site marker represents the first application only. The applications do not show a drilling award or an open supplier request.",
+        "source_date": "2026-12-03",
+        "date_basis": "ERO proposal posting date",
+        "stage": "Exploration permits proposed; not yet issued",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://ero.ontario.ca/notice/026-1256",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1256",
+      "supporting_documents": [
+        {
+          "url": "https://ero.ontario.ca/notice/026-1257"
+        }
+      ]
+    },
+    {
+      "record_id": "peel-tender:2026-668t",
+      "source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/05681a60-08a2-4e87-b39f-2b6796d40512",
+      "source_response_sha256": "8de998deaf891d5cb8a2863e42b44a2b510aa2e67cbbc8dd2dd8fa97ba208c14",
+      "observations": {
+        "source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/05681a60-08a2-4e87-b39f-2b6796d40512",
+        "source_project_id": "2026-668T / project 25437",
+        "address": "2590 Rugby Road",
+        "scope": "Peel is seeking a qualified contractor to replace apartment fan-coil units at Castlebrook. Confirm unit counts, eligibility and the nonmandatory site-visit time directly in the current tender documents.",
+        "source_date": "2026-12-02",
+        "date_basis": "Peel public tender publication date",
+        "stage": "Open public tender",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://peelregion.ca/business/procurement/procurement-process",
+      "map_source_url": "https://www.apartments.com/the-castlebrooke-mississauga-on/fgyzwsv/",
+      "supporting_documents": []
+    },
+    {
+      "record_id": "london-tender:rft-2026-404",
+      "source_url": "https://london.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/bd7a89d2-f9b8-42e3-9b70-1ab6183fd361",
+      "source_response_sha256": "5fdffbf800d78d5d51cc1df0484b9269fe4fb68933b91eefe9688fc85db07fce",
+      "observations": {
+        "source_url": "https://london.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/bd7a89d2-f9b8-42e3-9b70-1ab6183fd361",
+        "source_project_id": "RFT-2026-404",
+        "address": "3502 Manning Drive",
+        "scope": "The City is tendering rehabilitation of three leachate maintenance holes at the W12A landfill. Work covers removal of existing coatings and equipment, concrete repairs, recoating and replacement piping.",
+        "source_date": "2026-12-03",
+        "date_basis": "City of London public tender publication date",
+        "stage": "Open public tender",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://london.ca/business-development/procurement-supply",
+      "map_source_url": "https://pollution-waste.canada.ca/sradapi/v2/npri/Details/ReportPdf?language=4105&npriId=5790&reportYear=2023",
+      "supporting_documents": []
+    },
+    {
+      "record_id": "york-tender:rftc-1313-24",
+      "source_url": "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/f3471e90-918e-45b4-9000-bfa1b8a37050",
+      "source_response_sha256": "6ce44dd0bc272c62aaaa6f1d5673cb7cd5e034b1ea0d0d35c79019a11a033f32",
+      "observations": {
+        "source_url": "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/f3471e90-918e-45b4-9000-bfa1b8a37050",
+        "source_project_id": "RFTC-1313-24",
+        "address": "17150 Yonge Street, P1 level",
+        "scope": "The Region is tendering expansion of the vaccine depot on level P1. The notice requires qualifying occupational health and safety certification and a digital bond of at least 10% of the bid subtotal. Equipment supply responsibilities should be checked in the tender documents.",
+        "source_date": "2026-12-01",
+        "date_basis": "York Region public tender publication date",
+        "stage": "Open public construction tender",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/f3471e90-918e-45b4-9000-bfa1b8a37050",
+      "map_source_url": "https://ww4.yorkmaps.ca/locateit/AddressDirectory/Newmarket/Yonge-Street/17150.html",
+      "supporting_documents": []
+    },
+    {
+      "record_id": "halton-tender:t-289-26",
+      "source_url": "https://haltonregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/8399d4d1-c237-4885-a0e6-5992c1a7b835",
+      "source_response_sha256": "bc182731aeed10a67be16ac59717b6d7336ef315bba1b12c45b78089d816f5fc",
+      "observations": {
+        "source_url": "https://haltonregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/8399d4d1-c237-4885-a0e6-5992c1a7b835",
+        "source_project_id": "T-289-26",
+        "address": "Multiple long-term care homes; delivery sites in tender documents",
+        "scope": "Halton Region has advertised kitchen equipment procurement for its long-term care homes. Equipment configurations, quantities, any installation responsibilities and delivery sites require the bid documents.",
+        "source_date": "2026-12-03",
+        "date_basis": "Halton Region public tender publication date",
+        "stage": "Open public equipment tender",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://haltonregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/8399d4d1-c237-4885-a0e6-5992c1a7b835",
+      "map_source_url": null,
+      "supporting_documents": []
+    },
+    {
+      "record_id": "peel-tender:2026-210t",
+      "source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/cd13a746-66ba-4255-932e-8b31c61a672d",
+      "source_response_sha256": "b001efe735b5e550c83469411d1964f0fc458e4e6fe83a69ab171837fb3d104f",
+      "observations": {
+        "source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/cd13a746-66ba-4255-932e-8b31c61a672d",
+        "source_project_id": "2026-210T / project 23-2465",
+        "address": "Spring Creek trunk sewer in Brampton; work limits in tender documents",
+        "scope": "Peel has advertised construction services for rehabilitation of the Spring Creek trunk sewer. Confirm work limits, method, access and technical requirements in the bid package.",
+        "source_date": "2026-11-30",
+        "date_basis": "Peel public tender publication date",
+        "stage": "Open public construction tender",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://peelregion.ca/business/procurement/procurement-process",
+      "map_source_url": null,
+      "supporting_documents": []
+    },
+    {
+      "record_id": "canadabuys:cb-66-94748913",
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-66-94748913",
+      "source_response_sha256": "118b7328c57319e853f5c78b6a0ac56d7ba346508705478963ed0a1d737013bb",
+      "observations": {
+        "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-66-94748913",
+        "source_project_id": "5P468-26-0304/A / amendment 002",
+        "address": "305 Ricardo Street",
+        "scope": "Parks Canada is tendering an expanded and accessible washroom renovation at Navy Hall. The work includes building, plumbing, ventilation and electrical trades. Amendment 002 updated the solicitation and identifies the current closing date; use its bid submission instructions. Amendment 002 confirms completion by March 26, 2027.",
+        "source_date": "2026-12-03",
+        "date_basis": "CanadaBuys amendment 002 date; original notice November 20",
+        "stage": "Open public tender; amendment issued",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://canadabuys.canada.ca/sites/default/files/webform/tender_notice/114208/amdt-2-itt---ipp---2-env---5p468-26-0304a---en.pdf",
+      "map_source_url": "https://www.hmdb.org/m.asp?m=283340",
+      "supporting_documents": [
+        {
+          "url": "https://canadabuys.canada.ca/sites/default/files/webform/tender_notice/114208/amdt-2-itt---ipp---2-env---5p468-26-0304a---en.pdf",
+          "sha256": "46ae58555de7928f3259cfffe91f3ce5c1f26e84f6588c0be30a03c95bcf232f"
+        }
+      ]
+    },
+    {
+      "record_id": "canadabuys:cb-776-64300264",
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-776-64300264",
+      "source_response_sha256": "7fc0ab962770b0a5bae26b21077b38d5c2358fc2a3987a2ee2e35401837557b0",
+      "observations": {
+        "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-776-64300264",
+        "source_project_id": "NCC-DC-001-RFSQ / cb-776-64300264",
+        "address": "Rockcliffe Parkway Bridge and Kichi Zībī Mīkan Richmond Road Overpass",
+        "scope": "The NCC is prequalifying contractors for two separate later invitation-only bridge rehabilitation solicitations. No bid price or construction award is part of this qualification round.",
+        "source_date": "2026-12-03",
+        "date_basis": "CanadaBuys qualification notice publication date",
+        "stage": "Open prequalification; construction not being awarded",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-776-64300264",
+      "map_source_url": null,
+      "supporting_documents": []
+    },
+    {
+      "record_id": "durham-tender:nrfp-1102-2026",
+      "source_url": "https://durham.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/663457f5-5c01-4591-9f48-c92b5334e650",
+      "source_response_sha256": "462fee6ff0d06e139a00640632658f6606476d023c10a3f23645db9ea7783323",
+      "observations": {
+        "source_url": "https://durham.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/663457f5-5c01-4591-9f48-c92b5334e650",
+        "source_project_id": "NRFP-1102-2026 / RFPQ-1098-2026",
+        "address": "590 and 600 Oshawa Boulevard North",
+        "scope": "Deep energy retrofit of Hillsdale Estates and Hillsdale Terraces. The notice limits eligibility to Blackstone Energy Services, Ainsworth, Ecosystem Energy Services, ENGIE/Equans and Siemens Canada. No downstream trade package is confirmed.",
+        "source_date": "2026-12-03",
+        "date_basis": "Durham Region public tender publication date",
+        "stage": "Restricted procurement; prequalified respondents only",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.durham.ca/en/resources/Companies-Disqualified-from-Subcontracting-on-Region-of-Durham-Contracts.pdf",
+      "map_source_url": "https://mapcarta.com/W96742420",
+      "supporting_documents": []
+    },
+    {
+      "record_id": "ldcsb-tender:rft-2026-39",
+      "source_url": "https://ldcsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/32b31293-3684-45f1-99c5-00eb580460d8",
+      "source_response_sha256": "2139c9c1bd01016b62ced31907cd3fdbe0b56fc4a1955cb7cf6c2c07b3cbbdd2",
+      "observations": {
+        "source_url": "https://ldcsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/32b31293-3684-45f1-99c5-00eb580460d8",
+        "source_project_id": "RFT 2026-39",
+        "address": "1655 Ernest Avenue",
+        "scope": "Rooftop HVAC units are to be replaced at Sir Arthur Carty Catholic School. Mechanical bidders must meet the prior qualification requirement; the notice lists a mandatory Dec. 10 site visit. Check official addenda for requirements.",
+        "source_date": "2026-12-02",
+        "date_basis": "School board tender publication date",
+        "stage": "Restricted tender; prequalified mechanical contractors only",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://ldcsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/32b31293-3684-45f1-99c5-00eb580460d8",
+      "map_source_url": "https://mapcarta.com/W746512812",
+      "supporting_documents": []
+    }
+  ]
+}

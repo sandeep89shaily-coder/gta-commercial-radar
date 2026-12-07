@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-01",
+  "kind": "Factual editorial source review notes; municipal data from operator-supplied Dec 1 collector archive; not verbatim publisher captures",
+  "archive": "GTA_RADAR_RESULTS_2026-12-01_090648.zip",
+  "municipal_input": "GTA_RADAR_FRESH_GENERAL_RESEARCH_ALL.csv",
+  "rows": [
+    {
+      "id": "feddev-20261130:equispheres",
+      "source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/twenty-five-businesses-and-organizations-in-ottawa-and-the-surrounding-area-receive-support-to-scale-commercialize-and-grow.html",
+      "scope": "Increase output of advanced metal powders for industrial applications. Investigate powder-handling systems, process utilities, electrical upgrades and quality-control instruments; quantities and purchase orders not disclosed.",
+      "address": "500 Palladium Drive, Suite 4100, Kanata (business address; installation site unconfirmed)",
+      "stage": "Funding announced; procurement status unconfirmed",
+      "contact": "Kevin Nicholds, President/CEO (federal lobby registry); company switchboard 613-903-5855; purchasing contact not confirmed.",
+      "contact_source": "https://equispheres.com/contact/",
+      "additional_source": "https://lobbycanada.gc.ca/app/secure/ocl/lrs/do/vwRg?cno=388502&regId=998092"
+    },
+    {
+      "id": "feddev-20261130:celebright",
+      "source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/twenty-five-businesses-and-organizations-in-ottawa-and-the-surrounding-area-receive-support-to-scale-commercialize-and-grow.html",
+      "scope": "Establish Canadian production of LED light strings. Potential assembly, inspection and electrical-test equipment; factory layout and suppliers not announced.",
+      "address": "Ottawa/Kanata; manufacturing street address unconfirmed",
+      "stage": "Funding announced; procurement status unconfirmed",
+      "contact": "Dan Junkins, founder; general office 844-363-4915; hello@celebright.com.",
+      "contact_source": "https://celebright.com/contact",
+      "additional_source": "https://celebright.com/about-us"
+    },
+    {
+      "id": "feddev-20261130:growcer",
+      "source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/twenty-five-businesses-and-organizations-in-ottawa-and-the-surrounding-area-receive-support-to-scale-commercialize-and-grow.html",
+      "scope": "Redesign modular indoor-farming systems to improve food output and efficiency. Investigate HVAC, refrigeration, lighting, irrigation, controls and integration services; specific equipment order not disclosed.",
+      "address": "Ottawa; exact installation location unconfirmed",
+      "stage": "Funding announced; procurement status unconfirmed",
+      "contact": "Corey Ellis, CEO/co-founder; general inquiries 1-833-476-9237; info@thegrowcer.ca.",
+      "contact_source": "https://www.ccib.ca/main/member/the-growcer-inc/",
+      "additional_source": "https://www.thegrowcer.ca/press"
+    },
+    {
+      "id": "feddev-20261130:abic",
+      "source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/twenty-five-businesses-and-organizations-in-ottawa-and-the-surrounding-area-receive-support-to-scale-commercialize-and-grow.html",
+      "scope": "Integrate automation into factory production of floors, wall panels and roof trusses. Potential material handling, production machinery, controls and installation; no equipment vendor or quantities announced.",
+      "address": "3713 Borrisokane Road, Ottawa (head office; verify factory site)",
+      "stage": "Funding announced; procurement status unconfirmed",
+      "contact": "ABIC head office 613-518-1864; contact form/email link on company page; named project lead not established.",
+      "contact_source": "https://abicbuilds.com/contact/",
+      "additional_source": null
+    },
+    {
+      "id": "feddev-20261130:jsquared",
+      "source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/twenty-five-businesses-and-organizations-in-ottawa-and-the-surrounding-area-receive-support-to-scale-commercialize-and-grow.html",
+      "scope": "Expand domestic testing and validation capacity. Company reported an earlier 26,000 sq ft Kanata expansion; do not equate the older expansion with the new funding. Potential facility services and calibration; new purchase packages unspecified.",
+      "address": "4015 Carling Avenue, Kanata (head office)",
+      "stage": "Funding announced; procurement status unconfirmed",
+      "contact": "General office 1-855-365-2188; inquiry form; named purchasing contact not verified.",
+      "contact_source": "https://jsquared.com/general-inquiries",
+      "additional_source": "https://jsquared.com/media-centre/sovereign-defence-capability-built-it-needed"
+    },
+    {
+      "id": "feddev-20261130:sciemetric",
+      "source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/twenty-five-businesses-and-organizations-in-ottawa-and-the-surrounding-area-receive-support-to-scale-commercialize-and-grow.html",
+      "scope": "Upgrade automotive engine-test hardware and software platform and develop new product capabilities. This is product modernization, not confirmed factory construction; investigate test-instrument integration only if relevant.",
+      "address": "Ottawa region; funded installation site not confirmed",
+      "stage": "Funding announced; procurement status unconfirmed",
+      "contact": "General business inquiries inquiries@sciemetric.com; direct project contact not established.",
+      "contact_source": "https://www.sciemetric.com/contact",
+      "additional_source": null
+    },
+    {
+      "id": "feddev-20261130:acier-duval",
+      "source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/twenty-five-businesses-and-organizations-in-ottawa-and-the-surrounding-area-receive-support-to-scale-commercialize-and-grow.html",
+      "scope": "Modernize fabrication facility and integrate advanced manufacturing technology. Existing business offers custom metal fabrication and waterjet services; assess machinery integration, utilities and installation needs without assuming equipment awards.",
+      "address": "5888 County Road 17, Plantagenet (company fabrication site)",
+      "stage": "Funding announced; procurement status unconfirmed",
+      "contact": "General office 613-673-4574; info@adsindustries.com. Named project contact unverified.",
+      "contact_source": "https://www.adsindustries.com/",
+      "additional_source": null
+    },
+    {
+      "id": "feddev-20261130:virica",
+      "source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/twenty-five-businesses-and-organizations-in-ottawa-and-the-surrounding-area-receive-support-to-scale-commercialize-and-grow.html",
+      "scope": "Expand viral-vector manufacturing, analytical testing and development. Potential laboratory utilities, bioprocess equipment and validation services; company previously reported a Carleton facility expansion, but location and scope of new investment remain unconfirmed.",
+      "address": "7 Bayview Station Road, Ottawa (business office; funded facility location unconfirmed)",
+      "stage": "Funding announced; procurement status unconfirmed",
+      "contact": "Company inquiry form; direct phone/email and purchasing contact not established.",
+      "contact_source": "https://www.viricabiotech.com/contact/",
+      "additional_source": "https://www.viricabiotech.com/latest-news/"
+    },
+    {
+      "id": "feddev-20261130:twin",
+      "source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/twenty-five-businesses-and-organizations-in-ottawa-and-the-surrounding-area-receive-support-to-scale-commercialize-and-grow.html",
+      "scope": "Expand facility and introduce advanced equipment. Potential workshop power, ventilation, lifting and fabrication machinery installation; quantities, construction schedule and equipment suppliers undisclosed.",
+      "address": "3091 Albion Road North, Ottawa (business site; verify expansion footprint)",
+      "stage": "Funding announced; procurement status unconfirmed",
+      "contact": "Public partner-directory contact FMorin@twinequipment.com; named role and direct number not verified.",
+      "contact_source": "https://www.readingtruck.com/locations/twin-equipment-ltd/",
+      "additional_source": null
+    },
+    {
+      "id": "feddev-20261130:evik",
+      "source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/twenty-five-businesses-and-organizations-in-ottawa-and-the-surrounding-area-receive-support-to-scale-commercialize-and-grow.html",
+      "scope": "Scale production of Canadian rapid on-farm diagnostic tests. Existing products use dried reagent beads; potential process-scale-up, packaging, quality-control and validation requirements; specific equipment not disclosed.",
+      "address": "105 Schneider Road, Suite 133, Kanata (business site)",
+      "stage": "Funding announced; procurement status unconfirmed",
+      "contact": "General office 800-480-5519; company contact form; named purchasing lead not verified.",
+      "contact_source": "https://www.evikdiagnostics.com/contact-us",
+      "additional_source": "https://www.evikdiagnostics.com/"
+    },
+    {
+      "id": "feddev-20261130:rapid",
+      "source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/twenty-five-businesses-and-organizations-in-ottawa-and-the-surrounding-area-receive-support-to-scale-commercialize-and-grow.html",
+      "scope": "Facility improvements for professional women's soccer. Scope, venue, construction timing and contractor selection not disclosed. Request facility project manager before offering construction services.",
+      "address": "Ottawa; specific facility not identified",
+      "stage": "Funding announced; procurement status unconfirmed",
+      "contact": "Club general inquiries info@rapidfc.ca; facilities lead and phone not verified.",
+      "contact_source": "https://www.rapidfc.ca/contact",
+      "additional_source": null
+    },
+    {
+      "id": "feddev-20261130:grain",
+      "source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/twenty-five-businesses-and-organizations-in-ottawa-and-the-surrounding-area-receive-support-to-scale-commercialize-and-grow.html",
+      "scope": "Modernize packaging operations, improve quality control and introduce additional package sizes for export. Potential weighing, filling, sealing, labelling and inspection systems; package sizes and machinery orders not yet disclosed.",
+      "address": "405 Donald B. Munro Drive, Carp (mill business address)",
+      "stage": "Funding announced; procurement status unconfirmed",
+      "contact": "General office 613-839-2802; accounts@ovgp.ca; operations@ovgp.ca listed separately in company FAQs.",
+      "contact_source": "https://www.ottawavalleygrain.ca/pages/contact",
+      "additional_source": "https://www.ottawavalleygrain.ca/pages/faqs"
+    },
+    {
+      "id": "toronto-active-permit:24-254719",
+      "source": "https://open.toronto.ca/dataset/building-permits-active-permits/",
+      "scope": "Mechanical plan revision and plumbing documentation; office/warehouse interior alterations, stucco exterior finish and replacement/additional warehouse doors.",
+      "address": "15 Meteor Drive",
+      "stage": "Application acceptable",
+      "contact": "416-235-1005; info@beconstructionltd.com; general company office.",
+      "contact_source": "https://beconstructionltd.com/contact-us/",
+      "additional_source": null
+    },
+    {
+      "id": "toronto-active-permit:25-215811",
+      "source": "https://open.toronto.ca/dataset/building-permits-active-permits/",
+      "scope": "Revision to floor plan and washroom layout for a 40-seat restaurant; kitchen exhaust and 19 additional plumbing fixtures. Existing permit description contains conflicting restaurant identifiers.",
+      "address": "3380 Kennedy Road",
+      "stage": "Application acceptable",
+      "contact": null,
+      "contact_source": null,
+      "additional_source": null
+    },
+    {
+      "id": "toronto-active-permit:26-125463",
+      "source": "https://open.toronto.ca/dataset/building-permits-active-permits/",
+      "scope": "Site service drainage for an addition and alteration to an existing commercial building. No drainage dimensions or contract value stated.",
+      "address": "5959 Yonge Street",
+      "stage": "Application acceptable",
+      "contact": null,
+      "contact_source": null,
+      "additional_source": null
+    },
+    {
+      "id": "toronto-active-permit:26-241431",
+      "source": "https://open.toronto.ca/dataset/building-permits-active-permits/",
+      "scope": "Permit revision for interior alterations to commercial basement. No equipment specification published.",
+      "address": "2610 Yonge Street",
+      "stage": "Not started",
+      "contact": null,
+      "contact_source": null,
+      "additional_source": null
+    },
+    {
+      "id": "toronto-active-permit:26-275930",
+      "source": "https://open.toronto.ca/dataset/building-permits-active-permits/",
+      "scope": "Interior work in existing offices, units 1700-1900. No demolition, mechanical or electrical schedule disclosed.",
+      "address": "181 Bay Street",
+      "stage": "Application on hold",
+      "contact": "Brookfield Place management office 416-777-6480.",
+      "contact_source": "https://axiistenantapp.com/bfpl-location-and-contact/",
+      "additional_source": null
+    },
+    {
+      "id": "toronto-active-permit:26-276024",
+      "source": "https://open.toronto.ca/dataset/building-permits-active-permits/",
+      "scope": "Minor interior work to vacant retail space. No named tenant or equipment schedule in collector record.",
+      "address": "19 Bathurst Street",
+      "stage": "Application on hold",
+      "contact": null,
+      "contact_source": null,
+      "additional_source": null
+    },
+    {
+      "id": "toronto-active-permit:26-276061",
+      "source": "https://open.toronto.ca/dataset/building-permits-active-permits/",
+      "scope": "Interior alterations to an existing office suite; no detailed trade quantities or suite number provided.",
+      "address": "20 Bay Street",
+      "stage": "Pending parent folder review",
+      "contact": "Sydney Hyndman, Leasing Manager; SHyndman@oxfordproperties.com.",
+      "contact_source": "https://www.oxfordproperties.com/lease/office/20-bay-street",
+      "additional_source": null
+    },
+    {
+      "id": "toronto-active-permit:26-276068",
+      "source": "https://open.toronto.ca/dataset/building-permits-active-permits/",
+      "scope": "New restaurant in an empty station concourse unit: internal partitions, kitchen, bar and staff washrooms.",
+      "address": "71 Front Street West",
+      "stage": "Application acceptable",
+      "contact": "Retail leasing consultants info@beauleigh.com; City general inquiries 311@toronto.ca.",
+      "contact_source": "https://torontounion.ca/contact/",
+      "additional_source": null
+    },
+    {
+      "id": "toronto-active-permit:26-276141",
+      "source": "https://open.toronto.ca/dataset/building-permits-active-permits/",
+      "scope": "Remove existing interior partitions in vacant office unit to return premises to base-building condition.",
+      "address": "3250 Bloor Street West",
+      "stage": "Not started",
+      "contact": "Colliers property management 416-239-3397; inquiries@bloorislingtonplace.com. Michael Navo, JLL leasing, 905-755-4641; Michael.Navo@jll.com.",
+      "contact_source": "https://bloorislingtonplace.com/contact-us/",
+      "additional_source": null
+    },
+    {
+      "id": "toronto-active-permit:26-276161",
+      "source": "https://open.toronto.ca/dataset/building-permits-active-permits/",
+      "scope": "Alter existing overhead wet sprinkler system beginning on floor 17; head counts and hydraulic requirements not published.",
+      "address": "1 Dundas Street West",
+      "stage": "Not started",
+      "contact": "Cadillac Fairview management 416-598-8700; building concierge 416-598-8567 (published construction guide; reconfirm).",
+      "contact_source": "https://assets.cadillacfairview.com/m/620e484bc5e14fee/original/TEC-Office-Improvement-Construction-Guidelines-November-2023.pdf",
+      "additional_source": null
+    },
+    {
+      "id": "toronto-active-permit:26-276293",
+      "source": "https://open.toronto.ca/dataset/building-permits-active-permits/",
+      "scope": "Fit out two vacant commercial units for new coffee shop; equipment schedule not published.",
+      "address": "1300 Finch Avenue West, units 31 and 32",
+      "stage": "Pending parent folder review",
+      "contact": null,
+      "contact_source": null,
+      "additional_source": null
+    },
+    {
+      "id": "brampton-permit:26-179844-000-00",
+      "source": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-179844-000-00%27&outFields=%2A&returnGeometry=false&f=json",
+      "scope": "Industrial F2 renovation application. The site houses a flavour and bakery-ingredient manufacturer. Actual construction and process-equipment details are not disclosed; do not infer a production line expansion.",
+      "address": "5 Intermodal Drive, Brampton",
+      "stage": "Applied",
+      "contact": "Martino Brambilla, President; Alexia Brambilla, COO (company public profile); general email info@embassyingredients.com.",
+      "contact_source": "https://ca.linkedin.com/company/embassyingredients",
+      "additional_source": "https://cifstontario.com/en/sponsors/embassy-ingredients"
+    },
+    {
+      "id": "toronto-development:21169804NNY17SB",
+      "source": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2721169804NNY17SB%27&outFields=%2A&returnGeometry=false&f=json",
+      "scope": "Collector subdivision description: 15 buildings, 1,504 residential units and 1,385 m² non-residential area in phase 1, including daycare, restaurant and university space. Developer website describes a different revised scheme of 12 buildings; current phasing and unit counts require reconciliation.",
+      "address": "3377 Bayview Avenue, Toronto",
+      "stage": "Draft plan approved in collector snapshot; not a new approval announcement",
+      "contact": "Developer project page; named project procurement contact not published.",
+      "contact_source": "https://collecdevmarkee.com/community/tyndale-green/",
+      "additional_source": "https://secure.toronto.ca/council/agenda-item.do?item=2023.PH2.14"
+    }
+  ]
+}

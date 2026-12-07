@@ -1,0 +1,270 @@
+{
+  "captured_at": "2026-12-06T11:48:00-05:00",
+  "method": "Independent review of publicly visible official source and company or municipal contact pages; factual observations only, not copied source materials.",
+  "records": [
+    {
+      "id": "feddev-peel-20261204:produce-counter",
+      "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+      "contact_source_url": "https://producecounter.com/contact/",
+      "observed": {
+        "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "source_project_id": "FedDev Ontario 2026-12-04 / The Produce Counter Ltd.",
+        "address": "35 Bramtree Court (public business address; precise funded installation site unconfirmed)",
+        "scope": "Consolidate and upgrade Brampton processing operations to increase throughput and efficiency. Federal contribution: CAD 4,000,000.",
+        "source_date": "2026-12-04",
+        "date_basis": "Federal funding announcement date; not an award or purchase order date",
+        "stage": "Funding disclosed; procurement status unconfirmed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "metrics": {
+        "project_value_cad": 23194020,
+        "project_value_basis": "Total project cost disclosed in federal backgrounder; not available supplier spend.",
+        "construction_cost_estimate_cad": null,
+        "construction_cost_basis": null,
+        "project_area_sqft_min": null,
+        "project_area_basis": null,
+        "building_area_sqm": null,
+        "building_area_basis": null,
+        "design_capacity_lpd": null,
+        "design_capacity_basis": null,
+        "equipment_quantity_summary": null,
+        "procurement_value_status": "No separate unawarded supplier package or supplier-addressable value verified.",
+        "dwelling_units": null,
+        "commercial_area_sqm": null
+      },
+      "public_contact": "905-564-9136; info@producecounter.com. General business route; buyer not verified."
+    },
+    {
+      "id": "feddev-peel-20261204:van-der-graaf",
+      "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+      "contact_source_url": "https://www.vandergraaf.com/contact/",
+      "observed": {
+        "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "source_project_id": "FedDev Ontario 2026-12-04 / Van der Graaf Inc.",
+        "address": "2 Van der Graaf Court (public business address; precise funded installation site unconfirmed)",
+        "scope": "Integrate automated production machinery at the Brampton facility. Federal contribution: CAD 900,000.",
+        "source_date": "2026-12-04",
+        "date_basis": "Federal funding announcement date; not an award or purchase order date",
+        "stage": "Funding disclosed; procurement status unconfirmed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "metrics": {
+        "project_value_cad": 3352820,
+        "project_value_basis": "Total project cost disclosed in federal backgrounder; not available supplier spend.",
+        "construction_cost_estimate_cad": null,
+        "construction_cost_basis": null,
+        "project_area_sqft_min": null,
+        "project_area_basis": null,
+        "building_area_sqm": null,
+        "building_area_basis": null,
+        "design_capacity_lpd": null,
+        "design_capacity_basis": null,
+        "equipment_quantity_summary": null,
+        "procurement_value_status": "No separate unawarded supplier package or supplier-addressable value verified.",
+        "dwelling_units": null,
+        "commercial_area_sqm": null
+      },
+      "public_contact": "1-888-326-1476; info@vandergraaf.com. General business route; buyer not verified."
+    },
+    {
+      "id": "feddev-peel-20261204:as-precision",
+      "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+      "contact_source_url": "https://www.asprecisionmachining.com/contact/",
+      "observed": {
+        "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "source_project_id": "FedDev Ontario 2026-12-04 / A’s Precision Machining",
+        "address": "6310 Shawson Drive (public business address; precise funded installation site unconfirmed)",
+        "scope": "Expand and upgrade machining capacity and manufacturing productivity. Federal contribution: CAD 750,000.",
+        "source_date": "2026-12-04",
+        "date_basis": "Federal funding announcement date; not an award or purchase order date",
+        "stage": "Funding disclosed; procurement status unconfirmed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "metrics": {
+        "project_value_cad": 2000000,
+        "project_value_basis": "Total project cost disclosed in federal backgrounder; not available supplier spend.",
+        "construction_cost_estimate_cad": null,
+        "construction_cost_basis": null,
+        "project_area_sqft_min": null,
+        "project_area_basis": null,
+        "building_area_sqm": null,
+        "building_area_basis": null,
+        "design_capacity_lpd": null,
+        "design_capacity_basis": null,
+        "equipment_quantity_summary": null,
+        "procurement_value_status": "No separate unawarded supplier package or supplier-addressable value verified.",
+        "dwelling_units": null,
+        "commercial_area_sqm": null
+      },
+      "public_contact": "905-565-8868; sales@asprecisionmachining.com. General business route; buyer not verified."
+    },
+    {
+      "id": "feddev-peel-20261204:tsubaki",
+      "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+      "contact_source_url": "https://tsubaki.ca/contact/contact-us/",
+      "observed": {
+        "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "source_project_id": "FedDev Ontario 2026-12-04 / Tsubaki of Canada Limited",
+        "address": "1630 Drew Road (public business address; precise funded installation site unconfirmed)",
+        "scope": "Upgrade and automate manufacturing operations to improve throughput and process accuracy. Federal contribution: CAD 832,500.",
+        "source_date": "2026-12-04",
+        "date_basis": "Federal funding announcement date; not an award or purchase order date",
+        "stage": "Funding disclosed; procurement status unconfirmed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "metrics": {
+        "project_value_cad": 1850000,
+        "project_value_basis": "Total project cost disclosed in federal backgrounder; not available supplier spend.",
+        "construction_cost_estimate_cad": null,
+        "construction_cost_basis": null,
+        "project_area_sqft_min": null,
+        "project_area_basis": null,
+        "building_area_sqm": null,
+        "building_area_basis": null,
+        "design_capacity_lpd": null,
+        "design_capacity_basis": null,
+        "equipment_quantity_summary": null,
+        "procurement_value_status": "No separate unawarded supplier package or supplier-addressable value verified.",
+        "dwelling_units": null,
+        "commercial_area_sqm": null
+      },
+      "public_contact": "905-676-0400; insidesales@tsubaki.ca. General business route; buyer not verified."
+    },
+    {
+      "id": "feddev-peel-20261204:temspec",
+      "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+      "contact_source_url": "https://temspec.com/contact/",
+      "observed": {
+        "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "source_project_id": "FedDev Ontario 2026-12-04 / Temspec Inc.",
+        "address": "326 Superior Boulevard (public business address; precise funded installation site unconfirmed)",
+        "scope": "Develop new product lines to expand domestic sales. Federal contribution: CAD 800,000.",
+        "source_date": "2026-12-04",
+        "date_basis": "Federal funding announcement date; not an award or purchase order date",
+        "stage": "Funding disclosed; procurement status unconfirmed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "metrics": {
+        "project_value_cad": 1653294,
+        "project_value_basis": "Total project cost disclosed in federal backgrounder; not available supplier spend.",
+        "construction_cost_estimate_cad": null,
+        "construction_cost_basis": null,
+        "project_area_sqft_min": null,
+        "project_area_basis": null,
+        "building_area_sqm": null,
+        "building_area_basis": null,
+        "design_capacity_lpd": null,
+        "design_capacity_basis": null,
+        "equipment_quantity_summary": null,
+        "procurement_value_status": "No separate unawarded supplier package or supplier-addressable value verified.",
+        "dwelling_units": null,
+        "commercial_area_sqm": null
+      },
+      "public_contact": "905-670-3595; sales@temspec.com. General business route; buyer not verified."
+    },
+    {
+      "id": "feddev-peel-20261204:mtd-metro",
+      "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+      "contact_source_url": "https://www.mtdmetro.com/contact",
+      "observed": {
+        "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "source_project_id": "FedDev Ontario 2026-12-04 / MTD Metro Tool & Die Ltd.",
+        "address": "1065 Pantera Drive (public business address; precise funded installation site unconfirmed)",
+        "scope": "Increase manufacturing capacity by installing and integrating fabrication, laser cutting and forming machinery. Federal contribution: CAD 448,750.",
+        "source_date": "2026-12-04",
+        "date_basis": "Federal funding announcement date; not an award or purchase order date",
+        "stage": "Funding disclosed; procurement status unconfirmed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "metrics": {
+        "project_value_cad": 897500,
+        "project_value_basis": "Total project cost disclosed in federal backgrounder; not available supplier spend.",
+        "construction_cost_estimate_cad": null,
+        "construction_cost_basis": null,
+        "project_area_sqft_min": null,
+        "project_area_basis": null,
+        "building_area_sqm": null,
+        "building_area_basis": null,
+        "design_capacity_lpd": null,
+        "design_capacity_basis": null,
+        "equipment_quantity_summary": null,
+        "procurement_value_status": "No separate unawarded supplier package or supplier-addressable value verified.",
+        "dwelling_units": null,
+        "commercial_area_sqm": null
+      },
+      "public_contact": "905-625-8464; official contact form (no published email on contact page). General business route; buyer not verified."
+    },
+    {
+      "id": "feddev-peel-20261204:cube",
+      "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+      "contact_source_url": "https://cubebuildingsystems.ca/",
+      "observed": {
+        "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "source_project_id": "FedDev Ontario 2026-12-04 / CUBE Building Systems",
+        "address": "79 Bramsteele Road (public business address; precise funded installation site unconfirmed)",
+        "scope": "Bring domestic cold-formed steel fabrication capabilities into full operation. Federal contribution: CAD 607,500.",
+        "source_date": "2026-12-04",
+        "date_basis": "Federal funding announcement date; not an award or purchase order date",
+        "stage": "Funding disclosed; procurement status unconfirmed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "metrics": {
+        "project_value_cad": 1382686,
+        "project_value_basis": "Total project cost disclosed in federal backgrounder; not available supplier spend.",
+        "construction_cost_estimate_cad": null,
+        "construction_cost_basis": null,
+        "project_area_sqft_min": null,
+        "project_area_basis": null,
+        "building_area_sqm": null,
+        "building_area_basis": null,
+        "design_capacity_lpd": null,
+        "design_capacity_basis": null,
+        "equipment_quantity_summary": null,
+        "procurement_value_status": "No separate unawarded supplier package or supplier-addressable value verified.",
+        "dwelling_units": null,
+        "commercial_area_sqm": null
+      },
+      "public_contact": "416-895-1500; info@cubebuildingsystems.ca. General business route; buyer not verified."
+    },
+    {
+      "id": "thunder-bay-tender:contract-19-2026",
+      "source_url": "https://thunderbay.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/0284a136-eb86-4a9e-97ac-adf2f7e4a574",
+      "contact_source_url": "https://www.thunderbay.ca/growth/tenders-and-proposals/",
+      "observed": {
+        "source_url": "https://thunderbay.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/0284a136-eb86-4a9e-97ac-adf2f7e4a574",
+        "source_project_id": "Contract 19 - 2026",
+        "address": "Central Avenue development lands (precise tender work limits in bid documents)",
+        "scope": "Approximately 700 metres of new road plus water, sanitary and storm infrastructure, drainage, stormwater pond, excavation and site restoration. Bid closes December 22, 2026 at 2 pm Eastern; questions by December 15 at 2 pm. Public preview is free; secured documents or bidding may require paid access.",
+        "source_date": "2026-12-04",
+        "date_basis": "Official tender posting date",
+        "stage": "Open public prime tender",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "metrics": {
+        "project_value_cad": null,
+        "project_value_basis": null,
+        "construction_cost_estimate_cad": null,
+        "construction_cost_basis": null,
+        "project_area_sqft_min": null,
+        "project_area_basis": null,
+        "building_area_sqm": null,
+        "building_area_basis": null,
+        "design_capacity_lpd": null,
+        "design_capacity_basis": null,
+        "equipment_quantity_summary": null,
+        "procurement_value_status": "Open prime tender confirmed; contract estimate and separate supplier package not confirmed.",
+        "dwelling_units": null,
+        "commercial_area_sqm": null
+      },
+      "public_contact": "City Supply Management via official bid portal; City Hall general line 807-625-2230. Individual buyer and email not verified."
+    }
+  ]
+}

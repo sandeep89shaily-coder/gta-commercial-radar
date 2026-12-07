@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-01",
+  "kind": "Editorial factual review notes from Dec 1 collector worklist and public corroborating sources",
+  "rows": [
+    {
+      "id": "toronto-development:25249692ESC21CD",
+      "address": "1430 Birchmount Road",
+      "scope": "Two three-storey industrial/work-storage buildings; building A: 29 industrial and 186 work/storage units; B: 16 industrial and 88 work/storage units. Business Point previously announced groundbreaking, so this is not a new construction start.",
+      "source": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2725249692ESC21CD%27&outFields=%2A&returnGeometry=false&f=json",
+      "contact": "Business Point project/media page; request current project manager; no direct contact verified.",
+      "contact_source": "https://businesspoint.ca/media/",
+      "corroboration": "https://primepointdevelopments.com/pages/our-projects"
+    },
+    {
+      "id": "toronto-development:26239417STE10MV",
+      "address": "370 King Street West",
+      "scope": "Convert office space on floors 2–8 of existing 19-storey hotel to guest accommodation, increasing rooms/suites from 394 to 644 and reducing parking from 338 to 323 spaces. Proposal only.",
+      "source": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726239417STE10MV%27&outFields=%2A&returnGeometry=false&f=json",
+      "contact": "Hotel switchboard 416-343-1234; ask for engineering or development manager.",
+      "contact_source": "https://www.hyatt.com/hyatt-regency/en-US/torrt-hyatt-regency-toronto/hotel-info",
+      "corroboration": "https://nhest.ca/address/toronto/370-king-st-w"
+    },
+    {
+      "id": "toronto-development:22242108WET03SA",
+      "address": "85 Vickers Road",
+      "scope": "Proposed two single-storey industrial buildings and one storage building, combined gross floor area 4,442 m². Existing operator provides soil recycling and industrial waste management.",
+      "source": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2722242108WET03SA%27&outFields=%2A&returnGeometry=false&f=json",
+      "contact": "Company inquiry page; request facility expansion lead; direct contact not verified.",
+      "contact_source": "https://cleansoils.ca/contact/",
+      "corroboration": "https://cleansoils.ca/locations/"
+    },
+    {
+      "id": "toronto-development:25255399STE10MV",
+      "address": "578–580 King Street West",
+      "scope": "Revise previously approved nine-storey office scheme to 11 storeys, 43.39 m including mechanical penthouse, with hotel and retail use and increased non-residential floor area; heritage-designated site.",
+      "source": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2725255399STE10MV%27&outFields=%2A&returnGeometry=false&f=json",
+      "contact": "Company website; request development manager; direct project contact not established.",
+      "contact_source": "https://constantineinc.com/",
+      "corroboration": "https://www.toronto.ca/legdocs/bylaws/2025/law0718.pdf"
+    },
+    {
+      "id": "toronto-development:26251931STE04MV",
+      "address": "345 Sorauren Avenue, unit 102",
+      "scope": "Ground-floor unit 102 in existing three-storey building; application concerns legalization of previously constructed work and restaurant use, not necessarily new construction.",
+      "source": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726251931STE04MV%27&outFields=%2A&returnGeometry=false&f=json",
+      "contact": null,
+      "contact_source": null,
+      "corroboration": "https://www.fask.city/toronto/street/sorauren-avenue"
+    },
+    {
+      "id": "brampton-permit:26-179844-000-00",
+      "address": "5 Intermodal Drive, Brampton",
+      "scope": "Industrial F2 renovation application. The site houses a flavour and bakery-ingredient manufacturer. Actual construction and process-equipment details are not disclosed; do not infer a production line expansion.",
+      "source": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-179844-000-00%27&outFields=%2A&returnGeometry=false&f=json",
+      "contact": "Martino Brambilla, President; Alexia Brambilla, COO (company public profile); general office 905-789-3200; info@embassyingredients.com.",
+      "contact_source": "https://ca.linkedin.com/company/embassyingredients",
+      "corroboration": "https://cifstontario.com/en/sponsors/embassy-ingredients"
+    },
+    {
+      "id": "toronto-development:21169804NNY17SB",
+      "address": "3377 Bayview Avenue, Toronto",
+      "scope": "Collector subdivision description: 15 buildings, 1,504 residential units and 1,385 m² non-residential area in phase 1, including daycare, restaurant and university space. Developer website describes a different revised scheme of 12 buildings; current phasing and unit counts require reconciliation.",
+      "source": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2721169804NNY17SB%27&outFields=%2A&returnGeometry=false&f=json",
+      "contact": "Developer general inquiries info@collecdevmarkee.com; Tyndale University general office 416-226-6620, contact@tyndale.ca. Project purchasing authority unverified.",
+      "contact_source": "https://collecdevmarkee.com/contact/",
+      "corroboration": "https://www.tyndale.ca/contact"
+    }
+  ]
+}

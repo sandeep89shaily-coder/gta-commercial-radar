@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-01",
+  "kind": "Factual editorial notes: corroborated business contacts, map-source qualifications and project scope",
+  "rows": [
+    {
+      "id": "toronto-development:25249692ESC21CD",
+      "source": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2725249692ESC21CD%27&outFields=%2A&returnGeometry=false&f=json",
+      "scope": "Two three-storey industrial/work-storage buildings; building A: 29 industrial and 186 work/storage units; B: 16 industrial and 88 work/storage units. Business Point previously announced groundbreaking, so this is not a new construction start.",
+      "contact": "Jamshid Hussaini, President (company media); general office 416-510-3000; info@businesspoint.ca. Project manager and purchasing authority unverified.",
+      "contact_source": "https://businesspoint.ca/",
+      "corroboration": "https://businesspoint.ca/media/",
+      "map_note": null
+    },
+    {
+      "id": "toronto-development:26239417STE10MV",
+      "source": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726239417STE10MV%27&outFields=%2A&returnGeometry=false&f=json",
+      "scope": "Convert office space on floors 2–8 of existing 19-storey hotel to guest accommodation, increasing rooms/suites from 394 to 644 and reducing parking from 338 to 323 spaces. Proposal only.",
+      "contact": "Hotel switchboard 416-343-1234; ask for engineering or development manager.",
+      "contact_source": "https://www.hyatt.com/hyatt-regency/en-US/torrt-hyatt-regency-toronto/hotel-info",
+      "corroboration": "https://en.wikipedia.org/wiki/Hyatt_Regency_Toronto",
+      "map_note": "Public building-location reference for existing Hyatt Regency, not exact work location."
+    },
+    {
+      "id": "feddev-20261130:twin",
+      "source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/11/twenty-five-businesses-and-organizations-in-ottawa-and-the-surrounding-area-receive-support-to-scale-commercialize-and-grow.html",
+      "scope": "Expand facility and introduce advanced equipment. Potential workshop power, ventilation, lifting and fabrication machinery installation; quantities, construction schedule and equipment suppliers undisclosed.",
+      "contact": "Ottawa facility telephone 613-745-7095 (Fisher dealer listing); FMorin@twinequipment.com (Reading Truck partner directory). Project authority unverified.",
+      "contact_source": "https://www.readingtruck.com/locations/twin-equipment-ltd/",
+      "corroboration": "https://fisherplows.com/dealer-details/twin-equipment-ltd/",
+      "map_note": "Ottawa area only; expansion site unconfirmed"
+    },
+    {
+      "id": "ontario-ero:025-1379",
+      "source": "https://ero.ontario.ca/notice/025-1379",
+      "scope": "Industrial sewage approval for proposed asphalt plant stormwater infrastructure: wet pond, ditches and swales to regulate runoff before discharge via Smith Road roadside ditch toward Glenvale Creek. Earlier proposal also describes truck scale, scale house and material storage. Construction status and remaining contract packages unconfirmed.",
+      "contact": "General office 613-546-0472; info@williamspaving.ca; named project manager not confirmed.",
+      "contact_source": "https://www.williamspaving.ca/contact-us",
+      "corroboration": "https://www.williamspaving.ca/contact-us",
+      "map_note": "Approximate project location from ERO notice map link; not an equipment installation point."
+    },
+    {
+      "id": "ontario-ero:026-1229",
+      "source": "https://ero.ontario.ca/notice/026-1229",
+      "scope": "Proposed extraction below water table over approximately five hectares.",
+      "contact": "McCann Group general office 519-237-3647; company directory lists info@mccannredimix.ca in public hiring document; named project purchasing lead not verified.",
+      "contact_source": "https://themccanngroup.ca/",
+      "corroboration": "https://mccannredimix.ca/file_uploads/CONCRETE_FINISHER.pdf",
+      "map_note": "ERO approximate pit location; not an installation point."
+    },
+    {
+      "id": "toronto-development:22242108WET03SA",
+      "source": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2722242108WET03SA%27&outFields=%2A&returnGeometry=false&f=json",
+      "scope": "Proposed two single-storey industrial buildings and one storage building, combined gross floor area 4,442 m². Existing operator provides soil recycling and industrial waste management.",
+      "contact": "Clean Soils Services general office 416-231-4333; info@cleansoils.ca; named project manager not established.",
+      "contact_source": "https://cleansoils.ca/contact/",
+      "corroboration": "https://cleansoils.ca/locations/",
+      "map_note": null
+    }
+  ]
+}
