@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-07",
+  "qualification": "SOURCE_REVIEWED_RESEARCH_ONLY",
+  "publication": false,
+  "projects": [
+    {
+      "project_id": "LC-007",
+      "name": "Generation Mining Marathon Copper-Palladium Project",
+      "location": "Marathon, Ontario",
+      "latest_milestone_date": "2026-12-01",
+      "financing_cad": 1300000000,
+      "financing_basis": "Aggregate debt, equity and other funding instruments, not total capex or unawarded spend",
+      "milestones": [
+        {
+          "date": "2026-10-01",
+          "event": "Construction commenced",
+          "source": "https://genmining.com/news/2026/generation-mining-commences-construction-at-marath-15486/"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "All major long-lead equipment packages committed; commitments exceed CAD500m; engineering approximately 32% complete",
+          "source": "https://genmining.com/news/2026/generation-mining-secures-all-major-long-lead-equi-21206/"
+        },
+        {
+          "date": "2026-12-01",
+          "event": "Financing closed; drawdowns subject to conditions",
+          "source": "https://genmining.com/news/2026/generation-mining-closes-marathon-project-financin-23236/"
+        }
+      ],
+      "parties": [
+        "Generation Mining — owner; Clinton Swemmer, VP Projects",
+        "Ausenco — EPCM",
+        "Metso — crusher and grinding mills; flotation and pumps under discussion",
+        "JDS — earthworks oversight",
+        "L. Fournier et Fils — earthworks",
+        "Vault Pipelines — water management"
+      ],
+      "contact": {
+        "phone": "416-640-0280",
+        "role": "General corporate line",
+        "source": "https://genmining.com/contact/contact-info/",
+        "supplier_route": "https://genmining.com/contact/procurement/"
+      },
+      "potential_requirements": [
+        "Flotation and pumps subject to Metso discussions",
+        "Long-term service agreement under negotiation, spare parts and wear parts not confirmed open"
+      ],
+      "open_supplier_package_verified": false
+    },
+    {
+      "project_id": "LC-227",
+      "name": "PowerCo St. Thomas gigafactory",
+      "location": "St. Thomas, Ontario",
+      "latest_milestone_date": "2026-12-02",
+      "milestones": [
+        {
+          "date": "2026-09-24",
+          "event": "EllisDon appointed general contractor; operation expected 2029",
+          "source": "https://www.st-thomas.org/megasite/powerco-advances-st-thomas-gigafactory-with-ellisdon-appointment-and-phased-development-approach"
+        },
+        {
+          "date": "2026-12-02",
+          "event": "CP1 and FA1 structural steel completed; winter concrete and underground works, early 2027 roof and insulated panels planned",
+          "source": "https://www.st-thomas.org/megasite/full-speed-ahead-at-the-powerco-gigafactory-with-ellisdon-from-the-beehive-e157"
+        }
+      ],
+      "parties": [
+        "PowerCo Canada — owner; Joel Karlsberg, CPO",
+        "EllisDon — GC; Mike Stewart, project director",
+        "SteelCon — steel participant"
+      ],
+      "contact": {
+        "email": "inquiries@ellisdon.com",
+        "role": "General contractor corporate inquiry; not confirmed project buyer",
+        "source": "https://www.ellisdon.com/en-us/contact-us",
+        "supplier_route": "https://www.ellisdon.com/subcontractors-and-bid-list"
+      },
+      "potential_requirements": [
+        "Mechanical, electrical and plumbing",
+        "Site utilities",
+        "Roofing and insulation",
+        "Production machinery; package status unknown"
+      ],
+      "open_supplier_package_verified": false
+    },
+    {
+      "project_id": "LC-189",
+      "name": "Kinross Great Bear",
+      "location": "Red Lake, Ontario",
+      "latest_milestone_date": "2026-10-28",
+      "milestones": [
+        {
+          "date": "2026-10-28",
+          "event": "Main project engineering >55%; AEX surface construction substantially complete; camp and administration contracts awarded; mill motors, transformers and generators being manufactured",
+          "source": "https://www.kinross.com/English/news-and-investors/news-releases/press-release-details/2026/Kinross-reports-2026-third-quarter-results/"
+        }
+      ],
+      "contact": {
+        "email": "GreatBearProcurement@kinross.com",
+        "role": "Project procurement team",
+        "source": "https://greatbear.kinross.com/suppliers",
+        "supplier_route": "https://greatbear.kinross.com/suppliers"
+      },
+      "potential_requirements": [
+        "Ventilation, pumps, electrical distribution, material handling and processing support — hypotheses only"
+      ],
+      "open_supplier_package_verified": false
+    }
+  ]
+}

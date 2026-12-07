@@ -85,6 +85,16 @@
         "brampton-permit:26-179844-000-00": "8bf78b753e6ec200274946e974e7928eacb6d137c08a885cf4cfbea924a03e46",
         "toronto-development:22242108WET03SA": "a64783a36363bc9d29b271991d7929fa1bd5dde1a3dc6cb16660e0d696774e58"
       }
+    },
+    {
+      "snapshot": "release-2026-12-07-three-updates",
+      "archive_approved_on": "2026-12-07",
+      "archive_reviewer": "ComIntel operator directed permanent lifecycle publication",
+      "record_digests": {
+        "ontario-ero:026-0249": "c6e4587901068786326ac0e749e2122ae47398557be3714caaf209cbaf5058c4",
+        "corporate:hitachi-guelph-fleet-manufacturing": "d0a487a70f3401cf396be742e8aafad6199d70506ad13531dc6e10e3ff6aafdd",
+        "peel-tender:2026-005p": "87f66e86c5bb60105888a7dbde22d2230441481fc1aac04bb02f876a378411cf"
+      }
     }
   ],
   "revoked_record_ids": []

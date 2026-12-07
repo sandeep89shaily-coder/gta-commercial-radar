@@ -1,0 +1,15 @@
+{
+  "review_date": "2026-12-07",
+  "investigations": 15,
+  "files": [
+    "2026-12-07-marathon-powerco-great-bear-review.json",
+    "2026-12-07-industrial-infrastructure-batch-2.json",
+    "2026-12-07-lifecycle-batch-3.json"
+  ],
+  "publication_candidates": [
+    "ontario-ero:026-0249",
+    "corporate:hitachi-guelph-fleet-manufacturing",
+    "peel-tender:2026-005p"
+  ],
+  "status": "Three source-rechecked public candidates, twelve remaining internal research records pending publication review; no additional open packages asserted."
+}
