@@ -196,6 +196,13 @@ def select_public_rows(feed, today):
     return fresh + older[:max(0, feed.get("minimum_records", 0) - len(fresh))]
 
 
+def select_live_rows(feed, today):
+    """Show only dated, expressly open/restricted procurement, never project milestones."""
+    candidates = [r for r in feed["records"] if r.get("bid_deadline") and
+                  re.match(r"^(?:open|restricted)\b", r.get("stage", ""), re.I)]
+    return select_public_rows({**feed, "records": candidates}, today)
+
+
 def record_digest(row):
     payload = json.dumps(row, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
     return hashlib.sha256(payload.encode("utf-8")).hexdigest()

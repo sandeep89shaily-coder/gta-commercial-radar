@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1d2f">
-  <meta name="description" content="Browse the latest Ontario commercial and industrial projects, searchable research leads and an interactive opportunity map. Recent source-linked research from ComIntel.">
+  <meta name="description" content="Browse the latest Ontario commercial and industrial projects, searchable research leads and an interactive opportunity map. Ontario equipment procurement, public tenders and separately tracked project lifecycle intelligence from ComIntel.">
   <link rel="canonical" href="https://comintel.ca/">
   <title>ComIntel | Commercial &amp; Industrial Opportunity Intelligence</title>
   <link rel="stylesheet" href="./styles.css">
@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="./opportunities.css">
   <link rel="stylesheet" href="./premium-opportunities.css">
   <script src="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js" defer crossorigin=""></script>
-  <script src="./opportunities.js?v=20261206-minimum50" defer></script>
+  <script src="./opportunities.js?v=20261206-procurement" defer></script>
   <script src="./analytics.js" defer></script>
   <style>
   .nav-contact{border:1px solid #6aafa9;border-radius:7px;padding:10px 12px;white-space:nowrap}
@@ -59,9 +59,9 @@
         <span class="brand-text"><strong>COMINTEL<span class="brand-dot">.</span></strong><small>COMMERCIAL INTELLIGENCE</small></span>
       </a>
       <nav class="nav" aria-label="Main navigation">
-        <a href="#board">Opportunities</a>
-        <a href="./opportunities.html#industrial-watchlist">Industrial Watchlist</a>
-        <a href="./opportunities.html#preview-pro">Preview Pro</a>
+        <a href="#board">Live Opportunities</a>
+        <a href="./project-lifecycles.html">Project Lifecycles</a>
+        <a href="./research.html">Industry Intelligence</a>
         <a href="#solutions">Who it's for</a>
         <a href="#report">What you get</a>
         <a href="#sample" class="nav-button">Request sample <span aria-hidden="true">↗</span></a>
@@ -76,8 +76,8 @@
         <div class="op-board-intro">
           <div>
             <div class="op-section-label">ONTARIO / COMMERCIAL &amp; INDUSTRIAL INTELLIGENCE</div>
-            <h1 id="board-title">Find your next business opportunity<span class="op-mark">.</span></h1>
-            <p>Browse the latest source-linked commercial and industrial project research across Ontario. Research leads are not confirmed open bids.</p>
+            <h1 id="board-title">Find your next industrial or commercial contract<span class="op-mark">.</span></h1>
+            <p>Find dated public tenders and contractor qualifications for Ontario equipment, mechanical, electrical and industrial services. Check current eligibility and addenda before bidding. <a href="./project-lifecycles.html">Explore investment, planning, awards and maintenance research separately.</a></p>
           </div>
           <div class="home-board-meta"><span id="window-label">Latest five days; older research retained if needed</span><div class="op-updated" id="publication-status" role="status" aria-live="polite">Checking published research…</div><a class="home-map-link" href="#op-map-panel">Explore the Ontario project map ↘</a></div>
         </div>
@@ -102,7 +102,7 @@
 
           </aside>
           <div class="op-feed-main">
-            <div class="op-feed-heading"><div><span>02 / SOURCE-LINKED INTELLIGENCE</span><h2>Latest opportunities</h2></div><span class="feed-review-stamp">PUBLIC / EDITORIALLY REVIEWED</span></div>
+            <div class="op-feed-heading"><div><span>02 / SOURCE-LINKED INTELLIGENCE</span><h2>Live procurement opportunities</h2></div><span class="feed-review-stamp">PUBLIC / EDITORIALLY REVIEWED</span></div>
         <div id="op-results" class="op-results" aria-live="polite" aria-busy="true"></div><noscript><p>Enable JavaScript to browse the live feed and map, or <a href="./research.html">browse the historical research directory</a>.</p></noscript>
         <div id="op-empty" class="op-empty" hidden>
           <span class="op-empty-symbol" aria-hidden="true">⌁</span>
@@ -162,9 +162,9 @@
       <div class="hero-atmosphere" aria-hidden="true"></div>
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <span class="kicker"><span class="kicker-dot"></span> SOUTHERN ONTARIO / DEVELOPMENT INTELLIGENCE <span class="hero-version">V1.0</span></span>
+          <span class="kicker"><span class="kicker-dot"></span> ONTARIO / INDUSTRIAL &amp; COMMERCIAL SALES INTELLIGENCE <span class="hero-version">V1.0</span></span>
           <h2 class="home-about-title">Know what's being built.<br><em>Find where you fit.</em></h2>
-          <p class="lead">We research upcoming commercial and industrial projects across Southern Ontario—so HVAC, equipment, electrical, security and other service providers can spot relevant work to investigate.</p>
+          <p class="lead">We track Ontario industrial and commercial work from investment and planning to equipment procurement, construction, commissioning and maintenance. Built for machinery suppliers, integrators, mechanical and electrical contractors, and industrial service providers.</p>
           <div class="hero-buttons">
             <a class="btn btn-main" href="#board"><span aria-hidden="true">👉</span> View latest opportunities <span aria-hidden="true">↗</span></a>
           </div>
@@ -237,7 +237,7 @@
         <div class="feed-teaser-right">
           <span class="feed-teaser-index">A CLEARER WAY TO FIND YOUR NEXT PROJECT</span>
           <div class="feed-teaser-dates" aria-hidden="true"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span></div>
-          <p>Latest five days first. Target of at least 50 eligible signals when available. No arbitrary Top 10. No pretending that unverified opportunities are open bids.</p>
+          <p>Latest five days first. Target of at least 50 eligible live procurement records when available. No arbitrary Top 10. No padding the count with project history or expired tenders.</p>
           <a class="btn btn-main" href="#board">Browse opportunity research <span aria-hidden="true">↗</span></a>
         </div>
       </div>
@@ -329,7 +329,7 @@
     </section>
   </main>
   <footer class="footer">
-    <div class="wrap footer-top" id="contact"><div><a href="#top" class="footer-brand">COMINTEL<span>.</span></a><p>Commercial &amp; industrial development research<br>for suppliers in Southern Ontario.</p></div><div class="footer-links"><a href="./research.html">Research by industry and city</a><a href="#report">What you get</a><a href="./opportunities.html">Opportunities</a><a href="#solutions">Industries</a><a href="#sample">Sample report</a><a href="mailto:info@comintel.ca?subject=ComIntel%20inquiry">info@comintel.ca</a><a href="tel:+16473549898">647-354-9898</a></div></div>
+    <div class="wrap footer-top" id="contact"><div><a href="#top" class="footer-brand">COMINTEL<span>.</span></a><p>Commercial &amp; industrial development research<br>for suppliers in Southern Ontario.</p></div><div class="footer-links"><a href="./research.html">Research by industry and city</a><a href="#report">What you get</a><a href="./opportunities.html">Opportunities</a><a href="./project-lifecycles.html">Project Lifecycles</a><a href="#solutions">Industries</a><a href="#sample">Sample report</a><a href="mailto:info@comintel.ca?subject=ComIntel%20inquiry">info@comintel.ca</a><a href="tel:+16473549898">647-354-9898</a></div></div>
     <div class="wrap footer-bottom"><span>© <span id="year">2026</span> ComIntel · comintel.ca</span><span>ComIntel.ca · Research is subject to source availability and verification. No guaranteed open tenders or purchasing authority.</span></div>
   </footer>
   <script src="./app.js" defer></script>

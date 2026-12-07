@@ -82,13 +82,18 @@
     var older = eligible.filter(function (r) { return !current(r, today); });
     return fresh.concat(older.slice(0, Math.max(0, minimum - fresh.length)));
   }
+  function selectLiveRecords(list, today, minimum) {
+    return selectRecords(list.filter(function (r) {
+      return r && r.bid_deadline && /^(?:open|restricted)\b/i.test(r.stage || "");
+    }), today, minimum);
+  }
   function showWindow(today, records) {
     var end = dayNumber(today);
     var begin = new Date((end - 4) * 86400000).toISOString().slice(0, 10);
     var older = (records || []).filter(function (r) { return !current(r, today); });
     if (older.length) begin = older[older.length - 1].source_date;
     byId("window-label").textContent = pretty(begin, true) + " — " + pretty(today, false) +
-      (older.length ? " · " + older.length + " older research signals retained" : "");
+      (older.length ? " · " + older.length + " older procurement notices retained" : "");
   }
   function makeCard(rec) {
     var card = textEl("article", "op-card " + rec.lane, "");
@@ -554,7 +559,7 @@
     })
     .then(function (payload) {
       var list = Array.isArray(payload.records) ? payload.records : [];
-      var items = selectRecords(list, today, payload.minimum_records === 50 ? 50 : 0);
+      var items = selectLiveRecords(list, today, payload.minimum_records === 50 ? 50 : 0);
       fetch("./data/opportunity-map-overrides.json", { cache: "no-store" })
         .then(function (response) { if (!response.ok) throw Error("Map override file unavailable"); return response.json(); })
         .catch(function () { return { records: {} }; })

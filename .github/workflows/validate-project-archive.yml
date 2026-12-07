@@ -3,6 +3,12 @@ on:
   pull_request:
     paths:
       - 'website/build_seo_pages.py'
+      - 'website/index.html'
+      - 'website/opportunities.html'
+      - 'website/opportunities.js'
+      - 'website/validate_public_feed.py'
+      - 'website/lifecycle_examples.html'
+      - 'tests/test_public_opportunities_website.py'
       - 'website/project_archive.py'
       - 'editorial/project_archive/**'
       - 'gta_lifecycle_public_review.py'
