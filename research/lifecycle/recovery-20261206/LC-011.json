@@ -1,0 +1,42 @@
+{
+  "id": "LC-011",
+  "name": "SEKISUI Canada Modular Solutions Inc.",
+  "stage": "Canadian hub launch announced 2026-08-19",
+  "investment_cad": 15000000,
+  "city": "Burlington",
+  "executive": {
+    "name": "Masatoshi Kifuji",
+    "title": "CEO",
+    "purchasing_contact": false
+  },
+  "claims": [
+    {
+      "fact": "Investment, steel frame modular manufacturing, up to 90% factory construction",
+      "url": "https://www.investontario.ca/press-release/invest-ontario-welcomes-sekisui-canada-modular-solutions-expansion-burlington",
+      "date": "2026-08-19"
+    },
+    {
+      "fact": "Owner confirms launch",
+      "url": "https://www.newswire.ca/news-releases/sekisui-canada-modular-solutions-launches-burlington-operations-to-advance-made-in-canada-modular-construction-861789357.html",
+      "date": "2026-08-19"
+    }
+  ],
+  "potential_scope": [
+    "steel fabrication",
+    "HVAC",
+    "plumbing",
+    "electrical assemblies",
+    "logistics"
+  ],
+  "review_date": "2026-12-06",
+  "status": "PARTIAL_PRIMARY_SOURCE_REVIEW",
+  "completed": false,
+  "publication": false,
+  "purchasing_contact": null,
+  "open_packages_verified": [],
+  "missing": [
+    "supplier awards",
+    "verified purchasing phone and email",
+    "current open packages"
+  ]
+}
