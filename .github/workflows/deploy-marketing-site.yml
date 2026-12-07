@@ -12,6 +12,9 @@ on:
       - main
     paths:
       - 'website/index.html'
+      - 'website/app.js'
+      - 'website/styles.css'
+      - 'website/premium.css'
       - 'website/analytics.js'
       - 'website/build_seo_pages.py'
       - 'website/lifecycle-dashboard.js'
@@ -70,6 +73,8 @@ jobs:
           test -s _site/research.html
           test -s _site/project-archive.html
           test -s _site/project-lifecycles.html
+          test -s _site/request-sample.html
+          node --check _site/app.js
           test -s _site/lifecycle-dashboard.js
           node --check _site/lifecycle-dashboard.js
           test -s _site/industries/hvac.html

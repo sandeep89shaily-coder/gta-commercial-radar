@@ -33,3 +33,5 @@
 #lc-cards[hidden]{display:none!important}
 
 .lc-tracking{background:#f9fbfc;border-style:dashed}.lc-tracking .lc-chip{background:#f0eee7;color:#594d36}.lc-tracking h3{color:#354f61}.lc-stats{align-items:stretch}
+
+.sample-page-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start;margin:24px 0}.sample-page-grid h2{margin-top:0}.sample-page-grid .sample-form{padding:25px}.sample-form textarea{width:100%;padding:10px;border:1px solid #b4c8cb;border-radius:6px;font:inherit;resize:vertical}.sample-form #request-copy{padding:9px 12px;background:white;border:1px solid #176a58;border-radius:5px;color:#176a58;cursor:pointer;margin:8px 0}.sample-direct{font-size:14px}.sample-form [hidden]{display:none!important}.sample-form button:disabled{opacity:.6;cursor:not-allowed}@media(max-width:760px){.sample-page-grid{grid-template-columns:1fr}}
