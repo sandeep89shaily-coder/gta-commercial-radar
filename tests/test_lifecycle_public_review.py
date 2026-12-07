@@ -28,5 +28,22 @@ class LifecyclePublicReviewTests(unittest.TestCase):
         self.assertFalse(result["candidates"])
 
 
+    def test_daily_queue_preserves_separate_run_outputs(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        from unittest.mock import patch
+        import gta_lifecycle_public_review as review
+        payload = {"schema":1, "qualification":"INTERNAL_REVIEW_ONLY",
+                   "record_count":1, "records":[{"record_id":"notice-1"}]}
+        with tempfile.TemporaryDirectory() as temp, patch.object(review, "build_payload", return_value=payload):
+            a = review.run_daily(temp)
+            b = review.run_daily(temp)
+            self.assertNotEqual(a["output"], b["output"])
+            self.assertFalse(a["publication"])
+            self.assertNotIn("records", a)
+            path = Path(temp) / "PROJECT_LIFECYCLE_REVIEW" / a["output"]
+            self.assertEqual(json.loads(path.read_text(encoding="utf-8")), payload)
+
 if __name__ == "__main__":
     unittest.main()
