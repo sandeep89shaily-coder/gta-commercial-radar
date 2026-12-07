@@ -1,0 +1,45 @@
+{
+  "reviewed_at": "2026-12-07T11:54:36-05:00",
+  "kind": "Independent factual observations of public sources; not copies of original documents",
+  "records": [
+    {
+      "id": "ontario-ero:026-0249",
+      "source_url": "https://www.stockwatch.com/News/Item/Z-C!YES-3890988/C/YES",
+      "contact_source_url": "https://www.stockwatch.com/News/Item/Z-C!YES-3890988/C/YES",
+      "publisher": "CHAR Technologies Ltd. (issuer release distributed via ACCESS Newswire and republished by Stockwatch)",
+      "rights_url": "https://www.stockwatch.com/Help/Terms",
+      "independent_source_url": "https://www.canadianbiomassmagazine.ca/char-tech-announces-thorold-facility-receives-784000-ontario-reimbursement-payment-and-provides-thorold-facility-update/",
+      "verification_limitation": "Independent reporting corroborates issuer release. Original newswire endpoint inaccessible; public issuer release at Stockwatch reviewed. No copied article or publisher assets. Contact details are issuer-designated corporate enquiries; purchasing authority not verified.",
+      "observations": [
+        "Issuer release dated Dec 7 confirms reimbursement on Dec 1 and completion of utility connection on Dec 3. No equipment changes at plant; final TSSA approval pending.",
+        "Issuer named both corporate contacts in same release."
+      ]
+    },
+    {
+      "id": "corporate:hitachi-guelph-fleet-manufacturing",
+      "source_url": "https://news.ontario.ca/en/release/1008366/ontario_welcomes_455_million_investment_to_reshore_mining_truck_manufacturing",
+      "contact_source_url": "https://www.hitachicm.com/global/en/global-network/",
+      "publisher": "Government of Ontario",
+      "rights_url": "https://www.ontario.ca/page/copyright-information",
+      "independent_source_url": "https://www.hitachicm.com/us/en/news/2026/troilus--hitachi-and-wajax-announce-mining-fleet-partnership-to-/",
+      "verification_limitation": "Ontario announcement search text and full manufacturer release independently support core facts. Ontario facility capex and individual orders unknown; factory contact verified on manufacturer directory. No source content reproduced.",
+      "observations": [
+        "Ontario announcement Dec 4 corroborates fleet deal; manufacturer release Dec 3 provides fleet quantities and Guelph expansion expectation.",
+        "Factory directory confirms Guelph address and main phone."
+      ]
+    },
+    {
+      "id": "peel-tender:2026-005p",
+      "source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ed7fcb93-f479-44de-8d53-cc9a8451d7fa/",
+      "contact_source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ed7fcb93-f479-44de-8d53-cc9a8451d7fa/",
+      "publisher": "Region of Peel",
+      "rights_url": "https://peelregion.ca/about/privacy/terms-use",
+      "independent_source_url": "https://peelregion.ca/business/procurement/procurement-process",
+      "verification_limitation": "Official public notice reviewed Dec 7; details/eligibility may be restricted and full bid documents not verified. No claim of first discovery in December. Public department contact only.",
+      "observations": [
+        "Official portal lines 10-29 show open status, Aug 7 issue, Mar 25 close, Mar 19 question cutoff and 18-month duration.",
+        "Portal footer gives procurement department phone and email; no plan takers visible in retrieved page."
+      ]
+    }
+  ]
+}

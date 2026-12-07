@@ -74,6 +74,13 @@ def cards(rows):
 # Explicit editorial histories for exact approved record IDs. Dates are source
 # events, not inferred dates or automated private-register identity matches.
 LIFECYCLE_HISTORY = {
+    "ontario-ero:026-0249": [
+        ("2026-12-03", "Broader-site gas connection upgrade completed; facility equipment did not require changes", "https://www.stockwatch.com/News/Item/Z-C!YES-3890988/C/YES"),
+        ("2026-12-04", "Air approval amendment published", "https://ero.ontario.ca/notice/026-0249"),
+    ],
+    "corporate:hitachi-guelph-fleet-manufacturing": [
+        ("2026-12-03", "Fleet framework announced by Troilus, Hitachi and Wajax", "https://www.hitachicm.com/us/en/news/2026/troilus--hitachi-and-wajax-announce-mining-fleet-partnership-to-/"),
+    ],
     "infrastructure-ontario:north-york-general-patient-care-tower-selection": [
         ("2025-01-06", "Qualifications requested", "https://www-prod.infrastructureontario.ca/en/what-we-do/projectssearch/north-york-general-hospital-patient-care-tower/"),
         ("2025-08-28", "Proposals invited", "https://www-prod.infrastructureontario.ca/en/what-we-do/projectssearch/north-york-general-hospital-patient-care-tower/"),

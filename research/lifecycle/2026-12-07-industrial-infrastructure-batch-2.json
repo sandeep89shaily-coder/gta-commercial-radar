@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-07",
+  "qualification": "RESEARCH_ONLY",
+  "publication": false,
+  "projects": [
+    {
+      "existing_public_id": "ontario-ero:026-0249",
+      "name": "CHAR Bioveld Thorold LP — Thorold Renewable Energy Facility",
+      "city": "Thorold",
+      "latest_milestone_date": "2026-12-03",
+      "announcement_date": "2026-12-07",
+      "stage": "Final commissioning; regulatory approval pending",
+      "milestones": [
+        [
+          "2026-01-29",
+          "Commissioning commenced",
+          "https://www.chartechnologies.com/post/char-tech-commences-commissioning-at-thorold-renewable-energy-facility"
+        ],
+        [
+          "2026-12-01",
+          "CAD784076 reimbursement for spending already incurred",
+          "https://www.newswire.com/newsroom/en/metals-and-mining/char-tech-announces-thorold-facility-receives-784k-ontario-reimbursement-payment-and-pr-1549866"
+        ],
+        [
+          "2026-12-03",
+          "Broader site gas connection upgrade completed by utility; no changes required to facility equipment",
+          "https://www.newswire.com/newsroom/en/metals-and-mining/char-tech-announces-thorold-facility-receives-784k-ontario-reimbursement-payment-and-pr-1549866"
+        ]
+      ],
+      "parties": [
+        "CHAR Technologies and BMI Group — 50/50 owners",
+        "Walker Environmental — feedstock partner",
+        "ArcelorMittal and Elkem — offtakers"
+      ],
+      "funding": [
+        {
+          "value_cad": 784076,
+          "basis": "Reimbursement of incurred expenditures, not new purchasing budget"
+        },
+        {
+          "value_cad": 8000000,
+          "basis": "BMI equity investment, not total project value"
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Andrew White",
+          "role": "CEO; corporate inquiry",
+          "phone": "866-521-3654",
+          "email": "andrew.white@chartechnologies.com"
+        },
+        {
+          "name": "Galen Cranston",
+          "role": "Director of Stakeholder Relations; corporate inquiry",
+          "phone": "647-546-5633",
+          "email": "gcranston@chartechnologies.com"
+        }
+      ],
+      "potential_requirements": [
+        "Operational maintenance, kiln servicing, instrumentation, material handling and spare parts; unverified potential only"
+      ],
+      "sources": [
+        "https://www.newswire.com/newsroom/en/metals-and-mining/char-tech-announces-thorold-facility-receives-784k-ontario-reimbursement-payment-and-pr-1549866",
+        "https://www.chartechnologies.com/post/shareholder-letter-from-ceo"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "existing_public_id": "corporate:hitachi-guelph-fleet-manufacturing",
+      "name": "Hitachi Construction Truck Manufacturing Ltd.",
+      "city": "Guelph",
+      "address": "200 Woodlawn Road West, Guelph, Ontario N1H 1B6",
+      "latest_milestone_date": "2026-12-04",
+      "stage": "Fleet partnership announced; manufacturing expansion expected",
+      "funding": [
+        {
+          "value_cad": 455000000,
+          "basis": "Planned fleet capital investment, not Guelph plant capex"
+        }
+      ],
+      "documented_scope": "40 ultra-class haul trucks manufactured in Guelph; Algoma steel for major structures; Wajax fleet support; expansion expected",
+      "parties": [
+        "Hitachi — manufacturer",
+        "Algoma Steel — steel supply",
+        "Wajax — support",
+        "Troilus — mining customer"
+      ],
+      "contacts": [
+        {
+          "role": "Guelph factory main telephone; purchasing authority unverified",
+          "phone": "519-823-2000",
+          "source": "https://www.hitachicm.com/global/en/global-network/"
+        }
+      ],
+      "potential_requirements": [
+        "Heavy machining, lifting, welding, automation and factory modernization; no individual order verified"
+      ],
+      "sources": [
+        "https://news.ontario.ca/en/release/1008366/ontario_welcomes_455_million_investment_to_reshore_mining_truck_manufacturing",
+        "https://www.hitachicm.com/us/en/news/2026/troilus--hitachi-and-wajax-announce-mining-fleet-partnership-to-/",
+        "https://www.hitachicm.com/global/en/global-network/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "project_id": "LC-165",
+      "name": "Darlington New Nuclear Project",
+      "city": "Clarington",
+      "latest_milestone_date": "2026-12-04",
+      "stage": "Construction; revised cost and schedule under assessment",
+      "milestones": [
+        [
+          "2026-11-10",
+          "OPG reports earlier CAD7.7bn Unit 1 estimate and Oct 2030 operation target no longer achievable; assessment expected mid-2027",
+          "https://www.opg.com/releases/opg-reports-2026-third-quarter-financial-results/"
+        ],
+        [
+          "2026-12-04",
+          "CNSC webinar concerning construction and operating licence application; not licence issuance",
+          "https://www.cnsc-ccsn.gc.ca/eng/reactors/new-reactor-power-plant-projects/new-reactor-power-plant-facilities/darlington-new-nuclear-project/webinar-december2026/"
+        ]
+      ],
+      "parties": [
+        "OPG — owner/licensee",
+        "GE Vernova Hitachi — reactor technology and engineering",
+        "Aecon — construction partner",
+        "Celeros Flow Technology — control rod drive pump supplier"
+      ],
+      "contacts": [
+        {
+          "role": "Project procurement team via form",
+          "url": "https://www.opg.com/projects-services/projects/nuclear/smr/darlington-smr/"
+        }
+      ],
+      "potential_requirements": [
+        "Nuclear-qualified pumps, valves, cooling and electrical systems, instrumentation; check existing awards and qualification criteria"
+      ],
+      "sources": [
+        "https://www.opg.com/releases/opg-reports-2026-third-quarter-financial-results/",
+        "https://www.aecon.com/our-expertise/our-projects/current/darlington-new-nuclear-project",
+        "https://news.ontario.ca/en/release/1008248/ontario_awards_contracts_to_gtha_manufacturers_to_build_g7s_first_small_modular_reactor",
+        "https://www.opg.com/projects-services/projects/nuclear/smr/darlington-smr/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "project_id": "LC-144",
+      "name": "Bowmanville Hospital Redevelopment",
+      "city": "Bowmanville",
+      "latest_milestone_date": "2026-11-03",
+      "stage": "Prime contract awarded; mobilization planned",
+      "funding": [
+        {
+          "value_cad": 861400000,
+          "basis": "Fixed-price design-build-finance prime contract, per Infrastructure Ontario"
+        }
+      ],
+      "milestones": [
+        [
+          "2026-06-23",
+          "RFP closed",
+          "https://www.infrastructureontario.ca/en/news-and-media/news/bowmanville-hospital-redevelopment/request-for-proposals-closed-lakeridge-health-bowmanville-hospital-redevelopment/"
+        ],
+        [
+          "2026-11-03",
+          "Prime contract award; construction expected early 2027, completion targeted 2030",
+          "https://www.infrastructureontario.ca/en/news-and-media/news/bowmanville-hospital-redevelopment/contract-awarded-for-lakeridge-health-bowmanville-hospital/"
+        ]
+      ],
+      "parties": [
+        "Lakeridge Health — owner",
+        "PCL Investments — development lead",
+        "PCL Constructors Canada — design builder",
+        "Diamond Schmitt and Cumulus Architects — designers",
+        "TD Securities — financial adviser"
+      ],
+      "contacts": [
+        {
+          "name": "Geoff Howe",
+          "role": "Senior VP and District Manager, not confirmed project buyer",
+          "url": "https://www.pcl.com/ca/en/who-we-are/our-offices/toronto-buildings-and-civil"
+        }
+      ],
+      "potential_requirements": [
+        "HVAC, medical gas, power distribution, haemodialysis infrastructure, fit-out; not verified unawarded"
+      ],
+      "sources": [
+        "https://www.infrastructureontario.ca/en/news-and-media/news/bowmanville-hospital-redevelopment/contract-awarded-for-lakeridge-health-bowmanville-hospital/",
+        "https://www.pcl.com/ca/en/newsroom/press-releases/contract-awarded-for-the-bowmanville-hospital-redevelopment-project",
+        "https://www.pcl.com/ca/en/who-we-are/our-offices/toronto-buildings-and-civil"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "project_id": "LC-101",
+      "name": "Yonge North Subway Extension — Stations, Rail and Systems",
+      "city": "Toronto/York Region",
+      "latest_milestone_date": "2026-08-28",
+      "stage": "RFP closed; award not established on official project page",
+      "milestones": [
+        [
+          "2025-10-16",
+          "RFQ issued"
+        ],
+        [
+          "2026-05-28",
+          "RFP issued"
+        ],
+        [
+          "2026-08-28",
+          "RFP closed"
+        ]
+      ],
+      "documented_scope": "Five stations, bus facilities, traction power substations, track and signalling, train storage and emergency exits",
+      "parties": [
+        "Metrolinx and Infrastructure Ontario — procuring agencies"
+      ],
+      "contacts": [
+        {
+          "role": "General procurement enquiries",
+          "email": "vendors@metrolinx.com",
+          "source": "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline"
+        }
+      ],
+      "sources": [
+        "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/yonge-north-subway-extension-stations-rail-systems/",
+        "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    }
+  ]
+}
