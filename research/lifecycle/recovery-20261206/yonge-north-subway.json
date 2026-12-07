@@ -1,0 +1,28 @@
+{
+  "key": "yonge-north-subway",
+  "name": "Yonge North Subway Extension",
+  "stage": "tunnel construction; stations rail systems proposals closed 2026-08-28",
+  "owner": "Metrolinx / Infrastructure Ontario",
+  "contractor": "North End Connectors: Aecon, FCC Canada, Ghella Canada",
+  "tunnel_contract_cad": 1440000000,
+  "scope": "6.3 km tunnels, five stations, traction power, signalling, storage",
+  "next": "Alliance package selections expected 2027",
+  "source_urls": [
+    "https://www.metrolinx.com/en/projects-and-programs/yonge-north-subway-extension",
+    "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/yonge-north-subway-extension/",
+    "https://www.infrastructureontario.ca/en/news-and-media/news/yonge-north-subway-extension-stations-rail-and-systems/request-for-proposals-closed-for-the-yonge-north-subway-extension-stations-rail-and-systems-contract/"
+  ],
+  "potential_packages": [
+    "ventilation",
+    "drainage",
+    "electrical",
+    "rail systems"
+  ],
+  "review_date": "2026-12-06",
+  "status": "PARTIAL_PRIMARY_SOURCE_REVIEW",
+  "registry_id": null,
+  "publication": false,
+  "completed": false,
+  "open_tenders_verified": [],
+  "purchasing_contact": null
+}
