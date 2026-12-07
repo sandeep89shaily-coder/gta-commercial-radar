@@ -1,0 +1,52 @@
+{
+  "capture_type": "Independent editorial factual observations, not copied source text",
+  "captured_at": "2026-12-02T14:16:00.319Z",
+  "records": [
+    {
+      "record_id": "ontario-ero:026-1141",
+      "source_url": "https://ero.ontario.ca/notice/026-1141",
+      "observed_facts": {
+        "publication_date": "2026-11-30",
+        "ministry_reference": "4116-DYFGXJ",
+        "proponent": "Indwell Community Homes",
+        "site": "1639 Lakeshore Road West",
+        "stage": "proposed certificate of property use",
+        "risk_assessment_accepted": "2026-10-01",
+        "requirements": [
+          "soil isolation",
+          "vapour protection",
+          "utility trench contaminant migration prevention",
+          "sub-slab vapour monitoring",
+          "groundwater monitoring",
+          "site management"
+        ],
+        "approximate_map_link": "https://maps.google.com/?q=43.519777%2C-79.620974"
+      },
+      "corroboration": {
+        "url": "https://peelregion.ca/business/housing-development/creekside-apartments",
+        "units": 51,
+        "floors": 4,
+        "construction_start": "2025-06",
+        "stage": "under construction"
+      },
+      "developer_page": {
+        "url": "https://indwell.ca/projects/1639-lakeshore-road-west/",
+        "units": 50,
+        "note": "Unit count differs from Peel's 51; use Peel count explicitly attributed."
+      },
+      "contacts": [
+        {
+          "url": "https://indwell.ca/about-us/",
+          "name": "Graham Cubitt",
+          "role": "Director of Projects & Development"
+        },
+        {
+          "url": "https://indwell.ca/contact/",
+          "phone": "1-866-529-0454",
+          "email": "info@indwell.ca",
+          "type": "general office"
+        }
+      ]
+    }
+  ]
+}

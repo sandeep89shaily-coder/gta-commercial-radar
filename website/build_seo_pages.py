@@ -4,6 +4,7 @@ import datetime as dt
 import hashlib
 import html
 import json
+import re
 from pathlib import Path
 from urllib.parse import quote
 from zoneinfo import ZoneInfo
@@ -179,22 +180,39 @@ def lifecycle_profile(r, release_ids):
             '</p><p>Individual timeline sources are linked above.</p></section></div>')
 
 
-def lifecycle_dossiers(rows, release_ids, today=None):
+def load_tracking_index(path):
+    """Explicit operator-approved identity-only search index; no raw research data."""
+    if not path.is_file():
+        return []
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    if payload.get("schema") != 1 or not isinstance(payload.get("entries"), list):
+        raise ValueError("Invalid tracking index")
+    seen = set()
+    for row in payload["entries"]:
+        if (set(row) != {"id","name","location"} or
+            not all(isinstance(row[k], str) and row[k].strip() for k in row) or
+            not re.fullmatch(r"LC-[0-9]{3,6}",row["id"]) or row["id"] in seen):
+            raise ValueError("Invalid or duplicate tracking identity")
+        seen.add(row["id"])
+    return payload["entries"]
+
+
+def lifecycle_dossiers(rows, release_ids, today=None, tracking=()):
     items = lifecycle_items(rows)
-    if not items:
-        return "<p>No named non-tender project briefs approved yet.</p>"
+    if not items and not tracking:
+        return "<p>No project records available yet.</p>"
     today = today or dt.datetime.now(ZoneInfo("America/Toronto")).date()
     recent = sum(0 <= (today - dt.date.fromisoformat(r["source_date"])).days <= 6 for r in items)
     def options(values, label):
         return '<option value="">' + esc(label) + '</option>' + "".join(
             f'<option value="{esc(v)}">{esc(v)}</option>' for v in sorted(set(values)))
     controls = f'''<section class="lc-dashboard" aria-label="Project directory">
-      <div class="lc-stats"><div><strong>{len(items)}</strong><span>Named project briefs</span></div><div><strong>{recent}</strong><span>With milestones in the last 7 days</span></div></div>
+      <div class="lc-stats"><div><strong>{len(tracking)}</strong><span>Tracked register entries</span></div><div><strong>{len(items)}</strong><span>Published project briefs</span></div><div><strong>{recent}</strong><span>Published briefs with milestones in the last 7 days</span></div></div><p class="lc-note">Search covers the entire tracking register and published briefs. Tracking-only entries have not passed detailed publication review. These counts may overlap and are not a unique-project total.</p>
       <div class="lc-controls"><label>Search<input id="lc-search" type="search" placeholder="Company, project, equipment…"></label>
-      <label>Industry<select id="lc-industry">{options((lifecycle_industry(r) for r in items),"All industries")}</select></label>
-      <label>Location<select id="lc-location">{options((r["city"] for r in items),"All Ontario")}</select></label>
-      <label>Stage<select id="lc-stage">{options((lifecycle_stage(r) for r in items),"All stages")}</select></label></div>
-      <div class="lc-toolbar"><p id="lc-count" aria-live="polite">{len(items)} briefs · Latest updates first</p>
+      <label>Industry<select id="lc-industry">{options([lifecycle_industry(r) for r in items] + (["Unclassified"] if tracking else []),"All industries")}</select></label>
+      <label>Location<select id="lc-location">{options([r["city"] for r in items] + [r["location"] for r in tracking],"All Ontario")}</select></label>
+      <label>Stage<select id="lc-stage">{options([lifecycle_stage(r) for r in items] + (["Tracking / verification pending"] if tracking else []),"All stages")}</select></label></div>
+      <div class="lc-toolbar"><p id="lc-count" aria-live="polite">{len(items)} published briefs · {len(tracking)} tracked entries</p>
       <label>Sort <select id="lc-sort"><option value="recent">Latest updates first</option><option value="value">Highest reported value</option><option value="name">Company A–Z</option></select></label>
       <div class="lc-view" role="group" aria-label="Display view"><button type="button" data-view="grid" aria-pressed="true">Grid</button><button type="button" data-view="list" aria-pressed="false">List</button><button type="button" data-view="map" aria-pressed="false">Map</button></div>
       <button type="button" id="lc-reset">Clear filters</button></div>
@@ -213,7 +231,7 @@ def lifecycle_dossiers(rows, release_ids, today=None):
             coord = f' data-lat="{lat}" data-lon="{lon}" data-precision="{esc(precision)}"'
         href = BASE + project_path(r)
         search = " ".join(str(r.get(k,"")) for k in ("company","title","city","scope","equipment_quantity_summary","supplier_follow_up","address"))
-        return (f'<article class="lc-card" data-industry="{esc(lifecycle_industry(r))}" data-location="{esc(r["city"])}" data-stage="{esc(lifecycle_stage(r))}"'
+        return (f'<article class="lc-card" data-kind="published" data-industry="{esc(lifecycle_industry(r))}" data-location="{esc(r["city"])}" data-stage="{esc(lifecycle_stage(r))}"'
                 f' data-date="{esc(r["source_date"])}" data-name="{esc(r["company"])}" data-value="{v if v is not None else -1}" data-search="{esc(search)}" data-href="{esc(href)}"{coord}>'
                 f'<div class="lc-card-top"><time datetime="{esc(r["source_date"])}">{esc(r["source_date"])}</time><span class="lc-chip">{esc(lifecycle_stage(r))}</span></div>'
                 f'<h3>{link(project_path(r),r["company"])}</h3><p class="lc-card-title">{esc(r["title"])}</p>'
@@ -224,7 +242,16 @@ def lifecycle_dossiers(rows, release_ids, today=None):
                 f'<p><strong>Next action:</strong> {esc(r.get("supplier_follow_up") or "Verify the next milestone.")}</p>'
                 + lifecycle_timeline(r) + '</details>'
                 f'<a class="lc-action" href="{esc(href)}">View project profile →</a></article>')
-    return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + '</div></section><script defer src="/lifecycle-dashboard.js"></script>'
+    def tracking_card(r):
+        search = " ".join((r["id"],r["name"],r["location"]))
+        return (f'<article class="lc-card lc-tracking" data-kind="tracking" data-industry="Unclassified"'
+                f' data-location="{esc(r["location"])}" data-stage="Tracking / verification pending"'
+                f' data-date="" data-name="{esc(r["name"])}" data-value="-1" data-search="{esc(search)}">'
+                f'<div class="lc-card-top"><span>{esc(r["id"])}</span><span class="lc-chip">Tracking only</span></div>'
+                f'<h3>{esc(r["name"])}</h3><p class="lc-location">{esc(r["location"])}</p>'
+                '<p class="lc-note">Project identity, current status and commercial details await publication review.</p>'
+                '<details><summary>Tracking details</summary><p>This entry is part of the research register. No verified milestone, investment, contact or live procurement package is asserted here. A published brief may exist separately until identities are reconciled.</p></details></article>')
+    return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + "".join(tracking_card(r) for r in tracking) + '</div></section><script defer src="/lifecycle-dashboard.js"></script>'
 
 
 def generate(out, today=None):
@@ -234,7 +261,7 @@ def generate(out, today=None):
     rows = active_rows(feed,today)
     active_ids = {r["id"] for r in rows}
     # Only current publication and explicitly approved retained snapshots.
-    archive_rows = project_rows(feed, today)
+    archive_rows = project_rows(feed, today, ROOT.parent / "editorial/project_archive")
     historical_rows = [r for r in archive_rows if r["id"] not in active_ids]
     out.mkdir(parents=True, exist_ok=True)
     dashboard_asset = Path(__file__).resolve().parent / "lifecycle-dashboard.js"
@@ -290,7 +317,8 @@ def generate(out, today=None):
                 for key in ("map_latitude","map_longitude","map_precision"):
                     r[key] = override.get(key)
         lifecycle_rows.append(r)
-    lifecycle_body = '<p class="seo-eyebrow">ONTARIO INDUSTRIAL &amp; COMMERCIAL INTELLIGENCE</p><h1>Project lifecycle intelligence</h1><p class="seo-lead">Named investments and projects, their latest documented developments, business contacts and what suppliers should verify next. Dates refer to recorded source milestones, not necessarily recent changes.</p><p>' + link("opportunities.html","Live procurement") + ' · ' + link("project-archive.html","All dated research and past tenders") + '</p><h2>Latest project updates first</h2><p>Ordered by the latest documented source milestone, newest to oldest. Older projects remain below; a routine review does not make a project new.</p>' + lifecycle_dossiers(lifecycle_rows, release_ids, today)
+    tracking = load_tracking_index(ROOT.parent / "editorial/lifecycle-tracking-index.json")
+    lifecycle_body = '<p class="seo-eyebrow">ONTARIO INDUSTRIAL &amp; COMMERCIAL INTELLIGENCE</p><h1>Project lifecycle intelligence</h1><p class="seo-lead">Named investments and projects, their latest documented developments, business contacts and what suppliers should verify next. Dates refer to recorded source milestones, not necessarily recent changes.</p><p>' + link("opportunities.html","Live procurement") + ' · ' + link("project-archive.html","All dated research and past tenders") + '</p><h2>Latest project updates first</h2><p>Ordered by the latest documented source milestone, newest to oldest. Tracking entries without verified milestones remain searchable below the published briefs; a routine review does not make a project new.</p>' + lifecycle_dossiers(lifecycle_rows, release_ids, today, tracking)
     write("project-lifecycles.html","Ontario industrial and commercial project lifecycles","Named project updates, documented milestones, public business contacts and supplier next steps.",lifecycle_body,[("","Home"),("project-lifecycles.html","Project lifecycles")])
     lifecycle_ids = {r["id"] for r in lifecycle_items(archive_rows)}
     for r in archive_rows:

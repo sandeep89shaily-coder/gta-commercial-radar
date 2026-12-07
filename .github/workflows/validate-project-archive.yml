@@ -13,6 +13,7 @@ on:
       - 'tests/test_public_opportunities_website.py'
       - 'website/project_archive.py'
       - 'editorial/project_archive/**'
+      - 'editorial/lifecycle-tracking-index.json'
       - 'gta_lifecycle_public_review.py'
       - 'gta_monday_full_run.py'
       - 'tests/test_lifecycle_public_review.py'

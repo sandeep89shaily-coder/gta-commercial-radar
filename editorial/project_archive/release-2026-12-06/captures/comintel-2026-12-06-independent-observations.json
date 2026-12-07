@@ -1,0 +1,160 @@
+{
+  "capture_type": "Independent observations from official public pages opened during this review; no publisher documents or raw response bytes redistributed",
+  "captured_at": "2026-12-06T11:44:05-05:00",
+  "records": [
+    {
+      "record_id": "ontario-ero:026-0249",
+      "source_url": "https://ero.ontario.ca/notice/026-0249",
+      "observations": "Official decision posted Dec 4; decision detail names adiabatic coolers, lab muffle furnace exhaust, feedstock and biocarbon handling, thermal oxidizer stack and equipment orientation. Company site confirms address and general contact.",
+      "reviewed_claims": {
+        "source_url": "https://ero.ontario.ca/notice/026-0249",
+        "source_project_id": "ERO 026-0249 / 1000412436",
+        "address": "3363 Davis Road",
+        "scope": "The province approved changes to the renewable gas and biochar plant's air approval, including cooling equipment, laboratory furnace ventilation, material handling and thermal oxidizer modifications. The approval is not an equipment purchase order.",
+        "source_date": "2026-12-04",
+        "date_basis": "Environmental Registry of Ontario posting date",
+        "stage": "Air approval amendment granted",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.chartechnologies.com/",
+      "map_source_url": "https://ero.ontario.ca/notice/026-0249",
+      "related_source_urls": []
+    },
+    {
+      "record_id": "ontario-ero:026-1239",
+      "source_url": "https://ero.ontario.ca/notice/026-1239",
+      "observations": "Official proposal posted Dec 4; details name applicant representative, address, suite counts and water/wastewater conditions. Corporate contact page confirms general office contact.",
+      "reviewed_claims": {
+        "source_url": "https://ero.ontario.ca/notice/026-1239",
+        "source_project_id": "ERO 026-1239",
+        "address": "200 Skyway Avenue",
+        "scope": "The request would enable a seniors care development with approximately 125 independent/assisted-living suites and 25 memory-care suites. The application is not a zoning approval; servicing and conservation requirements remain relevant. Consultation closes January 13, 2027.",
+        "source_date": "2026-12-04",
+        "date_basis": "Environmental Registry of Ontario posting date",
+        "stage": "Zoning order requested",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://asurexe.com/contact-us/",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "ontario-ero:026-1255",
+      "source_url": "https://ero.ontario.ca/notice/026-1255",
+      "observations": "ERO confirms site and new permit, both daily maxima and public regulator contact. Amrize location page corroborates site and local business phone.",
+      "reviewed_claims": {
+        "source_url": "https://ero.ontario.ca/notice/026-1255",
+        "source_project_id": "ERO 026-1255 / 1000476681",
+        "address": "5650 Richmond Drive",
+        "scope": "A proposed water permit covers quarry sump dewatering and dust suppression. Requested daily maxima are 6,566,400 L for dewatering and 25,000 L for dust suppression; these are regulatory limits, not equipment-order quantities. Comments close January 3, 2027.",
+        "source_date": "2026-12-04",
+        "date_basis": "Environmental Registry of Ontario posting date",
+        "stage": "New water permit proposed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.amrize.com/us/en/locations/long-sault-cornwall-quarry.html",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1255",
+      "related_source_urls": []
+    },
+    {
+      "record_id": "ontario-ero:026-1264",
+      "source_url": "https://ero.ontario.ca/notice/026-1264",
+      "observations": "Official notice posted Dec 4; site address, replacement of air approvals, source equipment types and regulator contact confirmed.",
+      "reviewed_claims": {
+        "source_url": "https://ero.ontario.ca/notice/026-1264",
+        "source_project_id": "ERO 026-1264 / 0773-E27K2Y",
+        "address": "105 Steeles Avenue East",
+        "scope": "The plant seeks an updated air approval encompassing existing and additional or historically unapproved emission sources. Listed systems include dust filtration, silos, a loading conveyor and heating equipment. No replacement order is confirmed. Consultation closes January 18, 2027.",
+        "source_date": "2026-12-04",
+        "date_basis": "Environmental Registry of Ontario posting date",
+        "stage": "Air approval proposed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://ero.ontario.ca/notice/026-1264",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1264",
+      "related_source_urls": []
+    },
+    {
+      "record_id": "ontario-ero:026-1260",
+      "source_url": "https://ero.ontario.ca/notice/026-1260",
+      "observations": "ERO confirms renewal, site, well PW-1, maxima and regulator contact.",
+      "reviewed_claims": {
+        "source_url": "https://ero.ontario.ca/notice/026-1260",
+        "source_project_id": "ERO 026-1260 / 1000474377",
+        "address": "3565 Regional Road 20",
+        "scope": "The existing aggregate wash-water permit is proposed for renewal. The application specifies one well and a requested daily maximum of 2,525,000 L for up to 240 days annually. This is a maintenance-monitoring signal, not evidence of a capacity increase or equipment tender. Comments close January 3, 2027.",
+        "source_date": "2026-12-04",
+        "date_basis": "Environmental Registry of Ontario posting date",
+        "stage": "Water permit renewal proposed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://ero.ontario.ca/notice/026-1260",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1260",
+      "related_source_urls": []
+    },
+    {
+      "record_id": "ontario-ero:026-1052",
+      "source_url": "https://ero.ontario.ca/notice/026-1052",
+      "observations": "Both ERO notices independently checked; same company, issue date, equipment activities and public regulatory contact. First notice provides approximate map point; grouped as one project.",
+      "reviewed_claims": {
+        "source_url": "https://ero.ontario.ca/notice/026-1052",
+        "source_project_id": "ERO 026-1052 / 026-1053; PR-26-000176 / PR-26-000177",
+        "address": "Onion Lake area, approximately 19 km northeast of Thunder Bay",
+        "scope": "Two related exploration permits were issued December 3 and posted December 4. Authorized activities cover drilling, mechanical stripping and generator-supported geophysics. No drilling contractor, mobilization schedule or available contract was confirmed.",
+        "source_date": "2026-12-04",
+        "date_basis": "Environmental Registry of Ontario posting date",
+        "stage": "Exploration permits issued",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://ero.ontario.ca/notice/026-1052",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1052",
+      "related_source_urls": [
+        "https://ero.ontario.ca/notice/026-1053"
+      ]
+    },
+    {
+      "record_id": "ontario-ero:026-1275",
+      "source_url": "https://ero.ontario.ca/notice/026-1275",
+      "observations": "ERO proposal confirms location, drilling activity, possible site disturbance, consultation date, file contact and approximate location link.",
+      "reviewed_claims": {
+        "source_url": "https://ero.ontario.ca/notice/026-1275",
+        "source_project_id": "ERO 026-1275 / PR-26-000201",
+        "address": "South of Ridge Lake, approximately 73 km north of Hearst",
+        "scope": "An application for early exploration would permit mechanical drilling. Potential field work includes pad preparation, casing and water handling; the proposal does not establish a drilling contract or start date. Comments close January 3, 2027.",
+        "source_date": "2026-12-04",
+        "date_basis": "Environmental Registry of Ontario posting date",
+        "stage": "Exploration permit proposed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://ero.ontario.ca/notice/026-1275",
+      "map_source_url": "https://ero.ontario.ca/notice/026-1275",
+      "related_source_urls": []
+    },
+    {
+      "record_id": "burlington-project:spruce-avenue-2026-12-05",
+      "source_url": "https://www.burlington.ca/news-and-notices/posts/road-and-transportation-construction-projects/spruce-avenue-area-minor-reconstruction/",
+      "observations": "Municipal page explicitly labels Dec 5 update, names King Paving as awardee, explains tunnelling delay and revised closure, lists Halton project manager phone/email. Official email alert corroborates update. Unmapped: exact work-site coordinate not verified.",
+      "reviewed_claims": {
+        "source_url": "https://www.burlington.ca/news-and-notices/posts/road-and-transportation-construction-projects/spruce-avenue-area-minor-reconstruction/",
+        "source_project_id": "Spruce Avenue Area Minor Reconstruction – December 5 update",
+        "address": "Spruce Avenue near Shoreacres Creek, Burlington",
+        "scope": "The municipality reported tunnelling difficulties beneath Shoreacres Creek and extended the road closure into April or May 2027. King Paving & Construction already holds the contract. Remaining road reconstruction is anticipated to resume in spring. No new subcontract or tender was announced.",
+        "source_date": "2026-12-05",
+        "date_basis": "Dated municipal project update, not original contract award",
+        "stage": "Awarded; construction delayed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.burlington.ca/news-and-notices/posts/road-and-transportation-construction-projects/spruce-avenue-area-minor-reconstruction/",
+      "map_source_url": null,
+      "related_source_urls": []
+    }
+  ]
+}
