@@ -1,0 +1,17 @@
+{
+  "id": "LC-003",
+  "name": "Hitachi Energy London",
+  "status": "RECOVERED_CHAT_NOTES_UNVERIFIED",
+  "review_date": null,
+  "publication": false,
+  "completed": false,
+  "note": "Reported 2079 Huron Street; supplier registry; verify site and awards",
+  "source_urls_to_reopen": [
+    "https://supplier-interest-registry.hitachienergy.com/"
+  ],
+  "missing": [
+    "current original-source verification",
+    "named purchasing contact",
+    "open package verification"
+  ]
+}
