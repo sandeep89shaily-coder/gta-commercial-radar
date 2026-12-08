@@ -287,6 +287,24 @@
         "lifecycle:LC-136": "03c498aeb3c4753fcac833bf0e3eeb3c8cd54a0ae73e9336634c7a062010acaf",
         "lifecycle:LC-137": "90a5303a2ad10db5acfa78d282a762cbbd12ee748a541447ca1c3c271ad79d64"
       }
+    },
+    {
+      "snapshot": "release-2026-12-07-civic-transit-profiles",
+      "archive_approved_on": "2026-12-07",
+      "archive_reviewer": "ComIntel editorial source review",
+      "record_digests": {
+        "lifecycle:LC-118": "2ca873d1361f660b57111abed7942fa83e5d91943b9a34023ddcab74670616ca",
+        "lifecycle:LC-119": "7400142e7eedd7a2280acdf1da5366bc9817543da3fe50241eea8b12802fb4c7",
+        "lifecycle:LC-120": "c9f2af11935a99f0e78c80f973fd4335cf5d3554f5e2b970ed19c8cb00c3458f",
+        "lifecycle:LC-121": "d67d8fa135b1511a2a475e0e9d6b96eef628ea376612e21ecd8338e153b0da53",
+        "lifecycle:LC-122": "4e8129034e6ed1cf11707851423b5b26ac571dc6fc14d95d8ecd449bf72d16a7",
+        "lifecycle:LC-123": "91536038baab6a219eff0acc40ec4459d9abffe91955d0e5ff9b427bb770ccb7",
+        "lifecycle:LC-124": "e636c1f39d87c383c8d3aa0eb4678ae639c85806cd3aa0171a3930e0c295b39d",
+        "lifecycle:LC-138": "4f45bea669e63c9a2c51c6e47d91dfc9e0e52e61aac71de854e2a12c613d57d7",
+        "lifecycle:LC-139": "dce4ff72880683e8abd712481484e90682f3bdb41dc7ae7998651352077deb91",
+        "lifecycle:LC-140": "b54cd925852cc3a7aea5250fc8807cf32780433a47a419cced2b66952661d692",
+        "lifecycle:LC-141": "101596809f9bcd1a114e9837eea78a8ca2134703fb9f9261538cd9c3d7b6231c"
+      }
     }
   ],
   "revoked_record_ids": []
