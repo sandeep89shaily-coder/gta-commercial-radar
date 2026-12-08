@@ -261,6 +261,32 @@
         "lifecycle:LC-224": "d17f781d7de98009e4e662521f1bfa759be22a8a0d478a430ca76b8a2053b45d",
         "lifecycle:LC-225": "df735ff44787bb483b1c015fa6f355948930f1d424c2d510524370bf6d9c0df4"
       }
+    },
+    {
+      "snapshot": "release-2026-12-07-healthcare-planning-profiles",
+      "archive_approved_on": "2026-12-07",
+      "archive_reviewer": "ComIntel editorial source review",
+      "record_digests": {
+        "lifecycle:LC-112": "deecdaca94f2d1643f57020f2c14c3d06023de7fac802c7e1f6cd38f55aad838",
+        "lifecycle:LC-113": "85fd3d8cd0c7ef4ea6ef13703e20519ebf974b7551742dd5a85e5703c12e7a15",
+        "lifecycle:LC-114": "9f90168e5df5fa82e207a61bbab0891d38d8165247c0f26d41139bfbef28cc42",
+        "lifecycle:LC-115": "df0bf74bb630cd61f53bdccf96141d38008a08fb0e44bda3a7b145839431a02c",
+        "lifecycle:LC-116": "b04442ab524691da95acdc06f9791645b3ba5ec1981d4d70a2ae6a72e3d93239",
+        "lifecycle:LC-117": "00b6cfa9c50beb8f38b24be3ff21bcd25acfeb22cace2fc806b41beb5f3c979d",
+        "lifecycle:LC-125": "21b864e5c75f892e115d292872d49ed8e2a2e6b3531ccf896a89288f7539f111",
+        "lifecycle:LC-126": "f9e35a4f5db66768d25a858e3885828799756f0d7b59fb9be3b94d832612bfdb",
+        "lifecycle:LC-127": "0b31c05d5a7e7b5e528624101181c36bef85d5e654fd54f19726c828bbad62b2",
+        "lifecycle:LC-128": "c8763c626bd3ea9ac5a226ae4af054afd99b5029312050be1b376aeff81db50a",
+        "lifecycle:LC-129": "8beac640f253936e0f1fd1201d0c02767e8661ab6da0bc90b2da9ae9f9c9364e",
+        "lifecycle:LC-130": "2c335ed1ad028503cc0239532e52d3b0dbe95afe530599a27a2194c2ff18dbfb",
+        "lifecycle:LC-131": "4b097aeef745b938754851881401d660da755404ff0bc812d861d4c3a02d1cdf",
+        "lifecycle:LC-132": "f462cb2db81089a6d825ed19c5582e3cdc2e9e1728a0813dc553532b93f1d518",
+        "lifecycle:LC-133": "bd9c881e9daabeb8732b18a736ddfc5af18ef464dabdfc288d356c5b4f2a585d",
+        "lifecycle:LC-134": "ae9a5e97d5e48b5ee4b4241a6cd111c8d794e9cec3b3b45d510091fd6d8031c2",
+        "lifecycle:LC-135": "368d01ca993379be6127434d63acde30a32bc080ed0271a52cc2618f121fe13a",
+        "lifecycle:LC-136": "03c498aeb3c4753fcac833bf0e3eeb3c8cd54a0ae73e9336634c7a062010acaf",
+        "lifecycle:LC-137": "90a5303a2ad10db5acfa78d282a762cbbd12ee748a541447ca1c3c271ad79d64"
+      }
     }
   ],
   "revoked_record_ids": []
