@@ -74,6 +74,11 @@ def cards(rows):
 # Explicit editorial histories for exact approved record IDs. Dates are source
 # events, not inferred dates or automated private-register identity matches.
 LIFECYCLE_HISTORY = {
+    "lifecycle:LC-043": [
+        ("2025-10", "Groundbreaking for the Cobourg addition", "https://todaysnorthumberland.ca/2026/09/15/video-photo-gallery-canadian-manufacturer-goes-on-the-offense-with-major-cobourg-expansion/amp/"),
+        ("2026-09-15", "Expanded building opened, with a new chromium carbide overlay product line reported", "https://todaysnorthumberland.ca/2026/09/15/video-photo-gallery-canadian-manufacturer-goes-on-the-offense-with-major-cobourg-expansion/amp/"),
+        ("2026-09-24", "Ontario announcement detailed the site investment and five equipment or integration categories", "https://davidpiccinimpp.ca/ontario-welcomes-over-5-4m-manufacturing-investment-in-cobourg/"),
+    ],
     "lifecycle:LC-230": [("2026-11-12", "Cambridge facility expansion completed", "https://www.bwxt.com/bwxt-completes-cambridge-facility-expansion-prepares-for-future-nuclear-new-build/")],
     "lifecycle:LC-004": [("2026-11-10", "Ontario announced manufacturing investment", "https://news.ontario.ca/en/release/1008266/ontario_welcomes_more_than_44_million_advanced_manufacturing_investment_in_oakville")],
     "lifecycle:LC-231": [("2026-10-21", "Open house marked building completion and integrated line commissioning", "https://www.atlasengineeredproducts.com/news/atlas-engineered-products-reports-q3-2026-financial-and-operating-results"), ("2026-11-26", "Ontario announced conditional funding support", "https://news.ontario.ca/en/release/1008328/ontario-investing-more-than-36-million-to-grow-made-in-ontario-wood-manufacturing")],
@@ -107,6 +112,9 @@ LIFECYCLE_HISTORY = {
         ("2024-02", "Trillium Guideway Partners selected for the development phase", "https://www.infrastructureontario.ca/en/news-and-media/news/subway-ontario-line-elevated-guideway-and-stations/agreement-signed-for-ontario-line-elevated-guideway-and-stations/"),
     ],
 }
+
+# Explicitly reviewed business contact routes that can remain on lifecycle pages.
+LIFECYCLE_ARCHIVE_CONTACT_IDS = {"lifecycle:LC-043"}
 
 def evidence(url, label):
     if not url or not url.startswith("https://"):
@@ -339,6 +347,7 @@ def generate(out, today=None):
     archive_body = '<p class="seo-eyebrow">DATED ONTARIO RESEARCH</p><h1>Ontario project research archive</h1><p>Historical source-linked records, not a list of open bids or current supplier opportunities. Dates and stages refer to the original research; verify current status before acting.</p><h2>Historical project briefs</h2>' + (cards(historical_rows) if historical_rows else "<p>No historical records currently approved for display.</p>") + '<p>' + link("opportunities.html","Browse current opportunities") + '</p>'
     write("project-archive.html","Ontario project research archive","Historical, source-linked Ontario commercial and industrial project research.",archive_body,[("","Home"),("research.html","Research directory"),("project-archive.html","Project archive")])
     release_ids = {r["id"] for r in feed["records"]}
+    lifecycle_contact_ids = release_ids | LIFECYCLE_ARCHIVE_CONTACT_IDS
     # Apply the existing editorial map corrections only to exact record/site matches.
     # A stale override or an explicit unmapped decision never produces a pin.
     override_file = ROOT / "data/opportunity-map-overrides.json"
@@ -359,7 +368,7 @@ def generate(out, today=None):
                     r[key] = override.get(key)
         lifecycle_rows.append(r)
     tracking = load_tracking_index(ROOT.parent / "editorial/lifecycle-tracking-index.json")
-    lifecycle_body = '<p class="seo-eyebrow">ONTARIO INDUSTRIAL &amp; COMMERCIAL INTELLIGENCE</p><h1>Project lifecycle intelligence</h1><p class="seo-lead">Named investments and projects, their latest documented developments, business contacts and what suppliers should verify next. Dates refer to recorded source milestones, not necessarily recent changes.</p><p>' + link("opportunities.html","Live procurement") + ' · ' + link("project-archive.html","All dated research and past tenders") + '</p><h2>Latest project updates first</h2><p>Ordered by the latest documented source milestone, newest to oldest. Tracking entries without verified milestones remain searchable below the published briefs; a routine review does not make a project new.</p>' + lifecycle_dossiers(lifecycle_rows, release_ids, today, tracking)
+    lifecycle_body = '<p class="seo-eyebrow">ONTARIO INDUSTRIAL &amp; COMMERCIAL INTELLIGENCE</p><h1>Project lifecycle intelligence</h1><p class="seo-lead">Named investments and projects, their latest documented developments, business contacts and what suppliers should verify next. Dates refer to recorded source milestones, not necessarily recent changes.</p><p>' + link("opportunities.html","Live procurement") + ' · ' + link("project-archive.html","All dated research and past tenders") + '</p><h2>Latest project updates first</h2><p>Ordered by the latest documented source milestone, newest to oldest. Tracking entries without verified milestones remain searchable below the published briefs; a routine review does not make a project new.</p>' + lifecycle_dossiers(lifecycle_rows, lifecycle_contact_ids, today, tracking)
     write("project-lifecycles.html","Ontario industrial and commercial project lifecycles","Named project updates, documented milestones, public business contacts and supplier next steps.",lifecycle_body,[("","Home"),("project-lifecycles.html","Project lifecycles")])
     lifecycle_ids = {r["id"] for r in lifecycle_items(archive_rows)}
     for r in archive_rows:
@@ -384,7 +393,7 @@ def generate(out, today=None):
         status_notice = "Historical research: this dated project brief is outside the live procurement selection. Its deadline or stage may have changed." if r["id"] not in active_ids else "Current opportunity-board research: verify its original source and current purchasing status."
         body=f'<p class="seo-eyebrow">PUBLIC RESEARCH BRIEF · {esc(r["source_date"])}</p><h1>{esc(title)}</h1><p class="seo-lead">{esc(r["scope"])}</p><p class="seo-notice">{esc(status_notice)} This is a dated research brief, not a confirmed open supplier package. Verify current status with the source before acting.</p><h2>Project information</h2><dl class="seo-facts">{dl}</dl><h2>Evidence and next steps</h2><p>{source}. Buyer authority and unawarded supplier scope are not confirmed unless explicitly supported by the source.</p><p>{link("opportunities.html","View current opportunities")} · {link("research.html","Browse industry and city research")} · {link("project-archive.html","Historical project archive")}</p>'
         if r["id"] in lifecycle_ids:
-            body = lifecycle_profile(r, release_ids)
+            body = lifecycle_profile(r, lifecycle_contact_ids)
         write(path,title,r["scope"],body,[("","Home"),("research.html","Research directory"),(path,r["title"])])
     root=Element("urlset",xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
     for path in urls:
