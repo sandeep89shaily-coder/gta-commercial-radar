@@ -305,6 +305,29 @@
         "lifecycle:LC-140": "b54cd925852cc3a7aea5250fc8807cf32780433a47a419cced2b66952661d692",
         "lifecycle:LC-141": "101596809f9bcd1a114e9837eea78a8ca2134703fb9f9261538cd9c3d7b6231c"
       }
+    },
+    {
+      "snapshot": "release-2026-12-07-major-industrial-profiles",
+      "archive_approved_on": "2026-12-07",
+      "archive_reviewer": "ComIntel editorial source review",
+      "record_digests": {
+        "lifecycle:LC-008": "157da638f685dd2ddea9f50f561975fa25600f1ba2a8e767cb0de05dc20b1336",
+        "lifecycle:LC-010": "f6ebd76e44d78eea3ddad8193f9e4a9f6465e3e522758b7ae911ea264cc04f97",
+        "lifecycle:LC-011": "75d19a304d58b2f8084ded1e625d8946fcfa571caa91c3be5fe3f6b6825c5b17",
+        "lifecycle:LC-013": "1e94aa773b955a61749459f66686e664ee6f64ae68c8088040b5751a29051c4c",
+        "lifecycle:LC-014": "65e4790f1ef42db78b905f3daa7c0cff0a32e39620431061723c41f197d07caf",
+        "lifecycle:LC-015": "74e30f773f32580428fab933f5581b375a90182d3d5c936b7cf0f50bdfb162a4",
+        "lifecycle:LC-016": "c879ec79dec2ece04b820cd7f8d0a6e147f1271df063a5742424068fb2141078",
+        "lifecycle:LC-017": "96226a9b1b9e19c20b9cd6bdf7d84733f0b986b17b53d8cc2f787e582889b546",
+        "lifecycle:LC-018": "646b684cded9133c3702a9b4097873b88ac3255f330158c5b062698111668f76",
+        "lifecycle:LC-019": "16f516ddc6f7eff15a782a7f2090d7ebc829675eb13b22a7d3fa9cfa4acff8bb",
+        "lifecycle:LC-020": "3a055205643cda45fc7e35afe02b5b182a37ed08993cdaf4835e0dfc09462a8c",
+        "lifecycle:LC-096": "4fb6432fa7a62498d38b2abcae5eabbb3029fa85d5f1f43cd876e28e542285fe",
+        "lifecycle:LC-097": "f5b172446726aa710501ad75ee2502ed375d5aa58ceab1d0baf438bf928e479a",
+        "lifecycle:LC-098": "af3eabf13f4ea529c1b268da9b1bfc20bc483b5cfcc067723c423ebb01b02bf6",
+        "lifecycle:LC-099": "7f72b909423432f91e3fe39ac540560f322efd1e835b77cb6f61c475d3e08e83",
+        "lifecycle:LC-100": "abe691a18093ce0137e50643cfb52d5738d3cdcd25f3ecf5b1d823edcc687932"
+      }
     }
   ],
   "revoked_record_ids": []
