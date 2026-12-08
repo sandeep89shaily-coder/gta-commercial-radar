@@ -1,0 +1,442 @@
+{
+  "as_of": "2026-12-07",
+  "scope": "21 existing registered renewable generation, storage and refurbishment IDs, comparison to prior research and targeted current web verification; no new IDs",
+  "publication": false,
+  "entries": [
+    {
+      "id": "LC-148",
+      "name": "Chatsworth Solar",
+      "stage": "Development",
+      "findings": [
+        "Sitka names Good Energy Partners as development partner, not EPC. Proposed 20.17 MWdc; prior contract capacity 15.75 MWac retained separately.",
+        "Earlier address discrepancy not resolved; no mapping or inferred equipment award."
+      ],
+      "sources": [
+        "https://sitka-power.ca/chatsworth-solar/"
+      ],
+      "next_action": "Verify exact site, permit and construction package.",
+      "contacts": [
+        {
+          "name": "Cory St. Croix",
+          "role": "Project inquiries, not buyer",
+          "email": "Chatsworth.Solar@sitka-power.ca",
+          "phone": "587-437-5869"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-149",
+      "name": "CarbonFree Fort Frances",
+      "stage": "Development; 20-year IESO contract",
+      "findings": [
+        "Owner confirms ~167 MWac, April award and operation by May 2030; distinct from LC-154.",
+        "CarbonFree leadership identifies Luis Jaramillo as technical development manager responsible for preliminary equipment selection across portfolio; exact project buying authority not shown."
+      ],
+      "sources": [
+        "https://carbonfree.com/fort-frances/",
+        "https://carbonfree.com/2026/04/10/three-solar-contracts-381-mw-in-ontario/",
+        "https://carbonfree.com/leadership/"
+      ],
+      "next_action": "Identify project-specific EPC and module/inverter award.",
+      "contacts": [
+        {
+          "organization": "CarbonFree",
+          "name": "Luis Jaramillo",
+          "role": "Technical Project Development Manager; preliminary equipment selection per company leadership page, package authority unknown",
+          "url": "https://carbonfree.com/leadership/"
+        },
+        {
+          "organization": "CarbonFree",
+          "role": "Corporate contact",
+          "url": "https://carbonfree.com/contact/"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-150",
+      "name": "CarbonFree Kynoch",
+      "stage": "Development; revised grid connection",
+      "findings": [
+        "Owner explicitly states grid connection revised; third public meeting December 16 2026, 6–8pm, Kynoch Community Hall. Not a tender deadline.",
+        "154 MWac prior record and April contract reconfirmed; May 2030 target."
+      ],
+      "sources": [
+        "https://carbonfreekynoch.com/",
+        "https://carbonfree.com/2026/04/10/three-solar-contracts-381-mw-in-ontario/",
+        "https://carbonfree.com/leadership/"
+      ],
+      "next_action": "Obtain updated interconnection report and determine engineering/EPC procurement after design changes.",
+      "contacts": [
+        {
+          "organization": "CarbonFree",
+          "name": "Luis Jaramillo",
+          "role": "Technical Project Development Manager; preliminary equipment selection per company leadership page, package authority unknown",
+          "url": "https://carbonfree.com/leadership/"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-151",
+      "name": "CarbonFree Rainy River",
+      "stage": "Development; 20-year contract",
+      "findings": [
+        "60 MWac /82 MWdc, operation by May 2030 reconfirmed; no EPC named."
+      ],
+      "sources": [
+        "https://carbonfree.com/rainy-river/",
+        "https://carbonfree.com/2026/04/10/three-solar-contracts-381-mw-in-ontario/",
+        "https://carbonfree.com/leadership/"
+      ],
+      "next_action": "Check permit, substation design and EPC selection.",
+      "contacts": [
+        {
+          "organization": "CarbonFree",
+          "name": "Luis Jaramillo",
+          "role": "Technical Project Development Manager; preliminary equipment selection per company leadership page, package authority unknown",
+          "url": "https://carbonfree.com/leadership/"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-152",
+      "name": "Dunns Valley Solar",
+      "stage": "Contracted; permits and design",
+      "findings": [
+        "April 20 corporate release confirms executed/awarded 20-year contract, 253 MWp/200 MWac, 2028 construction and 2030 operation targets. Project FAQ uses earlier selection phrasing; retain release and verify agreement terms.",
+        "Garden River First Nation co-owner; no equipment award."
+      ],
+      "sources": [
+        "https://neoen.com/en/news/2026/neoen-awarded-long-term-contracts-for-2-new-solar-farms-totalling-318-mwp-in-ontario-canada/",
+        "https://canada.neoen.com/dunns-valley-solar/"
+      ],
+      "next_action": "Track permits and EPC selection in advance of 2028.",
+      "contacts": [
+        {
+          "organization": "Neoen Canada",
+          "role": "Toronto office general contact",
+          "url": "https://canada.neoen.com/contact-us/"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-153",
+      "name": "Elmbrook Agrivoltaics",
+      "stage": "Generator licence application",
+      "findings": [
+        "OEB August 19 case EB-2026-0234 identified. Licence application is not an equipment order; no final decision independently retrieved."
+      ],
+      "sources": [
+        "https://www.oeb.ca/industry/applications-oeb",
+        "https://compassgreenfield.ca/compass-greenfield-development-selected-for-three-lt2e-solar-projects/",
+        "https://elmbrookagrivoltaics.ca/"
+      ],
+      "next_action": "Check case disposition, EPC and equipment selection.",
+      "regulatory_case": "EB-2026-0234",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-154",
+      "name": "Fort Frances Solar (Caelo/FirstLight)",
+      "stage": "PPA signed; development",
+      "findings": [
+        "Caelo current corporate page confirms 57.2 MW PPA with Lac des Mille Lacs First Nation, distinct from CarbonFree 167 MW. Legal relationship with FirstLight still unverified; no automatic entity merger."
+      ],
+      "sources": [
+        "https://caeloenergy.com/",
+        "https://caeloenergy.com/fr"
+      ],
+      "next_action": "Resolve legal owner and vendor contracting entity.",
+      "contacts": [
+        {
+          "organization": "Caelo",
+          "role": "Project inquiry",
+          "email": "FortFrancesSolar@caeloenergy.com",
+          "source": "https://caeloenergy.com/fr"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-155",
+      "name": "Golden Leaf Agrivoltaics",
+      "stage": "Generator licence application",
+      "findings": [
+        "OEB August 19 case EB-2026-0236 identified; no final decision or purchase order established."
+      ],
+      "sources": [
+        "https://www.oeb.ca/industry/applications-oeb",
+        "https://compassgreenfield.ca/compass-greenfield-development-selected-for-three-lt2e-solar-projects/",
+        "https://goldenleafagrivoltaics.ca/"
+      ],
+      "next_action": "Track licence decision and racking/inverter EPC awards.",
+      "regulatory_case": "EB-2026-0236",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-156",
+      "name": "Cedar Agrivoltaics",
+      "stage": "Development",
+      "findings": [
+        "Developer reconfirms approximately 17.6 MWac contracted capacity; 20 MW proposed design maximum from prior record is not additive."
+      ],
+      "sources": [
+        "https://compassgreenfield.ca/compass-greenfield-development-selected-for-three-lt2e-solar-projects/",
+        "https://cedaragrivoltaics.ca/"
+      ],
+      "next_action": "Find construction design and awarded suppliers.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-157",
+      "name": "Massey Solar",
+      "stage": "Development after LT2 selection",
+      "findings": [
+        "Owner portfolio contains September 2026 public open house material and describes approximately 680 acres. No EPC or procurement award located."
+      ],
+      "sources": [
+        "https://www.potentiarenewables.com/2026/04/10/massey-solar-project-selected-through-ontario-lt2-procurement/",
+        "https://www.potentiarenewables.com/our-portfolio/massey-solar-project/"
+      ],
+      "next_action": "Inspect updated technical documents and construction award.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-158",
+      "name": "Paradis Bay Solar",
+      "stage": "Contracted; permits and design",
+      "findings": [
+        "Corporate release confirms 65 MWp/50 MWac and 2028 construction, 2029 service target; Matachewan First Nation 50% equity. No EPC identified."
+      ],
+      "sources": [
+        "https://neoen.com/en/news/2026/neoen-awarded-long-term-contracts-for-2-new-solar-farms-totalling-318-mwp-in-ontario-canada/",
+        "https://canada.neoen.com/paradis-bay-solar/"
+      ],
+      "next_action": "Track design/permits and supplier award.",
+      "contacts": [
+        {
+          "organization": "Neoen Canada",
+          "role": "Corporate inquiry",
+          "url": "https://canada.neoen.com/contact-us/"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-159",
+      "name": "Northern Breeze Wind",
+      "stage": "Executed PPA, development",
+      "findings": [
+        "May 22 primary announcement confirms PPA and EDF/Red Rock Indian Band/Fort William First Nation equity split 50/25/25. Prior $700m and up to 34 turbines retained from earlier research; current OEM and turbine number not independently established."
+      ],
+      "sources": [
+        "https://www.edf-re.com/press-release/edf-power-solutions-north-america-red-rock-indian-band-and-fort-william-first-nation-announce-the-selection-of-northern-breeze/"
+      ],
+      "next_action": "Identify selected turbine OEM and balance-of-plant contractor.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-160",
+      "name": "Timmins Mountjoy Solar",
+      "stage": "Development",
+      "findings": [
+        "Owner names reconcept Canada as development partner; 30.01 MWdc design and 715 Dalton Road verified. Owner timeline contains older prospective-award wording; 2029 operation remains indicative, no verified construction award."
+      ],
+      "sources": [
+        "https://sitka-power.ca/timmins-mountjoy-solar/"
+      ],
+      "next_action": "Confirm actual construction start and EPC.",
+      "contacts": [
+        {
+          "name": "Cory St. Croix",
+          "role": "Project inquiry",
+          "email": "Timmins.Solar@sitka-power.ca",
+          "phone": "587-437-5869"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-161",
+      "name": "Napanee BESS Phase 2",
+      "stage": "Contracted; environmental and procurement preparation",
+      "findings": [
+        "Owner confirms approvals required before construction. September 10 local reporting confirms community benefit agreement for 300 MW, CAD600k annual payment once operational, not capital cost.",
+        "December 1 audit reports Q3 critical-equipment procurement underway; not independently reverified from full quarterly MD&A in this pass. No phase 2 integrator named."
+      ],
+      "sources": [
+        "https://www.aturapower.com/our-projects/battery-energy-storage/napaneebess2/",
+        "https://www.napaneetoday.ca/2026/09/10/99487/",
+        "https://www.aturapower.com/suppliers/"
+      ],
+      "next_action": "Locate battery, PCS and EPC awards; avoid transferring phase 1 equipment vendors.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-162",
+      "name": "Eagle Lake Power Reserve",
+      "stage": "Contracted, permit development",
+      "findings": [
+        "Owner confirms June 23 capacity award and 2028 construction, 2030 service. 190 MW contract versus 200 MW/1600 MWh design from prior audit, not additive. No battery OEM identified."
+      ],
+      "sources": [
+        "https://canada.neoen.com/neoen-and-eagle-lake-first-nation-awarded-a-20-year-contract-for-a-new-8-hour-battery-in-ontario/non-classe/",
+        "https://canada.neoen.com/eagle-lake-power-reserve/"
+      ],
+      "next_action": "Track equipment sourcing and site approvals.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-163",
+      "name": "Simcoe Battery Project",
+      "stage": "Executed capacity contract; EPC intended",
+      "findings": [
+        "NRStor confirms 150 MW/1200 MWh lithium-ion system, executed 20-year capacity contract. Aecon July 28 release states exclusive balance-of-plant EPC provider but agreement expected to be finalized; no later definitive agreement found."
+      ],
+      "sources": [
+        "https://nrstor.com/simcoe-battery-project/",
+        "https://www.aecon.com/press-room/news/2026/07/28/simcoe-battery-energy-storage",
+        "https://nrstor.com/2026/08/11/nrstor-battery-storage-project-in-norfolk-county/"
+      ],
+      "next_action": "Verify EPC execution and integrator award.",
+      "contacts": [
+        {
+          "name": "Fariha Husain",
+          "organization": "NRStor",
+          "role": "Director Project Development; project inquiry, not verified buyer",
+          "email": "fhusain@nrstor.com",
+          "email_verification": "Retained prior audit; name/role reconfirmed via current owner page; email not independently read in current pass"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-166",
+      "name": "Napanee gas expansion",
+      "stage": "Construction per prior Q3 record; federal designation response",
+      "findings": [
+        "Atura confirms 405 MW grid output; IAAC July 15 response describes proposed 430 MW turbine generator and ancillary works. Distinct capacity definitions retained. Prior Q3 equipment-installation status not independently rechecked in full MD&A this pass.",
+        "Aecon portfolio covers original station, not evidence of current expansion prime."
+      ],
+      "sources": [
+        "https://www.aturapower.com/our-projects/natural-gas/napanee-generating-station-expansion/",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90628/document/167157",
+        "https://www.aturapower.com/suppliers/"
+      ],
+      "next_action": "Identify expansion-specific prime and commissioning orders.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-167",
+      "name": "Niagara Hydrogen Centre",
+      "stage": "Commissioning follow-up",
+      "findings": [
+        "Owner confirms dedicated 3.5 km 27.6 kV distribution line. October 5 certificate reconfirmed; prior record identifies July 16 substantial performance and PCL as contractor; not proof of commercial operation.",
+        "Owner 2022 engineering announcement confirms CEM/Sacre-Davey JV, incremental named partner. Cummins electrolyzer previously recorded."
+      ],
+      "sources": [
+        "https://www.aturapower.com/our-projects/hydrogen/niagara-hydrogen-centre/",
+        "https://canada.constructconnect.com/dcn/certificates-and-notices/DFDC5317-5238-4710-B153-56045C969952",
+        "https://www.aturapower.com/news/atura-power-selects-engineering-vendors/",
+        "https://www.aturapower.com/suppliers/"
+      ],
+      "next_action": "Check actual commissioning, ECA amendment decision and maintenance procurement; no ERO decision number established.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-168",
+      "name": "Kakabeka Falls redevelopment",
+      "stage": "Construction on schedule and budget per November 10 OPG",
+      "findings": [
+        "October 27 Canadian Dam Association session confirms Stuart Olson GDB JV design-build, Hatch engineering, two 15.7 MW generating units, steel penstocks and surge building. Prior CAD519m budget retained, not rechecked in full financial report this pass.",
+        "Ocean Steel self-reported approx 225 tons structural steel on LinkedIn; secondary supplier signal only, purchase agreement not inspected."
+      ],
+      "sources": [
+        "https://www.opg.com/releases/opg-reports-2026-third-quarter-financial-results/",
+        "https://evoque.swoogo.com/cda2026/session/4504567/4d1-kakabeka-falls-generating-station-innovative-water-passage-configuration",
+        "https://www.opg.com/projects-services/projects/hydroelectric-development/kakabeka/",
+        "https://www.linkedin.com/posts/ocean-steel-%26-construction_supporting-clean-energy-infrastructure-in-activity-7472286814914043904-saaN"
+      ],
+      "next_action": "Verify turbine OEM, remaining commissioning and mechanical packages.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-169",
+      "name": "R.H. Saunders refurbishment",
+      "stage": "Two of 16 units completed",
+      "findings": [
+        "November 10 OPG confirms Unit 12 complete. Older owner story identifies >CAD600m programme (not available balance) and around 2039 overall target; current total programme schedule not revised in sources reviewed.",
+        "Hydro Tech prior-record contractor scope retained but not reverified this pass."
+      ],
+      "sources": [
+        "https://www.opg.com/releases/opg-reports-2026-third-quarter-financial-results/",
+        "https://www.opg.com/news-resources/newsroom/our-stories/story/opg-advancing-refurbishment-of-r-h-saunders-gs-ontarios-second-largest-hydro-station/",
+        "https://www.opg.com/stories/16-year-overhaul-now-underway-at-r-h-saunders-hydro-station/"
+      ],
+      "next_action": "Find later-unit sourcing awards and machining/coating field services; no claim of live tender.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-170",
+      "name": "Otto Holden refurbishment",
+      "stage": "Four of eight units complete",
+      "findings": [
+        "November 10 OPG confirms Unit 6 returned to service. Thordon supplier release reconfirms ANDRITZ Hydro turbine contract and 262 bearing components per turbine retrofit. Award historical; outstanding orders unknown."
+      ],
+      "sources": [
+        "https://www.opg.com/releases/opg-reports-2026-third-quarter-financial-results/",
+        "https://thordonbearings.com/news/2024/08/20/thordon-supplies-full-suite-of-bearings-to-ontario-generating-station"
+      ],
+      "next_action": "Track later-unit service work and parts procurement, avoid conflating Hydro One station.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    }
+  ],
+  "supplier_routes": {
+    "Atura": {
+      "url": "https://www.aturapower.com/suppliers/",
+      "role": "Company information form and Biddingo registration; occasional public bids, not a specific current tender"
+    },
+    "OPG": {
+      "url": "https://www.opg.com/suppliers/",
+      "role": "Supplier qualification; prior-record route"
+    },
+    "CarbonFree": {
+      "url": "https://carbonfree.com/contact/",
+      "role": "Corporate referral"
+    },
+    "Neoen": {
+      "url": "https://canada.neoen.com/contact-us/",
+      "role": "Toronto corporate contact"
+    }
+  },
+  "limitations": [
+    "No verified open tender or named package purchasing authority this batch. Several entries reconfirm prior evidence. Equipment orders and EPCs not inferred from IESO offtake or capacity awards.",
+    "Prior Q3 MD&A details explicitly distinguished from current-turn HTML verification; no analysis of full PDFs performed. Respect Indigenous partner participation and eligibility.",
+    "No outreach or website deployment."
+  ]
+}
