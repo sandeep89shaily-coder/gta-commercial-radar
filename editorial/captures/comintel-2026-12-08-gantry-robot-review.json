@@ -1,0 +1,13 @@
+{
+  "captured_at": "2026-12-08T17:31:43.866Z",
+  "reviewer_note": "Source capture summary from collector official openTenderNotice CSV and CanadaBuys public list, independently cross-checked against the official search index.",
+  "notice_id": "WS6022137611-Doc6022201254",
+  "amendment": "001",
+  "observed": "2026-12-08",
+  "publication_date": "2026-12-04",
+  "amendment_date": "2026-12-07",
+  "closing_date": "2026-12-21",
+  "classification": "Open public equipment tender, Canadian supplier eligibility restrictions",
+  "source_reference": "https://canadabuys.canada.ca/en/tender-opportunities?items_per_page=200",
+  "limitations": "No first-publication verification; exact address, contracting officer and award not verified."
+}
