@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-08",
+  "publication": false,
+  "scope": "Final three held candidates, source recheck",
+  "records": [
+    {
+      "ordinal": 79,
+      "project": "Kiturami GTA automated waste collection pilot",
+      "status": "PRIMARY_PROJECT_SIGNAL_VERIFIED_PILOT_SITE_UNCONFIRMED",
+      "source": "https://www.newswire.ca/news-releases/kiturami-environmental-technologies-opens-canadian-office-and-showroom-in-vaughan-851089871.html",
+      "corroboration": "https://www.investontario.ca/press-release/kiturami-environmental-technologies-opens-ontario-office-support-north-american-growth",
+      "milestone": "Office/showroom opened November 30; company is seeking a GTA pilot location, particularly public housing or purpose-built rentals, for at least 12 months of testing. Invest Ontario reports plans to source more than 400 components from Ontario suppliers and create more than 60 jobs over four years.",
+      "contacts": "Chulhee Byun, CEO; DJ Kim, COO and media contact; direct public buyer email and phone unverified.",
+      "next": "Publish only as proposed pilot/local sourcing lead, not factory construction or a confirmed open bid. Verify official company procurement contact."
+    },
+    {
+      "ordinal": 98,
+      "project": "Halton Hills No. 4 wastewater pumping station",
+      "status": "PRIMARY_PROJECT_VERIFIED_TENDER_STATUS_SECONDARY_ONLY",
+      "source": "https://www.halton.ca/news/media-releases/2025/notice-of-study-completion-municipal-class-env-%281%29",
+      "project_page": "https://www.halton.ca/for-residents/infrastructure-and-growth/municipal-class-environmental-assessment-studies/halton-hills-4-wastewater-pumping-station-%E2%80%93-premi",
+      "tender": "https://haltonregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/99901a14-3199-4454-957c-f3b3af4af3b5",
+      "secondary": "https://muniserv.ca/rfps/99901a14-3199-4454-957c-f3b3af4af3b5",
+      "milestone": "Municipality confirms EA study completion for PR-2689B, servicing Premier Gateway employment growth. Secondary notice S-2689B-A-26 describes general contractor prequalification, posted Nov 18, questions due Dec 9 at 4 pm Eastern, closing Dec 16 at 2 pm Eastern. Owner tender detail could not be retrieved.",
+      "next": "Use owner project milestone for lifecycle brief; withhold verified tender status until official portal or procurement confirms."
+    },
+    {
+      "ordinal": 60,
+      "project": "DCC national capital region data centre advance notice",
+      "status": "SECONDARY_CORROBORATION_PRIMARY_DETAIL_UNAVAILABLE",
+      "sources": [
+        "https://govbidalerts.org/procurements/f18e69c8-69fc-4fae-b8de-598e7dac8206",
+        "https://tendercomps.com/tender/MX-444187993328"
+      ],
+      "milestone": "Public procurement aggregators corroborate conditional advance notice WA257004. Official CanadaBuys search result surfaced title, but individual notice could not be retrieved. Not a contract award or live construction solicitation.",
+      "next": "Keep on hold until official notice is directly accessible."
+    }
+  ]
+}
