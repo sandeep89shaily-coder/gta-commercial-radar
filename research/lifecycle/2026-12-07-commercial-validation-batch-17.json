@@ -1,0 +1,490 @@
+{
+  "as_of": "2026-12-07",
+  "scope": "Final 21 previously unreviewed commercial IDs identified by exact register/batch reconciliation. Targeted current public evidence supplemented by earlier records explicitly identified; some prior findings reconfirmed only.",
+  "entries": [
+    {
+      "id": "LC-004",
+      "name": "Concast Pipe",
+      "stage": "Reported opened November 25; ramp-up, physical date unresolved",
+      "findings": [
+        "Province confirms CAD44m-plus investment and 100000 sq ft composites plant, structural foam and web injection production lines. November 25 Connect CRE says opened, whereas November DCN article uses construction wording; retain discrepancy, no new equipment orders.",
+        "Prior office 3300 Superior Court not verified new production address."
+      ],
+      "sources": [
+        "https://news.ontario.ca/en/release/1008266/ontario_welcomes_more_than_44_million_advanced_manufacturing_investment_in_oakville",
+        "https://www.connectcre.ca/stories/concast-opens-100k-sf-oakville-plant-to-supply-telecom-industry/",
+        "https://canada.constructconnect.com/dcn/news/projects/2026/11/44m-manufacturing-plant-to-be-built-in-oakville"
+      ],
+      "next_action": "Confirm exact production address and acceptance; target maintenance/tooling only as potential.",
+      "contacts": [
+        {
+          "organization": "Concast",
+          "phone": "905-825-2691",
+          "email": "sales@concastpipe.com",
+          "role": "Prior-record general office",
+          "url": "https://www.concastpipe.com/contact/"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-005",
+      "name": "Tempel Canada",
+      "stage": "Opened June 2026",
+      "findings": [
+        "Owner June 25 confirms 250000 sq ft Burlington facility; prior Ontario CAD132m investment retained. Stamping tooling capability in career materials not new purchase."
+      ],
+      "sources": [
+        "https://www.tempel.com/en/events/tempel-canada-opens-new-manufacturing-facility",
+        "https://www.tempel.com/en/about/careers",
+        "https://www.tempel.com/en/locations/canada"
+      ],
+      "next_action": "Identify installed presses and plant maintenance route.",
+      "contacts": [
+        {
+          "organization": "Tempel Canada",
+          "role": "Official facility inquiry",
+          "url": "https://www.tempel.com/en/locations/canada"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-006",
+      "name": "Sault Ste Marie HOPA port",
+      "stage": "Pre-engineering, lease expected",
+      "findings": [
+        "November 20 government funding up to CAD250m; completion target 2031. December 1 HOPA VP Larissa Fenn says long lease for 98 hectares Algoma brownfield expected within weeks; no execution confirmed. Government overall cargo target >3.5m tonnes and HOPA reported built-out port 2.4m tonnes differ in scope, not additive. Indigenous engagement remains important."
+      ],
+      "sources": [
+        "https://news.ontario.ca/en/release/1008307/ontario_and_canada_investing_250_million_to_build_new_port_facility_in_sault_ste_marie",
+        "https://www.northernontariobusiness.com/industry-news/transportation/sault-port-developer-sees-strong-commercial-demand-13078135",
+        "https://www.hopaports.ca/tenders/"
+      ],
+      "next_action": "Track actual lease, environmental approvals and marine/rail engineering RFQs.",
+      "contacts": [
+        {
+          "name": "Larissa Fenn",
+          "organization": "HOPA",
+          "role": "VP corporate affairs, project spokesperson, not buyer"
+        },
+        {
+          "organization": "HOPA",
+          "phone": "905-525-4330",
+          "role": "Prior general office and tender route",
+          "url": "https://www.hopaports.ca/tenders/"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-010",
+      "name": "Ross Video",
+      "stage": "Multi-year manufacturing and R&D expansion",
+      "findings": [
+        "CAD122.5m May investment reconfirmed. Current leadership page confirms Jeff Poapst Chief Manufacturing and Services Officer. Prior 2021 building expansion distinct; no new machinery award."
+      ],
+      "sources": [
+        "https://investinontario.com/press-release/ross-video-invest-1225-million-expand-manufacturing-and-rd-ontario-support-invest-ontario",
+        "https://www.rossvideo.com/our-team/"
+      ],
+      "next_action": "Identify SMT, test equipment and production expansion schedule.",
+      "contacts": [
+        {
+          "name": "Jeff Poapst",
+          "role": "Chief Manufacturing and Services Officer, current owner page; email prior record not reverified",
+          "email": "jpoapst@rossvideo.com"
+        },
+        {
+          "organization": "Ross Video Iroquois",
+          "phone": "613-652-4886",
+          "role": "Prior-record office"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-025",
+      "name": "OFGO Studio",
+      "stage": "Funded automation",
+      "findings": [
+        "Federal October backgrounder reconfirms CAD10m programme; prior manufacturing engineer job includes selection, installation and commissioning of machinery, no named incumbent or purchase award."
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://ca.linkedin.com/jobs/view/manufacturing-engineer-at-ofgo-studio-4472087075"
+      ],
+      "next_action": "Identify actual automation vendor.",
+      "contacts": [
+        {
+          "organization": "OFGO",
+          "phone": "905-669-1357",
+          "role": "Prior-record general office",
+          "url": "https://ofgo.com/contact/"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-027",
+      "name": "SinaLite",
+      "stage": "Funded printing equipment",
+      "findings": [
+        "Federal scope confirms new equipment; prior sourcing role recruitment and installed Heidelberg inventory not proof of new PO. Historical Kongsberg installation separate."
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://sinalite.com/en_ca/aboutus-equipment",
+        "https://builtin.com/job/strategic-sourcing-manager/11778929"
+      ],
+      "next_action": "Verify new machine OEM and buyer incumbent.",
+      "contacts": [
+        {
+          "organization": "SinaLite",
+          "phone": "905-480-8888",
+          "role": "Prior-record office",
+          "url": "https://sinalite.com/en_ca/contact-us"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-029",
+      "name": "Maxxit Systems",
+      "stage": "Funded equipment acquisition",
+      "findings": [
+        "Federal agreement 1019966 runs March 1 2026–March 31 2027; digital metal printing and CNC bending equipment confirmed; delivery and actual funded site unresolved."
+      ],
+      "sources": [
+        "https://search.open.canada.ca/grants/record/feddevontario%2C062-2026-2027-Q2-00085%2Ccurrent",
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html"
+      ],
+      "next_action": "Identify CNC bending and print OEM, acceptance schedule.",
+      "contacts": [
+        {
+          "organization": "Maxxit",
+          "phone": "416-241-5161",
+          "role": "Prior-record corporate inquiry",
+          "url": "https://maxxitgroup.com/contact"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-031",
+      "name": "ICON Digital",
+      "stage": "Funded modernization; Canadian sourcing intent",
+      "findings": [
+        "October 21 owner announcement explicitly plans greater Canadian supplier sourcing and 15 jobs, CAD1.3m federal support; no particular open package. Prior agreement through December 2027."
+      ],
+      "sources": [
+        "https://www.icondigital.com/news/icon-lands-1-3-million-to-expand-production",
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html"
+      ],
+      "next_action": "Identify printing/finishing equipment and procurement route.",
+      "contacts": [
+        {
+          "organization": "ICON",
+          "email": "print.info@icondigital.com",
+          "phone": "905-889-2800",
+          "role": "Prior-record general inquiry",
+          "url": "https://www.icondigital.com/contact"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-033",
+      "name": "Rapid Aid",
+      "stage": "Funded manufacturing modernization",
+      "findings": [
+        "Federal scope and prior agreement 1019414 advanced machinery and product testing/development centre through February 2028. No current machine vendor or facility award verified."
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html"
+      ],
+      "next_action": "Find specific filling/sealing/test equipment and delivery.",
+      "contacts": [
+        {
+          "organization": "Rapid Aid",
+          "phone": "905-820-4788",
+          "role": "Prior-record general office",
+          "url": "https://rapidaid.com/contact-us/"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-041",
+      "name": "Scapa Tapes",
+      "stage": "Existing adhesive tapes plant modernization",
+      "findings": [
+        "Federal agreement ends Dec 31 2026; not completion date. ERO 025-0790 confirms amended approval for 609 Barnet Boulevard Renfrew. Earlier audit describes cooling tower, two extruder/calenders, silos and dust collection; current purchase linkage unresolved."
+      ],
+      "sources": [
+        "https://search.open.canada.ca/grants/record/feddevontario%2C062-2025-2026-Q2-00015%2Ccurrent",
+        "https://ero.ontario.ca/notice/025-0790"
+      ],
+      "next_action": "Check grant-specific installed equipment and acceptance.",
+      "contacts": [
+        {
+          "organization": "Scapa",
+          "phone": "613-432-8545",
+          "role": "Prior-record chamber directory"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-050",
+      "name": "Superior Radiant Products",
+      "stage": "Funded advanced manufacturing",
+      "findings": [
+        "Owner September announcement confirms CAD3.29m Stoney Creek project and CAD1m support; advanced technology/facility upgrade. Kevin Merritt president prior owner announcement; actual new equipment orders not known."
+      ],
+      "sources": [
+        "https://www.superiorradiant.com/news/feddev-ontario-investment-advanced-manufacturing-stoney-creek/",
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/nine-hamilton-businesses-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-growth.html"
+      ],
+      "next_action": "Identify assembly upgrade machinery and supplier.",
+      "contacts": [
+        {
+          "name": "Kevin Merritt",
+          "role": "President in prior owner announcement",
+          "organization": "Superior Radiant Products",
+          "url": "https://www.superiorradiant.com/"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-051",
+      "name": "Brentwood Classics",
+      "stage": "Past funding, completion unknown",
+      "findings": [
+        "Prior agreement 1019432 ended Oct 31 2026, automated cutting system acquisition/implementation. Not proof installation completed; no current award."
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q1-00024,current"
+      ],
+      "next_action": "Confirm cutting machine OEM, acceptance and service.",
+      "contacts": [
+        {
+          "phone": "905-761-0195",
+          "role": "Prior directory only, not currently verified"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-052",
+      "name": "Niko Apparel",
+      "stage": "Funded production modernization",
+      "findings": [
+        "Government confirms CAD400000 project and CAD200000 support; prior agreement legal entity 1090301 Ontario Limited through Dec 31 2026. No machine vendor."
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/nine-hamilton-businesses-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-growth.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q1-00026,current"
+      ],
+      "next_action": "Identify installed textile equipment and maintenance.",
+      "contacts": [],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-054",
+      "name": "Rawcology",
+      "stage": "Funded snack manufacturing modernization",
+      "findings": [
+        "August federal announcement reconfirmed. Prior April 8 manufacturing JV with AM Ingredients (2021) retained; equipment ownership and legal purchasing responsibility not established."
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/five-etobicoke-businesses-receive-support-to-grow-strengthen-competitiveness-and-diversify.html",
+        "https://www.globenewswire.com/news-release/2026/04/08/3270343/0/en/rawcology-ignites-next-phase-of-growth-with-strategic-joint-venture-unlocking-national-scale-and-global-expansion.html"
+      ],
+      "next_action": "Confirm JV production site and responsible procurement entity.",
+      "contacts": [
+        {
+          "organization": "Rawcology",
+          "email": "info@rawcology.com",
+          "role": "Prior-record general inquiry",
+          "url": "https://rawcology.com/pages/contact-us"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-060",
+      "name": "Ricci Food Group",
+      "stage": "Frozen food manufacturing automation",
+      "findings": [
+        "Federal announcement confirms scope and prior CAD1120871 investment; exact machine supplier not disclosed. Prior audit flags government link to restaurant website, no reliable plant contact."
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html"
+      ],
+      "next_action": "Verify legal entity and manufacturing site; avoid restaurant contact.",
+      "contacts": [],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-082",
+      "name": "Bernie McGlynn Lumber",
+      "stage": "Funded construction and machinery",
+      "findings": [
+        "November Ontario fall statement reconfirms CAD5.3m, 30000 sq ft facility, thermal treatment kiln and double-bladed bandsaw; no awarded OEM or GC. September saw fitter recruitment is not supplier RFQ."
+      ],
+      "sources": [
+        "https://budget.ontario.ca/2026/fallstatement/chapter-1a.html",
+        "https://berniemcglynnlumber.ca/contact-us",
+        "https://newcanadianjobs.ca/job/saw-fitter-91646/"
+      ],
+      "next_action": "Identify kiln and saw OEM and installation stage.",
+      "contacts": [
+        {
+          "name": "Bernie McGlynn",
+          "email": "sawmill@wightman.ca",
+          "role": "Owner/company inquiry, email confirmed official page"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-195",
+      "name": "Markham District Energy WET",
+      "stage": "Building envelope substantially performed; system commissioning unverified",
+      "findings": [
+        "HUBER manufacturer confirms five ROTAMAT RoK4 700XL pumping station screens and 16 RoWin size 14 heat exchangers, part of ThermWin system. Copeland October 2024 announcement confirms selection of Vilter VQ95 ammonia industrial heat pumps; historical order, original Jan 2026 operating target not proof of actual commissioning.",
+        "FVB design output 18.75 MW thermal and 3600 refrigeration tons; Nov 23 certificate names GHD Contractors for structure/envelope. Distinct earlier 4MW heat pump installation not counted."
+      ],
+      "sources": [
+        "https://www.huber-se.com/case-studies/detail/official-groundbreaking-ceremony-huber-thermwin-for-what-will-be-the-worlds-largest-wastewater-to-energy-transfer-project-at-markham-district-energy-ontario-canada/",
+        "https://stg-web.copeland.com/en-us/news/copeland-selected-for-district-energy-facility",
+        "https://fvbenergy.com/astra-portfolio/markham-sewer-heat-recovery/",
+        "https://canada.constructconnect.com/dcn/certificates-and-notices/152C0511-C467-4E19-AB13-BD48F286552A"
+      ],
+      "next_action": "Confirm actual system acceptance and service contracts.",
+      "contacts": [
+        {
+          "organization": "MDE",
+          "email": "mde@mdei.ca",
+          "phone": "905-513-7930",
+          "role": "Prior-record owner office",
+          "url": "https://www.markhamdistrictenergy.com/contact-us/"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-196",
+      "name": "University of Toronto LEAP",
+      "stage": "Programme planning and procurement; historical tender closed",
+      "findings": [
+        "CanadaBuys indexed closed listing shows measurement and verification services amended October 1 with same day closing; supersedes earlier September 29 listing. Exact award unverified. Prior CAD50m CIB financing not total LEAP 2/3 budget."
+      ],
+      "sources": [
+        "https://canadabuys.canada.ca/en/tender-opportunities?current_tab=c&items_per_page=50&order=pub_ifnot_amended&sort=desc&words=Nathan+Ho",
+        "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/mx-444147871577",
+        "https://www.procurement.utoronto.ca/doing-business-with-us"
+      ],
+      "next_action": "Identify M&V award and separate heat pump/controls tenders.",
+      "contacts": [
+        {
+          "organization": "University procurement",
+          "role": "Supplier route",
+          "url": "https://www.procurement.utoronto.ca/doing-business-with-us"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-197",
+      "name": "Glencore Nickel Rim South",
+      "stage": "ECA proposal open for public comments to Jan 2 2027",
+      "findings": [
+        "Primary ERO 026-1200 confirms surface refrigeration facility, upgraded electrical substation and associated water collection works. No purchase award; public comment deadline is not tender close. Coupa supplier enablement email confirmed."
+      ],
+      "sources": [
+        "https://ero.ontario.ca/notice/026-1200",
+        "https://www.glencore.ca/en/service/coupa-onboarding-for-suppliers"
+      ],
+      "next_action": "Track regulatory decision and refrigeration/substation equipment procurement.",
+      "contacts": [
+        {
+          "organization": "Glencore",
+          "email": "FusionSupplier@glencore.ca",
+          "role": "Supplier onboarding support, not buyer"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-198",
+      "name": "Times 3143 Markham",
+      "stage": "Sewage ECA decision; construction unknown",
+      "findings": [
+        "Primary ERO decision specifies 48000 L/day sewage treatment for proposed window manufacturing and warehouse; class 4 tertiary system and six raised type A dispersal beds. Approval not award or actual site start."
+      ],
+      "sources": [
+        "https://ero.ontario.ca/notice/026-0421"
+      ],
+      "next_action": "Find wastewater system designer/installer and industrial building permit.",
+      "contacts": [
+        {
+          "organization": "Times Group",
+          "role": "Prior-record general development route",
+          "url": "https://timesgroup.ca/contact/"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-228",
+      "name": "Axiom Plastics",
+      "stage": "Funded advanced lightweight materials development",
+      "findings": [
+        "October federal scope reconfirmed; R&D and qualification not proven physical expansion. Prior 2020 manual purchasing/engineering/plant contacts not current and not republished as verified."
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://business.aurorachamber.on.ca/directory/Details/axiom-plastics-inc-1422053"
+      ],
+      "next_action": "Verify actual tooling/testing purchases and present procurement roles.",
+      "contacts": [
+        {
+          "organization": "Axiom",
+          "email": "info@axiomgroup.ca",
+          "phone": "905-727-2878",
+          "role": "Historical 2023 corporate route, current status unverified"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    }
+  ],
+  "publication": false,
+  "limitations": [
+    "No additional live tender or individual package purchasing authority established. Historical awards and public consultation deadlines not live RFQs. Some contacts retained from prior records, not current verification. No production deployment, outreach or PDF analysis."
+  ]
+}
