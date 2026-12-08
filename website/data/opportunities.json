@@ -1,8 +1,32 @@
 {
   "schema_version": 1,
-  "published_on": "2026-12-07",
+  "published_on": "2026-12-08",
   "window_days": 5,
   "records": [
+    {
+      "id": "ontario-ero:026-1265",
+      "title": "Sensient Kingston colourants facility environmental approval application",
+      "city": "Kingston",
+      "company": "Sensient Colors Canada Ltd.",
+      "address": "30 River Street",
+      "source_project_id": "ERO 026-1265",
+      "source_url": "https://ero.ontario.ca/notice/026-1265",
+      "source_date": "2026-12-07",
+      "date_basis": "Provincial proposal publication date",
+      "stage": "Environmental approval application; procurement unconfirmed",
+      "lane": "industrial_equipment",
+      "scope": "Application consolidates air approvals and includes new or historically unapproved emissions sources associated with wet and dry blending, laboratories and ancillary processes. No new capital purchase is established.",
+      "public_contact": "Kingston facility: 613-546-5509; SensientColor.Orders@sensient.com (customer orders, not procurement). David Rigg, named as General Manager, Food Colors Canada in a 2024 Kingston Economic Development announcement: 314-658-7335; david.rigg@sensient.com. Current role unconfirmed.",
+      "contact_source_url": "https://www.investkingston.ca/sensient-technologies-makes-additional-500k-investment-at-kingston-site-to-support-growing-north-america-demand-for-natural-colours/",
+      "supplier_follow_up": "Confirm whether ventilation, filtration, blending or laboratory equipment upgrades are planned; no open package verified. Facility contact source: https://na.sensientfoodcolors.com/contact-us/",
+      "procurement_value_status": "No open supplier package or supplier-addressable value verified.",
+      "approved_for_publication": true,
+      "rights_checked": true,
+      "source_checked": true,
+      "first_publication_verified": false,
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
     {
       "id": "ontario-ero:026-0249",
       "title": "CHAR Thorold renewable energy facility commissioning update",
