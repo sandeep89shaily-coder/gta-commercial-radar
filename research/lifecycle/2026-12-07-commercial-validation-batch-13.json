@@ -1,0 +1,387 @@
+{
+  "as_of": "2026-12-07",
+  "scope": "14 existing food, packaging and related manufacturing IDs; earlier audits compared, current public HTML sources checked. Historical funding, capital programmes and separate phases are not additive.",
+  "publication": false,
+  "entries": [
+    {
+      "id": "LC-009",
+      "name": "Sunrise Farms Woodstock",
+      "project_cost_cad": 100500000,
+      "stage": "New plant investment reconfirmed; latest physical progress unresolved",
+      "findings": [
+        "May 20 Invest Ontario confirms 155000 sq ft poultry processing plant. Prior municipal foundation and servicing permits retained as earlier research, not reanalyzed in this pass. No subsequent owner-confirmed start/commissioning date or GC identified."
+      ],
+      "contacts": [
+        {
+          "organization": "Sunrise Farms",
+          "name": "David Shoore",
+          "role": "CEO in prior audit; current role not separately verified",
+          "url": "https://www.sunrisefarms.ca/contact-us/"
+        }
+      ],
+      "sources": [
+        "https://www.investontario.ca/press-release/invest-ontario-supports-sunrise-farms-major-expansion-woodstock",
+        "https://news.ontario.ca/en/release/1007474/ontario_welcomes_100_million_investment_in_the_agri_food_sector",
+        "https://poultryproducer.com/sunrise-farms-announces-new-poultry-processing-facility-in-ontario/"
+      ],
+      "next_action": "Find GC, refrigeration and processing-line integrator; do not infer open packages.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-012",
+      "name": "Massilly North America Brantford",
+      "project_cost_cad": 85000000,
+      "stage": "New coil cutting line launch planned January 2027; existing closures site expansion approved",
+      "findings": [
+        "Employer-controlled recruitment listing confirms new line at 370 Elgin Street, January 2027; material handling and interplant transfers to 406 facility. September recruitment describes new three-piece can factory and commissioning work. No evidence that coil line itself is still available to bid.",
+        "ERO 025-0965 September 4 decision concerns 406 Elgin Street twist-cap site: production and coating lines, two thermal oxidizers, Crabtree coater replacement and warehouse addition. Separate from 370 Elgin coil line. September approval does not establish unplaced orders.",
+        "July federal CAD4.55m coil-cutting/shearing project may overlap overall CAD85m investment; no summation."
+      ],
+      "contacts": [
+        {
+          "name": "Garnet Lasby",
+          "role": "President in prior record; direct procurement authority not verified"
+        },
+        {
+          "organization": "Massilly",
+          "email": "customerservice@massilly.ca",
+          "phone": "226-250-3100",
+          "role": "Prior-audit general contact, not newly verified"
+        }
+      ],
+      "sources": [
+        "https://taleez.com/apply/production-driver-material-handlers-brantford-massilly-north-america-cdi",
+        "https://ca.linkedin.com/jobs/view/3-piece-can-line-technician-manufacturing-expert-at-massilly-north-america-4464800383",
+        "https://ero.ontario.ca/notice/025-0965",
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+        "https://news.ontario.ca/en/release/1006970/ontario_welcomes_massilly_north_americas_85_million_manufacturing_investment"
+      ],
+      "next_action": "Identify coil line OEM and commissioning service requirements; verify 406 Elgin thermal oxidizer and coater awards separately.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-013",
+      "name": "Lee Li Holdings Mississauga",
+      "project_cost_cad": 533000000,
+      "stage": "Anticipated expansion; exact commissioning dates and awards unknown",
+      "findings": [
+        "Province and Invest Ontario confirm projected investment across First Choice Beverage, Global Beverage and Logistics Centre and Imperial Chilled Juice. Separate existing and new facilities; trade reporting identifies First Choice Beverage as leading construction effort, not named external GC. New-generation gable-top packaging equipment and bottling operations described in trade report, no orders identified."
+      ],
+      "contacts": [
+        {
+          "organization": "First Choice Beverage",
+          "email": "info@firstchoicebeverage.com",
+          "phone": "905-565-7288",
+          "role": "Prior-audit corporate inquiry, not buyer",
+          "url": "https://firstchoicebeverage.com/contact/"
+        }
+      ],
+      "sources": [
+        "https://news.ontario.ca/en/release/1006814/ontario_welcomes_533_million_investment_in_agri_food_manufacturing",
+        "https://www.investinontario.ca/press-release/lee-li-invest-533million-expand-farm-to-table-beverage-manufacturing-ontario",
+        "https://www.connectcre.ca/stories/lee-li-holdings-invests-533m-in-mississauga-existing-new-bottling-plants/"
+      ],
+      "next_action": "Reconcile subsidiary site addresses and awarded packaging lines.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-016",
+      "name": "Chapman's Markdale",
+      "project_cost_cad": 200000000,
+      "stage": "Construction target passed; current completion unverified",
+      "findings": [
+        "Owner September 2025 release expected construction completion June 2026; no newer owner completion confirmation found. Invest Ontario confirms 175000 sq ft, three initial and three later production lines. Distinguish later-line potential from current purchase orders."
+      ],
+      "contacts": [
+        {
+          "name": "Ashley Chapman",
+          "role": "COO in prior audit; purchasing authority unverified",
+          "organization": "Chapman's",
+          "phone": "519-986-3131",
+          "url": "https://chapmans.ca/contact-us/",
+          "verification": "Prior audit contact"
+        }
+      ],
+      "sources": [
+        "https://www.chapmans.ca/press-release/chapmans-expands-production-facility-with-27-million-support-from-invest-ontario/",
+        "https://www.investinontario.com/press-release/chapmans-invests-over-200-million-expand-ice-cream-manufacturing-ontario"
+      ],
+      "next_action": "Confirm facility commissioning and later line procurement.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-028",
+      "name": "Pulp Moulded Products Keswick",
+      "project_cost_cad": 3643000,
+      "stage": "Funded new line and automated pressing cell",
+      "findings": [
+        "October 2 federal source specifically confirms a new production line and automated pressing cell, CAD1.5m contribution; agreement record confirms equipment acquisition and automation. No OEM or delivery identified."
+      ],
+      "contacts": [
+        {
+          "organization": "Pulp Moulded Products",
+          "email": "info@pulpmouldedproducts.com",
+          "role": "Official general sales/quote inquiry",
+          "url": "https://www.pulpmouldedproducts.com/request-a-quote"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://search.open.canada.ca/grants/record/feddevontario%2C062-2025-2026-Q4-00167%2Ccurrent",
+        "https://www.pulpmouldedproducts.com/request-a-quote"
+      ],
+      "next_action": "Identify pressing-cell integrator and commissioned line equipment.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-035",
+      "name": "Sierra Custom Foods Brampton",
+      "project_cost_cad": 2292654,
+      "stage": "Funded production modernization",
+      "findings": [
+        "Owner page reconfirms Casey Topping procurement and commodity sales director; capital equipment responsibility not demonstrated. Finance director Andrew Lash also named. Owner careers page reports industrial electrician and production manager recruitment, operational signal only. MNP confirms select asset acquisition by Amir, not necessarily all legal assets."
+      ],
+      "contacts": [
+        {
+          "name": "Casey Topping",
+          "role": "Director Procurement & Commodity Sales",
+          "organization": "Sierra",
+          "email": "info@sierracustomfoods.com",
+          "email_type": "General company email",
+          "address": "275 Walker Drive, Brampton"
+        },
+        {
+          "name": "Andrew Lash",
+          "role": "Director of Finance, not verified buyer",
+          "organization": "Sierra"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://sierracustomfoods.com/contact-us/",
+        "https://sierracustomfoods.com/careers/",
+        "https://www.mnp.ca/en/services/corporate-finance/transactions/amir-group-of-companies-sierra-custom-foods-ltd"
+      ],
+      "next_action": "Verify capex purchasing responsibility and automation equipment status.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-037",
+      "name": "Feature Foods Brampton",
+      "project_cost_cad": 1989000,
+      "stage": "Funded processing modernization",
+      "findings": [
+        "Federal funding scope reconfirmed; owner official contact confirms 30 Finley Road and welcomes manufacturing inquiries. No specific new equipment award, commissioning milestone or individual buyer identified."
+      ],
+      "contacts": [
+        {
+          "organization": "Feature Foods",
+          "phone": "905-452-7741",
+          "verification": "Prior audit telephone; current official address reconfirmed",
+          "address": "30 Finley Road, Brampton",
+          "url": "https://featurefoods.ca/pages/contact-us-feature-foods"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://featurefoods.ca/pages/contact-us-feature-foods"
+      ],
+      "next_action": "Find specific process/packaging equipment and actual installation status.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-040",
+      "name": "Canada Smoked Fish Mississauga",
+      "project_cost_cad": 1420823,
+      "stage": "Funded modernization",
+      "findings": [
+        "Owner contact page now establishes company telephone; official homepage also lists sales address. No equipment vendor award found."
+      ],
+      "contacts": [
+        {
+          "organization": "Canada Smoked Fish",
+          "phone": "905-822-0976",
+          "email": "info@canadasmokedfishco.com",
+          "alternate_email": "sales@cdnsfc.com",
+          "role": "General and sales inquiry"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://www.canadasmokedfishco.com/say-hello",
+        "https://www.canadasmokedfishco.com/"
+      ],
+      "next_action": "Verify smoking, processing and packaging equipment orders.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-047",
+      "name": "Whitebird / Moyy Hamilton",
+      "project_cost_cad": 7077022,
+      "stage": "Funded packaging modernization",
+      "findings": [
+        "August federal source confirms facility modernization and production expansion of digitally printed corrugated packaging; no machine model or delivery date. Official address and email reconfirmed."
+      ],
+      "contacts": [
+        {
+          "organization": "Whitebird",
+          "email": "sales@whitebird.ca",
+          "address": "690 Rennie Street, Hamilton",
+          "role": "General sales",
+          "url": "https://www.whitebird.ca/contact-us"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/nine-hamilton-businesses-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-growth.html",
+        "https://www.whitebird.ca/contact-us"
+      ],
+      "next_action": "Identify printing, corrugating and converting equipment suppliers.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-092",
+      "name": "Koolatron Brantford",
+      "project_cost_cad": 14321666,
+      "stage": "Funded new manufacturing equipment",
+      "findings": [
+        "July 23 federal source confirms compact stackable washer-dryer and specialty refrigeration manufacturing equipment plus recycling programme. Abcott portfolio confirms separate historical 58000 sq ft design-build addition at 27 Catherine Avenue, scheduled November 2024; not current funded expansion contract."
+      ],
+      "contacts": [
+        {
+          "organization": "Koolatron",
+          "role": "Corporate general inquiries",
+          "url": "https://www.koolatron.com"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+        "https://abcott.ca/project/koolatron/"
+      ],
+      "next_action": "Identify 2026 line supplier and funded installation site.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-094",
+      "name": "Mariposa Dairy Lindsay",
+      "project_cost_cad": 19500000,
+      "stage": "Facility expansion and processing/packaging/shipping automation",
+      "findings": [
+        "August 17 federal release confirms >CAD6.5m repayable support and CAD19.5m project. AAFC separate automation agreement July 22 2026–March 2028, overlap unknown. May employer automation technician posting supports automation capability and maintenance team, not external tender."
+      ],
+      "contacts": [
+        {
+          "organization": "Mariposa Dairy",
+          "email": "info@mariposadairy.ca",
+          "phone": "705-324-9306",
+          "address": "201 St George Street, Lindsay",
+          "role": "Official general inquiry"
+        },
+        {
+          "name": "Bruce Vandenberg",
+          "role": "Co-owner per funding announcement"
+        },
+        {
+          "name": "Sharon Vandenberg",
+          "role": "Co-owner per funding announcement"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/government-of-canada-investment-supports-growth-and-innovation-for-two-businesses-in-lindsay.html",
+        "https://search.open.canada.ca/grants/record/aafc-aac%2C235-2026-2027-Q2-00053%2Ccurrent",
+        "https://ca.indeed.com/viewjob?jk=0f8820cd24aa8252",
+        "https://mariposadairy.ca/homepage/"
+      ],
+      "next_action": "Identify processing, packing and shipping automation integrators.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-208",
+      "name": "Moyer's Apple Products Beamsville",
+      "project_cost_cad": 12000000,
+      "stage": "Construction investment reconfirmed; no new completion evidence",
+      "findings": [
+        "March 13 announcement confirms new 69000 sq ft facility; prior Brouwer Building Systems construction coordination and Adrian Dominguez GM retained; no new award or timeline established."
+      ],
+      "contacts": [
+        {
+          "organization": "Brouwer Building Systems",
+          "email": "info@bbson.ca",
+          "phone": "905-228-6510",
+          "role": "Prior audit contractor general contact",
+          "url": "https://www.brouwerbuildingsystems.ca/contact"
+        }
+      ],
+      "sources": [
+        "https://samoosterhoffmpp.ca/mpp-oosterhoff-welcomes-12-million-agri-food-manufacturing-investment-in-beamsville/",
+        "https://www.morefm.ca/news/local-news/moyer-farms-making-12m-investment/",
+        "https://samoosterhoffmpp.ca/mpp-oosterhoff-welcomes-groundbreaking-of-moyers-apple-products-in-beamsville/"
+      ],
+      "next_action": "Confirm process equipment and construction progress.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-229",
+      "name": "Barocco Coffee Mississauga",
+      "project_cost_cad": 432060,
+      "stage": "Funded automated processing technologies",
+      "findings": [
+        "October 2 federal release explicitly confirms CAD432060 project, CAD216030 contribution. Existing Zuccarini relationship in prior file is not a current equipment award. Official corporate telephone reconfirmed."
+      ],
+      "contacts": [
+        {
+          "organization": "Barocco Coffee",
+          "phone": "905-696-0303",
+          "role": "General inquiry",
+          "url": "https://baroccocoffee.com/pages/contact-us"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://baroccocoffee.com/pages/contact-us"
+      ],
+      "next_action": "Identify roasting, packing and automation OEMs.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-231",
+      "name": "Atlas Engineered Products Clinton",
+      "project_cost_cad": null,
+      "stage": "Building completed; commissioning nearly complete November 30",
+      "findings": [
+        "October 8 release described robotic roof truss line commissioning complete; November 30 release clarifies integrated system commissioning almost complete after upgrade delays. October 21 open house confirms building completion. November 27 release confirms conditional loan up to CAD3.6m, not entire capex. No new robotic system purchase order."
+      ],
+      "contacts": [
+        {
+          "organization": "Clinton Building Components",
+          "phone": "519-482-5970",
+          "role": "Prior-audit plant contact",
+          "url": "https://www.clintonbuildingcomponents.ca/contact"
+        }
+      ],
+      "sources": [
+        "https://www.atlasengineeredproducts.com/news/atlas-engineered-products-reports-q3-2026-financial-and-operating-results",
+        "https://www.atlasengineeredproducts.com/news/atlas-engineered-products-completes-installation-of-canadas-first-robotic-roof-truss-manufacturing-line",
+        "https://www.newswire.ca/news-releases/atlas-engineered-products-announces-provincial-grant-872264398.html"
+      ],
+      "next_action": "Verify remaining acceptance testing, warranty, saw and robotics service opportunities.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    }
+  ],
+  "limitations": [
+    "No new live tender or individual capex purchasing authority established. Recruitment identifies operating/commissioning milestones, not bids. Some contacts explicitly retained from prior files; no invented contacts. No PDF content analyzed in this pass. No outreach or website deployment."
+  ]
+}
