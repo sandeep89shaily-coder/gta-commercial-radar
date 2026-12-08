@@ -328,6 +328,39 @@
         "lifecycle:LC-099": "7f72b909423432f91e3fe39ac540560f322efd1e835b77cb6f61c475d3e08e83",
         "lifecycle:LC-100": "abe691a18093ce0137e50643cfb52d5738d3cdcd25f3ecf5b1d823edcc687932"
       }
+    },
+    {
+      "snapshot": "release-2026-12-07-gta-manufacturing-sme-profiles",
+      "archive_approved_on": "2026-12-07",
+      "archive_reviewer": "ComIntel editorial source review",
+      "record_digests": {
+        "lifecycle:LC-021": "db65251e7265662be12363dca62010622b3c0389b38d29f52455c77b784fdb18",
+        "lifecycle:LC-022": "ae65fdacf1ed61576fbf7ce0f0126b81ded2f0ac84726309c6c61b0781ead42a",
+        "lifecycle:LC-023": "e57ef57426ebe95547533c7bb17cf380e9a5b6b4c7f266ef74b7840ee9ccd735",
+        "lifecycle:LC-024": "3ec0f9933a8654a7ca2acebeb0d99609f2d11079084b1117b077b64f28752b3b",
+        "lifecycle:LC-025": "11a28e3d6ec8e2c9e78299c169115daaa2abdba89974fa513ec3156d90c2afd2",
+        "lifecycle:LC-026": "f4f4f4b2922ae4411378aedefc49b4dac5763915a4926e8f267ec63fa8c8b0aa",
+        "lifecycle:LC-027": "e0dd95ba9ca2aba2073f890cbdbcdc0450fc51dce140688101637bb71725693d",
+        "lifecycle:LC-028": "f9d405986ba4a1c6e8bb5f3296e653997cb908e5040bdde68ce45f5877becfb8",
+        "lifecycle:LC-029": "03283ff93c933c0c6fd43386063cf1477a4f65dda37822f8caf3107106677312",
+        "lifecycle:LC-030": "4edbb232abb97be3687917c759d9483d43db8794ce50c86944a42ec20a92138b",
+        "lifecycle:LC-031": "49605a6c538e5fa7f003d84b43500ffc465abdc50c0614fd4796886b0fdff658",
+        "lifecycle:LC-032": "5a1a0a7160a8eab442fb1f31910df3086100eb93ead671b1cae12b0093a53d47",
+        "lifecycle:LC-033": "8e33406a2d8ddb6581843d07ec8a2e037525b6e672caed268655761235afbe4b",
+        "lifecycle:LC-034": "e0d388124be3b823e3fbd598fea681f27a149589d31e0fc60dbe9dd8d74e2278",
+        "lifecycle:LC-035": "ccf71c59a96e454f0ee09a8d7d196b1924944237070da4bd6d34d25f09062c21",
+        "lifecycle:LC-036": "3e8beb25c9821c706ce2d88eed719d83151aa7c8b6b99d41fafaf8b82320e693",
+        "lifecycle:LC-037": "400d62b1163c903444b10c17d1bbf1bd10ed3a6063f33100775b179fb02a3901",
+        "lifecycle:LC-038": "a09b14a07070d7678c8d0918b4309a98ab2e9d09ed46b879ea9bb47fbf132248",
+        "lifecycle:LC-039": "40d993e028fbc33d34f67b7be69ac2fe74dd87a7582bc42ad98e4cb8f2bc3959",
+        "lifecycle:LC-040": "2be5685c29558aae77be38c38e999b6c1b7eda9733c14779630cb6f83c00df9a",
+        "lifecycle:LC-051": "b3f10da4495ebb147d3c135e5a31ab4f7a55bc4ace118e51d67e010c538a652c",
+        "lifecycle:LC-053": "f63fa755a13aa6fd327ea894a01c8c8af977cb0c217a5cc967e06889c5713f67",
+        "lifecycle:LC-056": "37755c890322051ba71b085ea3a17c0f440166590d5c10aa8325edfc1381068f",
+        "lifecycle:LC-057": "2f45263f52267fb8cab4776e07fd39bd2c082153d6c1051d300d443ba13614e9",
+        "lifecycle:LC-059": "ce54d459761332acf836c2288c44fcee4175a23df452972ac9edd1c25236dcc8",
+        "lifecycle:LC-060": "c7fc192cbabfc93eba9d6e76880cb2fb97c4e0252a95b5853f28019c5dccf398"
+      }
     }
   ],
   "revoked_record_ids": []
