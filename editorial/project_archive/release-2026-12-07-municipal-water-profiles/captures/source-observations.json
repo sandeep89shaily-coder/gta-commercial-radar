@@ -1,0 +1,184 @@
+{
+  "reviewed_at": "2026-12-07T22:06:33-05:00",
+  "kind": "Original observations and links to primary sources",
+  "records": [
+    {
+      "id": "lifecycle:LC-214",
+      "source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/77656d39-4062-4447-a43b-8c9f75e049e8",
+      "publisher": "Peel Region",
+      "supporting_sources": [
+        "https://peelregion.ca/construction/project-22-2944",
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+        "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/7d1231ef-d4ad-4d22-8d80-83991c26c19a"
+      ],
+      "observations": [
+        "Peel is collecting lakebed samples to support design of an outfall extending about 3 km into Lake Ontario. The owner's advisor competition 2026-091P closed May 21, 2026. Peel's capital plan lists a design peak flow of 2,000 million litres per day.",
+        "Proposed 3 km outfall with peak design flow of 2,000 million litres per day."
+      ],
+      "limitations": "Bid availability, package awards and purchasing roles are limited to the cited municipal records. Check the procurement portal for later status or addenda."
+    },
+    {
+      "id": "lifecycle:LC-215",
+      "source_url": "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+      "publisher": "Peel Region",
+      "supporting_sources": [
+        "https://peelregion.ca/press-releases/peel-regions-2026-budget-approved-council",
+        "https://pub-peelregion.escribemeetings.com/filestream.ashx?DocumentId=44990",
+        "https://pub-peelregion.escribemeetings.com/filestream.ashx?DocumentId=32217",
+        "https://peelregion.ca/construction/environmental-assessments/clarkson-wastewater-treatment-plant",
+        "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/7d1231ef-d4ad-4d22-8d80-83991c26c19a"
+      ],
+      "observations": [
+        "Peel's capital plan increases liquids treatment from 350 to 500 million litres per day. Peel reported awarding AECOM Canada the engineering assignment for approximately CAD 34.02 million. A later capital status report had site preparation scheduled for 2027.",
+        "Stage 3 adds 150 million litres per day of liquids treatment."
+      ],
+      "limitations": "Bid availability, package awards and purchasing roles are limited to the cited municipal records. Check the procurement portal for later status or addenda."
+    },
+    {
+      "id": "lifecycle:LC-216",
+      "source_url": "https://peelregion.ca/construction/project-22-2255-march-30-2026-update",
+      "publisher": "Peel Region",
+      "supporting_sources": [
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+        "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/e3c7b86c-9e8e-4936-b8be-e1e29ef6adce",
+        "https://peelregion.ca/construction/project-22-2255",
+        "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/7d1231ef-d4ad-4d22-8d80-83991c26c19a"
+      ],
+      "observations": [
+        "The capital plan calls for a 1,800 mm sanitary sewer. The project page documents March 2026 field work and separate nearby sewer and watermain works. Peel awarded a joint Queensway, Cawthra and water-system investigation assignment in May 2024.",
+        "Proposed 1,800 mm sanitary trunk sewer."
+      ],
+      "limitations": "Bid availability, package awards and purchasing roles are limited to the cited municipal records. Check the procurement portal for later status or addenda."
+    },
+    {
+      "id": "lifecycle:LC-217",
+      "source_url": "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+      "publisher": "Peel Region",
+      "supporting_sources": [
+        "https://peelregion.ca/press-releases/peel-regions-2026-budget-approved-council",
+        "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/e3c7b86c-9e8e-4936-b8be-e1e29ef6adce",
+        "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/7d1231ef-d4ad-4d22-8d80-83991c26c19a"
+      ],
+      "observations": [
+        "Project 22-2256 is a proposed 1,500 mm sanitary sewer with funding shown in 2028. In May 2024 Peel awarded geotechnical and hydrogeotechnical investigation services covering this phase and two related works.",
+        "Proposed 1,500 mm sanitary sewer; Phase 4 scope."
+      ],
+      "limitations": "Bid availability, package awards and purchasing roles are limited to the cited municipal records. Check the procurement portal for later status or addenda."
+    },
+    {
+      "id": "lifecycle:LC-218",
+      "source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/7d1231ef-d4ad-4d22-8d80-83991c26c19a",
+      "publisher": "Peel Region",
+      "supporting_sources": [
+        "https://pub-peelregion.escribemeetings.com/filestream.ashx?DocumentId=44990",
+        "https://peelregion.ca/water/wastewater/wastewater-odours"
+      ],
+      "observations": [
+        "Peel awarded Plant 2 and 3 Contract 4 in November 2024. The package includes primary clarifier enclosures and odour collection and treatment. It also includes the blower work tracked as LC-219 under the same prime contract. Peel's capital status report anticipated early 2031 completion for Contract 4.",
+        "Covered clarifiers, odour collection systems and a new odour-control facility in the awarded package."
+      ],
+      "limitations": "Bid availability, package awards and purchasing roles are limited to the cited municipal records. Check the procurement portal for later status or addenda."
+    },
+    {
+      "id": "lifecycle:LC-219",
+      "source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/7d1231ef-d4ad-4d22-8d80-83991c26c19a",
+      "publisher": "Peel Region",
+      "supporting_sources": [
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+        "https://pub-peelregion.escribemeetings.com/filestream.ashx?DocumentId=44990"
+      ],
+      "observations": [
+        "Peel's budget describes replacement of eight existing blowers with fourteen high-efficiency units. The awarded Contract 4 notice specifies high-speed turbo blowers, related electrical works, aeration controls and diffusers. It is the same award as LC-218.",
+        "Eight existing blowers and fourteen planned replacements per Peel's budget. Contract documents govern the final specification."
+      ],
+      "limitations": "Bid availability, package awards and purchasing roles are limited to the cited municipal records. Check the procurement portal for later status or addenda."
+    },
+    {
+      "id": "lifecycle:LC-220",
+      "source_url": "https://www.peelregion.ca/construction/environmental-assessments/notice-public-information-centre-no-2-november-25-2026",
+      "publisher": "Peel Region",
+      "supporting_sources": [
+        "https://peelregion.ca/construction/environmental-assessments/downtown-brampton-water-wastewater-capacity-improvements"
+      ],
+      "observations": [
+        "For project 25-2158, Peel's November 25 public information centre addressed a preferred watermain route, proposed sanitary sewer routes and shaft locations. The Schedule B Municipal Class Environmental Assessment is part of Flow Central Brampton.",
+        "Proposed trunk sewer and watermain upgrades, with sanitary sewer shafts under study."
+      ],
+      "limitations": "Bid availability, package awards and purchasing roles are limited to the cited municipal records. Check the procurement portal for later status or addenda."
+    },
+    {
+      "id": "lifecycle:LC-221",
+      "source_url": "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ba10edc4-9b5b-463a-9597-6a40c03638ca",
+      "publisher": "York Region",
+      "supporting_sources": [
+        "https://yorkpublishing.escribemeetings.com/filestream.ashx?DocumentId=46275",
+        "https://www.york.ca/environment/water-and-wastewater/water-and-wastewater-construction-projects",
+        "https://www.york.ca/business/doing-business-york-region"
+      ],
+      "observations": [
+        "York awarded RFTC-927-22 on October 28, 2024. The council award register names North America Construction (1993) Ltd. for electrical service and substation work valued at CAD 17.10 million.",
+        "New transformers and switchgear with electrical service and substation upgrades."
+      ],
+      "limitations": "Bid availability, package awards and purchasing roles are limited to the cited municipal records. Check the procurement portal for later status or addenda."
+    },
+    {
+      "id": "lifecycle:LC-222",
+      "source_url": "https://www.york.ca/newsroom/public-notice/notice-construction-south-maple-reservoir",
+      "publisher": "York Region",
+      "supporting_sources": [
+        "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/3c17b1a8-5aa9-45c9-bf44-8b2b36546563",
+        "https://yorkpublishing.escribemeetings.com/filestream.ashx?DocumentId=48601",
+        "https://www.york.ca/business/doing-business-york-region"
+      ],
+      "observations": [
+        "York awarded Phase 2 on September 9, 2025. The award register identifies Torbear Contracting Inc. for reservoir cells, valve house, chambers, mechanical and electrical works. York's notice schedules construction through fall 2027.",
+        "Reservoir cells, valve house and chamber upgrades, building systems and site works."
+      ],
+      "limitations": "Bid availability, package awards and purchasing roles are limited to the cited municipal records. Check the procurement portal for later status or addenda."
+    },
+    {
+      "id": "lifecycle:LC-223",
+      "source_url": "https://www.york.ca/newsroom/public-notice/construction-begins-humber-sewage-forcemain-rehabilitation",
+      "publisher": "York Region",
+      "supporting_sources": [
+        "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/e2422f93-4859-411a-a762-13c941dae24c",
+        "https://www.york.ca/business/doing-business-york-region"
+      ],
+      "observations": [
+        "York lists RFTC-1617-24 as awarded December 10, 2025. Its March 2026 notice describes rehabilitation running to November 2027. The reviewed tender record does not name the winning contractor.",
+        "Approximately 4.8 km of twin 600 mm ductile iron forcemains and associated chambers."
+      ],
+      "limitations": "Bid availability, package awards and purchasing roles are limited to the cited municipal records. Check the procurement portal for later status or addenda."
+    },
+    {
+      "id": "lifecycle:LC-224",
+      "source_url": "https://www.york.ca/westvaughan",
+      "publisher": "York Region",
+      "supporting_sources": [
+        "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/dbf9f4a9-1b39-4c31-ae88-99df4a46d42f",
+        "https://www.york.ca/newsroom/public-notice/west-vaughan-sewage-servicing",
+        "https://www.york.ca/business/doing-business-york-region"
+      ],
+      "observations": [
+        "York awarded Tunnel Phase 1 to McNally Construction Inc. for CAD 431,493,640 excluding HST. York lists a construction window from August 2024 to fall 2029 and published an Islington construction notice in September 2025.",
+        "Approximately 11 km of 3 m internal-diameter gravity sewer and eight construction compounds."
+      ],
+      "limitations": "Bid availability, package awards and purchasing roles are limited to the cited municipal records. Check the procurement portal for later status or addenda."
+    },
+    {
+      "id": "lifecycle:LC-225",
+      "source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ed7fcb93-f479-44de-8d53-cc9a8451d7fa",
+      "publisher": "Peel Region",
+      "supporting_sources": [
+        "https://peelregion.ca/sites/default/files/2026-06/budget_2026_water_and_wastewater_business_plan_v3.pdf",
+        "https://pub-peelregion.escribemeetings.com/filestream.ashx?DocumentId=44990",
+        "https://peelregion.ca/construction/environmental-assessments/clarkson-wastewater-treatment-plant"
+      ],
+      "observations": [
+        "Peel's portal lists RFP 2026-005P as open for advance purchase of thermal hydrolysis equipment and auxiliary components under project 23-2952. It gives March 25, 2027 at noon Toronto time as the closing time. The capital program is separate from the liquids expansion and the earlier waste gas burner works.",
+        "Thermal hydrolysis process equipment and auxiliary components."
+      ],
+      "limitations": "Bid availability, package awards and purchasing roles are limited to the cited municipal records. Check the procurement portal for later status or addenda."
+    }
+  ]
+}
