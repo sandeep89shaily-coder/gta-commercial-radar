@@ -100,8 +100,8 @@ class WebsiteTests(unittest.TestCase):
 
     def test_hero_explains_customer_product_in_plain_language(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
-        self.assertIn("Know what's being built.", html)
-        self.assertIn("Find where you fit.", html)
+        self.assertIn("Know what's being planned.", html)
+        self.assertIn("See what comes next.", html)
         self.assertIn("instead of sending you a pile of permits", html.lower())
         self.assertIn('id="report"', html)
         self.assertIn("See an example report", html)
