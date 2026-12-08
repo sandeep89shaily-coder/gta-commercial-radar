@@ -54,3 +54,43 @@ GUIDES["ontario-opportunity-research-snapshot-november-2026"] = (
     ],
     [("Current ComIntel opportunity monitor","https://comintel.ca/opportunities.html"),("Environmental Registry of Ontario","https://ero.ontario.ca/search"),("CanadaBuys procurement guidance","https://canadabuys.canada.ca/en/support/searching-tender-opportunities"),("Toronto active building permits","https://open.toronto.ca/dataset/building-permits-active-permits/")],
 )
+
+# December 2026: supplier search-intent guides. These are not live bid listings.
+GUIDES["ontario-construction-tenders"] = (
+    "How to find Ontario construction tenders and municipal bids",
+    "Find official Ontario construction procurement sources, screen bid eligibility and identify early commercial project signals before a tender opens.",
+    [
+        ("Choose the right procurement source", "Provincial government and participating broader-public-sector competitions can be found through the Ontario Tenders Portal. Municipalities may publish through their own procurement platforms; Peel Region, for example, publishes its open bids on its bids&tenders portal. Federal procurement uses CanadaBuys. Search each relevant owner rather than assuming a single site covers all Ontario construction."),
+        ("Search for the work package, not just construction", "Try terms such as mechanical upgrades, electrical distribution, roofing replacement, pumping station, civil works and building rehabilitation. Record the solicitation number, owner, work location, closing time and amendments. Confirm whether the opportunity is a request for tender, proposal or prequalification."),
+        ("Check whether you can actually bid", "Read the mandatory qualifications, bonding and insurance requirements, site meeting rules, permitted communication channel and submission instructions. A prequalification notice is not an award or an unrestricted construction tender. If you are a subcontractor, identify the permitted route to qualified prime contractors."),
+        ("Build a pipeline before the bid opens", "Municipal capital budgets, planning applications and environmental approvals can identify projects before a formal competition. Label these as early signals and verify whether design, tendering or construction has begun. Do not present an approved capital budget as unawarded supplier spend."),
+        ("Use a repeatable weekly checklist", "Keep one record per solicitation or project, log the original source and latest checked date, and separate open bids from future research and awarded work. Use the ComIntel opportunity board for current curated research and the lifecycle register for longer-term project context; confirm every deadline and eligibility condition with the original issuer."),
+    ],
+    [
+        ("Ontario government supplier guidance", "https://www.ontario.ca/page/doing-business-government-ontario"),
+        ("Ontario Tenders Portal", "https://ontariotenders.bravosolution.com/esop/nac-host/public/web/about.html"),
+        ("Peel Region bids and tenders", "https://peelregion.bidsandtenders.ca/"),
+        ("CanadaBuys tender guidance", "https://canadabuys.canada.ca/en/support/searching-tender-opportunities"),
+        ("ComIntel project lifecycle register", "https://comintel.ca/project-lifecycles.html"),
+    ],
+)
+
+GUIDES["upcoming-industrial-projects-ontario"] = (
+    "How to find upcoming industrial and factory expansion projects in Ontario",
+    "A practical early-stage sales research guide for industrial equipment suppliers, manufacturers, mechanical contractors and electrical contractors.",
+    [
+        ("Find the first documented signal", "Search environmental notices, municipal development applications, public procurement notices and company announcements for proposed new facilities, expansion, process changes or utility upgrades. Record the legal proponent, site municipality and source date; similarly named companies may operate several sites."),
+        ("Map the project lifecycle", "Separate announcement, planning, approval, design, procurement, construction, commissioning and operation. A project may skip a public milestone or return to design. Mark the latest evidenced stage and the date, not an assumed schedule. Use an award notice or direct buyer confirmation to establish purchasing status."),
+        ("Match equipment to the documented process", "A production line may involve automation, pumps, compressors, power distribution or ventilation, but these are hypotheses until a specification confirms the scope. Capture named equipment and units exactly as stated, and distinguish existing assets from proposed installations. Use design capacity to assess technical fit, not to estimate an order value without evidence."),
+        ("Identify the correct commercial contact", "The plant owner, engineering consultant, equipment integrator and general contractor have different roles. Verify the public business contact and whether that organization controls your package. If a formal solicitation exists, use its stated procurement channel rather than bypassing the competition."),
+        ("Keep early opportunities separate from open tenders", "Use a CRM record with project identity, latest source, stage, confirmed equipment, potential trade fit, contact role and next verification action. Recheck when a new permit, procurement notice or milestone is published. ComIntel's lifecycle profiles can support this process, but do not guarantee open orders."),
+    ],
+    [
+        ("Environmental Registry of Ontario", "https://ero.ontario.ca/search"),
+        ("Ontario environmental permissions", "https://www.ontario.ca/page/environmental-permissions"),
+        ("Ontario government procurement guidance", "https://www.ontario.ca/page/doing-business-government-ontario"),
+        ("ComIntel manufacturing research", "https://comintel.ca/industries/manufacturing.html"),
+        ("ComIntel industrial equipment research", "https://comintel.ca/industries/equipment.html"),
+        ("ComIntel project lifecycle register", "https://comintel.ca/project-lifecycles.html"),
+    ],
+)
