@@ -1,0 +1,430 @@
+{
+  "as_of": "2026-12-07",
+  "scope": "16 existing IDs; targeted commercial checks against baseline and procurement followups; project costs are historical announced totals, not remaining purchases.",
+  "publication": false,
+  "entries": [
+    {
+      "id": "LC-030",
+      "name": "APS Metal Industries",
+      "project_cost_cad": 3000000,
+      "documented_scope": "Energy-efficient metalworking modernization",
+      "findings": [
+        "Employer Job Bank posting Sept 3 confirms CNC laser cutting role; Sept 21 posting confirms press brakes at 895 Sandy Beach Road suite 4, Pickering. These are operating/recruitment signals, not new OEM purchases.",
+        "Wilson Wai plant manager listed in earlier directory; current role unverified."
+      ],
+      "contacts": [
+        {
+          "email": "info@apsmetalindustries.com",
+          "role": "General inquiry; third-party directory, not owner-confirmed",
+          "phone": "905-831-7698",
+          "phone_verification": "Retained prior audit"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://on.jobbank.gc.ca/jobsearch/jobposting/50213641?source=searchresults",
+        "https://on.jobbank.gc.ca/jobsearch/jobposting/50334202",
+        "https://www.scrapmonster.com/scrap-yard/aps-metals/56147"
+      ],
+      "next_action": "Identify funded equipment and confirm installation.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-032",
+      "name": "Future Steel Buildings",
+      "project_cost_cad": 2675142,
+      "documented_scope": "Facility and digital/automated equipment upgrades",
+      "findings": [
+        "Official corporate contact lists Markham office; Brampton funded site not established by contact page. Prior grant 1019357 end March 2028; no equipment vendor."
+      ],
+      "contacts": [
+        {
+          "email": "info@futurebuildings.com",
+          "phone": "1-800-668-5111",
+          "address": "1405 Denison Street, Markham",
+          "role": "Corporate general inquiry, not funded facility location"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://futurebuildings.com/about/contact-us.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00163,current"
+      ],
+      "next_action": "Verify plant address and automation supplier.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-036",
+      "name": "Dascan Industrial Controls",
+      "project_cost_cad": 2032000,
+      "documented_scope": "Control panel manufacturing expansion",
+      "findings": [
+        "Ontario trade delegation reconfirms president's published direct professional contact and PLC/HMI/SCADA, calibration and commissioning capabilities. No new machine order."
+      ],
+      "contacts": [
+        {
+          "name": "Shay Friedman",
+          "role": "President; not verified package buyer",
+          "email": "shayf@dascan.com",
+          "phone": "647-885-9950"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://www.sourcefromontario.com/en/page/delegate/138226/dascan-industrial-controls",
+        "https://dascan.com/"
+      ],
+      "next_action": "Verify facility expansion and production machinery.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-038",
+      "name": "Metelix Products",
+      "project_cost_cad": 1895880,
+      "documented_scope": "Core production machinery upgrade and asset repurposing",
+      "findings": [
+        "Federal agreement confirms Brampton L7A 1A4; owner's 95 Van Kirk Drive matches postal code. Brampton 60000 sq ft blow molding plant distinct from Etobicoke 70000 sq ft technical centre, which houses supplier management. Owner confirms blow molding up to 75 lb shot and 11 ft length as existing capability; no new order."
+      ],
+      "contacts": [
+        {
+          "email": "inquiry@metelixinc.com",
+          "phone": "905-495-2374",
+          "address": "95 Van Kirk Drive, Brampton",
+          "role": "General customer inquiry; supplier management located at technical centre"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://search.open.canada.ca/grants/record/feddevontario%2C062-2026-2027-Q1-00074%2Ccurrent",
+        "https://metelixproducts.com/facilities/",
+        "https://metelixproducts.com/capabilities/",
+        "https://metelixproducts.com/"
+      ],
+      "next_action": "Identify actual blow-molding machine upgrades and suppliers; no injection molding assumption.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-039",
+      "name": "Technical Steel",
+      "project_cost_cad": 1839677,
+      "documented_scope": "Fabrication equipment modernization",
+      "findings": [
+        "Owner publishes installed PythonX beam line, two Yaskawa robotic welding stations, HD Rino Hyperion Edge plasma cutter and six 10-ton MUNCK cranes. Existing equipment inventory; installation date and funded project linkage unverified."
+      ],
+      "contacts": [
+        {
+          "email": "info@thetcsgroup.ca",
+          "phone": "905-761-9330",
+          "address": "73 Sluse Rd, East Gwillimbury",
+          "role": "General commercial inquiry"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://www.technicalsteel.com/blank",
+        "https://www.technicalsteel.com/blank-3"
+      ],
+      "next_action": "Target OEM service and maintenance prospects separately from funded machine acquisition.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-042",
+      "name": "Continental Conveyor",
+      "project_cost_cad": 2875000,
+      "documented_scope": "Advanced automated manufacturing",
+      "findings": [
+        "Federal agreement Jan 2026–Feb 2028 reconfirmed. Owner verifies Napanee manufacturing at 100 Richmond Boulevard; owner postal K7R 4A6 vs federal K7R 4A4. No specific machine identified."
+      ],
+      "contacts": [
+        {
+          "email": "salesnap@continentalconveyor.ca",
+          "phone": "613-354-3318",
+          "role": "Ontario manufacturing/sales office"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/ten-organizations-in-eastern-ontario-receive-support-to-grow-boost-competitiveness-and-diversify.html",
+        "https://search.open.canada.ca/grants/record/feddevontario%2C062-2025-2026-Q4-00028%2Ccurrent",
+        "https://continentalconveyor.ca/contact-corporation/"
+      ],
+      "next_action": "Verify automation OEM and deployment schedule.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-043",
+      "name": "Soluroc Cobourg",
+      "project_cost_cad": 1713890,
+      "documented_scope": "Federal manufacturing modernization; separate provincial $5.41113m scope",
+      "findings": [
+        "Sept 24 MPP release confirms CNC waterjet, automated welding, roll forming, surface grinding and digital connectivity; Sept 15 opening of 16252 sq ft expansion and chrome carbide overlay line confirmed by local report. Earlier province expansion figure 18000 sq ft; retain discrepancy and avoid adding overlapping programmes.",
+        "GM Sara Parsons reconfirmed; production manager Doug Davis and VP projects Éric Champagne named in CEO social post."
+      ],
+      "contacts": [
+        {
+          "name": "Sara Parsons",
+          "role": "Cobourg GM, not verified buyer",
+          "url": "https://soluroc.com/en/contact/"
+        },
+        {
+          "name": "Doug Davis",
+          "role": "Production manager per company executive post"
+        },
+        {
+          "name": "Éric Champagne",
+          "role": "VP projects and innovation per executive post"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/ten-organizations-in-eastern-ontario-receive-support-to-grow-boost-competitiveness-and-diversify.html",
+        "https://davidpiccinimpp.ca/ontario-welcomes-over-5-4m-manufacturing-investment-in-cobourg/",
+        "https://todaysnorthumberland.ca/2026/09/15/video-photo-gallery-canadian-manufacturer-goes-on-the-offense-with-major-cobourg-expansion/amp/",
+        "https://ca.linkedin.com/in/christian-gagnon-15b03020"
+      ],
+      "next_action": "Verify OEMs and servicing requirements; do not market completed building as future work.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-044",
+      "name": "Grayler Metals",
+      "project_cost_cad": 1039000,
+      "documented_scope": "Advanced steel processing equipment installation",
+      "findings": [
+        "Owner confirms existing automatic drilling/punching, sandblasting, cutting and welding. Website says new ownership; founder Dale Gray not assumed current buyer. Official unit 4 address at same Fisher Drive as Kawartha head office; no merger or ownership relationship inferred."
+      ],
+      "contacts": [
+        {
+          "email": "info@graylermetals.com",
+          "phone": "905-668-0000",
+          "address": "1961 Fisher Drive Unit 4, Peterborough",
+          "role": "Official general contact"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/ten-organizations-in-eastern-ontario-receive-support-to-grow-boost-competitiveness-and-diversify.html",
+        "https://www.graylermetalscorp.com/",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q1-00071,current"
+      ],
+      "next_action": "Identify current legal ownership and specific machine procurement.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-045",
+      "name": "Kawartha Metals",
+      "project_cost_cad": 1000000,
+      "documented_scope": "Specialized steel processing equipment",
+      "findings": [
+        "October funding and founder/owner Tom Elliott reconfirmed. Owner confirms 1961 Fisher Drive head office; separate Grayler unit at same address does not establish common ownership. No OEM award."
+      ],
+      "contacts": [
+        {
+          "name": "Tom Elliott",
+          "role": "Founder/owner quoted October 15",
+          "email": "sales@kawarthametals.com",
+          "phone": "705-748-6993",
+          "contact_verification": "General corporate route from prior audit"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/ten-organizations-in-eastern-ontario-receive-support-to-grow-boost-competitiveness-and-diversify.html",
+        "https://www.kawartha411.ca/2026/10/15/kawartha-metals-corp-to-receive-500000-from-feds-to-expand-steel-processing/",
+        "https://kawarthametals.com/about-us/contact/"
+      ],
+      "next_action": "Identify specialized machine and acquisition date.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-046",
+      "name": "Max Aicher North America",
+      "project_cost_cad": 9333333,
+      "documented_scope": "Critical rolling mill system upgrades",
+      "findings": [
+        "Federal $7m support reconfirmed. Existing inline surface quality monitoring confirmed by owner, not proven part of funded project. Hamilton Chamber names Walter Sommerer as contact without role."
+      ],
+      "contacts": [
+        {
+          "name": "Walter Sommerer",
+          "phone": "289-426-5670",
+          "role": "Chamber-listed business contact; position/purchasing authority unknown",
+          "address": "855 Industrial Drive, Hamilton"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/nine-hamilton-businesses-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-growth.html",
+        "https://search.open.canada.ca/grants/record/feddevontario%2C062-2025-2026-Q4-00043%2Ccurrent",
+        "https://www.mana-barmill.com/en/home/about-us",
+        "https://www.hamiltonchamber.ca/member/max-aicher-north-america-limited/"
+      ],
+      "next_action": "Verify named mill OEM and specific system upgrade.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-053",
+      "name": "Dieform Automation",
+      "project_cost_cad": 460000,
+      "documented_scope": "Critical manufacturing asset modernization",
+      "findings": [
+        "Official contact gives 6310 Shawson Drive rather than third-party older Tranmere address. Prior Matsuura machine identified as existing equipment, not new order."
+      ],
+      "contacts": [
+        {
+          "email": "sales@dieform.ca",
+          "phone": "905-676-1440",
+          "address": "6310 Shawson Drive, Mississauga",
+          "role": "General sales referral"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://dieformautomation.com/contact",
+        "https://dieformautomation.com/projects"
+      ],
+      "next_action": "Verify equipment acquisition and production buyer.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-055",
+      "name": "Fowler Metal Industries",
+      "project_cost_cad": 610000,
+      "documented_scope": "Machinery, software, network and welding fixtures",
+      "findings": [
+        "Owner lists Burford and Brantford facilities; funded installation site unverified. Recruitment for fixture engineering supports existing operational capability, not external tender."
+      ],
+      "contacts": [
+        {
+          "phone": "519-449-5233",
+          "address": "1 Albert Judge Drive, Burford",
+          "role": "General office, form only",
+          "url": "https://thefmigroup.com/contact/"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+        "https://thefmigroup.com/contact/",
+        "https://ca.indeed.com/viewjob?jk=f67ad1509f68df92"
+      ],
+      "next_action": "Confirm specific welding fixture and machinery vendors.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-056",
+      "name": "Ranfar Steel",
+      "project_cost_cad": 679500,
+      "documented_scope": "Fabrication equipment and facility upgrades",
+      "findings": [
+        "Clarington Board of Trade post reports owner Randy Farmer purchased new large-format laser with delivery anticipated June; also exploring collaborative robotic welding. Exact laser dimensions as printed are unverified, delivery and grant relationship not established. Owner separately lists existing 8kW fiber laser; no automatic linkage."
+      ],
+      "contacts": [
+        {
+          "name": "Randy Farmer",
+          "role": "Owner identified by local board of trade",
+          "email": "reception@ranfarsteel.com",
+          "phone": "905-743-9900",
+          "address": "1698 Baseline Rd W, Courtice",
+          "email_role": "General reception"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://www.linkedin.com/posts/claringtonbot_businesses-may-face-many-challenges-but-activity-7437216527222738945-6EJb",
+        "https://ranfarsteel.com/",
+        "https://ranfarsteel.com/contact/"
+      ],
+      "next_action": "Verify new laser OEM and installation; cobot exploration is potential, not RFQ.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-057",
+      "name": "Qualified Metal Fabricators",
+      "project_cost_cad": 775500,
+      "documented_scope": "Machinery installation",
+      "findings": [
+        "Dec 2 Job Bank scheduling technician posting confirms current operational recruitment, not tender. Official site heading Qualified Metal Fabricators but contact text Quality Metal Fabricators Ltd; same 55 Steinway address, legal contracting name unresolved. Legacy site redirects; email obscured."
+      ],
+      "contacts": [
+        {
+          "phone": "416-675-7777",
+          "address": "55 Steinway Blvd, Toronto",
+          "role": "Official corporate line",
+          "url": "https://qmf.com/contact/"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://qmf.com/contact/",
+        "https://qc.jobbank.gc.ca/jobsearch/jobsearch?empl=Qualified+Metal+Fabricators+Inc"
+      ],
+      "next_action": "Reconcile legal name and buyer; do not reuse historic CEO as current.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-058",
+      "name": "Canada Steel Corporation",
+      "project_cost_cad": 900000,
+      "documented_scope": "Steel framing machinery",
+      "findings": [
+        "Official contact confirms Brantford site and sales email; existing coil-to-sheet cutting capability not specific new machinery award."
+      ],
+      "contacts": [
+        {
+          "email": "sales@canadasteelcorp.com",
+          "phone": "647-835-0885",
+          "address": "125 Easton Road, Brantford",
+          "role": "General sales"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+        "https://canadasteelcorp.com/contact-us/",
+        "https://canadasteelcorp.com/",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q1-00069,current"
+      ],
+      "next_action": "Confirm steel framing equipment delivery and OEM.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-059",
+      "name": "MAS Precision Parts",
+      "project_cost_cad": 930000,
+      "documented_scope": "Machining equipment and digital workflows",
+      "findings": [
+        "Owner indexed about page confirms 2025 relocation to larger facility with added equipment. June 1 2026 indexed PO terms cover outside machining, fabrication, testing/calibration and components; not open order. October 31 owner jobs identify CNC mills and Y-axis live tooling. Full about and terms pages yielded no readable lines on open; indexed content only."
+      ],
+      "contacts": [
+        {
+          "email": "info@masprecisionparts.com",
+          "phone": "905-850-3159",
+          "address": "401 Hanlan Road, Woodbridge",
+          "role": "General office; PO-specific contact governs vendor communications"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://masprecisionparts.com/about",
+        "https://masprecisionparts.com/supplier-terms-and-conditions",
+        "https://masprecisionparts.com/careers/cnc-lathe-programmer-machinist",
+        "https://masprecisionparts.com/locations/toronto"
+      ],
+      "next_action": "Verify funded machine awards and external processing purchase orders.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    }
+  ],
+  "limitations": [
+    "No additional open RFQ or verified purchasing signoff. Several findings reconfirm older evidence. Ranfar board-of-trade post does not verify delivery. MAS owner indexed text unavailable in direct open. No outreach or production changes."
+  ]
+}
