@@ -1,0 +1,129 @@
+{
+  "reviewed_at": "2026-12-07T21:51:35-05:00",
+  "kind": "Editorial observations and links to primary sources",
+  "records": [
+    {
+      "id": "lifecycle:LC-148",
+      "source_url": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf",
+      "publisher": "Independent Electricity System Operator",
+      "supporting_sources": [
+        "https://sitka-power.ca/chatsworth-solar/",
+        "https://chatsworth.ca/wp-content/uploads/2026/03/Chatsworth-Solar-Project.pdf"
+      ],
+      "observations": [
+        "May 8 IESO final results identify 1001285733 Ontario Inc., 15.75 MW and participation from Chippewas of Nawash Unceded First Nation and Saugeen First Nation.",
+        "Sitka's project page describes a 20.17 MWdc design. A municipal posting advertised an April 8 public meeting and describes the ground-mounted solar site."
+      ],
+      "limitations": "An electricity offtake contract establishes contracted capacity. EPC selection, equipment purchase orders and package availability require separate evidence."
+    },
+    {
+      "id": "lifecycle:LC-149",
+      "source_url": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf",
+      "publisher": "Independent Electricity System Operator",
+      "supporting_sources": [
+        "https://carbonfree.com/fort-frances/",
+        "https://carbonfree.com/2026/04/10/three-solar-contracts-381-mw-in-ontario/"
+      ],
+      "observations": [
+        "May 8 IESO final results identify CarbonFree Fort Frances Ltd., 167.2 MW and participation from Couchiching First Nation.",
+        "CarbonFree plans to keep the land in agricultural production and targets commercial operation by May 2030. This project has its own proponent and location distinct from Fort Frances Solar LP."
+      ],
+      "limitations": "An electricity offtake contract establishes contracted capacity. EPC selection, equipment purchase orders and package availability require separate evidence."
+    },
+    {
+      "id": "lifecycle:LC-150",
+      "source_url": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf",
+      "publisher": "Independent Electricity System Operator",
+      "supporting_sources": [
+        "https://carbonfreekynoch.com/",
+        "https://carbonfree.com/2026/04/10/three-solar-contracts-381-mw-in-ontario/"
+      ],
+      "observations": [
+        "May 8 IESO final results identify CarbonFree Kynoch Ltd., 154 MW and participation from Mississauga First Nation.",
+        "The project developer describes a 185 MWdc photovoltaic design on the Highway 554 corridor and posts approval and design materials."
+      ],
+      "limitations": "An electricity offtake contract establishes contracted capacity. EPC selection, equipment purchase orders and package availability require separate evidence."
+    },
+    {
+      "id": "lifecycle:LC-151",
+      "source_url": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf",
+      "publisher": "Independent Electricity System Operator",
+      "supporting_sources": [
+        "https://carbonfree.com/rainy-river/",
+        "https://carbonfree.com/2026/04/10/three-solar-contracts-381-mw-in-ontario/"
+      ],
+      "observations": [
+        "May 8 IESO final results identify CarbonFree Rainy River Ltd., 60 MW and participation from Rainy River First Nations.",
+        "CarbonFree's plan pairs agricultural use with a photovoltaic system of up to 82 MWdc and targets operation by May 2030."
+      ],
+      "limitations": "An electricity offtake contract establishes contracted capacity. EPC selection, equipment purchase orders and package availability require separate evidence."
+    },
+    {
+      "id": "lifecycle:LC-152",
+      "source_url": "https://canada.neoen.com/dunns-valley-solar/",
+      "publisher": "Neoen Canada",
+      "supporting_sources": [
+        "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf"
+      ],
+      "observations": [
+        "May 8 IESO final results identify Dunns Valley Solar Inc., 200 MW and participation from Garden River First Nation.",
+        "Neoen describes a 253 MWp design and a 20-year IESO term. It posted boards for November 2 and 3 community meetings as part of project development."
+      ],
+      "limitations": "An electricity offtake contract establishes contracted capacity. EPC selection, equipment purchase orders and package availability require separate evidence."
+    },
+    {
+      "id": "lifecycle:LC-154",
+      "source_url": "https://ffpc.ca/fort-frances-power-corporation-connect-and-serve-firstlight%E2%80%99s-572-mw-fort-frances-solar-project-new",
+      "publisher": "Fort Frances Power Corporation",
+      "supporting_sources": [
+        "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf",
+        "https://firstlight.energy/firstlight-executes-power-purchase-agreement-for-fort-frances-solar-project/",
+        "https://caeloenergy.com/"
+      ],
+      "observations": [
+        "May 8 IESO final results identify Fort Frances Solar LP, 57.2 MW and participation from Lac des Mille Lacs First Nation.",
+        "FirstLight announced a signed power purchase agreement May 8. Fort Frances Power Corporation announced June 11 that it would connect and serve the project with an industrial customer connection."
+      ],
+      "limitations": "An electricity offtake contract establishes contracted capacity. EPC selection, equipment purchase orders and package availability require separate evidence."
+    },
+    {
+      "id": "lifecycle:LC-157",
+      "source_url": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf",
+      "publisher": "Independent Electricity System Operator",
+      "supporting_sources": [
+        "https://www.potentiarenewables.com/our-portfolio/massey-solar-project/"
+      ],
+      "observations": [
+        "May 8 IESO final results identify Massey Solar Inc., 141.25 MW and participation from Wahnapitae First Nation and Atikameksheng Anishnawbek First Nation.",
+        "Potentia identifies the project location and has published September 2026 public open house materials."
+      ],
+      "limitations": "An electricity offtake contract establishes contracted capacity. EPC selection, equipment purchase orders and package availability require separate evidence."
+    },
+    {
+      "id": "lifecycle:LC-158",
+      "source_url": "https://canada.neoen.com/paradis-bay-solar/",
+      "publisher": "Neoen Canada",
+      "supporting_sources": [
+        "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf"
+      ],
+      "observations": [
+        "May 8 IESO final results identify Neoen Ontario Solar 3 Inc., 50 MW and participation from Matachewan First Nation.",
+        "Neoen describes a 65 MWp design under a 20-year power contract. It published materials from a September 21 public open house on September 23."
+      ],
+      "limitations": "An electricity offtake contract establishes contracted capacity. EPC selection, equipment purchase orders and package availability require separate evidence."
+    },
+    {
+      "id": "lifecycle:LC-160",
+      "source_url": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf",
+      "publisher": "Independent Electricity System Operator",
+      "supporting_sources": [
+        "https://sitka-power.ca/timmins-mountjoy-solar/"
+      ],
+      "observations": [
+        "May 8 IESO final results identify Timmins Mountjoy Solar LP, 23.9 MW and participation from Mattagami First Nation and Flying Post First Nation.",
+        "Sitka's design page lists 30.01 MWdc. IESO's 23.9 MW figure is the contractual capacity."
+      ],
+      "limitations": "An electricity offtake contract establishes contracted capacity. EPC selection, equipment purchase orders and package availability require separate evidence."
+    }
+  ]
+}
