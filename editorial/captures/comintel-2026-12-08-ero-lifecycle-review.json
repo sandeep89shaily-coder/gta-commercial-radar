@@ -1,0 +1,39 @@
+{
+  "captured_at": "2026-12-08T17:29:58.346Z",
+  "capture_type": "Factual source-review notes; not a copy of official source pages",
+  "review": "Direct inspection of Ontario Environmental Registry published notice pages",
+  "records": [
+    {
+      "id": "ontario-ero:026-1274",
+      "url": "https://ero.ontario.ca/notice/026-1274",
+      "notice_date": "December 7, 2026",
+      "stage": "Proposal",
+      "source_facts": "River Valley Developments filed a sewage works approval proposal for ongoing Dolime Quarry dewatering. The described existing works include sump, pumps, conveyance piping and channel. No new order is stated.",
+      "limitation": "No buyer, vendor award or open procurement established from this notice."
+    },
+    {
+      "id": "ontario-ero:026-1267",
+      "url": "https://ero.ontario.ca/notice/026-1267",
+      "notice_date": "December 7, 2026",
+      "stage": "Proposal",
+      "source_facts": "Dow filed amendment to air-and-noise approval for Toronto acrylic emulsions facility; largely formulation and input material changes. No expansion or purchase order is stated.",
+      "limitation": "No buyer, vendor award or open procurement established from this notice."
+    },
+    {
+      "id": "ontario-ero:026-0078",
+      "url": "https://ero.ontario.ca/notice/026-0078",
+      "notice_date": "December 7, 2026",
+      "stage": "Decision",
+      "source_facts": "Ontario issued an approval for Bluewater waste transfer station at 424 and 450 Glendale Avenue, St. Catharines. No separate equipment procurement is stated.",
+      "limitation": "No buyer, vendor award or open procurement established from this notice."
+    },
+    {
+      "id": "ontario-ero:026-1265",
+      "url": "https://ero.ontario.ca/notice/026-1265",
+      "notice_date": "December 7, 2026",
+      "stage": "Proposal",
+      "source_facts": "Sensient filed air approval proposal covering dry and wet blending, laboratory and ancillary emission sources at 30 River Street, Kingston. No equipment order is stated.",
+      "limitation": "No buyer, vendor award or open procurement established from this notice."
+    }
+  ]
+}
