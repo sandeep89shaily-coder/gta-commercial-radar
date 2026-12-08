@@ -66,6 +66,15 @@ class WebsiteTests(unittest.TestCase):
                             x.get("type") == "email" and
                             "required" in x for x in parser.inputs))
 
+    def test_homepage_ai_lifecycle_seo_metadata(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn("<title>ComIntel | AI-Powered Ontario Project Lifecycle Intelligence</title>", html)
+        self.assertIn('rel="canonical" href="https://comintel.ca/"', html)
+        self.assertIn('property="og:title" content="ComIntel | AI-Powered Ontario Project Lifecycle Intelligence"', html)
+        self.assertIn('name="twitter:card" content="summary"', html)
+        self.assertIn('"inLanguage":"en-CA"', html)
+        self.assertIn('AI-assisted research and source verification', html)
+
     def test_homepage_uses_shared_opportunity_feed(self):
         home = (ROOT / "index.html").read_text(encoding="utf-8")
         monitor = (ROOT / "opportunities.html").read_text(encoding="utf-8")
