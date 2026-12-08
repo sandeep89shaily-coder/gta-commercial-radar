@@ -1,0 +1,96 @@
+{
+  "reviewed_at": "2026-12-07T21:06:11-05:00",
+  "kind": "Original factual observations from directly opened source pages; not reproduced source articles.",
+  "records": [
+    {
+      "id": "lifecycle:LC-005",
+      "source_url": "https://www.tempel.com/en/events/tempel-canada-opens-new-manufacturing-facility",
+      "publisher": "Tempel",
+      "observations": [
+        "Worthington Steel reported opening a 250,000-square-foot facility that expands transformer core and electrical steel lamination output. Machine orders and utilization are not established."
+      ],
+      "limitations": "No independent package award or buyer verification; historical source dates preserved."
+    },
+    {
+      "id": "lifecycle:LC-009",
+      "source_url": "https://www.investontario.ca/press-release/invest-ontario-supports-sunrise-farms-major-expansion-woodstock",
+      "publisher": "Invest Ontario",
+      "observations": [
+        "Invest Ontario announced a new poultry plant with a planned 155,000 sq ft footprint and CAD 100.5 million investment. Current construction and machinery awards were not established by this announcement."
+      ],
+      "limitations": "No independent package award or buyer verification; historical source dates preserved."
+    },
+    {
+      "id": "lifecycle:LC-012",
+      "source_url": "https://ero.ontario.ca/notice/025-0965",
+      "publisher": "Ontario Ministry of the Environment, Conservation and Parks",
+      "observations": [
+        "The ministry issued an air and noise approval covering production and coating line additions, two thermal oxidizers, replacement of a Crabtree coating unit and warehouse enlargement. This concerns the existing closures facility, not the separate coil cutting site."
+      ],
+      "limitations": "No independent package award or buyer verification; historical source dates preserved."
+    },
+    {
+      "id": "lifecycle:LC-049",
+      "source_url": "https://www.canadianmetalbuildings.com/post/canadian-metal-buildings-breaks-ground-on-new-100-000-square-foot-manufacturing-facility-in-welland",
+      "publisher": "Canadian Metal Buildings",
+      "observations": [
+        "The manufacturer marked groundbreaking for a new 100,000 sq ft factory on October 19. A separate CAD 3.39 million modernization investment includes CAD 750,000 in repayable federal funding; the full building cost is not established."
+      ],
+      "limitations": "No independent package award or buyer verification; historical source dates preserved."
+    },
+    {
+      "id": "lifecycle:LC-094",
+      "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/government-of-canada-investment-supports-growth-and-innovation-for-two-businesses-in-lindsay.html",
+      "publisher": "FedDev Ontario",
+      "observations": [
+        "FedDev Ontario announced repayable assistance exceeding CAD 6.5 million towards a CAD 19.5 million project. The cheese producer plans facility expansion and automation in processing, packaging and dispatch."
+      ],
+      "limitations": "No independent package award or buyer verification; historical source dates preserved."
+    },
+    {
+      "id": "lifecycle:LC-171",
+      "source_url": "https://www.hydroone.com/about/corporate-information/major-projects/waasigan-transmission-line",
+      "publisher": "Hydro One",
+      "observations": [
+        "Hydro One states Phase 1 entered service November 17, 2026. On December 1 the company reported nine First Nations investing approximately CAD 100 million to obtain half ownership of Phase 1. The equity transaction is not construction expenditure."
+      ],
+      "limitations": "No independent package award or buyer verification; historical source dates preserved."
+    },
+    {
+      "id": "lifecycle:LC-197",
+      "source_url": "https://ero.ontario.ca/notice/026-1200",
+      "publisher": "Ontario Ministry of the Environment, Conservation and Parks",
+      "observations": [
+        "The sewage approval amendment for the proposed mine extension covers water-management approval restructuring, a surface refrigeration installation and an electrical substation upgrade with collection works. Public comments close January 2, 2027; this is not a bid deadline."
+      ],
+      "limitations": "No independent package award or buyer verification; historical source dates preserved."
+    },
+    {
+      "id": "lifecycle:LC-198",
+      "source_url": "https://ero.ontario.ca/notice/026-0421",
+      "publisher": "Ontario Ministry of the Environment, Conservation and Parks",
+      "observations": [
+        "The decision covers sewage disposal works for proposed window manufacturing and warehouse buildings. The design includes tertiary treatment with a daily maximum of 48,000 litres and six raised dispersal beds. Contractor selection and construction start are unverified."
+      ],
+      "limitations": "No independent package award or buyer verification; historical source dates preserved."
+    },
+    {
+      "id": "lifecycle:LC-209",
+      "source_url": "https://www.newswire.ca/news-releases/ontario-contributes-1-7-million-investment-to-advance-life-sciences-innovation-at-piramal-pharma-s-aurora-facility-883601501.html",
+      "publisher": "Piramal Pharma Solutions",
+      "observations": [
+        "Piramal announced a CAD 5,314,000 investment to modernize site infrastructure and expand capabilities for active pharmaceutical ingredients. Provincial support totals CAD 1,753,620; specific reactor or utility contracts were not announced."
+      ],
+      "limitations": "No independent package award or buyer verification; historical source dates preserved."
+    },
+    {
+      "id": "lifecycle:LC-212",
+      "source_url": "https://www.king.ca/your-local-government/news-and-notices/news-releases/king-jane-business-park-drives-economic-growth",
+      "publisher": "Township of King",
+      "observations": [
+        "King Township reported LG will occupy almost one million square feet across two industrial buildings, following a September 3 groundbreaking ceremony. The wider five-building development anticipates full occupancy by 2030. Specific tenant fit-out awards were not stated."
+      ],
+      "limitations": "No independent package award or buyer verification; historical source dates preserved."
+    }
+  ]
+}
