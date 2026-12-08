@@ -203,6 +203,22 @@
         "lifecycle:LC-192": "c84f7ae12511ff1aedff963b5502ae52fd60dc0a0f9389db8dbf0b5aed6c9df1",
         "lifecycle:LC-193": "68f1e377160a98397e1b8b61499d5171b8bf4994b80759bdae59d4b8f180877a"
       }
+    },
+    {
+      "snapshot": "release-2026-12-07-lt2-solar-profiles",
+      "archive_approved_on": "2026-12-07",
+      "archive_reviewer": "ComIntel editorial source review",
+      "record_digests": {
+        "lifecycle:LC-148": "5706ec31973d3f60eaa45a05a722a1f1388b47dc1af1b42c1dff6b7b2481ec1f",
+        "lifecycle:LC-149": "57868f57ba99189de42da54053ea04434de5654bfab079f90370a2a8c101050e",
+        "lifecycle:LC-150": "5b40a6a5302eda78a4969154f12266f81d0a2da71784f6d1fb1f17d5ed2c53e5",
+        "lifecycle:LC-151": "a6bfe8b90b7292548cdcdfd44bfe46f98637d066922975c9458b42807029846f",
+        "lifecycle:LC-152": "b00e3db49d681a88cc217725e0ca4ac3aa33dd30f7bf88465e33efdda9a609d1",
+        "lifecycle:LC-154": "aeeda1a77342e89b5bcb639f3712c8cf6633a7dd57d987e0463dff647f1d4b5c",
+        "lifecycle:LC-157": "69c4e74cfd82e12cf94860be28bc3a677e7d441eab3f2542253765a0e6b6ef01",
+        "lifecycle:LC-158": "45ab1d733278dded54bd80ab7fd11a05e3b1e5d8c4ea163cb797ca7dae23afaa",
+        "lifecycle:LC-160": "0905bfe2b91ee34acda21df7b37e3947c3ac54d76e9a7f19c1a8ef53aedcac3e"
+      }
     }
   ],
   "revoked_record_ids": []
