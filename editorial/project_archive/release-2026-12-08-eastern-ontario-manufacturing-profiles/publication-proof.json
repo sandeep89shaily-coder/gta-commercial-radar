@@ -80,25 +80,25 @@
     }
   },
   "lifecycle:LC-043": {
-    "record_sha256": "d4ec7c2877c69b72d00c24d74c2647db084bdbc6796f23962c7e5408947fe62d",
+    "record_sha256": "9a01b709fd753a46a2f99fecd90b3e302151bc4c4bb4c7665a283eea041f818e",
     "publisher": "Federal Economic Development Agency for Southern Ontario",
-    "capture_file": "captures/source-observations.json",
-    "capture_sha256": "f3060a1813848701680e92f644b9902167d5b42bfafc2ae5cecea10afaa7b96c",
-    "captured_at": "2026-12-08T00:06:28-05:00",
-    "approved_at": "2026-12-08T00:06:28-05:00",
+    "capture_file": "captures/soluroc-cobourg-lifecycle-observations.json",
+    "capture_sha256": "93fe1a93dcb29cf8c29f6fa61d44fdc27da9c4382e88613399e6172638765dba",
+    "captured_at": "2026-12-08T00:15:50-05:00",
+    "approved_at": "2026-12-08T00:15:50-05:00",
     "stage_as_of": "2026-12-08",
     "reviewer": "ComIntel editorial source review",
     "rights_basis": "Original factual summaries and public business links.",
     "rights_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/ten-organizations-in-eastern-ontario-receive-support-to-grow-boost-competitiveness-and-diversify.html",
-    "verification_limitation": "Funding establishes project scope and cost. The public contact route does not establish project purchasing authority.",
+    "verification_limitation": "Opening evidence supports the facility milestone. Equipment commissioning and package awards remain unverified.",
     "reviewed_claims": {
       "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/ten-organizations-in-eastern-ontario-receive-support-to-grow-boost-competitiveness-and-diversify.html",
       "source_project_id": "LC-043",
-      "address": "Cobourg, Ontario",
-      "scope": "FedDev announced funding for Cobourg capacity and modernization. A separate Ontario announcement describes an 18,000-square-foot expansion under a $5,411,130 investment. The relationship between the two reported budgets is undisclosed and the amounts are presented separately. FedDev Ontario announced a CAD 700,000 contribution.",
+      "address": "675 Brook Road North, Cobourg, Ontario",
+      "scope": "Soluroc Cobourg Inc. operates the wear-products facility. Work on the addition started in October 2025. The opening report put the added floor area at 16,252 sq. ft. and identified a chromium carbide overlay product line alongside Abreco. The September 24 Ontario announcement gave an 18,000 sq. ft. figure and a CAD 5,411,130 investment for its stated scope. FedDev reported CAD 1,713,890 in project costs and a CAD 700,000 contribution on October 15. The relationship between the two budgets and the basis for the area difference are undisclosed.",
       "source_date": "2026-10-15",
       "date_basis": "FedDev Ontario recipient backgrounder publication date",
-      "stage": "Funding announced for manufacturing modernization",
+      "stage": "Plant addition opened September 15; federal modernization funding announced October 15",
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
@@ -113,11 +113,12 @@
       "building_area_basis": null,
       "design_capacity_lpd": null,
       "design_capacity_basis": null,
-      "equipment_quantity_summary": "The Ontario announcement identifies CNC waterjet cutting, automated welding, roll forming, surface grinding and a production connectivity platform for the broader site investment. It gives no awards by package.",
-      "procurement_value_status": "Federal contribution is a funding amount. Remaining procurement value and open supplier packages are unverified.",
+      "equipment_quantity_summary": "The Ontario announcement identifies CNC waterjet cutting, automated welding, roll forming, surface grinding and production connectivity. The opening report identifies the added overlay product line. Machine counts, makes, acceptance dates and vendor awards remain unverified.",
+      "procurement_value_status": "Bel-Con Design-Builders publicly identified its staff at the facility expansion kickoff. The contract value, exact design and construction responsibilities, subcontractor list, and equipment purchase orders are undisclosed.",
       "dwelling_units": null,
       "commercial_area_sqm": null
-    }
+    },
+    "independent_source_url": "https://todaysnorthumberland.ca/2026/09/15/video-photo-gallery-canadian-manufacturer-goes-on-the-offense-with-major-cobourg-expansion/amp/"
   },
   "lifecycle:LC-044": {
     "record_sha256": "e2b3fd5f7b0c54a3e2139b8db79ed079ef78f5be3f1cb96f03455e924408795a",
