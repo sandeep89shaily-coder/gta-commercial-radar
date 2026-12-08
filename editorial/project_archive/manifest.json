@@ -185,6 +185,24 @@
         "lifecycle:LC-146": "7e0de340d7d278144498b98c9a8e3a628496be6187995516c6ae5708e3f9ff36",
         "lifecycle:LC-147": "9c2e5a46bbd0f6d58e2884cbf79ab072bca3a11d7e1d5d874943fea81e7f0b56"
       }
+    },
+    {
+      "snapshot": "release-2026-12-07-energy-mining-profiles",
+      "archive_approved_on": "2026-12-07",
+      "archive_reviewer": "ComIntel editorial source review",
+      "record_digests": {
+        "lifecycle:LC-153": "ee9a4903e7d704cad467e5deabb9d14c1fdaf6f96cb21439fc9fa5b266617c16",
+        "lifecycle:LC-155": "342fe6b5864f287ff93eb6cf64720cf1d6152285b631b4f6314a572e08c69d62",
+        "lifecycle:LC-156": "45c0652228affa89d9cb1c539fc31792c4fe3825e3a58c0006aedf951e0f04bd",
+        "lifecycle:LC-159": "12090f12cd2f927b0212047779ff582b2a3c8d16ed88322a3c85ae06a6bc4470",
+        "lifecycle:LC-161": "87e2ce2399c4decb9d72a483f7bc69e5492db96fe54e22bc6abf271e7b1846bf",
+        "lifecycle:LC-162": "ce9a20369743ee882816e04af58aa7f856e1e4615de046a6c0589e5a9222485c",
+        "lifecycle:LC-163": "64b6452ea06ca1dc1bead88c63c5539285ebcfb20db35c34e40ea9c4d0ac8145",
+        "lifecycle:LC-177": "60992e152ff336369bfdda39379ba193951bd52d6e1c4710495860f0ff63c63c",
+        "lifecycle:LC-190": "043d6ba6d9e83898c1327bdc836536e883628d9522ad17fb0466a50d73a10f28",
+        "lifecycle:LC-192": "c84f7ae12511ff1aedff963b5502ae52fd60dc0a0f9389db8dbf0b5aed6c9df1",
+        "lifecycle:LC-193": "68f1e377160a98397e1b8b61499d5171b8bf4994b80759bdae59d4b8f180877a"
+      }
     }
   ],
   "revoked_record_ids": []
