@@ -375,6 +375,45 @@
         "lifecycle:LC-063": "8f9a842e4c83e6272740eadc9da13b458fa341aef12823cafd95e5149817553b",
         "lifecycle:LC-066": "24f70379c9c877fb773c8796dea291ba05d2723fc6ddc1b77b6f483be9d214bf"
       }
+    },
+    {
+      "snapshot": "release-2026-12-08-reconciled-six",
+      "archive_approved_on": "2026-12-08",
+      "archive_reviewer": "ComIntel operator authorized source-reviewed lifecycle publication",
+      "record_digests": {
+        "lifecycle:LC-191": "a8b3330dc26edc137e764c41d9a4620086dfbec8720064986d15ea2f5249d858",
+        "lifecycle:LC-213": "aada42452683a22b8331cb452febe9dd92ed41cc92b8b05af38235d39d0ab7fa",
+        "lifecycle:LC-082": "3caac84935122d00210d4b1613b6ab272eba9d75e05cbd416d9b891eee28b1dc",
+        "peel-tender:2026-275t": "43e41da0f10fe6cee70fe62910a535b3e345d524ec7c5d8a289f7274c802b8fd",
+        "belleville-tender:es-2026-12-t-19-26": "03c1adbdf51f3f77c4041b62e0b5dca5c7085ad8d3ef7075f27ebe478abaa101",
+        "waterloo-tender:t2026-189": "a68e46a36b2ba8bbf748d389497268ed31464601617d589131696c5d61e8d0e5"
+      }
+    },
+    {
+      "snapshot": "release-2026-12-08-reconciled-nineteen",
+      "archive_approved_on": "2026-12-08",
+      "archive_reviewer": "ComIntel operator authorized source-reviewed lifecycle publication",
+      "record_digests": {
+        "feddev-peel-20261204:piston-automotive": "73925524699e0139df0824295102a447bd5d26384849a2c65682ab5cd8381dea",
+        "feddev-peel-20261204:avion-technologies": "bf979e5670e6d66358926d24d834cc94184a1adac2a929e75bab70981bb7f81c",
+        "feddev-peel-20261204:vive-crop": "2dc80f91673e0dca9db89c8d2ebc29ee0faf8a820918ec42d383a2ca85a14998",
+        "feddev-peel-20261204:custom-contract-manufacturing": "50e8a9aaf605451db12e387764309a5b88c67c5d04ada7437914dca3740a21cc",
+        "feddev-peel-20261204:benson-steel": "da71977cda13fb6da900394564ca634459791272fa693e3133e22a538ea4ad46",
+        "feddev-peel-20261204:integran-technologies": "408bac04b40bb444c10fa05ba84ed4acc9d1954d222a30e53a74c0748ef6b579",
+        "feddev-peel-20261204:truely-foods": "ab0d8c9ee7d99c56f7abd257524ca662daa8299faac0c40b9213459671928905",
+        "corporate:magna-crean-hill": "5ab2a8aad4eea04cffd08bcd42bace65a434df14f6d49dc7f094aaa65ca00750",
+        "corporate:atlas-colborne": "f4e0dc26f7f23ea95e60515ec4566ccfe1c9f755e9e87f8f464d5870705a5715",
+        "corporate:velan-durham-nuclear": "ad8edb40e6e7fb0cabb10aa42a4c0454aff37e87a297b2abed1ef2424bb5c7aa",
+        "corporate:kenogamisis-greenstone-solar": "92dd9a72e9cdf312d322ad477d44c95270274cc8a7153bec03267f6c28345e6b",
+        "southgate-tender:4609-26": "a633d181110275e43968750ae518f8092efd51e7f02f53cb942023db18886ef0",
+        "corporate:letar-vaughan": "8e482343f70b93f32d103069b85ea9d0e83c241e41e8e80ed06aad4b6f9e3608",
+        "corporate:ranovus-ottawa": "82b9bc556966aa7492c4fc2c74b2ac946644cc0f7866b5999db6ea44393b4f8e",
+        "corporate:pharmaline-london": "e6bd4a34c5c6dbcd65f1f26be0cafaca31830f866be157a710e8030cc7426884",
+        "corporate:national-dry-edge": "51c97e5af99540ab6e60bae8a21f53eeab8c741176eec28e85f396b4c179f2fd",
+        "west-perth-tender:wp-018-2026": "2480c4a36fa46fc94fd65ca7d83c7a220dca68f6d1ea7c10d995e636fce15ceb",
+        "corporate:ontario-truss-wall": "9298ed6d125b813d4c20dfef4c775ab7e488e175dc890f9c1db29646fdc9c6c6",
+        "kitchener-tender:q26-163": "d7d4c6de7a7826d7b533a76544f608c258ef95e98f0d09ca077d13ecae68e3cb"
+      }
     }
   ],
   "revoked_record_ids": []
