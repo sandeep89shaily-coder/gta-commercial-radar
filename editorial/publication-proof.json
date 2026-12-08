@@ -7467,5 +7467,85 @@
       "commercial_area_sqm": null
     },
     "verification_limitation": "Official public listing and collector source support the solicitation and closing date. Precise contracting contact, exact delivery site and award remain unverified."
+  },
+  "waterloo-tender:t2026-189": {
+    "record_sha256": "a68e46a36b2ba8bbf748d389497268ed31464601617d589131696c5d61e8d0e5",
+    "publisher": "Region of Waterloo",
+    "capture_file": "captures/comintel-2026-12-08-tender-recheck.json",
+    "capture_sha256": "ec099f63c90865b05a7e32f3b9c178068413c9bda16f4cc9c01c30c9b48a71bf",
+    "captured_at": "2026-12-08T17:28:06-05:00",
+    "approved_at": "2026-12-08T17:28:06-05:00",
+    "stage_as_of": "2026-12-08",
+    "reviewer": "ComIntel editorial factual source review; operator authorized verified publication",
+    "rights_basis": "Original factual summary and links; no source documents reproduced.",
+    "rights_url": "https://regionofwaterloo.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/1927521b-53ba-43a9-9fd6-7f2e37ed21ba",
+    "verification_limitation": "Owner notice checked; tender eligibility and downstream purchasing authority and package awards remain unverified.",
+    "reviewed_claims": {
+      "source_url": "https://regionofwaterloo.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/1927521b-53ba-43a9-9fd6-7f2e37ed21ba",
+      "source_project_id": "T2026-189",
+      "address": "266 St Andrews Street, Cambridge, Ontario",
+      "scope": "Pumping station upgrades, related site work and demolition of existing Standpipe 2. Bids close December 18 at 2:00:59 pm Eastern; questions close December 11 at 4 pm. The notice is under prequalification PQ2026-19.",
+      "source_date": "2026-12-08",
+      "date_basis": "Official notice status checked December 8; initial posting date not shown",
+      "stage": "Restricted tender under PQ2026-19",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    "metrics_reviewed": {
+      "project_value_cad": null,
+      "project_value_basis": null,
+      "construction_cost_estimate_cad": null,
+      "construction_cost_basis": null,
+      "project_area_sqft_min": null,
+      "project_area_basis": null,
+      "building_area_sqm": null,
+      "building_area_basis": null,
+      "design_capacity_lpd": null,
+      "design_capacity_basis": null,
+      "equipment_quantity_summary": "Pump station and one existing tank demolition; individual equipment quantities undisclosed.",
+      "procurement_value_status": "Open restricted tender; award and contract amount not verified.",
+      "dwelling_units": null,
+      "commercial_area_sqm": null
+    }
+  },
+  "southgate-tender:4609-26": {
+    "record_sha256": "6befa32ea7abdd443264998f5d041e10073fbffc6ce3cb82be7e508a1aa8a245",
+    "publisher": "Township of Southgate",
+    "capture_file": "captures/comintel-2026-12-08-tender-recheck.json",
+    "capture_sha256": "ec099f63c90865b05a7e32f3b9c178068413c9bda16f4cc9c01c30c9b48a71bf",
+    "captured_at": "2026-12-08T17:28:06-05:00",
+    "approved_at": "2026-12-08T17:28:06-05:00",
+    "stage_as_of": "2026-12-08",
+    "reviewer": "ComIntel editorial factual source review; operator authorized verified publication",
+    "rights_basis": "Original factual summary and links; no source documents reproduced.",
+    "rights_url": "https://www.southgate.ca/current-opportunities/tenders-and-rfps/",
+    "verification_limitation": "Owner notice checked; tender eligibility and downstream purchasing authority and package awards remain unverified.",
+    "reviewed_claims": {
+      "source_url": "https://www.southgate.ca/news/posts/rft-dundalk-wastewater-treatment-facility-expansion/",
+      "source_project_id": "southgate-tender:4609-26",
+      "address": "Dundalk, Ontario",
+      "scope": "Expansion of the Dundalk wastewater treatment facility, contract 4609-26. Bids close December 10, 2026 at 2 pm local time. The formal question deadline was December 3. Obtain tender documents to verify detailed scope and eligibility.",
+      "source_date": "2026-11-18",
+      "date_basis": "Township tender announcement date",
+      "stage": "Open municipal construction tender",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    "metrics_reviewed": {
+      "project_value_cad": null,
+      "project_value_basis": null,
+      "construction_cost_estimate_cad": null,
+      "construction_cost_basis": null,
+      "project_area_sqft_min": null,
+      "project_area_basis": null,
+      "building_area_sqm": null,
+      "building_area_basis": null,
+      "design_capacity_lpd": null,
+      "design_capacity_basis": null,
+      "equipment_quantity_summary": "Wastewater treatment expansion; process and equipment schedules not confirmed.",
+      "procurement_value_status": "Public tender listed open; contract value, equipment awards and remaining subcontract packages unverified.",
+      "dwelling_units": null,
+      "commercial_area_sqm": null
+    }
   }
 }
