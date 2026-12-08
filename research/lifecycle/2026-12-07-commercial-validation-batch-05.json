@@ -1,0 +1,360 @@
+{
+  "as_of": "2026-12-07",
+  "scope": "12 existing permanent IDs; public municipal tender status verified, past awards separated from live tenders",
+  "publication": false,
+  "procurement_routes": {
+    "Peel": {
+      "email": "procurement@peelregion.ca",
+      "phone": "905-791-7800",
+      "url": "https://peelregion.bidsandtenders.ca/"
+    },
+    "York": {
+      "email": "purchasing@york.ca",
+      "phone": "1-877-464-9675 ext 71900",
+      "url": "https://york.bidsandtenders.ca/"
+    }
+  },
+  "entries": [
+    {
+      "id": "LC-214",
+      "name": "GE Booth outfall",
+      "classification": "DESIGN_INVESTIGATION_AWARDED",
+      "packages": [
+        {
+          "number": "2024-548P",
+          "status": "AWARDED",
+          "date": "2025-03-17",
+          "scope": "Subsurface and environmental investigation supporting outfall design",
+          "vendor": null,
+          "source": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/b9e8def9-c663-423a-a523-827af34ff5fe"
+        }
+      ],
+      "next_action": "Find named design team and main marine construction procurement; not verified open",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-215",
+      "name": "Clarkson liquids expansion",
+      "classification": "ENGINEERING_AWARDED_CONSTRUCTION_PREQUAL_CLOSED",
+      "packages": [
+        {
+          "number": "2023-398P",
+          "status": "AWARDED",
+          "date": "2023-12-15",
+          "scope": "Engineering for expansion to 500 ML/day",
+          "vendor": null,
+          "source": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/9cc8e240-2975-463c-90fa-a1844307d936"
+        },
+        {
+          "number": "2026-207PQ",
+          "status": "CLOSED",
+          "closing": "2026-11-02",
+          "scope": "Construction management prequalification for combined Stage 3 liquids and biosolids programme",
+          "source": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/8ae627ed-3da9-44e2-af9d-4a9eddc12809",
+          "shared_with": [
+            "LC-225"
+          ]
+        }
+      ],
+      "next_action": "Track subsequent restricted construction management competition; no winner visible",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-216",
+      "name": "Queensway East trunk sewer",
+      "classification": "RELATED_DESIGN_AND_FEEDERMAIN_PACKAGES_AWARDED",
+      "packages": [
+        {
+          "number": "2023-619P",
+          "status": "AWARDED",
+          "date": "2024-05-21",
+          "scope": "Shared subsurface investigation for sewer designs and water system",
+          "source": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/e3c7b86c-9e8e-4936-b8be-e1e29ef6adce",
+          "shared_with": [
+            "LC-217"
+          ]
+        },
+        {
+          "number": "2025-126T",
+          "status": "AWARDED",
+          "date": "2025-09-07",
+          "scope": "Related Hanlan feedermain modification, about 20 m of 2100 mm concrete pressure pipe and removal of roughly 10 m existing pipe; not main sewer contract",
+          "source": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/e85309b5-6022-40ed-be2d-60a7bc8c9963"
+        }
+      ],
+      "next_action": "Find main 1800 mm trunk sewer construction tender separately",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-217",
+      "name": "Cawthra trunk sewer phase 4",
+      "classification": "SHARED_DESIGN_INVESTIGATION_AWARDED",
+      "packages": [
+        {
+          "number": "2023-619P",
+          "status": "AWARDED",
+          "date": "2024-05-21",
+          "scope": "Shared design investigation",
+          "source": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/e3c7b86c-9e8e-4936-b8be-e1e29ef6adce",
+          "shared_with": [
+            "LC-216"
+          ]
+        }
+      ],
+      "next_action": "Track separate phase 4 construction bid, not phase 3 EA",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-218",
+      "name": "GE Booth odour control",
+      "classification": "SHARED_CONTRACT_AWARDED_IDENTITY_HOLD",
+      "packages": [
+        {
+          "number": "2024-113T",
+          "status": "AWARDED",
+          "date": "2024-11-04",
+          "duration_months": 66,
+          "scope": "Combined primary-treatment upgrades, odour collection and treatment, electrical facilities and aeration renewal",
+          "source": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/7d1231ef-d4ad-4d22-8d80-83991c26c19a",
+          "shared_with": [
+            "LC-219"
+          ],
+          "vendor": null
+        }
+      ],
+      "next_action": "Identify prime and remaining sub-tier orders; do not double-count",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-219",
+      "name": "GE Booth blower replacement",
+      "classification": "SHARED_CONTRACT_AWARDED_IDENTITY_HOLD",
+      "packages": [
+        {
+          "number": "2024-113T",
+          "status": "AWARDED",
+          "date": "2024-11-04",
+          "scope": "High-speed turbo blowers, aeration instrumentation/control valves, air piping and diffusers within combined contract",
+          "source": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/7d1231ef-d4ad-4d22-8d80-83991c26c19a",
+          "shared_with": [
+            "LC-218"
+          ]
+        }
+      ],
+      "next_action": "Reconcile previously recorded 8-to-14 blower quantity with awarded equipment schedule; do not claim open equipment tender",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-220",
+      "name": "Downtown Brampton water/wastewater",
+      "classification": "ACTIVE_PUBLIC_CONSULTATION_NOT_PROCUREMENT",
+      "milestone": "2026-12-10",
+      "scope": "Public survey open until December 10; field investigations along railway corridor reported September 16",
+      "sources": [
+        "https://www.peelregion.ca/construction/environmental-assessments/notice-public-information-centre-no-2-november-25-2026",
+        "https://www.peelregion.ca/construction/project-25-2158-september16-2026-update"
+      ],
+      "contacts": [
+        {
+          "name": "Nadeem Dean",
+          "role": "EA project manager, previously recorded; not buyer",
+          "email": "nadeem.dean@peelregion.ca",
+          "phone": "416-529-3137"
+        },
+        {
+          "name": "Paul Adams",
+          "role": "AECOM environmental planner, prior record; not buyer",
+          "email": "paul.adams2@aecom.com",
+          "phone": "519-636-6448"
+        }
+      ],
+      "next_action": "Check EA report and design procurement after consultation",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-221",
+      "name": "Leslie sewage pumping station",
+      "classification": "ELECTRICAL_CONSTRUCTION_AWARDED",
+      "packages": [
+        {
+          "number": "RFTC-927-22",
+          "status": "AWARDED",
+          "date": "2024-10-28",
+          "scope": "Substation, transformer and switchgear supply/installation",
+          "prequalified": [
+            "Black & McDonald",
+            "Lexsan Electrical",
+            "North America Construction (1993)",
+            "Sutherland Schultz"
+          ],
+          "vendor": null,
+          "source": "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ba10edc4-9b5b-463a-9597-6a40c03638ca"
+        },
+        {
+          "number": "P-20-115",
+          "status": "AWARDED",
+          "amount_cad": 1656386.75,
+          "scope": "Engineering and inspection",
+          "source": "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/a64bcdec-d4f6-4853-8704-1188e360ca54"
+        }
+      ],
+      "next_action": "Verify prime and equipment OEM; prequalified bidders not winners",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-222",
+      "name": "South Maple reservoir phase 2",
+      "classification": "CONSTRUCTION_AWARDED",
+      "packages": [
+        {
+          "number": "RFTC-1848-24",
+          "status": "AWARDED",
+          "date": "2025-09-09",
+          "duration_months": 20,
+          "scope": "Reservoir upgrades at 10588 Keele Street",
+          "prequalified_general": [
+            "EllisDon Civil",
+            "Clearway Construction",
+            "H2 Ontario",
+            "Kingdom Construction",
+            "Torbear Contracting"
+          ],
+          "prequalified_waterproofing": [
+            "Algoma Contractors",
+            "Bothwell-Accurate",
+            "Duron Ontario",
+            "Heritage Restoration",
+            "Red Line Contracting & Consulting"
+          ],
+          "prequalified_restoration": [
+            "Algoma Contractors",
+            "Heritage Restoration",
+            "Landmark Municipal Services",
+            "Tarpon Contracting",
+            "Vector Restoration"
+          ],
+          "vendor": null,
+          "source": "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/3c17b1a8-5aa9-45c9-bf44-8b2b36546563"
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Sue Eves",
+          "email": "sue.eves@york.ca",
+          "role": "Procurement representative for historical notice; current authority unverified"
+        }
+      ],
+      "next_action": "Identify awardee; do not treat qualified contractors as awardees",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-223",
+      "name": "Humber–Black Creek forcemain",
+      "classification": "REHABILITATION_AWARDED",
+      "packages": [
+        {
+          "number": "RFTC-1617-24",
+          "status": "AWARDED",
+          "date": "2025-12-10",
+          "scope": "4.8 km twin 600 mm ductile iron forcemain rehabilitation",
+          "duration_months": 48,
+          "prequalified": [
+            "Clearway Construction",
+            "Fer-Pal Construction",
+            "Insituform Technologies",
+            "Robert B. Somerville"
+          ],
+          "vendor": null,
+          "source": "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/e2422f93-4859-411a-a762-13c941dae24c"
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Sue Eves",
+          "role": "Senior Procurement Specialist named in historical tender",
+          "email": "sue.eves@york.ca"
+        }
+      ],
+      "next_action": "Identify winner and actual residual package opportunities",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-224",
+      "name": "West Vaughan sewage servicing",
+      "classification": "NAMED_PRIME_AWARD",
+      "packages": [
+        {
+          "number": "RFTC-744-22-75300",
+          "status": "AWARDED",
+          "portal_award_date": "2024-05-08",
+          "award_letter_date": "2024-09-18",
+          "amount_cad_excluding_hst": 431493640,
+          "vendor": "McNally Construction Inc.",
+          "scope": "11 km sewage tunnel, 3 m internal diameter",
+          "source": "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/dbf9f4a9-1b39-4c31-ae88-99df4a46d42f"
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Susan Hope",
+          "role": "Program Manager Procurement, historical award letter signatory, not current buyer"
+        }
+      ],
+      "sources": [
+        "https://www.york.ca/westvaughan",
+        "https://tunnelingonline.com/west-vaughan-sewage-tunnel-takes-shape/"
+      ],
+      "next_action": "Identify prime's procurement contact and remaining subcontract needs; contract already awarded",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-225",
+      "name": "Clarkson biosolids expansion",
+      "classification": "VERIFIED_OPEN_PORTAL_TENDER",
+      "packages": [
+        {
+          "number": "2026-005P",
+          "status": "OPEN",
+          "verified_as_of": "2026-12-07",
+          "published": "2026-08-07",
+          "closing": "2027-03-25T12:00:00-04:00",
+          "questions": "2027-03-19T12:00:00-04:00",
+          "duration_months": 18,
+          "scope": "Advance purchase of thermal hydrolysis process equipment and supporting components",
+          "amount_cad": null,
+          "source": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ed7fcb93-f479-44de-8d53-cc9a8451d7fa",
+          "requirements": "Refer to tender documents; secured documents or participation may require subscription or pay-per-bid"
+        },
+        {
+          "number": "2026-207PQ",
+          "status": "CLOSED",
+          "closing": "2026-11-02",
+          "scope": "Combined construction management prequalification",
+          "source": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/8ae627ed-3da9-44e2-af9d-4a9eddc12809",
+          "shared_with": [
+            "LC-215"
+          ]
+        }
+      ],
+      "next_action": "Prioritize tender review; confirm addenda, technical specifications and eligibility before publication or bidding",
+      "open_tender_verified": true,
+      "individual_package_purchasing_authority_verified": false
+    }
+  ],
+  "limitations": [
+    "Municipal portal may report award status while vendor table is empty; unknown vendors not guessed.",
+    "Prequalified companies are not award winners. Shared contracts cross-referenced, not counted twice.",
+    "Existing capital budget is not an individual contract amount. Full technical documents and current addenda not reviewed; no paid access, no outreach, no publication."
+  ]
+}
