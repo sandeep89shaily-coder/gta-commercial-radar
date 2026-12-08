@@ -147,6 +147,23 @@
         "lifecycle:LC-004": "5aac80e651cb0575a70db9c01f786489b9fac4c1e1a7115a6d7c7e1492b1fc66",
         "lifecycle:LC-231": "72b9e47278b1339703db41a9f1117d00e281361b77c7db070c34af063cea7dde"
       }
+    },
+    {
+      "snapshot": "release-2026-12-07-ten-lifecycle-profiles",
+      "archive_approved_on": "2026-12-07",
+      "archive_reviewer": "ComIntel assistant editorial source review; proposed release, production merge pending",
+      "record_digests": {
+        "lifecycle:LC-005": "940839ebf07dd31979b94107598a9407b251805f6c40776ebed17f8e8b578358",
+        "lifecycle:LC-009": "b648231236e626dd3594e484a83af8b6a6001d1b8623f3fba2752153f5f61a4c",
+        "lifecycle:LC-012": "ee4d2e3fd54094cbc30e83030fdcea29b56e0ea18297fd8ad9bb31a65c68b466",
+        "lifecycle:LC-049": "200ee90258ccb06b14a6eb5c716cf135e1a447aa593333e502420d9251c88f17",
+        "lifecycle:LC-094": "16bd921e0267ae2d54d60b79c84d8e3531652e61ce718a14d0ab56fca354736a",
+        "lifecycle:LC-171": "e794e3942a6d1c84aaff55635204958b08f9a1b6ae8fe097e9f009039272ad49",
+        "lifecycle:LC-197": "d522147420eca2398da3b08d552d02fbc79f704a1141ec2c8bb2bfce1bad1460",
+        "lifecycle:LC-198": "7e3a914650fa8b72c993203664e0bdc5415e7ff53eaea8249f34a7fdac65002f",
+        "lifecycle:LC-209": "58348c3d67dd54c5d22bad8f1975a77a1466d8baf4fb50a6cbe3f817bac65d79",
+        "lifecycle:LC-212": "1e185417505040059e1f70c8f75e72d34cc61ea0173fd36a478513b8e481bac2"
+      }
     }
   ],
   "revoked_record_ids": []
