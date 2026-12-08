@@ -201,6 +201,22 @@ def lifecycle_value(r):
     return None, ""
 
 
+def contextual_project_links(row):
+    """Link approved project briefs to relevant existing research hubs."""
+    related = []
+    city = str(row.get("city") or "").strip().casefold()
+    for key, (name, _) in CITIES.items():
+        if city == name.casefold():
+            related.append(link("cities/" + key + ".html", name + " commercial and industrial projects"))
+            break
+    for key, (title, audience, guide, terms) in SECTORS.items():
+        if matches(row, terms):
+            related.append(link("industries/" + key + ".html", title))
+    if not related:
+        return ""
+    return '<section class="seo-card"><h2>Related Ontario project research</h2><p>Explore related research by location or documented scope. Category matches do not establish open procurement.</p><ul>' + "".join("<li>" + item + "</li>" for item in related) + "</ul></section>"
+
+
 def lifecycle_profile(r, release_ids):
     v, basis = lifecycle_value(r)
     investment = f"CAD {v:,} — {basis}" if v is not None else "Not publicly established."
@@ -408,6 +424,7 @@ def generate(out, today=None):
         body=f'<p class="seo-eyebrow">PUBLIC RESEARCH BRIEF · {esc(r["source_date"])}</p><h1>{esc(title)}</h1><p class="seo-lead">{esc(r["scope"])}</p><p class="seo-notice">{esc(status_notice)} This is a dated research brief, not a confirmed open supplier package. Verify current status with the source before acting.</p><h2>Project information</h2><dl class="seo-facts">{dl}</dl><h2>Evidence and next steps</h2><p>{source}. Buyer authority and unawarded supplier scope are not confirmed unless explicitly supported by the source.</p><p>{link("opportunities.html","View current opportunities")} · {link("research.html","Browse industry and city research")} · {link("project-archive.html","Historical project archive")}</p>'
         if r["id"] in lifecycle_ids:
             body = lifecycle_profile(r, lifecycle_contact_ids)
+        body += contextual_project_links(r)
         write(path,title,r["scope"],body,[("","Home"),("research.html","Research directory"),(path,r["title"])])
     root=Element("urlset",xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
     for path in urls:
