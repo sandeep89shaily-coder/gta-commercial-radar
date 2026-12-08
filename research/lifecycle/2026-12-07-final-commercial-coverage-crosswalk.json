@@ -1,0 +1,4036 @@
+{
+  "as_of": "2026-12-07",
+  "purpose": "Unified lifecycle coverage and commercial review crosswalk; preserves original research and 17 commercial batch records without merging uncertain identities or inferring outstanding spend.",
+  "registered": 231,
+  "unique_reviewed": 231,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "verified_open_at_review": [
+    "LC-146",
+    "LC-225"
+  ],
+  "verified_package_buyer": [],
+  "batches": [
+    {
+      "batch": 1,
+      "path": "research/lifecycle/2026-12-07-commercial-validation-batch-01.json",
+      "count": 6
+    },
+    {
+      "batch": 2,
+      "path": "research/lifecycle/2026-12-07-commercial-validation-batch-02.json",
+      "count": 6
+    },
+    {
+      "batch": 3,
+      "path": "research/lifecycle/2026-12-07-commercial-validation-batch-03.json",
+      "count": 6
+    },
+    {
+      "batch": 4,
+      "path": "research/lifecycle/2026-12-07-commercial-validation-batch-04.json",
+      "count": 8
+    },
+    {
+      "batch": 5,
+      "path": "research/lifecycle/2026-12-07-commercial-validation-batch-05.json",
+      "count": 12
+    },
+    {
+      "batch": 6,
+      "path": "research/lifecycle/2026-12-07-commercial-validation-batch-06.json",
+      "count": 18
+    },
+    {
+      "batch": 7,
+      "path": "research/lifecycle/2026-12-07-commercial-validation-batch-07.json",
+      "count": 10
+    },
+    {
+      "batch": 8,
+      "path": "research/lifecycle/2026-12-07-commercial-validation-batch-08.json",
+      "count": 20
+    },
+    {
+      "batch": 9,
+      "path": "research/lifecycle/2026-12-07-commercial-validation-batch-09.json",
+      "count": 17
+    },
+    {
+      "batch": 10,
+      "path": "research/lifecycle/2026-12-07-commercial-validation-batch-10.json",
+      "count": 21
+    },
+    {
+      "batch": 11,
+      "path": "research/lifecycle/2026-12-07-commercial-validation-batch-11.json",
+      "count": 8
+    },
+    {
+      "batch": 12,
+      "path": "research/lifecycle/2026-12-07-commercial-validation-batch-12.json",
+      "count": 16
+    },
+    {
+      "batch": 13,
+      "path": "research/lifecycle/2026-12-07-commercial-validation-batch-13.json",
+      "count": 14
+    },
+    {
+      "batch": 14,
+      "path": "research/lifecycle/2026-12-07-commercial-validation-batch-14.json",
+      "count": 8
+    },
+    {
+      "batch": 15,
+      "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+      "count": 24
+    },
+    {
+      "batch": 16,
+      "path": "research/lifecycle/2026-12-07-commercial-validation-batch-16.json",
+      "count": 16
+    },
+    {
+      "batch": 17,
+      "path": "research/lifecycle/2026-12-07-commercial-validation-batch-17.json",
+      "count": 21
+    }
+  ],
+  "entries": [
+    {
+      "id": "LC-001",
+      "name": "Ford Canada",
+      "location": "Oakville",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 2,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-02.json",
+          "record_index_zero_based": 5,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-002",
+      "name": "Honda",
+      "location": "Alliston",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 2,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-02.json",
+          "record_index_zero_based": 3,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-003",
+      "name": "Hitachi Energy",
+      "location": "London",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 3,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-03.json",
+          "record_index_zero_based": 0,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-004",
+      "name": "Concast Pipe",
+      "location": "Oakville",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 17,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-17.json",
+          "record_index_zero_based": 0,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-005",
+      "name": "Tempel Canada",
+      "location": "Burlington",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 17,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-17.json",
+          "record_index_zero_based": 1,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-006",
+      "name": "New port facility",
+      "location": "Sault Ste. Marie",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 17,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-17.json",
+          "record_index_zero_based": 2,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-007",
+      "name": "Generation Mining",
+      "location": "Marathon",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 2,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-02.json",
+          "record_index_zero_based": 0,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-008",
+      "name": "Tenaris",
+      "location": "Sault Ste. Marie",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 2,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-02.json",
+          "record_index_zero_based": 2,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-009",
+      "name": "Sunrise Farms",
+      "location": "Woodstock",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 13,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-13.json",
+          "record_index_zero_based": 0,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-010",
+      "name": "Ross Video",
+      "location": "Ottawa / Iroquois",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 17,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-17.json",
+          "record_index_zero_based": 3,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-011",
+      "name": "SEKISUI",
+      "location": "Burlington",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 1,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-01.json",
+          "record_index_zero_based": 5,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-012",
+      "name": "Massilly North America",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 13,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-13.json",
+          "record_index_zero_based": 1,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-013",
+      "name": "Lee Li",
+      "location": "Mississauga",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 13,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-13.json",
+          "record_index_zero_based": 2,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-014",
+      "name": "AtomVie",
+      "location": "Hamilton",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 3,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-03.json",
+          "record_index_zero_based": 4,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-015",
+      "name": "Vianode",
+      "location": "St. Thomas",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 3,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-03.json",
+          "record_index_zero_based": 1,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-016",
+      "name": "Chapman's",
+      "location": "Markdale",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 13,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-13.json",
+          "record_index_zero_based": 3,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-017",
+      "name": "Northern Transformer",
+      "location": "Innisfil",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 3,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-03.json",
+          "record_index_zero_based": 2,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-018",
+      "name": "Electra Battery Materials",
+      "location": "Temiskaming Shores",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 1,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-01.json",
+          "record_index_zero_based": 0,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-019",
+      "name": "Sandvik",
+      "location": "Sudbury",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 1,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-01.json",
+          "record_index_zero_based": 1,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-020",
+      "name": "Asahi Kasei",
+      "location": "Port Colborne",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 3,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-03.json",
+          "record_index_zero_based": 3,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-021",
+      "name": "Daybar Industries",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 11,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-11.json",
+          "record_index_zero_based": 0,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-022",
+      "name": "Oxygen8 Solutions",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 11,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-11.json",
+          "record_index_zero_based": 1,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-023",
+      "name": "Dy-Tech",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 11,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-11.json",
+          "record_index_zero_based": 2,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-024",
+      "name": "Nelson Industrial",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 11,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-11.json",
+          "record_index_zero_based": 3,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-025",
+      "name": "OFGO Studio",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 17,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-17.json",
+          "record_index_zero_based": 4,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-026",
+      "name": "Exco Engineering",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 11,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-11.json",
+          "record_index_zero_based": 4,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-027",
+      "name": "SinaLite",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 17,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-17.json",
+          "record_index_zero_based": 5,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-028",
+      "name": "Pulp Moulded Products",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 13,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-13.json",
+          "record_index_zero_based": 4,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-029",
+      "name": "Maxxit Systems",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 17,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-17.json",
+          "record_index_zero_based": 6,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-030",
+      "name": "APS Metal Industries",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 12,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-12.json",
+          "record_index_zero_based": 0,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-031",
+      "name": "ICON Digital Productions",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 17,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-17.json",
+          "record_index_zero_based": 7,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-032",
+      "name": "Future Steel Buildings",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 12,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-12.json",
+          "record_index_zero_based": 1,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-033",
+      "name": "Rapid Aid",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 17,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-17.json",
+          "record_index_zero_based": 8,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-034",
+      "name": "Brannon Steel",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 11,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-11.json",
+          "record_index_zero_based": 5,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-035",
+      "name": "Sierra Custom Foods",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 13,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-13.json",
+          "record_index_zero_based": 5,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-036",
+      "name": "Dascan Industrial Controls",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 12,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-12.json",
+          "record_index_zero_based": 2,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-037",
+      "name": "Feature Foods",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 13,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-13.json",
+          "record_index_zero_based": 6,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-038",
+      "name": "Metelix Products",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 12,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-12.json",
+          "record_index_zero_based": 3,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-039",
+      "name": "Technical Steel",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 12,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-12.json",
+          "record_index_zero_based": 4,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-040",
+      "name": "Canada Smoked Fish",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 13,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-13.json",
+          "record_index_zero_based": 7,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-041",
+      "name": "Scapa Tapes",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 17,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-17.json",
+          "record_index_zero_based": 9,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-042",
+      "name": "Continental Conveyor",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 12,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-12.json",
+          "record_index_zero_based": 5,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-043",
+      "name": "Soluroc Cobourg",
+      "location": "Cobourg",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 12,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-12.json",
+          "record_index_zero_based": 6,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-044",
+      "name": "Grayler Metals",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 12,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-12.json",
+          "record_index_zero_based": 7,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-045",
+      "name": "Kawartha Metals",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 12,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-12.json",
+          "record_index_zero_based": 8,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-046",
+      "name": "Max Aicher",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 12,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-12.json",
+          "record_index_zero_based": 9,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-047",
+      "name": "Whitebird / Moyy",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 13,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-13.json",
+          "record_index_zero_based": 8,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-048",
+      "name": "Hooper Welding",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 11,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-11.json",
+          "record_index_zero_based": 6,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-049",
+      "name": "Canadian Metal Buildings",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 11,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-11.json",
+          "record_index_zero_based": 7,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-050",
+      "name": "Superior Radiant Products",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 17,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-17.json",
+          "record_index_zero_based": 10,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-051",
+      "name": "Brentwood Classics",
+      "location": "Concord, Vaughan",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 17,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-17.json",
+          "record_index_zero_based": 11,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-052",
+      "name": "Niko Apparel Systems",
+      "location": "Hamilton",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 17,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-17.json",
+          "record_index_zero_based": 12,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-053",
+      "name": "Dieform Automation",
+      "location": "Mississauga",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 12,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-12.json",
+          "record_index_zero_based": 10,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-054",
+      "name": "Rawcology",
+      "location": "Etobicoke / Niagara partner",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 17,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-17.json",
+          "record_index_zero_based": 13,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-055",
+      "name": "Fowler Metal Industries",
+      "location": "Burford",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 12,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-12.json",
+          "record_index_zero_based": 11,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-056",
+      "name": "Ranfar Steel",
+      "location": "Courtice",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 12,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-12.json",
+          "record_index_zero_based": 12,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-057",
+      "name": "Qualified Metal Fabricators",
+      "location": "Etobicoke",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 12,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-12.json",
+          "record_index_zero_based": 13,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-058",
+      "name": "Canada Steel Corporation",
+      "location": "Brantford",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 12,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-12.json",
+          "record_index_zero_based": 14,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-059",
+      "name": "MAS Precision Parts",
+      "location": "Woodbridge, Vaughan",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 12,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-12.json",
+          "record_index_zero_based": 15,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-060",
+      "name": "Ricci Food Group",
+      "location": "Etobicoke",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 17,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-17.json",
+          "record_index_zero_based": 14,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-061",
+      "name": "Bock North America",
+      "location": "Cambridge",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 0,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-062",
+      "name": "Blade Air",
+      "location": "Scarborough / North York",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 1,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-063",
+      "name": "Merit Precision",
+      "location": "Peterborough",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 2,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-064",
+      "name": "Benmet Steel & Metal",
+      "location": "Guelph",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 3,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-065",
+      "name": "Cello Products",
+      "location": "Cambridge",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 4,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-066",
+      "name": "CABN",
+      "location": "Brockville",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 5,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-067",
+      "name": "Emtek Processed Alloys",
+      "location": "Cambridge",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 14,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-14.json",
+          "record_index_zero_based": 0,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-068",
+      "name": "Automation Design and Installation",
+      "location": "Stoney Creek",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 6,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-069",
+      "name": "Armour Alloys",
+      "location": "Cambridge",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 7,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-070",
+      "name": "Promart Industrial Products",
+      "location": "Sarnia",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 14,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-14.json",
+          "record_index_zero_based": 1,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-071",
+      "name": "FELLFAB",
+      "location": "Hamilton",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 8,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-072",
+      "name": "Biederman Enterprises",
+      "location": "Dundas",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 9,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-073",
+      "name": "VueReal",
+      "location": "Waterloo",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 14,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-14.json",
+          "record_index_zero_based": 2,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-074",
+      "name": "Navitas Vehicle Systems",
+      "location": "Waterloo",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 10,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-075",
+      "name": "Trylon TSF",
+      "location": "Elmira",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 11,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-076",
+      "name": "Walters Inc.",
+      "location": "Princeton; Hamilton headquarters",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 12,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-077",
+      "name": "Corwin Metal Products",
+      "location": "North York",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 14,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-14.json",
+          "record_index_zero_based": 3,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-078",
+      "name": "SLACAN Industries",
+      "location": "Brantford",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 14,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-14.json",
+          "record_index_zero_based": 4,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-079",
+      "name": "XLTool",
+      "location": "Kitchener",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 13,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-080",
+      "name": "NV Piping Systems",
+      "location": "Cambridge",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 14,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-081",
+      "name": "Canada Perforating",
+      "location": "Fort Erie",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 15,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-082",
+      "name": "Bernie McGlynn Lumber",
+      "location": "Mildmay",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 17,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-17.json",
+          "record_index_zero_based": 15,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-083",
+      "name": "CMI Heavy Industries",
+      "location": "Stevensville",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 14,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-14.json",
+          "record_index_zero_based": 5,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-084",
+      "name": "VTR Feeder Solutions",
+      "location": "Grimsby",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 16,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-085",
+      "name": "AlumaPower",
+      "location": "Sarnia",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 17,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-086",
+      "name": "Valbruna ASW",
+      "location": "Welland",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 18,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-087",
+      "name": "Accuenergy Canada",
+      "location": "Toronto",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 19,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-088",
+      "name": "Canadian Strategic Missions",
+      "location": "Waterloo",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 20,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-089",
+      "name": "Ostia Sciences",
+      "location": "Toronto",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 21,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-090",
+      "name": "A. Berger",
+      "location": "Brampton",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 22,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-091",
+      "name": "Eclipse Automation",
+      "location": "Cambridge",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 14,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-14.json",
+          "record_index_zero_based": 6,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-092",
+      "name": "Koolatron",
+      "location": "Brantford",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 13,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-13.json",
+          "record_index_zero_based": 9,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-093",
+      "name": "EnerQuest",
+      "location": "Harrow",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 15,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-15.json",
+          "record_index_zero_based": 23,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-094",
+      "name": "Mariposa Dairy",
+      "location": "Lindsay",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 13,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-13.json",
+          "record_index_zero_based": 10,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-095",
+      "name": "Ascension Automation Solutions",
+      "location": "Cambridge",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 14,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-14.json",
+          "record_index_zero_based": 7,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-096",
+      "name": "Daiken",
+      "location": "Huntsville",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 3,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-03.json",
+          "record_index_zero_based": 5,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-097",
+      "name": "Siemens Canada",
+      "location": "Oakville",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 16,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-16.json",
+          "record_index_zero_based": 0,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-098",
+      "name": "Hammond Manufacturing",
+      "location": "Fergus and Guelph",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 1,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-01.json",
+          "record_index_zero_based": 2,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-099",
+      "name": "Coca-Cola Canada Bottling",
+      "location": "Brampton",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 1,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-01.json",
+          "record_index_zero_based": 3,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-100",
+      "name": "Ferrero",
+      "location": "Brantford",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 1,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-01.json",
+          "record_index_zero_based": 4,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-101",
+      "name": "Yonge North Subway Extension – stations, rail and systems",
+      "location": "Toronto/York",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 9,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-09.json",
+          "record_index_zero_based": 0,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-102",
+      "name": "North York General Hospital inpatient redevelopment",
+      "location": "Toronto",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 7,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-07.json",
+          "record_index_zero_based": 6,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-103",
+      "name": "Oak Valley Health Uxbridge redevelopment",
+      "location": "Uxbridge",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 7,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-07.json",
+          "record_index_zero_based": 7,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-104",
+      "name": "Windsor Fancsy Family Hospital contract 1 diagnostic/treatment",
+      "location": "Windsor",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 7,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-07.json",
+          "record_index_zero_based": 8,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-105",
+      "name": "Runnymede Caledon Recovery Centre",
+      "location": "Caledon",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 8,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-08.json",
+          "record_index_zero_based": 0,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-106",
+      "name": "Runnymede Toronto ambulatory centre",
+      "location": "Toronto",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 8,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-08.json",
+          "record_index_zero_based": 1,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-107",
+      "name": "OPP modernization phase 3 part 1",
+      "location": "Various",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 9,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-09.json",
+          "record_index_zero_based": 1,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-108",
+      "name": "MECP–MLITSD science facility",
+      "location": "Oakville",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 9,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-09.json",
+          "record_index_zero_based": 2,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-109",
+      "name": "Brockville/St. Lawrence Valley correctional complex",
+      "location": "Elizabethtown-Kitley",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 9,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-09.json",
+          "record_index_zero_based": 3,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-110",
+      "name": "OPP detachment and Ontario Place administration/maintenance complex",
+      "location": "Toronto",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 9,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-09.json",
+          "record_index_zero_based": 4,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-111",
+      "name": "Windsor Fancsy Family Hospital contract 2 inpatient tower",
+      "location": "Windsor",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 7,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-07.json",
+          "record_index_zero_based": 9,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-112",
+      "name": "Collingwood General and Marine Hospital",
+      "location": "Collingwood",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 8,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-08.json",
+          "record_index_zero_based": 2,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-113",
+      "name": "SickKids Project Horizon ambulatory care tower",
+      "location": "Toronto",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 7,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-07.json",
+          "record_index_zero_based": 4,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-114",
+      "name": "Juravinski Hospital redevelopment",
+      "location": "Hamilton",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 8,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-08.json",
+          "record_index_zero_based": 3,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-115",
+      "name": "Muskoka Algonquin Healthcare redevelopment",
+      "location": "Bracebridge/Huntsville",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 8,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-08.json",
+          "record_index_zero_based": 4,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-116",
+      "name": "Unity Health Toronto St. Joseph's redevelopment",
+      "location": "Toronto",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 8,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-08.json",
+          "record_index_zero_based": 5,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-117",
+      "name": "Scarborough Birchmount redevelopment phase 1A",
+      "location": "Toronto",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 8,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-08.json",
+          "record_index_zero_based": 6,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-118",
+      "name": "Lakeridge broader redevelopment",
+      "location": "TBD",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 8,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-08.json",
+          "record_index_zero_based": 7,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-119",
+      "name": "OPP modernization phase 3 part 2",
+      "location": "Various",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 9,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-09.json",
+          "record_index_zero_based": 5,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-120",
+      "name": "Eastern Ontario correctional complex",
+      "location": "Kemptville",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 9,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-09.json",
+          "record_index_zero_based": 6,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-121",
+      "name": "St. Thomas OPP complex",
+      "location": "St. Thomas",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 9,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-09.json",
+          "record_index_zero_based": 7,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-122",
+      "name": "Eglinton Crosstown West airport extension",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 9,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-09.json",
+          "record_index_zero_based": 8,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-123",
+      "name": "Hamilton LRT stops, rail and systems",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 9,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-09.json",
+          "record_index_zero_based": 9,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-124",
+      "name": "Line 4 Sheppard East extension",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 9,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-09.json",
+          "record_index_zero_based": 10,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-125",
+      "name": "Brant Community Healthcare redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 8,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-08.json",
+          "record_index_zero_based": 8,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-126",
+      "name": "Hotel Dieu Shaver",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 8,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-08.json",
+          "record_index_zero_based": 9,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-127",
+      "name": "Kingston General Hospital redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 8,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-08.json",
+          "record_index_zero_based": 10,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-128",
+      "name": "Lake of the Woods District Hospital redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 8,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-08.json",
+          "record_index_zero_based": 11,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-129",
+      "name": "Lansdowne Children's Treatment Centre redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 8,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-08.json",
+          "record_index_zero_based": 12,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-130",
+      "name": "Orillia Soldiers' Memorial Hospital redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 8,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-08.json",
+          "record_index_zero_based": 13,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-131",
+      "name": "Royal Victoria Health Centre phase 1",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 8,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-08.json",
+          "record_index_zero_based": 14,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-132",
+      "name": "Southlake Regional Health Sciences phase 1",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 8,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-08.json",
+          "record_index_zero_based": 15,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-133",
+      "name": "Sunnybrook critical care tower",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 8,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-08.json",
+          "record_index_zero_based": 16,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-134",
+      "name": "SickKids Project Horizon critical care tower",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 7,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-07.json",
+          "record_index_zero_based": 5,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-135",
+      "name": "UHN proton beam therapy facility",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 8,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-08.json",
+          "record_index_zero_based": 17,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-136",
+      "name": "Waterloo Regional Health Network redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 8,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-08.json",
+          "record_index_zero_based": 18,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-137",
+      "name": "William Osler radiation oncology",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 8,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-08.json",
+          "record_index_zero_based": 19,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-138",
+      "name": "New Halton Region Courthouse",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 9,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-09.json",
+          "record_index_zero_based": 11,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-139",
+      "name": "Ontario emergency preparedness and response headquarters",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 9,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-09.json",
+          "record_index_zero_based": 12,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-140",
+      "name": "OPP Academy",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 9,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-09.json",
+          "record_index_zero_based": 13,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-141",
+      "name": "Ontario Police College",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 9,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-09.json",
+          "record_index_zero_based": 14,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-142",
+      "name": "Trillium Mississauga Peter Gilgan and Shah Family hospitals",
+      "location": "Mississauga",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 7,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-07.json",
+          "record_index_zero_based": 2,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-143",
+      "name": "Trillium Gilgan Family Queensway Health Centre",
+      "location": "Toronto",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 7,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-07.json",
+          "record_index_zero_based": 1,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-144",
+      "name": "Lakeridge Bowmanville Hospital",
+      "location": "Bowmanville",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 7,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-07.json",
+          "record_index_zero_based": 0,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-145",
+      "name": "Ontario Place landscape and public realm",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 9,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-09.json",
+          "record_index_zero_based": 15,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-146",
+      "name": "Ottawa Hospital Civic campus redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 7,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-07.json",
+          "record_index_zero_based": 3,
+          "open_tender_verified": true,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-147",
+      "name": "Quinte Detention Centre",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 9,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-09.json",
+          "record_index_zero_based": 16,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-148",
+      "name": "Chatsworth Solar Project",
+      "location": "Chatsworth",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 10,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-10.json",
+          "record_index_zero_based": 0,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-149",
+      "name": "CarbonFree Fort Frances",
+      "location": "Fort Frances",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 10,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-10.json",
+          "record_index_zero_based": 1,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-150",
+      "name": "CarbonFree Kynoch",
+      "location": "Iron Bridge",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 10,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-10.json",
+          "record_index_zero_based": 2,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-151",
+      "name": "CarbonFree Rainy River",
+      "location": "Barwick",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 10,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-10.json",
+          "record_index_zero_based": 3,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-152",
+      "name": "Dunns Valley Solar",
+      "location": "Searchmont",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 10,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-10.json",
+          "record_index_zero_based": 4,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-153",
+      "name": "Elmbrook Agrivoltaics",
+      "location": "Picton",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 10,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-10.json",
+          "record_index_zero_based": 5,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-154",
+      "name": "Fort Frances Solar",
+      "location": "Fort Frances",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 10,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-10.json",
+          "record_index_zero_based": 6,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-155",
+      "name": "Golden Leaf Agrivoltaics",
+      "location": "Perth",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 10,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-10.json",
+          "record_index_zero_based": 7,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-156",
+      "name": "Cedar Agrivoltaics",
+      "location": "Hanover",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 10,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-10.json",
+          "record_index_zero_based": 8,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-157",
+      "name": "Massey Solar",
+      "location": "Massey",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 10,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-10.json",
+          "record_index_zero_based": 9,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-158",
+      "name": "Paradis Bay Solar",
+      "location": "North Cobalt",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 10,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-10.json",
+          "record_index_zero_based": 10,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-159",
+      "name": "Northern Breeze Wind Project",
+      "location": "Thunder Bay",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 10,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-10.json",
+          "record_index_zero_based": 11,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-160",
+      "name": "Timmins Mountjoy Solar Project",
+      "location": "Timmins",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 10,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-10.json",
+          "record_index_zero_based": 12,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-161",
+      "name": "Napanee Battery Energy Storage System Phase 2",
+      "location": "Bath",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 10,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-10.json",
+          "record_index_zero_based": 13,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-162",
+      "name": "Eagle Lake Power Reserve",
+      "location": "Oxdrift",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 10,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-10.json",
+          "record_index_zero_based": 14,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-163",
+      "name": "Simcoe Battery Project",
+      "location": "Simcoe",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 10,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-10.json",
+          "record_index_zero_based": 15,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-164",
+      "name": "OPG Pickering refurbishment",
+      "location": "Pickering, Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 4,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-04.json",
+          "record_index_zero_based": 5,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-165",
+      "name": "OPG Darlington New Nuclear Project",
+      "location": "Clarington, Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 4,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-04.json",
+          "record_index_zero_based": 6,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-166",
+      "name": "OPG Napanee gas generation expansion",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 10,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-10.json",
+          "record_index_zero_based": 16,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-167",
+      "name": "OPG Niagara Hydrogen Centre",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 10,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-10.json",
+          "record_index_zero_based": 17,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-168",
+      "name": "OPG Kakabeka Falls hydroelectric redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 10,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-10.json",
+          "record_index_zero_based": 18,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-169",
+      "name": "OPG R.H. Saunders refurbishment",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 10,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-10.json",
+          "record_index_zero_based": 19,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-170",
+      "name": "OPG Otto Holden refurbishment",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 10,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-10.json",
+          "record_index_zero_based": 20,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-171",
+      "name": "Hydro One Waasigan",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 6,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-06.json",
+          "record_index_zero_based": 0,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-172",
+      "name": "Hydro One St. Clair",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 6,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-06.json",
+          "record_index_zero_based": 1,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-173",
+      "name": "Hydro One Centennial Transmission Station",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 6,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-06.json",
+          "record_index_zero_based": 2,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-174",
+      "name": "Hydro One Holt Transmission Station",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 6,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-06.json",
+          "record_index_zero_based": 3,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-175",
+      "name": "Hydro One Keith Intertie Upgrade",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 6,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-06.json",
+          "record_index_zero_based": 4,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-176",
+      "name": "Hydro One Northeast Power Line",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 6,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-06.json",
+          "record_index_zero_based": 5,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-177",
+      "name": "Hydro One North Shore Link",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 6,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-06.json",
+          "record_index_zero_based": 6,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-178",
+      "name": "Hydro One Durham Kawartha",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 6,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-06.json",
+          "record_index_zero_based": 7,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-179",
+      "name": "Hydro One Welland Thorold",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 6,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-06.json",
+          "record_index_zero_based": 8,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-180",
+      "name": "Hydro One Orléans Area Reinforcement",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 6,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-06.json",
+          "record_index_zero_based": 9,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-181",
+      "name": "Hydro One Longwood to Lakeshore",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 6,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-06.json",
+          "record_index_zero_based": 10,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-182",
+      "name": "Hydro One Wawa Timmins",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 6,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-06.json",
+          "record_index_zero_based": 11,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-183",
+      "name": "Hydro One Sudbury Barrie",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 6,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-06.json",
+          "record_index_zero_based": 12,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-184",
+      "name": "Hydro One Windsor Lakeshore",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 6,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-06.json",
+          "record_index_zero_based": 13,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-185",
+      "name": "Hydro One Greenstone",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 6,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-06.json",
+          "record_index_zero_based": 14,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-186",
+      "name": "Hydro One Bowmanville to East GTA",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 6,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-06.json",
+          "record_index_zero_based": 15,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-187",
+      "name": "Hydro One Waterloo Wellington",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 6,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-06.json",
+          "record_index_zero_based": 16,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-188",
+      "name": "Hydro One Red Lake",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 6,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-06.json",
+          "record_index_zero_based": 17,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-189",
+      "name": "Great Bear – Kinross Gold",
+      "location": "Red Lake",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 4,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-04.json",
+          "record_index_zero_based": 2,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-190",
+      "name": "Crawford – Canada Nickel Company",
+      "location": "42 km north of Timmins",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 4,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-04.json",
+          "record_index_zero_based": 1,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-191",
+      "name": "Fenn-Gib – Mayfair Gold",
+      "location": "East of Timmins",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 4,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-04.json",
+          "record_index_zero_based": 0,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-192",
+      "name": "PAK Lithium – Frontier Lithium",
+      "location": "Northwestern Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 4,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-04.json",
+          "record_index_zero_based": 3,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-193",
+      "name": "Springpole – First Mining Gold",
+      "location": "Northwestern Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 4,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-04.json",
+          "record_index_zero_based": 4,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-194",
+      "name": "Deep Geological Repository",
+      "location": "Ontario (exact site to verify)",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 4,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-04.json",
+          "record_index_zero_based": 7,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-195",
+      "name": "Markham District Energy expansion",
+      "location": "Markham, Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 17,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-17.json",
+          "record_index_zero_based": 16,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-196",
+      "name": "University of Toronto Project LEAP",
+      "location": "St. George campus Toronto",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 17,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-17.json",
+          "record_index_zero_based": 17,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-197",
+      "name": "Glencore Canada Corporation – 026-1200",
+      "location": "Nickel Rim South Mine Road, Greater Sudbury, ON P0M 1H0",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 17,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-17.json",
+          "record_index_zero_based": 18,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-198",
+      "name": "Times 3143 GP Inc. on behalf of Times 3143 Limited Partnership – 026-0421",
+      "location": "3143 19th Avenue, Markham, ON",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 17,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-17.json",
+          "record_index_zero_based": 19,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-199",
+      "name": "Baylis Medical Technologies",
+      "location": "Mississauga",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 16,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-16.json",
+          "record_index_zero_based": 1,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-200",
+      "name": "Cosm Medical",
+      "location": "Toronto",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 16,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-16.json",
+          "record_index_zero_based": 2,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-201",
+      "name": "Flosonics Medical",
+      "location": "Sudbury",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 16,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-16.json",
+          "record_index_zero_based": 3,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-202",
+      "name": "Genomadix",
+      "location": "Kanata",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 16,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-16.json",
+          "record_index_zero_based": 4,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-203",
+      "name": "Octane Clinical Systems",
+      "location": "Kingston",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 16,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-16.json",
+          "record_index_zero_based": 5,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-204",
+      "name": "Vital Biosciences",
+      "location": "Oakville",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 16,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-16.json",
+          "record_index_zero_based": 6,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-205",
+      "name": "IDENTOS",
+      "location": "Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 16,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-16.json",
+          "record_index_zero_based": 7,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-206",
+      "name": "MolecuLight",
+      "location": "Toronto",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 16,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-16.json",
+          "record_index_zero_based": 8,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-207",
+      "name": "Epineuron Technologies",
+      "location": "Mississauga",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 16,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-16.json",
+          "record_index_zero_based": 9,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-208",
+      "name": "Moyer's Apple Products Inc.",
+      "location": "4758 Christie Drive, Beamsville, Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 13,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-13.json",
+          "record_index_zero_based": 11,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-209",
+      "name": "Piramal Healthcare Canada Ltd.",
+      "location": "110 Industrial Parkway North, Aurora, Ontario L4G 3H4",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 16,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-16.json",
+          "record_index_zero_based": 10,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-210",
+      "name": "Traferox Technologies Inc.",
+      "location": "2400 Skymark Avenue Unit 3, Mississauga, Ontario L4W 5K5",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 16,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-16.json",
+          "record_index_zero_based": 11,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-211",
+      "name": "Urbacon Barker Business Park DC4 and DC5",
+      "location": "Richmond Hill, Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 16,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-16.json",
+          "record_index_zero_based": 12,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-212",
+      "name": "King Jane Business Park",
+      "location": "2955 King Road, King City, Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 16,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-16.json",
+          "record_index_zero_based": 13,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-213",
+      "name": "Highbury Industrial Park",
+      "location": "4423 Highbury Avenue South and 2105 Green Valley Road, London, Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 16,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-16.json",
+          "record_index_zero_based": 14,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-214",
+      "name": "Peel Region – GE Booth outfall",
+      "location": "Peel Region",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 5,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-05.json",
+          "record_index_zero_based": 0,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-215",
+      "name": "Peel Region – Clarkson expansion 350 to 500 ML/day",
+      "location": "Peel Region",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 5,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-05.json",
+          "record_index_zero_based": 1,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-216",
+      "name": "Peel Region – Queensway East trunk sewer",
+      "location": "Peel Region",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 5,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-05.json",
+          "record_index_zero_based": 2,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-217",
+      "name": "Peel Region – Cawthra trunk sewer phase 4",
+      "location": "Peel Region",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 5,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-05.json",
+          "record_index_zero_based": 3,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-218",
+      "name": "Peel Region – GE Booth odor control",
+      "location": "Peel Region",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 5,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-05.json",
+          "record_index_zero_based": 4,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-219",
+      "name": "Peel Region – GE Booth replace 8 blowers with 14 high-efficiency units",
+      "location": "Peel Region",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 5,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-05.json",
+          "record_index_zero_based": 5,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-220",
+      "name": "Peel Region Brampton environmental assessment 25-2158",
+      "location": "Brampton",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 5,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-05.json",
+          "record_index_zero_based": 6,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-221",
+      "name": "York Region – Leslie pumping station",
+      "location": "York Region",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 5,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-05.json",
+          "record_index_zero_based": 7,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-222",
+      "name": "York Region – South Maple reservoir",
+      "location": "York Region",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 5,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-05.json",
+          "record_index_zero_based": 8,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-223",
+      "name": "York Region – Humber–Black Creek forcemain",
+      "location": "York Region",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 5,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-05.json",
+          "record_index_zero_based": 9,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-224",
+      "name": "York Region – West Vaughan sewage servicing",
+      "location": "York Region",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 5,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-05.json",
+          "record_index_zero_based": 10,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-225",
+      "name": "Peel Region – Clarkson biosolids expansion",
+      "location": "Mississauga, Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 5,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-05.json",
+          "record_index_zero_based": 11,
+          "open_tender_verified": true,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-226",
+      "name": "Sanofi Charles Best Building vaccine facility",
+      "location": "Connaught Campus, North York, Toronto",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 16,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-16.json",
+          "record_index_zero_based": 15,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-227",
+      "name": "PowerCo St. Thomas battery gigafactory",
+      "location": "Yarmouth Yards, St. Thomas, Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 2,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-02.json",
+          "record_index_zero_based": 1,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-228",
+      "name": "Axiom Plastics lightweight materials project",
+      "location": "Aurora, Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 17,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-17.json",
+          "record_index_zero_based": 20,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-229",
+      "name": "Barocco Coffee processing automation",
+      "location": "Mississauga, Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 13,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-13.json",
+          "record_index_zero_based": 12,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-230",
+      "name": "BWXT Canada Cambridge manufacturing expansion",
+      "location": "Cambridge, Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 2,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-02.json",
+          "record_index_zero_based": 4,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    },
+    {
+      "id": "LC-231",
+      "name": "Atlas Engineered Products — Clinton Building Components automation facility",
+      "location": "Vanastra / Clinton, Ontario",
+      "initial_evidence_index": "research/lifecycle/2026-12-07-consolidated-lifecycle-index.json",
+      "commercial_review": [
+        {
+          "batch": 13,
+          "path": "research/lifecycle/2026-12-07-commercial-validation-batch-13.json",
+          "record_index_zero_based": 13,
+          "open_tender_verified": false,
+          "buyer_verified": false
+        }
+      ],
+      "commercial_status": "REVIEWED_NOT_NECESSARILY_COMMERCIALLY_COMPLETE",
+      "publication_approved": false
+    }
+  ],
+  "publication": false,
+  "limitations": [
+    "Review coverage does not imply complete procurement intelligence; some records are reconfirmations of prior work.",
+    "Tender status reflects batch review date, not perpetual availability; recheck prior to publication.",
+    "No production deployment."
+  ]
+}
