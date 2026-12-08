@@ -1,0 +1,365 @@
+{
+  "as_of": "2026-12-07",
+  "scope": "18 existing Hydro One IDs; targeted public-source review, previous records retained; no claim of exhaustive commercial validation",
+  "publication": false,
+  "supplier_routes": {
+    "registration": {
+      "email": "SupplierContact@HydroOne.com",
+      "url": "https://www.hydroone.com/about/suppliers",
+      "role": "Request SAP Ariba invitation"
+    },
+    "directory": {
+      "email": "NewVendorInquiries@HydroOne.com",
+      "url": "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx",
+      "role": "Vendor directory inquiries"
+    },
+    "indigenous": {
+      "email": "Indigenous.Procurement@HydroOne.com",
+      "url": "https://www.hydroone.com/about/suppliers/indigenous-procurement",
+      "role": "Indigenous supplier procurement inquiries; respect eligibility"
+    },
+    "community": {
+      "email": "Community.Relations@HydroOne.com",
+      "phone": "1-877-345-6799",
+      "role": "Community/project inquiries, not procurement"
+    }
+  },
+  "entries": [
+    {
+      "id": "LC-171",
+      "name": "Waasigan",
+      "stage": "Phase 1 energized; phase 2 construction",
+      "findings": [
+        "Owner December 1 announcement confirms Phase 1 energized November 17 2026; nine First Nations approximately CAD100m investment for 50% Phase 1 equity.",
+        "Province confirms Phase 1 190 km, Phase 2 170 km and 2027 in-service target. Previously recorded Valard EPC retained; not a new award."
+      ],
+      "sources": [
+        "https://hydroone.mediaroom.com/2026-12-01-Hydro-One-and-nine-First-Nations-mark-historic-50-50-equity-ownership-milestone-on-Waasigan-Transmission-Line",
+        "https://news.ontario.ca/en/release/1008344/ontario_supporting_historic_indigenous_investment_in_waasigan_transmission_line",
+        "https://www.hydroone.com/about/corporate-information/major-projects/waasigan-transmission-line"
+      ],
+      "next_action": "Separate phase 1 operations from phase 2 field construction; verify outstanding subcontracts and Indigenous eligibility.",
+      "contacts": [
+        {
+          "organization": "Valard",
+          "role": "Existing EPC general inquiry",
+          "url": "https://www.valard.com/contact-valard-2/"
+        },
+        {
+          "organization": "Chi Mino Ozhitoowin",
+          "role": "Prior-record project business opportunities route, not buyer",
+          "url": "https://www.cmo-fn.ca/contact"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-172",
+      "name": "St. Clair",
+      "stage": "Construction",
+      "findings": [
+        "Forbes Bros prime reconfirmed; TULLOCH supplier portfolio confirms preconstruction and construction surveys for Forbes, including layout, utility mapping and as-builts.",
+        "Owner project page indicates 2028 service, Q3 financial disclosure 2027; retain discrepancy.",
+        "Biodiversity letters of interest closed September 9; submissions under review, not a live construction tender."
+      ],
+      "sources": [
+        "https://www.hydroone.com/about/corporate-information/major-projects/st-clair-transmission-line",
+        "https://tulloch.ca/projects/st-clair-transmission-line",
+        "https://www.sec.gov/Archives/edgar/data/1712356/000171235626000029/a2026q3holmda.htm"
+      ],
+      "next_action": "Identify electrical subcontract awards and actual remaining civil packages.",
+      "contacts": [
+        {
+          "organization": "Forbes Bros",
+          "name": "Terry Grant",
+          "email": "tgrant@forbesbrosgroup.com",
+          "phone": "780-960-1950",
+          "phone_type": "Corporate office",
+          "role": "CCIB directory business contact, not project buyer",
+          "source": "https://www.ccib.ca/main/member/forbes-bros-ltd/",
+          "phone_source": "https://forbesbrosgroup.com/contact-us/"
+        },
+        {
+          "organization": "TULLOCH",
+          "name": "Dave Tulloch",
+          "email": "dave.tulloch@tulloch.ca",
+          "role": "CCIB directory contact, not project buyer",
+          "source": "https://www.ccib.ca/main/member/tulloch/"
+        },
+        {
+          "organization": "Hydro One",
+          "name": "Paul Dalmazzi",
+          "email": "Paul.Dalmazzi@HydroOne.com",
+          "role": "Biodiversity initiative inquiries only",
+          "source": "https://www.hydroone.com/about/corporate-information/major-projects/st-clair-transmission-line"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-173",
+      "name": "Centennial/St. Thomas connection",
+      "stage": "Line construction",
+      "findings": [
+        "Owner explicitly labels St. Thomas Line construction and calls Centennial transformer station newly built; approximately 20 km 230 kV double circuit target 2027. Station actual energization not established.",
+        "Q3 CAD403m estimate includes station and line; do not double count with PowerCo factory LC-227."
+      ],
+      "sources": [
+        "https://www.hydroone.com/about/corporate-information/major-projects/st-thomas",
+        "https://www.sec.gov/Archives/edgar/data/1712356/000171235626000029/a2026q3holmda.htm"
+      ],
+      "next_action": "Identify line EPC and station commissioning awards.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-174",
+      "name": "Holt transmission station",
+      "stage": "Capital investment; 2027 target",
+      "findings": [
+        "Q3 SEC MD&A reconfirms CAD137m estimate and CAD59m cost to date; no package or physical status independently identified.",
+        "Bowmanville switching station SMR expansion distinct unless exact identity verified."
+      ],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1712356/000171235626000029/a2026q3holmda.htm",
+        "https://www.hydroone.com/about/corporate-information/major-projects/class-ea-screening-projects/current-projects",
+        "https://www.hydroone.com/about/corporate-information/major-projects/bowmanville"
+      ],
+      "next_action": "Find Holt-specific procurement or station notice.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-175",
+      "name": "Keith intertie upgrade",
+      "stage": "Development; 2028 target",
+      "findings": [
+        "Q3 SEC MD&A reconfirms CAD109m estimate and CAD13m cost to date; no vendor or equipment list found."
+      ],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1712356/000171235626000029/a2026q3holmda.htm"
+      ],
+      "next_action": "Identify station-specific engineering and construction awards.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-176",
+      "name": "Northeast Power Line",
+      "stage": "Leave-to-construct proceeding",
+      "findings": [
+        "OEB case EB-2026-0154 confirms 205 km single-circuit 500 kV line and terminal station expansions; approval sought, not awarded contract."
+      ],
+      "sources": [
+        "https://www.oeb.ca/applications/applications-oeb/current-major-applications/eb-2026-0154",
+        "https://www.hydroone.com/about/corporate-information/major-projects/northeast-power-line",
+        "https://www.sec.gov/Archives/edgar/data/1712356/000171235626000029/a2026q3holmda.htm"
+      ],
+      "next_action": "Monitor OEB proceeding and actual EPC selections.",
+      "regulatory_case": "EB-2026-0154",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-177",
+      "name": "North Shore Link",
+      "stage": "Leave-to-construct proceeding",
+      "findings": [
+        "OEB case EB-2026-0208 confirms 105 km 230 kV double-circuit line with associated station upgrades; owner September 11 announcement."
+      ],
+      "sources": [
+        "https://www.oeb.ca/applications/applications-oeb/current-major-applications/eb-2026-0208",
+        "https://hydroone.mediaroom.com/2026-09-11-Hydro-One-seeks-approval-from-the-Ontario-Energy-Board-to-build-the-North-Shore-Link"
+      ],
+      "next_action": "Track approval and tender invitations.",
+      "regulatory_case": "EB-2026-0208",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-178",
+      "name": "Durham Kawartha",
+      "stage": "Leave-to-construct filed",
+      "findings": [
+        "OEB application register confirms June 12 2026 filing EB-2026-0155. Owner targets construction 2027 and completion 2029 conditional on approval."
+      ],
+      "sources": [
+        "https://www.oeb.ca/applications/applications-oeb",
+        "https://www.hydroone.com/about/corporate-information/major-projects/durham-kawartha-power-line"
+      ],
+      "next_action": "Track regulatory decision and contractor selection.",
+      "regulatory_case": "EB-2026-0155",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-179",
+      "name": "Welland Thorold",
+      "stage": "Owner lists construction phase",
+      "findings": [
+        "Owner confirms Section 92 approval, fall 2026 construction start target and 2029 energization. OEB case EB-2025-0290 specifies approximately 18.5 km double circuit 230 kV and related facilities.",
+        "Previous classification as development updated; no prime found."
+      ],
+      "sources": [
+        "https://www.hydroone.com/about/corporate-information/major-projects/welland-thorold-power-line",
+        "https://www.hydroone.com/abouthydroone/CorporateInformation/majorprojects/Welland-to-Thorold/Pages/default.aspx",
+        "https://www.oeb.ca/applications/applications-oeb/current-major-applications/eb-2025-0290"
+      ],
+      "next_action": "Find contractor for line and Crowland TS expansion.",
+      "regulatory_case": "EB-2025-0290",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-180",
+      "name": "Orléans reinforcement",
+      "stage": "Planning/approval; target 2029",
+      "findings": [
+        "Owner reconfirms approximately 12 km 115 kV line and 2029 target. Existing public schedule contains older construction timing; actual construction and award unverified."
+      ],
+      "sources": [
+        "https://www.hydroone.com/abouthydroone/CorporateInformation/majorprojects/Orleans/Pages/default.aspx"
+      ],
+      "next_action": "Check actual construction start and separate conversion work.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-181",
+      "name": "Longwood Lakeshore",
+      "stage": "Line 1 regulatory approval; line 2 stopped",
+      "findings": [
+        "OEB case EB-2026-0128 confirms application for 117 km single-circuit 500 kV line. Previous Q3 disclosure correction on cessation of second line retained."
+      ],
+      "sources": [
+        "https://www.oeb.ca/applications/applications-oeb/current-major-applications/eb-2026-0128",
+        "https://www.sec.gov/Archives/edgar/data/1712356/000171235626000029/a2026q3holmda.htm"
+      ],
+      "next_action": "Track Line 1 decision; exclude stopped second line from active procurement.",
+      "regulatory_case": "EB-2026-0128",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-182",
+      "name": "Wawa Timmins",
+      "stage": "Draft environmental study public review",
+      "findings": [
+        "Owner confirms November 12–December 12 2026 public comment period. Not a procurement deadline."
+      ],
+      "sources": [
+        "https://www.hydroone.com/abouthydroone/CorporateInformation/majorprojects/WawaTimmins/Pages/default.aspx"
+      ],
+      "next_action": "Track final environmental report and construction procurement.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-183",
+      "name": "Sudbury Barrie",
+      "stage": "Route consultation",
+      "findings": [
+        "Municipal notice confirms December 8 public consultation; approximately 300 km 500 kV and station expansions with new midpoint station.",
+        "December reporting quotes Hydro One VP Sonny Karunakaran on route selection; no buying authority proven."
+      ],
+      "sources": [
+        "https://www.hydroone.com/about/corporate-information/major-projects/sudbury-barrie-transmission-line",
+        "https://www.springwater.ca/news/posts/have-your-say-on-hydro-one-s-proposed-sudbury-to-barrie-transmission-line-project/",
+        "https://www.sudbury.com/local-business/hydro-one-narrows-down-routes-for-16b-hanmer-to-barrie-transmission-line-13082946"
+      ],
+      "next_action": "Monitor preferred route, approvals and early engineering packages.",
+      "contacts": [
+        {
+          "name": "Sonny Karunakaran",
+          "organization": "Hydro One",
+          "role": "VP Strategic Projects and Partnerships; reported spokesperson, not verified buyer"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-184",
+      "name": "Windsor Lakeshore",
+      "stage": "Class EA/planning",
+      "findings": [
+        "Owner reconfirms double-circuit 230 kV Lakeshore TS–Lauzon TS. No package award found; prior 2032 target retained."
+      ],
+      "sources": [
+        "https://www.hydroone.com/about/corporate-information/major-projects/windsor-to-lakeshore",
+        "https://www.sec.gov/Archives/edgar/data/1712356/000171235626000029/a2026q3holmda.htm"
+      ],
+      "next_action": "Track preferred route and station equipment awards.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-185",
+      "name": "Greenstone",
+      "stage": "Priority project development",
+      "findings": [
+        "Province January 28 announcement specifies approximately 230 km line; seven First Nations offered equity participation per owner. Development and approvals direction not a construction award."
+      ],
+      "sources": [
+        "https://news.ontario.ca/en/release/1006975/ontario-connecting-ring-of-fire-with-new-transmission-line",
+        "https://www.hydroone.com/about/corporate-information/major-projects/greenstone-transmission-line",
+        "https://oeb.ca/industry/policy-initiatives-and-consultations/priority-transmission-projects"
+      ],
+      "next_action": "Identify engineering contracts and respect Indigenous participation requirements.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-186",
+      "name": "Bowmanville East GTA",
+      "stage": "Class EA",
+      "findings": [
+        "Owner confirms conditional 2029 construction start; no award found. Prior 45 km 500 kV scope retained."
+      ],
+      "sources": [
+        "https://www.hydroone.com/about/corporate-information/major-projects/bowmanville-to-east-gta-power-line",
+        "https://www.sec.gov/Archives/edgar/data/1712356/000171235626000029/a2026q3holmda.htm"
+      ],
+      "next_action": "Track preferred route and procurement.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-187",
+      "name": "Waterloo Wellington",
+      "stage": "Development",
+      "findings": [
+        "Owner project page and Q3 filing reconfirm project; prior differing 2031 IESO and 2032 owner service targets remain unresolved."
+      ],
+      "sources": [
+        "https://www.hydroone.com/about/corporate-information/major-projects/waterloo-wellington-power-line",
+        "https://www.sec.gov/Archives/edgar/data/1712356/000171235626000029/a2026q3holmda.htm"
+      ],
+      "next_action": "Reconcile schedule and identify new Puslinch station design/contractor.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-188",
+      "name": "Red Lake",
+      "stage": "Proposed reinforcement; not completed",
+      "findings": [
+        "Owner confirms proposed project and required approvals; Q3 filing confirms Dryden–Ear Falls–Red Lake double-circuit 230 kV scope. Earlier correction retained; no new awards."
+      ],
+      "sources": [
+        "https://www.hydroone.com/about/corporate-information/major-projects/red-lake-transmission-line",
+        "https://www.sec.gov/Archives/edgar/data/1712356/000171235626000029/a2026q3holmda.htm"
+      ],
+      "next_action": "Track route/EA and early engineering.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    }
+  ],
+  "limitations": [
+    "No project-specific open sourcing event or buyer verified; private Ariba events not accessed. Several projects reconfirm previous evidence rather than add an award.",
+    "Corporate directories establish routing contacts only. Do not treat inferred electrical requirements as open tenders.",
+    "No publication or outreach."
+  ]
+}
