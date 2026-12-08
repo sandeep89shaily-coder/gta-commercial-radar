@@ -361,6 +361,20 @@
         "lifecycle:LC-059": "ce54d459761332acf836c2288c44fcee4175a23df452972ac9edd1c25236dcc8",
         "lifecycle:LC-060": "c7fc192cbabfc93eba9d6e76880cb2fb97c4e0252a95b5853f28019c5dccf398"
       }
+    },
+    {
+      "snapshot": "release-2026-12-08-eastern-ontario-manufacturing-profiles",
+      "archive_approved_on": "2026-12-08",
+      "archive_reviewer": "ComIntel editorial source review",
+      "record_digests": {
+        "lifecycle:LC-041": "a489c18d99437f483cf1ce1fadc8661ad76ab83a8391f00dadbe9bb6f67dcaba",
+        "lifecycle:LC-042": "3905f372267b592064fa3e378b529039350b436cc98e8c7c195279826a6e3c66",
+        "lifecycle:LC-043": "d4ec7c2877c69b72d00c24d74c2647db084bdbc6796f23962c7e5408947fe62d",
+        "lifecycle:LC-044": "e2b3fd5f7b0c54a3e2139b8db79ed079ef78f5be3f1cb96f03455e924408795a",
+        "lifecycle:LC-045": "04132af129d5448c17d5c7db92283a858f17373d3b5ce958d391026f62b613f2",
+        "lifecycle:LC-063": "8f9a842e4c83e6272740eadc9da13b458fa341aef12823cafd95e5149817553b",
+        "lifecycle:LC-066": "24f70379c9c877fb773c8796dea291ba05d2723fc6ddc1b77b6f483be9d214bf"
+      }
     }
   ],
   "revoked_record_ids": []
