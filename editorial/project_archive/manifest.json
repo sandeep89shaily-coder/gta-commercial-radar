@@ -242,6 +242,25 @@
         "lifecycle:LC-187": "d8f0dc1b89efcd2ea36fe81202941c10d1431eebf8bce2e8b32c1a0ae548276d",
         "lifecycle:LC-188": "54cab294fd4cba403172ab511467de0f5ce6f16e5b08ff89624ecdbb86080374"
       }
+    },
+    {
+      "snapshot": "release-2026-12-07-municipal-water-profiles",
+      "archive_approved_on": "2026-12-07",
+      "archive_reviewer": "ComIntel editorial source review",
+      "record_digests": {
+        "lifecycle:LC-214": "6bfed1d9e59b490a8348fbe57ecb5c13fc277a2351c8dbddd32dbfe9568975be",
+        "lifecycle:LC-215": "d7dba1641801071ddcf6069f552c0d8c433efd7e8c62d2716472899d738fb79d",
+        "lifecycle:LC-216": "c7da2ba9ad056ad6f4cb91110dc0af40fbf52c80970c340137b05834e39f4f3d",
+        "lifecycle:LC-217": "7584cd9c88a3b23018f0204ad4f1c44cfada979ddbf3b6df619beef32ad52581",
+        "lifecycle:LC-218": "7cb8cd94ed2fa9bb91c5a0898b06b19a01bf5139ef86a3387289744620079e9d",
+        "lifecycle:LC-219": "972dbf8c1e09effead033d5b36c468b1a803eeb77d583bd0dad73a2e9127517a",
+        "lifecycle:LC-220": "faf46d0416cad428822650b6d9f71928a954b942d2ce12448bc6f4c8fa328cf5",
+        "lifecycle:LC-221": "11278205f5f3232025ade99f95f37fcdf83731b79dceafb53f0f3cec4d705207",
+        "lifecycle:LC-222": "c342c2dbcca33a73ad7f11da3cf38bce5a5508d324cb747e0842ba304f4712b3",
+        "lifecycle:LC-223": "6dedbf5e08658c040448c2a473991fcd8ccc2172fa9725d3b0ab1df50942d915",
+        "lifecycle:LC-224": "d17f781d7de98009e4e662521f1bfa759be22a8a0d478a430ca76b8a2053b45d",
+        "lifecycle:LC-225": "df735ff44787bb483b1c015fa6f355948930f1d424c2d510524370bf6d9c0df4"
+      }
     }
   ],
   "revoked_record_ids": []
