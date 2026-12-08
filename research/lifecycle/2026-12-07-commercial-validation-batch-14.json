@@ -1,0 +1,242 @@
+{
+  "as_of": "2026-12-07",
+  "scope": "Eight additional existing IDs checked against prior files and retrieved public HTML evidence. Incremental findings and reconfirmations distinguished.",
+  "entries": [
+    {
+      "id": "LC-067",
+      "name": "Emtek Processed Alloys",
+      "classification": "PURCHASING_DEPARTMENT_RECONFIRMED",
+      "findings": [
+        "Existing funded automated equipment scope retained from prior agreement 1019431; no model or award found.",
+        "Official contact page reconfirms dedicated purchasing ext 220, operations ext 210, CAD/design ext 205; existing 2019 6k fiber laser not new purchase."
+      ],
+      "contacts": [
+        {
+          "organization": "Emtek",
+          "role": "Purchasing department",
+          "phone": "1-855-242-0858 ext 220",
+          "address": "1-105 Boxwood Drive, Cambridge",
+          "source": "https://emtekalloys.com/get-in-touch/"
+        },
+        {
+          "role": "General sales",
+          "email": "sales@emtekalloys.com"
+        }
+      ],
+      "sources": [
+        "https://emtekalloys.com/get-in-touch/",
+        "https://emtekalloys.com/company/"
+      ],
+      "next_action": "Identify funded equipment OEM and delivery via authorized supplier channels.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false,
+      "publication": false
+    },
+    {
+      "id": "LC-070",
+      "name": "Promart Industrial Products",
+      "classification": "SPECIFIC_CAPEX_AND_INSTALLED_ASSET_SIGNAL",
+      "findings": [
+        "Federal agreement confirms CNC, robotic welding and facility improvements. October reporting identifies laser cutting and automated handling.",
+        "Employer plant/shop manager recruitment identifies existing PythonX, Ficep and Voortman CNC equipment and planned investment of nearly CAD2m; not evidence these brands are newly ordered.",
+        "Employer QA/QC recruitment says work extends into 2028; no customer award inferred."
+      ],
+      "contacts": [
+        {
+          "name": "Marc Parizeau",
+          "role": "VP Operations; public careers contact, not dedicated purchasing",
+          "email": "marc.parizeau@promart.ca",
+          "phone": "519-336-4471",
+          "source": "https://www.promart.ca/careers"
+        }
+      ],
+      "sources": [
+        "https://search.open.canada.ca/grants/record/feddevontario%2C062-2026-2027-Q2-00073%2Ccurrent",
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/government-of-canada-supports-growth-and-competitiveness-of-two-businesses-in-sarnia.html",
+        "https://ca.linkedin.com/jobs/view/plant-shop-manager-at-promart-industrial-4478181088",
+        "https://ca.linkedin.com/jobs/view/qa-qc-manager-at-promart-industrial-4477570649",
+        "https://www.promart.ca/facility",
+        "https://www.promart.ca/careers"
+      ],
+      "next_action": "Verify actual new laser, robot and material handling awards; separate existing asset service.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false,
+      "publication": false
+    },
+    {
+      "id": "LC-073",
+      "name": "VueReal",
+      "classification": "PILOT_SCALE_PROCESS_EQUIPMENT_SIGNAL",
+      "findings": [
+        "November 18 process engineer recruitment explicitly identifies process equipment maintenance, calibration, upgrades and new technology evaluation, and progression toward pilot-scale production. Not external purchasing notice.",
+        "Owner FAQ confirms Waterloo line expansion; historical Toray alliance and prior NRC custom microLED line agreement kept distinct from new FedDev project."
+      ],
+      "contacts": [
+        {
+          "organization": "VueReal",
+          "role": "Corporate inquiry",
+          "url": "https://vuereal.com/faq/"
+        }
+      ],
+      "sources": [
+        "https://www1.communitech.ca/companies/vuereal/jobs/100083821-process-development-engineer",
+        "https://vuereal.com/faq/",
+        "https://search.open.canada.ca/grants/record/nrc-cnrc%2C172-2024-2025-Q4-1029642%2Ccurrent"
+      ],
+      "next_action": "Identify equipment qualification, tooling, metrology and actual vendor sourcing.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false,
+      "publication": false
+    },
+    {
+      "id": "LC-077",
+      "name": "Corwin Metal Products",
+      "classification": "OWNER_SPECIFIC_MACHINE_SCOPE_RECONFIRMED",
+      "findings": [
+        "Owner confirms automated trim line acquisition/commissioning, additional steel stud roll-forming line, production monitoring and facility reconfiguration; no OEM or completion date."
+      ],
+      "contacts": [
+        {
+          "organization": "Corwin",
+          "role": "General business office",
+          "phone": "416-245-2929",
+          "email": "sales@corwinmetal.com",
+          "alternate_email": "info@corwinmetal.com",
+          "address": "40 Colville Road, North York",
+          "source": "https://www.corwinmetal.com/contact"
+        }
+      ],
+      "sources": [
+        "https://www.corwinmetal.com/about-1",
+        "https://www.corwinmetal.com/contact",
+        "https://www.corwinmetal.com/",
+        "https://search.open.canada.ca/grants/record/feddevontario%2C062-2026-2027-Q1-00055%2Ccurrent"
+      ],
+      "next_action": "Determine selected roll-forming OEM and delivery/commissioning.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false,
+      "publication": false
+    },
+    {
+      "id": "LC-078",
+      "name": "SLACAN Industries",
+      "classification": "NAMED_INSTALLED_MACHINES_AND_TECHNICAL_CONTACT",
+      "findings": [
+        "Owner 2025 automation report identifies LASCO HO-U-160 acquisition and planned integration, Auto50 upgrade, HO-U-200 and bolt cell automation.",
+        "2025 year-end report confirms HO200 robotic forging cell and automated bolt cell operational; electric induction heaters replaced natural gas furnaces on multiple cells. HO-U-160 integration and Auto50 completion not established.",
+        "Current federal grant scope forging/marking equipment upgrades reconfirmed; prior CAD3.5601m total and CAD1m federal contribution conflict with owner description of >CAD3.5m government investment; retain discrepancy, do not double count or substitute without reconciliation."
+      ],
+      "contacts": [
+        {
+          "name": "Todd Elliott",
+          "role": "Manufacturing Engineering Manager in historical company interview; present tenure and buying authority unverified",
+          "source": "https://www.slacan.com/slacan-news/advancing-automation-slacans-latest-equipment-upgrade"
+        },
+        {
+          "organization": "SLACAN",
+          "role": "Corporate telephone",
+          "phone": "519-758-8888",
+          "address": "145 Roy Boulevard, Brantford",
+          "source": "https://www.slacan.com/contact"
+        }
+      ],
+      "sources": [
+        "https://www.slacan.com/slacan-news/advancing-automation-slacans-latest-equipment-upgrade",
+        "https://www.slacan.com/slacan-news/2025-year-review",
+        "https://search.open.canada.ca/grants/record/feddevontario%2C062-2025-2026-Q4-00095%2Ccurrent",
+        "https://www.slacan.com/slacan-news/slacan-receives-government-canada-investment-advance-automation",
+        "https://www.slacan.com/contact"
+      ],
+      "next_action": "Identify 2026 marking/forging purchases separately from installed 2025 cells; reconcile funding figures.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false,
+      "publication": false
+    },
+    {
+      "id": "LC-083",
+      "name": "CMI Heavy Industries",
+      "classification": "CNC_FLOOR_BORING_MILL_FUNDED_TOOLING_PURCHASING_FUNCTION",
+      "findings": [
+        "Federal search listing reconfirms acquisition and installation of CNC floor boring mill; prior agreement 1019375. OEM and delivery unresolved.",
+        "Employer Job Bank CAD/CAM programmer listing explicitly includes tooling inventory and ordering, multiple boring mills, lathes and mill-turn equipment. Recruitment is not a live tooling RFQ or identified incumbent."
+      ],
+      "contacts": [
+        {
+          "organization": "CMI",
+          "role": "General sales/referral",
+          "phone": "905-382-7000",
+          "email": "sales@cmihi.com",
+          "source": "https://cmihi.com/contact/"
+        }
+      ],
+      "sources": [
+        "https://search.open.canada.ca/grants/?owner_org=feddevontario&page=3&sort=agreement_start_date+desc",
+        "https://www.cb.guichetemplois.gc.ca/jobsearch/jobposting/50110624?source=searchresults",
+        "https://cmihi.com/cmi_capability/machining/",
+        "https://cmihi.com/contact/"
+      ],
+      "next_action": "Verify floor boring mill brand and installation, identify actual tooling/fixture buyer.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false,
+      "publication": false
+    },
+    {
+      "id": "LC-091",
+      "name": "Eclipse Automation",
+      "classification": "CURRENT_SOURCING_FUNCTION_RECRUITMENT",
+      "findings": [
+        "November 25 recruitment listing confirms project procurement lead handles supplier negotiations, performance, material scheduling and sourcing. Not a named incumbent or project-specific open bid.",
+        "July 24 owner announcement confirms CAD6m federal contribution supporting Project Neuron and innovation centre; not entire facility budget."
+      ],
+      "contacts": [
+        {
+          "organization": "Eclipse Automation",
+          "role": "Corporate inquiry; request authorized sourcing channel",
+          "address": "485 Pinebush Road, Cambridge",
+          "url": "https://www.eclipseautomation.com/contact-us/"
+        }
+      ],
+      "sources": [
+        "https://mywaterlooontario.ca/jobs/project-procurement-lead-6826252",
+        "https://ca.linkedin.com/jobs/view/project-procurement-lead-at-eclipse-automation-4495252054",
+        "https://www.eclipseautomation.com/resource/press-releases/eclipse-automation-6million-investment/",
+        "https://www.eclipseautomation.com/contact-us/"
+      ],
+      "next_action": "Identify official supplier onboarding and centre-specific equipment packages.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false,
+      "publication": false
+    },
+    {
+      "id": "LC-095",
+      "name": "Ascension Automation Solutions",
+      "classification": "FACILITY_MOVE_COMPLETE_SEPARATE_AUTOMATED_HOUSING_HUB_PLANNED",
+      "findings": [
+        "Company confirms move effective November 1 2025 to 325 Allendale Road Unit 100, Cambridge. Year review confirms 100000 sq ft headquarters and Nebula subsidiary; CAD1m federal contribution toward automated housing production hub. Hub commissioning and site not established.",
+        "Federal grant confirms production diversification into housing; not proof of ordered equipment."
+      ],
+      "contacts": [
+        {
+          "organization": "Ascension",
+          "role": "Corporate inquiry",
+          "address": "325 Allendale Road Unit 100, Cambridge",
+          "url": "https://www.ascensionas.ca/contact"
+        }
+      ],
+      "sources": [
+        "https://www.ascensionas.ca/post/ascension-s-new-headquarters",
+        "https://www.ascensionas.ca/post/2026-ascension-automation-s-year-in-review",
+        "https://search.open.canada.ca/grants/record/feddevontario%2C062-2025-2026-Q4-00098%2Ccurrent",
+        "https://www.ascensionas.ca/contact"
+      ],
+      "next_action": "Find actual automated housing factory site, integrator and purchasing package.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false,
+      "publication": false
+    }
+  ],
+  "publication": false,
+  "limitations": [
+    "No new live RFQ or named package buyer verified. Historical equipment, job postings and funding are not open orders. SLACAN funding discrepancy retained. No outreach or website deployment."
+  ]
+}
