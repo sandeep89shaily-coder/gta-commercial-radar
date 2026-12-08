@@ -1,0 +1,93 @@
+{
+  "reviewed_at": "2026-12-08T14:07:00-05:00",
+  "kind": "Original observations from public sources",
+  "records": [
+    {
+      "id": "lifecycle:LC-191",
+      "source_url": "https://mayfairgold.ca/news-investors/mayfair-golds-fenn-gib-gold-project-designated-under-ontarios-one-project-one-process-streamlined-permitting-framework/",
+      "publisher": "Mayfair Gold Corp.",
+      "supporting_sources": [
+        "https://mayfairgold.ca/contact/",
+        "https://news.ontario.ca/en/release/1008231/ontario-designates-fourth-major-project-under-one-project-one-process"
+      ],
+      "observations": [
+        "Ontario selected the project for coordinated permitting. Mayfair is targeting construction in 2028 and production in 2030, conditional on approvals and a construction decision. The pre-feasibility study estimates initial development capital at CAD 450 million.",
+        "Potential processing and mine infrastructure packages; individual equipment specifications and orders not confirmed.",
+        "Drew Anwyll, CEO; corporate route 1-855-350-5600, info@mayfairgold.ca. Purchasing authority not confirmed."
+      ],
+      "limitations": "Public source supports the stated milestone or tender status; named purchasing authority, equipment awards and remaining spend are not verified."
+    },
+    {
+      "id": "lifecycle:LC-213",
+      "source_url": "https://ero.ontario.ca/notice/026-0014",
+      "publisher": "Ontario Ministry of Municipal Affairs and Housing",
+      "supporting_sources": [
+        "https://dancor.ca/contact",
+        "https://www.connectcre.ca/stories/dancor-wins-mzo-for-818k-sf-london-industrial-park/"
+      ],
+      "observations": [
+        "Zoning order 007-2026 was made September 14 for approximately 23.1 hectares. The first two phases plan eight buildings north of Dingman Creek. Site servicing, building permits and package awards are not established by the zoning decision.",
+        "Eight planned buildings over two phases; individual equipment and building packages undisclosed.",
+        "Dancor London office: 519-457-2339; official contact form. Named purchasing contact and direct email not verified."
+      ],
+      "limitations": "Public source supports the stated milestone or tender status; named purchasing authority, equipment awards and remaining spend are not verified."
+    },
+    {
+      "id": "lifecycle:LC-082",
+      "source_url": "https://budget.ontario.ca/2026/fallstatement/chapter-1a.html",
+      "publisher": "Ontario Ministry of Finance",
+      "supporting_sources": [
+        "https://berniemcglynnlumber.ca/contact-us",
+        "https://www.cknxnewstoday.ca/midwestern/news/2026/06/11/mildmay-lumber-company-gets-16-million-from-government-to-help-create-five-new-jobs"
+      ],
+      "observations": [
+        "Ontario announced CAD 1.6 million support for a CAD 5.3 million modernization project in June. Scope includes a new 30,000-square-foot facility, thermal wood treatment and a double-bladed bandsaw.",
+        "Thermal-treatment kiln system and double-bladed bandsaw identified; vendors and commissioning dates unknown.",
+        "Bernie McGlynn, company contact; sawmill 519-367-5789, sawmill@wightman.ca. Purchasing role not established."
+      ],
+      "limitations": "Public source supports the stated milestone or tender status; named purchasing authority, equipment awards and remaining spend are not verified."
+    },
+    {
+      "id": "peel-tender:2026-275t",
+      "source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ede7a570-df40-40b7-9027-a2aa02eb1cc5",
+      "publisher": "Region of Peel",
+      "supporting_sources": [
+        "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ede7a570-df40-40b7-9027-a2aa02eb1cc5"
+      ],
+      "observations": [
+        "Upgrade pumping stations at two regional waste facilities while maintaining operations. The notice lists nine months' duration. Questions close December 14 at noon Eastern; bids close December 18 at noon Eastern.",
+        "Two pumping station sites; pump quantities, controls and mechanical specifications not confirmed from public summary.",
+        "Peel Procurement, 905-791-7800, procurement@peelregion.ca; use official tender channel."
+      ],
+      "limitations": "Public source supports the stated milestone or tender status; named purchasing authority, equipment awards and remaining spend are not verified."
+    },
+    {
+      "id": "belleville-tender:es-2026-12-t-19-26",
+      "source_url": "https://belleville.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/fee741f7-2024-4775-8735-6017f03f92fb",
+      "publisher": "City of Belleville",
+      "supporting_sources": [
+        "https://www.belleville.ca/council-and-administration/bids-tenders-and-purchasing/"
+      ],
+      "observations": [
+        "The municipality seeks replacement of the Symington sewage pump station with a nine-month stated duration. Bids close December 14 at 1 pm Eastern. The question deadline was December 3.",
+        "Pump station replacement; detailed mechanical and electrical equipment schedules are not established by the public summary.",
+        "Purchasing Services, 613-968-6481, finpurchasing@belleville.ca. Named tender contact in bid documents."
+      ],
+      "limitations": "Public source supports the stated milestone or tender status; named purchasing authority, equipment awards and remaining spend are not verified."
+    },
+    {
+      "id": "waterloo-tender:t2026-189",
+      "source_url": "https://regionofwaterloo.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/1927521b-53ba-43a9-9fd6-7f2e37ed21ba",
+      "publisher": "Region of Waterloo",
+      "supporting_sources": [
+        "https://www.regionofwaterloo.ca/business-and-development/bids-and-tenders/"
+      ],
+      "observations": [
+        "Pumping station upgrades, related site work and demolition of existing Standpipe 2. Bids close December 18 at 2:00:59 pm Eastern; questions close December 11 at 4 pm. The notice is under prequalification PQ2026-19.",
+        "Pump station and one existing tank demolition; individual equipment quantities undisclosed.",
+        "Region of Waterloo Procurement via official bids and tenders portal; named contact and direct email not verified."
+      ],
+      "limitations": "Public source supports the stated milestone or tender status; named purchasing authority, equipment awards and remaining spend are not verified."
+    }
+  ]
+}
