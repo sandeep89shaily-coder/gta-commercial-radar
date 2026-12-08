@@ -7427,5 +7427,45 @@
       "commercial_area_sqm": null
     },
     "verification_limitation": "Official notice supports a regulatory lifecycle milestone only. Procurement, buyer authority and new equipment orders are unverified."
+  },
+  "canadabuys:WS6022137611-Doc6022201254": {
+    "record_sha256": "cf6446c65e85f75f9125db444e6c2707d5b126e6e8aeedbb9986d90a1b28eb6d",
+    "publisher": "Public Services and Procurement Canada, CanadaBuys",
+    "capture_file": "captures/comintel-2026-12-08-gantry-robot-review.json",
+    "capture_sha256": "80e94a941fbddedadd33c1fb4523ea5de2f80ede6e3dcd3ab69c9819027eabe6",
+    "captured_at": "2026-12-08T17:31:43.866Z",
+    "approved_at": "2026-12-08T17:31:43.866Z",
+    "stage_as_of": "2026-12-08",
+    "reviewer": "ComIntel editorial review — operator authorized publication",
+    "rights_basis": "Original factual summary of public federal tender metadata, no reproduction of solicitation documents.",
+    "rights_url": "https://canadabuys.canada.ca/en/tender-opportunities",
+    "reviewed_claims": {
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities?items_per_page=200",
+      "source_project_id": "WS6022137611 / W0046-270095",
+      "address": "Ontario delivery region (exact receiving address in solicitation)",
+      "scope": "Supply and delivery of a gantry robot to position samples in a neutron imaging beamline, including design review, installation, commissioning and on-site training. Federal notice states eligibility restricted to Canadian suppliers under reciprocal procurement rules.",
+      "source_date": "2026-12-07",
+      "date_basis": "Amendment date published on CanadaBuys; original notice December 4",
+      "stage": "Open public equipment tender",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    "metrics_reviewed": {
+      "project_value_cad": null,
+      "project_value_basis": null,
+      "construction_cost_estimate_cad": null,
+      "construction_cost_basis": null,
+      "project_area_sqft_min": null,
+      "project_area_basis": null,
+      "building_area_sqm": null,
+      "building_area_basis": null,
+      "design_capacity_lpd": null,
+      "design_capacity_basis": null,
+      "equipment_quantity_summary": null,
+      "procurement_value_status": "Open solicitation; contract value, award and named contracting officer not verified.",
+      "dwelling_units": null,
+      "commercial_area_sqm": null
+    },
+    "verification_limitation": "Official public listing and collector source support the solicitation and closing date. Precise contracting contact, exact delivery site and award remain unverified."
   }
 }
