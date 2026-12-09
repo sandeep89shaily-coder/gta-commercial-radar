@@ -502,6 +502,17 @@
         "lifecycle:LC-310": "faa302c3f3f30dd4b732d5b3c2ee68ce5dc2a0197f3226ced5e86325081051f5",
         "lifecycle:LC-311": "4993cd882511b19131634b9b8b14128c974f5737b56187ce2298f8a759ae17af"
       }
+    },
+    {
+      "snapshot": "release-2026-12-09-four-commercial-lifecycle",
+      "archive_approved_on": "2026-12-09",
+      "archive_reviewer": "ComIntel AI-assisted source review for operator-requested publication",
+      "record_digests": {
+        "lifecycle:LC-312": "3016633455ad6faedd5d58ed06835ad0dce61acd688baae4b991af382dff90df",
+        "lifecycle:LC-313": "cceb2050e559ef58e746a0844294437f72a3ca2a9e79a2d93590d37a56809bb8",
+        "lifecycle:LC-314": "3480ddd49893b73ec2468d976d3c23a706744d694b4ec0e1e7706b9ac7d4eb65",
+        "lifecycle:LC-315": "f7904696749ab5c8aa4bbb70089a7f6a39fb1342246ba582b6e4afbc9641af0a"
+      }
     }
   ],
   "revoked_record_ids": []
