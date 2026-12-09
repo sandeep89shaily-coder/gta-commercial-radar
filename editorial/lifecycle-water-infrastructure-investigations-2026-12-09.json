@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-09",
+  "status": "internal_lifecycle_investigation",
+  "publication_authorized": false,
+  "duplicate_review": "Compared against current main register of 311 identities; project 25-2158 is LC-220, not a new identity. Lindsay water and wastewater expansions have no matching name in register; crosswalk/alias review still required.",
+  "records": [
+    {
+      "candidate_key": "peel:25-2158",
+      "existing_id": "LC-220",
+      "owner": "Region of Peel",
+      "name": "Downtown Brampton water and wastewater capacity improvements",
+      "location": "Downtown Brampton",
+      "milestones": [
+        {
+          "date": "2026-02-06",
+          "event": "Study commencement notice",
+          "source": "https://peelregion.ca/construction/environmental-assessments/notice-study-commencement-february-6-2026"
+        },
+        {
+          "date": "2026-03-25",
+          "event": "Public information centre 1",
+          "source": "https://peelregion.ca/construction/notice-public-information-centre-1-march-25-2026"
+        },
+        {
+          "date": "2026-11-10",
+          "event": "Second public information centre notice issued",
+          "source": "https://www.peelregion.ca/construction/environmental-assessments/notice-public-information-centre-no-2-november-25-2026"
+        },
+        {
+          "date": "2026-11-25",
+          "event": "Scheduled consultation on preferred watermain route, construction approach, proposed sewer routes and shafts",
+          "source": "https://www.peelregion.ca/construction/environmental-assessments/notice-public-information-centre-no-2-november-25-2026"
+        },
+        {
+          "date": "2026-12-10",
+          "event": "Scheduled online consultation period closes",
+          "source": "https://www.peelregion.ca/construction/environmental-assessments/notice-public-information-centre-no-2-november-25-2026"
+        }
+      ],
+      "stage": "Schedule B EA, preferred watermain route presented for consultation; final report pending verification",
+      "scope": "Capacity improvements serving downtown growth, Queen Street corridor and three transit station areas. Proposed sewer routes and shafts part of study. Final quantities and tender packages unconfirmed.",
+      "participants": [
+        {
+          "name": "Nadeem Dean",
+          "role": "Region project manager",
+          "phone": "416-529-3137",
+          "email": "nadeem.dean@peelregion.ca"
+        },
+        {
+          "name": "Paul Adams",
+          "company": "AECOM",
+          "role": "Environmental planner",
+          "phone": "519-636-6448",
+          "email": "paul.adams2@aecom.com"
+        }
+      ],
+      "prospective_packages": [
+        "Watermain pipe and fittings",
+        "Sanitary sewer pipe",
+        "Shaft and trenchless construction",
+        "Civil construction"
+      ],
+      "source": "https://www.peelregion.ca/construction/environmental-assessments/notice-public-information-centre-no-2-november-25-2026",
+      "next": "Check consultation outcomes and Project File Report; confirm final alignment, diameters, construction sequencing and procurement."
+    },
+    {
+      "candidate_key": "kawartha:lindsay-water-system-capacity",
+      "owner": "City of Kawartha Lakes",
+      "name": "Lindsay Water System Capacity Expansion",
+      "location": "Lindsay and Oakwood",
+      "source_date": "2026-07-31",
+      "stage": "Schedule C EA commenced",
+      "scope": "Evaluate expansion of drinking water treatment, storage and pumping for forecast growth through 2051; no preferred solution, final capacities, cost or award verified.",
+      "participants": [
+        {
+          "name": "Nafiur Rahman",
+          "role": "Municipal supervisor, environmental capital project management",
+          "phone": "705-324-9411 ext. 1193"
+        },
+        {
+          "name": "Erin Longworth",
+          "company": "Associated Engineering",
+          "role": "Division manager, water",
+          "phone": "226-214-3243"
+        }
+      ],
+      "contact_email": "LindsayWaterEA@kawarthalakes.ca",
+      "prospective_packages": [
+        "Treatment systems",
+        "Storage tanks",
+        "Pumps",
+        "Valves",
+        "Electrical and controls"
+      ],
+      "source": "https://www.kawarthalakes.ca/government-administration/major-projects/lindsay/",
+      "next": "Monitor public consultation and environmental study report for preferred alternatives and capacity specifications."
+    },
+    {
+      "candidate_key": "kawartha:lindsay-wpcp-expansion",
+      "owner": "City of Kawartha Lakes",
+      "name": "Lindsay Water Pollution Control Plant Expansion",
+      "location": "Lindsay",
+      "source_date": null,
+      "date_basis": "Undated section of official municipal projects page accessed December 9; original commencement date unverified",
+      "stage": "Schedule C EA underway according to municipal page",
+      "scope": "Study to establish preferred long-term wastewater treatment capacity solution; project cost, technology, equipment counts and construction timeline not established.",
+      "participants": [
+        {
+          "name": "Marten LeClerc",
+          "role": "Municipal senior engineering technician",
+          "phone": "705-324-9411 ext. 1131"
+        },
+        {
+          "name": "Erin Longworth",
+          "company": "Associated Engineering",
+          "role": "Division manager, water",
+          "phone": "226-214-3243"
+        }
+      ],
+      "contact_email": "LindsayWPCPEA@kawarthalakes.ca",
+      "prospective_packages": [
+        "Wastewater treatment equipment",
+        "Pumping",
+        "Aeration",
+        "Solids handling",
+        "Process controls (subject to preferred technology)"
+      ],
+      "source": "https://www.kawarthalakes.ca/government-administration/major-projects/lindsay/",
+      "next": "Obtain dated study notice, EA milestones and baseline/target capacity before public profile approval."
+    }
+  ]
+}
