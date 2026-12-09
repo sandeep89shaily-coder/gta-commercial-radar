@@ -555,6 +555,16 @@
         "lifecycle:LC-328": "371e025b9e4c2c3e0d10174777fe3021a63bcada1489f67a48b70fd9fccc1223",
         "lifecycle:LC-329": "cab4996e81375442e1bdc0bedf1f695e944dfb5368768ebbaebc0f6ac4d44ce6"
       }
+    },
+    {
+      "snapshot": "release-2026-12-09-caledon-study-milestones",
+      "archive_approved_on": "2026-12-09",
+      "archive_reviewer": "ComIntel AI-assisted source review",
+      "record_digests": {
+        "lifecycle:LC-330": "c03d2fa07793203ba772e65495829e76c14f603cf1b008bbc6d74ec8f23f52df",
+        "lifecycle:LC-331": "45529ae87817c822a7cd377e914c150fbfc9a2c99731319f689961cfbf75a2e6",
+        "lifecycle:LC-332": "e24d7e18c2188d50bb3651d2190fb845a9353ad308cae1d87cc35b84811d4d8c"
+      }
     }
   ],
   "revoked_record_ids": []

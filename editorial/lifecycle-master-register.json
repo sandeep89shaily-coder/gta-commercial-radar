@@ -5,16 +5,16 @@
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 98,
-    "consolidated_register": 329,
+    "added_project_identities": 101,
+    "consolidated_register": 332,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 329,
+    "projects_with_linked_public_records": 332,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 368,
+    "unique_public_records": 371,
     "dispositions": {
       "linked_existing_project": 232,
       "procurement_record_not_counted": 35,
-      "new_project_identity": 98,
+      "new_project_identity": 101,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -2981,6 +2981,33 @@
       "public_record_ids": [
         "lifecycle:LC-329"
       ]
+    },
+    {
+      "id": "LC-330",
+      "name": "Region of Peel — Sandhill reservoir, pumping station and feedermain environmental study",
+      "location": "Caledon",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-330"
+      ]
+    },
+    {
+      "id": "LC-331",
+      "name": "Town of Caledon — Creditview Road four-lane widening environmental assessment",
+      "location": "Caledon",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-331"
+      ]
+    },
+    {
+      "id": "LC-332",
+      "name": "Town of Caledon — Glasgow Road bridge rehabilitation or replacement study",
+      "location": "Caledon",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-332"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -4786,6 +4813,21 @@
       "status": "new_project_identity",
       "project_id": "LC-329",
       "basis": "Distinct municipal project or environmental study identifier; name and ID screening; shared program interfaces noted."
+    },
+    "lifecycle:LC-330": {
+      "status": "new_project_identity",
+      "project_id": "LC-330",
+      "basis": "Distinct named municipal environmental assessment; register screened by name and location."
+    },
+    "lifecycle:LC-331": {
+      "status": "new_project_identity",
+      "project_id": "LC-331",
+      "basis": "Distinct named municipal environmental assessment; register screened by name and location."
+    },
+    "lifecycle:LC-332": {
+      "status": "new_project_identity",
+      "project_id": "LC-332",
+      "basis": "Distinct named municipal environmental assessment; register screened by name and location."
     }
   }
 }

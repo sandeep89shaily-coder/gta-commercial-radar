@@ -1,0 +1,39 @@
+{
+  "capture_type": "Original factual observations from directly opened municipal HTML and newspaper PDF text; not copies of documents",
+  "captured_at": "2026-12-09T13:44:55-05:00",
+  "observations": [
+    {
+      "id": "lifecycle:LC-330",
+      "source": "https://www.peelregion.ca/public-notices/notice-commencement-sandhill-pumping-station-reservoir-association-feedermains",
+      "additional_sources": [
+        "https://caledoncitizen.com/wp-content/uploads/current/current_dec3.pdf",
+        "https://caledoniq.ca/news/caledon-sandhill-pumping-station-reservoir-feedermains-environmental-assessment/"
+      ],
+      "date": "2026-12-03",
+      "scope": "Peel is studying a new reservoir, pumping station and connection feedermains to increase water delivery capacity through 2051. Three public information centres are planned; final sites, routes, capacities and construction contracts remain undecided or unverified. Current Peel notice names GEI Consulting Canada.",
+      "stage": "Schedule C environmental assessment initiated; first public information centre expected winter 2027",
+      "contact_source": "https://www.peelregion.ca/public-notices/notice-commencement-sandhill-pumping-station-reservoir-association-feedermains",
+      "limitation": "Newspaper issue PDF text accessible but page screenshot failed; current official HTML directly reopened and names GEI. Exact original commencement date not visible in official HTML. Newspaper version lists GHD; contact conflict preserved."
+    },
+    {
+      "id": "lifecycle:LC-331",
+      "source": "https://www.caledon.ca/en/news/public-notice-creditview-road-municipal-class-environmental-assessment-old-school-road-mayfield-road",
+      "additional_sources": [],
+      "date": "2026-12-03",
+      "scope": "Study evaluates widening from two to four lanes and urban road improvements consistent with the approved 2024 transportation master plan. Active transportation, transit and anticipated growth are considerations. Final design, drainage scope, construction procurement and cost unverified.",
+      "stage": "Schedule C environmental assessment commenced; preferred design unverified",
+      "contact_source": "https://www.caledon.ca/en/news/public-notice-creditview-road-municipal-class-environmental-assessment-old-school-road-mayfield-road",
+      "limitation": "Dated municipal consultation notice; no procurement award or verified purchasing authority."
+    },
+    {
+      "id": "lifecycle:LC-332",
+      "source": "https://www.caledon.ca/en/news/public-notice-glasgow-rd-bridge-mcea-notice-commencement-and-public-consultation-centre",
+      "additional_sources": [],
+      "date": "2026-11-19",
+      "scope": "Study examines rehabilitation or replacement of the narrow bridge over the Humber River. Town Growth Related Roads Program identifies the corridor for improvements. The December 9 consultation was scheduled to present evaluated alternatives and the recommended solution; outcome, structure design and contracts remain unverified.",
+      "stage": "Schedule B EA initiated; consultation scheduled December 9, 2026",
+      "contact_source": "https://www.caledon.ca/en/news/public-notice-glasgow-rd-bridge-mcea-notice-commencement-and-public-consultation-centre",
+      "limitation": "Dated municipal consultation notice; no procurement award or verified purchasing authority."
+    }
+  ]
+}

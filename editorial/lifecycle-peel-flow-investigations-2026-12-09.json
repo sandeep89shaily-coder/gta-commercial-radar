@@ -10,9 +10,9 @@
       "name": "Sandhill pumping station, reservoir and feedermains",
       "owner": "Region of Peel",
       "stage": "Schedule C EA initiated; location and routing under evaluation",
-      "source_date": null,
-      "date_basis": "Official commencement page undated; accessed December 9, 2026",
-      "source": "https://www.peelregion.ca/construction/environmental-assessments/sandhill-pumping-station-reservoir-associated-feedermains-environmental-assessment",
+      "source_date": "2026-12-03",
+      "date_basis": "Date of Caledon Citizen issue reproducing municipal commencement notice; current Peel notice is undated. November 26 commencement reported by CaledonIQ, not independently date-confirmed on Peel page.",
+      "source": "https://www.peelregion.ca/public-notices/notice-commencement-sandhill-pumping-station-reservoir-association-feedermains",
       "scope": "Study new reservoir and pumping station connected to existing network by feedermains; capacity growth to 2051. No preferred site or capacity established.",
       "milestones": [
         {
@@ -41,7 +41,24 @@
         "Feedermain pipe and valves",
         "Electrical and controls"
       ],
-      "next": "Locate dated notice; confirm first PIC and alternatives. No open package verified."
+      "next": "Verify initial consultation and alternatives, preferred capacity and sites, design and construction contracts. Pumps, tanks, pipes, valves and controls are prospective only.",
+      "proposed_id": "LC-330",
+      "source_conflict": {
+        "current_official": {
+          "company": "GEI Consulting Canada",
+          "email": "CCampbell@geiconsultants.com"
+        },
+        "newspaper": {
+          "company": "GHD Consulting Canada",
+          "email": "CCampbell@ghdconsultants.com"
+        },
+        "newspaper_source": "https://caledoncitizen.com/wp-content/uploads/current/current_dec3.pdf",
+        "limitation": "PDF extracted text opened; screenshot inaccessible. Use current official source, reconfirm before contacting."
+      },
+      "additional_sources": [
+        "https://caledoncitizen.com/wp-content/uploads/current/current_dec3.pdf",
+        "https://caledoniq.ca/news/caledon-sandhill-pumping-station-reservoir-feedermains-environmental-assessment/"
+      ]
     },
     {
       "key": "peel:bolton-zone7",
@@ -248,6 +265,36 @@
         "next": "Confirm updated construction schedule, pipe diameters, tender packaging and construction contractor; field-investigation contracts already awarded."
       }
     ],
-    "held": "Sandhill remains undated. 2024 wastewater map search text found but screenshot inaccessible; do not rely on historic map schedule as current award or status."
+    "held": "Sandhill dated newspaper issue identified, official notice remains undated; proposed LC-330. Earlier map schedule not treated as current."
+  },
+  "bolton_parent_program": {
+    "name": "Bolton water and wastewater capacity improvements MCEA",
+    "source": "https://peelregion.ca/construction/environmental-assessments/notice-study-completion-august-31-2026",
+    "source_date": "2026-08-31",
+    "review_deadline": "2026-09-30",
+    "scope": [
+      "New sanitary pumping station",
+      "Twin forcemains along Emil Kolb Parkway",
+      "Watermains and sewer along Emil Kolb Parkway, Mount Hope Road and Highway 50",
+      "Columbia Way watermain",
+      "Pressure-zone optimization and Bolton SPS forcemain"
+    ],
+    "project_manager": "Italia Ponce, Italia.ponce@peelregion.ca",
+    "status": "Study complete; approvals and contract awards not verified",
+    "related_candidates": [
+      "24-2984",
+      "LC-328",
+      "LC-327",
+      "LC-330"
+    ],
+    "identity_decision": "Parent program relationship only. Do not count as a new capital project on top of related components before detailed package reconciliation.",
+    "next": "Identify specific downstream contract IDs and crosswalk existing program projects; confirm approvals after review."
+  },
+  "additional_investigation": {
+    "project": "Peel SPS improvements 23-2905",
+    "source": "https://peelregion.ca/construction/project-23-2905",
+    "scope": "Ten locations (including Jack Darling SPS 1 and 2, plus 41 Acres septage receiving station) planned for safety and aging component improvements.",
+    "stage": "Current opened HTML anticipates early 2027; older search snippet said late 2026.",
+    "status": "Undated advance notice; research only pending dated record and package scope."
   }
 }
