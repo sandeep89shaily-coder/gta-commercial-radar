@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "research_date": "2026-12-09",
+  "status": "internal_evidence_review_only",
+  "publication_authorized": false,
+  "scope": "Seven existing unmatched lifecycle identities; preliminary source-backed review for SEO profile preparation. These are not additional projects, published profiles, or confirmed open purchasing opportunities. Source capture, record-specific editorial review, and archive approval remain required.",
+  "records": [
+    {
+      "id": "LC-166",
+      "name": "Napanee Generating Station expansion",
+      "owner": "Atura Power",
+      "location": "Greater Napanee",
+      "milestone_date": "2026-07-15",
+      "stage": "Physical works substantially begun according to federal agency",
+      "scope": "Gas generation expansion; LT1 capacity contract awarded May 9, 2024; environmental review completion notice April 17, 2025. Federal agency declined designation because work had substantially commenced.",
+      "sources": [
+        "https://www.aturapower.com/our-projects/natural-gas/napanee-generating-station-expansion/",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90628?culture=en-CA"
+      ],
+      "supplier_route": "Atura project page; no contracting officer or unawarded equipment scope confirmed.",
+      "next": "Establish prime contractor, package awards and remaining construction or commissioning procurement."
+    },
+    {
+      "id": "LC-167",
+      "name": "Niagara Hydrogen Centre",
+      "owner": "Atura Power",
+      "location": "Niagara region",
+      "milestone_date": "2026-10-05",
+      "stage": "Substantial-performance certificate located; commercial operation not independently confirmed",
+      "scope": "20 MW electrolyzer installation, water and process utilities, compression and trailer loading, dedicated 3.5 km 27.6 kV distribution connection and high-voltage substation. Owner reports environmental approvals issued.",
+      "sources": [
+        "https://www.aturapower.com/our-projects/hydrogen/niagara-hydrogen-centre/",
+        "https://canada.constructconnect.com/dcn/certificates-and-notices/DFDC5317-5238-4710-B153-56045C969952"
+      ],
+      "supplier_route": "Owner project page; buyer and open maintenance packages unverified.",
+      "next": "Verify operational handover and service contracts before claiming a procurement opportunity."
+    },
+    {
+      "id": "LC-168",
+      "name": "Kakabeka Falls Generating Station redevelopment",
+      "owner": "Ontario Power Generation",
+      "location": "Oliver Paipoonge",
+      "milestone_date": "2026-11-10",
+      "stage": "Redevelopment proceeding to plan in Q3 2026 report",
+      "scope": "Powerhouse extension, two new Francis turbines, two replacement buried penstocks and surge building; target approximately 27 MW. Owner's water site anticipates completion by end of 2027.",
+      "sources": [
+        "https://www.opg.com/release/opg-reports-2026-third-quarter-financial-results/",
+        "https://www.opg.com/projects-services/projects/hydroelectric-development/kakabeka/",
+        "https://water.opg.com/sites/kakabeka-falls-generating-station/"
+      ],
+      "supplier_route": "https://www.opg.com/suppliers/ — general supplier route, not project buyer.",
+      "next": "Identify awarded civil and turbine packages and later commissioning/service opportunities."
+    },
+    {
+      "id": "LC-169",
+      "name": "R.H. Saunders generating station refurbishment",
+      "owner": "Ontario Power Generation",
+      "location": "Cornwall",
+      "milestone_date": "2026-11-10",
+      "stage": "Two of 16 units refurbished as reported for Q3 2026",
+      "scope": "Unit 12 refurbishment completed in Q3; staged turbine-generator program, historically targeted through about 2039. Existing completed units do not represent new open purchases.",
+      "sources": [
+        "https://www.opg.com/release/opg-reports-2026-third-quarter-financial-results/",
+        "https://www.opg.com/stories/16-year-overhaul-now-underway-at-r-h-saunders-hydro-station/"
+      ],
+      "supplier_route": "https://www.opg.com/suppliers/ — general supplier route.",
+      "next": "Check next unit schedule and contract award status; verify approved vendor and subcontract routes."
+    },
+    {
+      "id": "LC-170",
+      "name": "Otto Holden Generating Station life extension",
+      "owner": "Ontario Power Generation",
+      "location": "Ottawa River, eastern Ontario",
+      "milestone_date": "2026-11-10",
+      "stage": "Four of eight units refurbished as reported for Q3 2026",
+      "scope": "Unit 6 returned to service, marking midpoint of eight-unit life extension. Owner identifies a 243 MW station and turbine-generator overhauls.",
+      "sources": [
+        "https://www.opg.com/release/opg-reports-2026-third-quarter-financial-results/",
+        "https://www.opg.com/stories/unit-overhauls-underway-at-otto-holden-gs-to-ensure-reliable-clean-power/"
+      ],
+      "supplier_route": "https://www.opg.com/suppliers/ — general supplier route.",
+      "next": "Determine remaining unit schedule and existing framework contracts; no open package asserted."
+    },
+    {
+      "id": "LC-194",
+      "name": "Deep Geological Repository for Canada's used nuclear fuel",
+      "owner": "Nuclear Waste Management Organization",
+      "location": "Wabigoon Lake Ojibway Nation–Ignace area",
+      "milestone_date": "2026-07-03",
+      "stage": "Integrated assessment guidelines received",
+      "scope": "Site announced November 2024; initial project description January 2026; Major Projects Office referral June 24, 2026. Integrated assessment and site licence targeted 2030, construction estimated 2033, contingent on approvals.",
+      "sources": [
+        "https://www.nwmo.ca/en/regulatory-process",
+        "https://www.nwmo.ca/en/news/the-nwmo-chooses-vendors-to-design-and-plan-canadas-dgr",
+        "https://www.nwmo.ca/en/procurement"
+      ],
+      "supplier_route": "procurement@nwmo.ca — published general supply chain contact; no named package buyer verified.",
+      "next": "Review selected design and planning vendors and upcoming regulatory/site-preparation procurement."
+    },
+    {
+      "id": "LC-196",
+      "name": "University of Toronto Project LEAP / LEAP 2.0",
+      "owner": "University of Toronto",
+      "location": "St. George campus, Toronto",
+      "milestone_date": "2026-03-26",
+      "stage": "LEAP 2.0 scope and cost/funding approved in principle",
+      "scope": "Electrification and deferred maintenance for five buildings across three sites, including heating, hot water, ventilation, heat recovery, controls and solar integration. Council reports approximately 80% carbon reduction for the affected scope.",
+      "sources": [
+        "https://governingcouncil.utoronto.ca/secretariat/page/governance-bodies/governing-council/reports/mar-26-2026",
+        "https://www.utoronto.ca/news/buildings-st-george-campus-connected-underground-geoexchange-system"
+      ],
+      "supplier_route": "University Facilities & Services procurement route needs independent confirmation; no named buyer verified.",
+      "next": "Verify project phase boundaries, construction manager, tender packages and current delivery schedule."
+    }
+  ]
+}
