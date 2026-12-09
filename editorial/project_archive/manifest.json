@@ -575,6 +575,18 @@
         "lifecycle:LC-334": "4e5b289fab980d357f619f4db42dc0523b405770566e54e1169423dd8995eba9",
         "lifecycle:LC-335": "1e42bbb3305df30b9702f8769f835ace7b5f41563083f5947670fc76f89ff74a"
       }
+    },
+    {
+      "snapshot": "release-2026-12-09-manual-cycle1-updates",
+      "archive_approved_on": "2026-12-09",
+      "archive_reviewer": "ComIntel AI-assisted source review",
+      "record_digests": {
+        "lifecycle:LC-001": "d992960188364de38f83b468fd38bc2ede71501283fae2a292da3a3646038d06",
+        "lifecycle:LC-006": "f1440c84916a0f7c01ab6311187bc33c905f2cf1530501c765e1d02410312196",
+        "lifecycle:LC-007": "45d1a8b3360ce78a2d799e692ed10f0bfdd191e0478a83d17cf517a335f44ecb",
+        "lifecycle:LC-014": "1ff9e95a3d7ef5e45475255a86612f17cefe40efb94a1f71405022296b88e2c0",
+        "lifecycle:LC-015": "5b003990ac6e98c48e2f27657b0034792bbb3dbce361ca765bf549d19877ac37"
+      }
     }
   ],
   "revoked_record_ids": []
