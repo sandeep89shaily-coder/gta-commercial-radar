@@ -1,0 +1,44 @@
+{
+  "capture_type": "Original factual observations from directly opened public HTML sources, not copies of documents",
+  "captured_at": "2026-12-09T13:51:02-05:00",
+  "observations": [
+    {
+      "id": "lifecycle:LC-333",
+      "source": "https://www.londontransit.ca/meeting-5-minutes-of-the-london-transit-commission-on-monday-august-31-2026-931am/",
+      "additional_sources": [
+        "https://www.londontransit.ca/staff-report-10-contract-award-facility-consultant-for-450-highbury-facility-rebuild/"
+      ],
+      "date": "2026-08-31",
+      "scope": "Commission approved Arcadis Professional Services Inc. for CAD 4.343 million for plan review, design and construction documents. Staff report gives historical CAD 199.5 million Project 1 estimate; additional estimated CAD 3.3 million in consultant fees for later phases subject to scope review. Project 1 funding confirmed late 2024; Project 2 funding not established. Rebuild includes phased demolition, bus maintenance areas, offices, service lanes and garage. Current contract execution and equipment orders not verified.",
+      "stage": "Consultant award approved; detailed design and construction procurement to follow",
+      "contact_source": "https://www.londontransit.ca/staff-report-10-contract-award-facility-consultant-for-450-highbury-facility-rebuild/",
+      "limitation": "Dated project evidence; no verified open supplier package or individual purchasing authority."
+    },
+    {
+      "id": "lifecycle:LC-334",
+      "source": "https://bmross.net/tenders/huron-east-municipality-16318-contract-2",
+      "additional_sources": [
+        "https://bmross.net/tenders/huron-east-municipality-16318-contract-3",
+        "https://www.huroneast.com/news/posts/huron-east-receives-provincial-funding-for-infrastructure-expansion/"
+      ],
+      "date": "2026-11-19",
+      "scope": "Municipality announced CAD 12.819 million provincial funding August 14, 2025. B. M. Ross and Associates lists Brock Spencer as project manager. Contract 2 lowest listed actual bid Stone Town Construction CAD 21,370,015 including HST; contract 3 forcemain lowest listed actual bid Omega Contractors CAD 2,555,244 including HST. Both results explicitly unofficial, designated completion November 30, 2028. No winner or purchase order confirmed.",
+      "stage": "Tender results posted; construction awards not verified",
+      "contact_source": "https://www.huroneast.com/news/posts/huron-east-receives-provincial-funding-for-infrastructure-expansion/",
+      "limitation": "Dated project evidence; no verified open supplier package or individual purchasing authority."
+    },
+    {
+      "id": "lifecycle:LC-335",
+      "source": "https://www.townofbwg.com/news/posts/bwg-awards-contract-for-future-civic-centre-construction/",
+      "additional_sources": [
+        "https://www.bradfordtoday.ca/local-news/construction-officially-underway-on-bradfords-new-99m-civic-centre-13069122",
+        "https://www.townofbwg.com/business-development/town-construction-projects/future-civic-centre/"
+      ],
+      "date": "2026-07-30",
+      "scope": "Town awarded Ledcor CAD 87.9 million design-build contract for 10,195 square metre multi-use civic centre. July 30 announcement lists 300-seat theatre/council chamber, 1,140 square metre gymnasium, fitness centre, public spaces and offices. Completion targeted mid-2029. November 28 local report quoting town construction manager describes site work starting November 11. Town project page contains conflicting total cost estimates (CAD 99 and 102 million) and seating counts; award announcement governs contract amount and dated scope. Subcontracts not verified.",
+      "stage": "Design-build contract awarded; site preparation reported November 2026",
+      "contact_source": "https://www.townofbwg.com/news/posts/bwg-awards-contract-for-future-civic-centre-construction/",
+      "limitation": "Dated project evidence; no verified open supplier package or individual purchasing authority."
+    }
+  ]
+}
