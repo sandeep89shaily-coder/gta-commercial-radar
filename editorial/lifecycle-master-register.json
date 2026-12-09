@@ -5,16 +5,16 @@
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 80,
-    "consolidated_register": 311,
+    "added_project_identities": 84,
+    "consolidated_register": 315,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 311,
+    "projects_with_linked_public_records": 315,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 350,
+    "unique_public_records": 354,
     "dispositions": {
       "linked_existing_project": 232,
       "procurement_record_not_counted": 35,
-      "new_project_identity": 80,
+      "new_project_identity": 84,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -2819,6 +2819,42 @@
       "public_record_ids": [
         "lifecycle:LC-311"
       ]
+    },
+    {
+      "id": "LC-312",
+      "name": "Storytime Developments / Fiera Real Estate — Ace Brampton industrial condominium development",
+      "location": "Brampton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-312"
+      ]
+    },
+    {
+      "id": "LC-313",
+      "name": "Beedie ON (Southdown Road) Holdings Ltd. — OCTAVE industrial condominiums at 770 Southdown Road",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-313"
+      ]
+    },
+    {
+      "id": "LC-314",
+      "name": "Amexon Property Management Inc. — 250 Ferrand Drive office-to-rental conversion",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-314"
+      ]
+    },
+    {
+      "id": "LC-315",
+      "name": "North York Harvest Food Bank — Community Food Hub construction and fundraising",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-315"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -4534,6 +4570,26 @@
       "status": "new_project_identity",
       "project_id": "LC-311",
       "basis": "New named site or infrastructure project; direct official milestone reviewed and original register/archive identity screened."
+    },
+    "lifecycle:LC-312": {
+      "status": "new_project_identity",
+      "project_id": "LC-312",
+      "basis": "Named project, location and official or corroborated operator milestone; no name or address match in master identity screening."
+    },
+    "lifecycle:LC-313": {
+      "status": "new_project_identity",
+      "project_id": "LC-313",
+      "basis": "Named project, location and official or corroborated operator milestone; no name or address match in master identity screening."
+    },
+    "lifecycle:LC-314": {
+      "status": "new_project_identity",
+      "project_id": "LC-314",
+      "basis": "Named project, location and official or corroborated operator milestone; no name or address match in master identity screening."
+    },
+    "lifecycle:LC-315": {
+      "status": "new_project_identity",
+      "project_id": "LC-315",
+      "basis": "Named project, location and official or corroborated operator milestone; no name or address match in master identity screening."
     }
   }
 }
