@@ -533,6 +533,17 @@
         "lifecycle:LC-320": "1cb4280d92f2994e21a0ac1e3ba4ca3155befff90ea6b6d7b98470fb5b12cd0f",
         "lifecycle:LC-321": "3c98634a03059b5e7a492dc9775d5df85c86631d961bf7ff47267614df10c91a"
       }
+    },
+    {
+      "snapshot": "release-2026-12-09-caledon-four-lifecycle",
+      "archive_approved_on": "2026-12-09",
+      "archive_reviewer": "ComIntel AI-assisted source review",
+      "record_digests": {
+        "lifecycle:LC-322": "13a32d43617d98d36cc0de9ca16601d5984848cda2408c2957cc213914260f63",
+        "lifecycle:LC-323": "b529ce3d7d5da4b2d73a8fad5421237fbc6db689c7f3f80e53c9c5224290f7a6",
+        "lifecycle:LC-324": "101a1f8490e9c39bd7ecb112d09a8a63458c460f7ff10cd62a60337bf8b8c4e3",
+        "lifecycle:LC-325": "011767f9c2db00819377df864f3a8e59f9858421bd3d007ac976ef73ced4d99a"
+      }
     }
   ],
   "revoked_record_ids": []
