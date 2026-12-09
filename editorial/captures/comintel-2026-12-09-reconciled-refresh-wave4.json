@@ -1,0 +1,63 @@
+{
+  "capture_type": "Original summaries of directly opened public HTML sources and retained previous archive observations",
+  "review_date": "2026-12-09",
+  "observations": [
+    {
+      "id": "lifecycle:LC-001",
+      "source": "https://uniforlocal707.org/2026/12/04/december-weekend-production-shift-message-from-local-707-ford-council-in-plant-committee/",
+      "prior_and_additional_sources": [
+        "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-announces-major-investment-in-ford-motor-company-of-canada-that-will-strengthen-auto-manufacturing-in-ontario-and-canada.html"
+      ],
+      "source_date": "2026-12-04",
+      "scope": "December 4 union notice reports parts supply constraints have limited annual production volumes. Eight hours of production scheduled December 19, with December 20 a possible alternative, both contingent on parts availability. Specific shortages and purchase orders unidentified. Prior documented context (2026-11-20): Federal announcement supports Ford's nearly CAD 5 billion project including assembly retooling for Super Duty trucks and a new stamping plant. Federal contribution CAD 464.5 million; Ontario CAD 464 million. Municipal site plan 1508.027/01 identifies a 26,800 square metre stamping building. Specific equipment awards remain unverified.",
+      "stage": "Operating production; additional shift conditional on parts availability",
+      "limitation": "No open package, new purchase value or individual buyer verified."
+    },
+    {
+      "id": "lifecycle:LC-006",
+      "source": "https://www.northernontariobusiness.com/industry-news/economic-development/sault-council-and-algoma-steel-formalize-partnership-to-advance-port-13105316",
+      "prior_and_additional_sources": [
+        "https://www.canada.ca/en/transport-canada/news/2026/11/the-government-of-canada-together-with-the-province-of-ontario-invests-in-strengthening-trade-capacity-and-supply-chain-resilience-through-the-port.html"
+      ],
+      "source_date": "2026-12-08",
+      "scope": "December 7 council approval of framework with Algoma Steel was reported December 8. A 98-hectare brownfield site is central to the port; HOPA lease anticipated in January. Municipal incentives and partnership do not constitute construction awards. Prior documented context (2026-11-20): Transport Canada announced up to CAD 125 million to support port development led by HOPA. December 1 reporting identifies CAD 250 million combined federal and provincial funding, a prospective lease of brownfield land from Algoma Steel, anticipated pre-engineering and environmental review, construction in 2028–29 and opening in 2031. HOPA leads contractor selection; no individual award established.",
+      "stage": "Council framework approved; HOPA land lease expected January, not executed",
+      "limitation": "No open package, new purchase value or individual buyer verified."
+    },
+    {
+      "id": "lifecycle:LC-007",
+      "source": "https://genmining.com/news/2026/generation-mining-posts-full-closure-financial-ass-23498/",
+      "prior_and_additional_sources": [
+        "https://genmining.com/news/2026/generation-mining-closes-marathon-project-financin-23236/"
+      ],
+      "source_date": "2026-12-08",
+      "scope": "December 8 owner announcement confirms CAD 69.08 million full closure financial assurance, including CAD 6.5 million previously posted; balance posted December 3 as surety bonds. Closure-plan financial assurance requirement satisfied for full-site construction. Not additional project capex or a statement of blanket regulatory clearance. Major long-lead equipment already ordered. Prior documented context (2026-12-01): Generation Mining closed a financing package of approximately CAD 1.3 billion. Its November 24 release reported more than CAD 500 million in procurement commitments, including the major long-lead items. Ausenco has EPCM scope. Metso is involved in crushing and grinding equipment, with flotation, pumps and a potential long-term service arrangement still being discussed. JDS oversees earthworks, L. Fournier performs earthworks and Vault Pipelines handles water management.",
+      "stage": "Closure-plan financial assurance satisfied for full-site construction",
+      "limitation": "No open package, new purchase value or individual buyer verified."
+    },
+    {
+      "id": "lifecycle:LC-014",
+      "source": "https://www.itm-radiopharma.com/news/press-releases/press-releases-detail/itm-and-atomvie-global-radiopharma-enter-supply-agreement-for-n-c-a-lutetium-177-775/",
+      "prior_and_additional_sources": [
+        "https://www.newswire.ca/news-releases/atomvie-global-radiopharma-celebrates-the-grand-opening-of-its-new-state-of-the-art-radiopharmaceutical-manufacturing-facility-in-hamilton-ontario-812423598.html"
+      ],
+      "source_date": "2026-11-19",
+      "scope": "November 19 joint announcement confirms ITM Isotope Technologies Munich will supply non-carrier-added lutetium-177 for AtomVie contract manufacturing activities. Value and volume not disclosed; already agreed supply, not open procurement. Prior documented context (2026-09-04): AtomVie announced the opening of its 72,300-square-foot facility on September 4, 2026. The company reported an investment above CAD 160 million at opening and said operations were scaling up.",
+      "stage": "Facility ramp-up; isotope supply agreement announced",
+      "limitation": "No open package, new purchase value or individual buyer verified."
+    },
+    {
+      "id": "lifecycle:LC-015",
+      "source": "https://www.vianode.com/news/vianodes-via-one-and-via-two-selected-as-eu-strategic-projects",
+      "prior_and_additional_sources": [
+        "https://www.vianode.com/news/vianode-starts-site-preparation-at-st-thomas-ontario-for-large-scale-clean-battery-materials-plant",
+        "https://londonincmagazine.ca/2026/12/04/london-inc-weekly-12-04-2026/amp/",
+        "https://www.vianode.com/welcome-to-via-two-2"
+      ],
+      "source_date": "2026-12-08",
+      "scope": "December 8 owner announcement confirms Via TWO EU Strategic Project designation under the Critical Raw Materials Act and eventual phased potential capacity up to 150,000 tonnes annually. December 4 reporting quotes CEO on delayed plans, with production targeted 2029 and no actual facility construction started as reported; the owner's general project page still lists 2028 production. Designation is not new funding or a construction award. Prior documented context (2025-11-20): Vianode announced site preparation in November 2025. December 2026 reporting indicates that the production target moved to 2029. The reviewed owner materials establish the site preparation milestone; the revised production schedule should be confirmed directly with Vianode.",
+      "stage": "EU Strategic Project designation; revised construction timetable unresolved",
+      "limitation": "No open package, new purchase value or individual buyer verified."
+    }
+  ]
+}
