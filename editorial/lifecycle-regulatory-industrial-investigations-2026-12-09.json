@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-09",
+  "status": "internal_lifecycle_investigation",
+  "publication_authorized": false,
+  "duplicate_review": "317 project identities screened by name and site, manifest screened by four ERO numbers; Amrize Cornwall is a separate site. Exhaustive aliases not reconciled. Linamar is an operating facility renewal rather than confirmed new investment.",
+  "records": [
+    {
+      "key": "ero:026-1199",
+      "company": "General Refining Corporation Inc.",
+      "location": "18B Strathearn Avenue, Brampton",
+      "source": "https://ero.ontario.ca/notice/026-1199",
+      "milestones": [
+        {
+          "date": "2026-11-18",
+          "event": "New air/noise approval proposed"
+        },
+        {
+          "date": "2027-01-02",
+          "event": "Scheduled consultation close"
+        }
+      ],
+      "scope": "Precious metals refining using melting and casting; application covers exhaust from electric induction furnace and a unit heater.",
+      "stage": "Environmental application, not construction approval",
+      "prospective": [
+        "Exhaust ventilation",
+        "Particulate control",
+        "Industrial furnace and heating service"
+      ],
+      "contact": {
+        "regulator": "MECP Client Services and Permissions Branch",
+        "email": "enviropermissions@ontario.ca",
+        "phone": "416-314-8001",
+        "business_phone": "888-567-3519",
+        "business_contact": "Theresa Rocque, listed principal/customer contact, current role not independently confirmed",
+        "business_source": "https://www.bbb.org/ca/on/brampton/profile/precious-metal-refiners/general-refining-corporation-0107-1326312"
+      },
+      "next": "Confirm decision, whether equipment is existing or proposed, plant engineering lead, retrofit specifications and contract status."
+    },
+    {
+      "key": "ero:026-0140",
+      "company": "Linamar Corporation",
+      "location": "381 Massey Road, Guelph",
+      "source": "https://ero.ontario.ca/notice/026-0140",
+      "milestones": [
+        {
+          "date": "2026-02-10",
+          "event": "Renewal proposal posted"
+        },
+        {
+          "date": "2026-03-27",
+          "event": "Consultation closed"
+        },
+        {
+          "date": "2026-12-02",
+          "event": "Approval amendment posted"
+        }
+      ],
+      "scope": "Existing automotive component plant; approved operational flexibility renewal covers induction hardening, tempering, parts washing, cooling tower and gas heating. Approval permits changes within regulated limits; no specific capital project or new equipment order identified.",
+      "stage": "Operating facility — regulatory renewal",
+      "prospective": [
+        "Heat treatment maintenance",
+        "Cooling tower servicing",
+        "Parts washer maintenance",
+        "Emissions compliance"
+      ],
+      "contact": {
+        "regulator": "MECP Guelph District Office",
+        "phone": "519-826-4255"
+      },
+      "next": "Identify plant-level maintenance/procurement contact and distinguish replacement projects from routine regulatory renewals."
+    },
+    {
+      "key": "ero:019-9029",
+      "company": "Amrize Canada Inc. (formerly Lafarge Canada Inc.)",
+      "location": "Lot 13, Concession 7/8, Uxbridge, Durham Region; licence 6596",
+      "source": "https://ero.ontario.ca/notice/019-9029",
+      "milestones": [
+        {
+          "date": "2024-08-12",
+          "event": "Consultation began"
+        },
+        {
+          "date": "2026-12-01",
+          "event": "Director approved site plan change"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "Decision posted"
+        }
+      ],
+      "scope": "Permission to import 1.7 million cubic metres of excess soil to restore original grade. Approved volume is not a guaranteed delivery quantity or a contract.",
+      "stage": "Rehabilitation site plan approved",
+      "prospective": [
+        "Earthmoving",
+        "Haulage",
+        "Soil testing and tracking",
+        "Site grading"
+      ],
+      "contact": {
+        "regulator": "MNR Aggregates Section",
+        "email": "ARAApprovals@ontario.ca",
+        "business_route": "https://www.amrizesoilsolutions.com/",
+        "note": "Corporate route; exact site operating contact not verified."
+      },
+      "coordinates": {
+        "latitude": 44.05332,
+        "longitude": -79.07243,
+        "source": "ERO notice"
+      },
+      "next": "Obtain approved site plan, schedule, soil acceptance criteria, named site lead and logistics contract status. Distinct from LC-295 Cornwall."
+    },
+    {
+      "key": "ero:026-0855",
+      "company": "SASE Aggregates Ltd.",
+      "location": "Part Lot 20 Concession 4, Uxbridge, Durham Region",
+      "source": "https://ero.ontario.ca/notice/026-0855",
+      "milestones": [
+        {
+          "date": "2026-08-28",
+          "event": "Site plan amendment proposed"
+        },
+        {
+          "date": "2026-09-28",
+          "event": "Consultation closed"
+        }
+      ],
+      "scope": "Two integrated rehabilitation sites, licences 6684 and 625747, proposed soil imports of 1.6 million and 3.665 million cubic metres respectively; combined proposed 5.265 million cubic metres. Agricultural final use proposed. No approval documented.",
+      "stage": "Proposal; decision outstanding",
+      "prospective": [
+        "Earthmoving",
+        "Haulage",
+        "Testing",
+        "Rehabilitation"
+      ],
+      "contact": {
+        "regulator": "MNR Aggregates Section",
+        "email": "ARAApprovals@ontario.ca",
+        "proponent_address": "3-989 Creditstone Road, Concord, Ontario"
+      },
+      "coordinates": {
+        "latitude": 44.05973,
+        "longitude": -79.16205,
+        "source": "ERO notice"
+      },
+      "next": "Check decision and final conditions for both licences; confirm schedule, site operator contact and procurement status."
+    }
+  ]
+}
