@@ -1,0 +1,215 @@
+{
+  "capture_type": "Source review observations from public registry, owner reports, certificate, university minutes and indexed official announcements",
+  "captured_at": "2026-12-09T09:30:51-05:00",
+  "observations": [
+    {
+      "id": "lifecycle:LC-166",
+      "publisher": "IAAC",
+      "url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90628?culture=en-CA",
+      "corroboration": null,
+      "date": "2026-07-15",
+      "scope": "Proposed 430 MW gas turbine, transformer and grid connection to increase station capacity to 1,470 MW. The federal agency stated that physical works had substantially started.",
+      "stage": "Physical project works substantially commenced",
+      "value": null,
+      "limitation": "Dated milestone only; no current purchasing assertion."
+    },
+    {
+      "id": "lifecycle:LC-167",
+      "publisher": "Daily Commercial News certificate",
+      "url": "https://canada.constructconnect.com/dcn/certificates-and-notices/DFDC5317-5238-4710-B153-56045C969952",
+      "corroboration": "https://www.aturapower.com/our-projects/hydrogen/niagara-hydrogen-centre/",
+      "date": "2026-10-05",
+      "scope": "Certificate names PCL Industrial Constructors Inc. as contractor. Atura's project page identifies a 20 MW electrolyzer facility. Commercial operation and remaining equipment packages are unconfirmed.",
+      "stage": "Construction contract substantially performed July 16, 2026",
+      "value": null,
+      "limitation": "Dated milestone only; no current purchasing assertion."
+    },
+    {
+      "id": "lifecycle:LC-168",
+      "publisher": "Ontario Power Generation",
+      "url": "https://www.opg.com/release/opg-reports-2026-third-quarter-financial-results/",
+      "corroboration": null,
+      "date": "2026-11-10",
+      "scope": "Owner reports powerhouse extension, replacement surge system and penstock works. Current contract packages not established.",
+      "stage": "Redevelopment on schedule and budget at Q3 update",
+      "value": null,
+      "limitation": "Dated milestone only; no current purchasing assertion."
+    },
+    {
+      "id": "lifecycle:LC-169",
+      "publisher": "Ontario Power Generation",
+      "url": "https://www.opg.com/release/opg-reports-2026-third-quarter-financial-results/",
+      "corroboration": null,
+      "date": "2026-11-10",
+      "scope": "The Unit 12 refurbishment was completed in Q3 2026. The multi-unit program continues; subsequent unit contracts and purchasing requirements are unconfirmed.",
+      "stage": "Two of 16 units refurbished at Q3 update",
+      "value": null,
+      "limitation": "Dated milestone only; no current purchasing assertion."
+    },
+    {
+      "id": "lifecycle:LC-170",
+      "publisher": "Ontario Power Generation",
+      "url": "https://www.opg.com/release/opg-reports-2026-third-quarter-financial-results/",
+      "corroboration": null,
+      "date": "2026-11-10",
+      "scope": "Unit 6 returned to service, bringing the refurbishment program to its midpoint. Remaining unit schedules and sourcing are unconfirmed.",
+      "stage": "Four of eight units refurbished at Q3 update",
+      "value": null,
+      "limitation": "Dated milestone only; no current purchasing assertion."
+    },
+    {
+      "id": "lifecycle:LC-194",
+      "publisher": "NWMO",
+      "url": "https://www.nwmo.ca/en/regulatory-process",
+      "corroboration": null,
+      "date": "2026-07-03",
+      "scope": "Initial project description filed January 2026. Regulatory decision and site preparation licence estimated for 2030; construction estimated for 2033, contingent on approvals.",
+      "stage": "Integrated assessment guidelines received",
+      "value": null,
+      "limitation": "Dated milestone only; no current purchasing assertion."
+    },
+    {
+      "id": "lifecycle:LC-196",
+      "publisher": "University of Toronto",
+      "url": "https://governingcouncil.utoronto.ca/secretariat/page/governance-bodies/governing-council/reports/mar-26-2026",
+      "corroboration": null,
+      "date": "2026-03-26",
+      "scope": "Modernization of five buildings across three sites includes heating, domestic hot water and ventilation electrification, heat recovery, automation and solar. Procurement status not established.",
+      "stage": "Project scope and funding approved in principle",
+      "value": null,
+      "limitation": "Dated milestone only; no current purchasing assertion."
+    },
+    {
+      "id": "lifecycle:LC-093",
+      "publisher": "Ontario government",
+      "url": "https://news.ontario.ca/en/release/1007173/ontario-welcomes-158-million-manufacturing-investment-in-southwestern-ontario",
+      "corroboration": "https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-03-24/hansard",
+      "date": "2026-03-17",
+      "scope": "Expansion to transfer switchgear subassembly production to Harrow; provincial support of CAD 1.5 million.",
+      "stage": "Investment announced; subsequent stage not verified",
+      "value": 15800000,
+      "limitation": "Dated milestone only; no current purchasing assertion."
+    },
+    {
+      "id": "lifecycle:LC-208",
+      "publisher": "MPP public announcement",
+      "url": "https://samoosterhoffmpp.ca/mpp-oosterhoff-welcomes-groundbreaking-of-moyers-apple-products-in-beamsville/",
+      "corroboration": null,
+      "date": "2025-12-22",
+      "scope": "New caramel apple and sauce production facility. Brouwer Building Systems is identified as construction coordinator. Contract value and open packages not verified.",
+      "stage": "Groundbreaking reported; later stage not verified",
+      "value": null,
+      "limitation": "Dated milestone only; no current purchasing assertion."
+    },
+    {
+      "id": "lifecycle:LC-199",
+      "publisher": "Ontario government",
+      "url": "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+      "corroboration": null,
+      "date": "2026-06-22",
+      "scope": "Catheter and wire-based radiofrequency device manufacturing expansion and neurovascular product development. Provincial funding: CAD 2,500,000.",
+      "stage": "Funding announced; subsequent execution not verified",
+      "value": 13100000,
+      "limitation": "Dated milestone only; no current purchasing assertion."
+    },
+    {
+      "id": "lifecycle:LC-200",
+      "publisher": "Ontario government",
+      "url": "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+      "corroboration": null,
+      "date": "2026-06-22",
+      "scope": "3D printing and digital systems for personalized pelvic health devices. Provincial funding: CAD 2,428,470.",
+      "stage": "Funding announced; subsequent execution not verified",
+      "value": 7400000,
+      "limitation": "Dated milestone only; no current purchasing assertion."
+    },
+    {
+      "id": "lifecycle:LC-201",
+      "publisher": "Ontario government",
+      "url": "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+      "corroboration": null,
+      "date": "2026-06-22",
+      "scope": "FloPatch production scale-up and supply chain improvements. Provincial funding: CAD 2,256,000.",
+      "stage": "Funding announced; subsequent execution not verified",
+      "value": 7100000,
+      "limitation": "Dated milestone only; no current purchasing assertion."
+    },
+    {
+      "id": "lifecycle:LC-202",
+      "publisher": "Ontario government",
+      "url": "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+      "corroboration": null,
+      "date": "2026-06-22",
+      "scope": "Manufacturing and commercialization of rapid genetic diagnostic technology. Provincial funding up to: CAD 1,967,978.",
+      "stage": "Funding announced; subsequent execution not verified",
+      "value": 6000000,
+      "limitation": "Dated milestone only; no current purchasing assertion."
+    },
+    {
+      "id": "lifecycle:LC-203",
+      "publisher": "Ontario government",
+      "url": "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+      "corroboration": null,
+      "date": "2026-06-22",
+      "scope": "PET consumable production expansion using robotics and automation. Provincial funding: CAD 1,713,680.",
+      "stage": "Funding announced; subsequent execution not verified",
+      "value": 5200000,
+      "limitation": "Dated milestone only; no current purchasing assertion."
+    },
+    {
+      "id": "lifecycle:LC-204",
+      "publisher": "Ontario government",
+      "url": "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+      "corroboration": null,
+      "date": "2026-06-22",
+      "scope": "VitalOne blood testing technology production expansion. Provincial funding: CAD 1,642,629.",
+      "stage": "Funding announced; subsequent execution not verified",
+      "value": 5000000,
+      "limitation": "Dated milestone only; no current purchasing assertion."
+    },
+    {
+      "id": "lifecycle:LC-205",
+      "publisher": "Ontario government",
+      "url": "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+      "corroboration": null,
+      "date": "2026-06-22",
+      "scope": "Software privacy, authentication and consent upgrades; no physical facility expansion established. Provincial funding: CAD 975,645.",
+      "stage": "Funding announced; subsequent execution not verified",
+      "value": 3000000,
+      "limitation": "Dated milestone only; no current purchasing assertion."
+    },
+    {
+      "id": "lifecycle:LC-206",
+      "publisher": "Ontario government",
+      "url": "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+      "corroboration": null,
+      "date": "2026-06-22",
+      "scope": "Additional thermal and oxygenation measurement features for next generation wound imaging. Provincial funding: CAD 380,482.",
+      "stage": "Funding announced; subsequent execution not verified",
+      "value": 1150000,
+      "limitation": "Dated milestone only; no current purchasing assertion."
+    },
+    {
+      "id": "lifecycle:LC-207",
+      "publisher": "Ontario government",
+      "url": "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+      "corroboration": null,
+      "date": "2026-06-22",
+      "scope": "Local production partnership and in-house manufacturing of two devices. Published English and French grant figures conflict; grant amount omitted.",
+      "stage": "Funding announced; subsequent execution not verified",
+      "value": null,
+      "limitation": "Dated milestone only; no current purchasing assertion."
+    },
+    {
+      "id": "lifecycle:LC-210",
+      "publisher": "Ontario government",
+      "url": "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+      "corroboration": null,
+      "date": "2026-06-22",
+      "scope": "Transfer of production capacity from Europe to Ontario through Mississauga facility expansion. Provincial funding: CAD 2,449,013.",
+      "stage": "Funding announced; subsequent execution not verified",
+      "value": 7400000,
+      "limitation": "Dated milestone only; no current purchasing assertion."
+    }
+  ]
+}
