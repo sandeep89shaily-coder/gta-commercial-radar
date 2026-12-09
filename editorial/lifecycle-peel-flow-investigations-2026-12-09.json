@@ -64,7 +64,8 @@
           "note": "Email as printed on Bolton notice; different from Sandhill page."
         }
       ],
-      "next": "Locate PIC results and tank capacity, preferred sites and route; reconcile planned Bolton tanks and other storage projects before assigning IDs."
+      "next": "Locate PIC results and tank capacity, preferred sites and route; reconcile planned Bolton tanks and other storage projects before assigning IDs.",
+      "proposed_id": "LC-327"
     },
     {
       "key": "peel:24-2593",
@@ -115,7 +116,8 @@
           "source": "https://www.peelregion.ca/construction/project-24-2593"
         }
       ],
-      "next": "Obtain final EA clearance, detailed design awards, construction packaging and quantities. Compare interface with LC-220; distinct EA/project ID and corridor extent."
+      "next": "Obtain final EA clearance, detailed design awards, construction packaging and quantities. Compare interface with LC-220; distinct EA/project ID and corridor extent.",
+      "proposed_id": "LC-326"
     },
     {
       "key": "peel:24-1190",
@@ -141,7 +143,8 @@
           "phone": "905-791-7800 ext. 4409"
         }
       ],
-      "next": "Verify award and design status; linked to Macville station, do not equate with Argo CIB funding."
+      "next": "Verify award and design status; linked to Macville station, do not equate with Argo CIB funding.",
+      "proposed_id": "LC-328"
     },
     {
       "key": "peel:24-1969",
@@ -188,5 +191,63 @@
       }
     ],
     "limitation": "Program listing not proof of dated milestone or contract; verify each separately."
+  },
+  "program_lead_review": {
+    "date": "2026-12-09",
+    "source": "https://www.peelregion.ca/construction/watermain-construction/flow-program/flow-program-projects",
+    "records": [
+      {
+        "id": "24-2984",
+        "name": "Humber sewage pumping station",
+        "scope": "New station near Humber River, Emil Kolb Parkway west of Highway 50",
+        "status": "Planned per program list; no dated project notice or award verified",
+        "related": [
+          "24-1190",
+          "24-2197"
+        ],
+        "next": "Find capital procurement and dated design records."
+      },
+      {
+        "id": "24-2985",
+        "name": "McLaughlin Road sewage pumping station",
+        "scope": "New station near Etobicoke Creek; related 24-2185 twin forcemains approximately 240 m",
+        "status": "Planned; no dated award verified",
+        "related": [
+          "24-2185",
+          "24-2188",
+          "25-2189"
+        ],
+        "next": "Locate engineering and contractor awards."
+      },
+      {
+        "id": "28-1583",
+        "name": "Macville transmission main and elevated tank",
+        "scope": "The Gore Road about 2.4 km north of King Street",
+        "status": "Listed under planned projects; exact stage uncertain, program prose uses construction language",
+        "related": [
+          "LC-327",
+          "LC-309",
+          "29-1199 F"
+        ],
+        "next": "Reconcile tank study boundaries and verify dated milestone before assigning ID."
+      },
+      {
+        "id": "24-1197",
+        "name": "Innis Lake Road watermains and sanitary sewer",
+        "proposed_id": "LC-329",
+        "scope": "Flow program identifies two watermains from Tullamore Pumping Station toward Healey Road and a sanitary sewer extension. Project page names EnVision Consultants and T2 Utility Engineers as contracted field-investigation consultants. May 21 notice anticipates watermain installation within a year but gives no firm construction dates. No prime construction award verified.",
+        "sources": [
+          "https://www.peelregion.ca/construction/project-24-1197",
+          "https://peelregion.ca/construction/project-24-1197-may-21-2026-update",
+          "https://www.peelregion.ca/construction/watermain-construction/flow-program/flow-program-projects"
+        ],
+        "awarded_services": [
+          "EnVision Consultants",
+          "T2 Utility Engineers"
+        ],
+        "next": "Confirm updated construction schedule, pipe diameters, tender packaging and construction contractor; field-investigation contracts already awarded."
+      }
+    ],
+    "held": "Sandhill remains undated. 2024 wastewater map search text found but screenshot inaccessible; do not rely on historic map schedule as current award or status."
   }
 }
