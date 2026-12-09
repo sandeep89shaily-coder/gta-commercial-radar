@@ -7,12 +7,12 @@
     "original_register": 231,
     "added_project_identities": 77,
     "consolidated_register": 308,
-    "original_projects_linked": 174,
-    "projects_with_linked_public_records": 251,
-    "projects_without_linked_public_records": 57,
-    "unique_public_records": 290,
+    "original_projects_linked": 210,
+    "projects_with_linked_public_records": 287,
+    "projects_without_linked_public_records": 21,
+    "unique_public_records": 326,
     "dispositions": {
-      "linked_existing_project": 175,
+      "linked_existing_project": 211,
       "procurement_record_not_counted": 35,
       "new_project_identity": 77,
       "identity_review_required": 2,
@@ -430,21 +430,27 @@
       "name": "Max Aicher",
       "location": "Ontario",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-046"
+      ]
     },
     {
       "id": "LC-047",
       "name": "Whitebird / Moyy",
       "location": "Ontario",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-047"
+      ]
     },
     {
       "id": "LC-048",
       "name": "Hooper Welding",
       "location": "Ontario",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-048"
+      ]
     },
     {
       "id": "LC-049",
@@ -460,7 +466,9 @@
       "name": "Superior Radiant Products",
       "location": "Ontario",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-050"
+      ]
     },
     {
       "id": "LC-051",
@@ -476,7 +484,9 @@
       "name": "Niko Apparel Systems",
       "location": "Hamilton",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-052"
+      ]
     },
     {
       "id": "LC-053",
@@ -492,14 +502,18 @@
       "name": "Rawcology",
       "location": "Etobicoke / Niagara partner",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-054"
+      ]
     },
     {
       "id": "LC-055",
       "name": "Fowler Metal Industries",
       "location": "Burford",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-055"
+      ]
     },
     {
       "id": "LC-056",
@@ -524,7 +538,9 @@
       "name": "Canada Steel Corporation",
       "location": "Brantford",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-058"
+      ]
     },
     {
       "id": "LC-059",
@@ -549,14 +565,18 @@
       "name": "Bock North America",
       "location": "Cambridge",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-061"
+      ]
     },
     {
       "id": "LC-062",
       "name": "Blade Air",
       "location": "Scarborough / North York",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-062"
+      ]
     },
     {
       "id": "LC-063",
@@ -572,14 +592,18 @@
       "name": "Benmet Steel & Metal",
       "location": "Guelph",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-064"
+      ]
     },
     {
       "id": "LC-065",
       "name": "Cello Products",
       "location": "Cambridge",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-065"
+      ]
     },
     {
       "id": "LC-066",
@@ -595,105 +619,135 @@
       "name": "Emtek Processed Alloys",
       "location": "Cambridge",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-067"
+      ]
     },
     {
       "id": "LC-068",
       "name": "Automation Design and Installation",
       "location": "Stoney Creek",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-068"
+      ]
     },
     {
       "id": "LC-069",
       "name": "Armour Alloys",
       "location": "Cambridge",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-069"
+      ]
     },
     {
       "id": "LC-070",
       "name": "Promart Industrial Products",
       "location": "Sarnia",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-070"
+      ]
     },
     {
       "id": "LC-071",
       "name": "FELLFAB",
       "location": "Hamilton",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-071"
+      ]
     },
     {
       "id": "LC-072",
       "name": "Biederman Enterprises",
       "location": "Dundas",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-072"
+      ]
     },
     {
       "id": "LC-073",
       "name": "VueReal",
       "location": "Waterloo",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-073"
+      ]
     },
     {
       "id": "LC-074",
       "name": "Navitas Vehicle Systems",
       "location": "Waterloo",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-074"
+      ]
     },
     {
       "id": "LC-075",
       "name": "Trylon TSF",
       "location": "Elmira",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-075"
+      ]
     },
     {
       "id": "LC-076",
       "name": "Walters Inc.",
       "location": "Princeton; Hamilton headquarters",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-076"
+      ]
     },
     {
       "id": "LC-077",
       "name": "Corwin Metal Products",
       "location": "North York",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-077"
+      ]
     },
     {
       "id": "LC-078",
       "name": "SLACAN Industries",
       "location": "Brantford",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-078"
+      ]
     },
     {
       "id": "LC-079",
       "name": "XLTool",
       "location": "Kitchener",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-079"
+      ]
     },
     {
       "id": "LC-080",
       "name": "NV Piping Systems",
       "location": "Cambridge",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-080"
+      ]
     },
     {
       "id": "LC-081",
       "name": "Canada Perforating",
       "location": "Fort Erie",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-081"
+      ]
     },
     {
       "id": "LC-082",
@@ -709,42 +763,54 @@
       "name": "CMI Heavy Industries",
       "location": "Stevensville",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-083"
+      ]
     },
     {
       "id": "LC-084",
       "name": "VTR Feeder Solutions",
       "location": "Grimsby",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-084"
+      ]
     },
     {
       "id": "LC-085",
       "name": "AlumaPower",
       "location": "Sarnia",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-085"
+      ]
     },
     {
       "id": "LC-086",
       "name": "Valbruna ASW",
       "location": "Welland",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-086"
+      ]
     },
     {
       "id": "LC-087",
       "name": "Accuenergy Canada",
       "location": "Toronto",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-087"
+      ]
     },
     {
       "id": "LC-088",
       "name": "Canadian Strategic Missions",
       "location": "Waterloo",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-088"
+      ]
     },
     {
       "id": "LC-089",
@@ -765,14 +831,18 @@
       "name": "Eclipse Automation",
       "location": "Cambridge",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-091"
+      ]
     },
     {
       "id": "LC-092",
       "name": "Koolatron",
       "location": "Brantford",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-092"
+      ]
     },
     {
       "id": "LC-093",
@@ -795,7 +865,9 @@
       "name": "Ascension Automation Solutions",
       "location": "Cambridge",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-095"
+      ]
     },
     {
       "id": "LC-096",
@@ -4093,6 +4165,186 @@
     "york-tender:rftc-3980-26": {
       "status": "procurement_record_not_counted",
       "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "lifecycle:LC-046": {
+      "status": "linked_existing_project",
+      "project_id": "LC-046",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-047": {
+      "status": "linked_existing_project",
+      "project_id": "LC-047",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-048": {
+      "status": "linked_existing_project",
+      "project_id": "LC-048",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-050": {
+      "status": "linked_existing_project",
+      "project_id": "LC-050",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-052": {
+      "status": "linked_existing_project",
+      "project_id": "LC-052",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-068": {
+      "status": "linked_existing_project",
+      "project_id": "LC-068",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-071": {
+      "status": "linked_existing_project",
+      "project_id": "LC-071",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-072": {
+      "status": "linked_existing_project",
+      "project_id": "LC-072",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-069": {
+      "status": "linked_existing_project",
+      "project_id": "LC-069",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-095": {
+      "status": "linked_existing_project",
+      "project_id": "LC-095",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-061": {
+      "status": "linked_existing_project",
+      "project_id": "LC-061",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-058": {
+      "status": "linked_existing_project",
+      "project_id": "LC-058",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-088": {
+      "status": "linked_existing_project",
+      "project_id": "LC-088",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-065": {
+      "status": "linked_existing_project",
+      "project_id": "LC-065",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-091": {
+      "status": "linked_existing_project",
+      "project_id": "LC-091",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-067": {
+      "status": "linked_existing_project",
+      "project_id": "LC-067",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-055": {
+      "status": "linked_existing_project",
+      "project_id": "LC-055",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-092": {
+      "status": "linked_existing_project",
+      "project_id": "LC-092",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-054": {
+      "status": "linked_existing_project",
+      "project_id": "LC-054",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-062": {
+      "status": "linked_existing_project",
+      "project_id": "LC-062",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-077": {
+      "status": "linked_existing_project",
+      "project_id": "LC-077",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-087": {
+      "status": "linked_existing_project",
+      "project_id": "LC-087",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-064": {
+      "status": "linked_existing_project",
+      "project_id": "LC-064",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-073": {
+      "status": "linked_existing_project",
+      "project_id": "LC-073",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-074": {
+      "status": "linked_existing_project",
+      "project_id": "LC-074",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-075": {
+      "status": "linked_existing_project",
+      "project_id": "LC-075",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-076": {
+      "status": "linked_existing_project",
+      "project_id": "LC-076",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-078": {
+      "status": "linked_existing_project",
+      "project_id": "LC-078",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-079": {
+      "status": "linked_existing_project",
+      "project_id": "LC-079",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-080": {
+      "status": "linked_existing_project",
+      "project_id": "LC-080",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-081": {
+      "status": "linked_existing_project",
+      "project_id": "LC-081",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-083": {
+      "status": "linked_existing_project",
+      "project_id": "LC-083",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-084": {
+      "status": "linked_existing_project",
+      "project_id": "LC-084",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-086": {
+      "status": "linked_existing_project",
+      "project_id": "LC-086",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-070": {
+      "status": "linked_existing_project",
+      "project_id": "LC-070",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-085": {
+      "status": "linked_existing_project",
+      "project_id": "LC-085",
+      "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
     }
   }
 }
