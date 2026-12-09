@@ -7,12 +7,12 @@
     "original_register": 231,
     "added_project_identities": 77,
     "consolidated_register": 308,
-    "original_projects_linked": 229,
-    "projects_with_linked_public_records": 306,
-    "projects_without_linked_public_records": 2,
-    "unique_public_records": 345,
+    "original_projects_linked": 231,
+    "projects_with_linked_public_records": 308,
+    "projects_without_linked_public_records": 0,
+    "unique_public_records": 347,
     "dispositions": {
-      "linked_existing_project": 230,
+      "linked_existing_project": 232,
       "procurement_record_not_counted": 35,
       "new_project_identity": 77,
       "identity_review_required": 2,
@@ -817,14 +817,18 @@
       "name": "Ostia Sciences",
       "location": "Toronto",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-089"
+      ]
     },
     {
       "id": "LC-090",
       "name": "A. Berger",
       "location": "Brampton",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-090"
+      ]
     },
     {
       "id": "LC-091",
@@ -4478,6 +4482,16 @@
       "status": "linked_existing_project",
       "project_id": "LC-210",
       "basis": "Reconciled source-reviewed named project milestone"
+    },
+    "lifecycle:LC-089": {
+      "status": "linked_existing_project",
+      "project_id": "LC-089",
+      "basis": "Source-reviewed investment and contribution agreement; distinct project scope established"
+    },
+    "lifecycle:LC-090": {
+      "status": "linked_existing_project",
+      "project_id": "LC-090",
+      "basis": "Source-reviewed investment and contribution agreement; distinct project scope established"
     }
   }
 }
