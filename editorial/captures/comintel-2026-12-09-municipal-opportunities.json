@@ -1,0 +1,136 @@
+{
+  "capture_type": "Original factual source observations from buyer procurement portals, not reproduced tender documents",
+  "review_date": "2026-12-09",
+  "observations": [
+    {
+      "id": "ldcsb-tender:rft-2026-40",
+      "url": "https://ldcsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ec43c5c3-2493-4220-ad16-420795ee0735",
+      "published": "2026-12-07",
+      "deadline": "2026-12-21 14:00 EST",
+      "stage": "Restricted public tender",
+      "scope": "Accessibility hardware work; the door hardware contractor is prime. Notice invites prequalified internal painting contractors; confirm team eligibility and scope before bidding. Questions close December 17 at 2 PM.",
+      "contact": "Bid portal questions; named buyer for this tender not confirmed.",
+      "contact_source": "https://ldcsb.bidsandtenders.ca/"
+    },
+    {
+      "id": "vaughan-tender:rfp26-316",
+      "url": "https://vaughan.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/7f2708a0-9684-4986-962b-58e5708ef126",
+      "published": "2026-12-07",
+      "deadline": "2027-02-08 15:00 EST",
+      "stage": "Open public engineering RFP",
+      "scope": "Environmental assessment and conceptual design for sanitary sewer and watermain infrastructure. 31-month duration; questions due January 18, 3 PM. Portal lists CAD 65 download fee; detailed scope not accessed.",
+      "contact": "Procurement Services: procurement@vaughan.ca, 905-832-8555 (general department).",
+      "contact_source": "https://www.vaughan.ca/business/procurement-services/supplier-performance-management-program"
+    },
+    {
+      "id": "kprdsb-tender:pur27-008-rfsq",
+      "url": "https://kprdsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/f584d4db-57ae-4de6-a0f5-fcad3c293c48",
+      "published": "2026-12-07",
+      "deadline": "2027-01-07 11:00 EST",
+      "stage": "Open public contractor qualification",
+      "scope": "Qualification for general contractor services, electronic submissions only; listed duration 12 months. Questions close December 17 at 2 PM. This is qualification, not an awarded construction project.",
+      "contact": "Business Operations Clerk (general procurement): purchase_dept@kprdsb.ca; board main line 705-742-9773.",
+      "contact_source": "https://www.kprschools.ca/our-board/procurement/"
+    },
+    {
+      "id": "central-elgin-tender:ce-2026-109",
+      "url": "https://centralelgin.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/b44e1470-d66a-4fb2-8931-2220e1a0edc9",
+      "published": "2026-12-07",
+      "deadline": "2027-01-11 14:00:59 EST",
+      "stage": "Open public construction tender",
+      "scope": "Drain construction tender; 20 working days after commencement, completion by May 7, 2027. Questions due January 4 at 4:30 PM; specifications require tender document review.",
+      "contact": "Municipal bid portal; direct purchasing contact not independently verified.",
+      "contact_source": "https://www.centralelgin.org/business-building-development/bids-and-tenders/"
+    },
+    {
+      "id": "owen-sound-tender:rfp-26-033",
+      "url": "https://owensound.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/94d89ec5-73d0-4dbd-8ff2-5269d3f83046",
+      "published": "2026-12-07",
+      "deadline": "2027-01-12 13:00:59 EST",
+      "stage": "Open public design-build RFP",
+      "scope": "Design and construction of a combined winter-material storage facility, addressing structural durability, environmental controls and safe vehicle access. Seven-month duration; questions due January 5 before midnight.",
+      "contact": "Lauren Stewart, Purchasing and Claims Coordinator, lstewart@owensound.ca; purchasing department 519-376-4440 ext. 1242. Project-specific buyer unconfirmed.",
+      "contact_source": "https://www.owensound.ca/news-and-public-notices/posts/notice-of-intention-to-adopt-procurement-policy/"
+    },
+    {
+      "id": "milton-tender:26-202",
+      "url": "https://milton.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/12ff5c41-7446-421c-a193-0d809f4e49bb",
+      "published": "2026-12-04",
+      "deadline": "2027-01-05 11:00 EST",
+      "stage": "Open public contractor qualification",
+      "scope": "Qualification for design and installation of Systimax communications networks in municipal facilities. Questions close December 15 at noon. Portal lists CAD 145 document fee; not a construction award.",
+      "contact": "Town Purchasing Department via official bid portal; named buyer not confirmed.",
+      "contact_source": "https://milton.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/12ff5c41-7446-421c-a193-0d809f4e49bb"
+    },
+    {
+      "id": "amherstburg-tender:2026-027",
+      "url": "https://amherstburg.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/14aef74c-c91b-43fe-88f7-23a7d111c302",
+      "published": "2026-12-04",
+      "deadline": "2026-12-17 11:00 EST",
+      "stage": "Open public tender",
+      "scope": "Municipal drainage construction including subsurface tile drainage and catch basins, pumping infrastructure, and trenchless crossing at Concession Road 2 North. Questions due December 14 at 11 AM.",
+      "contact": "Town Hall 519-736-0012 (general line); use bid portal for solicitation questions.",
+      "contact_source": "https://www.amherstburg.ca/town-hall/contact-us/"
+    },
+    {
+      "id": "amherstburg-tender:2026-024",
+      "url": "https://amherstburg.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/c80a832b-9821-4b69-80f1-6cb63d6f738f",
+      "published": "2026-12-04",
+      "deadline": "2026-12-21 11:00 EST",
+      "stage": "Open public qualification RFP",
+      "scope": "Prequalification of provincially approved drainage practitioners for design, reports, tender preparation, inspection and contract administration; roster intended for five years, no later than February 2032. Questions due December 17 at 11 AM.",
+      "contact": "Town Hall 519-736-0012 (general line); bid portal for questions.",
+      "contact_source": "https://www.amherstburg.ca/town-hall/contact-us/"
+    },
+    {
+      "id": "peel-tender:2026-382t",
+      "url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ae3998ca-1f17-4afd-9914-be549a26aa38",
+      "published": "2026-11-09",
+      "deadline": "2026-12-14 12:00 EST",
+      "stage": "Open public construction tender",
+      "scope": "State-of-good-repair work at pumping station and inlet tower. Two-month duration; question deadline has passed. Detailed work and bidder eligibility require review of documents.",
+      "contact": "Peel procurement desk: procurement@peelregion.ca, 905-791-7800; portal for bid communications.",
+      "contact_source": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/d9fb2dd2-14cb-4d54-ac9f-de516ad73f5a"
+    },
+    {
+      "id": "peel-tender:2026-459t",
+      "url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/d9fb2dd2-14cb-4d54-ac9f-de516ad73f5a",
+      "published": "2026-11-06",
+      "deadline": "2027-01-08 12:00 EST",
+      "stage": "Open public construction tender",
+      "scope": "Trenchless rehabilitation and replacement of mainline sanitary and storm sewers. Nine-month duration; current official detail shows January 8 closing and January 4 question deadline. Confirm latest addenda.",
+      "contact": "Peel procurement desk: procurement@peelregion.ca, 905-791-7800.",
+      "contact_source": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/d9fb2dd2-14cb-4d54-ac9f-de516ad73f5a"
+    },
+    {
+      "id": "york-tender:rfpq-3864-26",
+      "url": "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/d130e690-ca57-41fc-a31c-1818993e36ff",
+      "published": "2026-11-13",
+      "deadline": "2026-12-15 13:00 EST",
+      "stage": "Open public contractor qualification",
+      "scope": "Qualification for future 2027 construction packages: road widening, bridge rehabilitation, BRT stops, storm sewers, retaining structures, signals and illumination. OHSMS certification required. Questions deadline passed; no construction award claimed.",
+      "contact": "Denise French, procurement representative for accessibility requests, Denise.French@york.ca. Solicitation questions via portal.",
+      "contact_source": "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/d130e690-ca57-41fc-a31c-1818993e36ff"
+    },
+    {
+      "id": "york-tender:rftc-4132-26-27-160",
+      "url": "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/279a16b8-1c2b-43a1-bcd3-84216a79d2f2",
+      "published": "2026-11-20",
+      "deadline": "2026-12-15 13:00 EST",
+      "stage": "Restricted public prime tender",
+      "scope": "Replace red bus-lane pavement with standard asphalt during 2027. Six eligible prequalified primes: Brennan, Dufferin, Fermar, GIP, Pave-Al and Viola. Mandatory OHSMS certification and 10% bid bond; other bidders ineligible.",
+      "contact": "Jing Lu, procurement representative for accessibility requests, Jing.Lu@york.ca; bid communications through portal.",
+      "contact_source": "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/279a16b8-1c2b-43a1-bcd3-84216a79d2f2"
+    },
+    {
+      "id": "oakville-tender:rft-11-2026",
+      "url": "https://oakville.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/690f21f3-69a9-49fe-9b9d-e971b8cd7d87",
+      "published": "2026-11-27",
+      "deadline": "2026-12-17 14:00:59 EST",
+      "stage": "Open public construction tender",
+      "scope": "Storm sewer and pavement renewal; 12-month duration. Question deadline has passed; review bid documents for work quantities and eligibility.",
+      "contact": "Purchasing department 905-338-4197; bid-specific questions through portal.",
+      "contact_source": "https://oakville.bidsandtenders.ca/"
+    }
+  ]
+}
