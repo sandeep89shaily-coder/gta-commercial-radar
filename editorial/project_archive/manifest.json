@@ -598,6 +598,18 @@
         "lifecycle:LC-115": "91f4d1a0948061ad2edb6bcac542021425c24ea609268ee61d9a91bb04920b31",
         "lifecycle:LC-126": "a468df23cdde241be1474e3a28cbcc1323b7e9e23401f462c21cc082c7cc18fc"
       }
+    },
+    {
+      "snapshot": "release-2026-12-09-reconciled-refresh-wave3",
+      "archive_approved_on": "2026-12-09",
+      "archive_reviewer": "ComIntel AI-assisted editorial review; operator authorized publication",
+      "record_digests": {
+        "lifecycle:LC-105": "a5a5c034efd537ea89ef9812235e2a1d14cad6b4ee103da56e6838092e0eac31",
+        "lifecycle:LC-162": "9778cf4fa5dbfbfd58f670ff0acd531cfbf35a46706a066ca8ad8a1ad11c23ff",
+        "lifecycle:LC-177": "6ae2668fbe5597ff14c6ea6f220957825c9a1ea6c066f549264e6149f6ff4c56",
+        "feddev-20261130:uottawa-innovation-hub": "6179e947290c2d3ef043f6e074874bcf720d03a78711bac9704318afb647929f",
+        "corporate:hitachi-guelph-fleet-manufacturing": "c3c3cdac9fc2184f08cc7c6a303066decc4702063f8d3d241f4996d19175570e"
+      }
     }
   ],
   "revoked_record_ids": []

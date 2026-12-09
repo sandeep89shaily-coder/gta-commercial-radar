@@ -1,0 +1,76 @@
+{
+  "reviewed_at": "2026-12-09T18:14:50-05:00",
+  "kind": "Original factual summaries from saved December 9 batches 21, 33, 36, 44, 46; baseline comparison. No source text or imagery copied.",
+  "records": [
+    {
+      "id": "lifecycle:LC-105",
+      "publisher": "Infrastructure Ontario",
+      "source_url": "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+      "contact_source_url": "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/runnymede-healthcare-centre-ptsi-centre-of-excellence-first-responders-caledon-recovery-centre/",
+      "historical_source_url": "https://www-prod.infrastructureontario.ca/en/news-and-media/news/runnymede-healthcare-centre-ptsi-centre/request-for-qualifications-issued-runnymede-healthcare-ptsi-centre-of-excellence/",
+      "rights_url": "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+      "independent_source_url": "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/runnymede-healthcare-centre-ptsi-centre-of-excellence-first-responders-caledon-recovery-centre/",
+      "observations": [
+        "Active procurement in November market update; RFP forecast, not confirmed issued.",
+        "A shared qualification process covers Caledon and Toronto. The Caledon scope is a residential treatment facility with approximately 40 beds. Infrastructure Ontario's November market update moves Caledon from pre-procurement to active procurement, with design/construction estimated below CAD 200 million, RFP forecast October–December 2026 and contract execution forecast July–September 2027. The project-specific page still lists the June 30 RFQ; actual RFP issuance and shortlist remain unverified."
+      ],
+      "verification_limitation": "Saved research source checked; no newly confirmed supplier award, procurement authority or open package. Forecasts and secondary reporting are qualified."
+    },
+    {
+      "id": "lifecycle:LC-162",
+      "publisher": "Neoen",
+      "source_url": "https://canada.neoen.com/eagle-lake-power-reserve/",
+      "contact_source_url": "https://canada.neoen.com/eagle-lake-power-reserve/",
+      "historical_source_url": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/capacity/LT2c-1-20260702-Public-Result-Table-With-Individual-Prices.pdf",
+      "rights_url": "https://canada.neoen.com/eagle-lake-power-reserve/",
+      "independent_source_url": null,
+      "observations": [
+        "December consultation materials published; permitting remains underway.",
+        "IESO lists 190 MW contracted with 50% Eagle Lake First Nation participation; Neoen proposes 200 MW / 1,600 MWh. The developer posted December 8 First Nation meeting boards on December 9. A separate public meeting was scheduled December 9; attendance and outcome are unverified. Permitting continues; the owner forecasts up to 150 peak construction jobs. No equipment or EPC award established."
+      ],
+      "verification_limitation": "Saved research source checked; no newly confirmed supplier award, procurement authority or open package. Forecasts and secondary reporting are qualified."
+    },
+    {
+      "id": "lifecycle:LC-177",
+      "publisher": "Ontario Energy Board",
+      "source_url": "https://www.rds.oeb.ca/CMWebDrawer/Record?pageSize=400&q=CaseNumber%3DEB-2026-0208&sortBy=recRegisteredOn-",
+      "contact_source_url": "https://www.hydroone.com/about/suppliers",
+      "historical_source_url": "https://oeb.ca/applications/applications-oeb/current-major-applications/eb-2026-0208",
+      "rights_url": "https://www.rds.oeb.ca/CMWebDrawer/Record?pageSize=400&q=CaseNumber%3DEB-2026-0208&sortBy=recRegisteredOn-",
+      "independent_source_url": "https://www.hydroone.com/about/corporate-information/major-projects/north-shore-link",
+      "observations": [
+        "OEB docket records December 3 interrogatory responses; approval pending.",
+        "Applicants filed for leave to construct September 11 for approximately 105 km of new 230 kV double-circuit line and station upgrades. After the October 2 hearing notice, the OEB docket records applicant interrogatory responses filed December 3. January 2027 submissions are scheduled; an inconsistent procedural date is not relied upon. Leave to construct has not been established. Hydro One anticipates construction in 2027 and service in 2029, conditional on approvals."
+      ],
+      "verification_limitation": "Saved research source checked; no newly confirmed supplier award, procurement authority or open package. Forecasts and secondary reporting are qualified."
+    },
+    {
+      "id": "feddev-20261130:uottawa-innovation-hub",
+      "publisher": "University of Ottawa",
+      "source_url": "https://www.uottawa.ca/faculty-medicine/news-all/university-ottawa-receives-48-million-investment-government-canada-advance-innovation",
+      "contact_source_url": "https://www.uottawa.ca/research-innovation/ottawa-health-innovation-hub",
+      "historical_source_url": "https://www.uottawa.ca/faculty-health-sciences/news-all/university-ottawa-receives-48-million-investment-government-canada-advance-innovation",
+      "rights_url": "https://www.uottawa.ca/faculty-medicine/news-all/university-ottawa-receives-48-million-investment-government-canada-advance-innovation",
+      "independent_source_url": "https://www.uottawa.ca/research-innovation/ottawa-health-innovation-hub",
+      "observations": [
+        "Early 2027 tenant move-ins and mid-April opening planned; eight private wet labs.",
+        "The university announced a hub with shared scientific equipment and incubation space in the Advanced Medical Research Centre. The federal backgrounder lists CAD 10.51 million in total hub project cost, including CAD 4.8 million federal support. December 1 university information identifies early 2027 tenant move-ins, planned mid-April opening and eight private wet labs plus shared equipment. The hub is distinct from the host building capital project. Ignite applications close December 10; these are not supplier bids."
+      ],
+      "verification_limitation": "Saved research source checked; no newly confirmed supplier award, procurement authority or open package. Forecasts and secondary reporting are qualified."
+    },
+    {
+      "id": "corporate:hitachi-guelph-fleet-manufacturing",
+      "publisher": "Unifor",
+      "source_url": "https://www.unifor.org/news/all-news/unifor-members-guelph-build-40-haul-trucks-quebec-mine",
+      "contact_source_url": "https://www.hitachicm.com/global/en/global-network/",
+      "historical_source_url": "https://news.ontario.ca/en/release/1008366/ontario_welcomes_455_million_investment_to_reshore_mining_truck_manufacturing",
+      "rights_url": "https://www.unifor.org/news/all-news/unifor-members-guelph-build-40-haul-trucks-quebec-mine",
+      "independent_source_url": "https://www.guelphtoday.com/local-news/455m-contract-will-see-guelphs-hitachi-plant-workforce-double-13096508",
+      "observations": [
+        "40-truck manufacturing confirmed; specialized equipment expected, no building expansion confirmed.",
+        "The Troilus fleet framework calls for 40 haul trucks and four shovels, with Guelph manufacturing the trucks, Ontario steel sourcing and Wajax fleet support. Unifor confirmed the 40-truck work December 8. December 4 local reporting cites specialized equipment to be brought in but no planned building expansion. CAD 455 million refers to the Quebec mine fleet agreement, not Guelph plant capex. Equipment vendors and purchasing packages remain unidentified."
+      ],
+      "verification_limitation": "Saved research source checked; no newly confirmed supplier award, procurement authority or open package. Forecasts and secondary reporting are qualified."
+    }
+  ]
+}
