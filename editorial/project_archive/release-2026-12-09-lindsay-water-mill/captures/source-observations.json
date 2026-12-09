@@ -1,0 +1,24 @@
+{
+  "capture_type": "Original factual observations from municipal pages, not reproduced source documents",
+  "captured_at": "2026-12-09T13:05:55-05:00",
+  "observations": [
+    {
+      "id": "lifecycle:LC-316",
+      "source": "https://www.kawarthalakes.ca/government-administration/major-projects/lindsay/",
+      "date": "2026-07-31",
+      "scope": "Study covers existing Lindsay treatment plant, Verulam Road elevated tank, Thornhill Road reservoir and pumping station, Oakwood reservoir and booster station, and potential new northwest Lindsay elevated tank. Associated Engineering is represented on the project team. The study evaluates treatment, storage and pumping capacity to serve growth through 2051. No preferred capacity, budget or construction award is established.",
+      "stage": "Schedule C environmental assessment commenced; preferred design and construction unverified",
+      "contact_source": "https://www.kawarthalakes.ca/news-and-notices/posts/kawartha-lakes-begins-environmental-assessment-for-future-lindsay-water-system-improvements/",
+      "limitation": "Official project milestone; design outcomes, procurement and future contract awards unverified."
+    },
+    {
+      "id": "lifecycle:LC-317",
+      "source": "https://www.kawarthalakes.ca/government-administration/major-projects/lindsay/",
+      "date": "2026-11-10",
+      "scope": "City retained KSGS Engineering Corp for detailed design of full road reconstruction between Durham Street and Ridout Street. Scope includes storm sewers, curb and gutter, sidewalks and right-of-way grading to preserve property drainage. Public information centre scheduled December 9 from 5 to 7 pm. Construction contract, quantities and budget not verified.",
+      "stage": "Detailed design underway; public consultation scheduled December 9, 2026",
+      "contact_source": "https://www.kawarthalakes.ca/government-administration/major-projects/lindsay/",
+      "limitation": "Official project milestone; design outcomes, procurement and future contract awards unverified."
+    }
+  ]
+}

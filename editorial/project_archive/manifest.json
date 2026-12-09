@@ -513,6 +513,15 @@
         "lifecycle:LC-314": "3480ddd49893b73ec2468d976d3c23a706744d694b4ec0e1e7706b9ac7d4eb65",
         "lifecycle:LC-315": "f7904696749ab5c8aa4bbb70089a7f6a39fb1342246ba582b6e4afbc9641af0a"
       }
+    },
+    {
+      "snapshot": "release-2026-12-09-lindsay-water-mill",
+      "archive_approved_on": "2026-12-09",
+      "archive_reviewer": "ComIntel AI-assisted source review for operator-requested publication",
+      "record_digests": {
+        "lifecycle:LC-316": "bcfd34c910c2778c3fc096cc6fa9b9517566d7e8f9517a042732ae637059ec43",
+        "lifecycle:LC-317": "ad1276491951397c62cb7337a333928e1e7dee32f33ee56c981dc28b61195953"
+      }
     }
   ],
   "revoked_record_ids": []

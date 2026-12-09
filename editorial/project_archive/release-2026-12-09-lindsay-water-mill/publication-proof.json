@@ -1,0 +1,83 @@
+{
+  "lifecycle:LC-316": {
+    "record_sha256": "bcfd34c910c2778c3fc096cc6fa9b9517566d7e8f9517a042732ae637059ec43",
+    "publisher": "City of Kawartha Lakes",
+    "capture_file": "captures/source-observations.json",
+    "capture_sha256": "db14aed524a69fdda86d09877fe2160356df34166428c9b8c097c756451914f7",
+    "captured_at": "2026-12-09T13:05:55-05:00",
+    "approved_at": "2026-12-09T13:05:55-05:00",
+    "stage_as_of": "2026-07-31",
+    "reviewer": "ComIntel AI-assisted source review for operator-requested lifecycle publication",
+    "rights_basis": "Original factual summary and source link; no tender or planning document reproduced.",
+    "rights_url": "https://www.kawarthalakes.ca/government-administration/major-projects/lindsay/",
+    "independent_source_url": "https://www.kawarthalakes.ca/news-and-notices/posts/kawartha-lakes-begins-environmental-assessment-for-future-lindsay-water-system-improvements/",
+    "verification_limitation": "Official milestone verified, project contacts labelled by role, current award and purchasing authority not established.",
+    "reviewed_claims": {
+      "source_url": "https://www.kawarthalakes.ca/government-administration/major-projects/lindsay/",
+      "source_project_id": "Lindsay Water System Capacity Expansion Schedule C MCEA",
+      "address": "Lindsay and Oakwood, Ontario; multiple water infrastructure sites",
+      "scope": "Study covers existing Lindsay treatment plant, Verulam Road elevated tank, Thornhill Road reservoir and pumping station, Oakwood reservoir and booster station, and potential new northwest Lindsay elevated tank. Associated Engineering is represented on the project team. The study evaluates treatment, storage and pumping capacity to serve growth through 2051. No preferred capacity, budget or construction award is established.",
+      "source_date": "2026-07-31",
+      "date_basis": "Municipal project page lists July 31, 2026 notice of commencement; August 17 municipal news confirms study.",
+      "stage": "Schedule C environmental assessment commenced; preferred design and construction unverified",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    "metrics_reviewed": {
+      "project_value_cad": null,
+      "project_value_basis": null,
+      "construction_cost_estimate_cad": null,
+      "construction_cost_basis": null,
+      "project_area_sqft_min": null,
+      "project_area_basis": null,
+      "building_area_sqm": null,
+      "building_area_basis": null,
+      "design_capacity_lpd": null,
+      "design_capacity_basis": null,
+      "equipment_quantity_summary": null,
+      "procurement_value_status": "No verified open downstream procurement package or remaining procurement budget.",
+      "dwelling_units": null,
+      "commercial_area_sqm": null
+    }
+  },
+  "lifecycle:LC-317": {
+    "record_sha256": "ad1276491951397c62cb7337a333928e1e7dee32f33ee56c981dc28b61195953",
+    "publisher": "City of Kawartha Lakes",
+    "capture_file": "captures/source-observations.json",
+    "capture_sha256": "db14aed524a69fdda86d09877fe2160356df34166428c9b8c097c756451914f7",
+    "captured_at": "2026-12-09T13:05:55-05:00",
+    "approved_at": "2026-12-09T13:05:55-05:00",
+    "stage_as_of": "2026-11-10",
+    "reviewer": "ComIntel AI-assisted source review for operator-requested lifecycle publication",
+    "rights_basis": "Original factual summary and source link; no tender or planning document reproduced.",
+    "rights_url": "https://www.kawarthalakes.ca/government-administration/major-projects/lindsay/",
+    "verification_limitation": "Official milestone verified, project contacts labelled by role, current award and purchasing authority not established.",
+    "reviewed_claims": {
+      "source_url": "https://www.kawarthalakes.ca/government-administration/major-projects/lindsay/",
+      "source_project_id": "Mill Street Reconstruction Lindsay",
+      "address": "Mill Street between Durham Street and Ridout Street, Lindsay, Ontario",
+      "scope": "City retained KSGS Engineering Corp for detailed design of full road reconstruction between Durham Street and Ridout Street. Scope includes storm sewers, curb and gutter, sidewalks and right-of-way grading to preserve property drainage. Public information centre scheduled December 9 from 5 to 7 pm. Construction contract, quantities and budget not verified.",
+      "source_date": "2026-11-10",
+      "date_basis": "Municipal notice of public information centre dated November 10, 2026.",
+      "stage": "Detailed design underway; public consultation scheduled December 9, 2026",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    "metrics_reviewed": {
+      "project_value_cad": null,
+      "project_value_basis": null,
+      "construction_cost_estimate_cad": null,
+      "construction_cost_basis": null,
+      "project_area_sqft_min": null,
+      "project_area_basis": null,
+      "building_area_sqm": null,
+      "building_area_basis": null,
+      "design_capacity_lpd": null,
+      "design_capacity_basis": null,
+      "equipment_quantity_summary": null,
+      "procurement_value_status": "No verified open downstream procurement package or remaining procurement budget.",
+      "dwelling_units": null,
+      "commercial_area_sqm": null
+    }
+  }
+}
