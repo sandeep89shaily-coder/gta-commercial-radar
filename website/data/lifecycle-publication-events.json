@@ -105,6 +105,27 @@
       "kind": "updated",
       "published_at": "2026-12-09T18:14:50-05:00",
       "summary": "40-truck manufacturing confirmed; specialized equipment expected, no building expansion confirmed."
+    },
+    {
+      "project_id": "LC-001",
+      "record_id": "lifecycle:LC-001",
+      "kind": "updated",
+      "published_at": "2026-12-09T18:24:00-05:00",
+      "summary": "December 4 union notice reports parts supply constraints and a conditional December 19 production shift; no specific new purchase orders verified."
+    },
+    {
+      "project_id": "LC-006",
+      "record_id": "lifecycle:LC-006",
+      "kind": "updated",
+      "published_at": "2026-12-09T18:24:00-05:00",
+      "summary": "December 7 council approval of Algoma Steel partnership reported December 8; HOPA land lease anticipated in January, not executed."
+    },
+    {
+      "project_id": "LC-014",
+      "record_id": "lifecycle:LC-014",
+      "kind": "updated",
+      "published_at": "2026-12-09T18:24:00-05:00",
+      "summary": "Historical profile enrichment: November 19 agreement with ITM for lutetium-177 supply; value and volume undisclosed, not open procurement."
     }
   ]
 }
