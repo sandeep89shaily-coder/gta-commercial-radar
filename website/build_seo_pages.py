@@ -387,6 +387,29 @@ def generate(out, today=None):
         matched=[r for r in rows if r["city"].casefold()==city.casefold()]
         archived = [r for r in historical_rows if r["city"].casefold() == city.casefold()] if not matched else []
         body=f'<p class="seo-eyebrow">ONTARIO MUNICIPAL RESEARCH</p><h1>{esc(title)}</h1><p class="seo-lead">{esc(guide)}</p><h2>What we research in {esc(city)}</h2><p>ComIntel reviews public commercial and industrial records where available, including relevant development, permit, procurement and regulatory notices. Coverage depends on source availability; this is not a comprehensive list of every active project.</p>{market_research(matched, archived)}<p>{link("project-lifecycles.html","Explore longer-term project lifecycles")} · {link("project-archive.html","Browse historical project records")}</p><p>{link("opportunities.html","Explore the full opportunity map")} · {link("request-sample.html","Request a sample report")}</p><h2>Research guides</h2><ul class="seo-links">{guide_links}</ul><h2>Research by trade</h2><ul class="seo-links">{sector_links}</ul>'
+        if key == "mississauga":
+            featured_ids = (
+                "feddev-peel-20261204:piston-automotive",
+                "feddev-peel-20261204:mtd-metro",
+                "ontario-ero:026-1250",
+            )
+            local = {r["id"]: r for r in archive_rows if r["city"].casefold() == key}
+            profiles = []
+            for record_id in featured_ids:
+                if record_id not in local:
+                    continue
+                r = local[record_id]
+                profiles.append(
+                    f'<article class="seo-card"><h3>{link(project_path(r), r["company"] + " — " + r["title"])}</h3>'
+                    f'<p>{esc(r["address"])}</p><p>{esc(r["scope"])}</p>'
+                    f'<p>{esc(r["source_date"])} · {esc(r["stage"])}</p></article>'
+                )
+            if profiles:
+                section = ('<h2>Mississauga industrial construction and plant expansions</h2>'
+                           '<p>Follow facility announcements, factory upgrades and regulatory applications. '
+                           'Each profile links to the public record behind the milestone.</p>'
+                           '<div class="seo-grid">' + "".join(profiles) + '</div>')
+                body = body.replace("<h2>What we research", section + "<h2>What we research", 1)
         write(path,title,guide,body,[("","Home"),("research.html","Research directory"),(path,city)])
     archive_body = '<p class="seo-eyebrow">DATED ONTARIO RESEARCH</p><h1>Ontario project research archive</h1><p>Historical source-linked records, not a list of open bids or current supplier opportunities. Dates and stages refer to the original research; verify current status before acting.</p><h2>Historical project briefs</h2>' + (cards(historical_rows) if historical_rows else "<p>No historical records currently approved for display.</p>") + '<p>' + link("opportunities.html","Browse current opportunities") + '</p>'
     write("project-archive.html","Ontario industrial and commercial project research archive","Browse historical, source-linked Ontario industrial and commercial project intelligence. Archived research does not indicate open bids or current buying activity.",archive_body,[("","Home"),("research.html","Research directory"),("project-archive.html","Project archive")])
