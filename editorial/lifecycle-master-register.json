@@ -5,16 +5,16 @@
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 86,
-    "consolidated_register": 317,
+    "added_project_identities": 90,
+    "consolidated_register": 321,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 317,
+    "projects_with_linked_public_records": 321,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 356,
+    "unique_public_records": 360,
     "dispositions": {
       "linked_existing_project": 232,
       "procurement_record_not_counted": 35,
-      "new_project_identity": 86,
+      "new_project_identity": 90,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -2873,6 +2873,42 @@
       "public_record_ids": [
         "lifecycle:LC-317"
       ]
+    },
+    {
+      "id": "LC-318",
+      "name": "Hamilton-Oshawa Port Authority / Canada Clean Fuels — Port Colborne marine biofuel terminal environmental assessment",
+      "location": "Port Colborne",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-318"
+      ]
+    },
+    {
+      "id": "LC-319",
+      "name": "Allied Marine & Industrial Inc. — Port Colborne marine repair facility expansion and equipment modernization",
+      "location": "Port Colborne",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-319"
+      ]
+    },
+    {
+      "id": "LC-320",
+      "name": "Amrize Canada Inc. (formerly Lafarge Canada Inc.) — Uxbridge pit rehabilitation site plan approval",
+      "location": "Uxbridge",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-320"
+      ]
+    },
+    {
+      "id": "LC-321",
+      "name": "SASE Aggregates Ltd. — Uxbridge integrated aggregate site rehabilitation proposal",
+      "location": "Uxbridge",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-321"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -4618,6 +4654,26 @@
       "status": "new_project_identity",
       "project_id": "LC-317",
       "basis": "Distinct named municipal project with dated public milestone; project names and archive identifiers screened."
+    },
+    "lifecycle:LC-318": {
+      "status": "new_project_identity",
+      "project_id": "LC-318",
+      "basis": "Distinct named project and official source milestone, name and identifier screening."
+    },
+    "lifecycle:LC-319": {
+      "status": "new_project_identity",
+      "project_id": "LC-319",
+      "basis": "Distinct named project and official source milestone, name and identifier screening."
+    },
+    "lifecycle:LC-320": {
+      "status": "new_project_identity",
+      "project_id": "LC-320",
+      "basis": "Distinct named project and official source milestone, name and identifier screening."
+    },
+    "lifecycle:LC-321": {
+      "status": "new_project_identity",
+      "project_id": "LC-321",
+      "basis": "Distinct named project and official source milestone, name and identifier screening."
     }
   }
 }

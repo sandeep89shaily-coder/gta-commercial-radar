@@ -522,6 +522,17 @@
         "lifecycle:LC-316": "bcfd34c910c2778c3fc096cc6fa9b9517566d7e8f9517a042732ae637059ec43",
         "lifecycle:LC-317": "ad1276491951397c62cb7337a333928e1e7dee32f33ee56c981dc28b61195953"
       }
+    },
+    {
+      "snapshot": "release-2026-12-09-marine-and-rehabilitation",
+      "archive_approved_on": "2026-12-09",
+      "archive_reviewer": "ComIntel AI-assisted source review",
+      "record_digests": {
+        "lifecycle:LC-318": "4badfdf7c5c26ceccf6ebe9070e3bc4584a53320a139baec2923a9028ce00fa0",
+        "lifecycle:LC-319": "468af84d35e137165560f8ee7c7a52f47912ed5c79d700385c49892f7dcaae51",
+        "lifecycle:LC-320": "1cb4280d92f2994e21a0ac1e3ba4ca3155befff90ea6b6d7b98470fb5b12cd0f",
+        "lifecycle:LC-321": "3c98634a03059b5e7a492dc9775d5df85c86631d961bf7ff47267614df10c91a"
+      }
     }
   ],
   "revoked_record_ids": []
