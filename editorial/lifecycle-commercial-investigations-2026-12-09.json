@@ -1,0 +1,257 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-09",
+  "status": "internal_lifecycle_investigation",
+  "publication_authorized": false,
+  "duplicate_review": "Name-based screening of 311 identities found no match; full alias and parcel review needed before assigning IDs.",
+  "records": [
+    {
+      "candidate_key": "brampton:storytime-ace",
+      "company": "Storytime Developments / Fiera Real Estate",
+      "address": "Ace Drive, adjacent to Mayfield Auto Mall, Brampton",
+      "stage": "Land acquisition announced; planned sales and construction",
+      "source_date": "2026-09-25",
+      "date_basis": "Dated Connect CRE interview; developer's social announcement date not independently established",
+      "milestones": [
+        {
+          "date": "2026-09-25",
+          "event": "Acquisition and pre-sales preparation reported in developer interview"
+        },
+        {
+          "date": "2027-Q1",
+          "event": "Developer targets sales launch",
+          "planned": true
+        },
+        {
+          "date": "2027-Q3",
+          "event": "Developer anticipates construction start",
+          "planned": true
+        },
+        {
+          "date": "2028-Q3",
+          "event": "Developer targets completion",
+          "planned": true
+        }
+      ],
+      "scope": "Approximately six acres, 100000 square feet, around 40 small industrial condominium units. Fiera Canadian Built Opportunities Fund is partner. No confirmed purchase price or capital budget.",
+      "participants": [
+        {
+          "name": "Josh Marlowe",
+          "role": "Managing partner, Storytime Developments"
+        },
+        {
+          "name": "John Powell",
+          "role": "Colliers transaction adviser acknowledged by developer"
+        }
+      ],
+      "prospective_packages": [
+        "Civil works",
+        "Precast and structural systems",
+        "Roofing",
+        "Electrical distribution",
+        "HVAC",
+        "Loading doors",
+        "Fire protection"
+      ],
+      "contact": {
+        "name": "Josh Marlowe",
+        "role": "Managing partner; direct public project phone/email not verified",
+        "url": "https://www.linkedin.com/posts/storytime-developments_storytime-developments-is-pleased-to-announce-activity-7505277309105369089-G9xm"
+      },
+      "sources": [
+        "https://www.linkedin.com/posts/storytime-developments_storytime-developments-is-pleased-to-announce-activity-7505277309105369089-G9xm",
+        "https://www.connectcre.ca/stories/ace-brampton-targets-small-businesses-seeking-industrial-ownership/"
+      ],
+      "next": "Confirm parcel and planning application, design consultants, sales milestones and contractor procurement. Do not confuse with the larger Berkshire Axis site or completed 100 Ace Drive asset."
+    },
+    {
+      "candidate_key": "mississauga:beedie-octave",
+      "company": "Beedie",
+      "address": "770 Southdown Road, Mississauga",
+      "stage": "Developer markets as move-in ready; actual completion and occupancy certificates unverified",
+      "source_date": null,
+      "date_basis": "Undated developer listing accessed 2026-12-09; not original milestone date",
+      "scope": "Eight industrial units totaling 144470 square feet; 32 ft clear height, precast, dock and grade loading, mezzanine, 200 A at 600/347 V per unit, LED, gas unit heaters, ESFR sprinklers. Developer's current listing says move-in ready.",
+      "participants": [
+        {
+          "name": "Tony Drivas",
+          "role": "Sales representative",
+          "phone": "647-981-3597"
+        },
+        {
+          "name": "Alex Cord",
+          "role": "Sales representative",
+          "phone": "416-937-0437"
+        },
+        {
+          "name": "Jasper Arnoldi",
+          "role": "Sales representative",
+          "phone": "416-620-2824"
+        }
+      ],
+      "prospective_packages": [
+        "Tenant-specific fit-outs",
+        "Racking",
+        "Electrical and process equipment upgrades",
+        "Maintenance"
+      ],
+      "contact": {
+        "name": "Tony Drivas",
+        "phone": "647-981-3597",
+        "role": "Sales, not verified purchasing authority",
+        "email": null,
+        "url": "https://www.beedie.ca/industrial-real-estate/octave-by-beedie-for-sale-mississauga/"
+      },
+      "sources": [
+        "https://www.beedie.ca/industrial-real-estate/octave-by-beedie-for-sale-mississauga/",
+        "https://www.octavebybeedie.com/"
+      ],
+      "next": "Verify actual occupancy and incoming occupants; monitor tenant permits. Do not advertise shell construction procurement as open."
+    },
+    {
+      "candidate_key": "toronto:amexon-ferrand",
+      "company": "Amexon Property Management Inc.",
+      "address": "250 Ferrand Drive, Toronto",
+      "stage": "Zoning bylaw passed; current site-plan and construction status unverified",
+      "source_date": "2026-04-13",
+      "date_basis": "Dated municipal notice of passing",
+      "milestones": [
+        {
+          "date": "2025-02-27",
+          "event": "Pre-application consultation"
+        },
+        {
+          "date": "2025-05-12",
+          "event": "Application submitted, according to report narrative; data sheet lists April 7 receipt"
+        },
+        {
+          "date": "2025-05-21",
+          "event": "Application deemed complete"
+        },
+        {
+          "date": "2026-01-30",
+          "event": "Decision report recommends approval"
+        },
+        {
+          "date": "2026-03-26",
+          "event": "Bylaw 212-2026 passed"
+        },
+        {
+          "date": "2026-04-30",
+          "event": "Stated appeal deadline; appeal outcome not verified"
+        }
+      ],
+      "scope": "Office conversion to 331 rental units; 23997 square metres total proposed GFA, 112 square metres nonresidential cafe. Existing building footprint and height retained, upper floor split. Parking structure demolition proposed. City engineering review found existing municipal services adequate.",
+      "participants": [
+        {
+          "name": "Gagnon Walker Domes Ltd.",
+          "role": "Planning applicant"
+        },
+        {
+          "name": "CORE Architects",
+          "role": "Architect reported by RENX and UrbanToronto; not listed in city data sheet"
+        },
+        {
+          "name": "II BY IV DESIGN",
+          "role": "Interior design reported by RENX"
+        }
+      ],
+      "prospective_packages": [
+        "Interior demolition",
+        "HVAC",
+        "Plumbing",
+        "Electrical",
+        "Fire protection",
+        "Interior finishes"
+      ],
+      "contact": {
+        "name": "Mina Rahimi",
+        "role": "Municipal planning information contact, not purchaser",
+        "phone": "416-392-2533",
+        "email": "Mina.Rahimi@toronto.ca",
+        "url": "https://secure.toronto.ca/nm/api/individual/notice/7346.do"
+      },
+      "owner_contact": {
+        "email": "contactus@amexon.com",
+        "url": "https://amexon.com/property-management/",
+        "role": "General owner contact"
+      },
+      "sources": [
+        "https://secure.toronto.ca/nm/api/individual/notice/7346.do",
+        "https://www.toronto.ca/legdocs/mmis/2026/ny/bgrd/backgroundfile-284257.pdf",
+        "https://secure.toronto.ca/council/agenda-item.do?item=2026.NY30.2",
+        "https://renx.ca/index.php/amexon-converting-toronto-office-building-to-loft-style-residences"
+      ],
+      "next": "Verify latest permits, GC, mechanical and electrical specifications, packages and buying authority."
+    },
+    {
+      "candidate_key": "toronto:nyh-food-hub",
+      "company": "North York Harvest Food Bank",
+      "address": "4050 Chesswood Drive, Toronto",
+      "stage": "Construction contracts signed and September construction progress documented; opening not verified",
+      "source_date": "2026-09-28",
+      "date_basis": "Dated operator progress report",
+      "milestones": [
+        {
+          "date": "2025-08-08",
+          "event": "Future warehouse presented at anniversary event"
+        },
+        {
+          "date": "2026-05-28",
+          "event": "Operator announced construction contracts signed"
+        },
+        {
+          "date": "2026-06",
+          "event": "Groundbreaking per July executive update"
+        },
+        {
+          "date": "2026-07-30",
+          "event": "Construction underway; plumbing installation reported"
+        },
+        {
+          "date": "2026-09-28",
+          "event": "Insulated refrigerated enclosure, skylights and office framing reported"
+        }
+      ],
+      "scope": "30,000 square foot food distribution hub including 5,000 square foot refrigerated space. Operator campaign page states $8 million goal and $5.5 million raised at access date; campaign goal is not verified contract budget. Municipal council conditional guarantee decision is not proof of funding disbursement.",
+      "participants": [
+        {
+          "name": "Ryan Noble",
+          "role": "Executive director"
+        },
+        {
+          "name": "Natasha Bowes",
+          "role": "Director of Development and Marketing, public project inquiry contact"
+        }
+      ],
+      "prospective_packages": [
+        "Refrigeration service",
+        "Warehouse equipment and racking",
+        "Material handling maintenance",
+        "Facility maintenance"
+      ],
+      "contact": {
+        "name": "Natasha Bowes",
+        "role": "Project inquiry, not verified purchaser",
+        "phone": "437-249-2036",
+        "email": "natasha@northyorkharvest.com",
+        "url": "https://northyorkharvest.com/community/"
+      },
+      "sources": [
+        "https://northyorkharvest.com/virtual-tour/",
+        "https://northyorkharvest.com/ed-message-food-security/",
+        "https://northyorkharvest.com/july-hub-update/",
+        "https://northyorkharvest.com/september-hub-update/",
+        "https://northyorkharvest.com/community/",
+        "https://secure.toronto.ca/council/agenda-item.do?item=2025.EC25.1"
+      ],
+      "next": "Confirm commissioning and operational start, construction contractor, refrigeration supplier and maintenance agreements."
+    }
+  ],
+  "held": [
+    {
+      "candidate": "383 Orenda Road",
+      "reason": "No reliable current source corroborating collector renovation; avoid confusion with other Orenda Road sites."
+    }
+  ]
+}
