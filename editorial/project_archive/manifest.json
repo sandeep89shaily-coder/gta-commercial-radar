@@ -610,6 +610,16 @@
         "feddev-20261130:uottawa-innovation-hub": "6179e947290c2d3ef043f6e074874bcf720d03a78711bac9704318afb647929f",
         "corporate:hitachi-guelph-fleet-manufacturing": "c3c3cdac9fc2184f08cc7c6a303066decc4702063f8d3d241f4996d19175570e"
       }
+    },
+    {
+      "snapshot": "release-2026-12-09-reconciled-refresh-wave4",
+      "archive_approved_on": "2026-12-09",
+      "archive_reviewer": "ComIntel AI-assisted source review; operator authorized publication",
+      "record_digests": {
+        "lifecycle:LC-001": "d992960188364de38f83b468fd38bc2ede71501283fae2a292da3a3646038d06",
+        "lifecycle:LC-006": "f1440c84916a0f7c01ab6311187bc33c905f2cf1530501c765e1d02410312196",
+        "lifecycle:LC-014": "1ff9e95a3d7ef5e45475255a86612f17cefe40efb94a1f71405022296b88e2c0"
+      }
     }
   ],
   "revoked_record_ids": []
