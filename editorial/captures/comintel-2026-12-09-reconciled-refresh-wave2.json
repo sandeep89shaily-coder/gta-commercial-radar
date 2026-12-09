@@ -1,0 +1,78 @@
+{
+  "reviewed_at": "2026-12-09T18:09:26-05:00",
+  "kind": "Factual observations from saved source-reviewed December 9 wave2 draft; no source text or imagery copied.",
+  "records": [
+    {
+      "id": "lifecycle:LC-191",
+      "publisher": "Mayfair Gold",
+      "source_url": "https://mayfairgold.ca/news-investors/mayfair-gold-closes-40-3-million-public-offering/",
+      "contact_source_url": "https://mayfairgold.ca/contact/",
+      "historical_source_url": "https://mayfairgold.ca/news-investors/mayfair-golds-fenn-gib-gold-project-designated-under-ontarios-one-project-one-process-streamlined-permitting-framework/",
+      "rights_url": "https://mayfairgold.ca/news-investors/mayfair-gold-closes-40-3-million-public-offering/",
+      "observations": [
+        "Mayfair reports closing a CAD 40.3 million gross public offering on December 1 to advance toward an investment decision. This is not full project financing or construction sanction."
+      ],
+      "verification_limitation": "Source reviewed in saved draft; no new supplier award or purchase authority verified."
+    },
+    {
+      "id": "lifecycle:LC-101",
+      "publisher": "Metrolinx",
+      "source_url": "https://www.metrolinx.com/en/news/final-tunnel-boring-machine-arrives-for-yonge-north-subway-extension",
+      "contact_source_url": "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline",
+      "historical_source_url": "https://www.infrastructureontario.ca/en/news-and-media/news/yonge-north-subway-extension-stations-rail-and-systems/request-for-proposals-closed-for-the-yonge-north-subway-extension-stations-rail-and-systems-contract/",
+      "rights_url": "https://www.metrolinx.com/en/news/final-tunnel-boring-machine-arrives-for-yonge-north-subway-extension",
+      "observations": [
+        "Metrolinx reports delivery of the second tunnel-boring machine in Markham on December 8, with assembly and shaft support installations underway. This is the advance tunnel contract, not an award of the three stations, rail and systems packages."
+      ],
+      "verification_limitation": "Source reviewed in saved draft; no new supplier award or purchase authority verified."
+    },
+    {
+      "id": "lifecycle:LC-150",
+      "publisher": "CarbonFree Kynoch",
+      "source_url": "https://carbonfreekynoch.com/",
+      "contact_source_url": "https://carbonfreekynoch.com/",
+      "historical_source_url": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf",
+      "rights_url": "https://carbonfreekynoch.com/",
+      "observations": [
+        "Developer materials reviewed December 9 describe a revised grid connection and schedule a third public meeting on December 16, 6–8 p.m., at Kynoch Community Hall. Original revision date and supplier awards are unconfirmed."
+      ],
+      "verification_limitation": "Source reviewed in saved draft; no new supplier award or purchase authority verified."
+    },
+    {
+      "id": "lifecycle:LC-183",
+      "publisher": "Hydro One Networks Inc.",
+      "source_url": "https://www.hydroone.com/about/corporate-information/major-projects/sudbury-barrie-transmission-line",
+      "contact_source_url": "https://www.hydroone.com/about/suppliers",
+      "historical_source_url": "https://www.hydroone.com/investorrelations/Reports/Hydro%20One%20Limited%203Q26%20Results.pdf",
+      "rights_url": "https://www.hydroone.com/about/corporate-information/major-projects/sudbury-barrie-transmission-line",
+      "observations": [
+        "Hydro One's schedule reviewed December 9 marks five December route consultations completed; Springwater December 10 and Oro-Medonte December 11 remain scheduled. Preferred route is projected for 2027, construction for 2029 and energization for 2032. No route approval or award established."
+      ],
+      "verification_limitation": "Source reviewed in saved draft; no new supplier award or purchase authority verified."
+    },
+    {
+      "id": "lifecycle:LC-115",
+      "publisher": "Muskoka Algonquin Healthcare",
+      "source_url": "https://www.mahc.ca/",
+      "contact_source_url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/",
+      "historical_source_url": "https://www-prod.infrastructureontario.ca/en/news-and-media/news/market-update/november-2026-market-update/",
+      "rights_url": "https://www.mahc.ca/",
+      "observations": [
+        "MAHC announced a CEO leadership transition December 8. This is a governance development; no capital award or changed construction schedule is established."
+      ],
+      "verification_limitation": "Source reviewed in saved draft; no new supplier award or purchase authority verified."
+    },
+    {
+      "id": "lifecycle:LC-126",
+      "publisher": "Mountainview / campaign participant",
+      "source_url": "https://www.mountainview.com/mountainviews-mark-basciano-and-dr-dan-patterson-to-champion-campaign-for-new-hotel-dieu-shaver-hospital",
+      "contact_source_url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/",
+      "historical_source_url": "https://www-prod.infrastructureontario.ca/en/news-and-media/news/market-update/november-2026-market-update/",
+      "rights_url": "https://www.mountainview.com/mountainviews-mark-basciano-and-dr-dan-patterson-to-champion-campaign-for-new-hotel-dieu-shaver-hospital",
+      "observations": [
+        "Campaign participant and local reporting identify fundraising co-chairs Mark Basciano and Dan Patterson. Design is expected in 2026–28, construction in 2029 and opening in 2033, subject to approvals and funding. Hospital confirmation of the schedule remains outstanding."
+      ],
+      "verification_limitation": "Source reviewed in saved draft; no new supplier award or purchase authority verified."
+    }
+  ]
+}
