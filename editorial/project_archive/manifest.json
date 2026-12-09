@@ -585,6 +585,19 @@
         "feddev-20261130:twin": "6729f1de9fbc61ef4dd8a803136be9da20a98e3f9797281f31714b1dea5343f5",
         "lifecycle:LC-328": "63dd4efe0a4823f2a2dd3d4051e54218bb2d0034f628ae32f17cba145d51cda6"
       }
+    },
+    {
+      "snapshot": "release-2026-12-09-reconciled-refresh-wave2",
+      "archive_approved_on": "2026-12-09",
+      "archive_reviewer": "ComIntel AI-assisted editorial review; operator authorized publication",
+      "record_digests": {
+        "lifecycle:LC-191": "d76b8a48c19e236e87fa31f919fe25cc481bf3af5e60607decf785fb386125d1",
+        "lifecycle:LC-101": "5e097f3a54139a8f3215feae17aced36979023fd9878fb769ab1f58c05b989a6",
+        "lifecycle:LC-150": "a21b5a4e10787b74f805d6a26ab92ac6435f8bef257287eec45c22225f4597a0",
+        "lifecycle:LC-183": "7d1b0bf32c19156c9eb071fb9695a4408cdb54136dedac84529e923e0ae3edd4",
+        "lifecycle:LC-115": "91f4d1a0948061ad2edb6bcac542021425c24ea609268ee61d9a91bb04920b31",
+        "lifecycle:LC-126": "a468df23cdde241be1474e3a28cbcc1323b7e9e23401f462c21cc082c7cc18fc"
+      }
     }
   ],
   "revoked_record_ids": []
