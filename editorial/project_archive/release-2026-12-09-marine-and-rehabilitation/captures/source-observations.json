@@ -1,0 +1,51 @@
+{
+  "capture_type": "Original factual observations from public source review, not reproduced documents",
+  "review_date": "2026-12-09",
+  "observations": [
+    {
+      "id": "lifecycle:LC-318",
+      "source": "https://iaac-aeic.gc.ca/050/evaluations/proj/90726",
+      "additional_sources": [
+        "https://www.hopaports.ca/two-transformative-projects-help-create-green-shipping-corridor-on-the-great-lakes/",
+        "https://www.canada.ca/en/transport-canada/news/2024/11/green-shipping-corridor-program---clean-ports-stream-contribution-funding-in-ontario.html"
+      ],
+      "date": "2026-11-12",
+      "scope": "Proposed three storage tanks, truck unloading and fuel transfer facilities, approximately 850 m pipeline to Wharf 16, containment, double-wall piping, leak monitoring, emergency shutoff and stormwater treatment. HOPA's 2024 announcement estimated a CAD 33 million project, 8 million litres of storage. Canada Clean Fuels is the intended operator. Transport Canada announced up to CAD 13,822,550 in funding in November 2024. Final design, procurement awards and construction authorization not established.",
+      "stage": "Federal lands environmental review in progress; comments close December 11",
+      "contact_source": "https://iaac-aeic.gc.ca/050/evaluations/proj/90726",
+      "limitation": "Official public milestone only; no specific procurement award or individual buyer verified."
+    },
+    {
+      "id": "lifecycle:LC-319",
+      "source": "https://allmind.com/allied-marine-industrial-receives-8-million-through-ontario-shipbuilding-grant-program/",
+      "additional_sources": [
+        "https://www.portcolborne.ca/government-news/news-notices/2026-07-08-ontario-investing-more-90-million-support-expanded"
+      ],
+      "date": "2026-07-08",
+      "scope": "Owner announced CAD 8 million in provincial grant funding for facility expansion, advanced equipment, clean fuel room, marine training simulator and workforce development. Bob Mitchell is founder and CEO. Project components and expansion are targeted for completion in fall 2027; actual award status and current construction schedule unverified.",
+      "stage": "Grant and expansion plans announced; completion targeted fall 2027",
+      "contact_source": "https://allmind.com/contact-us/",
+      "limitation": "Official public milestone only; no specific procurement award or individual buyer verified."
+    },
+    {
+      "id": "lifecycle:LC-320",
+      "source": "https://ero.ontario.ca/notice/019-9029",
+      "additional_sources": [],
+      "date": "2026-12-08",
+      "scope": "The provincial approval authorizes import of 1.7 million cubic metres of excess soil to restore the site's original grade. Proposal originally posted August 12, 2024. The approved quantity is not a guaranteed shipment or awarded contract. Current execution schedule is unverified.",
+      "stage": "Rehabilitation site plan amendment approved",
+      "contact_source": "https://ero.ontario.ca/notice/019-9029",
+      "limitation": "Official public milestone only; no specific procurement award or individual buyer verified."
+    },
+    {
+      "id": "lifecycle:LC-321",
+      "source": "https://ero.ontario.ca/notice/026-0855",
+      "additional_sources": [],
+      "date": "2026-08-28",
+      "scope": "Two adjoining pit rehabilitation plans propose excess soil imports of 1.6 million cubic metres for licence 6684 and 3.665 million for licence 625747. Final agricultural use proposed. No approval or delivery commitments verified.",
+      "stage": "Site plan amendment proposed; decision not posted",
+      "contact_source": "https://saseaggregateltd.weebly.com/contact.html",
+      "limitation": "Official public milestone only; no specific procurement award or individual buyer verified."
+    }
+  ]
+}
