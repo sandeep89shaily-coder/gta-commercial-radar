@@ -1,0 +1,43 @@
+{
+  "review_date": "2026-12-09",
+  "publication": false,
+  "completed_dossiers": 0,
+  "records": [
+    {
+      "id": "S-2689B-A-26",
+      "name": "Halton Hills No. 4 wastewater pumping station",
+      "owner": "Regional Municipality of Halton",
+      "stage": "Open general contractor prequalification",
+      "posted": "2026-11-18",
+      "closing": "2026-12-16T14:00:00-05:00",
+      "contact": {
+        "name": "Stella Chondrogiannis",
+        "email": "stella.chondrogiannis@halton.ca",
+        "verification": "secondary sources only",
+        "phone": null
+      },
+      "sources": [
+        "https://opportunities.bidsandtenders.com/?dir=DESC&page=2&pageSize=10&sort=BidHasFee&status=Open",
+        "https://bidscopeai.com/opportunities/67e17305-b2da-4ef1-a326-a1126295e3c1",
+        "https://tenderfabric.com/tenders/8562"
+      ],
+      "missing": [
+        "exact site",
+        "budget",
+        "equipment",
+        "award",
+        "primary buyer contact"
+      ],
+      "error": "URL https://haltonregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/99901a14-3199-4454-957c-f3b3af4af3b5 is not accessible via this tool.",
+      "decision": "hold; outside freshness window"
+    },
+    {
+      "id": "ont-120586",
+      "name": "Creg Quay water treatment plant rehabilitation",
+      "posted": "2026-12-08",
+      "closing": "2027-01-25T12:00:00-05:00",
+      "source": "https://everybid.ca/bids/creg-quay-water-treatment-plant-rehabilitation-01a25875-7917-757b-94d3-e7236b7cb3c5",
+      "decision": "hold; primary solicitation and buyer unverified"
+    }
+  ]
+}
