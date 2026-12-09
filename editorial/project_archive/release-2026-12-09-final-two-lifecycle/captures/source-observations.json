@@ -1,0 +1,20 @@
+{
+  "capture_type": "Original factual observations from public source review",
+  "captured_at": "2026-12-09T10:37:00-05:00",
+  "observations": [
+    {
+      "id": "lifecycle:LC-089",
+      "source": "https://ostiasciences.ca/publications/",
+      "corroboration": "https://investontario.ca/press-release/ostia-sciences-accelerates-growth-new-12-million-expansion-ontario",
+      "observed_scope": "A planned CAD 12 million, three-year Ontario expansion includes CAD 5 million for research and development to scale microbiome technology. Invest Ontario reports potential for 28 skilled jobs. A distinct new construction site is not established.",
+      "limitation": "Company news listing directly opened; Invest Ontario indexed announcement supplied the investment detail and R&D allocation, but its full page did not render in the browser. Company contact is general, not a named buyer."
+    },
+    {
+      "id": "lifecycle:LC-090",
+      "source": "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00104,current",
+      "corroboration": "https://www.canada.ca/en/economic-development-southern-ontario/news/2023/09/government-of-canada-invests-in-brampton-based-manufacturer-to-grow-domestic-supply-chains.html",
+      "observed_scope": "Federal agreement 1019418 provides CAD 700,000 toward dedicated production capacity involving machining, automated quality inspection and compliance for market diversification. A separate 2023 federal announcement reported more than CAD 4.7 million in earlier modernization support. The earlier support is not included in this agreement value.",
+      "limitation": "Federal contribution record directly opened; scheduled agreement end is not evidence of completion or procurement. Earlier government release is a separate milestone."
+    }
+  ]
+}
