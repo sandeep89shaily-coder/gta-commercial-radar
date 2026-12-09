@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-09",
+  "publication": false,
+  "records": [
+    {
+      "id": "T2026-189",
+      "owner": "Regional Municipality of Waterloo",
+      "site": "266 St. Andrews Street, Cambridge, Ontario",
+      "stage": "Open restricted tender PQ2026-19",
+      "event_date": "2026-12-08",
+      "event": "Addendum 7 electrical drawings",
+      "deadline": "2026-12-18 14:00 EST",
+      "contact": {
+        "name": "Alex Albrecht",
+        "email": "AAlbrecht@regionofwaterloo.ca",
+        "phone": null
+      },
+      "scope": "Pump station upgrades, site work and demolition of Standpipe 2",
+      "source": "https://regionofwaterloo.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/1927521b-53ba-43a9-9fd6-7f2e37ed21ba",
+      "missing": [
+        "phone",
+        "investment",
+        "equipment ratings",
+        "rights proof",
+        "map coordinates"
+      ],
+      "limitation": "Indexed official notice contains addendum and buyer; opened page restricts details to logged-in bidders."
+    },
+    {
+      "id": "26-070",
+      "owner": "City of Guelph",
+      "event_date": "2026-12-07",
+      "deadline": "2027-01-07 14:30 EST",
+      "stage": "Restricted tender reported",
+      "sources": [
+        "https://muniserv.ca/rfps/fc5234c6-86ad-45a2-8a93-0a157143d194?from=%2Frfps%3Fprovince%3DOntario",
+        "https://guelph.bidsandtenders.ca/Module/Tenders/fr/Tender/Detail/963bee78-9d47-416b-a5b9-4821d959fd53"
+      ],
+      "error": "URL https://guelph.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/fc5234c6-86ad-45a2-8a93-0a157143d194 is not accessible via this tool.",
+      "missing": [
+        "current primary notice",
+        "buyer",
+        "site",
+        "budget",
+        "specifications"
+      ]
+    },
+    {
+      "id": "RFPQ-TS-34-26",
+      "owner": "Grey County (reported current buyer)",
+      "site": "Grey Road 19 and Grey Road 21 vicinity",
+      "event_date": "2026-12-08",
+      "deadline": "2027-01-14 19:00 ET (secondary source)",
+      "historical_estimate_cad": 6900000,
+      "historical_estimate_date": "2024-05-09",
+      "historical_scope": "300 m2 building, standby generator, 420 m of 400 mm watermain; old procurement terminated",
+      "sources": [
+        "https://everybid.ca/bids/general-contracting-teams-for-the-mountain-road-booster-pumping-station-01a2572c-03f2-7cdd-b711-e43a9a3846d6",
+        "https://thebluemountains.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/c23125b6-fd58-4baa-b7b9-1b9c982b5366",
+        "https://pub-grey.escribemeetings.com/filestream.ashx?DocumentId=3354"
+      ],
+      "missing": [
+        "current primary notice",
+        "buyer contact",
+        "current scope and budget",
+        "exact new site"
+      ]
+    }
+  ]
+}
