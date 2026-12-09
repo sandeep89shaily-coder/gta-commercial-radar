@@ -1,0 +1,46 @@
+{
+  "capture_type": "Original factual summaries of reviewed municipal notices and consultant cover letter; not reproduced documents",
+  "review_date": "2026-12-09",
+  "observations": [
+    {
+      "id": "lifecycle:LC-322",
+      "source": "https://www.caledon.ca/en/news/notice-application-popa-2026-0011-rz-2026-0015",
+      "additional_source": null,
+      "date": "2026-11-19",
+      "scope": "Applicant Malone Given Parsons (Rohan Sovig) represents 10144789 Canada Inc. Proposal comprises an 11,280 square metre cross-dock warehouse, parking for trucks and employees, truck wash, stormwater pond and reuse of existing buildings for offices. Approval and construction awards unverified.",
+      "stage": "Official plan and zoning amendments under review",
+      "contact_source": "https://www.caledon.ca/en/news/notice-application-popa-2026-0011-rz-2026-0015",
+      "limitation": "Dated public milestones; project execution and remaining purchasing packages not independently established."
+    },
+    {
+      "id": "lifecycle:LC-323",
+      "source": "https://www.caledon.ca/en/business-development/12489-and-12861-dixie-road",
+      "additional_source": "https://www.caledon.ca/assets/en/town-services/resources/Business-Planning--Development/Development-Services/12489--12861-Dixie-Road/2nd-Submission/Cover-Letter.pdf",
+      "date": "2025-07-31",
+      "scope": "Proposed five industrial buildings (two at 12861 and three at 12489), roads, stormwater management and environmental protection. July 31 revised submission identifies Ware Malcomb for architecture, Stantec for civil and environmental engineering, MHBC for landscape, BA Group for transportation, SLR for noise/vibration and Armstrong Planning for coordination. Final area and approval unverified.",
+      "stage": "Second submission in circulation per municipal page checked December 9, 2026",
+      "contact_source": "https://www.caledon.ca/assets/en/town-services/resources/Business-Planning--Development/Development-Services/12489--12861-Dixie-Road/2nd-Submission/Cover-Letter.pdf",
+      "limitation": "Dated public milestones; project execution and remaining purchasing packages not independently established."
+    },
+    {
+      "id": "lifecycle:LC-324",
+      "source": "https://peelregion.ca/construction/project-10-1210-c5-december-7-2026-update",
+      "additional_source": "https://peelregion.ca/construction/project-10-1210-c5",
+      "date": "2026-12-07",
+      "scope": "New watermain along Dixie and Old School roads and sanitary sewer along Dixie. Peel identifies Trisan Construction as contracted builder and Stantec as contract administrator. Base schedule January 2026 to mid-2027. December update identifies onsite pumps, generators and sludge separation machinery for tunnelling; restoration follows installation. Prime contract already awarded.",
+      "stage": "Construction underway; extended weekday tunnelling scheduled mid-December to late January",
+      "contact_source": "https://peelregion.ca/construction/project-10-1210-c5",
+      "limitation": "Dated public milestones; project execution and remaining purchasing packages not independently established."
+    },
+    {
+      "id": "lifecycle:LC-325",
+      "source": "https://www.peelregion.ca/construction/notice-study-completion-june-11-2026",
+      "additional_source": "https://peelregion.ca/construction/environmental-assessments/west-caledon-storage-facility-transmission-main",
+      "date": "2026-06-11",
+      "scope": "Preferred solution for pressure zone 7W comprises elevated water storage on Mississauga Road about 500 metres south of Old School Road, transmission main from Alloa Pumping Station via an easement north of Mayfield Road and feedermain connecting to Mayfield and Mississauga roads. Study supports growth through 2051. Final environmental clearance, capacities, contract awards and detailed design timing unverified.",
+      "stage": "Preferred design concept selected; draft environmental study report released June 11, 2026",
+      "contact_source": "https://www.peelregion.ca/construction/notice-study-completion-june-11-2026",
+      "limitation": "Dated public milestones; project execution and remaining purchasing packages not independently established."
+    }
+  ]
+}
