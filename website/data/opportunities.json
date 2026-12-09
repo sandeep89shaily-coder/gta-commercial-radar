@@ -3,7 +3,7 @@
   "published_on": "2026-12-09",
   "window_days": 5,
   "records": [
-{
+    {
       "id": "york-tender:rftc-4105-26-27-180",
       "company": "York Region",
       "title": "2027 roadway microsurfacing at four corridors",
@@ -28,7 +28,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "peel-tender:2026-640p",
       "company": "Region of Peel",
       "title": "Social housing portfolio building condition assessments",
@@ -53,7 +53,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "ddsb-tender:rfp26-15",
       "company": "Durham District School Board",
       "title": "Emergency restoration services vendor roster",
@@ -78,7 +78,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "mississauga-tender:prc005581",
       "company": "City of Mississauga",
       "title": "Erindale Community Hall heritage rehabilitation",
@@ -103,7 +103,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "york-tender:rftc-4145-26",
       "company": "York Region",
       "title": "Regional culvert removal and replacement",
@@ -128,7 +128,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "niagara-tender:2026-rfp-171",
       "company": "Niagara Region",
       "title": "Condition assessment of 23 elevated pipe crossings",
@@ -153,7 +153,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "ldcsb-tender:rft-2026-40",
       "company": "London District Catholic School Board",
       "title": "St. Vincent de Paul school accessibility hardware upgrades",
@@ -178,7 +178,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "vaughan-tender:rfp26-316",
       "company": "City of Vaughan",
       "title": "Jane and Steeles sewer and watermain environmental assessment",
@@ -203,7 +203,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "kprdsb-tender:pur27-008-rfsq",
       "company": "Kawartha Pine Ridge District School Board",
       "title": "General contractor qualification for school facilities",
@@ -228,7 +228,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "central-elgin-tender:ce-2026-109",
       "company": "Municipality of Central Elgin",
       "title": "Mapleview municipal drainage works",
@@ -253,7 +253,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "owen-sound-tender:rfp-26-033",
       "company": "City of Owen Sound",
       "title": "Design-build sand and salt storage building",
@@ -278,7 +278,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "milton-tender:26-202",
       "company": "Town of Milton",
       "title": "Communications cabling contractor roster",
@@ -303,7 +303,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "amherstburg-tender:2026-027",
       "company": "Town of Amherstburg",
       "title": "Shipman Drain and pump station works",
@@ -328,7 +328,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "amherstburg-tender:2026-024",
       "company": "Town of Amherstburg",
       "title": "Drainage engineering consultant roster",
@@ -353,7 +353,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "peel-tender:2026-382t",
       "company": "Region of Peel",
       "title": "Airport Road pumping station and inlet tower upgrades",
@@ -378,7 +378,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "peel-tender:2026-459t",
       "company": "Region of Peel",
       "title": "Trenchless sanitary and storm sewer renewal",
@@ -403,7 +403,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "york-tender:rfpq-3864-26",
       "company": "York Region",
       "title": "Kennedy BRT widening general contractor qualification",
@@ -428,7 +428,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "york-tender:rftc-4132-26-27-160",
       "company": "York Region",
       "title": "Highway 7 BRT asphalt replacement",
@@ -453,7 +453,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "oakville-tender:rft-11-2026",
       "company": "Town of Oakville",
       "title": "Woodhaven Park Drive storm sewer and resurfacing",
@@ -478,7 +478,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "canadabuys:WS6022137611-Doc6022201254",
       "title": "Tomography gantry robot for neutron imaging",
       "city": "Ontario (exact delivery site unverified)",
@@ -503,7 +503,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "ontario-ero:026-1274",
       "title": "Dolime Quarry dewatering approval application",
       "city": "Guelph-Eramosa",
@@ -527,7 +527,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "ontario-ero:026-1267",
       "title": "Dow Toronto acrylic emulsions environmental application",
       "city": "Toronto",
@@ -551,7 +551,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "ontario-ero:026-0078",
       "title": "Bluewater waste transfer station environmental approval",
       "city": "St. Catharines",
@@ -575,7 +575,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "ontario-ero:026-1265",
       "title": "Sensient Kingston colourants facility environmental approval application",
       "city": "Kingston",
@@ -599,7 +599,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "ontario-ero:026-0249",
       "title": "CHAR Thorold renewable energy facility commissioning update",
       "city": "Thorold",
@@ -627,7 +627,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Approximate site point linked by the provincial notice; not a surveyed project boundary."
     },
-{
+    {
       "id": "burlington-project:spruce-avenue-2026-12-05",
       "title": "Spruce Avenue watermain tunnelling schedule update",
       "city": "Burlington",
@@ -651,7 +651,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "feddev-peel-20261204:as-precision",
       "title": "Precision machining expansion",
       "city": "Mississauga",
@@ -677,7 +677,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "feddev-peel-20261204:cube",
       "title": "Cold-formed steel fabrication operations",
       "city": "Brampton",
@@ -703,7 +703,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "feddev-peel-20261204:mtd-metro",
       "title": "Fabrication, laser cutting and forming expansion",
       "city": "Mississauga",
@@ -729,7 +729,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "feddev-peel-20261204:produce-counter",
       "title": "Food processing consolidation and modernization",
       "city": "Brampton",
@@ -755,7 +755,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "feddev-peel-20261204:temspec",
       "title": "HVAC product development and new product lines",
       "city": "Mississauga",
@@ -781,7 +781,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "feddev-peel-20261204:tsubaki",
       "title": "Manufacturing automation and process modernization",
       "city": "Mississauga",
@@ -807,7 +807,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "feddev-peel-20261204:van-der-graaf",
       "title": "Automated industrial production equipment",
       "city": "Brampton",
@@ -833,7 +833,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "ontario-ero:026-1052",
       "title": "Winshear Gold Onion Lake exploration permits",
       "city": "Thunder Bay District",
@@ -861,7 +861,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Approximate site point linked by the provincial notice; not a surveyed project boundary."
     },
-{
+    {
       "id": "ontario-ero:026-1239",
       "title": "Skyway seniors residence and care facility zoning request",
       "city": "Toronto",
@@ -885,7 +885,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "ontario-ero:026-1255",
       "title": "Amrize Cornwall West Quarry water-taking proposal",
       "city": "South Stormont",
@@ -913,7 +913,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Approximate site point linked by the provincial notice; not a surveyed project boundary."
     },
-{
+    {
       "id": "ontario-ero:026-1260",
       "title": "CRH Clarington aggregate wash-water permit renewal",
       "city": "Clarington",
@@ -941,7 +941,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Approximate site point linked by the provincial notice; not a surveyed project boundary."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -969,7 +969,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Approximate location published by the province; not a work-area boundary."
     },
-{
+    {
       "id": "ontario-ero:026-1264",
       "title": "CRH Milton ready-mix plant air approval proposal",
       "city": "Milton",
@@ -997,7 +997,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Approximate site point linked by the provincial notice; not a surveyed project boundary."
     },
-{
+    {
       "id": "ontario-ero:026-1275",
       "title": "Fox River Resources Ridge Lake exploration proposal",
       "city": "Cochrane District",
@@ -1025,7 +1025,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Approximate site point linked by the provincial notice; not a surveyed project boundary."
     },
-{
+    {
       "id": "thunder-bay-tender:contract-19-2026",
       "title": "Central Avenue Development Lands Phase II infrastructure tender",
       "city": "Thunder Bay",
@@ -1050,36 +1050,36 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
-  "approved_for_publication": true,
-  "rights_checked": true,
-  "source_checked": true,
-  "first_publication_verified": false,
-  "buyer_verified": false,
-  "open_supplier_package_verified": false,
-  "id": "corporate:hitachi-guelph-fleet-manufacturing",
-  "title": "Hitachi Guelph haul-truck manufacturing expansion signal",
-  "city": "Guelph",
-  "company": "Hitachi Construction Truck Manufacturing Ltd.",
-  "address": "200 Woodlawn Road West",
-  "source_project_id": "Hitachi / Troilus / Wajax fleet framework",
-  "source_url": "https://www.unifor.org/news/all-news/unifor-members-guelph-build-40-haul-trucks-quebec-mine",
-  "source_date": "2026-12-08",
-  "date_basis": "2026-12-08 source milestone; reviewed December 9 against previous profile.",
-  "stage": "Fleet manufacturing agreement; capacity expansion without confirmed building addition",
-  "lane": "industrial_equipment",
-  "scope": "The Troilus fleet framework calls for 40 haul trucks and four shovels, with Guelph manufacturing the trucks, Ontario steel sourcing and Wajax fleet support. Unifor confirmed the 40-truck work December 8. December 4 local reporting cites specialized equipment to be brought in but no planned building expansion. CAD 455 million refers to the Quebec mine fleet agreement, not Guelph plant capex. Equipment vendors and purchasing packages remain unidentified.",
-  "supplier_follow_up": "Confirm manufacturing capacity and specialized equipment sourcing with existing Guelph facility; do not assume building construction or open orders.",
-  "procurement_value_status": "No open supplier package or supplier-addressable contract value verified.",
-  "map_latitude": 43.554428,
-  "map_longitude": -80.290078,
-  "map_precision": "address",
-  "map_note": "Existing Guelph factory footprint; not an identified construction boundary.",
-  "equipment_quantity_summary": "40 haul trucks in the 320-tonne class; four hydraulic shovels are also included in the planned mining fleet. Guelph is identified as the haul-truck manufacturing site.",
-  "public_contact": "Hitachi Construction Truck Manufacturing Ltd., Guelph factory: 519-823-2000 (general line; buyer not identified).",
-  "contact_source_url": "https://www.hitachicm.com/global/en/global-network/"
-},
-{
+    {
+      "approved_for_publication": true,
+      "rights_checked": true,
+      "source_checked": true,
+      "first_publication_verified": false,
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "id": "corporate:hitachi-guelph-fleet-manufacturing",
+      "title": "Hitachi Guelph haul-truck manufacturing expansion signal",
+      "city": "Guelph",
+      "company": "Hitachi Construction Truck Manufacturing Ltd.",
+      "address": "200 Woodlawn Road West",
+      "source_project_id": "Hitachi / Troilus / Wajax fleet framework",
+      "source_url": "https://www.unifor.org/news/all-news/unifor-members-guelph-build-40-haul-trucks-quebec-mine",
+      "source_date": "2026-12-08",
+      "date_basis": "2026-12-08 source milestone; reviewed December 9 against previous profile.",
+      "stage": "Fleet manufacturing agreement; capacity expansion without confirmed building addition",
+      "lane": "industrial_equipment",
+      "scope": "The Troilus fleet framework calls for 40 haul trucks and four shovels, with Guelph manufacturing the trucks, Ontario steel sourcing and Wajax fleet support. Unifor confirmed the 40-truck work December 8. December 4 local reporting cites specialized equipment to be brought in but no planned building expansion. CAD 455 million refers to the Quebec mine fleet agreement, not Guelph plant capex. Equipment vendors and purchasing packages remain unidentified.",
+      "supplier_follow_up": "Confirm manufacturing capacity and specialized equipment sourcing with existing Guelph facility; do not assume building construction or open orders.",
+      "procurement_value_status": "No open supplier package or supplier-addressable contract value verified.",
+      "map_latitude": 43.554428,
+      "map_longitude": -80.290078,
+      "map_precision": "address",
+      "map_note": "Existing Guelph factory footprint; not an identified construction boundary.",
+      "equipment_quantity_summary": "40 haul trucks in the 320-tonne class; four hydraulic shovels are also included in the planned mining fleet. Guelph is identified as the haul-truck manufacturing site.",
+      "public_contact": "Hitachi Construction Truck Manufacturing Ltd., Guelph factory: 519-823-2000 (general line; buyer not identified).",
+      "contact_source_url": "https://www.hitachicm.com/global/en/global-network/"
+    },
+    {
       "lane": "industrial_equipment",
       "approved_for_publication": true,
       "rights_checked": true,
@@ -1104,7 +1104,7 @@
       "equipment_quantity_summary": "One BWRX-300 reactor in the operating licence application; revised capital cost not established.",
       "procurement_value_status": "No separately verified open supplier package or unawarded purchasing value."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1129,7 +1129,7 @@
       "supplier_follow_up": "Check the official tender for eligibility, amendments and document access; use the formal portal for submissions. Secured documents or bidding may require paid access.",
       "procurement_value_status": "Official prime solicitation listed open; awarded value and separate supplier packages not established."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1158,7 +1158,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Approximate location of Navy Hall; not the entrance to the specific works."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1183,7 +1183,7 @@
       "procurement_value_status": "Solicitation or qualification is publicly advertised. Contract value and separate downstream packages are not verified.",
       "supplier_follow_up": "Review eligibility, deadlines, addenda and submission instructions at the issuing portal before preparing a response."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1212,7 +1212,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Point at Hillsdale Estates; the tender also includes adjacent Hillsdale Terraces."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1237,7 +1237,7 @@
       "procurement_value_status": "Solicitation or qualification is publicly advertised. Contract value and separate downstream packages are not verified.",
       "supplier_follow_up": "Review eligibility, deadlines, addenda and submission instructions at the issuing portal before preparing a response."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1260,7 +1260,7 @@
       "supplier_follow_up": "Use the official portal for current bid requirements, addenda, eligibility and question submission.",
       "procurement_value_status": "Solicitation is publicly advertised; contract value and separate downstream packages were not verified."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1289,7 +1289,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Published W12A landfill facility point; not an individual maintenance hole."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1314,7 +1314,7 @@
       "supplier_follow_up": "Use the official portal for current bid requirements, addenda, eligibility and question submission.",
       "procurement_value_status": "Solicitation is publicly advertised; contract value and separate downstream packages were not verified."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1342,7 +1342,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Approximate activity location published by the provincial registry; not a work-package boundary."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1370,7 +1370,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Approximate activity location published by the provincial registry; not a work-package boundary."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1396,7 +1396,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Approximate location published by the province; not a work-area boundary."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1424,7 +1424,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Approximate activity location published by the provincial registry; not a work-package boundary."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1449,7 +1449,7 @@
       "supplier_follow_up": "Use the official portal for current bid requirements, addenda, eligibility and question submission.",
       "procurement_value_status": "Solicitation is publicly advertised; contract value and separate downstream packages were not verified."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1474,7 +1474,7 @@
       "supplier_follow_up": "Use the official portal for current bid requirements, addenda, eligibility and question submission.",
       "procurement_value_status": "Solicitation is publicly advertised; contract value and separate downstream packages were not verified."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1502,7 +1502,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Approximate facility location from Brampton's public permit map geometry."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1531,7 +1531,7 @@
       "map_precision": "address",
       "map_note": "Approximate facility address; not the exact work area."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1553,7 +1553,7 @@
       "supplier_follow_up": "Check for a later owner or contractor notice before treating this milestone as available work.",
       "procurement_value_status": "No open supplier package or supplier-addressable contract value verified."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1582,7 +1582,7 @@
       "map_note": "Approximate facility location shown in the Environmental Registry notice.",
       "equipment_quantity_summary": "Three odour-control units proposed."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1610,7 +1610,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Approximate activity location published by the provincial registry; not a work-package boundary."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1638,7 +1638,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Approximate facility location shown in the Environmental Registry notice."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1666,7 +1666,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Approximate facility location shown in the Environmental Registry notice."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1695,7 +1695,7 @@
       "map_precision": "address",
       "map_note": "Approximate facility address; not the exact work area."
     },
-{
+    {
       "lane": "industrial_equipment",
       "approved_for_publication": true,
       "rights_checked": true,
@@ -1720,7 +1720,7 @@
       "supplier_follow_up": "Check EllisDon subcontractor registration at https://www.ellisdon.com/subcontractors-and-bid-list and qualify building envelope, utility and installation packages. No specific open package established.",
       "procurement_value_status": "General contractor awarded; individual remaining trade awards and available purchasing value unknown."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1745,7 +1745,7 @@
       "supplier_follow_up": "Use the official portal for current bid requirements, addenda, eligibility and question submission.",
       "procurement_value_status": "Solicitation is publicly advertised; contract value and separate downstream packages were not verified."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1770,7 +1770,7 @@
       "supplier_follow_up": "Use the official portal for current bid requirements, addenda, eligibility and question submission.",
       "procurement_value_status": "Solicitation is publicly advertised; contract value and separate downstream packages were not verified."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1795,7 +1795,7 @@
       "supplier_follow_up": "Use the official portal for current bid requirements, addenda, eligibility and question submission.",
       "procurement_value_status": "Solicitation is publicly advertised; contract value and separate downstream packages were not verified."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1818,7 +1818,7 @@
       "supplier_follow_up": "Use the official portal for current bid requirements, addenda, eligibility and question submission.",
       "procurement_value_status": "Solicitation is publicly advertised; contract value and separate downstream packages were not verified."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1844,7 +1844,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Approximate location published by the province; not a work-area boundary."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1869,33 +1869,33 @@
       "procurement_value_status": "No open supplier package or supplier-addressable contract value verified.",
       "commercial_area_sqm": 6822
     },
-{
-  "approved_for_publication": true,
-  "rights_checked": true,
-  "source_checked": true,
-  "first_publication_verified": false,
-  "buyer_verified": false,
-  "open_supplier_package_verified": false,
-  "id": "feddev-20261130:uottawa-innovation-hub",
-  "title": "University of Ottawa Health Innovation Hub activation",
-  "city": "Ottawa",
-  "company": "University of Ottawa",
-  "address": "Advanced Medical Research Centre, 451 Smyth Road",
-  "source_project_id": "Ottawa Health Innovation Hub / FedDev Ontario",
-  "source_url": "https://www.uottawa.ca/faculty-medicine/news-all/university-ottawa-receives-48-million-investment-government-canada-advance-innovation",
-  "source_date": "2026-12-01",
-  "date_basis": "2026-12-01 source milestone; reviewed December 9 against previous profile.",
-  "stage": "Hub funding confirmed; occupancy and launch schedule identified",
-  "lane": "industrial_equipment",
-  "scope": "The university announced a hub with shared scientific equipment and incubation space in the Advanced Medical Research Centre. The federal backgrounder lists CAD 10.51 million in total hub project cost, including CAD 4.8 million federal support. December 1 university information identifies early 2027 tenant move-ins, planned mid-April opening and eight private wet labs plus shared equipment. The hub is distinct from the host building capital project. Ignite applications close December 10; these are not supplier bids.",
-  "supplier_follow_up": "Confirm lab consumables, maintenance, scientific equipment and validation requirements with hub team; no verified open supplier package.",
-  "procurement_value_status": "No open supplier package or supplier-addressable contract value verified.",
-  "project_value_cad": 10510000,
-  "project_value_basis": "Total hub project cost reported by FedDev; not an available equipment or construction package.",
-  "public_contact": "Ryan Philippe, hub executive director; university general telephone 613-562-5700. Purchasing authority unverified.",
-  "contact_source_url": "https://www.uottawa.ca/research-innovation/ottawa-health-innovation-hub"
-},
-{
+    {
+      "approved_for_publication": true,
+      "rights_checked": true,
+      "source_checked": true,
+      "first_publication_verified": false,
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "id": "feddev-20261130:uottawa-innovation-hub",
+      "title": "University of Ottawa Health Innovation Hub activation",
+      "city": "Ottawa",
+      "company": "University of Ottawa",
+      "address": "Advanced Medical Research Centre, 451 Smyth Road",
+      "source_project_id": "Ottawa Health Innovation Hub / FedDev Ontario",
+      "source_url": "https://www.uottawa.ca/faculty-medicine/news-all/university-ottawa-receives-48-million-investment-government-canada-advance-innovation",
+      "source_date": "2026-12-01",
+      "date_basis": "2026-12-01 source milestone; reviewed December 9 against previous profile.",
+      "stage": "Hub funding confirmed; occupancy and launch schedule identified",
+      "lane": "industrial_equipment",
+      "scope": "The university announced a hub with shared scientific equipment and incubation space in the Advanced Medical Research Centre. The federal backgrounder lists CAD 10.51 million in total hub project cost, including CAD 4.8 million federal support. December 1 university information identifies early 2027 tenant move-ins, planned mid-April opening and eight private wet labs plus shared equipment. The hub is distinct from the host building capital project. Ignite applications close December 10; these are not supplier bids.",
+      "supplier_follow_up": "Confirm lab consumables, maintenance, scientific equipment and validation requirements with hub team; no verified open supplier package.",
+      "procurement_value_status": "No open supplier package or supplier-addressable contract value verified.",
+      "project_value_cad": 10510000,
+      "project_value_basis": "Total hub project cost reported by FedDev; not an available equipment or construction package.",
+      "public_contact": "Ryan Philippe, hub executive director; university general telephone 613-562-5700. Purchasing authority unverified.",
+      "contact_source_url": "https://www.uottawa.ca/research-innovation/ottawa-health-innovation-hub"
+    },
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1924,7 +1924,7 @@
       "map_precision": "address",
       "map_note": "Approximate facility address; not the exact work area."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1954,7 +1954,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Approximate placement at the Clayson Road dairy facility, using the published address geocode."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -1984,7 +1984,7 @@
       "map_longitude": -79.344198,
       "map_note": "Approximate Thorncliffe Park station vicinity. This pin represents one point along a multi-site contract."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2013,7 +2013,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Approximate activity location from the ERO notice map link; not a precise installation point."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2044,7 +2044,7 @@
       "map_precision": "municipality",
       "map_note": "Natural Resources Canada Mississauga city reference point; exact development parcel coordinate unverified."
     },
-{
+    {
       "id": "toronto-development:25249692ESC21CD",
       "title": "Toronto East Business Centre industrial condominium update",
       "city": "Toronto",
@@ -2068,7 +2068,7 @@
       "public_contact": "Jamshid Hussaini, President (company media); general office 416-510-3000; info@businesspoint.ca. Project manager and purchasing authority unverified.",
       "contact_source_url": "https://businesspoint.ca/"
     },
-{
+    {
       "id": "toronto-development:26239417STE10MV",
       "title": "Hyatt Regency office-to-hotel conversion proposal",
       "city": "Toronto",
@@ -2096,7 +2096,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Public building-location reference for existing Hyatt Regency, not exact work location."
     },
-{
+    {
       "id": "toronto-development:26251931STE04MV",
       "title": "Restaurant use and existing alteration legalization",
       "city": "Toronto",
@@ -2118,7 +2118,7 @@
       "procurement_value_status": "Unawarded package value not established.",
       "supplier_follow_up": "Confirm outstanding code remediation, permits and restaurant operator before proposing work."
     },
-{
+    {
       "lane": "industrial_equipment",
       "approved_for_publication": true,
       "rights_checked": true,
@@ -2145,7 +2145,7 @@
       "supplier_follow_up": "Use the owner procurement interest form; verify remaining installation, commissioning and service packages. Major long-lead commitments are not available orders.",
       "procurement_value_status": "More than CAD 500 million committed as of Nov 24; no new open purchase package verified."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2168,7 +2168,7 @@
       "supplier_follow_up": "Use the official portal for current bid requirements, addenda, eligibility and question submission.",
       "procurement_value_status": "Solicitation is publicly advertised; contract value and separate downstream packages were not verified."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2194,7 +2194,7 @@
       "map_precision": "address",
       "map_note": "Community centre footprint; not the exact work area."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2222,7 +2222,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Approximate activity location published by the provincial registry; not a work-package boundary."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2247,7 +2247,7 @@
       "procurement_value_status": "Solicitation or qualification is publicly advertised. Contract value and separate downstream packages are not verified.",
       "supplier_follow_up": "Review eligibility, deadlines, addenda and submission instructions at the issuing portal before preparing a response."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2275,7 +2275,7 @@
       "map_longitude": -79.36258,
       "map_note": "Approximate location of the main hospital campus on Leslie Street."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2304,7 +2304,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Approximate site location from ERO notice map link; not a precise installation coordinate."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2332,7 +2332,7 @@
       "map_precision": "site_vicinity",
       "map_note": "Vaughan Metropolitan Centre neighbourhood reference point (OSM via Mapcarta); not the tower footprint."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2362,7 +2362,7 @@
       "map_note": "Ottawa business location; expansion site unconfirmed",
       "supplier_follow_up": "Contact the listed business route and ask for the project or operations manager; verify timing, specifications, procurement and installation location before quoting."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2392,7 +2392,7 @@
       "map_note": "Ottawa area only; factory location unconfirmed",
       "supplier_follow_up": "Contact the listed business route and ask for the project or operations manager; verify timing, specifications, procurement and installation location before quoting."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2422,7 +2422,7 @@
       "map_note": "Ottawa area only; installation site unconfirmed",
       "supplier_follow_up": "Contact the listed business route and ask for the project or operations manager; verify timing, specifications, procurement and installation location before quoting."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2452,7 +2452,7 @@
       "map_note": "Regional reference only; factory site unconfirmed",
       "supplier_follow_up": "Contact the listed business route and ask for the project or operations manager; verify timing, specifications, procurement and installation location before quoting."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2482,7 +2482,7 @@
       "map_note": "Ottawa area only; installation site unconfirmed",
       "supplier_follow_up": "Contact the listed business route and ask for the project or operations manager; verify timing, specifications, procurement and installation location before quoting."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2512,7 +2512,7 @@
       "map_note": "Regional reference; installation site unconfirmed",
       "supplier_follow_up": "Contact the listed business route and ask for the project or operations manager; verify timing, specifications, procurement and installation location before quoting."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2542,7 +2542,7 @@
       "map_note": "Plantagenet reference; funded installation location unconfirmed",
       "supplier_follow_up": "Contact the listed business route and ask for the project or operations manager; verify timing, specifications, procurement and installation location before quoting."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2572,7 +2572,7 @@
       "map_note": "Ottawa area only; laboratory site unconfirmed",
       "supplier_follow_up": "Contact the listed business route and ask for the project or operations manager; verify timing, specifications, procurement and installation location before quoting."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2602,7 +2602,7 @@
       "map_note": "Ottawa area only; expansion site unconfirmed",
       "supplier_follow_up": "Ask the Ottawa facility for current manufacturing expansion and equipment procurement requirements; do not treat the acquisition as a machinery order."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2632,7 +2632,7 @@
       "map_note": "Regional reference; manufacturing site unconfirmed",
       "supplier_follow_up": "Contact the listed business route and ask for the project or operations manager; verify timing, specifications, procurement and installation location before quoting."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2662,7 +2662,7 @@
       "map_note": "Ottawa area only; facility site unconfirmed",
       "supplier_follow_up": "Contact the listed business route and ask for the project or operations manager; verify timing, specifications, procurement and installation location before quoting."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2692,7 +2692,7 @@
       "map_note": "Carp reference; exact installation site unconfirmed",
       "supplier_follow_up": "Contact the listed business route and ask for the project or operations manager; verify timing, specifications, procurement and installation location before quoting."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2720,7 +2720,7 @@
       "map_note": "Approximate project location from ERO notice map link; not an equipment installation point.",
       "supplier_follow_up": "Civil, drainage and stormwater contractors should confirm remaining work."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2746,7 +2746,7 @@
       "map_note": "ERO approximate project location; not an equipment installation point.",
       "supplier_follow_up": "Potential civil, water-management and aggregate-processing work; confirm timing."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2774,7 +2774,7 @@
       "public_contact": "McCann Group general office 519-237-3647; company directory lists info@mccannredimix.ca in public hiring document; named project purchasing lead not verified.",
       "contact_source_url": "https://themccanngroup.ca/"
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2798,7 +2798,7 @@
       "contact_source_url": "https://ca.linkedin.com/company/embassyingredients",
       "supplier_follow_up": "Ask plant operations or maintenance about renovation specifications, HVAC, food-grade utilities and contractor status; no package confirmed."
     },
-{
+    {
       "id": "toronto-development:22242108WET03SA",
       "title": "Industrial and storage building site plan update",
       "city": "Toronto",
@@ -2824,7 +2824,7 @@
       "building_area_sqm": 4442,
       "building_area_basis": "Total proposed gross floor area in municipal site plan description, not completed space."
     },
-{
+    {
       "lane": "industrial_equipment",
       "approved_for_publication": true,
       "rights_checked": true,
@@ -2849,7 +2849,7 @@
       "supplier_follow_up": "Investigate robotics service, automated saw maintenance, controls and conveyor components. Do not assume a new machinery order.",
       "procurement_value_status": "Installed equipment; government funding is not an outstanding purchasing budget."
     },
-{
+    {
       "lane": "industrial_equipment",
       "approved_for_publication": true,
       "rights_checked": true,
@@ -2876,7 +2876,7 @@
       "supplier_follow_up": "Qualify injection equipment maintenance, tooling, automation, material handling and cooling systems. Confirm site and current purchasing needs with owner.",
       "procurement_value_status": "Plant opened; individual awarded and outstanding equipment packages unknown."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2902,7 +2902,7 @@
       "procurement_value_status": "Official prime solicitation listed open; awarded value and separate supplier packages not established.",
       "equipment_quantity_summary": "50 design locations."
     },
-{
+    {
       "lane": "industrial_equipment",
       "approved_for_publication": true,
       "rights_checked": true,
@@ -2929,7 +2929,7 @@
       "supplier_follow_up": "Qualify nuclear-grade machining, fabrication, inspection, tooling and maintenance requirements with BWXT. No separate unawarded package established.",
       "procurement_value_status": "Westinghouse qualification purchase orders already awarded to BWXT; commercial production orders not established."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2942,19 +2942,19 @@
       "title": "Oakville assembly modernization and new stamping facility",
       "city": "Oakville",
       "address": "1400 The Canadian Road",
-      "source_date": "2026-11-20",
-      "source_url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-announces-major-investment-in-ford-motor-company-of-canada-that-will-strengthen-auto-manufacturing-in-ontario-and-canada.html",
-      "date_basis": "Dated government or owner investment announcement",
-      "stage": "Investment announced; retooling and expansion",
-      "scope": "Federal announcement supports Ford's nearly CAD 5 billion project including assembly retooling for Super Duty trucks and a new stamping plant. Federal contribution CAD 464.5 million; Ontario CAD 464 million. Municipal site plan 1508.027/01 identifies a 26,800 square metre stamping building. Specific equipment awards remain unverified.",
+      "source_date": "2026-12-04",
+      "source_url": "https://uniforlocal707.org/2026/12/04/december-weekend-production-shift-message-from-local-707-ford-council-in-plant-committee/",
+      "date_basis": "Unifor Local 707 dated plant update",
+      "stage": "Operating production; additional shift conditional on parts availability",
+      "scope": "December 4 union notice reports parts supply constraints have limited annual production volumes. Eight hours of production scheduled December 19, with December 20 a possible alternative, both contingent on parts availability. Specific shortages and purchase orders unidentified. Prior documented context (2026-11-20): Federal announcement supports Ford's nearly CAD 5 billion project including assembly retooling for Super Duty trucks and a new stamping plant. Federal contribution CAD 464.5 million; Ontario CAD 464 million. Municipal site plan 1508.027/01 identifies a 26,800 square metre stamping building. Specific equipment awards remain unverified.",
       "lane": "industrial_equipment",
-      "supplier_follow_up": "Investigate stamping equipment, dies, robotics, fixtures and plant utilities through owner qualification. Municipal contact is for planning information, not purchasing.",
+      "supplier_follow_up": "Check whether the weekend shift proceeds; qualify logistics, production support and component supplier routes directly with Ford; no confirmed open order.",
       "equipment_quantity_summary": "26,800 m2 stamping facility; production target up to 100,000 vehicles per year.",
       "procurement_value_status": "No separately verified open supplier package or unawarded purchasing value.",
       "public_contact": "Municipal planning file enquiries: planningapps@oakville.ca; not Ford procurement.",
       "contact_source_url": "https://www.oakville.ca/business-development/planning-development/active-development-applications/ward-3-development-and-site-plan-applications/ford-motor-company-1400-the-canadian-road-1508-027-01/"
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -2967,19 +2967,19 @@
       "title": "Sault Ste. Marie multimodal port and industrial park",
       "city": "Sault Ste. Marie",
       "address": "St. Marys River and former Algoma Steel industrial land",
-      "source_date": "2026-11-20",
-      "source_url": "https://www.canada.ca/en/transport-canada/news/2026/11/the-government-of-canada-together-with-the-province-of-ontario-invests-in-strengthening-trade-capacity-and-supply-chain-resilience-through-the-port.html",
-      "date_basis": "Dated government or owner investment announcement",
-      "stage": "Funding announced; early development",
-      "scope": "Transport Canada announced up to CAD 125 million to support port development led by HOPA. December 1 reporting identifies CAD 250 million combined federal and provincial funding, a prospective lease of brownfield land from Algoma Steel, anticipated pre-engineering and environmental review, construction in 2028–29 and opening in 2031. HOPA leads contractor selection; no individual award established.",
+      "source_date": "2026-12-08",
+      "source_url": "https://www.northernontariobusiness.com/industry-news/economic-development/sault-council-and-algoma-steel-formalize-partnership-to-advance-port-13105316",
+      "date_basis": "December 8 report on December 7 council decision",
+      "stage": "Council framework approved; HOPA land lease expected January, not executed",
+      "scope": "December 7 council approval of framework with Algoma Steel was reported December 8. A 98-hectare brownfield site is central to the port; HOPA lease anticipated in January. Municipal incentives and partnership do not constitute construction awards. Prior documented context (2026-11-20): Transport Canada announced up to CAD 125 million to support port development led by HOPA. December 1 reporting identifies CAD 250 million combined federal and provincial funding, a prospective lease of brownfield land from Algoma Steel, anticipated pre-engineering and environmental review, construction in 2028–29 and opening in 2031. HOPA leads contractor selection; no individual award established.",
       "lane": "industrial_equipment",
-      "supplier_follow_up": "Track HOPA procurement announcements, design and environmental approvals for marine works, rail, civil works and industrial utilities. No live package verified.",
+      "supplier_follow_up": "Verify signed land lease and design/EA procurement; qualify dock rehabilitation, civil, rail and utilities packages only when procurement route is established.",
       "equipment_quantity_summary": "Approximately 243 acres of industrial land, two marine berths, rail transload and utility infrastructure; target above 3.5 million tonnes annually.",
       "procurement_value_status": "No separately verified open supplier package or unawarded purchasing value.",
       "project_value_cad": 250000000,
       "project_value_basis": "Reported combined federal/provincial funding; not total construction cost or outstanding procurement"
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -3005,7 +3005,7 @@
       "procurement_value_status": "Official prime solicitation listed open; awarded value and separate supplier packages not established.",
       "equipment_quantity_summary": "Three DAF trains and associated equipment."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -3031,7 +3031,7 @@
       "procurement_value_status": "Official prime solicitation listed open; awarded value and separate supplier packages not established.",
       "equipment_quantity_summary": "40,000–60,000 assets targeted for data verification; not all require replacement."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -3056,7 +3056,7 @@
       "project_value_cad": 867000000,
       "project_value_basis": "Broad retooling plan, not solely equipment expenditure or outstanding purchasing value"
     },
-{
+    {
       "lane": "industrial_equipment",
       "approved_for_publication": true,
       "rights_checked": true,
@@ -3081,7 +3081,7 @@
       "equipment_quantity_summary": "Engineered capacity: 18.75 MW thermal heating and 3,600 refrigeration tons cooling, with high and low stage heat pumps and closed-loop wastewater heat recovery.",
       "procurement_value_status": "No separately verified open supplier package or unawarded purchasing value."
     },
-{
+    {
       "lane": "industrial_equipment",
       "approved_for_publication": true,
       "rights_checked": true,
@@ -3108,7 +3108,7 @@
       "project_value_basis": "Approximate combined value of two announced major awarded contracts, not entire refurbishment budget or available spend",
       "procurement_value_status": "No separately verified open supplier package or unawarded purchasing value."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -3133,7 +3133,7 @@
       "supplier_follow_up": "Check the official tender for eligibility, amendments and document access; use the formal portal for submissions. Secured documents or bidding may require paid access.",
       "procurement_value_status": "Official prime solicitation listed open; awarded value and separate supplier packages not established."
     },
-{
+    {
       "lane": "industrial_equipment",
       "approved_for_publication": true,
       "rights_checked": true,
@@ -3160,7 +3160,7 @@
       "project_value_basis": "Fixed-price design-build-finance prime contract awarded; not open subcontract expenditure",
       "procurement_value_status": "No separately verified open supplier package or unawarded purchasing value."
     },
-{
+    {
       "lane": "industrial_equipment",
       "approved_for_publication": true,
       "rights_checked": true,
@@ -3185,7 +3185,7 @@
       "supplier_follow_up": "Register supplier interest with the project team. Qualify ventilation, pumping, electrical distribution and material handling needs; exact outstanding packages not established.",
       "procurement_value_status": "Existing award scopes identified; supplier-addressable outstanding value and open tenders unknown."
     },
-{
+    {
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
@@ -3210,7 +3210,7 @@
       "project_value_cad": 479000000,
       "project_value_basis": "Rounded owner-reported project investment; no separate unawarded procurement amount"
     },
-{
+    {
       "lane": "industrial_equipment",
       "approved_for_publication": true,
       "rights_checked": true,
@@ -3237,7 +3237,7 @@
       "project_value_basis": "FedDev disclosed total project cost, including CAD 650,250 federal contribution",
       "procurement_value_status": "No separately verified open supplier package or unawarded purchasing value."
     },
-{
+    {
       "lane": "industrial_equipment",
       "approved_for_publication": true,
       "rights_checked": true,
@@ -3264,7 +3264,7 @@
       "project_value_basis": "FedDev disclosed total project cost, including CAD 216,030 federal contribution",
       "procurement_value_status": "No separately verified open supplier package or unawarded purchasing value."
     },
-{
+    {
       "lane": "industrial_equipment",
       "approved_for_publication": true,
       "rights_checked": true,
@@ -3291,32 +3291,32 @@
       "project_value_basis": "Owner-reported expansion investment, including government contributions; not available supplier expenditure",
       "procurement_value_status": "No separately verified open supplier package or unawarded purchasing value."
     },
-{
-  "lane": "industrial_equipment",
-  "approved_for_publication": true,
-  "rights_checked": true,
-  "source_checked": true,
-  "first_publication_verified": false,
-  "buyer_verified": false,
-  "open_supplier_package_verified": false,
-  "id": "lifecycle:LC-101",
-  "source_project_id": "LC-101",
-  "company": "Metrolinx / Infrastructure Ontario",
-  "title": "Yonge North Subway Extension — stations, rail and systems",
-  "city": "Toronto / York Region",
-  "address": "Finch Station to Richmond Hill corridor",
-  "source_date": "2026-12-08",
-  "source_url": "https://www.metrolinx.com/en/news/final-tunnel-boring-machine-arrives-for-yonge-north-subway-extension",
-  "stage": "Advance tunnel works progressing; stations/rail/systems alliance selection pending",
-  "scope": "Infrastructure Ontario reported bids received for Underground Works, Surface Works and Design and Systems Integration. One team from each package is expected to join the Metrolinx alliance, with successful proponents expected in 2027. Surface bidders include Kenaidan Murphy JV, NorthLine Partners, NExTA and True North Corridor Alliance. Systems bidders include NorthOne Integration Partner, NovaNorth and WSP-AECOM. No award established on the project page. Metrolinx reports delivery of the second tunnel-boring machine in Markham on December 8, with assembly and shaft support installations underway. This is the advance tunnel contract, not an award of the three stations, rail and systems packages.",
-  "date_basis": "Dated update 2026-12-08; earlier baseline 2026-08-28 retained as historical context.",
-  "public_contact": "Metrolinx procurement enquiries: vendors@metrolinx.com.",
-  "contact_source_url": "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline",
-  "supplier_follow_up": "Track the three alliance selections and formal procurement pipeline; qualify traction power, rail signalling, station mechanical/electrical and emergency systems. Prime RFP closed; do not present as open tender.",
-  "equipment_quantity_summary": "Five stations, associated bus facilities, traction power substations, rail and signalling, train storage and emergency exits.",
-  "procurement_value_status": "No separately verified open supplier package or unawarded purchasing value."
-},
-{
+    {
+      "lane": "industrial_equipment",
+      "approved_for_publication": true,
+      "rights_checked": true,
+      "source_checked": true,
+      "first_publication_verified": false,
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "id": "lifecycle:LC-101",
+      "source_project_id": "LC-101",
+      "company": "Metrolinx / Infrastructure Ontario",
+      "title": "Yonge North Subway Extension — stations, rail and systems",
+      "city": "Toronto / York Region",
+      "address": "Finch Station to Richmond Hill corridor",
+      "source_date": "2026-12-08",
+      "source_url": "https://www.metrolinx.com/en/news/final-tunnel-boring-machine-arrives-for-yonge-north-subway-extension",
+      "stage": "Advance tunnel works progressing; stations/rail/systems alliance selection pending",
+      "scope": "Infrastructure Ontario reported bids received for Underground Works, Surface Works and Design and Systems Integration. One team from each package is expected to join the Metrolinx alliance, with successful proponents expected in 2027. Surface bidders include Kenaidan Murphy JV, NorthLine Partners, NExTA and True North Corridor Alliance. Systems bidders include NorthOne Integration Partner, NovaNorth and WSP-AECOM. No award established on the project page. Metrolinx reports delivery of the second tunnel-boring machine in Markham on December 8, with assembly and shaft support installations underway. This is the advance tunnel contract, not an award of the three stations, rail and systems packages.",
+      "date_basis": "Dated update 2026-12-08; earlier baseline 2026-08-28 retained as historical context.",
+      "public_contact": "Metrolinx procurement enquiries: vendors@metrolinx.com.",
+      "contact_source_url": "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline",
+      "supplier_follow_up": "Track the three alliance selections and formal procurement pipeline; qualify traction power, rail signalling, station mechanical/electrical and emergency systems. Prime RFP closed; do not present as open tender.",
+      "equipment_quantity_summary": "Five stations, associated bus facilities, traction power substations, rail and signalling, train storage and emergency exits.",
+      "procurement_value_status": "No separately verified open supplier package or unawarded purchasing value."
+    },
+    {
       "id": "peel-tender:2026-005p",
       "title": "Clarkson biosolids expansion: thermal hydrolysis equipment RFP",
       "city": "Mississauga",
@@ -3341,7 +3341,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "lane": "industrial_equipment",
       "approved_for_publication": true,
       "rights_checked": true,
@@ -3368,7 +3368,7 @@
       "supplier_follow_up": "Qualify cooling, heat exchanger, pump, electrical, backup power and controls opportunities with the developer; no confirmed open order.",
       "procurement_value_status": "Financing covers multiple buildings; individual equipment orders, awards and available package values not verified."
     },
-{
+    {
       "id": "cornwall-tender:26-q55",
       "title": "Cornwall wastewater plant emergency shower replacement",
       "city": "Cornwall",
@@ -3393,7 +3393,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "peel-tender:2026-218t",
       "title": "Peel facilities HVAC maintenance and demand repairs",
       "city": "Peel Region",
@@ -3418,7 +3418,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "kitchener-tender:q26-138",
       "title": "Kitchener manhole and catch-basin hardware",
       "city": "Kitchener",
@@ -3443,7 +3443,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "kitchener-tender:q26-163",
       "title": "Carson Drive sanitary pumping station upgrades",
       "city": "Kitchener",
@@ -3468,7 +3468,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "kitchener-tender:q26-155",
       "title": "Kitchener gas distribution polyethylene pipe",
       "city": "Kitchener",
@@ -3493,7 +3493,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "peel-tender:2026-275t",
       "title": "Peel recycling and curing facility pumping station upgrades",
       "city": "Peel Region",
@@ -3518,7 +3518,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "york-tender:rfp-3870-26",
       "title": "York Region standby generator maintenance",
       "city": "York Region",
@@ -3543,7 +3543,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "shelburne-tender:m24007",
       "title": "Shelburne Well 9 pump and watermain connection",
       "city": "Shelburne",
@@ -3568,7 +3568,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "belleville-tender:es-2026-12-t-19-26",
       "title": "Symington sewage pumping station replacement",
       "city": "Belleville",
@@ -3593,7 +3593,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "waterloo-tender:t2026-189",
       "source_project_id": "T2026-189",
       "company": "Region of Waterloo",
@@ -3619,7 +3619,7 @@
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
-{
+    {
       "id": "southgate-tender:4609-26",
       "source_project_id": "southgate-tender:4609-26",
       "company": "Township of Southgate",
@@ -3645,7 +3645,7 @@
       "open_supplier_package_verified": false,
       "bid_deadline": "2026-12-10 14:00 EST"
     },
-{
+    {
       "id": "lifecycle:LC-015",
       "source_project_id": "LC-015",
       "company": "Vianode",
@@ -3672,7 +3672,7 @@
       "project_value_cad": 3200000000,
       "project_value_basis": "Investment originally announced by Ontario in November 2025; current phasing requires confirmation."
     },
-{
+    {
       "approved_for_publication": true,
       "source_checked": true,
       "rights_checked": true,
@@ -3696,7 +3696,7 @@
       "contact_source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/979c60ec-a516-4018-905c-1c107a6068f4/",
       "supplier_follow_up": "Refer to the separate live bid notice 2026-495T; verify amendments and eligibility on the official portal."
     },
-{
+    {
       "id": "peel-tender:2026-495t",
       "source_project_id": "2026-495T / Peel projects 24-1190 and 24-2196",
       "company": "Region of Peel",
@@ -3720,7 +3720,34 @@
       "first_publication_verified": false,
       "buyer_verified": false,
       "open_supplier_package_verified": false
+    },
+    {
+      "id": "lifecycle:LC-014",
+      "source_project_id": "LC-014",
+      "company": "AtomVie Global Radiopharma",
+      "title": "AtomVie Hamilton manufacturing facility",
+      "city": "Hamilton",
+      "address": "10 Aeropark Boulevard",
+      "source_date": "2026-11-19",
+      "date_basis": "Dated supplier and owner joint announcement; historical enrichment",
+      "source_url": "https://www.itm-radiopharma.com/news/press-releases/press-releases-detail/itm-and-atomvie-global-radiopharma-enter-supply-agreement-for-n-c-a-lutetium-177-775/",
+      "stage": "Facility ramp-up; isotope supply agreement announced",
+      "scope": "November 19 joint announcement confirms ITM Isotope Technologies Munich will supply non-carrier-added lutetium-177 for AtomVie contract manufacturing activities. Value and volume not disclosed; already agreed supply, not open procurement. Prior documented context (2026-09-04): AtomVie announced the opening of its 72,300-square-foot facility on September 4, 2026. The company reported an investment above CAD 160 million at opening and said operations were scaling up.",
+      "lane": "industrial_equipment",
+      "supplier_follow_up": "Confirm facility support, maintenance and other qualification requirements with AtomVie; do not represent isotope agreement as available.",
+      "approved_for_publication": true,
+      "source_checked": true,
+      "rights_checked": true,
+      "first_publication_verified": false,
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "equipment_quantity_summary": "72,300 sq ft manufacturing facility.",
+      "procurement_value_status": "Open supplier packages and remaining purchase values are unverified.",
+      "public_contact": "AtomVie business inquiries",
+      "contact_source_url": "https://www.atomvie.com/new-facility/",
+      "project_value_cad": 160000000,
+      "project_value_basis": "Lower bound of investment disclosed by the company at opening."
     }
-],
+  ],
   "minimum_records": 50
 }
