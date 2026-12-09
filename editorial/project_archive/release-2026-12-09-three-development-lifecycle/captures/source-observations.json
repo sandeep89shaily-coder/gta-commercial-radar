@@ -1,0 +1,36 @@
+{
+  "capture_type": "Original factual observations from primary-source review, not copies of source documents",
+  "captured_at": "2026-12-09T12:36:03-05:00",
+  "observations": [
+    {
+      "id": "lifecycle:LC-309",
+      "source": "https://cib-bic.ca/en/medias/articles/cib-commits-121-million-towards-housing-enabling-infrastructure/",
+      "additional_source": "https://cib-bic.ca/en/projects/enabling-housing-supply/macville-housing-enabling-infrastructure/",
+      "date": "2026-12-02",
+      "scope": "CIB closed a CAD 121 million loan with Argo, alongside RBC co-financing. The 186-acre development is expected to enable more than 2,500 homes. Argo leads engineering and infrastructure delivery for roads, water, wastewater, stormwater and electrical distribution. The municipality will own and operate the infrastructure. Loan amount is not total project cost.",
+      "stage": "Financing closed and groundbreaking announced; package awards unverified",
+      "contact_source": "https://argoland.com/contact/",
+      "limitation": "Historical documented milestone; actual current awards and buyer authority unverified."
+    },
+    {
+      "id": "lifecycle:LC-310",
+      "source": "https://secure.toronto.ca/council/agenda-item.do?item=2026.EY32.6",
+      "additional_source": "https://www.toronto.ca/city-government/planning-development/planning-studies-initiatives/woodbine-secondary-plan/",
+      "date": "2026-06-25",
+      "scope": "Toronto Council endorsed the emerging planning and servicing directions for the Woodbine lands. Council requested the recommended secondary plan, infrastructure master plan, transportation master plan and urban design guidelines by Q2 2027. The decision identifies Chris Caverson as Woodbine executive vice president of development. This is a planning milestone, not authorization of a construction contract.",
+      "stage": "Interim planning direction endorsed; final plans requested Q2 2027",
+      "contact_source": null,
+      "limitation": "Historical documented milestone; actual current awards and buyer authority unverified."
+    },
+    {
+      "id": "lifecycle:LC-311",
+      "source": "https://secure.toronto.ca/nm/api/individual/notice/6836.do",
+      "additional_source": "https://www.toronto.ca/legdocs/mmis/2025/ey/bgrd/backgroundfile-259003.pdf",
+      "date": "2025-11-20",
+      "scope": "City zoning permits a new 14-storey hotel with 182 rooms while retaining the existing hotel. October 2025 decision report identifies Manga Hotels as owner, Gagnon Walker Domes Ltd. as applicant/agent and MATAJ Architects as architect. Proposed gross floor area approximately 9,774 square metres; design includes 58 EV charging spaces. Site-plan and airport review, contractor selection and equipment sourcing remain unverified.",
+      "stage": "Zoning approved; site-plan and construction status unverified",
+      "contact_source": "https://secure.toronto.ca/nm/api/individual/notice/6836.do",
+      "limitation": "Historical documented milestone; actual current awards and buyer authority unverified."
+    }
+  ]
+}

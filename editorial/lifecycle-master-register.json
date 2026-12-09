@@ -5,16 +5,16 @@
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 77,
-    "consolidated_register": 308,
+    "added_project_identities": 80,
+    "consolidated_register": 311,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 308,
+    "projects_with_linked_public_records": 311,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 347,
+    "unique_public_records": 350,
     "dispositions": {
       "linked_existing_project": 232,
       "procurement_record_not_counted": 35,
-      "new_project_identity": 77,
+      "new_project_identity": 80,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -2792,6 +2792,33 @@
       "public_record_ids": [
         "west-perth-tender:wp-018-2026"
       ]
+    },
+    {
+      "id": "LC-309",
+      "name": "Argo Development Corporation — Macville housing-enabling infrastructure financing and groundbreaking",
+      "location": "Caledon",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-309"
+      ]
+    },
+    {
+      "id": "LC-310",
+      "name": "Woodbine Entertainment Group / City of Toronto — Woodbine lands infrastructure and transportation master planning",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-310"
+      ]
+    },
+    {
+      "id": "LC-311",
+      "name": "Manga Hotels — Carlingview Drive 182-room hotel zoning approval",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-311"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -4492,6 +4519,21 @@
       "status": "linked_existing_project",
       "project_id": "LC-090",
       "basis": "Source-reviewed investment and contribution agreement; distinct project scope established"
+    },
+    "lifecycle:LC-309": {
+      "status": "new_project_identity",
+      "project_id": "LC-309",
+      "basis": "New named site or infrastructure project; direct official milestone reviewed and original register/archive identity screened."
+    },
+    "lifecycle:LC-310": {
+      "status": "new_project_identity",
+      "project_id": "LC-310",
+      "basis": "New named site or infrastructure project; direct official milestone reviewed and original register/archive identity screened."
+    },
+    "lifecycle:LC-311": {
+      "status": "new_project_identity",
+      "project_id": "LC-311",
+      "basis": "New named site or infrastructure project; direct official milestone reviewed and original register/archive identity screened."
     }
   }
 }
