@@ -70,6 +70,41 @@
       "kind": "updated",
       "published_at": "2026-12-09T18:09:26-05:00",
       "summary": "Campaign participant and local reporting identify fundraising co-chairs Mark Basciano and Dan Patterson. Design is expected in 2026–28, construction in 2029 and opening in 2033, subject to approvals and funding. Hospital confirmation of the schedule remains outstanding."
+    },
+    {
+      "project_id": "LC-105",
+      "record_id": "lifecycle:LC-105",
+      "kind": "updated",
+      "published_at": "2026-12-09T18:14:50-05:00",
+      "summary": "Active procurement in November market update; RFP forecast, not confirmed issued."
+    },
+    {
+      "project_id": "LC-162",
+      "record_id": "lifecycle:LC-162",
+      "kind": "updated",
+      "published_at": "2026-12-09T18:14:50-05:00",
+      "summary": "December consultation materials published; permitting remains underway."
+    },
+    {
+      "project_id": "LC-177",
+      "record_id": "lifecycle:LC-177",
+      "kind": "updated",
+      "published_at": "2026-12-09T18:14:50-05:00",
+      "summary": "OEB docket records December 3 interrogatory responses; approval pending."
+    },
+    {
+      "project_id": "LC-258",
+      "record_id": "feddev-20261130:uottawa-innovation-hub",
+      "kind": "updated",
+      "published_at": "2026-12-09T18:14:50-05:00",
+      "summary": "Early 2027 tenant move-ins and mid-April opening planned; eight private wet labs."
+    },
+    {
+      "project_id": "LC-236",
+      "record_id": "corporate:hitachi-guelph-fleet-manufacturing",
+      "kind": "updated",
+      "published_at": "2026-12-09T18:14:50-05:00",
+      "summary": "40-truck manufacturing confirmed; specialized equipment expected, no building expansion confirmed."
     }
   ]
 }
