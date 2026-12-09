@@ -102,7 +102,7 @@ def page(path, title, description, body, crumbs, extra=None):
 <title>{esc(title)} | ComIntel</title><meta name="description" content="{esc(description)}"><link rel="canonical" href="{esc(BASE+path)}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{esc(BASE+path)}"><meta property="og:type" content="website">
 <link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/premium.css"><link rel="stylesheet" href="/seo.css">
-<script type="application/ld+json">{ld}</script></head><body><a class="skip-link" href="#main">Skip to content</a>
+<script type="application/ld+json">{ld}</script><script src="/analytics.js" defer></script></head><body><a class="skip-link" href="#main">Skip to content</a>
 <header class="seo-header"><div class="wrap seo-nav">{link("", "COMINTEL.")}<nav aria-label="Main navigation">{link("opportunities.html","Live opportunities")} {link("project-lifecycles.html","Project lifecycles")} {link("research.html","Industries and cities")} {link("request-sample.html","Request sample")}</nav></div></header>
 <main id="main" class="wrap seo-main"><nav class="seo-crumbs" aria-label="Breadcrumb">{" / ".join(link(p,n) for p,n in crumbs[:-1])} / {esc(crumbs[-1][1])}</nav>{body}</main>
 <footer class="seo-footer"><div class="wrap">ComIntel · Ontario commercial and industrial research. Public evidence does not guarantee open supplier packages. {link("","Home")} · {link("opportunities.html","Live procurement feed")}</div></footer></body></html>"""
