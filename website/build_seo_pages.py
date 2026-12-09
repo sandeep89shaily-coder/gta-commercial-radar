@@ -447,7 +447,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
                 f'<div class="lc-card-top"><time datetime="{esc(r["source_date"])}">{esc(r["source_date"])}</time><span class="lc-chip">{esc(lifecycle_stage(r))}</span></div>'
                 f'<h3>{link(project_path(r),r["company"])}</h3><p class="lc-card-title">{esc(r["title"])}</p>'
                 f'<p class="lc-location">{esc(r["city"])} · {esc(lifecycle_industry(r))}</p><p class="lc-value" title="{esc(basis)}">{esc(value)}</p>'
-                change + f'<p class="lc-summary">{esc(r["scope"])}</p><p class="lc-note">{"Public contact available" if has_contact else "Contact not verified"}</p>'
+                + change + f'<p class="lc-summary">{esc(r["scope"])}</p><p class="lc-note">{"Public contact available" if has_contact else "Contact not verified"}</p>'
                 '<details><summary>Quick details</summary>'
                 f'<p><strong>Recorded stage:</strong> {esc(r.get("stage"))}</p><p><strong>Contact:</strong> {contact}</p>'
                 f'<p><strong>Next action:</strong> {esc(r.get("supplier_follow_up") or "Verify the next milestone.")}</p>'
