@@ -1,0 +1,66 @@
+{
+  "reviewed_at": "2026-12-09T17:31:55-05:00",
+  "kind": "Original factual observations of public sources; no source text or images copied.",
+  "records": [
+    {
+      "id": "lifecycle:LC-007",
+      "source_url": "https://genmining.com/news/2026/generation-mining-posts-full-closure-financial-ass-23498/",
+      "contact_source_url": "https://genmining.com/contact/procurement/",
+      "publisher": "Generation Mining Limited",
+      "rights_url": "https://genmining.com/news/2026/generation-mining-posts-full-closure-financial-ass-23498/",
+      "independent_source_url": "https://www.stockwatch.com/News/Item/Z-C%21GENM-3891541/C/GENM",
+      "verification_limitation": "Issuer release reviewed; financing and equipment context retained from existing reviewed profile. No independent regulatory permit audit; no supplier award inferred.",
+      "observations": [
+        "Generation Mining reports CAD 69.08 million in closure financial assurance, including the earlier CAD 6.5 million bond. The balance was posted December 3, satisfying closure-plan financial assurance requirements for full-site construction. This follows the December 1 CAD 1.3 billion financing close and November 24 commitments exceeding CAD 500 million for major long-lead equipment. Ausenco is EPCM; Metso crushing/grinding, JDS earthworks oversight, L. Fournier earthworks and Vault Pipelines water management were previously identified. Assurance is not new capex or a blanket permit approval."
+      ]
+    },
+    {
+      "id": "lifecycle:LC-015",
+      "source_url": "https://www.vianode.com/news/vianodes-via-one-and-via-two-selected-as-eu-strategic-projects",
+      "contact_source_url": "https://www.vianode.com/welcome-to-via-two-2",
+      "publisher": "Vianode",
+      "rights_url": "https://www.vianode.com/news/vianodes-via-one-and-via-two-selected-as-eu-strategic-projects",
+      "independent_source_url": "https://news.cision.com/vianode/r/vianode-s-via-one-and-via-two-selected-as-eu-strategic-projects%2Cc4434349",
+      "verification_limitation": "Owner release and distributed copy; not independent confirmation of Commission decision or procurement. Earlier investment value retained with its historical basis.",
+      "observations": [
+        "Vianode reports that the European Commission recognized Via TWO under the Critical Raw Materials Act. The St. Thomas synthetic graphite plant could reach 150,000 tonnes annually after phased expansion. The owner describes the facility as under construction; site preparation was announced in November 2025. The recognition does not confirm financing, specific package awards or the previously reported 2029 production target."
+      ]
+    },
+    {
+      "id": "feddev-20261130:twin",
+      "source_url": "https://www.newswire.ca/news-releases/clearspring-capital-partners-acquires-twin-equipment-841679877.html",
+      "contact_source_url": "https://www.readingtruck.com/locations/twin-equipment-ltd/",
+      "publisher": "Clearspring Capital Partners (via CNW)",
+      "rights_url": "https://www.newswire.ca/news-releases/clearspring-capital-partners-acquires-twin-equipment-841679877.html",
+      "independent_source_url": "https://canadianmiddlemarket.com/transactions/twin-equipment-limited-acquired-by-clearspring-capital-partners/",
+      "verification_limitation": "Issuer transaction release and secondary transaction coverage. Earlier facility funding and directory contact retained; named buyer unverified.",
+      "observations": [
+        "Clearspring announced its acquisition of Twin Equipment alongside existing management shareholders, with Roynat and Alverna participating. President and CEO Marc Cousineau remains identified in the announcement. The investor describes plans to strengthen operations and expand geographically. The earlier CAD 1.67 million funded facility and equipment project remains distinct; the acquisition price, new purchasing packages and installation schedule were not disclosed."
+      ]
+    },
+    {
+      "id": "lifecycle:LC-328",
+      "source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/979c60ec-a516-4018-905c-1c107a6068f4/",
+      "contact_source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/979c60ec-a516-4018-905c-1c107a6068f4/",
+      "publisher": "Region of Peel",
+      "rights_url": "https://peelregion.ca/about/privacy/terms-use",
+      "independent_source_url": "https://www.peelregion.ca/construction/project-24-1190-notice-public-information-centre-1",
+      "verification_limitation": "Public procurement page shows open status, issue, closing and question deadlines, duration, and public procurement contact. Full secured tender documents not reviewed.",
+      "observations": [
+        "Peel issued RFT 2026-495T covering sanitary sewers and watermains on Coleraine Drive, Emil Kolb Parkway and King Street (projects 24-1190 and 24-2196). The public portal showed it open December 9, with a 15-month duration and December 17 noon closing. The earlier design consultation and future Macville booster connection remain part of the project context. No construction award or package value verified."
+      ]
+    },
+    {
+      "id": "peel-tender:2026-495t",
+      "source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/979c60ec-a516-4018-905c-1c107a6068f4/",
+      "contact_source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/979c60ec-a516-4018-905c-1c107a6068f4/",
+      "publisher": "Region of Peel",
+      "rights_url": "https://peelregion.ca/about/privacy/terms-use",
+      "independent_source_url": "https://www.peelregion.ca/construction/project-24-1190-notice-public-information-centre-1",
+      "verification_limitation": "Public procurement page shows open status, issue, closing and question deadlines, duration, and public procurement contact. Full secured tender documents not reviewed.",
+      "observations": [
+        "Construction of sanitary sewers and watermains on Coleraine Drive, Emil Kolb Parkway and King Street. Duration 15 months. Questions close December 10 at noon EST; online submissions close December 17 at noon EST. Secured documents or participation may require paid access; consult the issuer for eligibility and amendments."
+      ]
+    }
+  ]
+}
