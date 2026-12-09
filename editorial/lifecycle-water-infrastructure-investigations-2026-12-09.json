@@ -62,7 +62,13 @@
         "Civil construction"
       ],
       "source": "https://www.peelregion.ca/construction/environmental-assessments/notice-public-information-centre-no-2-november-25-2026",
-      "next": "Check consultation outcomes and Project File Report; confirm final alignment, diameters, construction sequencing and procurement."
+      "next": "Confirm project file report, final alignment and procurement timing for each of the three packages; public feedback deadline December 10.",
+      "confirmed_planned_packages": [
+        "600 mm MTSA watermain",
+        "Orangeville-Brampton Railway sanitary trunk sewer",
+        "Church Street sanitary trunk sewer"
+      ],
+      "additional_source": "https://peelregion.ca/construction/environmental-assessments/downtown-brampton-water-wastewater-capacity-improvements"
     },
     {
       "candidate_key": "kawartha:lindsay-water-system-capacity",
@@ -94,7 +100,16 @@
         "Electrical and controls"
       ],
       "source": "https://www.kawarthalakes.ca/government-administration/major-projects/lindsay/",
-      "next": "Monitor public consultation and environmental study report for preferred alternatives and capacity specifications."
+      "next": "Monitor public consultation and environmental study report for preferred alternatives and capacity specifications.",
+      "proposed_id": "LC-316",
+      "study_assets": [
+        "Lindsay WTP",
+        "Verulam Road elevated tank",
+        "Thornhill Road reservoir/pumping station",
+        "Oakwood reservoir/booster station",
+        "Potential northwest Lindsay elevated tank"
+      ],
+      "additional_source": "https://www.kawarthalakes.ca/news-and-notices/posts/kawartha-lakes-begins-environmental-assessment-for-future-lindsay-water-system-improvements/"
     },
     {
       "candidate_key": "kawartha:lindsay-wpcp-expansion",
@@ -127,7 +142,19 @@
         "Process controls (subject to preferred technology)"
       ],
       "source": "https://www.kawarthalakes.ca/government-administration/major-projects/lindsay/",
-      "next": "Obtain dated study notice, EA milestones and baseline/target capacity before public profile approval."
+      "next": "Official municipal page confirms ongoing EA but lacks date; obtain dated commencement/budget record. Annual report search snippet refers to a proposed 2027 study, not proof of commencement; full PDF inaccessible, not relied on.",
+      "status": "dated commencement hold"
+    },
+    {
+      "candidate_key": "kawartha:lindsay-mill-street",
+      "proposed_id": "LC-317",
+      "owner": "City of Kawartha Lakes",
+      "source_date": "2026-11-10",
+      "stage": "Detailed design; PIC scheduled December 9",
+      "source": "https://www.kawarthalakes.ca/government-administration/major-projects/lindsay/",
+      "scope": "City retained KSGS Engineering Corp for detailed design of full road reconstruction between Durham Street and Ridout Street. Scope includes storm sewers, curb and gutter, sidewalks and right-of-way grading to preserve property drainage. Public information centre scheduled December 9 from 5 to 7 pm. Construction contract, quantities and budget not verified.",
+      "contact": "Harvey Porter, municipal engineering technician, 705-324-9411 ext. 2393, hporter@kawarthalakes.ca; Casey Kwan, KSGS Engineering project manager, 416-317-2614, casey.kwan@ksgsengineering.com. Project information contacts, not verified buyers.",
+      "next": "Check consultation results, final design and construction tender. Storm sewer components, concrete and road construction are possible supply categories; no open contract asserted."
     }
   ]
 }
