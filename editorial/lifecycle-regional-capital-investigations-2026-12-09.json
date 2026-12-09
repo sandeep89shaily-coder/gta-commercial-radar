@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-09",
+  "status": "internal_lifecycle_investigation",
+  "publication_authorized": false,
+  "duplicate_review": "Current 329 identities and archive IDs screened. Existing LC-213 Highbury Industrial Park is distinct from transit facility at 450 Highbury Avenue North. Name/identifier screening only; full alias reconciliation pending.",
+  "records": [
+    {
+      "key": "london:ltc-highbury-rebuild",
+      "company": "London Transit Commission",
+      "address": "450 Highbury Avenue North, London, Ontario",
+      "source_date": "2026-08-31",
+      "stage": "Commission approved consultant contract; finalization and current design progress not verified",
+      "scope": "Replacement of existing transit administration, bus maintenance and storage facilities; phase-one funding approval confirmed late 2024. Reassessment of plan, design and construction documents included in approved consultant award. Project 1 historical estimate CAD 199.5 million; Project 2 estimate CAD 131 million, with funding not identified in August report. Neither amount is remaining procurement budget.",
+      "milestones": [
+        {
+          "date": "2022-12-13",
+          "event": "Council approved submission and budget for Project 1"
+        },
+        {
+          "date": "2024-late",
+          "event": "Project funding approval confirmed per staff report"
+        },
+        {
+          "date": "2025-12",
+          "event": "Two-stage consultant RFQ issued"
+        },
+        {
+          "date": "2026-08-31",
+          "event": "Commission approved CAD 4.343 million contract award to Arcadis Professional Services Inc. for review, design and construction documents; administration directed to finalize contract."
+        }
+      ],
+      "participants": [
+        {
+          "name": "Arcadis Professional Services Inc.",
+          "role": "Approved design consultant award",
+          "value_cad": 4343000
+        },
+        {
+          "name": "Craig Morneau",
+          "role": "Director of Fleet & Facilities, report recommender"
+        },
+        {
+          "name": "Mike Gregor",
+          "role": "Director of Finance, report recommender"
+        }
+      ],
+      "contact": {
+        "phone": "519-451-1347",
+        "email": "ltc@londontransit.ca",
+        "role": "General LTC contact, not direct procurement",
+        "source": "https://www.londontransit.ca/contact-us/general-contact-information/"
+      },
+      "sources": [
+        "https://www.londontransit.ca/meeting-5-minutes-of-the-london-transit-commission-on-monday-august-31-2026-931am/",
+        "https://www.londontransit.ca/staff-report-10-contract-award-facility-consultant-for-450-highbury-facility-rebuild/"
+      ],
+      "prospective_packages": [
+        "Building systems",
+        "Bus maintenance facilities",
+        "Civil construction",
+        "Electrical infrastructure"
+      ],
+      "next": "Verify execution of Arcadis contract, revised feasibility/design plan and phased construction procurement; separate funded Project 1 from unfunded Project 2."
+    },
+    {
+      "key": "huron-east:16318-seaforth-wwtp",
+      "company": "Municipality of Huron East",
+      "address": "79468 Hannah Line, Seaforth, Ontario; related SPS at 35 Oak Street",
+      "source_date": "2026-11-19",
+      "stage": "Unofficial tender results published for contracts 2 and 3; award not verified",
+      "scope": "Wastewater treatment plant expansion and separate forcemain upgrade package, both with designated completion November 30, 2028. Consultant tender results identify seven bidders for plant contract and four for forcemain.",
+      "milestones": [
+        {
+          "date": "2026-11-05",
+          "event": "Contract 3 closed"
+        },
+        {
+          "date": "2026-11-09",
+          "event": "Contract 3 unofficial results updated"
+        },
+        {
+          "date": "2026-11-19",
+          "event": "Contract 2 closed and unofficial results posted"
+        }
+      ],
+      "participants": [
+        {
+          "name": "B. M. Ross and Associates Limited",
+          "role": "Tender administrator"
+        },
+        {
+          "name": "Brock Spencer",
+          "role": "Project manager named on both tender pages"
+        },
+        {
+          "name": "Stone Town Construction",
+          "role": "Lowest listed actual bidder for contract 2; not awarded",
+          "phone": "519-284-2580",
+          "bid_cad_including_hst": 21370015
+        },
+        {
+          "name": "Omega Contractors Inc.",
+          "role": "Lowest listed actual bidder for contract 3; not awarded",
+          "phone": "519-652-6188",
+          "bid_cad_including_hst": 2555244
+        }
+      ],
+      "sources": [
+        "https://bmross.net/tenders/huron-east-municipality-16318-contract-2",
+        "https://bmross.net/tenders/huron-east-municipality-16318-contract-3"
+      ],
+      "contact_limit": "Project manager email and direct telephone not yet verified; bidder phones are published business contacts, not procurement contacts.",
+      "next": "Find council award resolution, contractor and scope; treat $1 unofficial-results placeholder as non-bid; no open tender or combined awarded value claimed."
+    },
+    {
+      "key": "bradford:civic-centre-bwg25-400a-p",
+      "company": "Town of Bradford West Gwillimbury",
+      "address": "125 Simcoe Road, Bradford, Ontario",
+      "source_date": "2026-07-28",
+      "stage": "Bid status awarded; Ledcor contract reported; construction underway according to November local news",
+      "scope": "Multi-use civic centre with 378-seat theatre/council chamber, gymnasium, fitness centre, municipal offices and meeting space; planned high-efficiency HVAC and timber design. Town webpage gives conflicting total estimates of CAD 102 million and CAD 99 million; no definitive current total assigned. Tender page indicates July 28 awarded status, but opened award table says no vendor awarded; local reporting identifies Ledcor and CAD 87.9 million. Awardee and amount treated as reported pending official resolution.",
+      "milestones": [
+        {
+          "date": "2025-11-17",
+          "event": "Design-build RFP published"
+        },
+        {
+          "date": "2026-02-12",
+          "event": "RFP closed"
+        },
+        {
+          "date": "2026-07-28",
+          "event": "Tender status awarded"
+        },
+        {
+          "date": "2026-07-30",
+          "event": "Groundbreaking and contract announcement reported"
+        },
+        {
+          "date": "2026-11-28",
+          "event": "Local news reports construction underway"
+        }
+      ],
+      "participants": [
+        {
+          "name": "Ledcor Design-Build (Ontario) Inc.",
+          "role": "Reported design-build contractor; direct official award table inconsistent",
+          "reported_contract_cad": 87900000
+        }
+      ],
+      "sources": [
+        "https://townofbwg.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/6f35e436-45b5-4915-94ab-51e6fe06005f",
+        "https://www.townofbwg.com/business-development/town-construction-projects/future-civic-centre/",
+        "https://www.townofbwg.com/news/posts/media-advisory-town-of-bradford-west-gwillimbury-to-announce-civic-centre-construction-contract-award/",
+        "https://www.bradfordtoday.ca/local-news/construction-officially-underway-on-bradfords-new-99m-civic-centre-13069122"
+      ],
+      "contact_limit": "Direct buyer and project manager details not verified.",
+      "next": "Obtain official award resolution and updated cost; identify design and subcontracting teams; completion target mid-2029 per town page."
+    }
+  ]
+}
