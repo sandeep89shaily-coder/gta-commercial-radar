@@ -119,6 +119,8 @@ class TestFullSeoBuild(unittest.TestCase):
             print("SEO build audit:", json.dumps(result, ensure_ascii=False))
             self.assertEqual(result["errors"], [], "\n".join(result["errors"]))
             self.assertEqual(result["sitemap_urls"], result["html_files"])
+            self.assertEqual(result["duplicate_title_groups"], [])
+            self.assertEqual(result["duplicate_description_groups"], [])
 
 if __name__ == "__main__":
     unittest.main()
