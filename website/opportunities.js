@@ -108,6 +108,17 @@
     var body = textEl("div", "op-card-content", "");
     body.appendChild(textEl("div", "op-card-city", rec.city));
     body.appendChild(textEl("h3", "", rec.title));
+    if (rec.bid_deadline) {
+      body.appendChild(textEl("p", "op-card-scope", "Bid deadline: " + rec.bid_deadline));
+      if (rec.stage) body.appendChild(textEl("p", "op-card-scope", rec.stage));
+      var attendance = String(rec.scope || "").split(/(?<=[.!?])\s+(?=[A-Z])/).filter(function (sentence) {
+        return /site[- ]visit|site meeting|meeting conditions/i.test(sentence);
+      });
+      if (attendance.length) body.appendChild(textEl("p", "op-card-scope", "Site attendance: " + attendance.join(" ")));
+      var notice = textEl("a", "", "Open issuer notice and addenda");
+      notice.href = rec.source_url;
+      body.appendChild(notice);
+    }
     body.appendChild(textEl("p", "op-card-scope", rec.scope));
     var tags = textEl("div", "op-card-tags", "");
     tags.appendChild(textEl("span", "", rec.bid_deadline ? "Public solicitation" : "Research candidate"));
@@ -124,7 +135,6 @@
     body.appendChild(textEl("p", "op-card-more", additional));
     if (rec.address) body.appendChild(textEl("p", "op-card-more", "Site: " + rec.address));
     if (rec.public_contact || rec.bid_deadline) {
-      if (rec.bid_deadline) body.appendChild(textEl("p", "op-card-more", "Bid deadline: " + rec.bid_deadline));
       if (rec.public_contact && validUrl(rec.contact_source_url)) {
         var contact = textEl("p", "op-card-more", "Public contact: " + rec.public_contact + " ");
         var reference = textEl("a", "", "Contact source");

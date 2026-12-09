@@ -16,6 +16,7 @@ from project_archive import project_rows
 ROOT = Path(__file__).resolve().parent
 BASE = "https://comintel.ca/"
 SECTORS = {
+    "pumping-stations": ("Ontario pumping station construction and upgrades", "Pump, controls and civil contractors", "Find station replacements and upgrades. Read each scope for pump duty, bypass pumping, standby power, engineering assignments and bid eligibility.", ("pump station", "pumping station", "booster station", "lift station")),
     "hvac": ("HVAC and mechanical project leads in Ontario", "Mechanical contractors", "Look for refrigeration, rooftop units, ventilation, boiler and cooling systems in public permits and procurement notices. A listed system may already exist or be installed; verify the work package, design consultant and tender timing before contacting the buyer.", ("hvac", "refrigerat", "boiler", "cooling tower", "make-up-air", "ventilation")),
     "electrical": ("Electrical and standby power project leads in Ontario", "Electrical suppliers and contractors", "Track generator, switchgear, electrical retrofit and transmission signals. Federal solicitations can restrict eligibility to supply-arrangement holders; utility approvals do not establish an open subcontract.", ("generator", "electrical", "circuit breaker", "transmission", "switchgear")),
     "security": ("Security and fire systems project research in Ontario", "Security and fire protection providers", "Use commercial fit-outs, building applications and store openings as research signals. Check whether access control, alarms, fire protection or monitoring are actually in scope; an opening is not proof of a new installation contract.", ("life-safety", "fire protection", "security", "alarm", "access control")),
@@ -85,14 +86,28 @@ def cards(rows):
         return "<p>No matching approved record in the current opportunity release. This does not mean there are no projects in this market. Check the live board for new research.</p>"
     return '<div class="seo-grid">' + "".join(f'<article class="seo-card"><p class="seo-eyebrow">{esc(r["city"])} · {esc(r["source_date"])}</p><h3>{link(project_path(r),r["title"])}</h3><p>{esc(r["scope"])}</p><p><strong>Stage:</strong> {esc(r.get("stage"))}</p></article>' for r in rows) + '</div>'
 
-def market_research(current, historical):
-    content = "<h2>Current matching research</h2>" + cards(current)
-    if not current and historical:
+def directory_cards(rows, trade=False):
+    items = []
+    for r in rows:
+        detail = r.get("equipment_quantity_summary") if trade else r.get("address")
+        items.append(
+            '<article class="seo-card"><h3>' + link(project_path(r), r["title"]) + '</h3>'
+            + '<p>' + esc(r["city"]) + ' · ' + esc(r["source_date"]) + '</p>'
+            + ('<p>' + esc(detail) + '</p>' if detail else '')
+            + '<p>' + esc(r["scope"]) + '</p><p><strong>Stage at source date</strong> · '
+            + esc(r.get("stage")) + '</p></article>'
+        )
+    return '<div class="seo-grid">' + "".join(items) + '</div>'
+
+
+def market_research(current, historical, trade=False):
+    content = "<h2>Current matching research</h2>"
+    content += directory_cards(current, trade) if current else "<p>No matching tender in the current public selection.</p>"
+    if historical:
         content += (
             "<h2>Recent project research from the archive</h2>"
-            "<p>These examples show documented project milestones and past tenders. "
-            "Check the original source for the latest project status.</p>"
-            + cards(historical[:3])
+            "<p>Dated project milestones and past tenders. Check the linked brief for the recorded stage and original documents.</p>"
+            + directory_cards(historical[:8], trade)
         )
     return content
 
@@ -229,12 +244,33 @@ def contextual_project_links(row):
     return '<section class="seo-card"><h2>Related Ontario project research</h2><p>Explore related research by location or documented scope. Category matches do not establish open procurement.</p><ul>' + "".join("<li>" + item + "</li>" for item in related) + "</ul></section>"
 
 
+def supplier_summary(r, contact_ids):
+    stage = r.get("stage") or "Stage unconfirmed"
+    closing = r.get("bid_deadline")
+    follow = r.get("supplier_follow_up") if r["id"] in contact_ids else None
+    if not follow:
+        follow = ("Check the issuer’s addenda and award notice for the outcome." if closing else
+                  "Check the owner’s next procurement notice or contract award for package timing and contractor selection.")
+    return (
+        '<section class="seo-card"><h2>Supplier briefing</h2><dl class="seo-facts">'
+        '<dt>Project scope</dt><dd>' + esc(r["scope"]) + '</dd>'
+        '<dt>Latest documented stage</dt><dd>' + esc(r["source_date"]) + ' · ' + esc(stage) + '</dd>'
+        '<dt>Award and package status</dt><dd>' + esc(r.get("procurement_value_status")
+            or "A separate package award has not been established in this brief.") + '</dd>'
+        + ('<dt>Published bid deadline</dt><dd>' + esc(closing) + '</dd>' if closing else '')
+        + '<dt>Supplier follow-up</dt><dd>' + esc(follow) + '</dd>'
+        '<dt>Inquiry route</dt><dd>' + lifecycle_contact(r, contact_ids) + ' · '
+        + evidence(r["source_url"], "Original project notice") + '</dd></dl></section>'
+    )
+
+
 def lifecycle_profile(r, release_ids):
     v, basis = lifecycle_value(r)
     investment = f"CAD {v:,} — {basis}" if v is not None else "Not publicly established."
     contact = lifecycle_contact(r,release_ids)
     return (f'<p class="seo-eyebrow">LATEST RECORDED MILESTONE · {esc(r["source_date"])}</p>'
             f'<h1>{esc(r["title"])}</h1><p class="seo-lead">{esc(r["company"])} · {esc(r["city"])}</p>'
+            + supplier_summary(r, release_ids) +
             f'<p>{link("project-lifecycles.html","Back to project directory")}</p>'
             '<div class="lc-profile-grid">'
             f'<section class="seo-card"><h2>Project overview &amp; investment</h2><dl class="lc-facts">'
@@ -378,14 +414,14 @@ def generate(out, today=None):
     for key,(title,audience,guide,terms) in SECTORS.items():
         path="industries/"+key+".html"
         matched=[r for r in rows if matches(r,terms)]
-        archived = [r for r in historical_rows if matches(r, terms)] if not matched else []
-        body=f'<p class="seo-eyebrow">INDUSTRY RESEARCH</p><h1>{esc(title)}</h1><p class="seo-lead">For {esc(audience.lower())}. {esc(guide)}</p><h2>How to qualify a project</h2><p>Check the original notice, publication date and project stage. Confirm the buyer, procurement route and whether a relevant package remains open. The records below are keyword-matched research signals, not confirmed sales leads.</p>{market_research(matched, archived)}<p>{link("project-lifecycles.html","Explore longer-term project lifecycles")} · {link("project-archive.html","Browse historical project records")}</p><p>{link("opportunities.html","Explore the full opportunity map")} · {link("request-sample.html","Request a sample report")}</p><h2>Research guides</h2><ul class="seo-links">{guide_links}</ul><h2>Explore by city</h2><ul class="seo-links">{city_links}</ul>'
+        archived = [r for r in historical_rows if matches(r, terms)]
+        body=f'<p class="seo-eyebrow">INDUSTRY RESEARCH</p><h1>{esc(title)}</h1><p class="seo-lead">For {esc(audience.lower())}. {esc(guide)}</p><h2>How to qualify a project</h2><p>Check the original notice, publication date and project stage. Confirm the buyer, procurement route and whether a relevant package remains open. The records below are keyword-matched research signals, not confirmed sales leads.</p>{market_research(matched, archived, trade=True)}<p>{link("project-lifecycles.html","Explore longer-term project lifecycles")} · {link("project-archive.html","Browse historical project records")}</p><p>{link("opportunities.html","Explore the full opportunity map")} · {link("request-sample.html","Request a sample report")}</p><h2>Research guides</h2><ul class="seo-links">{guide_links}</ul><h2>Explore by city</h2><ul class="seo-links">{city_links}</ul>'
         write(path,title,guide,body,[("","Home"),("research.html","Research directory"),(path,audience)])
     for key,(city,guide) in CITIES.items():
         path="cities/"+key+".html"
         title=city+" commercial and industrial project leads"
         matched=[r for r in rows if r["city"].casefold()==city.casefold()]
-        archived = [r for r in historical_rows if r["city"].casefold() == city.casefold()] if not matched else []
+        archived = [r for r in historical_rows if r["city"].casefold() == city.casefold()]
         body=f'<p class="seo-eyebrow">ONTARIO MUNICIPAL RESEARCH</p><h1>{esc(title)}</h1><p class="seo-lead">{esc(guide)}</p><h2>What we research in {esc(city)}</h2><p>ComIntel reviews public commercial and industrial records where available, including relevant development, permit, procurement and regulatory notices. Coverage depends on source availability; this is not a comprehensive list of every active project.</p>{market_research(matched, archived)}<p>{link("project-lifecycles.html","Explore longer-term project lifecycles")} · {link("project-archive.html","Browse historical project records")}</p><p>{link("opportunities.html","Explore the full opportunity map")} · {link("request-sample.html","Request a sample report")}</p><h2>Research guides</h2><ul class="seo-links">{guide_links}</ul><h2>Research by trade</h2><ul class="seo-links">{sector_links}</ul>'
         if key == "mississauga":
             featured_ids = (
@@ -458,7 +494,7 @@ def generate(out, today=None):
         if r["id"] in release_ids and r.get("contact_source_url"):
             source += ' · <a href="' + esc(r["contact_source_url"]) + '" rel="noopener noreferrer">Public contact source</a>'
         status_notice = "Historical research: this dated project brief is outside the live procurement selection. Its deadline or stage may have changed." if r["id"] not in active_ids else "Current opportunity-board research: verify its original source and current purchasing status."
-        body=f'<p class="seo-eyebrow">PUBLIC RESEARCH BRIEF · {esc(r["source_date"])}</p><h1>{esc(title)}</h1><p class="seo-lead">{esc(r["scope"])}</p><p class="seo-notice">{esc(status_notice)} This is a dated research brief, not a confirmed open supplier package. Verify current status with the source before acting.</p><h2>Project information</h2><dl class="seo-facts">{dl}</dl><h2>Evidence and next steps</h2><p>{source}. Buyer authority and unawarded supplier scope are not confirmed unless explicitly supported by the source.</p><p>{link("opportunities.html","View current opportunities")} · {link("research.html","Browse industry and city research")} · {link("project-archive.html","Historical project archive")}</p>'
+        body=f'<p class="seo-eyebrow">PUBLIC RESEARCH BRIEF · {esc(r["source_date"])}</p><h1>{esc(title)}</h1>{supplier_summary(r, release_ids)}<p class="seo-notice">{esc(status_notice)} This is a dated research brief, not a confirmed open supplier package. Verify current status with the source before acting.</p><h2>Project information</h2><dl class="seo-facts">{dl}</dl><h2>Evidence and next steps</h2><p>{source}. Buyer authority and unawarded supplier scope are not confirmed unless explicitly supported by the source.</p><p>{link("opportunities.html","View current opportunities")} · {link("research.html","Browse industry and city research")} · {link("project-archive.html","Historical project archive")}</p>'
         if r["id"] in lifecycle_ids:
             body = lifecycle_profile(r, lifecycle_contact_ids)
         body += contextual_project_links(r)
