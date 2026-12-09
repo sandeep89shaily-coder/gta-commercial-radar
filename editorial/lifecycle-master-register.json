@@ -1,0 +1,4098 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-09",
+  "scope": "Internal consolidated lifecycle identity register. No new editorial publication approvals, current procurement claims or verified website indexing. Original IDs preserved. New entries are named approved non-tender project identities; distinct-site and project-package identities are retained, not unique organizations. Procurement records without independently reconciled identity are excluded from project totals.",
+  "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
+  "counts": {
+    "original_register": 231,
+    "added_project_identities": 77,
+    "consolidated_register": 308,
+    "original_projects_linked": 174,
+    "projects_with_linked_public_records": 251,
+    "projects_without_linked_public_records": 57,
+    "unique_public_records": 290,
+    "dispositions": {
+      "linked_existing_project": 175,
+      "procurement_record_not_counted": 35,
+      "new_project_identity": 77,
+      "identity_review_required": 2,
+      "related_procurement_not_counted": 1
+    }
+  },
+  "projects": [
+    {
+      "id": "LC-001",
+      "name": "Ford Canada",
+      "location": "Oakville",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-001"
+      ]
+    },
+    {
+      "id": "LC-002",
+      "name": "Honda",
+      "location": "Alliston",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-002"
+      ]
+    },
+    {
+      "id": "LC-003",
+      "name": "Hitachi Energy",
+      "location": "London",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-003"
+      ]
+    },
+    {
+      "id": "LC-004",
+      "name": "Concast Pipe",
+      "location": "Oakville",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-004"
+      ]
+    },
+    {
+      "id": "LC-005",
+      "name": "Tempel Canada",
+      "location": "Burlington",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-005"
+      ]
+    },
+    {
+      "id": "LC-006",
+      "name": "New port facility",
+      "location": "Sault Ste. Marie",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-006"
+      ]
+    },
+    {
+      "id": "LC-007",
+      "name": "Generation Mining",
+      "location": "Marathon",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-007"
+      ]
+    },
+    {
+      "id": "LC-008",
+      "name": "Tenaris",
+      "location": "Sault Ste. Marie",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-008"
+      ]
+    },
+    {
+      "id": "LC-009",
+      "name": "Sunrise Farms",
+      "location": "Woodstock",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-009"
+      ]
+    },
+    {
+      "id": "LC-010",
+      "name": "Ross Video",
+      "location": "Ottawa / Iroquois",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-010"
+      ]
+    },
+    {
+      "id": "LC-011",
+      "name": "SEKISUI",
+      "location": "Burlington",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-011"
+      ]
+    },
+    {
+      "id": "LC-012",
+      "name": "Massilly North America",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-012"
+      ]
+    },
+    {
+      "id": "LC-013",
+      "name": "Lee Li",
+      "location": "Mississauga",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-013"
+      ]
+    },
+    {
+      "id": "LC-014",
+      "name": "AtomVie",
+      "location": "Hamilton",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-014"
+      ]
+    },
+    {
+      "id": "LC-015",
+      "name": "Vianode",
+      "location": "St. Thomas",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-015"
+      ]
+    },
+    {
+      "id": "LC-016",
+      "name": "Chapman's",
+      "location": "Markdale",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-016"
+      ]
+    },
+    {
+      "id": "LC-017",
+      "name": "Northern Transformer",
+      "location": "Innisfil",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-017"
+      ]
+    },
+    {
+      "id": "LC-018",
+      "name": "Electra Battery Materials",
+      "location": "Temiskaming Shores",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-018"
+      ]
+    },
+    {
+      "id": "LC-019",
+      "name": "Sandvik",
+      "location": "Sudbury",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-019"
+      ]
+    },
+    {
+      "id": "LC-020",
+      "name": "Asahi Kasei",
+      "location": "Port Colborne",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-020"
+      ]
+    },
+    {
+      "id": "LC-021",
+      "name": "Daybar Industries",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-021"
+      ]
+    },
+    {
+      "id": "LC-022",
+      "name": "Oxygen8 Solutions",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-022"
+      ]
+    },
+    {
+      "id": "LC-023",
+      "name": "Dy-Tech",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-023"
+      ]
+    },
+    {
+      "id": "LC-024",
+      "name": "Nelson Industrial",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-024"
+      ]
+    },
+    {
+      "id": "LC-025",
+      "name": "OFGO Studio",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-025"
+      ]
+    },
+    {
+      "id": "LC-026",
+      "name": "Exco Engineering",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-026"
+      ]
+    },
+    {
+      "id": "LC-027",
+      "name": "SinaLite",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-027"
+      ]
+    },
+    {
+      "id": "LC-028",
+      "name": "Pulp Moulded Products",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-028"
+      ]
+    },
+    {
+      "id": "LC-029",
+      "name": "Maxxit Systems",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-029"
+      ]
+    },
+    {
+      "id": "LC-030",
+      "name": "APS Metal Industries",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-030"
+      ]
+    },
+    {
+      "id": "LC-031",
+      "name": "ICON Digital Productions",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-031"
+      ]
+    },
+    {
+      "id": "LC-032",
+      "name": "Future Steel Buildings",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-032"
+      ]
+    },
+    {
+      "id": "LC-033",
+      "name": "Rapid Aid",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-033"
+      ]
+    },
+    {
+      "id": "LC-034",
+      "name": "Brannon Steel",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-034"
+      ]
+    },
+    {
+      "id": "LC-035",
+      "name": "Sierra Custom Foods",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-035"
+      ]
+    },
+    {
+      "id": "LC-036",
+      "name": "Dascan Industrial Controls",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-036"
+      ]
+    },
+    {
+      "id": "LC-037",
+      "name": "Feature Foods",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-037"
+      ]
+    },
+    {
+      "id": "LC-038",
+      "name": "Metelix Products",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-038"
+      ]
+    },
+    {
+      "id": "LC-039",
+      "name": "Technical Steel",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-039"
+      ]
+    },
+    {
+      "id": "LC-040",
+      "name": "Canada Smoked Fish",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-040"
+      ]
+    },
+    {
+      "id": "LC-041",
+      "name": "Scapa Tapes",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-041"
+      ]
+    },
+    {
+      "id": "LC-042",
+      "name": "Continental Conveyor",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-042"
+      ]
+    },
+    {
+      "id": "LC-043",
+      "name": "Soluroc Cobourg",
+      "location": "Cobourg",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-043"
+      ]
+    },
+    {
+      "id": "LC-044",
+      "name": "Grayler Metals",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-044"
+      ]
+    },
+    {
+      "id": "LC-045",
+      "name": "Kawartha Metals",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-045"
+      ]
+    },
+    {
+      "id": "LC-046",
+      "name": "Max Aicher",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-047",
+      "name": "Whitebird / Moyy",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-048",
+      "name": "Hooper Welding",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-049",
+      "name": "Canadian Metal Buildings",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-049"
+      ]
+    },
+    {
+      "id": "LC-050",
+      "name": "Superior Radiant Products",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-051",
+      "name": "Brentwood Classics",
+      "location": "Concord, Vaughan",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-051"
+      ]
+    },
+    {
+      "id": "LC-052",
+      "name": "Niko Apparel Systems",
+      "location": "Hamilton",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-053",
+      "name": "Dieform Automation",
+      "location": "Mississauga",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-053"
+      ]
+    },
+    {
+      "id": "LC-054",
+      "name": "Rawcology",
+      "location": "Etobicoke / Niagara partner",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-055",
+      "name": "Fowler Metal Industries",
+      "location": "Burford",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-056",
+      "name": "Ranfar Steel",
+      "location": "Courtice",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-056"
+      ]
+    },
+    {
+      "id": "LC-057",
+      "name": "Qualified Metal Fabricators",
+      "location": "Etobicoke",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-057"
+      ]
+    },
+    {
+      "id": "LC-058",
+      "name": "Canada Steel Corporation",
+      "location": "Brantford",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-059",
+      "name": "MAS Precision Parts",
+      "location": "Woodbridge, Vaughan",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-059"
+      ]
+    },
+    {
+      "id": "LC-060",
+      "name": "Ricci Food Group",
+      "location": "Etobicoke",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-060"
+      ]
+    },
+    {
+      "id": "LC-061",
+      "name": "Bock North America",
+      "location": "Cambridge",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-062",
+      "name": "Blade Air",
+      "location": "Scarborough / North York",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-063",
+      "name": "Merit Precision",
+      "location": "Peterborough",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-063"
+      ]
+    },
+    {
+      "id": "LC-064",
+      "name": "Benmet Steel & Metal",
+      "location": "Guelph",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-065",
+      "name": "Cello Products",
+      "location": "Cambridge",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-066",
+      "name": "CABN",
+      "location": "Brockville",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-066"
+      ]
+    },
+    {
+      "id": "LC-067",
+      "name": "Emtek Processed Alloys",
+      "location": "Cambridge",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-068",
+      "name": "Automation Design and Installation",
+      "location": "Stoney Creek",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-069",
+      "name": "Armour Alloys",
+      "location": "Cambridge",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-070",
+      "name": "Promart Industrial Products",
+      "location": "Sarnia",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-071",
+      "name": "FELLFAB",
+      "location": "Hamilton",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-072",
+      "name": "Biederman Enterprises",
+      "location": "Dundas",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-073",
+      "name": "VueReal",
+      "location": "Waterloo",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-074",
+      "name": "Navitas Vehicle Systems",
+      "location": "Waterloo",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-075",
+      "name": "Trylon TSF",
+      "location": "Elmira",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-076",
+      "name": "Walters Inc.",
+      "location": "Princeton; Hamilton headquarters",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-077",
+      "name": "Corwin Metal Products",
+      "location": "North York",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-078",
+      "name": "SLACAN Industries",
+      "location": "Brantford",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-079",
+      "name": "XLTool",
+      "location": "Kitchener",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-080",
+      "name": "NV Piping Systems",
+      "location": "Cambridge",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-081",
+      "name": "Canada Perforating",
+      "location": "Fort Erie",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-082",
+      "name": "Bernie McGlynn Lumber",
+      "location": "Mildmay",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-082"
+      ]
+    },
+    {
+      "id": "LC-083",
+      "name": "CMI Heavy Industries",
+      "location": "Stevensville",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-084",
+      "name": "VTR Feeder Solutions",
+      "location": "Grimsby",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-085",
+      "name": "AlumaPower",
+      "location": "Sarnia",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-086",
+      "name": "Valbruna ASW",
+      "location": "Welland",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-087",
+      "name": "Accuenergy Canada",
+      "location": "Toronto",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-088",
+      "name": "Canadian Strategic Missions",
+      "location": "Waterloo",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-089",
+      "name": "Ostia Sciences",
+      "location": "Toronto",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-090",
+      "name": "A. Berger",
+      "location": "Brampton",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-091",
+      "name": "Eclipse Automation",
+      "location": "Cambridge",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-092",
+      "name": "Koolatron",
+      "location": "Brantford",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-093",
+      "name": "EnerQuest",
+      "location": "Harrow",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-094",
+      "name": "Mariposa Dairy",
+      "location": "Lindsay",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-094"
+      ]
+    },
+    {
+      "id": "LC-095",
+      "name": "Ascension Automation Solutions",
+      "location": "Cambridge",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-096",
+      "name": "Daiken",
+      "location": "Huntsville",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-096"
+      ]
+    },
+    {
+      "id": "LC-097",
+      "name": "Siemens Canada",
+      "location": "Oakville",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-097"
+      ]
+    },
+    {
+      "id": "LC-098",
+      "name": "Hammond Manufacturing",
+      "location": "Fergus and Guelph",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-098"
+      ]
+    },
+    {
+      "id": "LC-099",
+      "name": "Coca-Cola Canada Bottling",
+      "location": "Brampton",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-099"
+      ]
+    },
+    {
+      "id": "LC-100",
+      "name": "Ferrero",
+      "location": "Brantford",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-100"
+      ]
+    },
+    {
+      "id": "LC-101",
+      "name": "Yonge North Subway Extension – stations, rail and systems",
+      "location": "Toronto/York",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-101"
+      ]
+    },
+    {
+      "id": "LC-102",
+      "name": "North York General Hospital inpatient redevelopment",
+      "location": "Toronto",
+      "origin": "original_register",
+      "public_record_ids": [
+        "infrastructure-ontario:north-york-general-patient-care-tower-selection"
+      ]
+    },
+    {
+      "id": "LC-103",
+      "name": "Oak Valley Health Uxbridge redevelopment",
+      "location": "Uxbridge",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-103"
+      ]
+    },
+    {
+      "id": "LC-104",
+      "name": "Windsor Fancsy Family Hospital contract 1 diagnostic/treatment",
+      "location": "Windsor",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-104"
+      ]
+    },
+    {
+      "id": "LC-105",
+      "name": "Runnymede Caledon Recovery Centre",
+      "location": "Caledon",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-105"
+      ]
+    },
+    {
+      "id": "LC-106",
+      "name": "Runnymede Toronto ambulatory centre",
+      "location": "Toronto",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-106"
+      ]
+    },
+    {
+      "id": "LC-107",
+      "name": "OPP modernization phase 3 part 1",
+      "location": "Various",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-107"
+      ]
+    },
+    {
+      "id": "LC-108",
+      "name": "MECP–MLITSD science facility",
+      "location": "Oakville",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-108"
+      ]
+    },
+    {
+      "id": "LC-109",
+      "name": "Brockville/St. Lawrence Valley correctional complex",
+      "location": "Elizabethtown-Kitley",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-109"
+      ]
+    },
+    {
+      "id": "LC-110",
+      "name": "OPP detachment and Ontario Place administration/maintenance complex",
+      "location": "Toronto",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-110"
+      ]
+    },
+    {
+      "id": "LC-111",
+      "name": "Windsor Fancsy Family Hospital contract 2 inpatient tower",
+      "location": "Windsor",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-111"
+      ]
+    },
+    {
+      "id": "LC-112",
+      "name": "Collingwood General and Marine Hospital",
+      "location": "Collingwood",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-112"
+      ]
+    },
+    {
+      "id": "LC-113",
+      "name": "SickKids Project Horizon ambulatory care tower",
+      "location": "Toronto",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-113"
+      ]
+    },
+    {
+      "id": "LC-114",
+      "name": "Juravinski Hospital redevelopment",
+      "location": "Hamilton",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-114"
+      ]
+    },
+    {
+      "id": "LC-115",
+      "name": "Muskoka Algonquin Healthcare redevelopment",
+      "location": "Bracebridge/Huntsville",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-115"
+      ]
+    },
+    {
+      "id": "LC-116",
+      "name": "Unity Health Toronto St. Joseph's redevelopment",
+      "location": "Toronto",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-116"
+      ]
+    },
+    {
+      "id": "LC-117",
+      "name": "Scarborough Birchmount redevelopment phase 1A",
+      "location": "Toronto",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-117"
+      ]
+    },
+    {
+      "id": "LC-118",
+      "name": "Lakeridge broader redevelopment",
+      "location": "TBD",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-118"
+      ]
+    },
+    {
+      "id": "LC-119",
+      "name": "OPP modernization phase 3 part 2",
+      "location": "Various",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-119"
+      ]
+    },
+    {
+      "id": "LC-120",
+      "name": "Eastern Ontario correctional complex",
+      "location": "Kemptville",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-120"
+      ]
+    },
+    {
+      "id": "LC-121",
+      "name": "St. Thomas OPP complex",
+      "location": "St. Thomas",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-121"
+      ]
+    },
+    {
+      "id": "LC-122",
+      "name": "Eglinton Crosstown West airport extension",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-122"
+      ]
+    },
+    {
+      "id": "LC-123",
+      "name": "Hamilton LRT stops, rail and systems",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-123"
+      ]
+    },
+    {
+      "id": "LC-124",
+      "name": "Line 4 Sheppard East extension",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-124"
+      ]
+    },
+    {
+      "id": "LC-125",
+      "name": "Brant Community Healthcare redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-125"
+      ]
+    },
+    {
+      "id": "LC-126",
+      "name": "Hotel Dieu Shaver",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-126"
+      ]
+    },
+    {
+      "id": "LC-127",
+      "name": "Kingston General Hospital redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-127"
+      ]
+    },
+    {
+      "id": "LC-128",
+      "name": "Lake of the Woods District Hospital redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-128"
+      ]
+    },
+    {
+      "id": "LC-129",
+      "name": "Lansdowne Children's Treatment Centre redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-129"
+      ]
+    },
+    {
+      "id": "LC-130",
+      "name": "Orillia Soldiers' Memorial Hospital redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-130"
+      ]
+    },
+    {
+      "id": "LC-131",
+      "name": "Royal Victoria Health Centre phase 1",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-131"
+      ]
+    },
+    {
+      "id": "LC-132",
+      "name": "Southlake Regional Health Sciences phase 1",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-132"
+      ]
+    },
+    {
+      "id": "LC-133",
+      "name": "Sunnybrook critical care tower",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-133"
+      ]
+    },
+    {
+      "id": "LC-134",
+      "name": "SickKids Project Horizon critical care tower",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-134"
+      ]
+    },
+    {
+      "id": "LC-135",
+      "name": "UHN proton beam therapy facility",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-135"
+      ]
+    },
+    {
+      "id": "LC-136",
+      "name": "Waterloo Regional Health Network redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-136"
+      ]
+    },
+    {
+      "id": "LC-137",
+      "name": "William Osler radiation oncology",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-137"
+      ]
+    },
+    {
+      "id": "LC-138",
+      "name": "New Halton Region Courthouse",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-138"
+      ]
+    },
+    {
+      "id": "LC-139",
+      "name": "Ontario emergency preparedness and response headquarters",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-139"
+      ]
+    },
+    {
+      "id": "LC-140",
+      "name": "OPP Academy",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-140"
+      ]
+    },
+    {
+      "id": "LC-141",
+      "name": "Ontario Police College",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-141"
+      ]
+    },
+    {
+      "id": "LC-142",
+      "name": "Trillium Mississauga Peter Gilgan and Shah Family hospitals",
+      "location": "Mississauga",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-142"
+      ]
+    },
+    {
+      "id": "LC-143",
+      "name": "Trillium Gilgan Family Queensway Health Centre",
+      "location": "Toronto",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-143"
+      ]
+    },
+    {
+      "id": "LC-144",
+      "name": "Lakeridge Bowmanville Hospital",
+      "location": "Bowmanville",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-144"
+      ]
+    },
+    {
+      "id": "LC-145",
+      "name": "Ontario Place landscape and public realm",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-145"
+      ]
+    },
+    {
+      "id": "LC-146",
+      "name": "Ottawa Hospital Civic campus redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-146"
+      ]
+    },
+    {
+      "id": "LC-147",
+      "name": "Quinte Detention Centre",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-147"
+      ]
+    },
+    {
+      "id": "LC-148",
+      "name": "Chatsworth Solar Project",
+      "location": "Chatsworth",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-148"
+      ]
+    },
+    {
+      "id": "LC-149",
+      "name": "CarbonFree Fort Frances",
+      "location": "Fort Frances",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-149"
+      ]
+    },
+    {
+      "id": "LC-150",
+      "name": "CarbonFree Kynoch",
+      "location": "Iron Bridge",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-150"
+      ]
+    },
+    {
+      "id": "LC-151",
+      "name": "CarbonFree Rainy River",
+      "location": "Barwick",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-151"
+      ]
+    },
+    {
+      "id": "LC-152",
+      "name": "Dunns Valley Solar",
+      "location": "Searchmont",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-152"
+      ]
+    },
+    {
+      "id": "LC-153",
+      "name": "Elmbrook Agrivoltaics",
+      "location": "Picton",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-153"
+      ]
+    },
+    {
+      "id": "LC-154",
+      "name": "Fort Frances Solar",
+      "location": "Fort Frances",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-154"
+      ]
+    },
+    {
+      "id": "LC-155",
+      "name": "Golden Leaf Agrivoltaics",
+      "location": "Perth",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-155"
+      ]
+    },
+    {
+      "id": "LC-156",
+      "name": "Cedar Agrivoltaics",
+      "location": "Hanover",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-156"
+      ]
+    },
+    {
+      "id": "LC-157",
+      "name": "Massey Solar",
+      "location": "Massey",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-157"
+      ]
+    },
+    {
+      "id": "LC-158",
+      "name": "Paradis Bay Solar",
+      "location": "North Cobalt",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-158"
+      ]
+    },
+    {
+      "id": "LC-159",
+      "name": "Northern Breeze Wind Project",
+      "location": "Thunder Bay",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-159"
+      ]
+    },
+    {
+      "id": "LC-160",
+      "name": "Timmins Mountjoy Solar Project",
+      "location": "Timmins",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-160"
+      ]
+    },
+    {
+      "id": "LC-161",
+      "name": "Napanee Battery Energy Storage System Phase 2",
+      "location": "Bath",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-161"
+      ]
+    },
+    {
+      "id": "LC-162",
+      "name": "Eagle Lake Power Reserve",
+      "location": "Oxdrift",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-162"
+      ]
+    },
+    {
+      "id": "LC-163",
+      "name": "Simcoe Battery Project",
+      "location": "Simcoe",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-163"
+      ]
+    },
+    {
+      "id": "LC-164",
+      "name": "OPG Pickering refurbishment",
+      "location": "Pickering, Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-164"
+      ]
+    },
+    {
+      "id": "LC-165",
+      "name": "OPG Darlington New Nuclear Project",
+      "location": "Clarington, Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-165"
+      ]
+    },
+    {
+      "id": "LC-166",
+      "name": "OPG Napanee gas generation expansion",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-167",
+      "name": "OPG Niagara Hydrogen Centre",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-168",
+      "name": "OPG Kakabeka Falls hydroelectric redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-169",
+      "name": "OPG R.H. Saunders refurbishment",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-170",
+      "name": "OPG Otto Holden refurbishment",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-171",
+      "name": "Hydro One Waasigan",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-171"
+      ]
+    },
+    {
+      "id": "LC-172",
+      "name": "Hydro One St. Clair",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-172"
+      ]
+    },
+    {
+      "id": "LC-173",
+      "name": "Hydro One Centennial Transmission Station",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-173"
+      ]
+    },
+    {
+      "id": "LC-174",
+      "name": "Hydro One Holt Transmission Station",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-174"
+      ]
+    },
+    {
+      "id": "LC-175",
+      "name": "Hydro One Keith Intertie Upgrade",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-175"
+      ]
+    },
+    {
+      "id": "LC-176",
+      "name": "Hydro One Northeast Power Line",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-176"
+      ]
+    },
+    {
+      "id": "LC-177",
+      "name": "Hydro One North Shore Link",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-177"
+      ]
+    },
+    {
+      "id": "LC-178",
+      "name": "Hydro One Durham Kawartha",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-178"
+      ]
+    },
+    {
+      "id": "LC-179",
+      "name": "Hydro One Welland Thorold",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-179"
+      ]
+    },
+    {
+      "id": "LC-180",
+      "name": "Hydro One Orléans Area Reinforcement",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-180"
+      ]
+    },
+    {
+      "id": "LC-181",
+      "name": "Hydro One Longwood to Lakeshore",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-181"
+      ]
+    },
+    {
+      "id": "LC-182",
+      "name": "Hydro One Wawa Timmins",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-182"
+      ]
+    },
+    {
+      "id": "LC-183",
+      "name": "Hydro One Sudbury Barrie",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-183"
+      ]
+    },
+    {
+      "id": "LC-184",
+      "name": "Hydro One Windsor Lakeshore",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-184"
+      ]
+    },
+    {
+      "id": "LC-185",
+      "name": "Hydro One Greenstone",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-185"
+      ]
+    },
+    {
+      "id": "LC-186",
+      "name": "Hydro One Bowmanville to East GTA",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-186"
+      ]
+    },
+    {
+      "id": "LC-187",
+      "name": "Hydro One Waterloo Wellington",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-187"
+      ]
+    },
+    {
+      "id": "LC-188",
+      "name": "Hydro One Red Lake",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-188"
+      ]
+    },
+    {
+      "id": "LC-189",
+      "name": "Great Bear – Kinross Gold",
+      "location": "Red Lake",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-189"
+      ]
+    },
+    {
+      "id": "LC-190",
+      "name": "Crawford – Canada Nickel Company",
+      "location": "42 km north of Timmins",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-190"
+      ]
+    },
+    {
+      "id": "LC-191",
+      "name": "Fenn-Gib – Mayfair Gold",
+      "location": "East of Timmins",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-191"
+      ]
+    },
+    {
+      "id": "LC-192",
+      "name": "PAK Lithium – Frontier Lithium",
+      "location": "Northwestern Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-192"
+      ]
+    },
+    {
+      "id": "LC-193",
+      "name": "Springpole – First Mining Gold",
+      "location": "Northwestern Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-193"
+      ]
+    },
+    {
+      "id": "LC-194",
+      "name": "Deep Geological Repository",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-195",
+      "name": "Markham District Energy expansion",
+      "location": "Markham, Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-195"
+      ]
+    },
+    {
+      "id": "LC-196",
+      "name": "University of Toronto Project LEAP",
+      "location": "St. George campus Toronto",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-197",
+      "name": "Glencore Canada Corporation – 026-1200",
+      "location": "Nickel Rim South Mine Road, Greater Sudbury, ON P0M 1H0",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-197"
+      ]
+    },
+    {
+      "id": "LC-198",
+      "name": "Times 3143 GP Inc. on behalf of Times 3143 Limited Partnership – 026-0421",
+      "location": "3143 19th Avenue, Markham, ON",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-198"
+      ]
+    },
+    {
+      "id": "LC-199",
+      "name": "Baylis Medical Technologies",
+      "location": "Mississauga",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-200",
+      "name": "Cosm Medical",
+      "location": "Toronto",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-201",
+      "name": "Flosonics Medical",
+      "location": "Sudbury",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-202",
+      "name": "Genomadix",
+      "location": "Kanata",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-203",
+      "name": "Octane Clinical Systems",
+      "location": "Kingston",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-204",
+      "name": "Vital Biosciences",
+      "location": "Oakville",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-205",
+      "name": "IDENTOS",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-206",
+      "name": "MolecuLight",
+      "location": "Toronto",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-207",
+      "name": "Epineuron Technologies",
+      "location": "Mississauga",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-208",
+      "name": "Moyer's Apple Products Inc.",
+      "location": "4758 Christie Drive, Beamsville, Ontario",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-209",
+      "name": "Piramal Healthcare Canada Ltd.",
+      "location": "110 Industrial Parkway North, Aurora, Ontario L4G 3H4",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-209"
+      ]
+    },
+    {
+      "id": "LC-210",
+      "name": "Traferox Technologies Inc.",
+      "location": "2400 Skymark Avenue Unit 3, Mississauga, Ontario L4W 5K5",
+      "origin": "original_register",
+      "public_record_ids": []
+    },
+    {
+      "id": "LC-211",
+      "name": "Urbacon Barker Business Park DC4 and DC5",
+      "location": "Richmond Hill, Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-211"
+      ]
+    },
+    {
+      "id": "LC-212",
+      "name": "King Jane Business Park",
+      "location": "2955 King Road, King City, Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-212"
+      ]
+    },
+    {
+      "id": "LC-213",
+      "name": "Highbury Industrial Park",
+      "location": "4423 Highbury Avenue South and 2105 Green Valley Road, London, Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-213"
+      ]
+    },
+    {
+      "id": "LC-214",
+      "name": "Peel Region – GE Booth outfall",
+      "location": "Peel Region",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-214"
+      ]
+    },
+    {
+      "id": "LC-215",
+      "name": "Peel Region – Clarkson expansion 350 to 500 ML/day",
+      "location": "Peel Region",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-215"
+      ]
+    },
+    {
+      "id": "LC-216",
+      "name": "Peel Region – Queensway East trunk sewer",
+      "location": "Peel Region",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-216"
+      ]
+    },
+    {
+      "id": "LC-217",
+      "name": "Peel Region – Cawthra trunk sewer phase 4",
+      "location": "Peel Region",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-217"
+      ]
+    },
+    {
+      "id": "LC-218",
+      "name": "Peel Region – GE Booth odor control",
+      "location": "Peel Region",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-218"
+      ]
+    },
+    {
+      "id": "LC-219",
+      "name": "Peel Region – GE Booth replace 8 blowers with 14 high-efficiency units",
+      "location": "Peel Region",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-219"
+      ]
+    },
+    {
+      "id": "LC-220",
+      "name": "Peel Region Brampton environmental assessment 25-2158",
+      "location": "Brampton",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-220"
+      ]
+    },
+    {
+      "id": "LC-221",
+      "name": "York Region – Leslie pumping station",
+      "location": "York Region",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-221"
+      ]
+    },
+    {
+      "id": "LC-222",
+      "name": "York Region – South Maple reservoir",
+      "location": "York Region",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-222"
+      ]
+    },
+    {
+      "id": "LC-223",
+      "name": "York Region – Humber–Black Creek forcemain",
+      "location": "York Region",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-223"
+      ]
+    },
+    {
+      "id": "LC-224",
+      "name": "York Region – West Vaughan sewage servicing",
+      "location": "York Region",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-224"
+      ]
+    },
+    {
+      "id": "LC-225",
+      "name": "Peel Region – Clarkson biosolids expansion",
+      "location": "Mississauga, Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-225",
+        "peel-tender:2026-005p"
+      ]
+    },
+    {
+      "id": "LC-226",
+      "name": "Sanofi Charles Best Building vaccine facility",
+      "location": "Connaught Campus, North York, Toronto",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-226"
+      ]
+    },
+    {
+      "id": "LC-227",
+      "name": "PowerCo St. Thomas battery gigafactory",
+      "location": "Yarmouth Yards, St. Thomas, Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-227"
+      ]
+    },
+    {
+      "id": "LC-228",
+      "name": "Axiom Plastics lightweight materials project",
+      "location": "Aurora, Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-228"
+      ]
+    },
+    {
+      "id": "LC-229",
+      "name": "Barocco Coffee processing automation",
+      "location": "Mississauga, Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-229"
+      ]
+    },
+    {
+      "id": "LC-230",
+      "name": "BWXT Canada Cambridge manufacturing expansion",
+      "location": "Cambridge, Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-230"
+      ]
+    },
+    {
+      "id": "LC-231",
+      "name": "Atlas Engineered Products — Clinton Building Components automation facility",
+      "location": "Vanastra / Clinton, Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-231"
+      ]
+    },
+    {
+      "id": "LC-232",
+      "name": "G&W Canada Corporation — G&W Brampton industrial renovation revision",
+      "location": "Brampton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "brampton-permit:26-096511-p01-01"
+      ]
+    },
+    {
+      "id": "LC-233",
+      "name": "Embassy Ingredients Ltd. (listed site operator; permit applicant unconfirmed) — Food-manufacturing facility industrial renovation",
+      "location": "Brampton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "brampton-permit:26-179844-000-00"
+      ]
+    },
+    {
+      "id": "LC-234",
+      "name": "City of Burlington / Halton Region / King Paving & Construction — Spruce Avenue watermain tunnelling schedule update",
+      "location": "Burlington",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "burlington-project:spruce-avenue-2026-12-05"
+      ]
+    },
+    {
+      "id": "LC-235",
+      "name": "Atlas Engineered Products Ltd. — Colborne greenfield truss and panel automation site",
+      "location": "Colborne",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "corporate:atlas-colborne"
+      ]
+    },
+    {
+      "id": "LC-236",
+      "name": "Hitachi Construction Truck Manufacturing Ltd. — Hitachi Guelph haul-truck manufacturing expansion signal",
+      "location": "Guelph",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "corporate:hitachi-guelph-fleet-manufacturing"
+      ]
+    },
+    {
+      "id": "LC-237",
+      "name": "Kenogamisis Energy LP — Greenstone solar farm - engineering and approvals",
+      "location": "Greenstone",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "corporate:kenogamisis-greenstone-solar"
+      ]
+    },
+    {
+      "id": "LC-238",
+      "name": "Letar Inc. — Vaughan precision machining and chemical processing investment",
+      "location": "Vaughan",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "corporate:letar-vaughan"
+      ]
+    },
+    {
+      "id": "LC-239",
+      "name": "Magna Mining Inc. — Crean Hill mine development and engineering",
+      "location": "Sudbury",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "corporate:magna-crean-hill"
+      ]
+    },
+    {
+      "id": "LC-240",
+      "name": "Menkes Developments / QuadReal Property Group — Bravo tower milestone and retail leasing",
+      "location": "Vaughan",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "corporate:menkes-bravo-topping-off"
+      ]
+    },
+    {
+      "id": "LC-241",
+      "name": "Milhaus SRG — $100M Ninth Line rental development",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "corporate:milhaus-5180-ninth-line"
+      ]
+    },
+    {
+      "id": "LC-242",
+      "name": "National Dry Beverages — Toronto beverage manufacturing expansion",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "corporate:national-dry-edge"
+      ]
+    },
+    {
+      "id": "LC-243",
+      "name": "Ontario Truss & Wall — Foxboro manufacturing expansion and automation",
+      "location": "Foxboro",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "corporate:ontario-truss-wall"
+      ]
+    },
+    {
+      "id": "LC-244",
+      "name": "Pharmaline Inc. — London pharmaceutical and nutraceutical manufacturing facility",
+      "location": "London",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "corporate:pharmaline-london"
+      ]
+    },
+    {
+      "id": "LC-245",
+      "name": "Ranovus — Ottawa optical semiconductor manufacturing expansion",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "corporate:ranovus-ottawa"
+      ]
+    },
+    {
+      "id": "LC-246",
+      "name": "Velan Inc. — Planned Durham nuclear safety valve manufacturing facility",
+      "location": "Durham Region",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "corporate:velan-durham-nuclear"
+      ]
+    },
+    {
+      "id": "LC-247",
+      "name": "ABIC Manufacturing Inc. — Factory automation for building components",
+      "location": "Ottawa region",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-20261130:abic"
+      ]
+    },
+    {
+      "id": "LC-248",
+      "name": "Acier Duval Steel Inc. — Steel fabrication facility modernization",
+      "location": "Plantagenet",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-20261130:acier-duval"
+      ]
+    },
+    {
+      "id": "LC-249",
+      "name": "Celebright Inc. — LED manufacturing capacity",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-20261130:celebright"
+      ]
+    },
+    {
+      "id": "LC-250",
+      "name": "Equispheres Inc. — Metal powder production expansion",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-20261130:equispheres"
+      ]
+    },
+    {
+      "id": "LC-251",
+      "name": "Evik Diagnostic Innovations Inc. — Diagnostic manufacturing expansion",
+      "location": "Ottawa region",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-20261130:evik"
+      ]
+    },
+    {
+      "id": "LC-252",
+      "name": "Ottawa Valley Grain Products — Grain packaging modernization",
+      "location": "Carp",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-20261130:grain"
+      ]
+    },
+    {
+      "id": "LC-253",
+      "name": "Growcer — Controlled-environment farming modernization",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-20261130:growcer"
+      ]
+    },
+    {
+      "id": "LC-254",
+      "name": "J-Squared Technologies Inc. — Testing capacity expansion",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-20261130:jsquared"
+      ]
+    },
+    {
+      "id": "LC-255",
+      "name": "Ottawa Rapid FC Inc. — Sports facility improvements",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-20261130:rapid"
+      ]
+    },
+    {
+      "id": "LC-256",
+      "name": "Sciemetric Instruments ULC — Automotive test platform modernization",
+      "location": "Ottawa region",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-20261130:sciemetric"
+      ]
+    },
+    {
+      "id": "LC-257",
+      "name": "Twin Equipment Limited — Manufacturing facility expansion",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-20261130:twin"
+      ]
+    },
+    {
+      "id": "LC-258",
+      "name": "University of Ottawa — University of Ottawa Health Innovation Hub activation",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-20261130:uottawa-innovation-hub"
+      ]
+    },
+    {
+      "id": "LC-259",
+      "name": "Virica Biotech Inc. — Biomanufacturing expansion",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-20261130:virica"
+      ]
+    },
+    {
+      "id": "LC-260",
+      "name": "A’s Precision Machining — Precision machining expansion",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-peel-20261204:as-precision"
+      ]
+    },
+    {
+      "id": "LC-261",
+      "name": "Avion Technologies Inc. — Advanced manufacturing capacity expansion",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-peel-20261204:avion-technologies"
+      ]
+    },
+    {
+      "id": "LC-262",
+      "name": "Benson Steel Limited — Welding operation modernization",
+      "location": "Bolton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-peel-20261204:benson-steel"
+      ]
+    },
+    {
+      "id": "LC-263",
+      "name": "CUBE Building Systems — Cold-formed steel fabrication operations",
+      "location": "Brampton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-peel-20261204:cube"
+      ]
+    },
+    {
+      "id": "LC-264",
+      "name": "Custom Contract Manufacturing Services Inc. — Machining and robotic equipment for new product line",
+      "location": "Bolton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-peel-20261204:custom-contract-manufacturing"
+      ]
+    },
+    {
+      "id": "LC-265",
+      "name": "Integran Technologies Inc. — Production and infrastructure capacity upgrade",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-peel-20261204:integran-technologies"
+      ]
+    },
+    {
+      "id": "LC-266",
+      "name": "MTD Metro Tool & Die Ltd. — Fabrication, laser cutting and forming expansion",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-peel-20261204:mtd-metro"
+      ]
+    },
+    {
+      "id": "LC-267",
+      "name": "Piston Automotive Canada ULC — First Canadian advanced manufacturing facility",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-peel-20261204:piston-automotive"
+      ]
+    },
+    {
+      "id": "LC-268",
+      "name": "The Produce Counter Ltd. — Food processing consolidation and modernization",
+      "location": "Brampton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-peel-20261204:produce-counter"
+      ]
+    },
+    {
+      "id": "LC-269",
+      "name": "Temspec Inc. — HVAC product development and new product lines",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-peel-20261204:temspec"
+      ]
+    },
+    {
+      "id": "LC-270",
+      "name": "TRUELY Foods — Protein food production capacity upgrade",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-peel-20261204:truely-foods"
+      ]
+    },
+    {
+      "id": "LC-271",
+      "name": "Tsubaki of Canada Limited — Manufacturing automation and process modernization",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-peel-20261204:tsubaki"
+      ]
+    },
+    {
+      "id": "LC-272",
+      "name": "Van der Graaf Inc. — Automated industrial production equipment",
+      "location": "Brampton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-peel-20261204:van-der-graaf"
+      ]
+    },
+    {
+      "id": "LC-273",
+      "name": "Vive Crop Protection Inc. — Crop protection technology commercialization",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "feddev-peel-20261204:vive-crop"
+      ]
+    },
+    {
+      "id": "LC-274",
+      "name": "Metrolinx / Trillium Guideway Partners — Ontario Line elevated guideway and stations contract award",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "infrastructure-ontario:ontario-line-egs-target-price"
+      ]
+    },
+    {
+      "id": "LC-275",
+      "name": "LCP Quarry Limited — New quarry licence decision",
+      "location": "Ramara",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:019-8945"
+      ]
+    },
+    {
+      "id": "LC-276",
+      "name": "Con-Cast Pipe Limited — Precast concrete plant stormwater system upgrades",
+      "location": "Puslinch",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:025-0950"
+      ]
+    },
+    {
+      "id": "LC-277",
+      "name": "G. Williams Paving Ltd. — Asphalt plant stormwater infrastructure",
+      "location": "Kingston",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:025-1379"
+      ]
+    },
+    {
+      "id": "LC-278",
+      "name": "Bluewater Environmental Solutions Inc. — Bluewater waste transfer station environmental approval",
+      "location": "St. Catharines",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-0078"
+      ]
+    },
+    {
+      "id": "LC-279",
+      "name": "King Paving & Construction Ltd. — King Paving asphalt plant air approval",
+      "location": "Burlington",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-0100"
+      ]
+    },
+    {
+      "id": "LC-280",
+      "name": "AAROC Aggregates Ltd. — AAROC Ryckman pit capacity approval",
+      "location": "Central Elgin",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-0180"
+      ]
+    },
+    {
+      "id": "LC-281",
+      "name": "CHAR Tech Thorold GP Inc. / CHAR Bioveld Thorold LP — CHAR Thorold renewable energy facility commissioning update",
+      "location": "Thorold",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-0249"
+      ]
+    },
+    {
+      "id": "LC-282",
+      "name": "Schneider Electric Canada Inc. — Schneider Electric Horner Avenue site development controls",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-0899"
+      ]
+    },
+    {
+      "id": "LC-283",
+      "name": "Ontario Ministry of Transportation — New Highway 7 Phase 3 proposed designation",
+      "location": "Kitchener–Guelph",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-0996"
+      ]
+    },
+    {
+      "id": "LC-284",
+      "name": "Winshear Gold Corp. — Winshear Gold Onion Lake exploration permits",
+      "location": "Thunder Bay District",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-1052"
+      ]
+    },
+    {
+      "id": "LC-285",
+      "name": "STLLR Gold Inc. — STLLR Gold Guibord–Hislop exploration permit",
+      "location": "Timmins area",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-1123"
+      ]
+    },
+    {
+      "id": "LC-286",
+      "name": "Indwell Community Homes — Creekside Apartments environmental risk management",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-1141"
+      ]
+    },
+    {
+      "id": "LC-287",
+      "name": "McCann Redi-Mix Inc. — Pit extraction amendment proposal",
+      "location": "Perth South",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-1229"
+      ]
+    },
+    {
+      "id": "LC-288",
+      "name": "Habitat for Humanity Greater Toronto Area (requester) — Evans and Arnold mixed-use zoning proposal",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-1231"
+      ]
+    },
+    {
+      "id": "LC-289",
+      "name": "200 Skyway Corp. / Assyrian Church of the East; Asurexe Ltd (representative) — Skyway seniors residence and care facility zoning request",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-1239"
+      ]
+    },
+    {
+      "id": "LC-290",
+      "name": "County of Oxford — Tillsonburg wastewater plant odour-control equipment",
+      "location": "Tillsonburg",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-1243"
+      ]
+    },
+    {
+      "id": "LC-291",
+      "name": "IAMGOLD Corporation — IAMGOLD tailings dam construction dewatering proposal",
+      "location": "Gogama area",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-1247"
+      ]
+    },
+    {
+      "id": "LC-292",
+      "name": "Can Art Aluminum Extrusion Canada Inc. — Can Art chip collection and dust control changes",
+      "location": "Brampton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-1248"
+      ]
+    },
+    {
+      "id": "LC-293",
+      "name": "Can Art Aluminum Extrusion Canada Inc. — Can Art anodizing ventilation and tank process changes",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-1250"
+      ]
+    },
+    {
+      "id": "LC-294",
+      "name": "Dan Patrie Exploration Ltd. — Dan Patrie Exploration Clifford Township drilling proposal",
+      "location": "Clifford Township",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-1253"
+      ]
+    },
+    {
+      "id": "LC-295",
+      "name": "Amrize Canada Inc. — Amrize Cornwall West Quarry water-taking proposal",
+      "location": "South Stormont",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-1255"
+      ]
+    },
+    {
+      "id": "LC-296",
+      "name": "Agnico Eagle Mines Limited — Agnico Eagle Sawbill Bay exploration proposals",
+      "location": "Atikokan area",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-1256"
+      ]
+    },
+    {
+      "id": "LC-297",
+      "name": "CRH Canada Group Inc. — CRH Clarington aggregate wash-water permit renewal",
+      "location": "Clarington",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-1260"
+      ]
+    },
+    {
+      "id": "LC-298",
+      "name": "CRH Canada Group Inc. — CRH Milton ready-mix plant air approval proposal",
+      "location": "Milton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-1264"
+      ]
+    },
+    {
+      "id": "LC-299",
+      "name": "Sensient Colors Canada Ltd. — Sensient Kingston colourants facility environmental approval application",
+      "location": "Kingston",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-1265"
+      ]
+    },
+    {
+      "id": "LC-300",
+      "name": "Dow Canada Materials Sciences ULC — Dow Toronto acrylic emulsions environmental application",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-1267"
+      ]
+    },
+    {
+      "id": "LC-301",
+      "name": "River Valley Developments Inc. — Dolime Quarry dewatering approval application",
+      "location": "Guelph-Eramosa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-1274"
+      ]
+    },
+    {
+      "id": "LC-302",
+      "name": "Fox River Resources Corporation — Fox River Resources Ridge Lake exploration proposal",
+      "location": "Cochrane District",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ontario-ero:026-1275"
+      ]
+    },
+    {
+      "id": "LC-303",
+      "name": "Gay Lea Foods Co-operative Limited — Gay Lea Clayson dairy expansion drainage permit revision",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "toronto-active-permit:26-154673-drn-rev01"
+      ]
+    },
+    {
+      "id": "LC-304",
+      "name": "Clean Soils Services Inc. (facility operator at address) — Industrial and storage building site plan update",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "toronto-development:22242108WET03SA"
+      ]
+    },
+    {
+      "id": "LC-305",
+      "name": "Business Point (public project announcement); PrimePoint Developments also lists project — Toronto East Business Centre industrial condominium update",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "toronto-development:25249692ESC21CD"
+      ]
+    },
+    {
+      "id": "LC-306",
+      "name": "Hyatt Regency Toronto (hotel operator; landowner/permit applicant unverified) — Hyatt Regency office-to-hotel conversion proposal",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "toronto-development:26239417STE10MV"
+      ]
+    },
+    {
+      "id": "LC-307",
+      "name": "City of Waterloo — Albert McCormick community centre commercial kitchen and library renewal",
+      "location": "Waterloo",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "waterloo-capital:albert-mccormick-phase2"
+      ]
+    },
+    {
+      "id": "LC-308",
+      "name": "Municipality of West Perth / iN4Structure Ltd. — Heron Industrial Park construction award",
+      "location": "Mitchell",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "west-perth-tender:wp-018-2026"
+      ]
+    }
+  ],
+  "public_record_crosswalk": {
+    "lifecycle:LC-001": {
+      "status": "linked_existing_project",
+      "project_id": "LC-001",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-002": {
+      "status": "linked_existing_project",
+      "project_id": "LC-002",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-003": {
+      "status": "linked_existing_project",
+      "project_id": "LC-003",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-004": {
+      "status": "linked_existing_project",
+      "project_id": "LC-004",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-005": {
+      "status": "linked_existing_project",
+      "project_id": "LC-005",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-006": {
+      "status": "linked_existing_project",
+      "project_id": "LC-006",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-007": {
+      "status": "linked_existing_project",
+      "project_id": "LC-007",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-008": {
+      "status": "linked_existing_project",
+      "project_id": "LC-008",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-009": {
+      "status": "linked_existing_project",
+      "project_id": "LC-009",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-010": {
+      "status": "linked_existing_project",
+      "project_id": "LC-010",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-011": {
+      "status": "linked_existing_project",
+      "project_id": "LC-011",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-012": {
+      "status": "linked_existing_project",
+      "project_id": "LC-012",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-013": {
+      "status": "linked_existing_project",
+      "project_id": "LC-013",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-014": {
+      "status": "linked_existing_project",
+      "project_id": "LC-014",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-015": {
+      "status": "linked_existing_project",
+      "project_id": "LC-015",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-016": {
+      "status": "linked_existing_project",
+      "project_id": "LC-016",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-017": {
+      "status": "linked_existing_project",
+      "project_id": "LC-017",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-018": {
+      "status": "linked_existing_project",
+      "project_id": "LC-018",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-019": {
+      "status": "linked_existing_project",
+      "project_id": "LC-019",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-020": {
+      "status": "linked_existing_project",
+      "project_id": "LC-020",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-021": {
+      "status": "linked_existing_project",
+      "project_id": "LC-021",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-022": {
+      "status": "linked_existing_project",
+      "project_id": "LC-022",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-023": {
+      "status": "linked_existing_project",
+      "project_id": "LC-023",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-024": {
+      "status": "linked_existing_project",
+      "project_id": "LC-024",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-025": {
+      "status": "linked_existing_project",
+      "project_id": "LC-025",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-026": {
+      "status": "linked_existing_project",
+      "project_id": "LC-026",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-027": {
+      "status": "linked_existing_project",
+      "project_id": "LC-027",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-028": {
+      "status": "linked_existing_project",
+      "project_id": "LC-028",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-029": {
+      "status": "linked_existing_project",
+      "project_id": "LC-029",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-030": {
+      "status": "linked_existing_project",
+      "project_id": "LC-030",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-031": {
+      "status": "linked_existing_project",
+      "project_id": "LC-031",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-032": {
+      "status": "linked_existing_project",
+      "project_id": "LC-032",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-033": {
+      "status": "linked_existing_project",
+      "project_id": "LC-033",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-034": {
+      "status": "linked_existing_project",
+      "project_id": "LC-034",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-035": {
+      "status": "linked_existing_project",
+      "project_id": "LC-035",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-036": {
+      "status": "linked_existing_project",
+      "project_id": "LC-036",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-037": {
+      "status": "linked_existing_project",
+      "project_id": "LC-037",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-038": {
+      "status": "linked_existing_project",
+      "project_id": "LC-038",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-039": {
+      "status": "linked_existing_project",
+      "project_id": "LC-039",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-040": {
+      "status": "linked_existing_project",
+      "project_id": "LC-040",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-041": {
+      "status": "linked_existing_project",
+      "project_id": "LC-041",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-042": {
+      "status": "linked_existing_project",
+      "project_id": "LC-042",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-043": {
+      "status": "linked_existing_project",
+      "project_id": "LC-043",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-044": {
+      "status": "linked_existing_project",
+      "project_id": "LC-044",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-045": {
+      "status": "linked_existing_project",
+      "project_id": "LC-045",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-049": {
+      "status": "linked_existing_project",
+      "project_id": "LC-049",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-051": {
+      "status": "linked_existing_project",
+      "project_id": "LC-051",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-053": {
+      "status": "linked_existing_project",
+      "project_id": "LC-053",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-056": {
+      "status": "linked_existing_project",
+      "project_id": "LC-056",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-057": {
+      "status": "linked_existing_project",
+      "project_id": "LC-057",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-059": {
+      "status": "linked_existing_project",
+      "project_id": "LC-059",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-060": {
+      "status": "linked_existing_project",
+      "project_id": "LC-060",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-063": {
+      "status": "linked_existing_project",
+      "project_id": "LC-063",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-066": {
+      "status": "linked_existing_project",
+      "project_id": "LC-066",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-082": {
+      "status": "linked_existing_project",
+      "project_id": "LC-082",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-094": {
+      "status": "linked_existing_project",
+      "project_id": "LC-094",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-096": {
+      "status": "linked_existing_project",
+      "project_id": "LC-096",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-097": {
+      "status": "linked_existing_project",
+      "project_id": "LC-097",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-098": {
+      "status": "linked_existing_project",
+      "project_id": "LC-098",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-099": {
+      "status": "linked_existing_project",
+      "project_id": "LC-099",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-100": {
+      "status": "linked_existing_project",
+      "project_id": "LC-100",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-101": {
+      "status": "linked_existing_project",
+      "project_id": "LC-101",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-103": {
+      "status": "linked_existing_project",
+      "project_id": "LC-103",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-104": {
+      "status": "linked_existing_project",
+      "project_id": "LC-104",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-105": {
+      "status": "linked_existing_project",
+      "project_id": "LC-105",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-106": {
+      "status": "linked_existing_project",
+      "project_id": "LC-106",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-107": {
+      "status": "linked_existing_project",
+      "project_id": "LC-107",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-108": {
+      "status": "linked_existing_project",
+      "project_id": "LC-108",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-109": {
+      "status": "linked_existing_project",
+      "project_id": "LC-109",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-110": {
+      "status": "linked_existing_project",
+      "project_id": "LC-110",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-111": {
+      "status": "linked_existing_project",
+      "project_id": "LC-111",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-112": {
+      "status": "linked_existing_project",
+      "project_id": "LC-112",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-113": {
+      "status": "linked_existing_project",
+      "project_id": "LC-113",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-114": {
+      "status": "linked_existing_project",
+      "project_id": "LC-114",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-115": {
+      "status": "linked_existing_project",
+      "project_id": "LC-115",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-116": {
+      "status": "linked_existing_project",
+      "project_id": "LC-116",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-117": {
+      "status": "linked_existing_project",
+      "project_id": "LC-117",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-118": {
+      "status": "linked_existing_project",
+      "project_id": "LC-118",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-119": {
+      "status": "linked_existing_project",
+      "project_id": "LC-119",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-120": {
+      "status": "linked_existing_project",
+      "project_id": "LC-120",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-121": {
+      "status": "linked_existing_project",
+      "project_id": "LC-121",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-122": {
+      "status": "linked_existing_project",
+      "project_id": "LC-122",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-123": {
+      "status": "linked_existing_project",
+      "project_id": "LC-123",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-124": {
+      "status": "linked_existing_project",
+      "project_id": "LC-124",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-125": {
+      "status": "linked_existing_project",
+      "project_id": "LC-125",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-126": {
+      "status": "linked_existing_project",
+      "project_id": "LC-126",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-127": {
+      "status": "linked_existing_project",
+      "project_id": "LC-127",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-128": {
+      "status": "linked_existing_project",
+      "project_id": "LC-128",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-129": {
+      "status": "linked_existing_project",
+      "project_id": "LC-129",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-130": {
+      "status": "linked_existing_project",
+      "project_id": "LC-130",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-131": {
+      "status": "linked_existing_project",
+      "project_id": "LC-131",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-132": {
+      "status": "linked_existing_project",
+      "project_id": "LC-132",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-133": {
+      "status": "linked_existing_project",
+      "project_id": "LC-133",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-134": {
+      "status": "linked_existing_project",
+      "project_id": "LC-134",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-135": {
+      "status": "linked_existing_project",
+      "project_id": "LC-135",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-136": {
+      "status": "linked_existing_project",
+      "project_id": "LC-136",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-137": {
+      "status": "linked_existing_project",
+      "project_id": "LC-137",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-138": {
+      "status": "linked_existing_project",
+      "project_id": "LC-138",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-139": {
+      "status": "linked_existing_project",
+      "project_id": "LC-139",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-140": {
+      "status": "linked_existing_project",
+      "project_id": "LC-140",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-141": {
+      "status": "linked_existing_project",
+      "project_id": "LC-141",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-142": {
+      "status": "linked_existing_project",
+      "project_id": "LC-142",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-143": {
+      "status": "linked_existing_project",
+      "project_id": "LC-143",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-144": {
+      "status": "linked_existing_project",
+      "project_id": "LC-144",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-145": {
+      "status": "linked_existing_project",
+      "project_id": "LC-145",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-146": {
+      "status": "linked_existing_project",
+      "project_id": "LC-146",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-147": {
+      "status": "linked_existing_project",
+      "project_id": "LC-147",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-148": {
+      "status": "linked_existing_project",
+      "project_id": "LC-148",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-149": {
+      "status": "linked_existing_project",
+      "project_id": "LC-149",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-150": {
+      "status": "linked_existing_project",
+      "project_id": "LC-150",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-151": {
+      "status": "linked_existing_project",
+      "project_id": "LC-151",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-152": {
+      "status": "linked_existing_project",
+      "project_id": "LC-152",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-153": {
+      "status": "linked_existing_project",
+      "project_id": "LC-153",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-154": {
+      "status": "linked_existing_project",
+      "project_id": "LC-154",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-155": {
+      "status": "linked_existing_project",
+      "project_id": "LC-155",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-156": {
+      "status": "linked_existing_project",
+      "project_id": "LC-156",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-157": {
+      "status": "linked_existing_project",
+      "project_id": "LC-157",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-158": {
+      "status": "linked_existing_project",
+      "project_id": "LC-158",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-159": {
+      "status": "linked_existing_project",
+      "project_id": "LC-159",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-160": {
+      "status": "linked_existing_project",
+      "project_id": "LC-160",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-161": {
+      "status": "linked_existing_project",
+      "project_id": "LC-161",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-162": {
+      "status": "linked_existing_project",
+      "project_id": "LC-162",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-163": {
+      "status": "linked_existing_project",
+      "project_id": "LC-163",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-164": {
+      "status": "linked_existing_project",
+      "project_id": "LC-164",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-165": {
+      "status": "linked_existing_project",
+      "project_id": "LC-165",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-171": {
+      "status": "linked_existing_project",
+      "project_id": "LC-171",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-172": {
+      "status": "linked_existing_project",
+      "project_id": "LC-172",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-173": {
+      "status": "linked_existing_project",
+      "project_id": "LC-173",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-174": {
+      "status": "linked_existing_project",
+      "project_id": "LC-174",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-175": {
+      "status": "linked_existing_project",
+      "project_id": "LC-175",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-176": {
+      "status": "linked_existing_project",
+      "project_id": "LC-176",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-177": {
+      "status": "linked_existing_project",
+      "project_id": "LC-177",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-178": {
+      "status": "linked_existing_project",
+      "project_id": "LC-178",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-179": {
+      "status": "linked_existing_project",
+      "project_id": "LC-179",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-180": {
+      "status": "linked_existing_project",
+      "project_id": "LC-180",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-181": {
+      "status": "linked_existing_project",
+      "project_id": "LC-181",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-182": {
+      "status": "linked_existing_project",
+      "project_id": "LC-182",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-183": {
+      "status": "linked_existing_project",
+      "project_id": "LC-183",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-184": {
+      "status": "linked_existing_project",
+      "project_id": "LC-184",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-185": {
+      "status": "linked_existing_project",
+      "project_id": "LC-185",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-186": {
+      "status": "linked_existing_project",
+      "project_id": "LC-186",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-187": {
+      "status": "linked_existing_project",
+      "project_id": "LC-187",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-188": {
+      "status": "linked_existing_project",
+      "project_id": "LC-188",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-189": {
+      "status": "linked_existing_project",
+      "project_id": "LC-189",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-190": {
+      "status": "linked_existing_project",
+      "project_id": "LC-190",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-191": {
+      "status": "linked_existing_project",
+      "project_id": "LC-191",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-192": {
+      "status": "linked_existing_project",
+      "project_id": "LC-192",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-193": {
+      "status": "linked_existing_project",
+      "project_id": "LC-193",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-195": {
+      "status": "linked_existing_project",
+      "project_id": "LC-195",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-197": {
+      "status": "linked_existing_project",
+      "project_id": "LC-197",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-198": {
+      "status": "linked_existing_project",
+      "project_id": "LC-198",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-209": {
+      "status": "linked_existing_project",
+      "project_id": "LC-209",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-211": {
+      "status": "linked_existing_project",
+      "project_id": "LC-211",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-212": {
+      "status": "linked_existing_project",
+      "project_id": "LC-212",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-213": {
+      "status": "linked_existing_project",
+      "project_id": "LC-213",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-214": {
+      "status": "linked_existing_project",
+      "project_id": "LC-214",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-215": {
+      "status": "linked_existing_project",
+      "project_id": "LC-215",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-216": {
+      "status": "linked_existing_project",
+      "project_id": "LC-216",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-217": {
+      "status": "linked_existing_project",
+      "project_id": "LC-217",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-218": {
+      "status": "linked_existing_project",
+      "project_id": "LC-218",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-219": {
+      "status": "linked_existing_project",
+      "project_id": "LC-219",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-220": {
+      "status": "linked_existing_project",
+      "project_id": "LC-220",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-221": {
+      "status": "linked_existing_project",
+      "project_id": "LC-221",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-222": {
+      "status": "linked_existing_project",
+      "project_id": "LC-222",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-223": {
+      "status": "linked_existing_project",
+      "project_id": "LC-223",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-224": {
+      "status": "linked_existing_project",
+      "project_id": "LC-224",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-225": {
+      "status": "linked_existing_project",
+      "project_id": "LC-225",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-226": {
+      "status": "linked_existing_project",
+      "project_id": "LC-226",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-227": {
+      "status": "linked_existing_project",
+      "project_id": "LC-227",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-228": {
+      "status": "linked_existing_project",
+      "project_id": "LC-228",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-229": {
+      "status": "linked_existing_project",
+      "project_id": "LC-229",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-230": {
+      "status": "linked_existing_project",
+      "project_id": "LC-230",
+      "basis": "Exact lifecycle record ID"
+    },
+    "lifecycle:LC-231": {
+      "status": "linked_existing_project",
+      "project_id": "LC-231",
+      "basis": "Exact lifecycle record ID"
+    },
+    "belleville-tender:es-2026-12-t-19-26": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "brampton-permit:26-096511-p01-01": {
+      "status": "new_project_identity",
+      "project_id": "LC-232",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "brampton-permit:26-179844-000-00": {
+      "status": "new_project_identity",
+      "project_id": "LC-233",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "burlington-project:spruce-avenue-2026-12-05": {
+      "status": "new_project_identity",
+      "project_id": "LC-234",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "canadabuys:cb-66-94748913": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "canadabuys:cb-776-64300264": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "canadabuys:WS6022137611-Doc6022201254": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "cornwall-tender:26-q55": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "corporate:atlas-colborne": {
+      "status": "new_project_identity",
+      "project_id": "LC-235",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "corporate:hitachi-guelph-fleet-manufacturing": {
+      "status": "new_project_identity",
+      "project_id": "LC-236",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "corporate:kenogamisis-greenstone-solar": {
+      "status": "new_project_identity",
+      "project_id": "LC-237",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "corporate:letar-vaughan": {
+      "status": "new_project_identity",
+      "project_id": "LC-238",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "corporate:magna-crean-hill": {
+      "status": "new_project_identity",
+      "project_id": "LC-239",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "corporate:menkes-bravo-topping-off": {
+      "status": "new_project_identity",
+      "project_id": "LC-240",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "corporate:milhaus-5180-ninth-line": {
+      "status": "new_project_identity",
+      "project_id": "LC-241",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "corporate:national-dry-edge": {
+      "status": "new_project_identity",
+      "project_id": "LC-242",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "corporate:ontario-truss-wall": {
+      "status": "new_project_identity",
+      "project_id": "LC-243",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "corporate:pharmaline-london": {
+      "status": "new_project_identity",
+      "project_id": "LC-244",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "corporate:ranovus-ottawa": {
+      "status": "new_project_identity",
+      "project_id": "LC-245",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "corporate:velan-durham-nuclear": {
+      "status": "new_project_identity",
+      "project_id": "LC-246",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "durham-tender:nrfp-1102-2026": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "feddev-20261130:abic": {
+      "status": "new_project_identity",
+      "project_id": "LC-247",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-20261130:acier-duval": {
+      "status": "new_project_identity",
+      "project_id": "LC-248",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-20261130:celebright": {
+      "status": "new_project_identity",
+      "project_id": "LC-249",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-20261130:equispheres": {
+      "status": "new_project_identity",
+      "project_id": "LC-250",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-20261130:evik": {
+      "status": "new_project_identity",
+      "project_id": "LC-251",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-20261130:grain": {
+      "status": "new_project_identity",
+      "project_id": "LC-252",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-20261130:growcer": {
+      "status": "new_project_identity",
+      "project_id": "LC-253",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-20261130:jsquared": {
+      "status": "new_project_identity",
+      "project_id": "LC-254",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-20261130:rapid": {
+      "status": "new_project_identity",
+      "project_id": "LC-255",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-20261130:sciemetric": {
+      "status": "new_project_identity",
+      "project_id": "LC-256",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-20261130:twin": {
+      "status": "new_project_identity",
+      "project_id": "LC-257",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-20261130:uottawa-innovation-hub": {
+      "status": "new_project_identity",
+      "project_id": "LC-258",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-20261130:virica": {
+      "status": "new_project_identity",
+      "project_id": "LC-259",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-peel-20261204:as-precision": {
+      "status": "new_project_identity",
+      "project_id": "LC-260",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-peel-20261204:avion-technologies": {
+      "status": "new_project_identity",
+      "project_id": "LC-261",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-peel-20261204:benson-steel": {
+      "status": "new_project_identity",
+      "project_id": "LC-262",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-peel-20261204:cube": {
+      "status": "new_project_identity",
+      "project_id": "LC-263",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-peel-20261204:custom-contract-manufacturing": {
+      "status": "new_project_identity",
+      "project_id": "LC-264",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-peel-20261204:integran-technologies": {
+      "status": "new_project_identity",
+      "project_id": "LC-265",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-peel-20261204:mtd-metro": {
+      "status": "new_project_identity",
+      "project_id": "LC-266",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-peel-20261204:piston-automotive": {
+      "status": "new_project_identity",
+      "project_id": "LC-267",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-peel-20261204:produce-counter": {
+      "status": "new_project_identity",
+      "project_id": "LC-268",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-peel-20261204:temspec": {
+      "status": "new_project_identity",
+      "project_id": "LC-269",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-peel-20261204:truely-foods": {
+      "status": "new_project_identity",
+      "project_id": "LC-270",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-peel-20261204:tsubaki": {
+      "status": "new_project_identity",
+      "project_id": "LC-271",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-peel-20261204:van-der-graaf": {
+      "status": "new_project_identity",
+      "project_id": "LC-272",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "feddev-peel-20261204:vive-crop": {
+      "status": "new_project_identity",
+      "project_id": "LC-273",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "guelph-tender:26-109": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "halton-tender:t-289-26": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "hamilton-tender:c11-48-26": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "infrastructure-ontario:north-york-general-patient-care-tower-selection": {
+      "status": "linked_existing_project",
+      "project_id": "LC-102",
+      "basis": "Same named North York General inpatient/patient care tower redevelopment in Toronto."
+    },
+    "infrastructure-ontario:ontario-line-egs-target-price": {
+      "status": "new_project_identity",
+      "project_id": "LC-274",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "kawartha-lakes-tender:2027-007-cq": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "kawartha-tender:2026-102-cp": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "kitchener-tender:q26-138": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "kitchener-tender:q26-155": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "kitchener-tender:q26-163": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "ldcsb-tender:rft-2026-39": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "london-tender:rft-2026-404": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "niagara-tender:2026-rfp-159": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "niagara-tender:2026-rfsq-192": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "ontario-ero:019-8945": {
+      "status": "new_project_identity",
+      "project_id": "LC-275",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:025-0950": {
+      "status": "new_project_identity",
+      "project_id": "LC-276",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:025-1379": {
+      "status": "new_project_identity",
+      "project_id": "LC-277",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-0078": {
+      "status": "new_project_identity",
+      "project_id": "LC-278",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-0100": {
+      "status": "new_project_identity",
+      "project_id": "LC-279",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-0180": {
+      "status": "new_project_identity",
+      "project_id": "LC-280",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-0249": {
+      "status": "new_project_identity",
+      "project_id": "LC-281",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-0899": {
+      "status": "new_project_identity",
+      "project_id": "LC-282",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-0996": {
+      "status": "new_project_identity",
+      "project_id": "LC-283",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-1052": {
+      "status": "new_project_identity",
+      "project_id": "LC-284",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-1123": {
+      "status": "new_project_identity",
+      "project_id": "LC-285",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-1141": {
+      "status": "new_project_identity",
+      "project_id": "LC-286",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-1229": {
+      "status": "new_project_identity",
+      "project_id": "LC-287",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-1231": {
+      "status": "new_project_identity",
+      "project_id": "LC-288",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-1239": {
+      "status": "new_project_identity",
+      "project_id": "LC-289",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-1243": {
+      "status": "new_project_identity",
+      "project_id": "LC-290",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-1247": {
+      "status": "new_project_identity",
+      "project_id": "LC-291",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-1248": {
+      "status": "new_project_identity",
+      "project_id": "LC-292",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-1250": {
+      "status": "new_project_identity",
+      "project_id": "LC-293",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-1253": {
+      "status": "new_project_identity",
+      "project_id": "LC-294",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-1255": {
+      "status": "new_project_identity",
+      "project_id": "LC-295",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-1256": {
+      "status": "new_project_identity",
+      "project_id": "LC-296",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-1260": {
+      "status": "new_project_identity",
+      "project_id": "LC-297",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-1261": {
+      "status": "identity_review_required",
+      "basis": "Mayfair Gold Guibord–Munro exploration permit may overlap with the Fenn-Gib project LC-191; verify licence/footprint before assigning a new project."
+    },
+    "ontario-ero:026-1264": {
+      "status": "new_project_identity",
+      "project_id": "LC-298",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-1265": {
+      "status": "new_project_identity",
+      "project_id": "LC-299",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-1267": {
+      "status": "new_project_identity",
+      "project_id": "LC-300",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-1274": {
+      "status": "new_project_identity",
+      "project_id": "LC-301",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "ontario-ero:026-1275": {
+      "status": "new_project_identity",
+      "project_id": "LC-302",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "oxford-tender:prequal-wmf-2026-760": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "peel-tender:2026-005p": {
+      "status": "linked_existing_project",
+      "project_id": "LC-225",
+      "basis": "Same Clarkson biosolids expansion thermal hydrolysis equipment package and solicitation number stated in LC-225."
+    },
+    "peel-tender:2026-210t": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "peel-tender:2026-218t": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "peel-tender:2026-275t": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "peel-tender:2026-620t": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "peel-tender:2026-656t": {
+      "status": "related_procurement_not_counted",
+      "related_project_id": "LC-220",
+      "basis": "Flow Central Brampton related procurement package; not asserted to be the identical environmental assessment scope."
+    },
+    "peel-tender:2026-668t": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "richmond-hill-tender:rfq-2610296": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "shelburne-tender:m24007": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "southgate-tender:4609-26": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "stratford-tender:rfpq-2026-01": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "tcdsb-tender:t-011-27": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "thunder-bay-tender:contract-19-2026": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "toronto-active-permit:26-154673-drn-rev01": {
+      "status": "new_project_identity",
+      "project_id": "LC-303",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "toronto-development:22242108WET03SA": {
+      "status": "new_project_identity",
+      "project_id": "LC-304",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "toronto-development:25249692ESC21CD": {
+      "status": "new_project_identity",
+      "project_id": "LC-305",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "toronto-development:26239417STE10MV": {
+      "status": "new_project_identity",
+      "project_id": "LC-306",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "toronto-development:26251931STE04MV": {
+      "status": "identity_review_required",
+      "basis": "Operator not identified; no named project identity established."
+    },
+    "waterloo-capital:albert-mccormick-phase2": {
+      "status": "new_project_identity",
+      "project_id": "LC-307",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "waterloo-tender:p2026-18": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "waterloo-tender:t2026-189": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "west-perth-tender:wp-018-2026": {
+      "status": "new_project_identity",
+      "project_id": "LC-308",
+      "basis": "Named approved non-tender project/site milestone, distinct from original register on reviewed identity; procurement status remains as recorded."
+    },
+    "york-tender:rfp-3870-26": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "york-tender:rftc-1313-24": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    },
+    "york-tender:rftc-3980-26": {
+      "status": "procurement_record_not_counted",
+      "basis": "Tender/qualification record; verify standalone capital project identity separately before counting."
+    }
+  }
+}
