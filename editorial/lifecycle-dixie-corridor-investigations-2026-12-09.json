@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-09",
+  "status": "internal_lifecycle_investigation",
+  "publication_authorized": false,
+  "duplicate_review": "Main register 317 identities and archive IDs screened by Dixie, project number, applicant names. QuadReal Bravo project LC-240 is distinct. Full address-alias reconciliation pending. Prior four-profile release pending.",
+  "records": [
+    {
+      "key": "caledon:12434-dixie",
+      "company": "10144789 Canada Inc.",
+      "address": "12434 Dixie Road, Caledon, Ontario",
+      "stage": "Official plan and zoning amendments under review",
+      "milestones": [
+        {
+          "date": "2022-10-18",
+          "event": "Temporary zoning application notice for truck and trailer parking, RZ 2021-0010; approval not established",
+          "source": "https://www.caledon.ca/en/news/notice-of-application-12434-dixie-road"
+        },
+        {
+          "date": "2026-11-19",
+          "event": "Notice of new cross-dock warehouse planning applications POPA 2026-0011 and RZ 2026-0015",
+          "source": "https://www.caledon.ca/en/news/notice-application-popa-2026-0011-rz-2026-0015"
+        }
+      ],
+      "scope": "Proposed 11,280 square metre warehouse, truck/employee parking, truck wash, stormwater pond; existing buildings proposed for office use.",
+      "participants": [
+        {
+          "name": "Rohan Sovig",
+          "organization": "Malone Given Parsons Ltd.",
+          "role": "Planning representative",
+          "phone": "905-513-0170",
+          "email": "mgpgeneral@mgp.ca",
+          "contact_basis": "General firm office",
+          "source": "https://www.mgp.ca/contact"
+        },
+        {
+          "name": "Samantha Yeung",
+          "organization": "Town of Caledon",
+          "role": "Lead planner",
+          "phone": "905-584-2272 ext. 4245",
+          "email": "Samantha.Yeung@caledon.ca",
+          "source": "https://www.caledon.ca/en/news/notice-application-popa-2026-0011-rz-2026-0015"
+        }
+      ],
+      "prospective_packages": [
+        "Industrial drainage",
+        "Loading equipment",
+        "Structural steel",
+        "Electrical",
+        "Truck washing equipment"
+      ],
+      "next": "Check municipal approval, subsequent site plan, design and tender timing; identify owner procurement contact and GC."
+    },
+    {
+      "key": "caledon:quadreal-dixie-12489-12861",
+      "company": "QuadReal Property Group",
+      "address": "12489 and 12861 Dixie Road, Caledon, Ontario",
+      "stage": "Second planning submission in circulation per municipal page accessed December 9",
+      "milestones": [
+        {
+          "date": "2025-06-19",
+          "event": "Public meeting notice for POPA 2024-0011 and RZ 2024-0034",
+          "source": "https://www.caledon.ca/en/news/notice-of-application-and-public-meeting-popa-2024-0011-rz-2024-0034"
+        },
+        {
+          "date": "2025-07-15",
+          "event": "Scheduled statutory meeting; outcome not independently verified",
+          "source": "https://www.caledon.ca/en/news/notice-of-application-and-public-meeting-popa-2024-0011-rz-2024-0034"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "Municipal status page observed as second submission in circulation; observation date not date of submission",
+          "source": "https://www.caledon.ca/en/business-development/12489-and-12861-dixie-road"
+        }
+      ],
+      "scope": "Five industrial buildings with road networks, stormwater facilities and protected environmental features. Final gross area, cost and construction awards not established in reviewed HTML notices.",
+      "participants": [
+        {
+          "name": "Armstrong Planning & Project Management",
+          "role": "Applicant on behalf of QuadReal",
+          "source": "https://www.caledon.ca/en/news/notice-of-application-and-public-meeting-popa-2024-0011-rz-2024-0034"
+        },
+        {
+          "name": "Sarah Mowder",
+          "organization": "Town of Caledon",
+          "role": "Lead planner listed on current application page",
+          "phone": "905-584-2272 ext. 4177",
+          "email": "Sarah.Mowder@caledon.ca",
+          "source": "https://www.caledon.ca/en/business-development/12489-and-12861-dixie-road"
+        }
+      ],
+      "prospective_packages": [
+        "Civil servicing",
+        "Stormwater works",
+        "Industrial structural systems",
+        "Mechanical/electrical services",
+        "Roadworks"
+      ],
+      "next": "Review second-submission design documents and servicing reports; establish current phase and contractor appointments."
+    },
+    {
+      "key": "peel:10-1210-c5",
+      "company": "Region of Peel",
+      "address": "Dixie Road, South Caledon, Ontario",
+      "stage": "Construction underway; tunnelling extended hours planned mid-December to late January",
+      "milestones": [
+        {
+          "date": "2026-12-07",
+          "event": "Construction update: continuous weekday tunnelling planned mid-December 2026 to late January 2027",
+          "source": "https://peelregion.ca/construction/project-10-1210-c5-december-7-2026-update"
+        }
+      ],
+      "scope": "New watermain and sanitary sewer; planned tunnelling work uses pumps, generators and sludge separation machinery. Road, curb, sidewalk, driveway and lawn restoration after installation.",
+      "participants": [
+        {
+          "name": "Trisan Construction",
+          "role": "Awarded construction contractor",
+          "phone": "416-410-3839",
+          "contact_basis": "Contractor phone in municipal notice, not buyer",
+          "source": "https://peelregion.ca/construction/project-10-1210-c5"
+        },
+        {
+          "name": "Stantec Consulting Ltd.",
+          "role": "Contract administration consultant",
+          "source": "https://peelregion.ca/construction/project-10-1210-c5"
+        },
+        {
+          "name": "Water Linear Engineering, Peel Region",
+          "role": "Municipal project inquiry",
+          "phone": "905-791-7800 ext. 4409",
+          "source": "https://peelregion.ca/construction/project-10-1210-c5"
+        }
+      ],
+      "prospective_packages": [
+        "Construction equipment servicing",
+        "Pump and generator rental/service",
+        "Restoration subcontracting"
+      ],
+      "next": "Identify remaining scopes via contractor, confirm award value and subcontract status; do not imply open prime tender."
+    }
+  ],
+  "held": [
+    {
+      "name": "Sandhill pumping station and reservoir",
+      "source": "https://www.peelregion.ca/public-notices/notice-commencement-sandhill-pumping-station-reservoir-association-feedermains",
+      "reason": "Indexed official notice found but direct page inaccessible; date and contact details not verified."
+    }
+  ]
+}
