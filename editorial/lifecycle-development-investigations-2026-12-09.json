@@ -1,0 +1,214 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-09",
+  "status": "internal_lifecycle_investigation",
+  "publication_authorized": false,
+  "duplicate_review": {
+    "existing": [
+      "LC-236 Hitachi Guelph",
+      "LC-281 CHAR Thorold",
+      "LC-171 Waasigan",
+      "LC-225 Clarkson biosolids"
+    ],
+    "new_candidates": 5,
+    "limitation": "Name and location screening against 308 register identities; full archive alias reconciliation still required before assignment."
+  },
+  "records": [
+    {
+      "candidate_key": "caledon:argo-macville",
+      "name": "Macville housing-enabling infrastructure",
+      "owner": "Argo Development Corporation",
+      "location": "Caledon, Ontario",
+      "source_date": "2026-12-02",
+      "stage": "Financing closed; construction package awards unverified",
+      "milestones": [
+        {
+          "date": "2025",
+          "event": "Caledon Station received planned-community BILD recognition",
+          "source": "https://argoland.com/project/caledon-station/"
+        },
+        {
+          "date": "2026-12-02",
+          "event": "CIB achieved financial close on CAD 121 million loan; RBC also participates",
+          "source": "https://cib-bic.ca/en/medias/articles/cib-commits-121-million-towards-housing-enabling-infrastructure/"
+        }
+      ],
+      "scope": "CIB-financed 186-acre scope enables more than 2,500 homes; Argo's broader Caledon Station marketing page describes 251 acres and 3,400 units. Keep the boundaries distinct.",
+      "confirmed_work": [
+        "Roads",
+        "Water and wastewater servicing",
+        "Stormwater management",
+        "Electricity distribution"
+      ],
+      "possible_supplier_packages": [
+        "Civil servicing",
+        "Pipes and valves",
+        "Stormwater structures",
+        "Electrical distribution equipment"
+      ],
+      "public_contact": {
+        "name": "Scott Bland",
+        "role": "Argo President identified by CIB; not verified buyer",
+        "phone": "905-336-5545",
+        "email": "info@argoland.com",
+        "contact_basis": "General corporate contact, not direct executive contact",
+        "source": "https://argoland.com/contact/"
+      },
+      "sources": [
+        "https://cib-bic.ca/en/projects/enabling-housing-supply/macville-housing-enabling-infrastructure/",
+        "https://argoland.com/project/caledon-station/"
+      ],
+      "next": "Find phase-specific servicing tenders, consulting engineers and awarded civil contractors. Town application index identifies Glen Schnarr and Associates as representative for related Argo Macville lands, but detail page unavailable; verify exact phase match.",
+      "status": "primary_source_milestone_confirmed"
+    },
+    {
+      "candidate_key": "toronto:woodbine-secondary-plan",
+      "name": "Woodbine lands infrastructure and transportation master planning",
+      "owner": "Woodbine Entertainment Group / City of Toronto",
+      "location": "555 Rexdale Boulevard, Toronto",
+      "source_date": "2026-06-25",
+      "stage": "Council endorsed planning direction; final plans requested Q2 2027",
+      "milestones": [
+        {
+          "date": "2026-05-07",
+          "event": "Interim planning report",
+          "source": "https://secure.toronto.ca/council/agenda-item.do?item=2026.EY32.6"
+        },
+        {
+          "date": "2026-06-25",
+          "event": "Council endorsed emerging directions and requested next plans",
+          "source": "https://secure.toronto.ca/council/agenda-item.do?item=2026.EY32.6"
+        }
+      ],
+      "confirmed_work": [
+        "Secondary Plan",
+        "Transportation Master Plan",
+        "Infrastructure Master Plan",
+        "Urban Design Guidelines"
+      ],
+      "possible_supplier_packages": [
+        "Civil and transport engineering",
+        "Water servicing",
+        "Road and utility works"
+      ],
+      "public_contact": {
+        "name": "Chris Caverson",
+        "role": "Executive VP Development identified in May 26 council correspondence; not verified buyer",
+        "phone": "416-675-7223",
+        "email": null,
+        "contact_basis": "Corporate switchboard; general contact form",
+        "source": "https://woodbine.com/corporate/contact/"
+      },
+      "sources": [
+        "https://secure.toronto.ca/council/agenda-item.do?item=2026.EY32.6",
+        "https://haveyoursay.toronto.ca/development-review-city-planning-planning-study-events/woodbine-secondary-plan-study-and-transportation-master-plan-555-rexdale-boulevard-2"
+      ],
+      "next": "Check Q2 2027 final plan milestone, engineering awards, infrastructure phasing and landowner procurement route. No construction award or cost established.",
+      "status": "primary_source_milestone_confirmed"
+    },
+    {
+      "candidate_key": "toronto:carlingview-hotel-24-230989",
+      "name": "230 Carlingview Drive hotel addition",
+      "owner": null,
+      "location": "925 Dixon Road and 230 Carlingview Drive, Toronto",
+      "source_date": "2025-11-20",
+      "stage": "Zoning bylaw passed November 13 2025; later site-plan status reported under review by secondary tracker, not confirmed directly",
+      "milestones": [
+        {
+          "date": "2025-10-21",
+          "event": "Statutory meeting",
+          "source": "https://secure.toronto.ca/nm/api/individual/notice/6836.do"
+        },
+        {
+          "date": "2025-11-13",
+          "event": "Zoning bylaw 1331-2025 passed",
+          "source": "https://secure.toronto.ca/nm/api/individual/notice/6836.do"
+        }
+      ],
+      "confirmed_work": [
+        "14-storey hotel",
+        "182 rooms",
+        "Existing hotel retained",
+        "Approx 9,774 square metres nonresidential GFA per decision report"
+      ],
+      "possible_supplier_packages": [
+        "HVAC",
+        "Electrical",
+        "Elevators",
+        "Fire protection",
+        "Plumbing",
+        "Hotel fit-out"
+      ],
+      "public_contact": {
+        "name": "Tyler Marr",
+        "role": "City planning information contact, not developer or buyer",
+        "phone": "416-392-7591",
+        "email": "Tyler.Marr@toronto.ca",
+        "source": "https://secure.toronto.ca/nm/api/individual/notice/6836.do"
+      },
+      "sources": [
+        "https://secure.toronto.ca/nm/api/individual/notice/6836.do",
+        "https://secure.toronto.ca/council/agenda-item.do?item=2025.EY26.1"
+      ],
+      "next": "Verify owner, site-plan application identity and latest status, GC and package awards; do not assign a standalone published identity yet.",
+      "status": "owner_and_current_stage_hold"
+    },
+    {
+      "candidate_key": "toronto:estruxture-tor4-expansion",
+      "name": "TOR-4 data centre expansion",
+      "owner": "eStruxture (confirmed current operator, development applicant not independently confirmed)",
+      "location": "20 Pullman Court, Toronto",
+      "source_date": null,
+      "stage": "Proposed expansion reported; original planning file not yet opened",
+      "confirmed_work": [
+        "Existing operator reports scalable 10 MW capacity, redundant power and cooling, on-site diesel generation"
+      ],
+      "possible_supplier_packages": [
+        "Generators",
+        "Transformers",
+        "Switchgear",
+        "Cooling systems",
+        "Mechanical/electrical support infrastructure"
+      ],
+      "secondary_reported_scope": "Collector and UrbanToronto report proposed approximately 7,076 square metre addition with data halls and electrical/mechanical spaces. Hold these dimensions and design details until original city file is retrieved.",
+      "public_contact": {
+        "name": null,
+        "role": "General corporate contact",
+        "phone": "888-369-2209",
+        "email": null,
+        "source": "https://www.estruxture.com/data-centers/toronto/tor-4"
+      },
+      "sources": [
+        "https://www.estruxture.com/data-centers/toronto/tor-4",
+        "https://urbantoronto.ca/forum/threads/toronto-tor-4-data-centre-expansion-27-9m-3s-estruxture-wzmh.43938/"
+      ],
+      "next": "Retrieve city application drawings, confirm applicant and landowner, establish consultant and power/cooling design scope, check policy and permitting constraints.",
+      "status": "original_application_hold"
+    },
+    {
+      "candidate_key": "guelph:skyline-carden-macdonell",
+      "name": "Carden and Macdonell mixed-use redevelopment",
+      "owner": "Skyline Retail Real Estate Holdings Ltd. (reported)",
+      "location": "26–40 Carden Street and 27–39 Macdonell Street, Guelph",
+      "source_date": "2026-12-03",
+      "stage": "Tribunal approval reported in local media; original decision inaccessible",
+      "confirmed_work": [],
+      "secondary_reported_scope": "12 storeys, 88 rental apartments, 713 square metres ground-floor commercial space.",
+      "possible_supplier_packages": [
+        "Demolition",
+        "Structural",
+        "Mechanical",
+        "Electrical",
+        "Elevators",
+        "Finishes"
+      ],
+      "public_contact": null,
+      "sources": [
+        "https://www.guelphtoday.com/local-news/land-tribunal-approves-12-storey-building-across-from-city-hall-13088757",
+        "https://www.canlii.org/en/on/onlt/doc/2026/2026canlii126566/2026canlii126566.html"
+      ],
+      "next": "Obtain OLT decision, current site plan, developer contact and construction manager before approving publication.",
+      "status": "primary_decision_hold"
+    }
+  ]
+}
