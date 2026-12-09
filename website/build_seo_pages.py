@@ -85,6 +85,18 @@ def cards(rows):
         return "<p>No matching approved record in the current opportunity release. This does not mean there are no projects in this market. Check the live board for new research.</p>"
     return '<div class="seo-grid">' + "".join(f'<article class="seo-card"><p class="seo-eyebrow">{esc(r["city"])} · {esc(r["source_date"])}</p><h3>{link(project_path(r),r["title"])}</h3><p>{esc(r["scope"])}</p><p><strong>Stage:</strong> {esc(r.get("stage"))}</p></article>' for r in rows) + '</div>'
 
+def market_research(current, historical):
+    content = "<h2>Current matching research</h2>" + cards(current)
+    if not current and historical:
+        content += (
+            "<h2>Recent project research from the archive</h2>"
+            "<p>These examples show documented project milestones and past tenders. "
+            "Check the original source for the latest project status.</p>"
+            + cards(historical[:3])
+        )
+    return content
+
+
 # Explicit editorial histories for exact approved record IDs. Dates are source
 # events, not inferred dates or automated private-register identity matches.
 LIFECYCLE_HISTORY = {
@@ -366,13 +378,15 @@ def generate(out, today=None):
     for key,(title,audience,guide,terms) in SECTORS.items():
         path="industries/"+key+".html"
         matched=[r for r in rows if matches(r,terms)]
-        body=f'<p class="seo-eyebrow">INDUSTRY RESEARCH</p><h1>{esc(title)}</h1><p class="seo-lead">For {esc(audience.lower())}. {esc(guide)}</p><h2>How to qualify a project</h2><p>Check the original notice, publication date and project stage. Confirm the buyer, procurement route and whether a relevant package remains open. The records below are keyword-matched research signals, not confirmed sales leads.</p><h2>Current matching research</h2>{cards(matched)}<p>{link("project-lifecycles.html","Explore longer-term project lifecycles")} · {link("project-archive.html","Browse historical project records")}</p><p>{link("opportunities.html","Explore the full opportunity map")} · {link("request-sample.html","Request a sample report")}</p><h2>Research guides</h2><ul class="seo-links">{guide_links}</ul><h2>Explore by city</h2><ul class="seo-links">{city_links}</ul>'
+        archived = [r for r in historical_rows if matches(r, terms)] if not matched else []
+        body=f'<p class="seo-eyebrow">INDUSTRY RESEARCH</p><h1>{esc(title)}</h1><p class="seo-lead">For {esc(audience.lower())}. {esc(guide)}</p><h2>How to qualify a project</h2><p>Check the original notice, publication date and project stage. Confirm the buyer, procurement route and whether a relevant package remains open. The records below are keyword-matched research signals, not confirmed sales leads.</p>{market_research(matched, archived)}<p>{link("project-lifecycles.html","Explore longer-term project lifecycles")} · {link("project-archive.html","Browse historical project records")}</p><p>{link("opportunities.html","Explore the full opportunity map")} · {link("request-sample.html","Request a sample report")}</p><h2>Research guides</h2><ul class="seo-links">{guide_links}</ul><h2>Explore by city</h2><ul class="seo-links">{city_links}</ul>'
         write(path,title,guide,body,[("","Home"),("research.html","Research directory"),(path,audience)])
     for key,(city,guide) in CITIES.items():
         path="cities/"+key+".html"
         title=city+" commercial and industrial project leads"
         matched=[r for r in rows if r["city"].casefold()==city.casefold()]
-        body=f'<p class="seo-eyebrow">ONTARIO MUNICIPAL RESEARCH</p><h1>{esc(title)}</h1><p class="seo-lead">{esc(guide)}</p><h2>What we research in {esc(city)}</h2><p>ComIntel reviews public commercial and industrial records where available, including relevant development, permit, procurement and regulatory notices. Coverage depends on source availability; this is not a comprehensive list of every active project.</p><h2>Current matching research</h2>{cards(matched)}<p>{link("project-lifecycles.html","Explore longer-term project lifecycles")} · {link("project-archive.html","Browse historical project records")}</p><p>{link("opportunities.html","Explore the full opportunity map")} · {link("request-sample.html","Request a sample report")}</p><h2>Research guides</h2><ul class="seo-links">{guide_links}</ul><h2>Research by trade</h2><ul class="seo-links">{sector_links}</ul>'
+        archived = [r for r in historical_rows if r["city"].casefold() == city.casefold()] if not matched else []
+        body=f'<p class="seo-eyebrow">ONTARIO MUNICIPAL RESEARCH</p><h1>{esc(title)}</h1><p class="seo-lead">{esc(guide)}</p><h2>What we research in {esc(city)}</h2><p>ComIntel reviews public commercial and industrial records where available, including relevant development, permit, procurement and regulatory notices. Coverage depends on source availability; this is not a comprehensive list of every active project.</p>{market_research(matched, archived)}<p>{link("project-lifecycles.html","Explore longer-term project lifecycles")} · {link("project-archive.html","Browse historical project records")}</p><p>{link("opportunities.html","Explore the full opportunity map")} · {link("request-sample.html","Request a sample report")}</p><h2>Research guides</h2><ul class="seo-links">{guide_links}</ul><h2>Research by trade</h2><ul class="seo-links">{sector_links}</ul>'
         write(path,title,guide,body,[("","Home"),("research.html","Research directory"),(path,city)])
     archive_body = '<p class="seo-eyebrow">DATED ONTARIO RESEARCH</p><h1>Ontario project research archive</h1><p>Historical source-linked records, not a list of open bids or current supplier opportunities. Dates and stages refer to the original research; verify current status before acting.</p><h2>Historical project briefs</h2>' + (cards(historical_rows) if historical_rows else "<p>No historical records currently approved for display.</p>") + '<p>' + link("opportunities.html","Browse current opportunities") + '</p>'
     write("project-archive.html","Ontario industrial and commercial project research archive","Browse historical, source-linked Ontario industrial and commercial project intelligence. Archived research does not indicate open bids or current buying activity.",archive_body,[("","Home"),("research.html","Research directory"),("project-archive.html","Project archive")])

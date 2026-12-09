@@ -166,11 +166,13 @@ class WebsiteTests(unittest.TestCase):
                "scope":"Historical equipment tender", "source_date":"2026-11-20",
                "stage":"Open public prime tender", "bid_deadline":"2026-12-01",
                "source_url":"https://example.org/old"}
+        example = dict(old, id="archived-healthcare", city="Vaughan",
+                       title="Vaughan hospital project", scope="Hospital mechanical upgrade")
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             (root / "data").mkdir()
             (root / "data" / "opportunities.json").write_text(
-                json.dumps({"records":[fresh,old], "minimum_records":50}), encoding="utf-8")
+                json.dumps({"records":[fresh,old,example], "minimum_records":50}), encoding="utf-8")
             out = root / "out"
             with patch.object(seo, "ROOT", root), patch.object(seo, "validate_publication"):
                 paths = seo.generate(out, dt.date(2026,12,6))
@@ -195,6 +197,11 @@ class WebsiteTests(unittest.TestCase):
             city = (out / "cities/ottawa.html").read_text(encoding="utf-8")
             self.assertIn(seo.project_path(fresh), city)
             self.assertNotIn(seo.project_path(old), city)
+            for market in ("cities/vaughan.html", "industries/healthcare.html"):
+                content = (out / market).read_text(encoding="utf-8")
+                current, historical = content.split("<h2>Recent project research from the archive</h2>")
+                self.assertNotIn(seo.project_path(example), current)
+                self.assertIn(seo.project_path(example), historical)
             self.assertIn(seo.project_path(old), (out / "sitemap.xml").read_text(encoding="utf-8"))
 
 
