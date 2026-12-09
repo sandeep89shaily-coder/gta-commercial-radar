@@ -7,12 +7,12 @@
     "original_register": 231,
     "added_project_identities": 77,
     "consolidated_register": 308,
-    "original_projects_linked": 210,
-    "projects_with_linked_public_records": 287,
-    "projects_without_linked_public_records": 21,
-    "unique_public_records": 326,
+    "original_projects_linked": 229,
+    "projects_with_linked_public_records": 306,
+    "projects_without_linked_public_records": 2,
+    "unique_public_records": 345,
     "dispositions": {
-      "linked_existing_project": 211,
+      "linked_existing_project": 230,
       "procurement_record_not_counted": 35,
       "new_project_identity": 77,
       "identity_review_required": 2,
@@ -849,7 +849,9 @@
       "name": "EnerQuest",
       "location": "Harrow",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-093"
+      ]
     },
     {
       "id": "LC-094",
@@ -1504,35 +1506,45 @@
       "name": "OPG Napanee gas generation expansion",
       "location": "Ontario (exact site to verify)",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-166"
+      ]
     },
     {
       "id": "LC-167",
       "name": "OPG Niagara Hydrogen Centre",
       "location": "Ontario (exact site to verify)",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-167"
+      ]
     },
     {
       "id": "LC-168",
       "name": "OPG Kakabeka Falls hydroelectric redevelopment",
       "location": "Ontario (exact site to verify)",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-168"
+      ]
     },
     {
       "id": "LC-169",
       "name": "OPG R.H. Saunders refurbishment",
       "location": "Ontario (exact site to verify)",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-169"
+      ]
     },
     {
       "id": "LC-170",
       "name": "OPG Otto Holden refurbishment",
       "location": "Ontario (exact site to verify)",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-170"
+      ]
     },
     {
       "id": "LC-171",
@@ -1746,7 +1758,9 @@
       "name": "Deep Geological Repository",
       "location": "Ontario (exact site to verify)",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-194"
+      ]
     },
     {
       "id": "LC-195",
@@ -1762,7 +1776,9 @@
       "name": "University of Toronto Project LEAP",
       "location": "St. George campus Toronto",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-196"
+      ]
     },
     {
       "id": "LC-197",
@@ -1787,70 +1803,90 @@
       "name": "Baylis Medical Technologies",
       "location": "Mississauga",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-199"
+      ]
     },
     {
       "id": "LC-200",
       "name": "Cosm Medical",
       "location": "Toronto",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-200"
+      ]
     },
     {
       "id": "LC-201",
       "name": "Flosonics Medical",
       "location": "Sudbury",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-201"
+      ]
     },
     {
       "id": "LC-202",
       "name": "Genomadix",
       "location": "Kanata",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-202"
+      ]
     },
     {
       "id": "LC-203",
       "name": "Octane Clinical Systems",
       "location": "Kingston",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-203"
+      ]
     },
     {
       "id": "LC-204",
       "name": "Vital Biosciences",
       "location": "Oakville",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-204"
+      ]
     },
     {
       "id": "LC-205",
       "name": "IDENTOS",
       "location": "Ontario",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-205"
+      ]
     },
     {
       "id": "LC-206",
       "name": "MolecuLight",
       "location": "Toronto",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-206"
+      ]
     },
     {
       "id": "LC-207",
       "name": "Epineuron Technologies",
       "location": "Mississauga",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-207"
+      ]
     },
     {
       "id": "LC-208",
       "name": "Moyer's Apple Products Inc.",
       "location": "4758 Christie Drive, Beamsville, Ontario",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-208"
+      ]
     },
     {
       "id": "LC-209",
@@ -1866,7 +1902,9 @@
       "name": "Traferox Technologies Inc.",
       "location": "2400 Skymark Avenue Unit 3, Mississauga, Ontario L4W 5K5",
       "origin": "original_register",
-      "public_record_ids": []
+      "public_record_ids": [
+        "lifecycle:LC-210"
+      ]
     },
     {
       "id": "LC-211",
@@ -4345,6 +4383,101 @@
       "status": "linked_existing_project",
       "project_id": "LC-085",
       "basis": "Direct lifecycle identity; federal announcement independently reopened for archive release"
+    },
+    "lifecycle:LC-166": {
+      "status": "linked_existing_project",
+      "project_id": "LC-166",
+      "basis": "Reconciled source-reviewed named project milestone"
+    },
+    "lifecycle:LC-167": {
+      "status": "linked_existing_project",
+      "project_id": "LC-167",
+      "basis": "Reconciled source-reviewed named project milestone"
+    },
+    "lifecycle:LC-168": {
+      "status": "linked_existing_project",
+      "project_id": "LC-168",
+      "basis": "Reconciled source-reviewed named project milestone"
+    },
+    "lifecycle:LC-169": {
+      "status": "linked_existing_project",
+      "project_id": "LC-169",
+      "basis": "Reconciled source-reviewed named project milestone"
+    },
+    "lifecycle:LC-170": {
+      "status": "linked_existing_project",
+      "project_id": "LC-170",
+      "basis": "Reconciled source-reviewed named project milestone"
+    },
+    "lifecycle:LC-194": {
+      "status": "linked_existing_project",
+      "project_id": "LC-194",
+      "basis": "Reconciled source-reviewed named project milestone"
+    },
+    "lifecycle:LC-196": {
+      "status": "linked_existing_project",
+      "project_id": "LC-196",
+      "basis": "Reconciled source-reviewed named project milestone"
+    },
+    "lifecycle:LC-093": {
+      "status": "linked_existing_project",
+      "project_id": "LC-093",
+      "basis": "Reconciled source-reviewed named project milestone"
+    },
+    "lifecycle:LC-208": {
+      "status": "linked_existing_project",
+      "project_id": "LC-208",
+      "basis": "Reconciled source-reviewed named project milestone"
+    },
+    "lifecycle:LC-199": {
+      "status": "linked_existing_project",
+      "project_id": "LC-199",
+      "basis": "Reconciled source-reviewed named project milestone"
+    },
+    "lifecycle:LC-200": {
+      "status": "linked_existing_project",
+      "project_id": "LC-200",
+      "basis": "Reconciled source-reviewed named project milestone"
+    },
+    "lifecycle:LC-201": {
+      "status": "linked_existing_project",
+      "project_id": "LC-201",
+      "basis": "Reconciled source-reviewed named project milestone"
+    },
+    "lifecycle:LC-202": {
+      "status": "linked_existing_project",
+      "project_id": "LC-202",
+      "basis": "Reconciled source-reviewed named project milestone"
+    },
+    "lifecycle:LC-203": {
+      "status": "linked_existing_project",
+      "project_id": "LC-203",
+      "basis": "Reconciled source-reviewed named project milestone"
+    },
+    "lifecycle:LC-204": {
+      "status": "linked_existing_project",
+      "project_id": "LC-204",
+      "basis": "Reconciled source-reviewed named project milestone"
+    },
+    "lifecycle:LC-205": {
+      "status": "linked_existing_project",
+      "project_id": "LC-205",
+      "basis": "Reconciled source-reviewed named project milestone"
+    },
+    "lifecycle:LC-206": {
+      "status": "linked_existing_project",
+      "project_id": "LC-206",
+      "basis": "Reconciled source-reviewed named project milestone"
+    },
+    "lifecycle:LC-207": {
+      "status": "linked_existing_project",
+      "project_id": "LC-207",
+      "basis": "Reconciled source-reviewed named project milestone"
+    },
+    "lifecycle:LC-210": {
+      "status": "linked_existing_project",
+      "project_id": "LC-210",
+      "basis": "Reconciled source-reviewed named project milestone"
     }
   }
 }
