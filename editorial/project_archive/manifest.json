@@ -565,6 +565,16 @@
         "lifecycle:LC-331": "45529ae87817c822a7cd377e914c150fbfc9a2c99731319f689961cfbf75a2e6",
         "lifecycle:LC-332": "e24d7e18c2188d50bb3651d2190fb845a9353ad308cae1d87cc35b84811d4d8c"
       }
+    },
+    {
+      "snapshot": "release-2026-12-09-regional-three-lifecycle",
+      "archive_approved_on": "2026-12-09",
+      "archive_reviewer": "ComIntel AI-assisted source review",
+      "record_digests": {
+        "lifecycle:LC-333": "648fae22224dd53d7424f8938dc3c175d87916cc4edbc061b48d3d04595cc11f",
+        "lifecycle:LC-334": "4e5b289fab980d357f619f4db42dc0523b405770566e54e1169423dd8995eba9",
+        "lifecycle:LC-335": "1e42bbb3305df30b9702f8769f835ace7b5f41563083f5947670fc76f89ff74a"
+      }
     }
   ],
   "revoked_record_ids": []

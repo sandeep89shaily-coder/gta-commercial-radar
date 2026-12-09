@@ -5,16 +5,16 @@
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 101,
-    "consolidated_register": 332,
+    "added_project_identities": 104,
+    "consolidated_register": 335,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 332,
+    "projects_with_linked_public_records": 335,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 371,
+    "unique_public_records": 374,
     "dispositions": {
       "linked_existing_project": 232,
       "procurement_record_not_counted": 35,
-      "new_project_identity": 101,
+      "new_project_identity": 104,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -3008,6 +3008,33 @@
       "public_record_ids": [
         "lifecycle:LC-332"
       ]
+    },
+    {
+      "id": "LC-333",
+      "name": "London Transit Commission — Highbury transit facility rebuild design consultant award",
+      "location": "London",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-333"
+      ]
+    },
+    {
+      "id": "LC-334",
+      "name": "Municipality of Huron East — Seaforth wastewater treatment expansion and forcemain upgrades",
+      "location": "Seaforth",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-334"
+      ]
+    },
+    {
+      "id": "LC-335",
+      "name": "Town of Bradford West Gwillimbury / Ledcor Design-Build (Ontario) Inc. — Bradford Civic Centre design-build award and construction",
+      "location": "Bradford West Gwillimbury",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-335"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -4828,6 +4855,21 @@
       "status": "new_project_identity",
       "project_id": "LC-332",
       "basis": "Distinct named municipal environmental assessment; register screened by name and location."
+    },
+    "lifecycle:LC-333": {
+      "status": "new_project_identity",
+      "project_id": "LC-333",
+      "basis": "Distinct named municipal capital project, screened by project name, location and identifier."
+    },
+    "lifecycle:LC-334": {
+      "status": "new_project_identity",
+      "project_id": "LC-334",
+      "basis": "Distinct named municipal capital project, screened by project name, location and identifier."
+    },
+    "lifecycle:LC-335": {
+      "status": "new_project_identity",
+      "project_id": "LC-335",
+      "basis": "Distinct named municipal capital project, screened by project name, location and identifier."
     }
   }
 }
