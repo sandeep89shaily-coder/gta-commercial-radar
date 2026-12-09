@@ -56,10 +56,18 @@
       },
       "sources": [
         "https://cib-bic.ca/en/projects/enabling-housing-supply/macville-housing-enabling-infrastructure/",
-        "https://argoland.com/project/caledon-station/"
+        "https://argoland.com/project/caledon-station/",
+        "https://cib-bic.ca/en/medias/articles/cib-commits-121-million-towards-housing-enabling-infrastructure/"
       ],
-      "next": "Find phase-specific servicing tenders, consulting engineers and awarded civil contractors. Town application index identifies Glen Schnarr and Associates as representative for related Argo Macville lands, but detail page unavailable; verify exact phase match.",
-      "status": "primary_source_milestone_confirmed"
+      "next": "Establish exact parcel and phase match before using any other Argo subdivision engineer or representative. CIB confirmed loan and infrastructure scope, not award or procurement.",
+      "status": "primary_source_milestone_confirmed",
+      "related_unlinked_application": {
+        "id": "21T-24015C",
+        "location": "1850 and 1890 Mayfield Road",
+        "applicant": "Glen Schnarr & Associates for Argo Mayfield West IV Limited",
+        "status": "Related developer, not established as financed Macville phase; do not combine",
+        "source": "https://www.caledon.ca/en/news/notice-of-application-21t-24015c"
+      }
     },
     {
       "candidate_key": "toronto:woodbine-secondary-plan",
@@ -78,13 +86,24 @@
           "date": "2026-06-25",
           "event": "Council endorsed emerging directions and requested next plans",
           "source": "https://secure.toronto.ca/council/agenda-item.do?item=2026.EY32.6"
+        },
+        {
+          "date": "2026-07-08",
+          "event": "Second public open house",
+          "source": "https://www.toronto.ca/city-government/planning-development/planning-studies-initiatives/woodbine-secondary-plan/"
+        },
+        {
+          "date": "2026-11",
+          "event": "Draft infrastructure master plan and hydraulic models scheduled for completion, actual delivery not confirmed",
+          "source": "https://www.toronto.ca/legdocs/mmis/2026/ey/bgrd/backgroundfile-286817.pdf"
         }
       ],
       "confirmed_work": [
         "Secondary Plan",
         "Transportation Master Plan",
         "Infrastructure Master Plan",
-        "Urban Design Guidelines"
+        "Urban Design Guidelines",
+        "Consultant retained by Woodbine for infrastructure master plan; water, wastewater and stormwater capacity modelling"
       ],
       "possible_supplier_packages": [
         "Civil and transport engineering",
@@ -103,17 +122,36 @@
         "https://secure.toronto.ca/council/agenda-item.do?item=2026.EY32.6",
         "https://haveyoursay.toronto.ca/development-review-city-planning-planning-study-events/woodbine-secondary-plan-study-and-transportation-master-plan-555-rexdale-boulevard-2"
       ],
-      "next": "Check Q2 2027 final plan milestone, engineering awards, infrastructure phasing and landowner procurement route. No construction award or cost established.",
-      "status": "primary_source_milestone_confirmed"
+      "next": "Confirm planned November draft IMP delivery and Q2 2027 final plan; identify retained consultant, subdivision files and phase-specific scope.",
+      "status": "primary_source_milestone_confirmed",
+      "additional_contact": {
+        "name": "Joanna Kimont",
+        "role": "City Planning project manager, not buyer",
+        "phone": "416-392-7216",
+        "email": "Joanna.Kimont@toronto.ca",
+        "source": "https://www.toronto.ca/legdocs/mmis/2026/ey/bgrd/backgroundfile-286817.pdf"
+      }
     },
     {
       "candidate_key": "toronto:carlingview-hotel-24-230989",
       "name": "230 Carlingview Drive hotel addition",
-      "owner": null,
+      "owner": "Manga Hotels",
       "location": "925 Dixon Road and 230 Carlingview Drive, Toronto",
       "source_date": "2025-11-20",
-      "stage": "Zoning bylaw passed November 13 2025; later site-plan status reported under review by secondary tracker, not confirmed directly",
+      "stage": "Zoning amendment passed November 13, 2025; current site-plan approval and construction stage not verified",
       "milestones": [
+        {
+          "date": "2023-01-13",
+          "event": "Pre-application consultation"
+        },
+        {
+          "date": "2024-10-25",
+          "event": "Application submitted"
+        },
+        {
+          "date": "2025-01-21",
+          "event": "Application deemed complete"
+        },
         {
           "date": "2025-10-21",
           "event": "Statutory meeting",
@@ -129,7 +167,8 @@
         "14-storey hotel",
         "182 rooms",
         "Existing hotel retained",
-        "Approx 9,774 square metres nonresidential GFA per decision report"
+        "Approx 9,774 square metres nonresidential GFA per decision report",
+        "58 proposed EV charging spaces; parking configuration includes underground level"
       ],
       "possible_supplier_packages": [
         "HVAC",
@@ -148,10 +187,35 @@
       },
       "sources": [
         "https://secure.toronto.ca/nm/api/individual/notice/6836.do",
-        "https://secure.toronto.ca/council/agenda-item.do?item=2025.EY26.1"
+        "https://secure.toronto.ca/council/agenda-item.do?item=2025.EY26.1",
+        "https://www.toronto.ca/legdocs/mmis/2025/ey/bgrd/backgroundfile-259003.pdf"
       ],
-      "next": "Verify owner, site-plan application identity and latest status, GC and package awards; do not assign a standalone published identity yet.",
-      "status": "owner_and_current_stage_hold"
+      "next": "Confirm site plan, revised servicing and stormwater report, noise mitigation peer review, procurement authority, contractor and packages. No verified open package.",
+      "status": "primary_source_milestone_confirmed",
+      "participants": [
+        {
+          "name": "Gagnon Walker Domes Ltd.",
+          "role": "Applicant and planning agent",
+          "email": "info@gwdplanners.com",
+          "phone": "1-855-771-7266",
+          "contact_source": "https://gwdplanners.com/"
+        },
+        {
+          "name": "MATAJ Architects Inc.",
+          "role": "Architect",
+          "email": "info@matajarchitects.com",
+          "phone": "905-281-4444",
+          "contact_source": "https://www.matajarchitects.com/contact"
+        },
+        {
+          "name": "GradientWind",
+          "role": "Compatibility and transportation noise/vibration assessment"
+        },
+        {
+          "name": "Paradigm",
+          "role": "Transportation impact study"
+        }
+      ]
     },
     {
       "candidate_key": "toronto:estruxture-tor4-expansion",
@@ -188,7 +252,7 @@
     {
       "candidate_key": "guelph:skyline-carden-macdonell",
       "name": "Carden and Macdonell mixed-use redevelopment",
-      "owner": "Skyline Retail Real Estate Holdings Ltd. (reported)",
+      "owner": "Skyline Retail Real Estate Holdings Limited",
       "location": "26–40 Carden Street and 27–39 Macdonell Street, Guelph",
       "source_date": "2026-12-03",
       "stage": "Tribunal approval reported in local media; original decision inaccessible",
@@ -202,13 +266,55 @@
         "Elevators",
         "Finishes"
       ],
-      "public_contact": null,
+      "public_contact": {
+        "name": "Lindsay Sulatycki",
+        "role": "Senior Development Planner, municipal information contact",
+        "phone": "519-822-1260 ext. 3313",
+        "email": "lindsay.sulatycki@guelph.ca",
+        "source": "https://guelph.ca/wp-content/uploads/OZS24-012-26-40-Carden-27-39-Macdonell-Notice-Complete-Application-and-Public-Meeting-Resident.pdf"
+      },
       "sources": [
         "https://www.guelphtoday.com/local-news/land-tribunal-approves-12-storey-building-across-from-city-hall-13088757",
-        "https://www.canlii.org/en/on/onlt/doc/2026/2026canlii126566/2026canlii126566.html"
+        "https://www.canlii.org/en/on/onlt/doc/2026/2026canlii126566/2026canlii126566.html",
+        "https://guelph.ca/wp-content/uploads/OZS24-012-26-40-Carden-27-39-Macdonell-Notice-Complete-Application-and-Public-Meeting-Resident.pdf",
+        "https://guelph.ca/2024/07/26-40-carden-st-and-27-39-macdonell-st/"
       ],
-      "next": "Obtain OLT decision, current site plan, developer contact and construction manager before approving publication.",
-      "status": "primary_decision_hold"
+      "next": "Original tribunal decision still required to treat revised parameters as confirmed; initial application evidence can be used only with historical date and revision caveat.",
+      "status": "owner_confirmed_latest_decision_hold",
+      "participants": [
+        {
+          "name": "UP Consulting Limited",
+          "role": "Planning applicant",
+          "contact": "David Galbraith, president (general business contact, project lead not confirmed)",
+          "email": "david@upconsulting.ca",
+          "phone": "647-961-8358",
+          "source": "https://www.upconsulting.ca/"
+        },
+        {
+          "name": "SkyDev",
+          "role": "Skyline group's development and construction division; project-specific mandate not confirmed",
+          "phone": "519-826-0439",
+          "source": "https://www.skylinegroupofcompanies.ca/contact-us/"
+        }
+      ],
+      "milestones": [
+        {
+          "date": "2024-07-31",
+          "event": "Municipal complete-application notice for initial 14-storey, 120-unit scheme",
+          "source": "https://guelph.ca/wp-content/uploads/OZS24-012-26-40-Carden-27-39-Macdonell-Notice-Complete-Application-and-Public-Meeting-Resident.pdf"
+        },
+        {
+          "date": "2024-09-10",
+          "event": "Scheduled public meeting",
+          "source": "https://guelph.ca/2024/07/26-40-carden-st-and-27-39-macdonell-st/"
+        },
+        {
+          "date": "2026-12-03",
+          "event": "Media reports tribunal approval for revised 12-storey 88-unit proposal; exact decision date not verified",
+          "source": "https://www.guelphtoday.com/local-news/land-tribunal-approves-12-storey-building-across-from-city-hall-13088757"
+        }
+      ]
     }
-  ]
+  ],
+  "review_status": "Second-pass source review completed for all five candidates; three confirmed historical primary milestones, Guelph ownership verified with latest decision hold, TOR-4 original application hold."
 }
