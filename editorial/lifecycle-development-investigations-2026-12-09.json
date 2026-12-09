@@ -220,7 +220,7 @@
     {
       "candidate_key": "toronto:estruxture-tor4-expansion",
       "name": "TOR-4 data centre expansion",
-      "owner": "eStruxture (confirmed current operator, development applicant not independently confirmed)",
+      "owner": "Current property owner not identified; eStruxture confirmed as facility operator",
       "location": "20 Pullman Court, Toronto",
       "source_date": null,
       "stage": "Proposed expansion reported; original planning file not yet opened",
@@ -244,10 +244,26 @@
       },
       "sources": [
         "https://www.estruxture.com/data-centers/toronto/tor-4",
-        "https://urbantoronto.ca/forum/threads/toronto-tor-4-data-centre-expansion-27-9m-3s-estruxture-wzmh.43938/"
+        "https://urbantoronto.ca/forum/threads/toronto-tor-4-data-centre-expansion-27-9m-3s-estruxture-wzmh.43938/",
+        "https://granitereit.com/scheduled-assets/open/845d6aca-3707-41df-9401-4ab265483022/report_file",
+        "https://www.connectcre.ca/stories/granite-sells-toronto-data-centre-property-for-16-5m/",
+        "https://www.toronto.ca/city-government/planning-development/application-details/?id=5928482&pid=695426&title=20-PULLMAN-CRT"
       ],
-      "next": "Retrieve city application drawings, confirm applicant and landowner, establish consultant and power/cooling design scope, check policy and permitting constraints.",
-      "status": "original_application_hold"
+      "next": "Confirm legal purchaser and expansion applicant from city site-plan file or land records; verify expansion schedule and procurement separately. Do not attribute the acquisition price to construction or equipment.",
+      "status": "historical_asset_sale_confirmed_expansion_application_hold",
+      "milestones": [
+        {
+          "date": "2026-07-20",
+          "event": "Granite REIT disposed of 20 Pullman Court for CAD 16.5 million. Asset sale price, not expansion capital budget.",
+          "source": "https://granitereit.com/scheduled-assets/open/845d6aca-3707-41df-9401-4ab265483022/report_file",
+          "source_page": "Printed page 6 (PDF page 8)"
+        },
+        {
+          "date": "2026-11-04",
+          "event": "Granite Q3 management discussion confirms disposition; purchaser not identified in disposition table",
+          "source": "https://granitereit.com/scheduled-assets/open/845d6aca-3707-41df-9401-4ab265483022/report_file"
+        }
+      ]
     },
     {
       "candidate_key": "guelph:skyline-carden-macdonell",
@@ -256,7 +272,10 @@
       "location": "26–40 Carden Street and 27–39 Macdonell Street, Guelph",
       "source_date": "2026-12-03",
       "stage": "Tribunal approval reported in local media; original decision inaccessible",
-      "confirmed_work": [],
+      "confirmed_work": [
+        "Historical engineering feasibility work covers water, sanitary and storm servicing, construction groundwater control and grading.",
+        "Original feasibility report contemplated new sanitary connection and potential dewatering; final scope depends on revised drawings and construction method."
+      ],
       "secondary_reported_scope": "12 storeys, 88 rental apartments, 713 square metres ground-floor commercial space.",
       "possible_supplier_packages": [
         "Demolition",
@@ -277,10 +296,14 @@
         "https://www.guelphtoday.com/local-news/land-tribunal-approves-12-storey-building-across-from-city-hall-13088757",
         "https://www.canlii.org/en/on/onlt/doc/2026/2026canlii126566/2026canlii126566.html",
         "https://guelph.ca/wp-content/uploads/OZS24-012-26-40-Carden-27-39-Macdonell-Notice-Complete-Application-and-Public-Meeting-Resident.pdf",
-        "https://guelph.ca/2024/07/26-40-carden-st-and-27-39-macdonell-st/"
+        "https://guelph.ca/2024/07/26-40-carden-st-and-27-39-macdonell-st/",
+        "https://guelph.ca/wp-content/uploads/26-Carden-Development-Engineering-Feasibility-Report-May-2024.pdf",
+        "https://guelph.ca/wp-content/uploads/26-Carden-Architectural-Drawings-May-2024.pdf",
+        "https://ontarioconstructionnews.com/12-storey-rental-building-across-from-guelph-city-hall-approved-by-ontario-tribunal",
+        "https://pub-guelph.escribemeetings.com/filestream.ashx?DocumentId=72442"
       ],
-      "next": "Original tribunal decision still required to treat revised parameters as confirmed; initial application evidence can be used only with historical date and revision caveat.",
-      "status": "owner_confirmed_latest_decision_hold",
+      "next": "Locate tribunal case OLT-25-000689 and related appeal through OLT case service. Retrieve revised drawings before using historical dimensions or flows; identify current GC, mechanical/electrical engineers and procurement packages.",
+      "status": "historical_design_team_confirmed_latest_decision_hold",
       "participants": [
         {
           "name": "UP Consulting Limited",
@@ -295,9 +318,50 @@
           "role": "Skyline group's development and construction division; project-specific mandate not confirmed",
           "phone": "519-826-0439",
           "source": "https://www.skylinegroupofcompanies.ca/contact-us/"
+        },
+        {
+          "name": "WalterFedy Inc.",
+          "role": "Civil servicing and stormwater feasibility consultant retained for historical concept",
+          "phone": "519-576-2150",
+          "contact_route": "Corporate contact form",
+          "source": "https://www.walterfedy.com/contact/",
+          "role_source": "https://guelph.ca/wp-content/uploads/26-Carden-Development-Engineering-Feasibility-Report-May-2024.pdf"
+        },
+        {
+          "name": "SRM Architects Inc.",
+          "role": "Original architectural concept and drawings",
+          "phone": "519-885-5600",
+          "contact_route": "Corporate website",
+          "source": "https://www.srmarchitects.ca/",
+          "role_source": "https://guelph.ca/wp-content/uploads/26-Carden-Development-Engineering-Feasibility-Report-May-2024.pdf"
+        },
+        {
+          "name": "Pinchin Ltd.",
+          "role": "Historical geotechnical investigation, March 23 2022",
+          "role_source": "https://guelph.ca/wp-content/uploads/26-Carden-Development-Engineering-Feasibility-Report-May-2024.pdf"
+        },
+        {
+          "name": "Van Harten Surveying Inc.",
+          "role": "Historical site survey, September 23 2021",
+          "role_source": "https://guelph.ca/wp-content/uploads/26-Carden-Development-Engineering-Feasibility-Report-May-2024.pdf"
         }
       ],
       "milestones": [
+        {
+          "date": "2021-09-23",
+          "event": "Site survey by Van Harten",
+          "source": "https://guelph.ca/wp-content/uploads/26-Carden-Development-Engineering-Feasibility-Report-May-2024.pdf"
+        },
+        {
+          "date": "2022-03-23",
+          "event": "Pinchin geotechnical investigation",
+          "source": "https://guelph.ca/wp-content/uploads/26-Carden-Development-Engineering-Feasibility-Report-May-2024.pdf"
+        },
+        {
+          "date": "2024-05",
+          "event": "Engineering feasibility report listed in City's application documents; underlying concept uses 124 units, distinct from 120 in statutory application.",
+          "source": "https://guelph.ca/wp-content/uploads/26-Carden-Development-Engineering-Feasibility-Report-May-2024.pdf"
+        },
         {
           "date": "2024-07-31",
           "event": "Municipal complete-application notice for initial 14-storey, 120-unit scheme",
@@ -313,8 +377,9 @@
           "event": "Media reports tribunal approval for revised 12-storey 88-unit proposal; exact decision date not verified",
           "source": "https://www.guelphtoday.com/local-news/land-tribunal-approves-12-storey-building-across-from-city-hall-13088757"
         }
-      ]
+      ],
+      "scope_revision_note": "2024 feasibility report uses 124-unit concept, city public application describes 120 units, December 3 2026 media report describes revised 88 rentals. Do not transfer quantities from prior concepts into revised design."
     }
   ],
-  "review_status": "Second-pass source review completed for all five candidates; three confirmed historical primary milestones, Guelph ownership verified with latest decision hold, TOR-4 original application hold."
+  "review_status": "Third-pass enrichment: TOR-4 property disposition verified from Granite Q3 report; Skyline original engineering/design team and scope verified from municipal engineering report. Latest development approvals remain held."
 }
