@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-09",
+  "status": "internal_lifecycle_investigation",
+  "publication_authorized": false,
+  "duplicate_review": "325 identities and archive IDs screened by names and project numbers; LC-309 related Macville project retained, LC-220 interface needs crosswalk; no new IDs assigned.",
+  "records": [
+    {
+      "key": "peel:sandhill",
+      "name": "Sandhill pumping station, reservoir and feedermains",
+      "owner": "Region of Peel",
+      "stage": "Schedule C EA initiated; location and routing under evaluation",
+      "source_date": null,
+      "date_basis": "Official commencement page undated; accessed December 9, 2026",
+      "source": "https://www.peelregion.ca/construction/environmental-assessments/sandhill-pumping-station-reservoir-associated-feedermains-environmental-assessment",
+      "scope": "Study new reservoir and pumping station connected to existing network by feedermains; capacity growth to 2051. No preferred site or capacity established.",
+      "milestones": [
+        {
+          "date": "2027-Winter",
+          "event": "First public information centre anticipated",
+          "planned": true
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Guilherme (Will) Vieira Cerqueira",
+          "role": "Peel EA project manager",
+          "phone": "437-717-9051",
+          "email": "Will.cerqueira@peelregion.ca"
+        },
+        {
+          "name": "Chris Campbell",
+          "role": "GEI Consulting Canada, Vaughan branch vice president",
+          "phone": "289-388-7499",
+          "email": "CCampbell@geiconsultants.com"
+        }
+      ],
+      "prospective_packages": [
+        "Pumps",
+        "Reservoir construction",
+        "Feedermain pipe and valves",
+        "Electrical and controls"
+      ],
+      "next": "Locate dated notice; confirm first PIC and alternatives. No open package verified."
+    },
+    {
+      "key": "peel:bolton-zone7",
+      "name": "Bolton Zone 7 elevated storage and transmission mains",
+      "owner": "Region of Peel",
+      "source_date": "2026-03-19",
+      "source": "https://peelregion.ca/construction/environmental-assessments/notice-study-commencement-march-19-2026",
+      "stage": "Schedule C EA commenced; preferred sites unverified",
+      "scope": "Study two elevated tanks and transmission mains for pressure zones 7B and 7E; alternative sites, routes and shaft positions to be evaluated.",
+      "contacts": [
+        {
+          "name": "Jared Acosta",
+          "role": "Peel EA project manager",
+          "email": "Jared.acosta@peelregion.ca"
+        },
+        {
+          "name": "Chris Campbell",
+          "role": "GEI Consulting Canada, Vaughan branch vice president",
+          "email": "ChCampbell@geiconsultants.com",
+          "note": "Email as printed on Bolton notice; different from Sandhill page."
+        }
+      ],
+      "next": "Locate PIC results and tank capacity, preferred sites and route; reconcile planned Bolton tanks and other storage projects before assigning IDs."
+    },
+    {
+      "key": "peel:24-2593",
+      "name": "Kennedy Road sanitary trunk sewer",
+      "owner": "Region of Peel",
+      "source_date": "2026-11-05",
+      "source": "https://www.peelregion.ca/construction/environmental-assessments/notice-completion-november-5-2026",
+      "stage": "EA study complete; ESR review closed December 7; approvals outstanding",
+      "scope": "Approximately 19 km of new sanitary trunk sewer with connections to Rutherford North, Etobicoke Creek and Fletcher’s Creek sewers. Trenchless methods recommended where feasible. Construction by 2030 conditional on approvals per project page.",
+      "milestones": [
+        {
+          "date": "2024-11-21",
+          "event": "Commencement and PIC1 notice",
+          "source": "https://www.peelregion.ca/construction/environmental-assessments/notice-study-commencement-public-information-centre-1-november-21-2024"
+        },
+        {
+          "date": "2025-10-07",
+          "event": "Pre-design field investigation update",
+          "source": "https://www.peelregion.ca/construction/project-24-2593"
+        },
+        {
+          "date": "2026-11-05",
+          "event": "Study completion notice"
+        },
+        {
+          "date": "2026-12-07",
+          "event": "Scheduled ESR review closed"
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Italia Ponce",
+          "role": "Peel project manager",
+          "phone": "647-248-3785",
+          "email": "italia.ponce@peelregion.ca"
+        },
+        {
+          "name": "Faranak Amirsalari",
+          "role": "AECOM planner",
+          "phone": "416-420-1286",
+          "email": "faranak.amirsalari@aecom.com"
+        }
+      ],
+      "awarded_services": [
+        {
+          "company": "EnVision Consultants Ltd.",
+          "scope": "2025 field investigation",
+          "source": "https://www.peelregion.ca/construction/project-24-2593"
+        }
+      ],
+      "next": "Obtain final EA clearance, detailed design awards, construction packaging and quantities. Compare interface with LC-220; distinct EA/project ID and corridor extent."
+    },
+    {
+      "key": "peel:24-1190",
+      "name": "King Street and Emil Kolb Parkway watermain and sanitary sewer",
+      "owner": "Region of Peel",
+      "source_date": "2026-05-21",
+      "source": "https://www.peelregion.ca/construction/project-24-1190-notice-public-information-centre-1",
+      "stage": "Public information centre announced; listed as planned on Flow program page",
+      "scope": "Watermain and sewer along King Street from 675 m west of Humber Station Road to Emil Kolb Parkway; watermain extends south to Macville booster station.",
+      "milestones": [
+        {
+          "date": "2026-06-04",
+          "event": "Scheduled PIC"
+        },
+        {
+          "date": "2026-07-05",
+          "event": "Comment deadline"
+        }
+      ],
+      "contacts": [
+        {
+          "role": "Peel project team",
+          "phone": "905-791-7800 ext. 4409"
+        }
+      ],
+      "next": "Verify award and design status; linked to Macville station, do not equate with Argo CIB funding."
+    },
+    {
+      "key": "peel:24-1969",
+      "related_existing_id": "LC-309",
+      "name": "Macville booster pumping station",
+      "owner": "Region of Peel",
+      "source_date": "2026-06-17",
+      "source": "https://peelregion.ca/construction/project-24-1969-june-17-2026-update",
+      "stage": "Prime construction contract awarded; start and completion targets announced",
+      "scope": "New booster pumping station at King Street West and Coleraine Drive; planned summer 2026 start and end 2028 completion.",
+      "awarded_services": [
+        {
+          "company": "Torbear Contracting Inc.",
+          "scope": "Prime construction"
+        }
+      ],
+      "contacts": [
+        {
+          "role": "Peel engineering services",
+          "phone": "905-791-7800 ext. 4409"
+        }
+      ],
+      "next": "Confirm awarded contract value and actual progress; record links to 24-1190, LC-309 financing scope not established."
+    }
+  ],
+  "program_index": {
+    "source": "https://www.peelregion.ca/construction/watermain-construction/flow-program/flow-program-projects",
+    "follow_up": [
+      {
+        "id": "24-2984",
+        "name": "Humber sewage pumping station"
+      },
+      {
+        "id": "24-2985",
+        "name": "McLaughlin Road sewage pumping station"
+      },
+      {
+        "id": "28-1583",
+        "name": "Macville transmission main and elevated tank"
+      },
+      {
+        "id": "24-1197",
+        "name": "Innis Lake Road watermain and sewer"
+      }
+    ],
+    "limitation": "Program listing not proof of dated milestone or contract; verify each separately."
+  }
+}
