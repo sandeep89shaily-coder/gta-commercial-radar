@@ -196,7 +196,7 @@ class WebsiteTests(unittest.TestCase):
             self.assertNotIn(seo.project_path(fresh), archive)
             city = (out / "cities/ottawa.html").read_text(encoding="utf-8")
             self.assertIn(seo.project_path(fresh), city)
-            self.assertNotIn(seo.project_path(old), city)
+            self.assertIn(seo.project_path(old), city.split("Recent project research from the archive")[1])
             for market in ("cities/vaughan.html", "industries/healthcare.html"):
                 content = (out / market).read_text(encoding="utf-8")
                 current, historical = content.split("<h2>Recent project research from the archive</h2>")
