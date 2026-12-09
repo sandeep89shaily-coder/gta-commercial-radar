@@ -552,7 +552,6 @@
       "record_digests": {
         "lifecycle:LC-326": "ef569d335b4aca54cae1238e690199beb247bc0398d5919eceacad64ea6f4a5f",
         "lifecycle:LC-327": "583a762f940369ad40c162d504e512e2bbeb2d71b2e2a8549b9a1cf862656065",
-        "lifecycle:LC-328": "371e025b9e4c2c3e0d10174777fe3021a63bcada1489f67a48b70fd9fccc1223",
         "lifecycle:LC-329": "cab4996e81375442e1bdc0bedf1f695e944dfb5368768ebbaebc0f6ac4d44ce6"
       }
     },
@@ -574,6 +573,17 @@
         "lifecycle:LC-333": "648fae22224dd53d7424f8938dc3c175d87916cc4edbc061b48d3d04595cc11f",
         "lifecycle:LC-334": "4e5b289fab980d357f619f4db42dc0523b405770566e54e1169423dd8995eba9",
         "lifecycle:LC-335": "1e42bbb3305df30b9702f8769f835ace7b5f41563083f5947670fc76f89ff74a"
+      }
+    },
+    {
+      "snapshot": "release-2026-12-09-reconciled-refresh-wave1",
+      "archive_approved_on": "2026-12-09",
+      "archive_reviewer": "ComIntel AI-assisted source review",
+      "record_digests": {
+        "lifecycle:LC-007": "cb71fc422d33abaede9f216630ddc0aa02f5ae76f31dd1da6215c6d8ca8e150c",
+        "lifecycle:LC-015": "3ebd66b793d95f1d813d47e406b5fd9ef915a4c4b60c191d8c98cdeb270c51c3",
+        "feddev-20261130:twin": "6729f1de9fbc61ef4dd8a803136be9da20a98e3f9797281f31714b1dea5343f5",
+        "lifecycle:LC-328": "63dd4efe0a4823f2a2dd3d4051e54218bb2d0034f628ae32f17cba145d51cda6"
       }
     }
   ],
