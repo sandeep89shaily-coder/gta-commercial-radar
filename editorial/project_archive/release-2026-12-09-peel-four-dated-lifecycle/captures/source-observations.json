@@ -1,0 +1,53 @@
+{
+  "capture_type": "Original factual observations from directly reopened municipal HTML sources; not reproduced documents",
+  "captured_at": "2026-12-09T13:39:30-05:00",
+  "observations": [
+    {
+      "id": "lifecycle:LC-326",
+      "source": "https://www.peelregion.ca/construction/environmental-assessments/notice-completion-november-5-2026",
+      "additional_sources": [
+        "https://www.peelregion.ca/construction/environmental-assessments/kennedy-road-sanitary-trunk-sewer-project"
+      ],
+      "date": "2026-11-05",
+      "scope": "Preferred alignment comprises about 19 km of new trunk sewer, with connections to the Rutherford North, Etobicoke Creek and Fletcher's Creek sewers. Trenchless construction is recommended where feasible. The Region plans to finalize the environmental study report and advance design and construction, subject to comments and approvals.",
+      "stage": "Draft environmental study report review period ended December 7; approvals and detailed design pending verification",
+      "contact_source": "https://www.peelregion.ca/construction/environmental-assessments/notice-completion-november-5-2026",
+      "limitation": "Dated milestone and role verification only; current approvals and open purchasing not established."
+    },
+    {
+      "id": "lifecycle:LC-327",
+      "source": "https://peelregion.ca/construction/environmental-assessments/notice-study-commencement-march-19-2026",
+      "additional_sources": [],
+      "date": "2026-03-19",
+      "scope": "The study evaluates two new elevated water storage tanks and connecting transmission pipes to serve pressure zones 7B and 7E and forecast growth to 2051. The process includes comparison of tank sites, routes and construction methods. No final capacity, design or construction contract verified.",
+      "stage": "Environmental assessment commenced; preferred sites and capacity not verified",
+      "contact_source": "https://peelregion.ca/construction/environmental-assessments/notice-study-commencement-march-19-2026",
+      "limitation": "Dated milestone and role verification only; current approvals and open purchasing not established."
+    },
+    {
+      "id": "lifecycle:LC-328",
+      "source": "https://www.peelregion.ca/construction/project-24-1190-notice-public-information-centre-1",
+      "additional_sources": [
+        "https://www.peelregion.ca/construction/watermain-construction/flow-program/flow-program-projects"
+      ],
+      "date": "2026-05-21",
+      "scope": "Planned watermain and sanitary sewer follow King Street from 675 metres west of Humber Station Road to Emil Kolb Parkway. Watermain continues to the future Macville Booster Pump Station. Public consultation scheduled June 4, with comments due July 5. The project remains listed as planned in the Flow program.",
+      "stage": "Design consultation announced; construction contract unverified",
+      "contact_source": "https://www.peelregion.ca/construction/project-24-1190-notice-public-information-centre-1",
+      "limitation": "Dated milestone and role verification only; current approvals and open purchasing not established."
+    },
+    {
+      "id": "lifecycle:LC-329",
+      "source": "https://peelregion.ca/construction/project-24-1197-may-21-2026-update",
+      "additional_sources": [
+        "https://www.peelregion.ca/construction/project-24-1197",
+        "https://www.peelregion.ca/construction/watermain-construction/flow-program/flow-program-projects"
+      ],
+      "date": "2026-05-21",
+      "scope": "Flow program identifies two watermains from Tullamore Pumping Station toward Healey Road and a sanitary sewer extension. Project page names EnVision Consultants and T2 Utility Engineers as contracted field-investigation consultants. May 21 notice anticipates watermain installation within a year but gives no firm construction dates. No prime construction award verified.",
+      "stage": "Planning and field investigation; construction start not verified",
+      "contact_source": "https://www.peelregion.ca/construction/project-24-1197",
+      "limitation": "Dated milestone and role verification only; current approvals and open purchasing not established."
+    }
+  ]
+}

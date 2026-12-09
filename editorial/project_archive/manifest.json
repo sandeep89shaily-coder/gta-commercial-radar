@@ -544,6 +544,17 @@
         "lifecycle:LC-324": "101a1f8490e9c39bd7ecb112d09a8a63458c460f7ff10cd62a60337bf8b8c4e3",
         "lifecycle:LC-325": "011767f9c2db00819377df864f3a8e59f9858421bd3d007ac976ef73ced4d99a"
       }
+    },
+    {
+      "snapshot": "release-2026-12-09-peel-four-dated-lifecycle",
+      "archive_approved_on": "2026-12-09",
+      "archive_reviewer": "ComIntel AI-assisted source review",
+      "record_digests": {
+        "lifecycle:LC-326": "ef569d335b4aca54cae1238e690199beb247bc0398d5919eceacad64ea6f4a5f",
+        "lifecycle:LC-327": "583a762f940369ad40c162d504e512e2bbeb2d71b2e2a8549b9a1cf862656065",
+        "lifecycle:LC-328": "371e025b9e4c2c3e0d10174777fe3021a63bcada1489f67a48b70fd9fccc1223",
+        "lifecycle:LC-329": "cab4996e81375442e1bdc0bedf1f695e944dfb5368768ebbaebc0f6ac4d44ce6"
+      }
     }
   ],
   "revoked_record_ids": []
