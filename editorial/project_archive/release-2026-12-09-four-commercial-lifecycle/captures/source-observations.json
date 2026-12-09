@@ -1,0 +1,47 @@
+{
+  "capture_type": "Original factual observations from source review; not reproduced source documents",
+  "captured_at": "2026-12-09T17:00:00Z",
+  "observations": [
+    {
+      "id": "lifecycle:LC-312",
+      "source": "https://www.connectcre.ca/stories/ace-brampton-targets-small-businesses-seeking-industrial-ownership/",
+      "additional_source": "https://www.linkedin.com/posts/storytime-developments_storytime-developments-is-pleased-to-announce-activity-7505277309105369089-G9xm",
+      "date": "2026-09-25",
+      "scope": "Storytime and Fiera's Canadian Built Opportunities Fund acquired approximately six acres for around 40 industrial condominium units totaling approximately 100,000 square feet. Josh Marlowe is Storytime managing partner. The September interview reports that condominium documents and purchase agreements were being prepared. Purchase price, municipal application and construction contracts are not verified.",
+      "stage": "Land acquisition announced; pre-sales preparation documented in September",
+      "contact_source": "https://www.linkedin.com/posts/storytime-developments_storytime-developments-is-pleased-to-announce-activity-7505277309105369089-G9xm",
+      "limitation": "Dated historical milestone and explicitly labelled current observations; no verified open supplier package."
+    },
+    {
+      "id": "lifecycle:LC-313",
+      "source": "https://www.mississauga.ca/wp-content/uploads/2026/04/08083022/2025-Building-Permit-Activity-Listing-Report.pdf",
+      "additional_source": "https://www.beedie.ca/industrial-real-estate/octave-by-beedie-for-sale-mississauga/",
+      "date": "2025-08-22",
+      "scope": "Municipal permit lists a new single-storey industrial shell with seven demising walls and mezzanines, building size 13,423 square metres and permit valuation CAD 18.779 million. Developer lists eight units with loading docks, precast construction, gas unit heaters, LED lighting, ESFR sprinklers and 200 A at 600/347 V per unit. Actual occupancy and final completion certificates not verified.",
+      "stage": "June 2025 shell permit documented; developer markets as move-in ready as of December 9, 2026",
+      "contact_source": "https://www.beedie.ca/industrial-real-estate/octave-by-beedie-for-sale-mississauga/",
+      "limitation": "Dated historical milestone and explicitly labelled current observations; no verified open supplier package.",
+      "source_page": "PDF page 64, June 2025 building report printed page 9, permit 24 2012; rechecked directly 2026-12-09."
+    },
+    {
+      "id": "lifecycle:LC-314",
+      "source": "https://secure.toronto.ca/nm/api/individual/notice/7346.do",
+      "additional_source": "https://secure.toronto.ca/council/agenda-item.do?item=2026.NY30.2",
+      "date": "2026-04-13",
+      "scope": "Municipal zoning notice describes adaptive reuse of an existing 15-storey office building into 331 loft-style rental apartments and approximately 112 square metres for a cafe. Council adopted the amendment March 25–26; April 30 appeal deadline was specified. Current construction authorization and contract awards not established.",
+      "stage": "Zoning amendment passed; appeal outcome, site plan and construction unverified",
+      "contact_source": "https://secure.toronto.ca/nm/api/individual/notice/7346.do",
+      "limitation": "Dated historical milestone and explicitly labelled current observations; no verified open supplier package."
+    },
+    {
+      "id": "lifecycle:LC-315",
+      "source": "https://northyorkharvest.com/2026-impact-report/",
+      "additional_source": "https://northyorkharvest.com/september-hub-update/",
+      "date": "2026-11-29",
+      "scope": "Operator reported CAD 5.5 million raised toward the community food hub on November 29. Construction contracts were announced as signed in May; September update documented insulated walls for a planned 5,000 square foot refrigerated space and skylights. July report identifies hub as over 30,000 square feet. Fundraising is not contract value; remaining equipment packages and commissioning not verified.",
+      "stage": "Construction progressing as reported November 29; opening not verified",
+      "contact_source": "https://northyorkharvest.com/community/",
+      "limitation": "Dated historical milestone and explicitly labelled current observations; no verified open supplier package."
+    }
+  ]
+}
