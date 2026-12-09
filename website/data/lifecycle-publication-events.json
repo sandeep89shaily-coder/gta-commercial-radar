@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "events": [
+    {
+      "project_id": "LC-007",
+      "record_id": "lifecycle:LC-007",
+      "kind": "updated",
+      "published_at": "2026-12-09T22:35:05Z",
+      "summary": "Full closure-plan financial assurance of CAD 69.08 million posted; full-site construction assurance requirement satisfied."
+    },
+    {
+      "project_id": "LC-015",
+      "record_id": "lifecycle:LC-015",
+      "kind": "updated",
+      "published_at": "2026-12-09T22:35:05Z",
+      "summary": "Vianode reports EU strategic-project recognition for Via TWO; construction continues."
+    },
+    {
+      "project_id": "LC-257",
+      "record_id": "feddev-20261130:twin",
+      "kind": "updated",
+      "published_at": "2026-12-09T22:35:05Z",
+      "summary": "Clearspring acquired Twin Equipment alongside existing management; new purchase orders are unconfirmed."
+    },
+    {
+      "project_id": "LC-328",
+      "record_id": "lifecycle:LC-328",
+      "kind": "updated",
+      "published_at": "2026-12-09T22:35:05Z",
+      "summary": "Peel construction solicitation 2026-495T verified open December 9; closing December 17 at noon."
+    }
+  ]
+}
