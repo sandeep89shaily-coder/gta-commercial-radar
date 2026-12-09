@@ -71,6 +71,11 @@
           "date": "2026-12-09",
           "event": "Municipal status page observed as second submission in circulation; observation date not date of submission",
           "source": "https://www.caledon.ca/en/business-development/12489-and-12861-dixie-road"
+        },
+        {
+          "date": "2025-07-31",
+          "event": "Second submission cover letter dated; full consultant team documented",
+          "source": "https://www.caledon.ca/assets/en/town-services/resources/Business-Planning--Development/Development-Services/12489--12861-Dixie-Road/2nd-Submission/Cover-Letter.pdf"
         }
       ],
       "scope": "Five industrial buildings with road networks, stormwater facilities and protected environmental features. Final gross area, cost and construction awards not established in reviewed HTML notices.",
@@ -87,6 +92,18 @@
           "phone": "905-584-2272 ext. 4177",
           "email": "Sarah.Mowder@caledon.ca",
           "source": "https://www.caledon.ca/en/business-development/12489-and-12861-dixie-road"
+        },
+        {
+          "name": "Cesare Pittelli",
+          "role": "Armstrong project manager as of July 2025",
+          "phone": "416-444-3300 ext. 3004",
+          "email": "cesare@armstrongplan.ca",
+          "source": "https://www.caledon.ca/assets/en/town-services/resources/Business-Planning--Development/Development-Services/12489--12861-Dixie-Road/2nd-Submission/Cover-Letter.pdf"
+        },
+        {
+          "name": "Gus Tsoraklidis",
+          "role": "QuadReal representative copied on submission; title and purchasing authority not established",
+          "source": "https://www.caledon.ca/assets/en/town-services/resources/Business-Planning--Development/Development-Services/12489--12861-Dixie-Road/2nd-Submission/Cover-Letter.pdf"
         }
       ],
       "prospective_packages": [
@@ -96,7 +113,29 @@
         "Mechanical/electrical services",
         "Roadworks"
       ],
-      "next": "Review second-submission design documents and servicing reports; establish current phase and contractor appointments."
+      "next": "Review second-submission design documents and servicing reports; establish current phase and contractor appointments.",
+      "design_team": [
+        {
+          "name": "Ware Malcomb",
+          "role": "Architectural drawings"
+        },
+        {
+          "name": "Stantec",
+          "role": "Civil, environmental, hydrogeological and servicing design"
+        },
+        {
+          "name": "MHBC",
+          "role": "Landscape"
+        },
+        {
+          "name": "BA Group",
+          "role": "Transportation"
+        },
+        {
+          "name": "SLR",
+          "role": "Noise and vibration"
+        }
+      ]
     },
     {
       "key": "peel:10-1210-c5",
@@ -137,6 +176,23 @@
         "Restoration subcontracting"
       ],
       "next": "Identify remaining scopes via contractor, confirm award value and subcontract status; do not imply open prime tender."
+    },
+    {
+      "key": "peel:west-caledon-storage",
+      "proposed_id": "LC-325",
+      "stage": "Preferred design concept selected; draft environmental study report released June 11, 2026",
+      "scope": "Preferred solution for pressure zone 7W comprises elevated water storage on Mississauga Road about 500 metres south of Old School Road, transmission main from Alloa Pumping Station via an easement north of Mayfield Road and feedermain connecting to Mayfield and Mississauga roads. Study supports growth through 2051. Final environmental clearance, capacities, contract awards and detailed design timing unverified.",
+      "source": "https://www.peelregion.ca/construction/notice-study-completion-june-11-2026",
+      "public_contact": "Sogol Bandehali, Peel acting program manager: 437-216-7251, sogol.bandehali@peelregion.ca; study inquiries ZZG-WestCaledonEA@peelregion.ca. Not verified buyer.",
+      "next": "Confirm review outcome and detailed design awards; tank, main, valve and civil works are potential future requirements, not confirmed tenders."
+    },
+    {
+      "key": "peel:24-1969-macville",
+      "related_existing_id": "LC-309",
+      "stage": "Awarded municipal booster pump station construction; planned summer 2026 to end 2028",
+      "contractor": "Torbear Contracting Inc.",
+      "source": "https://peelregion.ca/construction/project-24-1969-june-17-2026-update",
+      "note": "Separate municipal project contract related to growth area; relationship to Argo's CIB financing boundary not established. Keep as related research pending reconciliation; not counted as new identity."
     }
   ],
   "held": [
