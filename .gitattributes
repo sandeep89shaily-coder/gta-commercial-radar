@@ -1,0 +1,3 @@
+# Source captures are byte-hashed by publication approval checks.
+# Preserve the committed bytes on all platforms; do not convert line endings.
+editorial/**/captures/** -text
