@@ -333,8 +333,48 @@ def load_tracking_index(path):
     return payload["entries"]
 
 
-def lifecycle_dossiers(rows, release_ids, today=None, tracking=()):
+def reconcile_directory(original_tracking, public_rows, master_path):
+    """Use the master crosswalk for identity/search only, never as publication evidence."""
+    if not master_path.is_file():
+        return list(original_tracking), {}, None
+    master = json.loads(master_path.read_text(encoding="utf-8"))
+    if master.get("schema") != 1 or not isinstance(master.get("projects"), list):
+        raise ValueError("Invalid consolidated lifecycle register")
+    original = {r["id"]: r for r in original_tracking}
+    eligible = {r["id"] for r in lifecycle_items(public_rows)}
+    public_ids = {}
+    seen = set()
+    resolved = set()
+    new_visible = set()
+    for p in master["projects"]:
+        pid = p["id"]
+        if not isinstance(pid, str) or not re.fullmatch(r"LC-[0-9]{3,6}", pid) or pid in seen:
+            raise ValueError("Invalid or duplicate consolidated identity")
+        seen.add(pid)
+        if p.get("origin") == "original_register" and pid not in original:
+            raise ValueError("Unknown original identity")
+        if p.get("origin") not in {"original_register", "approved_public_research"}:
+            raise ValueError("Unknown identity origin")
+        for rid in p["public_record_ids"]:
+            if rid not in eligible:
+                continue
+            if rid in public_ids:
+                raise ValueError("Conflicting public record identity")
+            public_ids[rid] = pid
+            if pid in original:
+                resolved.add(pid)
+            elif p["origin"] == "approved_public_research":
+                new_visible.add(pid)
+    if not set(original).issubset(seen):
+        raise ValueError("Original tracking identities missing")
+    pending = [r for r in original_tracking if r["id"] not in resolved]
+    stats = (len(original) + len(new_visible), len(resolved) + len(new_visible))
+    return pending, public_ids, stats
+
+
+def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=None, master_stats=None):
     items = lifecycle_items(rows)
+    public_ids = public_ids or {}
     if not items and not tracking:
         return "<p>No project records available yet.</p>"
     today = today or dt.datetime.now(ZoneInfo("America/Toronto")).date()
@@ -342,7 +382,14 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=()):
     def options(values, label):
         return '<option value="">' + esc(label) + '</option>' + "".join(
             f'<option value="{esc(v)}">{esc(v)}</option>' for v in sorted(set(values)))
-    controls = f'''<section class="lc-dashboard" aria-label="Project directory">
+    master_summary = ""
+    if master_stats is not None:
+        total, linked = master_stats
+        master_summary = (f'<p class="lc-note"><strong>{total} registered project identities</strong> · '
+                          f'{linked} linked to published lifecycle briefs. '
+                          'Published briefs can include several milestones for a project; '
+                          'the remaining identity-only entries are shown separately.</p>')
+    controls = f'''<section class="lc-dashboard" aria-label="Project directory">{master_summary}
       <div class="lc-stats"><div><strong>{len(tracking)}</strong><span>Tracked register entries</span></div><div><strong>{len(items)}</strong><span>Published project briefs</span></div><div><strong>{recent}</strong><span>Published briefs with milestones in the last 7 days</span></div></div><p class="lc-note">Search covers the entire tracking register and published briefs. Tracking-only entries have not passed detailed publication review. These counts may overlap and are not a unique-project total.</p>
       <div class="lc-controls"><label>Search<input id="lc-search" type="search" placeholder="Company, project, equipment…"></label>
       <label>Industry<select id="lc-industry">{options([lifecycle_industry(r) for r in items] + (["Unclassified"] if tracking else []),"All industries")}</select></label>
@@ -366,8 +413,9 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=()):
         if isinstance(lat,(int,float)) and isinstance(lon,(int,float)) and 41 <= lat <= 57 and -96 <= lon <= -74 and precision in {"address","site_vicinity","municipality"}:
             coord = f' data-lat="{lat}" data-lon="{lon}" data-precision="{esc(precision)}"'
         href = BASE + project_path(r)
-        search = " ".join(str(r.get(k,"")) for k in ("company","title","city","scope","equipment_quantity_summary","supplier_follow_up","address"))
-        return (f'<article class="lc-card" data-kind="published" data-industry="{esc(lifecycle_industry(r))}" data-location="{esc(r["city"])}" data-stage="{esc(lifecycle_stage(r))}"'
+        pid = public_ids.get(r["id"], "")
+        search = " ".join([pid] + [str(r.get(k,"")) for k in ("company","title","city","scope","equipment_quantity_summary","supplier_follow_up","address")])
+        return (f'<article class="lc-card" data-kind="published" data-project-id="{esc(pid)}" data-industry="{esc(lifecycle_industry(r))}" data-location="{esc(r["city"])}" data-stage="{esc(lifecycle_stage(r))}"'
                 f' data-date="{esc(r["source_date"])}" data-name="{esc(r["company"])}" data-value="{v if v is not None else -1}" data-search="{esc(search)}" data-href="{esc(href)}"{coord}>'
                 f'<div class="lc-card-top"><time datetime="{esc(r["source_date"])}">{esc(r["source_date"])}</time><span class="lc-chip">{esc(lifecycle_stage(r))}</span></div>'
                 f'<h3>{link(project_path(r),r["company"])}</h3><p class="lc-card-title">{esc(r["title"])}</p>'
@@ -497,7 +545,9 @@ def generate(out, today=None):
                     r[key] = override.get(key)
         lifecycle_rows.append(r)
     tracking = load_tracking_index(ROOT.parent / "editorial/lifecycle-tracking-index.json")
-    lifecycle_body = '<p class="seo-eyebrow">AI-ASSISTED ONTARIO INDUSTRIAL &amp; COMMERCIAL INTELLIGENCE</p><h1>Ontario project lifecycle intelligence</h1><p class="seo-lead">ComIntel combines AI-assisted research with source review to organize named commercial and industrial investments, documented project stages, available business contacts and supplier follow-up questions. Follow projects from planning through construction and operations; dates represent source milestones, not necessarily recent changes.</p><p>' + link("opportunities.html","Live procurement") + ' · ' + link("project-archive.html","All dated research and past tenders") + '</p><h2>Latest project updates first</h2><p>Ordered by the latest documented source milestone, newest to oldest. Tracking entries without verified milestones remain searchable below the published briefs; a routine review does not make a project new.</p>' + lifecycle_dossiers(lifecycle_rows, lifecycle_contact_ids, today, tracking)
+    tracking, public_ids, master_stats = reconcile_directory(
+        tracking, lifecycle_rows, ROOT.parent / "editorial/lifecycle-master-register.json")
+    lifecycle_body = '<p class="seo-eyebrow">AI-ASSISTED ONTARIO INDUSTRIAL &amp; COMMERCIAL INTELLIGENCE</p><h1>Ontario project lifecycle intelligence</h1><p class="seo-lead">ComIntel combines AI-assisted research with source review to organize named commercial and industrial investments, documented project stages, available business contacts and supplier follow-up questions. Follow projects from planning through construction and operations; dates represent source milestones, not necessarily recent changes.</p><p>' + link("opportunities.html","Live procurement") + ' · ' + link("project-archive.html","All dated research and past tenders") + '</p><h2>Latest project updates first</h2><p>Ordered by the latest documented source milestone, newest to oldest. Tracking entries without verified milestones remain searchable below the published briefs; a routine review does not make a project new.</p>' + lifecycle_dossiers(lifecycle_rows, lifecycle_contact_ids, today, tracking, public_ids, master_stats)
     write("project-lifecycles.html","AI-assisted Ontario industrial and commercial project lifecycle research","Explore source-reviewed Ontario industrial and commercial project lifecycles, planning and investment milestones, public business contacts and possible supplier follow-up. Not all projects have open bids.",lifecycle_body,[("","Home"),("project-lifecycles.html","Project lifecycles")])
     lifecycle_ids = {r["id"] for r in lifecycle_items(archive_rows)}
     for r in archive_rows:
