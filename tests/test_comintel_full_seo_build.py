@@ -107,6 +107,34 @@ def audit_site(root):
             "duplicate_description_groups":duplicate_descriptions}
 
 class TestFullSeoBuild(unittest.TestCase):
+    def test_public_boards_have_dated_crawlable_records_without_javascript(self):
+        import datetime as dt
+        day = dt.date(2026, 12, 9)
+        rows = [{"id": f"fixture-{i}", "lane": "commercial_development",
+                 "title": f"Notice {i}", "city": "Brampton", "scope": "Scope <script> & details",
+                 "source_date": "2026-12-08", "stage": "Open tender",
+                 "bid_deadline": "2026-12-20",
+                 "source_url": "https://example.org/official"} for i in range(21)]
+        lifecycle = dict(rows[0], id="lifecycle", title="Factory milestone", company="Fixture company",
+                         stage="Planning", bid_deadline=None)
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            seo.render_public_boards(root, rows, [lifecycle], day)
+            for name in ("index.html", "opportunities.html"):
+                markup = (root / name).read_text(encoding="utf-8")
+                self.assertIn("20 of 21 selected notices", markup)
+                self.assertIn('id="metric-total">21<', markup)
+                self.assertIn('id="op-results" class="op-results" aria-live="polite" aria-busy="false">', markup)
+                self.assertIn("Scope &lt;script&gt; &amp; details", markup)
+                self.assertIn("https://example.org/official", markup)
+                self.assertIn(seo.project_path(rows[19]), markup)
+                self.assertNotIn(seo.project_path(rows[20]), markup)
+                self.assertNotIn("Checking published research", markup)
+                self.assertEqual(seo.project_path(lifecycle) in markup, name == "index.html")
+            seo.render_public_boards(root, [], [], day)
+            self.assertIn("No eligible procurement notices", (root / "index.html").read_text(encoding="utf-8"))
+            self.assertIn('id="metric-total">0<', (root / "opportunities.html").read_text(encoding="utf-8"))
+
     def test_complete_public_build(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
