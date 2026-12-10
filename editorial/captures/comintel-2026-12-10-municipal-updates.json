@@ -1,0 +1,44 @@
+{
+  "capture_type": "Independent factual observations from official municipal project pages checked December 10; no publisher documents or raw response bytes redistributed",
+  "captured_at": "2026-12-10T12:00:00-05:00",
+  "records": [
+    {
+      "record_id": "burlington-project:blair-road-and-landmark-road-2026-12-10",
+      "source_url": "https://www.burlington.ca/news-and-notices/posts/road-and-transportation-construction-projects/blair-road-and-landmark-road-minor-reconstruction/",
+      "observations": "The city reports delays and a winter suspension, with completion expected in spring 2027. The project includes asphalt and curb replacement, sidewalks, storm sewer repairs and streetlight upgrades. No new procurement was announced.",
+      "reviewed_claims": {
+        "source_url": "https://www.burlington.ca/news-and-notices/posts/road-and-transportation-construction-projects/blair-road-and-landmark-road-minor-reconstruction/",
+        "source_project_id": "Blair Road and Landmark Road Minor Reconstruction – December 10 update",
+        "address": "Blair Road and Landmark Road, Burlington",
+        "scope": "The city reports delays and a winter suspension, with completion expected in spring 2027. The project includes asphalt and curb replacement, sidewalks, storm sewer repairs and streetlight upgrades. No new procurement was announced.",
+        "source_date": "2026-12-10",
+        "date_basis": "Dated municipal construction update, not a new tender or award",
+        "stage": "Construction suspended for winter; completion planned spring 2027",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.burlington.ca/news-and-notices/posts/road-and-transportation-construction-projects/blair-road-and-landmark-road-minor-reconstruction/",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "burlington-project:snake-road-2026-12-10",
+      "source_url": "https://www.burlington.ca/news-and-notices/posts/road-and-transportation-construction-projects/snake-road-minor-reconstruction/",
+      "observations": "The city reports construction delays and expects substantial completion by the end of December. Work covers paving, guiderail and storm culvert replacement. No new tender was announced.",
+      "reviewed_claims": {
+        "source_url": "https://www.burlington.ca/news-and-notices/posts/road-and-transportation-construction-projects/snake-road-minor-reconstruction/",
+        "source_project_id": "Snake Road Minor Reconstruction – December 10 update",
+        "address": "Snake Road from Old York Road to CN rail bridge, Burlington",
+        "scope": "The city reports construction delays and expects substantial completion by the end of December. Work covers paving, guiderail and storm culvert replacement. No new tender was announced.",
+        "source_date": "2026-12-10",
+        "date_basis": "Dated municipal construction update, not a new tender or award",
+        "stage": "Under construction; substantial completion expected December 2026",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.burlington.ca/news-and-notices/posts/road-and-transportation-construction-projects/snake-road-minor-reconstruction/",
+      "map_source_url": null,
+      "related_source_urls": []
+    }
+  ]
+}

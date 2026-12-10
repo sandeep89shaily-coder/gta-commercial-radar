@@ -8792,5 +8792,85 @@
       "dwelling_units": null,
       "commercial_area_sqm": null
     }
+  },
+  "burlington-project:blair-road-and-landmark-road-2026-12-10": {
+    "record_sha256": "311cadbc792036f038d332c4d98d2e819439b403d9b247f3180e482aff95b278",
+    "publisher": "City of Burlington",
+    "capture_file": "captures/comintel-2026-12-10-municipal-updates.json",
+    "capture_sha256": "a5d9c510e105d5c6be8aa924f982455df10109d6487ab4aa3c769926bf39f8b5",
+    "captured_at": "2026-12-10T12:00:00-05:00",
+    "approved_at": "2026-12-10T12:00:00-05:00",
+    "stage_as_of": "2026-12-10",
+    "reviewer": "ComIntel editorial source review (ChatGPT, operator authorized)",
+    "rights_basis": "Independent factual summaries and public professional contact details only; no publisher documents or original text redistributed.",
+    "rights_url": "https://www.burlington.ca/disclaimer-terms-of-service/",
+    "reviewed_claims": {
+      "source_url": "https://www.burlington.ca/news-and-notices/posts/road-and-transportation-construction-projects/blair-road-and-landmark-road-minor-reconstruction/",
+      "source_project_id": "Blair Road and Landmark Road Minor Reconstruction – December 10 update",
+      "address": "Blair Road and Landmark Road, Burlington",
+      "scope": "The city reports delays and a winter suspension, with completion expected in spring 2027. The project includes asphalt and curb replacement, sidewalks, storm sewer repairs and streetlight upgrades. No new procurement was announced.",
+      "source_date": "2026-12-10",
+      "date_basis": "Dated municipal construction update, not a new tender or award",
+      "stage": "Construction suspended for winter; completion planned spring 2027",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    "metrics_reviewed": {
+      "project_value_cad": null,
+      "project_value_basis": null,
+      "construction_cost_estimate_cad": null,
+      "construction_cost_basis": null,
+      "project_area_sqft_min": null,
+      "project_area_basis": null,
+      "building_area_sqm": null,
+      "building_area_basis": null,
+      "design_capacity_lpd": null,
+      "design_capacity_basis": null,
+      "equipment_quantity_summary": null,
+      "procurement_value_status": "Construction underway or scheduled; contractor identity and any separately available supplier package not verified.",
+      "dwelling_units": null,
+      "commercial_area_sqm": null
+    },
+    "verification_limitation": "Official dated project update and project-manager details reviewed; no verified buyer or open package."
+  },
+  "burlington-project:snake-road-2026-12-10": {
+    "record_sha256": "94df6bb521f0bd6d477e09d7c8aacd67e62242e7ded14c10e9c67980876e046b",
+    "publisher": "City of Burlington",
+    "capture_file": "captures/comintel-2026-12-10-municipal-updates.json",
+    "capture_sha256": "a5d9c510e105d5c6be8aa924f982455df10109d6487ab4aa3c769926bf39f8b5",
+    "captured_at": "2026-12-10T12:00:00-05:00",
+    "approved_at": "2026-12-10T12:00:00-05:00",
+    "stage_as_of": "2026-12-10",
+    "reviewer": "ComIntel editorial source review (ChatGPT, operator authorized)",
+    "rights_basis": "Independent factual summaries and public professional contact details only; no publisher documents or original text redistributed.",
+    "rights_url": "https://www.burlington.ca/disclaimer-terms-of-service/",
+    "reviewed_claims": {
+      "source_url": "https://www.burlington.ca/news-and-notices/posts/road-and-transportation-construction-projects/snake-road-minor-reconstruction/",
+      "source_project_id": "Snake Road Minor Reconstruction – December 10 update",
+      "address": "Snake Road from Old York Road to CN rail bridge, Burlington",
+      "scope": "The city reports construction delays and expects substantial completion by the end of December. Work covers paving, guiderail and storm culvert replacement. No new tender was announced.",
+      "source_date": "2026-12-10",
+      "date_basis": "Dated municipal construction update, not a new tender or award",
+      "stage": "Under construction; substantial completion expected December 2026",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    "metrics_reviewed": {
+      "project_value_cad": null,
+      "project_value_basis": null,
+      "construction_cost_estimate_cad": null,
+      "construction_cost_basis": null,
+      "project_area_sqft_min": null,
+      "project_area_basis": null,
+      "building_area_sqm": null,
+      "building_area_basis": null,
+      "design_capacity_lpd": null,
+      "design_capacity_basis": null,
+      "equipment_quantity_summary": null,
+      "procurement_value_status": "Construction underway or scheduled; contractor identity and any separately available supplier package not verified.",
+      "dwelling_units": null,
+      "commercial_area_sqm": null
+    },
+    "verification_limitation": "Official dated project update and project-manager details reviewed; no verified buyer or open package."
   }
 }
