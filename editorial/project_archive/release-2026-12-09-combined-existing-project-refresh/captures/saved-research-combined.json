@@ -1,0 +1,149 @@
+{
+  "capture_type": "Original factual summaries from retained December 9 source-reviewed research and prior approved snapshots; source links retained",
+  "review_date": "2026-12-09",
+  "observations": [
+    {
+      "id": "lifecycle:LC-018",
+      "prior_snapshot": "release-2026-12-07-major-industrial-profiles",
+      "prior_source": "https://electrabmc.com/news-releases/news/electra-reports-third-quarter-2026-results-as-it-builds-north-americas-battery-grade-cobalt-refinery",
+      "prior_source_date": "2026-11-09",
+      "source": "https://www.electrabmc.com/news-releases/news/electra-advances-idaho-program-to-diversify-north-american-cobalt-supply",
+      "source_date": "2026-12-03",
+      "stage": "Refinery construction underway; possible process expansion under study",
+      "scope": "December 3 owner release reports laboratory tests supporting a possible pressure-oxidation/autoclave leach addition at the Ontario refinery, with potential copper and precious-metal byproduct recovery. No engineering/economic study, approved expansion or procurement established. Existing funded refinery construction and awarded piping/engineering packages are separate. Prior documented context (2026-11-09): Electra reported full construction underway by November 2026 and about CAD 46 million of awarded construction packages. Its filing names EXP Services for engineering and construction management and reports an award for process piping. Commissioning dates remain subject to execution.",
+      "limitation": "Dated owner release; conditional research signal, not a capital approval. No new open package or individual buyer verified."
+    },
+    {
+      "id": "lifecycle:LC-190",
+      "prior_snapshot": "release-2026-12-07-energy-mining-profiles",
+      "prior_source": "https://www.prnewswire.com/news-releases/canada-nickel-announces-selection-of-sms-equipment-inc-and-komatsu-for-1-5-billion-load--haul-fleet-purchase-302877004.html",
+      "prior_source_date": "2026-09-14",
+      "source": "https://wp-canadanickel-2025.s3.ca-central-1.amazonaws.com/media/2026/12/CNC-PR-NRCAN_VF.pdf",
+      "source_date": "2026-12-09",
+      "stage": "Proposed commercial partnership recognized; development and engineering continue",
+      "scope": "December 9 issuer release reports federal recognition of proposed Swiss Steel partnership based on October 23 agreement of intent. Potential supply of up to 1 million tonnes annually of semi-finished low-carbon steel starting 2030 through NetZero Metals using Crawford concentrate; not binding offtake or a construction award. November corporate update targets 2027 construction decision. Ausenco detailed engineering and Hydro One grid engineering agreements are previously awarded scope. Prior documented context (2026-09-14): Canada Nickel selected Komatsu and SMS Equipment for the planned load, haul and support fleet and targeted definitive agreements in Q1 2027. The owner estimated CAD 1.5 billion for more than 300 machines over the projected 40-year mine life. A federal impact assessment decision was issued July 31.",
+      "limitation": "Dated issuer release; original PDF inspected in saved batch 38. No new open package or individual buyer verified."
+    },
+    {
+      "id": "lifecycle:LC-089",
+      "prior_snapshot": "release-2026-12-09-final-two-lifecycle",
+      "prior_source": "https://ostiasciences.ca/publications/",
+      "prior_source_date": "2026-04-23",
+      "source": "https://www.globenewswire.com/news-release/2026/12/03/3415046/0/en/ostia-sciences-announces-ostia-sali-10-new-oral-probiotic-meets-primary-endpoint-in-phase-2-clinical-gingivitis-study.html",
+      "source_date": "2026-12-03",
+      "stage": "Product development milestone; manufacturing scale-up initiated",
+      "scope": "December 3 issuer announcement reports primary endpoint met in phase 2 oral probiotic trial; results presented November 30. CEO Abdelahhad Barbour says regulatory submissions and manufacturing scale-up have begun; stage 2 results expected Q1 2027. No regulatory approval, new factory or commercial supply award established. Prior documented context (2026-04-23): A planned CAD 12 million, three-year Ontario expansion includes CAD 5 million for research and development to scale microbiome technology. Invest Ontario reports potential for 28 skilled jobs. A distinct new construction site is not established.",
+      "limitation": "Dated issuer announcement; product milestone, not a capital award. No new open package or individual buyer verified."
+    },
+    {
+      "id": "lifecycle:LC-085",
+      "prior_snapshot": "release-2026-12-09-feddev-36-lifecycle",
+      "prior_source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/government-of-canada-supports-growth-and-competitiveness-of-two-businesses-in-sarnia.html",
+      "prior_source_date": "2026-10-09",
+      "source": "https://www.alumapower.com/alumapower-demonstrates-aluminum-air-backup-powertechnology-under-dynamic-data-center-load-conditions/",
+      "source_date": null,
+      "stage": "Integrated power-system testing demonstrated; commercial production unverified",
+      "scope": "Owner's October release reports nearly 200 hours of integrated system testing under dynamic data-centre loads. November reporting repeats the milestone. Commercial scale production, delivery dates and new purchasing awards unverified. Prior federal funding supports commercialization; not an open equipment order. Prior documented context (2026-10-09): AlumaPower: Commercialization of aluminum-powered generators. Federal contribution: CAD 4,000,000. Current installation and procurement status not established.",
+      "limitation": "Original funding date retained; owner testing release reviewed December 9, exact day not established. No new open package or individual buyer verified."
+    },
+    {
+      "id": "lifecycle:LC-020",
+      "prior_snapshot": "release-2026-12-07-major-industrial-profiles",
+      "prior_source": "https://ero.ontario.ca/notice/026-1084",
+      "prior_source_date": "2026-10-20",
+      "source": "https://niagaracanada.com/japans-new-ambassador-visits-port-colborne-to-tour-asahi-kasei-construction-site/",
+      "source_date": null,
+      "stage": "Plant construction underway; related municipal servicing under construction",
+      "scope": "Municipal economic development reporting in November confirms construction. Possible 2028 production is not an owner commitment. City reports East Side Employment Lands utilities underway: most pipes complete, Highway 140 segment outstanding, sanitary pumping station started October 2026 with September 2027 completion expected. Municipal works are separate from plant procurement; final ERO approval not verified. Prior documented context (2026-10-20): Ontario posted a proposed environmental compliance approval for industrial sewage and stormwater works serving the separator facility. Public comments closed December 4, 2026. A final approval and current production start date were not established in the reviewed primary sources.",
+      "limitation": "Original environmental notice date retained; later November construction evidence reviewed December 9. No new open package or individual buyer verified."
+    },
+    {
+      "id": "lifecycle:LC-019",
+      "prior_snapshot": "release-2026-12-07-major-industrial-profiles",
+      "prior_source": "https://www.mining.sandvik/en/news-and-media/news-archive/2025/12/sandvik-breaks-ground-on-new-facility-in-sudbury-ontario/",
+      "prior_source_date": "2025-12-05",
+      "source": "https://www.cwbgroup.org/directory/job-site-visits/4e3555e4-3fb8-f111-aaad-70a8a5abbe81",
+      "source_date": "2026-09-24",
+      "stage": "Construction underway; general contractor and steel fabricator identified",
+      "scope": "September 24 CWB site visit identifies Dancor Construction as general contractor, Mike Dalchand as site superintendent and Canam Group as steel joist fabricator. Owner's original target was Q3 2027; a later report suggests Q4 but date not confirmed. Address discrepancy between 2555 and 2579 Maley Drive remains. No open package verified. Prior documented context (2025-12-05): Sandvik announced a December 5, 2025 groundbreaking for a facility supporting maintenance, repair and overhaul of mining equipment. The city reported an CAD 85.1 million investment. The reviewed sources identify the groundbreaking milestone without confirming an opening.",
+      "limitation": "Dated CWB job-site visit; historical stage correction. No new open package or individual buyer verified."
+    },
+    {
+      "id": "lifecycle:LC-009",
+      "prior_snapshot": "release-2026-12-07-ten-lifecycle-profiles",
+      "prior_source": "https://www.investontario.ca/press-release/invest-ontario-supports-sunrise-farms-major-expansion-woodstock",
+      "prior_source_date": "2026-05-20",
+      "source": "https://www.cityofwoodstock.ca/media/ezkactpl/2026-january-building-report.pdf",
+      "source_date": null,
+      "stage": "Foundation permit issued; construction reported underway",
+      "scope": "January municipal building report lists foundation-only permit at 700 Alyea Street: CAD 6 million and 10,673 m². August industry reporting identifies construction underway and 2028 completion target; exact article day not captured. Permit value is part of, not additional to, the overall project investment. Contractor and machinery awards unverified. Prior documented context (2026-05-20): Invest Ontario announced a new poultry plant with a planned 155,000 sq ft footprint and CAD 100.5 million investment. Current construction and machinery awards were not established by this announcement.",
+      "limitation": "Original investment date retained; January permit and August construction reporting reviewed December 9. No new open package or individual buyer verified."
+    },
+    {
+      "id": "lifecycle:LC-054",
+      "prior_snapshot": "release-2026-12-09-feddev-36-lifecycle",
+      "prior_source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/five-etobicoke-businesses-receive-support-to-grow-strengthen-competitiveness-and-diversify.html",
+      "prior_source_date": "2026-08-27",
+      "source": "https://embed-rech-01.dialog.cm/canadiansme/docs/she_success_business_magazine_novem_5a890ab22cba36",
+      "source_date": null,
+      "stage": "Manufacturing relocation to Niagara reported; funded equipment allocation unverified",
+      "scope": "November founder interview reports manufacturing moved to Niagara following joint venture with AM Ingredients. April industry reporting describes AMI's 19,000 sq ft Niagara-on-the-Lake packing/shipping facility, with production then still in Etobicoke. Exact move date and funded equipment allocation unverified. No open purchase package established. Prior documented context (2026-08-27): Rawcology: Food production modernization. Federal contribution: CAD 277,464. Current installation and procurement status not established.",
+      "limitation": "Original federal funding date retained; November founder interview is later location evidence. No new open package or individual buyer verified."
+    },
+    {
+      "id": "lifecycle:LC-061",
+      "prior_snapshot": "release-2026-12-09-feddev-36-lifecycle",
+      "prior_source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+      "prior_source_date": "2026-07-23",
+      "source": "https://www.bockonline.de/en/company/canada",
+      "source_date": null,
+      "stage": "Injection moulding machine commissioned; other funded scope unverified",
+      "scope": "Owner reports commissioning in March of a vertical injection moulding machine with servo rotary table linked to FedDev support. Owner page does not specify year; no exact commissioning date assigned. Existing plant is approximately 8,000 m² with about 20 moulding machines. Installed machine is not an open order. Prior documented context (2026-07-23): Bock North America: Precision molding equipment. Federal contribution: CAD 500,000. Current installation and procurement status not established.",
+      "limitation": "Original funding date retained; owner commissioning information reviewed December 9; year not confirmed. No new open package or individual buyer verified."
+    },
+    {
+      "id": "lifecycle:LC-071",
+      "prior_snapshot": "release-2026-12-09-feddev-36-lifecycle",
+      "prior_source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/nine-hamilton-businesses-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-growth.html",
+      "prior_source_date": "2026-08-31",
+      "source": "https://www.fellfab.com/contact-us/",
+      "source_date": "2026-09-01",
+      "stage": "Relocated Hamilton operations; modernization procurement unverified",
+      "scope": "Owner confirms relocation September 1 to 333 Kenora Avenue from Barton Street. December 2 plant-manager vacancy is a replacement role covering maintenance, repairs and purchasing coordination, not evidence of expansion orders. The relation of relocation costs to funded modernization remains unknown. Prior documented context (2026-08-31): FELLFAB: Specialized textile production modernization. Federal contribution: CAD 600,000. Current installation and procurement status not established.",
+      "limitation": "Owner-confirmed relocation effective date; historical correction. No new open package or individual buyer verified."
+    },
+    {
+      "id": "lifecycle:LC-099",
+      "prior_snapshot": "release-2026-12-07-major-industrial-profiles",
+      "prior_source": "https://news.ontario.ca/en/release/1007050/ontario-welcomes-141-million-investment-in-brampton-from-coca-cola-canada-bottling",
+      "prior_source_date": "2026-02-17",
+      "source": "https://renx.ca/broccolini-makes-141m-expansion-to-coke-canada-bottlings-brampton-facility",
+      "source_date": "2026-09-22",
+      "stage": "Construction underway; Broccolini selected",
+      "scope": "Broccolini announced March 9 selection to deliver the expansion; September reports confirm groundbreaking and construction of a 62,000 sq ft production addition at 15 Westcreek Boulevard. September 22 contractor interview identifies GKC Architecture & Design, feeder-line upgrades, 20,000 sq ft storage and at least 20 million cases/year added capacity. No specific open subcontract verified. Prior documented context (2026-02-17): Ontario and Brampton announced modernization and expansion of the Brampton facility in February 2026. The announcement identifies an additional can production line and increased manufacturing and packaging capacity.",
+      "limitation": "Dated contractor interview and September construction reporting; historical correction. No new open package or individual buyer verified."
+    },
+    {
+      "id": "lifecycle:LC-147",
+      "prior_snapshot": "release-2026-12-07-institutional-profiles",
+      "prior_source": "https://www.infrastructureontario.ca/en/news-and-media/news/quinte-detention-centre-expansion/contract-awarded-for-quinte-detention-centre-expansion-project/",
+      "prior_source_date": "2026-10-26",
+      "source": "https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-11-23/hansard",
+      "source_date": "2026-11-23",
+      "stage": "Expansion reported begun after EBC prime award",
+      "scope": "November 23 Hansard records the minister stating expansion has begun following the October 26 CAD 178 million EBC award. Official project page identifies 91 additional spaces. Exact construction start date and remaining trade awards unverified. Prior documented context (2026-10-26): EBC was awarded CAD 178 million for the expansion. The announcement anticipated construction later in 2026; actual start and subcontract awards are not established here.",
+      "limitation": "Dated Ontario legislative record; historical stage correction. No new open package or individual buyer verified."
+    },
+    {
+      "id": "lifecycle:LC-213",
+      "prior_snapshot": "release-2026-12-08-reconciled-six",
+      "prior_source": "https://ero.ontario.ca/notice/026-0014",
+      "prior_source_date": "2026-09-15",
+      "source": "https://canada.constructconnect.com/dcn/news/projects/2026/11/london-industrial-park-to-service-vw-battery-plant-gets-provincial-fast-track?lang=es",
+      "source_date": "2026-11-09",
+      "stage": "Early site works reported; building construction projected 2027",
+      "scope": "November 9 owner interview reports topsoil stripping and site plan approval, with servicing expected over winter. Eight buildings anticipated to start spring 2027 and finish by 2030. Indicative CAD 80 million is not an awarded contract; two prospective tenants unnamed. No permit or trade award verified. Prior documented context (2026-09-15): Zoning order 007-2026 was made September 14 for approximately 23.1 hectares. The first two phases plan eight buildings north of Dingman Creek. Site servicing, building permits and package awards are not established by the zoning decision.",
+      "limitation": "Dated trade publication owner interview; historical stage correction. No new open package or individual buyer verified."
+    }
+  ]
+}
