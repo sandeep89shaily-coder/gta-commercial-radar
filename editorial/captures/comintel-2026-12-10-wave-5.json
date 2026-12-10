@@ -1,0 +1,120 @@
+{
+  "capture_type": "Independent factual observations from official issuer pages opened December 10; no publisher documents redistributed",
+  "captured_at": "2026-12-10T13:35:06-05:00",
+  "records": [
+    {
+      "record_id": "peel-tender:2026-654t",
+      "source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/eac4d0be-8fe8-41e4-8ce7-d00b6c0ed9f8",
+      "observations": "Watermain replacement across five roads under projects 25-1310 G and H; two-month advertised duration. Questions closed December 9. Detailed quantities and eligibility are in the tender documents.",
+      "reviewed_claims": {
+        "source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/eac4d0be-8fe8-41e4-8ce7-d00b6c0ed9f8",
+        "source_project_id": "2026-654T",
+        "address": "Brentano Boulevard, Family Crescent, Malden Court, Varency Drive and Scapa Road",
+        "scope": "Watermain replacement across five roads under projects 25-1310 G and H; two-month advertised duration. Questions closed December 9. Detailed quantities and eligibility are in the tender documents.",
+        "source_date": "2026-11-10",
+        "date_basis": "Original issuer publication date; open status rechecked December 10",
+        "stage": "Open public construction tender",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/eac4d0be-8fe8-41e4-8ce7-d00b6c0ed9f8",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "york-tender:rftc-4023-26",
+      "source_url": "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/8cfec96e-0903-4558-9456-a79739477d86",
+      "observations": "Approximately 534 m of 250 mm raw-water piping and 300 m of 350 mm distribution piping, with valve chambers, connections, open-cut installation and directional drilling. Nine prequalified general contractors and four approved drilling subcontractors listed. OHSMS and 10% digital bid bond required.",
+      "reviewed_claims": {
+        "source_url": "https://york.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/8cfec96e-0903-4558-9456-a79739477d86",
+        "source_project_id": "RFTC-4023-26",
+        "address": "22 Faris Avenue and 12860 Highway 27, Nobleton",
+        "scope": "Approximately 534 m of 250 mm raw-water piping and 300 m of 350 mm distribution piping, with valve chambers, connections, open-cut installation and directional drilling. Nine prequalified general contractors and four approved drilling subcontractors listed. OHSMS and 10% digital bid bond required.",
+        "source_date": "2026-11-20",
+        "date_basis": "Original issuer publication date; open status rechecked December 10",
+        "stage": "Restricted tender — prequalified contractors only",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://york.bidsandtenders.ca/Module/Tenders/Module/Home/BidsHomepage",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "milton-tender:rfp-26-110",
+      "source_url": "https://milton.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/113ff27f-f115-4ff9-8926-eb066ebcd674",
+      "observations": "Five-year arrangement for on-demand small construction and repair jobs and new or replacement signs. The town guarantees no minimum volume or value. Questions closed December 9.",
+      "reviewed_claims": {
+        "source_url": "https://milton.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/113ff27f-f115-4ff9-8926-eb066ebcd674",
+        "source_project_id": "RFP 26-110",
+        "address": "Various municipal sites",
+        "scope": "Five-year arrangement for on-demand small construction and repair jobs and new or replacement signs. The town guarantees no minimum volume or value. Questions closed December 9.",
+        "source_date": "2026-11-11",
+        "date_basis": "Original issuer publication date; open status rechecked December 10",
+        "stage": "Open public services RFP",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.milton.ca/your-government/contact-us/contact-directory/",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "pec-tender:fai-0232a-26",
+      "source_url": "https://thecounty.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/a1bda161-e719-4106-9226-0cea429f3709",
+      "observations": "Inspection, repair, preparation and protective coating of two existing steel water treatment vessels. Four-month duration; optional site meeting and question deadline were December 9.",
+      "reviewed_claims": {
+        "source_url": "https://thecounty.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/a1bda161-e719-4106-9226-0cea429f3709",
+        "source_project_id": "FAI-0232a-26",
+        "address": "459 Main Street, Wellington",
+        "scope": "Inspection, repair, preparation and protective coating of two existing steel water treatment vessels. Four-month duration; optional site meeting and question deadline were December 9.",
+        "source_date": "2026-11-24",
+        "date_basis": "Original issuer publication date; open status rechecked December 10",
+        "stage": "Open public construction quotation",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.thecounty.ca/residents/services/purchasing/",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "halton-tender:s-2689b-a-26",
+      "source_url": "https://haltonregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/99901a14-3199-4454-957c-f3b3af4af3b5",
+      "observations": "Category 1 general contractor prequalification for wastewater pumping station No. 4. Advertised duration 45 months. Detailed technical scope requires bid documents; no specific pump quantities inferred. Questions closed December 9.",
+      "reviewed_claims": {
+        "source_url": "https://haltonregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/99901a14-3199-4454-957c-f3b3af4af3b5",
+        "source_project_id": "S-2689B-A-26",
+        "address": "Wastewater pumping station No. 4; precise site in bid documents",
+        "scope": "Category 1 general contractor prequalification for wastewater pumping station No. 4. Advertised duration 45 months. Detailed technical scope requires bid documents; no specific pump quantities inferred. Questions closed December 9.",
+        "source_date": "2026-11-18",
+        "date_basis": "Original issuer publication date; open status rechecked December 10",
+        "stage": "Open public contractor prequalification",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.halton.ca/the-region/finance-and-transparency/doing-business-with-the-region",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "nndsb-tender:2027-003",
+      "source_url": "https://nearnorthschools.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/0f5dfeb4-9869-4708-af7e-c8c88b4582b6",
+      "observations": "Architectural design for renovations and interior layout revisions, with some mechanical and electrical equipment upgrades. Advertised service duration 21 months. Construction tender not established; questions closed December 9.",
+      "reviewed_claims": {
+        "source_url": "https://nearnorthschools.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/0f5dfeb4-9869-4708-af7e-c8c88b4582b6",
+        "source_project_id": "NNDSB 2027-003",
+        "address": "Northern Secondary School",
+        "scope": "Architectural design for renovations and interior layout revisions, with some mechanical and electrical equipment upgrades. Advertised service duration 21 months. Construction tender not established; questions closed December 9.",
+        "source_date": "2026-11-10",
+        "date_basis": "Original issuer publication date; open status rechecked December 10",
+        "stage": "Open public professional services RFP",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.nearnorthschools.ca/board/tenders-and-request-for-proposals/",
+      "map_source_url": null,
+      "related_source_urls": []
+    }
+  ]
+}
