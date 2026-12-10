@@ -1,0 +1,158 @@
+{
+  "capture_type": "Independent factual observations from official notices checked December 10; no publisher materials redistributed",
+  "captured_at": "2026-12-10T13:03:25-05:00",
+  "records": [
+    {
+      "record_id": "ontario-ero:026-1277",
+      "source_url": "https://ero.ontario.ca/notice/026-1277",
+      "observations": "Consolidated air approval sought for the facility. Listed equipment includes crushers, transfer conveyors, silo, boiler, stacker and dust collection. The notice does not establish equipment purchases. Comments close January 23, 2027.",
+      "reviewed_claims": {
+        "source_url": "https://ero.ontario.ca/notice/026-1277",
+        "source_project_id": "ERO 026-1277 / 0030-E27GBN",
+        "address": "125 Brock Road South",
+        "scope": "Consolidated air approval sought for the facility. Listed equipment includes crushers, transfer conveyors, silo, boiler, stacker and dust collection. The notice does not establish equipment purchases. Comments close January 23, 2027.",
+        "source_date": "2026-12-09",
+        "date_basis": "Environmental Registry of Ontario posting date",
+        "stage": "Air approval proposed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://ero.ontario.ca/notice/026-1277",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "ontario-ero:026-1272",
+      "source_url": "https://ero.ontario.ca/notice/026-1272",
+      "observations": "Ten-year renewal sought for dewatering and water transfer, up to 14.4 million litres daily. Existing operation; no new pump order confirmed. Consultation closes January 8, 2027.",
+      "reviewed_claims": {
+        "source_url": "https://ero.ontario.ca/notice/026-1272",
+        "source_project_id": "ERO 026-1272 / 1000489356",
+        "address": "Lot 7, Concession 1, Owl Creek Pit",
+        "scope": "Ten-year renewal sought for dewatering and water transfer, up to 14.4 million litres daily. Existing operation; no new pump order confirmed. Consultation closes January 8, 2027.",
+        "source_date": "2026-12-09",
+        "date_basis": "Environmental Registry of Ontario posting date",
+        "stage": "Water permit renewal proposed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://ero.ontario.ca/notice/026-1272",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "ontario-ero:019-9029",
+      "source_url": "https://ero.ontario.ca/notice/019-9029",
+      "observations": "Decision permits importation of 1.7 million cubic metres of excess soil to restore original grade. Approved December 1 and posted December 8. Soil hauling and placement are relevant but no contractor award or open package is identified.",
+      "reviewed_claims": {
+        "source_url": "https://ero.ontario.ca/notice/019-9029",
+        "source_project_id": "ERO 019-9029 / 6596",
+        "address": "Lot 13, Concessions 7 and 8",
+        "scope": "Decision permits importation of 1.7 million cubic metres of excess soil to restore original grade. Approved December 1 and posted December 8. Soil hauling and placement are relevant but no contractor award or open package is identified.",
+        "source_date": "2026-12-08",
+        "date_basis": "Environmental Registry of Ontario posting date",
+        "stage": "Aggregate licence site plan amendment approved",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://ero.ontario.ca/notice/019-9029",
+      "map_source_url": "https://ero.ontario.ca/notice/019-9029",
+      "related_source_urls": []
+    },
+    {
+      "record_id": "ontario-ero:026-0241",
+      "source_url": "https://ero.ontario.ca/notice/026-0241",
+      "observations": "Approved treatment system for proposed church, with a maximum design flow of 36,000 litres daily. Includes Waterloo Biofilter treatment, nitrogen removal and raised dispersal bed; proposal describes tanks and two foam-media filters. Procurement and installation status unknown.",
+      "reviewed_claims": {
+        "source_url": "https://ero.ontario.ca/notice/026-0241",
+        "source_project_id": "ERO 026-0241 / 1819-DQCKMQ",
+        "address": "3475 Ninth Line",
+        "scope": "Approved treatment system for proposed church, with a maximum design flow of 36,000 litres daily. Includes Waterloo Biofilter treatment, nitrogen removal and raised dispersal bed; proposal describes tanks and two foam-media filters. Procurement and installation status unknown.",
+        "source_date": "2026-12-07",
+        "date_basis": "Environmental Registry of Ontario posting date",
+        "stage": "Sewage works approval granted",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://ero.ontario.ca/notice/026-0241",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "ontario-ero:026-1269",
+      "source_url": "https://ero.ontario.ca/notice/026-1269",
+      "observations": "Amendment formalizes laboratory discharge and proposes a combined-effluent sampling point. No new physical infrastructure or discharge points are proposed. Consultation closes January 23, 2027.",
+      "reviewed_claims": {
+        "source_url": "https://ero.ontario.ca/notice/026-1269",
+        "source_project_id": "ERO 026-1269 / 6840-DT5J3M",
+        "address": "599 Hill Street West",
+        "scope": "Amendment formalizes laboratory discharge and proposes a combined-effluent sampling point. No new physical infrastructure or discharge points are proposed. Consultation closes January 23, 2027.",
+        "source_date": "2026-12-09",
+        "date_basis": "Environmental Registry of Ontario posting date",
+        "stage": "Wastewater approval amendment proposed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://ero.ontario.ca/notice/026-1269",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "durham-tender:rfpq-378-2026",
+      "source_url": "https://durham.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/5a500f45-524d-4238-b3ba-e83309e49116",
+      "observations": "36-month procurement for boiler and chiller preventive maintenance inspections and repairs. Questions close December 29 at 5 PM. U.S. businesses are excluded per the notice.",
+      "reviewed_claims": {
+        "source_url": "https://durham.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/5a500f45-524d-4238-b3ba-e83309e49116",
+        "source_project_id": "RFPQ-378-2026",
+        "address": "Various regional facilities",
+        "scope": "36-month procurement for boiler and chiller preventive maintenance inspections and repairs. Questions close December 29 at 5 PM. U.S. businesses are excluded per the notice.",
+        "source_date": "2026-12-08",
+        "date_basis": "Official tender publication date; open status rechecked December 10",
+        "stage": "Open public supplier qualification",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.durham.ca/doing-business/purchasing/",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "guelph-tender:26-053-rfpq",
+      "source_url": "https://guelph.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/63c70832-7bde-4c95-b6cb-f698ce258d7f",
+      "observations": "Two rosters for HVAC maintenance and repairs: urgent jobs and later competitive quotes or tenders. Questions close December 31 at noon. No individual work order guaranteed.",
+      "reviewed_claims": {
+        "source_url": "https://guelph.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/63c70832-7bde-4c95-b6cb-f698ce258d7f",
+        "source_project_id": "26-053 RFPQ",
+        "address": "Various city facilities",
+        "scope": "Two rosters for HVAC maintenance and repairs: urgent jobs and later competitive quotes or tenders. Questions close December 31 at noon. No individual work order guaranteed.",
+        "source_date": "2026-12-02",
+        "date_basis": "Official tender publication date; open status rechecked December 10",
+        "stage": "Open public supplier qualification",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://guelph.ca/contact/",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "london-tender:rft-2026-388",
+      "source_url": "https://london.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/b6cf1ee4-8c8b-4e46-b7e2-b7aeb0488fd3",
+      "observations": "Roof replacement at Carling Heights Optimists Community Centre. Mandatory site visit took place December 9, so bidders who missed it may be ineligible. Questions close December 11 at 2 PM.",
+      "reviewed_claims": {
+        "source_url": "https://london.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/b6cf1ee4-8c8b-4e46-b7e2-b7aeb0488fd3",
+        "source_project_id": "RFT-2026-388",
+        "address": "656 Elizabeth Street",
+        "scope": "Roof replacement at Carling Heights Optimists Community Centre. Mandatory site visit took place December 9, so bidders who missed it may be ineligible. Questions close December 11 at 2 PM.",
+        "source_date": "2026-11-27",
+        "date_basis": "Official tender publication date; open status rechecked December 10",
+        "stage": "Open public construction tender — mandatory meeting passed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://london.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/b6cf1ee4-8c8b-4e46-b7e2-b7aeb0488fd3",
+      "map_source_url": null,
+      "related_source_urls": []
+    }
+  ]
+}
