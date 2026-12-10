@@ -126,6 +126,97 @@
       "kind": "updated",
       "published_at": "2026-12-09T18:24:00-05:00",
       "summary": "Historical profile enrichment: November 19 agreement with ITM for lutetium-177 supply; value and volume undisclosed, not open procurement."
+    },
+    {
+      "project_id": "LC-018",
+      "record_id": "lifecycle:LC-018",
+      "kind": "updated",
+      "published_at": "2026-12-09T19:01:25-05:00",
+      "summary": "December 3 owner release reports laboratory tests supporting a possible pressure-oxidation/autoclave leach addition at the Ontario refinery, with potential copper and precious-metal byproduct recovery. No engineering/economic study, approved expansion or procurement established. Existing funded refinery construction and awarded piping/engineering packages are separate."
+    },
+    {
+      "project_id": "LC-190",
+      "record_id": "lifecycle:LC-190",
+      "kind": "updated",
+      "published_at": "2026-12-09T19:01:25-05:00",
+      "summary": "December 9 issuer release reports federal recognition of proposed Swiss Steel partnership based on October 23 agreement of intent. Potential supply of up to 1 million tonnes annually of semi-finished low-carbon steel starting 2030 through NetZero Metals using Crawford concentrate; not binding offtake or a construction award. November corporate update targets 2027 construction decision. Ausenco detailed engineering and Hydro One grid engineering agreements are previously awarded scope."
+    },
+    {
+      "project_id": "LC-089",
+      "record_id": "lifecycle:LC-089",
+      "kind": "updated",
+      "published_at": "2026-12-09T19:01:25-05:00",
+      "summary": "December 3 issuer announcement reports primary endpoint met in phase 2 oral probiotic trial; results presented November 30. CEO Abdelahhad Barbour says regulatory submissions and manufacturing scale-up have begun; stage 2 results expected Q1 2027. No regulatory approval, new factory or commercial supply award established."
+    },
+    {
+      "project_id": "LC-085",
+      "record_id": "lifecycle:LC-085",
+      "kind": "updated",
+      "published_at": "2026-12-09T19:01:25-05:00",
+      "summary": "Owner's October release reports nearly 200 hours of integrated system testing under dynamic data-centre loads. November reporting repeats the milestone. Commercial scale production, delivery dates and new purchasing awards unverified. Prior federal funding supports commercialization; not an open equipment order."
+    },
+    {
+      "project_id": "LC-020",
+      "record_id": "lifecycle:LC-020",
+      "kind": "updated",
+      "published_at": "2026-12-09T19:01:25-05:00",
+      "summary": "Municipal economic development reporting in November confirms construction. Possible 2028 production is not an owner commitment. City reports East Side Employment Lands utilities underway: most pipes complete, Highway 140 segment outstanding, sanitary pumping station started October 2026 with September 2027 completion expected. Municipal works are separate from plant procurement; final ERO approval not verified."
+    },
+    {
+      "project_id": "LC-019",
+      "record_id": "lifecycle:LC-019",
+      "kind": "updated",
+      "published_at": "2026-12-09T19:01:25-05:00",
+      "summary": "September 24 CWB site visit identifies Dancor Construction as general contractor, Mike Dalchand as site superintendent and Canam Group as steel joist fabricator. Owner's original target was Q3 2027; a later report suggests Q4 but date not confirmed. Address discrepancy between 2555 and 2579 Maley Drive remains. No open package verified."
+    },
+    {
+      "project_id": "LC-009",
+      "record_id": "lifecycle:LC-009",
+      "kind": "updated",
+      "published_at": "2026-12-09T19:01:25-05:00",
+      "summary": "January municipal building report lists foundation-only permit at 700 Alyea Street: CAD 6 million and 10,673 m². August industry reporting identifies construction underway and 2028 completion target; exact article day not captured. Permit value is part of, not additional to, the overall project investment. Contractor and machinery awards unverified."
+    },
+    {
+      "project_id": "LC-054",
+      "record_id": "lifecycle:LC-054",
+      "kind": "updated",
+      "published_at": "2026-12-09T19:01:25-05:00",
+      "summary": "November founder interview reports manufacturing moved to Niagara following joint venture with AM Ingredients. April industry reporting describes AMI's 19,000 sq ft Niagara-on-the-Lake packing/shipping facility, with production then still in Etobicoke. Exact move date and funded equipment allocation unverified. No open purchase package established."
+    },
+    {
+      "project_id": "LC-061",
+      "record_id": "lifecycle:LC-061",
+      "kind": "updated",
+      "published_at": "2026-12-09T19:01:25-05:00",
+      "summary": "Owner reports commissioning in March of a vertical injection moulding machine with servo rotary table linked to FedDev support. Owner page does not specify year; no exact commissioning date assigned. Existing plant is approximately 8,000 m² with about 20 moulding machines. Installed machine is not an open order."
+    },
+    {
+      "project_id": "LC-071",
+      "record_id": "lifecycle:LC-071",
+      "kind": "updated",
+      "published_at": "2026-12-09T19:01:25-05:00",
+      "summary": "Owner confirms relocation September 1 to 333 Kenora Avenue from Barton Street. December 2 plant-manager vacancy is a replacement role covering maintenance, repairs and purchasing coordination, not evidence of expansion orders. The relation of relocation costs to funded modernization remains unknown."
+    },
+    {
+      "project_id": "LC-099",
+      "record_id": "lifecycle:LC-099",
+      "kind": "updated",
+      "published_at": "2026-12-09T19:01:25-05:00",
+      "summary": "Broccolini announced March 9 selection to deliver the expansion; September reports confirm groundbreaking and construction of a 62,000 sq ft production addition at 15 Westcreek Boulevard. September 22 contractor interview identifies GKC Architecture & Design, feeder-line upgrades, 20,000 sq ft storage and at least 20 million cases/year added capacity. No specific open subcontract verified."
+    },
+    {
+      "project_id": "LC-147",
+      "record_id": "lifecycle:LC-147",
+      "kind": "updated",
+      "published_at": "2026-12-09T19:01:25-05:00",
+      "summary": "November 23 Hansard records the minister stating expansion has begun following the October 26 CAD 178 million EBC award. Official project page identifies 91 additional spaces. Exact construction start date and remaining trade awards unverified."
+    },
+    {
+      "project_id": "LC-213",
+      "record_id": "lifecycle:LC-213",
+      "kind": "updated",
+      "published_at": "2026-12-09T19:01:25-05:00",
+      "summary": "November 9 owner interview reports topsoil stripping and site plan approval, with servicing expected over winter. Eight buildings anticipated to start spring 2027 and finish by 2030. Indicative CAD 80 million is not an awarded contract; two prospective tenants unnamed. No permit or trade award verified."
     }
   ]
 }

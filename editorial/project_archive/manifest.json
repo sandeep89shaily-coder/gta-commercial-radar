@@ -426,11 +426,9 @@
         "lifecycle:LC-050": "b45482e4f76a9681229abff057a319e363bb2128f67f6ccb7503067eb3ee8cd1",
         "lifecycle:LC-052": "b0ebf21bf26a2f5d8c017eed1919c6567facb97a299aaca38b07296ff6020e71",
         "lifecycle:LC-068": "3f207d5b3eb6d0000174f16d6d4ca8fe6b6312fefe2725ecb69a85b0310561dd",
-        "lifecycle:LC-071": "c079dc574f8fdc088daa018bc52acfa83846a9bc379ba6e1ebb4971e35cb93c1",
         "lifecycle:LC-072": "6d88dab2f930b2c33a392713c92f67bc4a367210b81efbf8c780b809b6131b19",
         "lifecycle:LC-069": "11b09aba99dc2abd360a381c6a3afe7409ab5af513582a4cd08fa406e34bfe96",
         "lifecycle:LC-095": "16a15cacd09b288c29a0548e82729874b74884ec1267db87c7a86fb34f748949",
-        "lifecycle:LC-061": "0993e9295a658caff12dd5a9229650b98c93e96b2179293631a12d96addf0bdb",
         "lifecycle:LC-058": "f47aa0dac9818e98518d482e0756e22e7770625178764721ad599e04db21dda5",
         "lifecycle:LC-088": "1c3ec282da7cc25de850dc3074f8da367005b03e6f1f1ef99019107bbfa7822c",
         "lifecycle:LC-065": "e4000ae8a20d9f0aca25614a7e13148db027799891d1a927e3147973e828cc3d",
@@ -438,7 +436,6 @@
         "lifecycle:LC-067": "bb3547246d32e78b1b3e5bc4125a451103645378159d3e31c1086c25e572e0fd",
         "lifecycle:LC-055": "2bce5ae01bf13466fd00b80abb24d0006832faef0600385e6df26bed026b8fcf",
         "lifecycle:LC-092": "4f2cab65c591cfb2efb9a1dcb87ef18de3acfa386d1a1dbdcefed7eae97ae33f",
-        "lifecycle:LC-054": "9bd0d9820c66192412415550e3426eb319957d1e66c676977ee72ffa61fc4cdf",
         "lifecycle:LC-062": "199bf3e9bbfbf09da347e3e19b38a5ee017c4b94c84ba21e6900d8b24d631969",
         "lifecycle:LC-077": "160e7e347f071577aae8aa9db99f46e203c7df09cda3fe1b2bdfde11c8343792",
         "lifecycle:LC-087": "b9591948dd5baf767030495e171fc4ed02f2c8ada20e26f8f24530e71fa2089f",
@@ -454,8 +451,7 @@
         "lifecycle:LC-083": "59f56670dfbd87f780590c466982f7ac8f9beba91818b08c7f3bc60b1b01444e",
         "lifecycle:LC-084": "daa8f333cd64b9a546b74d192e46e1e681179901b2a9f07a8aaf3073ec7af866",
         "lifecycle:LC-086": "231c3181cae70b61f503d0e4d1a88f442bfcfac023687090157cbd401b30c972",
-        "lifecycle:LC-070": "141b30efb9ee5a6cd5094dc5587d2f3aba71f2e1493768543790e5009dd6cd55",
-        "lifecycle:LC-085": "ed9d3c55291ac1558aadbc2e8419337d9a54fa7dc943317738659ae2dca5be20"
+        "lifecycle:LC-070": "141b30efb9ee5a6cd5094dc5587d2f3aba71f2e1493768543790e5009dd6cd55"
       }
     },
     {
@@ -489,7 +485,6 @@
       "archive_approved_on": "2026-12-09",
       "archive_reviewer": "ComIntel AI-assisted source review for operator-requested publication",
       "record_digests": {
-        "lifecycle:LC-089": "e87139e173f820c37babc8a50af7cf18229c5c4a4c75fb0e09878ee0363bf9de",
         "lifecycle:LC-090": "a208ae965038e51257014f13bb4f9c5c890caf254a66cc28e88f840bb0dc0bd4"
       }
     },
@@ -619,6 +614,26 @@
         "lifecycle:LC-001": "d992960188364de38f83b468fd38bc2ede71501283fae2a292da3a3646038d06",
         "lifecycle:LC-006": "f1440c84916a0f7c01ab6311187bc33c905f2cf1530501c765e1d02410312196",
         "lifecycle:LC-014": "1ff9e95a3d7ef5e45475255a86612f17cefe40efb94a1f71405022296b88e2c0"
+      }
+    },
+    {
+      "snapshot": "release-2026-12-09-combined-existing-project-refresh",
+      "archive_approved_on": "2026-12-09",
+      "archive_reviewer": "ComIntel AI-assisted source review; operator authorized publication",
+      "record_digests": {
+        "lifecycle:LC-018": "0f23be0b3ab7a52ddbfe547511506616ebee8b402a0fde465706456b195523b1",
+        "lifecycle:LC-190": "22649fe0f4ac3ec98d412b4d247b44d9a5ed6597a5d77116d46468253ee41629",
+        "lifecycle:LC-089": "8fa2728e748961b4952dadc9548d7cecf41b76eff58c51eab8bb2b68af23abe6",
+        "lifecycle:LC-085": "dfa68f606a628b04da689a7748497eb942a01fb24d53d2b22da0adcd7ec5ecda",
+        "lifecycle:LC-020": "2cf3f9a8a4b842ce33c82769e3de9aaed78b6f71fad686827aec79728449eb8d",
+        "lifecycle:LC-019": "67b7125e199071b62c97363054b13a6bff0c2a7feeb197bd71a7e4181910a5b8",
+        "lifecycle:LC-009": "3916fee72bacc602c6a99d4c54233fae8d68759e991d1faf301da813bc14e7bd",
+        "lifecycle:LC-054": "b8d5577bf03bc33c3a4a0abc5cc5bdb306dd6c35202d2eb8e688d348f60baf52",
+        "lifecycle:LC-061": "49313a0441fe823a863bf25886314954a000bb48933cb3afb6df8a870fa11096",
+        "lifecycle:LC-071": "16d1b37a4aaec02dc1b475fb81bb89ed4805970270a7abbf5602f20d12fe7a11",
+        "lifecycle:LC-099": "f3f487ddc6904313292eabd2f1214980b724174df75164a2e36dd34d6ad64448",
+        "lifecycle:LC-147": "b4fb28f27fa5b0fbe17ae870711723f0d897810f4fe0eb665bdaa4adf8d1fbcb",
+        "lifecycle:LC-213": "d983643f4fb0959800afac1196d15ff291cee55ac6599ad7ffcc5c2660b25893"
       }
     }
   ],
