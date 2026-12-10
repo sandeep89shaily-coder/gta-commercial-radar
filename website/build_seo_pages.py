@@ -465,6 +465,74 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
     return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + "".join(tracking_card(r) for r in tracking) + '</div></section><script defer src="/lifecycle-dashboard.js"></script>'
 
 
+def render_public_boards(out, rows, archive_rows, today):
+    """Give crawlers and no-JS visitors the approved, dated build snapshot.
+
+    The existing client script replaces the procurement cards and counts when
+    fresh data loads. Never use internal tracking entries or publish new facts.
+    """
+    template_root = Path(__file__).resolve().parent
+
+    def snapshot_card(r, lifecycle=False):
+        lane = r["lane"]
+        label = "Industrial & equipment" if lane == "industrial_equipment" else "Commercial development"
+        title = ((r.get("company") + " — ") if lifecycle and r.get("company") else "") + r["title"]
+        deadline = ('<p class="op-card-scope"><strong>Bid deadline:</strong> ' +
+                    esc(r["bid_deadline"]) + '</p>') if r.get("bid_deadline") and not lifecycle else ""
+        return (f'<article class="op-card {esc(lane)}"><div class="op-card-top">'
+                f'<span class="op-card-lane {esc(lane)}">{esc(label)}</span>'
+                f'<time class="op-card-date" datetime="{esc(r["source_date"])}">{esc(r["source_date"])}</time></div>'
+                f'<div class="op-card-content"><div class="op-card-city">{esc(r["city"])}</div>'
+                f'<h3>{link(project_path(r), title)}</h3>{deadline}'
+                f'<p class="op-card-scope">{esc(r["scope"])}</p>'
+                f'<p class="op-card-more">Stage at source date: {esc(r.get("stage"))}</p>'
+                f'<p class="op-card-more">{evidence(r["source_url"], "Original public source")}</p></div></article>')
+
+    preview = rows[:20]
+    listing = ('<p class="op-card-more">Published build snapshot as of ' + esc(today) +
+               ': ' + str(len(preview)) + ' of ' + str(len(rows)) +
+               ' selected notices. Verify current deadline and addenda with the issuer.</p>')
+    listing += "".join(snapshot_card(r) for r in preview)
+    if not preview:
+        listing += '<p>No eligible procurement notices in this build snapshot. See <a href="./project-lifecycles.html">published project lifecycles</a>.</p>'
+    recent = lifecycle_items(archive_rows)[:6]
+    lifecycle_preview = ('<section class="lc-home-recent" aria-labelledby="static-lifecycle-title">'
+                         '<h2 id="static-lifecycle-title">Latest documented project milestones</h2>'
+                         '<p>Dated project research, ordered by source milestone. These are not necessarily open bids.</p>'
+                         '<div class="op-results">' + "".join(snapshot_card(r, lifecycle=True) for r in recent) +
+                         '</div><p><a href="./project-lifecycles.html">Browse all project lifecycles</a></p></section>') if recent else ""
+    counts = {
+        "metric-total": len(rows),
+        "metric-industrial": sum(r["lane"] == "industrial_equipment" for r in rows),
+        "metric-commercial": sum(r["lane"] == "commercial_development" for r in rows),
+        "metric-cities": len({r["city"] for r in rows}),
+        "tab-all-count": len(rows),
+    }
+    for filename in ("index.html", "opportunities.html"):
+        source = template_root / filename
+        target = out / filename
+        if target.resolve() == source.resolve():
+            raise ValueError("Refusing to overwrite source HTML template")
+        markup = source.read_text(encoding="utf-8")
+        marker = '<div id="op-results" class="op-results" aria-live="polite" aria-busy="true"></div>'
+        if markup.count(marker) != 1:
+            raise ValueError(f"Missing or ambiguous public feed template: {filename}")
+        markup = markup.replace(marker, '<div id="op-results" class="op-results" aria-live="polite" aria-busy="false">' + listing + '</div>', 1)
+        markup = markup.replace("Checking published research…", "Build snapshot: " + esc(today), 1)
+        markup = markup.replace("Loading research…", str(len(preview)) + " of " + str(len(rows)) + " published notices", 1)
+        for field, count in counts.items():
+            markup = markup.replace(f'id="{field}">—<', f'id="{field}">{count}<', 1)
+            markup = markup.replace(f'id="{field}"><', f'id="{field}">{count}<', 1)
+        markup = markup.replace("Preparing opportunity map…", "Interactive map requires JavaScript.", 1)
+        markup = markup.replace("Enable JavaScript to browse the live feed and map, or", "Enable JavaScript for interactive filtering and the map, or", 1)
+        if filename == "index.html" and lifecycle_preview:
+            anchor = '<section id="lc-home-recent"'
+            if markup.count(anchor) != 1:
+                raise ValueError("Missing or ambiguous homepage lifecycle preview anchor")
+            markup = markup.replace(anchor, lifecycle_preview + "\n        " + anchor, 1)
+        target.write_text(markup, encoding="utf-8")
+
+
 def generate(out, today=None):
     validate_publication()
     today = today or dt.datetime.now(ZoneInfo("America/Toronto")).date()
@@ -475,6 +543,7 @@ def generate(out, today=None):
     archive_rows = project_rows(feed, today, ROOT.parent / "editorial/project_archive")
     historical_rows = [r for r in archive_rows if r["id"] not in active_ids]
     out.mkdir(parents=True, exist_ok=True)
+    render_public_boards(out, rows, archive_rows, today)
     dashboard_asset = Path(__file__).resolve().parent / "lifecycle-dashboard.js"
     (out / dashboard_asset.name).write_bytes(dashboard_asset.read_bytes())
     urls = ["", "opportunities.html"]
