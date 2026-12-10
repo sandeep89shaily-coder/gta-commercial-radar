@@ -1,0 +1,120 @@
+{
+  "capture_type": "Independent factual observations from official issuer pages reviewed December 10, 2026; no source documents or verbatim text redistributed",
+  "captured_at": "2026-12-10",
+  "records": [
+    {
+      "record_id": "ontario-ero:026-0107",
+      "source_url": "https://ero.ontario.ca/notice/026-0107",
+      "observations": "Approval covers resin manufacturing, blending, material loading and thermal oxidation. Operational modifications are subject to approval limits; no new equipment order is confirmed.",
+      "reviewed_claims": {
+        "source_url": "https://ero.ontario.ca/notice/026-0107",
+        "source_project_id": "ERO 026-0107 / 2581-DPFMSQ",
+        "address": "38 Royal Road",
+        "scope": "Approval covers resin manufacturing, blending, material loading and thermal oxidation. Operational modifications are subject to approval limits; no new equipment order is confirmed.",
+        "source_date": "2026-12-10",
+        "date_basis": "ERO decision posting date",
+        "stage": "Amended air approval granted",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://aocformulations.com/en-amr/contact/locations/americas/canada/aoc-guelph-plant/",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "ontario-ero:026-0887",
+      "source_url": "https://ero.ontario.ca/notice/026-0887",
+      "observations": "Township must inspect, monitor, maintain and repair lagoon and collection works, report quarterly, and commission a qualified assessment of compliance or alternative wastewater servicing. No contract award or tender established.",
+      "reviewed_claims": {
+        "source_url": "https://ero.ontario.ca/notice/026-0887",
+        "source_project_id": "ERO 026-0887 / 1-1674714352",
+        "address": "Val Gagné South Lagoon",
+        "scope": "Township must inspect, monitor, maintain and repair lagoon and collection works, report quarterly, and commission a qualified assessment of compliance or alternative wastewater servicing. No contract award or tender established.",
+        "source_date": "2026-12-10",
+        "date_basis": "ERO decision posting date",
+        "stage": "Director's Order issued",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.twpbrm.ca/your-township-government/contact-us/",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "greenstone-tender:rft-ps-2026-02",
+      "source_url": "https://greenstone.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/d04f4637-d5d0-47f1-99ba-1d0e40dc599e",
+      "observations": "Road reconstruction with replacement of water, sanitary and storm infrastructure; substantial completion scheduled August 23, 2027. Question deadline December 10 at 10 AM has passed.",
+      "reviewed_claims": {
+        "source_url": "https://greenstone.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/d04f4637-d5d0-47f1-99ba-1d0e40dc599e",
+        "source_project_id": "RFT-PS-2026-02",
+        "address": "Centennial Drive",
+        "scope": "Road reconstruction with replacement of water, sanitary and storm infrastructure; substantial completion scheduled August 23, 2027. Question deadline December 10 at 10 AM has passed.",
+        "source_date": "2026-11-23",
+        "date_basis": "Original tender publication date; status checked December 10",
+        "stage": "Open public construction tender",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.greenstone.ca/contacts-directory/",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "dcdsb-tender:t27-01",
+      "source_url": "https://dcdsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/a3a45897-9048-4f42-8241-9d4c158d0824",
+      "observations": "Eight-classroom addition; portal categories include mechanical, electrical, glazing, roofing, concrete and interior trades. Meeting details require registration; questions deadline December 10 at 2 PM.",
+      "reviewed_claims": {
+        "source_url": "https://dcdsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/a3a45897-9048-4f42-8241-9d4c158d0824",
+        "source_project_id": "T27-01",
+        "address": "St. Luke the Evangelist Catholic Elementary School",
+        "scope": "Eight-classroom addition; portal categories include mechanical, electrical, glazing, roofing, concrete and interior trades. Meeting details require registration; questions deadline December 10 at 2 PM.",
+        "source_date": "2026-11-17",
+        "date_basis": "Original tender publication date; status checked December 10",
+        "stage": "Open public construction tender",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.dcdsb.ca/our-board/bid-opportunities/",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "cornwall-tender:26-q53",
+      "source_url": "https://cornwall.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/5efae5d1-29ea-492a-b297-9d24c64ad3ba",
+      "observations": "As-needed pleated filter supply for municipal buildings during January 2027 through December 2028; quantities not disclosed in public summary. Question period closed December 3.",
+      "reviewed_claims": {
+        "source_url": "https://cornwall.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/5efae5d1-29ea-492a-b297-9d24c64ad3ba",
+        "source_project_id": "26-Q53",
+        "address": "Various city-operated buildings",
+        "scope": "As-needed pleated filter supply for municipal buildings during January 2027 through December 2028; quantities not disclosed in public summary. Question period closed December 3.",
+        "source_date": "2026-11-25",
+        "date_basis": "Original tender publication date; status checked December 10",
+        "stage": "Open public goods quotation",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://cornwall.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/5efae5d1-29ea-492a-b297-9d24c64ad3ba",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "guelph-tender:26-112-rft",
+      "source_url": "https://guelph.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/a3439647-fa29-408b-9728-e97efeb25a27",
+      "observations": "Geotechnical, groundwater and soil management investigation for preliminary design; anticipated completion April 2028. Eligible firms are Englobe, Grounded Engineering, MTE, Pinchin and SLR. Questions close December 16 at noon.",
+      "reviewed_claims": {
+        "source_url": "https://guelph.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/a3439647-fa29-408b-9728-e97efeb25a27",
+        "source_project_id": "26-112 RFT",
+        "address": "Victoria Road, Stone Road and Structure 116",
+        "scope": "Geotechnical, groundwater and soil management investigation for preliminary design; anticipated completion April 2028. Eligible firms are Englobe, Grounded Engineering, MTE, Pinchin and SLR. Questions close December 16 at noon.",
+        "source_date": "2026-12-02",
+        "date_basis": "Original tender publication date; status checked December 10",
+        "stage": "Restricted tender — prequalified firms only",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://guelph.ca/business/bids-and-tenders/",
+      "map_source_url": null,
+      "related_source_urls": []
+    }
+  ]
+}
