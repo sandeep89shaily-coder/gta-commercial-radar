@@ -1,0 +1,196 @@
+{
+  "capture_type": "Independent factual observations from public issuer tender pages; no documents or original text redistributed",
+  "captured_at": "2026-12-10T18:05:00Z",
+  "records": [
+    {
+      "record_id": "centre-wellington-tender:rfsq-05-26-refresh-2027",
+      "source_url": "https://centrewellington.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/2ec1bd61-39b5-4980-95aa-dc0b14e334fd",
+      "observations": "Qualification refresh for road, watermain and sanitary/storm sewer construction in 2027–2028. Contractors already qualified in 2026 need not reapply. Questions close December 16 at 2 PM.",
+      "reviewed_claims": {
+        "source_url": "https://centrewellington.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/2ec1bd61-39b5-4980-95aa-dc0b14e334fd",
+        "source_project_id": "RFSQ#05-26 Refresh 2027",
+        "address": "Multiple municipal sites",
+        "scope": "Qualification refresh for road, watermain and sanitary/storm sewer construction in 2027–2028. Contractors already qualified in 2026 need not reapply. Questions close December 16 at 2 PM.",
+        "source_date": "2026-12-08",
+        "date_basis": "Original issuer publication date; open status rechecked December 10",
+        "stage": "Open public supplier qualification",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.centrewellington.ca/township-services/purchasing-and-risk-management/",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "centre-wellington-tender:rfsq-13-25-refresh-2027",
+      "source_url": "https://centrewellington.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/83c3a681-ccb1-4d7f-85c0-106e8e4b6a3d",
+      "observations": "Qualification for future bridge and culvert rehabilitation and construction competitions scheduled through 2028. Questions close December 16 at noon. No individual contract guaranteed.",
+      "reviewed_claims": {
+        "source_url": "https://centrewellington.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/83c3a681-ccb1-4d7f-85c0-106e8e4b6a3d",
+        "source_project_id": "RFSQ#13-25 Refresh 2027",
+        "address": "Multiple municipal sites",
+        "scope": "Qualification for future bridge and culvert rehabilitation and construction competitions scheduled through 2028. Questions close December 16 at noon. No individual contract guaranteed.",
+        "source_date": "2026-12-03",
+        "date_basis": "Original issuer publication date; open status rechecked December 10",
+        "stage": "Open public supplier qualification",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.centrewellington.ca/township-services/purchasing-and-risk-management/",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "dpcdsb-tender:t-2026-83",
+      "source_url": "https://dpcdsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ea35b214-53e1-43fd-8ad7-92d5cca4813d",
+      "observations": "Supply lumber and associated materials for the board's plant operations. Quantities not disclosed in public summary. Questions close December 16 at 2 PM.",
+      "reviewed_claims": {
+        "source_url": "https://dpcdsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ea35b214-53e1-43fd-8ad7-92d5cca4813d",
+        "source_project_id": "T-2026-83",
+        "address": "Plant Department; delivery locations in bid package",
+        "scope": "Supply lumber and associated materials for the board's plant operations. Quantities not disclosed in public summary. Questions close December 16 at 2 PM.",
+        "source_date": "2026-12-08",
+        "date_basis": "Original issuer publication date; open status rechecked December 10",
+        "stage": "Open public solicitation",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.dpcdsb.org/dpcdsb/vendors",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "guelph-tender:26-070-rft",
+      "source_url": "https://guelph.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/fc5234c6-86ad-45a2-8a93-0a157143d194",
+      "observations": "Construction of a booster pumping station over an advertised 18-month duration. Only firms already qualified under RFPQ 26-011 may bid. Questions close December 18 at noon.",
+      "reviewed_claims": {
+        "source_url": "https://guelph.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/fc5234c6-86ad-45a2-8a93-0a157143d194",
+        "source_project_id": "26-070 RFT",
+        "address": "Verney booster pumping station; exact site in bid package",
+        "scope": "Construction of a booster pumping station over an advertised 18-month duration. Only firms already qualified under RFPQ 26-011 may bid. Questions close December 18 at noon.",
+        "source_date": "2026-12-07",
+        "date_basis": "Original issuer publication date; open status rechecked December 10",
+        "stage": "Restricted tender — prequalified contractors only",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://guelph.ca/business/bids-and-tenders/",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "port-colborne-tender:2027-03",
+      "source_url": "https://portcolborne.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/24747a01-8e58-4cee-8ccf-1cdd12e5e138",
+      "observations": "Asphalt patch repair contract, advertised duration 15 months and estimated annual budget CAD 200,000. Questions close January 7 at 4 PM.",
+      "reviewed_claims": {
+        "source_url": "https://portcolborne.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/24747a01-8e58-4cee-8ccf-1cdd12e5e138",
+        "source_project_id": "2027-03",
+        "address": "Various municipal roads",
+        "scope": "Asphalt patch repair contract, advertised duration 15 months and estimated annual budget CAD 200,000. Questions close January 7 at 4 PM.",
+        "source_date": "2026-12-01",
+        "date_basis": "Original issuer publication date; open status rechecked December 10",
+        "stage": "Open public solicitation",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.portcolborne.ca/services-payments/facilities-hours",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "port-colborne-tender:2027-02",
+      "source_url": "https://portcolborne.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/1d2f0de0-1592-4307-a6fd-3d96d51e03c8",
+      "observations": "Sidewalk and curb repairs with advertised 60-month duration and estimated annual budget CAD 400,000. Questions close January 7 at 4 PM.",
+      "reviewed_claims": {
+        "source_url": "https://portcolborne.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/1d2f0de0-1592-4307-a6fd-3d96d51e03c8",
+        "source_project_id": "2027-02",
+        "address": "Various municipal locations",
+        "scope": "Sidewalk and curb repairs with advertised 60-month duration and estimated annual budget CAD 400,000. Questions close January 7 at 4 PM.",
+        "source_date": "2026-12-01",
+        "date_basis": "Original issuer publication date; open status rechecked December 10",
+        "stage": "Open public solicitation",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.portcolborne.ca/services-payments/facilities-hours",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "port-colborne-tender:2026-65",
+      "source_url": "https://portcolborne.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/2fa5869a-720e-465c-9621-0cc0d7ca6aa0",
+      "observations": "Five-year joint procurement for streetlight supply and maintenance for four municipalities. Incumbents must also respond for future assignments. Question deadline November 30 has passed.",
+      "reviewed_claims": {
+        "source_url": "https://portcolborne.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/2fa5869a-720e-465c-9621-0cc0d7ca6aa0",
+        "source_project_id": "2026-65",
+        "address": "Port Colborne, Lincoln, Pelham and West Lincoln",
+        "scope": "Five-year joint procurement for streetlight supply and maintenance for four municipalities. Incumbents must also respond for future assignments. Question deadline November 30 has passed.",
+        "source_date": "2026-11-19",
+        "date_basis": "Original issuer publication date; open status rechecked December 10",
+        "stage": "Open public solicitation",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.portcolborne.ca/services-payments/facilities-hours",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "simcoe-tender:rft-2026-125",
+      "source_url": "https://simcoecounty.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/cc15092d-dc80-4b9f-bd83-7f6ca2cda9bc",
+      "observations": "Kitchen replacements, advertised duration four months. Mandatory December 10 morning site meeting has passed; questions close December 17 at 4 PM.",
+      "reviewed_claims": {
+        "source_url": "https://simcoecounty.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/cc15092d-dc80-4b9f-bd83-7f6ca2cda9bc",
+        "source_project_id": "RFT 2026-125",
+        "address": "1 Blake Street",
+        "scope": "Kitchen replacements, advertised duration four months. Mandatory December 10 morning site meeting has passed; questions close December 17 at 4 PM.",
+        "source_date": "2026-11-27",
+        "date_basis": "Original issuer publication date; open status rechecked December 10",
+        "stage": "Open tender — mandatory meeting passed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://simcoe.ca/simcoe-business/doing-business/doing-business-with-the-county-of-simcoe/",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "niagara-tender:2026-t-180",
+      "source_url": "https://niagararegion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/1c67280f-ecba-4289-8459-f4476f4fb1a0",
+      "observations": "Demolition works advertised for a two-month duration. Mandatory December 10 morning meeting has passed. Questions close December 17 at noon. Revised security and bond submission requirements apply.",
+      "reviewed_claims": {
+        "source_url": "https://niagararegion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/1c67280f-ecba-4289-8459-f4476f4fb1a0",
+        "source_project_id": "2026-T-180",
+        "address": "6811 Reixinger Road",
+        "scope": "Demolition works advertised for a two-month duration. Mandatory December 10 morning meeting has passed. Questions close December 17 at noon. Revised security and bond submission requirements apply.",
+        "source_date": "2026-11-30",
+        "date_basis": "Original issuer publication date; open status rechecked December 10",
+        "stage": "Open tender — mandatory meeting passed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.niagararegion.ca/business/fpr/eft-contact-update.aspx",
+      "map_source_url": null,
+      "related_source_urls": []
+    },
+    {
+      "record_id": "north-huron-tender:rfp-fa-04-2026",
+      "source_url": "https://northhuron.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/db56144c-1b78-4f51-a983-c5d71f46855a",
+      "observations": "Theatre lighting replacement; electrical and lighting supply scope. December 10 noon mandatory meeting has passed; questions close December 14 at 2 PM.",
+      "reviewed_claims": {
+        "source_url": "https://northhuron.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/db56144c-1b78-4f51-a983-c5d71f46855a",
+        "source_project_id": "RFP-FA-04-2026",
+        "address": "274 Josephine Street",
+        "scope": "Theatre lighting replacement; electrical and lighting supply scope. December 10 noon mandatory meeting has passed; questions close December 14 at 2 PM.",
+        "source_date": "2026-12-04",
+        "date_basis": "Original issuer publication date; open status rechecked December 10",
+        "stage": "Open solicitation — mandatory meeting passed",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.northhuron.ca/contacts-directory/",
+      "map_source_url": null,
+      "related_source_urls": []
+    }
+  ]
+}
