@@ -650,6 +650,18 @@
         "lifecycle:LC-162": "fe038e6b874521ba68ec78e2ffa517862e51e13e020ea9fb1e6bf6d6fe81f4b5",
         "peel-tender:2026-035t": "df37d3a0b4ed1b0a5d8877479c9c7019d4733a6f13364ff1710a29bd6fb22341"
       }
+    },
+    {
+      "snapshot": "release-2026-12-11-secondary-commercial-enrichment",
+      "archive_approved_on": "2026-12-11",
+      "archive_reviewer": "Operator authorized retention of source-reviewed public summaries",
+      "record_digests": {
+        "lifecycle:LC-227": "9de73790840c1023793c3d7926665c66bbaa309b990a72e0d60e31cb0178e269",
+        "lifecycle:LC-136": "99de40faf8b44c45717b129160e8b7628cc6d6e11b8e847daf904b3019861dd8",
+        "lifecycle:LC-148": "f09c0549349f2cb6c4d7d0cf8e0ee83083b0dbf1d5b3113a7df16aad2d169f87",
+        "lifecycle:LC-194": "9f0b0a3171e3c0f538d4d65c14cf4dfeb5c3017f3079e30a39583e9b29a22c0c",
+        "lifecycle:LC-099": "c1203866ae22d375a9fbfde139d37628281fc54cc820a6823bd8bffb01671c50"
+      }
     }
   ],
   "revoked_record_ids": []

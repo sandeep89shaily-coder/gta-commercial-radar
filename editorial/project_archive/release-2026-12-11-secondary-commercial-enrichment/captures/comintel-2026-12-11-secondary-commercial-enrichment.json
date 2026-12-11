@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-11",
+  "method": "Public source factual paraphrases; original milestone dates retained. Prior approved scope retained where relevant. No reproduced documents.",
+  "observations": [
+    {
+      "project_id": "LC-227",
+      "record_id": "lifecycle:LC-227",
+      "source_url": "https://www.st-thomas.org/megasite/full-speed-ahead-at-the-powerco-gigafactory-with-ellisdon-from-the-beehive-e157",
+      "additional_source_url": "https://www.stthomastoday.ca/2026/12/02/powerco-marks-construction-milestone-with-topping-out-ceremony-at-st-thomas-gigafactory/",
+      "contact_source_url": "https://www.ellisdon.com/leadership",
+      "source_date": "2026-12-02",
+      "reviewed_factual_summary": "December 2 report identifies winter concrete and underground work and roofing/insulated panels planned early 2027; EllisDon project director Mike Stewart describes workforce peak.",
+      "limitation": "December 2 schedule detail; no new December 11 construction event, subcontract or award established."
+    },
+    {
+      "project_id": "LC-136",
+      "record_id": "lifecycle:LC-136",
+      "source_url": "https://www-prod.infrastructureontario.ca/en/news-and-media/news/market-update/november-2026-market-update/",
+      "additional_source_url": "https://www.wrhn.ca/about-us/purchasing-vendor-inquiries",
+      "contact_source_url": "https://www.wrhn.ca/about-us/purchasing-vendor-inquiries",
+      "source_date": "2026-11-09",
+      "reviewed_factual_summary": "WRHN purchasing page lists three supply-chain management contacts and describes organizational procurement responsibility; does not assign them to this capital project.",
+      "limitation": "Owner vendor page directly lists names and business telephone numbers; publication date of contact directory not established; existing planning scope and source date retained."
+    },
+    {
+      "project_id": "LC-148",
+      "record_id": "lifecycle:LC-148",
+      "source_url": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf",
+      "additional_source_url": "https://sitka-power.ca/chatsworth-solar/",
+      "contact_source_url": "https://sitka-power.ca/chatsworth-solar/",
+      "source_date": "2026-05-08",
+      "reviewed_factual_summary": "Sitka project page lists February 10 meeting at 339 Garafraxa Street, draft REA reports and consultation contact; 317098 Highway 6 & 10 in new notice, 145 Boundary Road in old location block.",
+      "limitation": "Developer page directly confirms consultation and document list, but exact notice publication date and individual report contents not verified. Site address discrepancy remains."
+    },
+    {
+      "project_id": "LC-194",
+      "record_id": "lifecycle:LC-194",
+      "source_url": "https://www.nwmo.ca/en/regulatory-process",
+      "additional_source_url": "https://www.ignace.ca/news/township-news/news-release-clearing-begins-on-new-housing-development",
+      "contact_source_url": "https://www.ignace.ca/news/township-news/news-release-clearing-begins-on-new-housing-development",
+      "source_date": "2026-07-03",
+      "reviewed_factual_summary": "Township webpage posted December 2, release dateline December 1, names Bruno's Contracting and Mayotte-Agimak Terrace subdivision clearing.",
+      "limitation": "Municipal source confirms clearing for subdivision only. DGR planning baseline retained; no main project award."
+    },
+    {
+      "project_id": "LC-099",
+      "record_id": "lifecycle:LC-099",
+      "source_url": "https://renx.ca/broccolini-makes-141m-expansion-to-coke-canada-bottlings-brampton-facility",
+      "additional_source_url": "https://fr.linkedin.com/posts/broccolini-construction_a-major-milestone-in-brampton-with-the-activity-7528482896311988224-FhGw",
+      "contact_source_url": "https://cokecanada.com/contact/",
+      "source_date": "2026-09-22",
+      "reviewed_factual_summary": "Broccolini's post reports final beam placed and structural topping-out, with existing facility operating during construction.",
+      "limitation": "Contractor-authored public post directly read; relative timestamp only; actual event date not independently verified. Prior dated source retained; not a new December 11 construction event."
+    }
+  ]
+}
