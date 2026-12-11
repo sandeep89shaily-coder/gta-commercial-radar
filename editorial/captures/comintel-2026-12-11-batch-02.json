@@ -1,0 +1,58 @@
+{
+  "review_date": "2026-12-11",
+  "capture_method": "Public issuer notice fields and official contact pages reviewed; editorial paraphrases only. Original notice dates preserved.",
+  "observations": [
+    {
+      "id": "mississauga-tender:prc005433",
+      "source_url": "https://mississauga.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ab2776cc-b5d6-449a-a663-bd1de2b1d401",
+      "source_project_id": "PRC005433",
+      "source_date": "2026-11-16",
+      "stage": "Open public construction tender",
+      "bid_deadline": "2026-12-16 14:00 EST",
+      "address": "7100 Fir Tree Drive, Mississauga",
+      "scope": "Renovation of an operating municipal depot, with mechanical and building lifecycle upgrades. The advertised scope includes ventilation and heating, domestic hot water, automation controls, interiors, accessibility and envelope repairs. Ten-month duration. Questions closed December 4; architectural and electrical addenda were posted December 1.",
+      "contact": "Official purchasing representatives: Hyacinth Menezes Trivedi (Hyacinth.MenezesTrivedi@mississauga.ca) and Kaizar Mithaiwala (kaizar.mithaiwala@mississauga.ca). General procurement office: 905-615-3200 ext. 5233; purchasing@mississauga.ca. Follow tender communication rules.",
+      "contact_source_url": "https://mississauga.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ab2776cc-b5d6-449a-a663-bd1de2b1d401"
+    },
+    {
+      "id": "stthomas-tender:2026-065",
+      "source_url": "https://stthomas.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/e9de873a-7357-42bf-9fde-e44a07d791f8",
+      "source_project_id": "2026-065",
+      "source_date": "2026-11-17",
+      "stage": "Open public construction tender",
+      "bid_deadline": "2026-12-16 14:00 EST",
+      "address": "South Edgeware Road, St. Thomas; precise limits in tender",
+      "scope": "Road construction tender with six-month advertised duration. Public notice lists roads, bridges and sidewalks as its category but does not specify quantities or individual trades. Questions closed December 8.",
+      "contact": "Municipal switchboard 519-631-1680; bid-specific communication via issuer portal. Named purchasing officer and direct procurement email not verified.",
+      "contact_source_url": "https://www.stthomas.ca/contacts-directory/"
+    },
+    {
+      "id": "london-tender:rft-2026-378",
+      "source_url": "https://london.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/39c60293-3c66-43ea-9aec-3f3470c45050",
+      "source_project_id": "RFT-2026-378",
+      "source_date": "2026-11-09",
+      "stage": "Open public construction tender",
+      "bid_deadline": "2026-12-14 14:00 EST",
+      "address": "Silverwoods Park, London; exact work limits in tender",
+      "scope": "Construction and redevelopment of Silverwoods Park. Twelve-month advertised duration; questions closed November 30. Document access fee CAD 40. Detailed landscape, civil and other work quantities must be confirmed from the documents.",
+      "contact": "City of London Procurement and Supply: purchasing@london.ca; named tender representative not established. Bid-specific communication through official portal.",
+      "contact_source_url": "https://london.ca/business-development/procurement-supply"
+    },
+    {
+      "id": "brantford-tender:2026-110",
+      "source_url": "https://brantford.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/594512b9-93cf-45b3-9d42-9762a801c438",
+      "source_project_id": "2026-110",
+      "source_date": "2026-12-10",
+      "stage": "Open public construction RFP",
+      "bid_deadline": "2027-01-13 15:00 EST",
+      "address": "169 Charing Cross Street, Brantford",
+      "scope": "Exterior remediation of the mausoleum; advertised eight-month duration. Optional site meeting December 18 at 10 a.m.; questions due January 4 at 3 p.m. Document fee CAD 43.63. Detailed specifications and participation conditions require RFP review.",
+      "contact": "Lauren Boutilier, purchasing representative listed by the issuer: lboutilier@brantford.ca. General city phone: 519-759-4222. Follow formal bid communication instructions.",
+      "contact_source_url": "https://brantford.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/594512b9-93cf-45b3-9d42-9762a801c438"
+    }
+  ],
+  "additional_contact_sources": [
+    "https://www.mississauga.ca/services-and-programs/business/doing-business-with-the-city/bid-opportunities/",
+    "https://www.brantford.ca/contacts-directory/"
+  ]
+}
