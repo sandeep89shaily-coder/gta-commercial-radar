@@ -1,0 +1,45 @@
+{
+  "review_date": "2026-12-11",
+  "capture_method": "Original issuer notices and public contact pages reviewed in browser search results; factual observations, not copies of restricted tender documents.",
+  "observations": [
+    {
+      "id": "brantford-tender:2026-110",
+      "source_url": "https://brantford.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/594512b9-93cf-45b3-9d42-9762a801c438",
+      "contact_source_url": "https://www.brantford.ca/contacts-directory/",
+      "source_project_id": "2026-110",
+      "source_date": "2026-12-10",
+      "stage": "Open public construction RFP",
+      "deadline": "2027-01-13 15:00 EST",
+      "address": "Mount Hope Mausoleum, Brantford; exact work limits in RFP",
+      "scope": "Exterior remediation of the mausoleum. Advertised duration eight months; questions due January 4 at 3 p.m. The issuer specifies a $43.63 document fee. Restoration quantities, detailed specifications and participation conditions require the RFP.",
+      "contact": "City purchasing department: 519-759-4222; email contact form in the city directory. Named buyer not disclosed. Use the tender portal for bid-specific questions.",
+      "limitation": "Public solicitation advertised; award, contract amount and individual downstream packages not established."
+    },
+    {
+      "id": "peel-tender:2026-627p",
+      "source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/5f3fc73e-4a91-4c3d-bbc1-427a60170be6",
+      "contact_source_url": "https://peelregion.ca/business/procurement/how-do-business-us",
+      "source_project_id": "2026-627P",
+      "source_date": "2026-11-20",
+      "stage": "Open public construction tender",
+      "deadline": "2026-12-17 12:00 EST",
+      "address": "7150 Mississauga Road",
+      "scope": "Interior renovation at police headquarters; advertised four-month duration. Question deadline December 11 at noon. Detailed trades, security requirements and quantities must be checked in the bid documents.",
+      "contact": "Region of Peel procurement: procurement@peelregion.ca; general switchboard 905-791-7800. Named buyer not verified; bid inquiries through the portal.",
+      "limitation": "Public solicitation advertised; award, contract amount and individual downstream packages not established."
+    },
+    {
+      "id": "grandbridge-gridshare:2027-capacity-auction",
+      "source_url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-invests-in-ontarios-electricity-grid-to-enhance-reliability-and-efficiency.html",
+      "contact_source_url": "https://grandbridgeenergy.com/energy-efficiency-generation/clean-energy-innovation/gridshare-capacity-auction/",
+      "source_project_id": "GridShare 2027 capacity auction",
+      "source_date": "2026-12-04",
+      "stage": "Announced program; registration opens January 11, 2027",
+      "deadline": null,
+      "address": "Cambridge and North Dumfries service area; participating customer sites not identified",
+      "scope": "Federal funding of CAD 223,263 supports demand flexibility. Target of 20 MW local flexible capacity by 2028. The utility's 2027 participation window runs January 11 through April 28; businesses able to reduce at least 25 kW may review eligibility. Potential integrator work is an inference, not a supplier order.",
+      "contact": "Umar Waqas, VP Grid Modernization, identified in federal announcement; program team contact via the GridShare program page and webinar. Specific purchasing authority and direct email not verified.",
+      "limitation": "Program funding announced; no unawarded equipment package or purchasing authority verified."
+    }
+  ]
+}
