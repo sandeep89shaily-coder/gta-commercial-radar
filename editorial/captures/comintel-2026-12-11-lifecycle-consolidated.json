@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-11",
+  "method": "Direct public source review and independently authored factual summaries; no copied documents or images.",
+  "observations": [
+    {
+      "id": "ontario-ero:026-1247",
+      "project_id": "LC-291",
+      "source_url": "https://www.stocktitan.net/news/IAG/iamgold-announces-results-of-cote-gold-technical-report-mineral-tttfqc6ffuue.html",
+      "publisher": "IAMGOLD Corporation (issuer release reproduced by StockTitan)",
+      "source_date": "2026-12-10",
+      "original_factual_summary": "IAMGOLD forecasts mining through 2061, with 13.6 million ounces of proven and probable reserves and planned throughput of 40,000 tonnes/day. Forecast capital over the 35-year plan is US$7.85 billion on a 100% project basis, not contracted spending. The plan includes a third Vertimill in 2027, two more leach tanks, reagent storage and material handling changes. The separate tailings construction dewatering application (ERO 026-1247) remains proposed, with comments closing January 1, 2027.",
+      "contact_source_url": "https://www.cotegold.ca/en/contact-us",
+      "independent_source_url": "https://www.northernontariobusiness.com/industry-news/mining/exploration-drilling-buys-gogama-mine-another-35-years-13120480",
+      "verification_limitation": "Original issuer webpage inaccessible; reproduced full issuer release inspected. No equipment award or open package established.",
+      "rights_url": "https://www.iamgold.com/English/legal/"
+    },
+    {
+      "id": "lifecycle:LC-107",
+      "project_id": "LC-107",
+      "source_url": "https://www-prod.infrastructureontario.ca/en/news-and-media/news/opp-modernization-phase-3/request-for-proposals-closed-for-ontario-provincial-police-modernization-phase-3-part-1/",
+      "publisher": "Infrastructure Ontario",
+      "source_date": "2026-12-10",
+      "original_factual_summary": "Infrastructure Ontario reports the bid submission stage has ended for design, construction and financing of 11 detachments and a regional headquarters. Three teams invited in March were Amico Secure Ontario, Bird Capital Limited Partnership and Ledcor OPP. Evaluation and negotiations follow; a winner is expected in spring 2027. No preferred proponent or final award identified.",
+      "contact_source_url": null,
+      "independent_source_url": "https://canada.constructconnect.com/dcn/news/infrastructure/2026/12/rfp-closed-for-opp-modernization-projects?lang=fr",
+      "verification_limitation": "Official announcement confirms prime competition closure, not an award.",
+      "rights_url": "https://www.infrastructureontario.ca/en/news-and-media/news/opp-modernization-phase-3/request-for-proposals-issued-part-1-opp-modernization-phase-3/"
+    },
+    {
+      "id": "lifecycle:LC-112",
+      "project_id": "LC-112",
+      "source_url": "https://cgmh.on.ca/news",
+      "publisher": "Collingwood General and Marine Hospital",
+      "source_date": "2026-12-10",
+      "original_factual_summary": "The hospital reports that over 250 people provided feedback after virtually reviewing 12 proposed spaces. The 54-acre site was transferred April 14, 2026, and a November 13 update reported continued detailed planning. Construction-team qualification was forecast for April to June 2027; no construction award established.",
+      "contact_source_url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/",
+      "independent_source_url": null,
+      "verification_limitation": "Owner news index directly confirms date and scope; detailed article inaccessible on re-open.",
+      "rights_url": "https://cgmh.on.ca/news-article/cgmh-celebrates-progress-at-future-hospital-site"
+    },
+    {
+      "id": "lifecycle:LC-160",
+      "project_id": "LC-160",
+      "source_url": "https://www.timminstoday.com/classifieds/announcements-and-events/notices-and-tenders/2194423",
+      "publisher": "Timmins Mountjoy Solar LP (public notice)",
+      "source_date": "2026-12-10",
+      "original_factual_summary": "The developer schedules consultation for February 16, 2027, 6–8 pm at McIntyre Community Centre, Schumacher. Draft Renewable Energy Approval documents were to be available before December 18; the owner page lists draft documents. IESO contracted capacity is 23.9 MW; developer design is 30.01 MWdc. No environmental approval or construction contractor selection verified.",
+      "contact_source_url": "https://sitka-power.ca/timmins-mountjoy-solar/",
+      "independent_source_url": "https://sitka-power.ca/timmins-mountjoy-solar/",
+      "verification_limitation": "Public notice and owner page reviewed; individual technical reports not reviewed; REA not granted.",
+      "rights_url": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/long-term-rfp/energy/LT2e-1-Public-Result-Table-with-Prices-2026-05-08.pdf"
+    },
+    {
+      "id": "lifecycle:LC-165",
+      "project_id": "LC-165",
+      "source_url": "https://canada.constructconnect.com/dcn/news/infrastructure/2026/12/opg-announces-another-smr-milestone-as-project-budget-and-timelines-shift",
+      "publisher": "Daily Commercial News (reporting OPG)",
+      "source_date": "2026-12-10",
+      "original_factual_summary": "Trade reporting citing OPG confirms installation of a 304-tonne steel containment section on December 1. The previous October 2030 Unit 1 operation target and CAD 7.7 billion estimate are no longer achievable, according to OPG's November results; updated assessment expected by mid-2027. Operating licence under review. No new trade award established.",
+      "contact_source_url": "https://www.opg.com/suppliers/",
+      "independent_source_url": null,
+      "verification_limitation": "Report attributes installation to OPG; original social post not independently retrieved.",
+      "rights_url": "https://www.constructconnect.com/terms-of-service"
+    },
+    {
+      "id": "lifecycle:LC-018",
+      "project_id": "LC-018",
+      "source_url": "https://stockanalysis.com/quote/tsxv/ELBM/transcripts/809602-q4-investor-virtual-summit-group/",
+      "publisher": "Electra management presentation (Stock Analysis transcript)",
+      "source_date": "2026-12-09",
+      "original_factual_summary": "At a December 9 investor summit, Electra management described roughly 130–140 site workers, electrical and instrumentation installation and pipefitting among remaining construction activities, and much long-lead equipment already delivered. Mechanical completion targeted around mid-2027. December 3 possible autoclave addition remains a separate study signal, not approved construction. Previously awarded process piping and engineering packages are not open work.",
+      "contact_source_url": "https://www.electrabmc.com/contact/contact-details/",
+      "independent_source_url": null,
+      "verification_limitation": "Third-party transcript of management statements; no independently verified supplier orders or formal schedule commitment.",
+      "rights_url": "https://stockanalysis.com/terms-of-use/"
+    },
+    {
+      "id": "lifecycle:LC-162",
+      "project_id": "LC-162",
+      "source_url": "https://canada.neoen.com/eagle-lake-power-reserve/",
+      "publisher": "Neoen",
+      "source_date": "2026-12-10",
+      "original_factual_summary": "Neoen added the December 9 public meeting boards on December 10, following December 8 First Nation meeting materials posted December 9. The proposed 200 MW/1,600 MWh design is distinct from 190 MW contracted capacity in the prior IESO record. Permitting continues; no battery supply or EPC award established.",
+      "contact_source_url": "https://canada.neoen.com/eagle-lake-power-reserve/",
+      "independent_source_url": null,
+      "verification_limitation": "Resource list shows separate postings; individual boards and meeting outcomes not independently reviewed.",
+      "rights_url": "https://canada.neoen.com/eagle-lake-power-reserve/"
+    },
+    {
+      "id": "peel-tender:2026-035t",
+      "project_id": null,
+      "source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/263f1ffb-fecb-460e-bc15-7d2ea4c94f21",
+      "publisher": "Region of Peel",
+      "source_date": "2026-10-22",
+      "original_factual_summary": "Peel seeks construction services for sanitary sewers, watermains and sewage forcemains on McLaughlin Road. Duration ten months; questions close January 11, 2027 at noon EST and online bids close January 15 at noon EST. Conditions of participation are in bid documents; secured materials or bidding may require paid access.",
+      "contact_source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/263f1ffb-fecb-460e-bc15-7d2ea4c94f21",
+      "independent_source_url": null,
+      "verification_limitation": "Official listing confirms open status, issue, deadlines and duration; full documents and bidder eligibility not accessed.",
+      "rights_url": "https://peelregion.ca/about/privacy/terms-use"
+    }
+  ]
+}

@@ -635,6 +635,21 @@
         "lifecycle:LC-147": "b4fb28f27fa5b0fbe17ae870711723f0d897810f4fe0eb665bdaa4adf8d1fbcb",
         "lifecycle:LC-213": "d983643f4fb0959800afac1196d15ff291cee55ac6599ad7ffcc5c2660b25893"
       }
+    },
+    {
+      "snapshot": "release-2026-12-11-lifecycle-consolidated",
+      "archive_approved_on": "2026-12-11",
+      "archive_reviewer": "ComIntel operator authorized retention of source-reviewed summaries",
+      "record_digests": {
+        "ontario-ero:026-1247": "44734c2c1236a5518d49f5c04c56a88bf85692611dbb95ecfe4d056b09ed1575",
+        "lifecycle:LC-107": "4a3085e90305ba9ea890def169e3b8e83ea07ddfd2d399f2aa96cff37a2bd86e",
+        "lifecycle:LC-112": "aaf9e0176a5ca28763aecfbeb9da6fec5bbeab196df776b5775e47617eb22cea",
+        "lifecycle:LC-160": "45c0453fa4fe0fdf856d013dd7b67abcab06d4e5377934519cbf1a4dd7556ae6",
+        "lifecycle:LC-165": "87c6988b2171d4613063adcd23812e9a0538be3f5f9dc49542df75f3296cfd4e",
+        "lifecycle:LC-018": "cdd1cca4f6b148f9faf9ca0bbe42236fc69c6a0da0b10b4010bbe6b2f4e0a360",
+        "lifecycle:LC-162": "fe038e6b874521ba68ec78e2ffa517862e51e13e020ea9fb1e6bf6d6fe81f4b5",
+        "peel-tender:2026-035t": "df37d3a0b4ed1b0a5d8877479c9c7019d4733a6f13364ff1710a29bd6fb22341"
+      }
     }
   ],
   "revoked_record_ids": []
