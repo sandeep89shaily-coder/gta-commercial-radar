@@ -1,0 +1,64 @@
+{
+  "review_date": "2026-12-11",
+  "capture_method": "Reviewed original federal backgrounder and company contact/locations/leadership pages. Original factual editorial summaries; December 4 announcement dates retained.",
+  "observations": [
+    {
+      "id": "feddev-2026-12-04:piston-automotive",
+      "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+      "source_project_id": "FedDev Ontario 2026-12-04 / Piston Automotive Canada ULC",
+      "source_date": "2026-12-04",
+      "stage": "Investment announced; procurement status unknown",
+      "address": "350 Hazelhurst Road, Mississauga",
+      "scope": "First Canadian advanced manufacturing facility, with robotics, production equipment and tooling. Federal backgrounder states CAD 3.5 million contribution; company lists 210,000 sq ft at Mississauga, scheduled to open in 2026. Current completion status and equipment awards not confirmed.",
+      "project_value_cad": 69960000,
+      "project_value_basis": "Total project cost reported by FedDev Ontario December 4, 2026",
+      "contact": "Official supplier resources portal; corporate headquarters 313-541-8674 (US). No Canadian purchasing representative or direct purchasing email confirmed.",
+      "contact_source_url": "https://www.pistonautomotive.com/suppliers/"
+    },
+    {
+      "id": "feddev-2026-12-04:benson-steel",
+      "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+      "source_project_id": "FedDev Ontario 2026-12-04 / Benson Steel Limited",
+      "source_date": "2026-12-04",
+      "stage": "Investment announced; procurement status unknown",
+      "address": "72 Commercial Road, Bolton; published corporate facility",
+      "scope": "Upgrade of welding operations for production efficiency and environmental improvements. Federal contribution CAD 572,835. Welding automation, extraction and electrical integration are potential related categories, not individually confirmed purchases.",
+      "project_value_cad": 1145671,
+      "project_value_basis": "Total project cost reported by FedDev Ontario December 4, 2026",
+      "contact": "Stephen K. Benson, President/CEO/Chairman; Bob Benson, COO, listed on company About page. General company email bsl@bensonsteel.com and phone 905-857-0684; no direct purchasing authority established.",
+      "contact_source_url": "https://bensonsteel.com/contact/"
+    },
+    {
+      "id": "feddev-2026-12-04:ccms",
+      "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+      "source_project_id": "FedDev Ontario 2026-12-04 / Custom Contract Manufacturing Services Inc.",
+      "source_date": "2026-12-04",
+      "stage": "Investment announced; procurement status unknown",
+      "address": "151 Parr Boulevard, Bolton; published corporate facility",
+      "scope": "Acquisition and installation of machining and robotic systems to support production of a new product line. Federal contribution CAD 690,750. Machine specifications and quantities not provided.",
+      "project_value_cad": 1535000,
+      "project_value_basis": "Total project cost reported by FedDev Ontario December 4, 2026",
+      "contact": "Company phone 647-503-2267 and official contact form; direct business email masked in accessible source and named purchaser not verified.",
+      "contact_source_url": "https://www.customcontractmanufacturing.com/contact-us.html"
+    },
+    {
+      "id": "feddev-2026-12-04:avion-technologies",
+      "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+      "source_project_id": "FedDev Ontario 2026-12-04 / Avion Technologies Inc.",
+      "source_date": "2026-12-04",
+      "stage": "Investment announced; procurement status unknown",
+      "address": "1203 Lorimar Drive, Mississauga; published corporate facility",
+      "scope": "Expansion of manufacturing capabilities for aerospace, satellite and defence supply chains. Federal contribution CAD 3.5 million. Company describes precision machining, assembly and engineering capabilities; individual new machine orders and facility construction not specified.",
+      "project_value_cad": 6415000,
+      "project_value_basis": "Total project cost reported by FedDev Ontario December 4, 2026",
+      "contact": "Official corporate phone 905-670-1570 and contact form. Direct email masked on accessible company page; purchasing representative not confirmed.",
+      "contact_source_url": "https://avion-tech.com/contact-us/"
+    }
+  ],
+  "additional_sources": [
+    "https://www.pistonautomotive.com/locations/",
+    "https://bensonsteel.com/about-us/",
+    "https://avion-tech.com/services/",
+    "https://search.open.canada.ca/grants/record/feddevontario%2C062-2025-2026-Q4-00129%2Ccurrent"
+  ]
+}
