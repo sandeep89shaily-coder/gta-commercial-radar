@@ -1,0 +1,73 @@
+{
+  "review_date": "2026-12-11",
+  "capture_method": "Public joint statement, federal funding backgrounder, issuer RFP and corporate contact pages read December 11. Original factual summaries only.",
+  "observations": [
+    {
+      "id": "stellantis-brampton:2026-12-11-framework",
+      "source_url": "https://www.unifor.org/news/all-news/four-party-agreement-reached-maintain-stellantis-ownership-brampton-assembly-plant",
+      "source_project_id": "Four-party Brampton Assembly Plant framework, December 11 2026",
+      "source_date": "2026-12-11",
+      "stage": "Redevelopment framework announced; project design and procurement not established",
+      "bid_deadline": null,
+      "scope": "The plant sale is reversed. Stellantis retains ownership under a three-year framework to explore new industrial uses, including automotive, advanced manufacturing and vehicle recycling. Governments may provide up to CAD 159 million annually for transition support. This is not a construction budget or guaranteed production restart.",
+      "address": "2000 Williams Parkway East, Brampton",
+      "contact": "Existing supplier support: Stellantis eSupplierConnect help desk. No project-specific buying representative, email or phone confirmed. Vito Beato is identified by Unifor as Local 1285 president, not a purchasing contact.",
+      "contact_source_url": "https://fcagroup.esupplierconnect.com/irj/portal/supplier_connect/support?fullscroll=true&guest_user=Guest_FI"
+    },
+    {
+      "id": "fednor-2026-12-09:kropf-industrial",
+      "source_url": "https://www.canada.ca/en/fednor/news/2026/12/government-of-canada-investing-over-47-million-to-support-jobs-growth-and-a-strong-economy-in-parry-sound-muskoka.html",
+      "source_project_id": "FedNor December 9 2026 / Kropf Industrial",
+      "source_date": "2026-12-09",
+      "stage": "Expansion funding announced; procurement status unknown",
+      "bid_deadline": null,
+      "scope": "CAD 400,014 repayable support for a 14,000 sq ft manufacturing building and equipment, including cranes, lifting systems, compressed air and three-phase electrical infrastructure. Planned repair and refurbishment shop.",
+      "address": "1 Quebec Drive, Seguin (corporate contact address; new building footprint not verified)",
+      "contact": "Jordan Kropf, industry association primary contact; sales@kropfindustrial.com; 705-378-2453. Company contact address 1 Quebec Drive. Purchasing authority not confirmed.",
+      "contact_source_url": "https://www.boatingontario.ca/companies/kropf-industrial-inc"
+    },
+    {
+      "id": "fednor-2026-12-09:muskoka-rock",
+      "source_url": "https://www.canada.ca/en/fednor/news/2026/12/government-of-canada-investing-over-47-million-to-support-jobs-growth-and-a-strong-economy-in-parry-sound-muskoka.html",
+      "source_project_id": "FedNor December 9 2026 / Muskoka Rock Company",
+      "source_date": "2026-12-09",
+      "stage": "Modernization funding announced; procurement status unknown",
+      "bid_deadline": null,
+      "scope": "CAD 1.25 million repayable funding for conversion of an existing location to stone finishing, with countertop production, polishing, abrasive blasting and inventory software.",
+      "address": "Existing Gravenhurst production site; corporate listing 1165 Bethune Drive North",
+      "contact": "Company sales contact: sales@muskokarockcompany.com; 705-687-8700. Named purchasing authority not confirmed.",
+      "contact_source_url": "https://www.muskokarockcompany.com/contact-us/"
+    },
+    {
+      "id": "fednor-2026-12-09:hubberts-maple",
+      "source_url": "https://www.canada.ca/en/fednor/news/2026/12/government-of-canada-investing-over-47-million-to-support-jobs-growth-and-a-strong-economy-in-parry-sound-muskoka.html",
+      "source_project_id": "FedNor December 9 2026 / Hubbert’s Maple",
+      "source_date": "2026-12-09",
+      "stage": "Expansion funding announced; procurement status unknown",
+      "bid_deadline": null,
+      "scope": "CAD 520,804 repayable funding for a 1,400 sq ft processing building, vacuum pumping stations, sap tubing and access trails. The announced capacity increase is over 50%.",
+      "address": "199 Maple Valley Road, Strong (existing business; satellite site not disclosed)",
+      "contact": "Sarah Hubbert is listed by Ontario Maple Syrup Producers Association as Algonquin district board member. Business contact hubbertsmaple@gmail.com; 705-978-1698. Purchasing role not confirmed.",
+      "contact_source_url": "https://www.hubbertsmaple.com/contact-us"
+    },
+    {
+      "id": "mississauga-tender:prc005410",
+      "source_url": "https://mississauga.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/deabf357-fa10-4506-825e-1fd464b80278",
+      "source_project_id": "PRC005410",
+      "source_date": "2026-11-11",
+      "stage": "Open public construction management RFP",
+      "bid_deadline": "2026-12-15 14:00 EST",
+      "scope": "Construction management for Celebration Square redevelopment. CS&P Architects already selected as prime consultant. Work anticipated January through December 2028, with phased opening from fall 2028 into spring 2029. Management contract award anticipated December 2026.",
+      "address": "300 City Centre Drive, Mississauga",
+      "contact": "City procurement: purchasing@mississauga.ca; 905-615-3200 ext. 5233. Named project-specific representative not publicly established.",
+      "contact_source_url": "https://www.mississauga.ca/services-and-programs/business/doing-business-with-the-city/bid-opportunities/"
+    }
+  ],
+  "additional_sources": [
+    "https://www.unifor.org/news/all-news/brampton-assembly-plant-sale-reversal-major-step-forward",
+    "https://www.brampton.ca/EN/City-Hall/News/Pages/News-Release.aspx/1638",
+    "https://kropfindustrial.com/contact-us/",
+    "https://openaggregates.ca/company/muskoka-rock-company-ltd/",
+    "https://www.omspa.ca/board-members-with-contact-informat"
+  ]
+}
