@@ -450,7 +450,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
       <div class="lc-stats"><div><strong>{total}</strong><span>Project directory listings</span></div><div><strong>{len(groups)}</strong><span>Published project listings</span></div><div><strong>{len(dossiers)}</strong><span>With detailed research (included)</span></div><div><strong>{recent}</strong><span>Projects with milestones in the last 7 days</span></div></div><p class="lc-note">Search all published projects and tracking entries in one directory. Related briefs and detailed research are combined where identities are established. Unresolved identities remain separate rather than risking an incorrect merge. Tracking-only entries await detailed publication review.</p>
       <div class="lc-controls"><label>Search<input id="lc-search" type="search" placeholder="Company, project, equipment…"></label>
       <label>Industry<select id="lc-industry">{options([lifecycle_industry(r) for r in items] + [r["sector"] for r in dossiers] + (["Unclassified"] if tracking else []),"All industries")}</select></label>
-      <label>Location<select id="lc-location">{options([r["city"] for r in items] + [r["location"] for r in tracking] + (["Ontario"] if dossiers else []),"All Ontario")}</select></label>
+      <label>Location<select id="lc-location">{options([r["city"] for r in items] + [r["location"] for r in tracking] + [g["tracking"]["location"] for g in groups if g.get("tracking")] + (["Ontario"] if dossiers else []),"All Ontario")}</select></label>
       <label>Stage<select id="lc-stage">{options([lifecycle_stage(r) for r in items] + (["Detailed research"] if dossiers else []) + (["Tracking / verification pending"] if tracking else []),"All stages")}</select></label></div>
       <div class="lc-toolbar"><p id="lc-count" aria-live="polite">{total} project listings · {len(dossiers)} with detailed research · {len(tracking)} tracking only</p>
       <label>Sort <select id="lc-sort"><option value="recent">Latest updates first</option><option value="value">Highest reported value</option><option value="name">Company A–Z</option></select></label>
@@ -471,7 +471,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
             coord = f' data-lat="{lat}" data-lon="{lon}" data-precision="{esc(precision)}"'
         href = BASE + project_path(r)
         pid = public_ids.get(r["id"], "")
-        event = publication_events.get(r["id"])
+        event = max((publication_events[row["id"]] for row in (r, *related) if row["id"] in publication_events), key=lambda e: e["published_at"], default=None)
         freshness = (f' data-publication-kind="{esc(event["kind"])}" data-publication-at="{esc(event["published_at"])}"' if event else "")
         change = (f'<p class="lc-change"><strong>What changed:</strong> {esc(event["summary"])} · Published <time datetime="{esc(event["published_at"])}">{esc(event["published_at"][:10])}</time></p>' if event else "")
         search = " ".join([pid] + [str(r.get(k,"")) for k in ("company","title","city","scope","equipment_quantity_summary","supplier_follow_up","address")])
@@ -487,7 +487,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
         title_path = project_path(r)
         if dossier:
             search += " " + " ".join((dossier["id"], dossier["title"], dossier["sector"], dossier["markdown"]))
-            detailed_attr = ' data-detailed="true"'
+            detailed_attr = ' data-detailed="true" data-dossier-id="' + esc(dossier["id"]) + '" data-dossier-industry="' + esc(dossier["sector"]) + '"'
             title = dossier["title"]
             title_path = dossier["path"]
             extra += '<p><strong>Detailed research available · ' + esc(dossier["id"]) + '</strong> · ' + link(project_path(r), "Read latest published brief") + '</p>'
@@ -521,6 +521,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
             tracked = g["tracking"]
             result = result.replace('data-location="Ontario"', 'data-location="' + esc(tracked["location"]) + '"', 1)
             result = result.replace('data-search="', 'data-search="' + esc(tracked["id"] + " " + tracked["name"] + " " + tracked["location"] + " "), 1)
+            result = result.replace('<p class="lc-location">Ontario · ', '<p class="lc-location">' + esc(tracked["location"]) + ' · ', 1)
         return result
     return controls + '<div id="lc-cards" class="lc-cards">' + "".join(group_card(g) for g in groups) + "".join(tracking_card(r) for r in tracking) + '</div></section><script defer src="/lifecycle-dashboard.js?v=20261212-unified1"></script>'
 
