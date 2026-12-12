@@ -38,6 +38,9 @@ class MunicipalDocumentCollectorTests(unittest.TestCase):
             self.assertEqual(self.calls,[])
             self.assertEqual(len(r["municipalities"]),51)
             self.assertEqual(r["verified_projects"],0)
+            work=json.loads((Path(d)/"DOCUMENT_PERMISSION_WORKLIST.json").read_text())
+            self.assertEqual(len(work),r["registered_sources"])
+            self.assertTrue(all(not row["publication"] for row in work))
     def test_discovery_is_not_document_permission(self):
         with tempfile.TemporaryDirectory() as d:
             self.ap["orillia_documents"]["automated_document_allowed"]=False
