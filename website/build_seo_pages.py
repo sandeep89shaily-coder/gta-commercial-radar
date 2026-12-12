@@ -396,42 +396,6 @@ def lifecycle_publication_events(path, items, public_ids):
             href=BASE + project_path(eligible[event["record_id"]])) for event in latest.values()}
 
 
-# C-series candidate IDs and LC-series register IDs are separate namespaces.
-DETAILED_TO_LIFECYCLE = dict(zip(
-    ("C%03d" % n for n in range(29, 51)),
-    ("LC-161", "LC-162", "LC-163", "LC-160", "LC-165", "LC-166", "LC-167",
-     "LC-168", "LC-169", "LC-170", "LC-171", "LC-172", "LC-173", "LC-174",
-     "LC-175", "LC-176", "LC-177", "LC-178", "LC-179", "LC-180", "LC-181", "LC-182")))
-DETAILED_TO_RECORD = {"C004": "ontario-newsroom:1008391"}
-
-
-def unified_project_groups(items, public_ids, tracking, dossiers):
-    """Combine established identities, retaining all source briefs and dossier URLs."""
-    def norm(value):
-        return " ".join(re.findall(r"[a-z0-9]+", value.casefold()))
-    groups = {}
-    for row in items:
-        key = public_ids.get(row["id"]) or "record:" + row["id"]
-        groups.setdefault(key, {"rows": [], "dossier": None})["rows"].append(row)
-    pending = {row["id"]: row for row in tracking}
-    for dossier in dossiers:
-        did = dossier["id"]
-        key = DETAILED_TO_LIFECYCLE.get(did)
-        if did in DETAILED_TO_RECORD:
-            rid = DETAILED_TO_RECORD[did]
-            key = public_ids.get(rid) or "record:" + rid
-        if key not in groups and key not in pending:
-            exact = [k for k,g in groups.items() if any(
-                norm(row["title"]) == norm(dossier["title"]) for row in g["rows"])]
-            key = exact[0] if len(exact) == 1 else None
-        if key in groups and groups[key]["dossier"] is None:
-            groups[key]["dossier"] = dossier
-        else:
-            tracked = pending.pop(key, None)
-            groups[did] = {"rows": [], "dossier": dossier, "tracking": tracked}
-    return list(groups.values()), list(pending.values())
-
-
 def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=None, master_stats=None, publication_events=None, dossiers=()):
     items = lifecycle_items(rows)
     public_ids = public_ids or {}
@@ -439,27 +403,31 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
     if not items and not tracking and not dossiers:
         return "<p>No project records available yet.</p>"
     today = today or dt.datetime.now(ZoneInfo("America/Toronto")).date()
-    groups, tracking = unified_project_groups(items, public_ids, tracking, dossiers)
-    total = len(groups) + len(tracking)
-    recent = sum(any(0 <= (today - dt.date.fromisoformat(r["source_date"])).days <= 6
-                     for r in g["rows"]) for g in groups)
+    recent = sum(0 <= (today - dt.date.fromisoformat(r["source_date"])).days <= 6 for r in items)
     def options(values, label):
         return '<option value="">' + esc(label) + '</option>' + "".join(
             f'<option value="{esc(v)}">{esc(v)}</option>' for v in sorted(set(values)))
-    controls = f'''<section class="lc-dashboard" aria-label="Project directory">
-      <div class="lc-stats"><div><strong>{total}</strong><span>Project directory listings</span></div><div><strong>{len(groups)}</strong><span>Published project listings</span></div><div><strong>{len(dossiers)}</strong><span>With detailed research (included)</span></div><div><strong>{recent}</strong><span>Projects with milestones in the last 7 days</span></div></div><p class="lc-note">Search all published projects and tracking entries in one directory. Related briefs and detailed research are combined where identities are established. Unresolved identities remain separate rather than risking an incorrect merge. Tracking-only entries await detailed publication review.</p>
+    master_summary = ""
+    if master_stats is not None:
+        total, linked = master_stats
+        master_summary = (f'<p class="lc-note"><strong>{total} registered project identities</strong> · '
+                          f'{linked} linked to published lifecycle briefs. '
+                          'Published briefs can include several milestones for a project; '
+                          'the remaining identity-only entries are shown separately.</p>')
+    controls = f'''<section class="lc-dashboard" aria-label="Project directory">{master_summary}
+      <div class="lc-stats"><div><strong>{len(items) + len(dossiers)}</strong><span>Published project research records</span></div><div><strong>{len(tracking)}</strong><span>Tracking-only entries</span></div><div><strong>{len(dossiers)}</strong><span>Detailed research included in total</span></div><div><strong>{recent}</strong><span>Published briefs with milestones in the last 7 days</span></div></div><p class="lc-note">Search every published brief and detailed dossier in one directory. The published total includes both types of research records, not tracking-only entries. Some records may describe related milestones or the same underlying project.</p>
       <div class="lc-controls"><label>Search<input id="lc-search" type="search" placeholder="Company, project, equipment…"></label>
       <label>Industry<select id="lc-industry">{options([lifecycle_industry(r) for r in items] + [r["sector"] for r in dossiers] + (["Unclassified"] if tracking else []),"All industries")}</select></label>
-      <label>Location<select id="lc-location">{options([r["city"] for r in items] + [r["location"] for r in tracking] + [g["tracking"]["location"] for g in groups if g.get("tracking")] + (["Ontario"] if dossiers else []),"All Ontario")}</select></label>
+      <label>Location<select id="lc-location">{options([r["city"] for r in items] + [r["location"] for r in tracking] + (["Ontario"] if dossiers else []),"All Ontario")}</select></label>
       <label>Stage<select id="lc-stage">{options([lifecycle_stage(r) for r in items] + (["Detailed research"] if dossiers else []) + (["Tracking / verification pending"] if tracking else []),"All stages")}</select></label></div>
-      <div class="lc-toolbar"><p id="lc-count" aria-live="polite">{total} project listings · {len(dossiers)} with detailed research · {len(tracking)} tracking only</p>
+      <div class="lc-toolbar"><p id="lc-count" aria-live="polite">{len(items) + len(dossiers)} published research records · {len(tracking)} tracking-only entries</p>
       <label>Sort <select id="lc-sort"><option value="recent">Latest updates first</option><option value="value">Highest reported value</option><option value="name">Company A–Z</option></select></label>
       <div class="lc-view" role="group" aria-label="Display view"><button type="button" data-view="grid" aria-pressed="true">Grid</button><button type="button" data-view="list" aria-pressed="false">List</button><button type="button" data-view="map" aria-pressed="false">Map</button></div>
       <button type="button" id="lc-apply-search">Search projects</button><button type="button" id="lc-reset">Clear filters</button></div>
       <div id="lc-map-wrap" hidden><div id="lc-map" aria-label="Map of project briefs" role="region"></div><p id="lc-map-note" role="status"></p></div>
       <p id="lc-empty" hidden>No projects match these filters.</p>
       <noscript><p>All projects are listed below. Enable JavaScript to use filters and the map.</p></noscript>'''
-    def card(r, related=(), dossier=None):
+    def card(r):
         v,basis = lifecycle_value(r)
         value = f"CAD {v:,.0f}" if v is not None else "Value not disclosed"
         contact = lifecycle_contact(r, release_ids)
@@ -471,38 +439,21 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
             coord = f' data-lat="{lat}" data-lon="{lon}" data-precision="{esc(precision)}"'
         href = BASE + project_path(r)
         pid = public_ids.get(r["id"], "")
-        event = max((publication_events[row["id"]] for row in (r, *related) if row["id"] in publication_events), key=lambda e: e["published_at"], default=None)
+        event = publication_events.get(r["id"])
         freshness = (f' data-publication-kind="{esc(event["kind"])}" data-publication-at="{esc(event["published_at"])}"' if event else "")
         change = (f'<p class="lc-change"><strong>What changed:</strong> {esc(event["summary"])} · Published <time datetime="{esc(event["published_at"])}">{esc(event["published_at"][:10])}</time></p>' if event else "")
         search = " ".join([pid] + [str(r.get(k,"")) for k in ("company","title","city","scope","equipment_quantity_summary","supplier_follow_up","address")])
-        search += " " + " ".join(str(row.get(k, "")) for row in related
-                                for k in ("id","company","title","city","scope","equipment_quantity_summary","supplier_follow_up","address"))
-        extra = ""
-        if related:
-            extra += '<details><summary>Related published milestones</summary><ul>' + "".join(
-                '<li>' + link(project_path(row), row["title"]) + ' · ' + esc(row["source_date"]) + '</li>'
-                for row in related) + '</ul></details>'
-        detailed_attr = ""
-        title = r["company"]
-        title_path = project_path(r)
-        if dossier:
-            search += " " + " ".join((dossier["id"], dossier["title"], dossier["sector"], dossier["markdown"]))
-            detailed_attr = ' data-detailed="true" data-dossier-id="' + esc(dossier["id"]) + '" data-dossier-industry="' + esc(dossier["sector"]) + '"'
-            title = dossier["title"]
-            title_path = dossier["path"]
-            extra += '<p><strong>Detailed research available · ' + esc(dossier["id"]) + '</strong> · ' + link(project_path(r), "Read latest published brief") + '</p>'
-            href = BASE + dossier["path"]
-        return (f'<article class="lc-card" data-kind="published"{detailed_attr} data-project-id="{esc(pid)}" data-industry="{esc(lifecycle_industry(r))}" data-location="{esc(r["city"])}" data-stage="{esc(lifecycle_stage(r))}"'
+        return (f'<article class="lc-card" data-kind="published" data-project-id="{esc(pid)}" data-industry="{esc(lifecycle_industry(r))}" data-location="{esc(r["city"])}" data-stage="{esc(lifecycle_stage(r))}"'
                 f' data-date="{esc(r["source_date"])}" data-name="{esc(r["company"])}" data-value="{v if v is not None else -1}" data-search="{esc(search)}" data-href="{esc(href)}"{coord}{freshness}>'
                 f'<div class="lc-card-top"><time datetime="{esc(r["source_date"])}">{esc(r["source_date"])}</time><span class="lc-chip">{esc(lifecycle_stage(r))}</span></div>'
-                f'<h3>{link(title_path,title)}</h3><p class="lc-card-title">{esc(r["title"])}</p>'
+                f'<h3>{link(project_path(r),r["company"])}</h3><p class="lc-card-title">{esc(r["title"])}</p>'
                 f'<p class="lc-location">{esc(r["city"])} · {esc(lifecycle_industry(r))}</p><p class="lc-value" title="{esc(basis)}">{esc(value)}</p>'
                 + change + f'<p class="lc-summary">{esc(r["scope"])}</p><p class="lc-note">{"Public contact available" if has_contact else "Contact not verified"}</p>'
                 '<details><summary>Quick details</summary>'
                 f'<p><strong>Recorded stage:</strong> {esc(r.get("stage"))}</p><p><strong>Contact:</strong> {contact}</p>'
                 f'<p><strong>Next action:</strong> {esc(r.get("supplier_follow_up") or "Verify the next milestone.")}</p>'
-                + lifecycle_timeline(r) + '</details>' + extra +
-                f'<a class="lc-action" href="{esc(href)}">View {"detailed " if dossier else ""}project profile →</a></article>')
+                + lifecycle_timeline(r) + '</details>'
+                f'<a class="lc-action" href="{esc(href)}">View project profile →</a></article>')
     def tracking_card(r):
         search = " ".join((r["id"],r["name"],r["location"]))
         return (f'<article class="lc-card lc-tracking" data-kind="tracking" data-industry="Unclassified"'
@@ -512,18 +463,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
                 f'<h3>{esc(r["name"])}</h3><p class="lc-location">{esc(r["location"])}</p>'
                 '<p class="lc-note">Project identity, current status and commercial details await publication review.</p>'
                 '<details><summary>Tracking details</summary><p>This entry is part of the research register. No verified milestone, investment, contact or live procurement package is asserted here. A published brief may exist separately until identities are reconciled.</p></details></article>')
-    def group_card(g):
-        if g["rows"]:
-            ordered = sorted(g["rows"], key=lambda r: (r["source_date"], r["id"]), reverse=True)
-            return card(ordered[0], ordered[1:], g["dossier"])
-        result = render_card(g["dossier"]).replace('data-kind="dossier"', 'data-kind="published" data-detailed="true"', 1)
-        if g.get("tracking"):
-            tracked = g["tracking"]
-            result = result.replace('data-location="Ontario"', 'data-location="' + esc(tracked["location"]) + '"', 1)
-            result = result.replace('data-search="', 'data-search="' + esc(tracked["id"] + " " + tracked["name"] + " " + tracked["location"] + " "), 1)
-            result = result.replace('<p class="lc-location">Ontario · ', '<p class="lc-location">' + esc(tracked["location"]) + ' · ', 1)
-        return result
-    return controls + '<div id="lc-cards" class="lc-cards">' + "".join(group_card(g) for g in groups) + "".join(tracking_card(r) for r in tracking) + '</div></section><script defer src="/lifecycle-dashboard.js?v=20261212-unified1"></script>'
+    return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + "".join(render_card(r).replace('data-kind="dossier"', 'data-kind="published" data-detailed="true"', 1) for r in dossiers) + "".join(tracking_card(r) for r in tracking) + '</div></section><script defer src="/lifecycle-dashboard.js?v=20261212-unified3"></script>'
 
 
 def generate(out, today=None):
