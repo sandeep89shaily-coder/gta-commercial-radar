@@ -74,7 +74,7 @@
     if (view !== "map") return;
     const note = el("lc-map-note");
     const points = selected.filter(c => c.dataset.lat && c.dataset.lon);
-    note.textContent = points.length + " of " + selected.length + " matching briefs have source-reviewed map coordinates. Approximate markers do not identify exact project sites.";
+    note.textContent = points.length + " of " + selected.length + " matching projects have source-reviewed map coordinates. Approximate markers do not identify exact project sites.";
     if (!points.length) {
       markers.forEach(m => m.remove()); markers = [];
       return;
@@ -120,7 +120,7 @@
     const relevance = c => !query ? 0 : normalize(c.dataset.projectId) === query ? 4 : titleText(c) === query ? 3 : titleText(c).includes(query) ? 2 : words.every(w => titleText(c).includes(w)) ? 1 : 0;
     selected = cards.filter(c => {
       const d=c.dataset;
-      return (!industry||d.industry===industry)&&(!location||d.location===location)&&(!stage||d.stage===stage)&&words.every(w=>searchable.get(c).includes(w));
+      return (!industry||d.industry===industry)&&(!location||d.location===location)&&(!stage||(stage==="Detailed research"?d.detailed==="true":d.stage===stage))&&words.every(w=>searchable.get(c).includes(w));
     });
     const now = Date.now();
     const active = c => fresh(c.dataset.publicationKind,c.dataset.publicationAt,now);
@@ -141,8 +141,8 @@
     selected.forEach(c=>grid.appendChild(c));
     const published = selected.filter(c=>c.dataset.kind==="published").length;
     const tracked = selected.filter(c=>c.dataset.kind==="tracking").length;
-    const dossiers = selected.filter(c=>c.dataset.kind==="dossier").length;
-    el("lc-count").textContent = published + " published briefs · " + dossiers + " detailed dossiers · " + tracked + " tracked entries match";
+    const dossiers = selected.filter(c=>c.dataset.detailed==="true").length;
+    el("lc-count").textContent = selected.length + " project listings match · " + dossiers + " with detailed research · " + tracked + " tracking only";
     el("lc-empty").hidden=selected.length!==0;
     grid.hidden=view==="map";
     grid.classList.toggle("lc-list",view==="list");
