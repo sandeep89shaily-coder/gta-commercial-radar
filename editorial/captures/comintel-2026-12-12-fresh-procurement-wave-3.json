@@ -1,0 +1,246 @@
+{
+  "capture_type": "Independent factual review of issuer tender notices, original platform publication dates and public professional contact channels; no bid documents reproduced.",
+  "captured_at": "2026-12-12T14:49:19.650Z",
+  "records": [
+    {
+      "record_id": "quintewest-tender:26-47",
+      "source_url": "https://quintewest.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/9d925ab4-9f8d-440e-9c5d-01e72d4799a9",
+      "observations": "Purchase and delivery of one new electric ice resurfacer. Questions close December 22 at noon. Battery, charger, performance and delivery requirements are in the specifications; no model or budget disclosed.",
+      "reviewed_claims": {
+        "source_url": "https://quintewest.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/9d925ab4-9f8d-440e-9c5d-01e72d4799a9",
+        "source_project_id": "26-47",
+        "address": "Municipal recreation facility; delivery location in bid documents",
+        "scope": "Purchase and delivery of one new electric ice resurfacer. Questions close December 22 at noon. Battery, charger, performance and delivery requirements are in the specifications; no model or budget disclosed.",
+        "source_date": "2026-12-11",
+        "date_basis": "Original issuer publication date; open notice checked December 12, 2026.",
+        "stage": "Open public equipment quotation",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://quintewest.ca/council-city-administration/bids-tenders/",
+      "related_source_urls": []
+    },
+    {
+      "record_id": "cdsb-tender:rfq-housing-2026-01",
+      "source_url": "https://cdsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/4d94f6d1-0332-44f7-aabf-2d7e4fb3dc51",
+      "observations": "Housing maintenance requires a new 50 HP hydrostatic tractor, heated cab, loader bucket with reinforced steel edge and 72-inch three-point snow blower. Registration closes December 28 at 9 a.m.; questions December 15 noon. Issuer states no participation or document fee.",
+      "reviewed_claims": {
+        "source_url": "https://cdsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/4d94f6d1-0332-44f7-aabf-2d7e4fb3dc51",
+        "source_project_id": "RFQ-Housing 2026-01",
+        "address": "Moosonee local housing corporation",
+        "scope": "Housing maintenance requires a new 50 HP hydrostatic tractor, heated cab, loader bucket with reinforced steel edge and 72-inch three-point snow blower. Registration closes December 28 at 9 a.m.; questions December 15 noon. Issuer states no participation or document fee.",
+        "source_date": "2026-12-10",
+        "date_basis": "Original issuer publication date; open notice checked December 12, 2026.",
+        "stage": "Open public equipment quotation",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://cdsb.care/procurement/",
+      "related_source_urls": []
+    },
+    {
+      "record_id": "newmarket-tender:rfp-2026-201",
+      "source_url": "https://newmarket.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/f970e5a3-2763-4957-b2da-32a056cdc581",
+      "observations": "Supply, delivery and servicing of portable toilets over an advertised 60-month duration. Questions close January 5 noon. Issuer document fee CAD 100.11; locations, service frequency and guaranteed volumes not disclosed in public summary.",
+      "reviewed_claims": {
+        "source_url": "https://newmarket.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/f970e5a3-2763-4957-b2da-32a056cdc581",
+        "source_project_id": "RFP-2026-201",
+        "address": "Municipal locations in bid documents",
+        "scope": "Supply, delivery and servicing of portable toilets over an advertised 60-month duration. Questions close January 5 noon. Issuer document fee CAD 100.11; locations, service frequency and guaranteed volumes not disclosed in public summary.",
+        "source_date": "2026-12-10",
+        "date_basis": "Original issuer publication date; open notice checked December 12, 2026.",
+        "stage": "Open public services RFP",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.newmarket.ca/business-development/procurement",
+      "related_source_urls": []
+    },
+    {
+      "record_id": "yrdsb-tender:27r204",
+      "source_url": "https://yrdsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/80003f0f-686b-4cd9-8b02-fcae4946e10b",
+      "observations": "Lead agency YRDSB seeks one or more vendors for as-needed plumbing supplies for both boards' maintenance operations. Questions January 13 at 4 p.m. No guaranteed quantities or award value in public summary.",
+      "reviewed_claims": {
+        "source_url": "https://yrdsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/80003f0f-686b-4cd9-8b02-fcae4946e10b",
+        "source_project_id": "27R204",
+        "address": "Participating board maintenance departments",
+        "scope": "Lead agency YRDSB seeks one or more vendors for as-needed plumbing supplies for both boards' maintenance operations. Questions January 13 at 4 p.m. No guaranteed quantities or award value in public summary.",
+        "source_date": "2026-12-10",
+        "date_basis": "Official issuer platform's publication index; individual open notice checked December 12, 2026.",
+        "stage": "Open public goods RFP",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www2.yrdsb.ca/about-us/departments",
+      "related_source_urls": [
+        "https://opportunities.bidsandtenders.com/?dir=DESC&page=1&pageSize=50&sort=UtcPublishDate&status=Open"
+      ]
+    },
+    {
+      "record_id": "prescott-russell-tender:001-27-g",
+      "source_url": "https://prescott-russell.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/e337b43c-22fd-469a-9cdc-d3c621e9c740",
+      "observations": "Annual plumbing services contract. Questions close December 21 at noon. Exact locations, rates and service requirements are not stated in the public notice.",
+      "reviewed_claims": {
+        "source_url": "https://prescott-russell.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/e337b43c-22fd-469a-9cdc-d3c621e9c740",
+        "source_project_id": "001-27-G",
+        "address": "County facilities; exact sites in tender",
+        "scope": "Annual plumbing services contract. Questions close December 21 at noon. Exact locations, rates and service requirements are not stated in the public notice.",
+        "source_date": "2026-12-10",
+        "date_basis": "Official issuer platform's publication index; individual open notice checked December 12, 2026.",
+        "stage": "Open public services tender",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://prescott-russell.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/e337b43c-22fd-469a-9cdc-d3c621e9c740",
+      "related_source_urls": [
+        "https://opportunities.bidsandtenders.com/?dir=DESC&page=1&pageSize=50&sort=UtcPublishDate&status=Open"
+      ]
+    },
+    {
+      "record_id": "burlington-tender:rft-26-343",
+      "source_url": "https://burlington.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/73711475-64dd-49c3-b4a5-1ac8c7fbffc1",
+      "observations": "Emergency securing services on an on-demand basis for an advertised 60 months. Public categories include fencing, property maintenance and security. Questions close January 4 noon. Issuer fee CAD 70.80 plus portal participation requirements; quantities and callout times not public.",
+      "reviewed_claims": {
+        "source_url": "https://burlington.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/73711475-64dd-49c3-b4a5-1ac8c7fbffc1",
+        "source_project_id": "RFT-26-343",
+        "address": "Municipal building and property locations",
+        "scope": "Emergency securing services on an on-demand basis for an advertised 60 months. Public categories include fencing, property maintenance and security. Questions close January 4 noon. Issuer fee CAD 70.80 plus portal participation requirements; quantities and callout times not public.",
+        "source_date": "2026-12-10",
+        "date_basis": "Original issuer publication date; open notice checked December 12, 2026.",
+        "stage": "Open public services tender",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.burlington.ca/business-in-burlington/bid-opportunities/",
+      "related_source_urls": []
+    },
+    {
+      "record_id": "brampton-tender:t2026-294",
+      "source_url": "https://brampton.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/33b50fef-a0b6-4a83-bb1a-1c83b70530e2",
+      "observations": "Supply, delivery and training for SCBA and related components. Title and description specify one year, while portal duration field says 36 months; confirm actual contract term in documents. Questions January 5 noon. Model, quantities and standards not stated publicly.",
+      "reviewed_claims": {
+        "source_url": "https://brampton.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/33b50fef-a0b6-4a83-bb1a-1c83b70530e2",
+        "source_project_id": "T2026-294",
+        "address": "City fire services; exact delivery sites in tender",
+        "scope": "Supply, delivery and training for SCBA and related components. Title and description specify one year, while portal duration field says 36 months; confirm actual contract term in documents. Questions January 5 noon. Model, quantities and standards not stated publicly.",
+        "source_date": "2026-12-10",
+        "date_basis": "Original issuer publication date; open notice checked December 12, 2026.",
+        "stage": "Open public goods tender",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.brampton.ca/EN/Business/Doing-Business-with-the-City/pages/understanding-procurement.aspx",
+      "related_source_urls": []
+    },
+    {
+      "record_id": "mpac-tender:rfp-1354-2026",
+      "source_url": "https://mpac.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/848ad89f-fa40-44c0-b1ab-9c47495a3c21",
+      "observations": "36-month service requirement covering planned maintenance and first-response support for UPS, air conditioning, fire detection and suppression, fire panel and sprinkler systems at headquarters and data centre. Appendices I and II define service frequencies and equipment. Questions January 7 at 2 p.m.",
+      "reviewed_claims": {
+        "source_url": "https://mpac.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/848ad89f-fa40-44c0-b1ab-9c47495a3c21",
+        "source_project_id": "RFP-1354-2026",
+        "address": "1340 Pickering Parkway",
+        "scope": "36-month service requirement covering planned maintenance and first-response support for UPS, air conditioning, fire detection and suppression, fire panel and sprinkler systems at headquarters and data centre. Appendices I and II define service frequencies and equipment. Questions January 7 at 2 p.m.",
+        "source_date": "2026-12-10",
+        "date_basis": "Official issuer platform's publication index; individual open notice checked December 12, 2026.",
+        "stage": "Open public maintenance RFP",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.mpac.ca/en/AboutUs/Policies/BecomeMPACsupplier",
+      "related_source_urls": [
+        "https://opportunities.bidsandtenders.com/?dir=DESC&page=1&pageSize=50&sort=UtcPublishDate&status=Open"
+      ]
+    },
+    {
+      "record_id": "mississauga-tender:prc005633",
+      "source_url": "https://mississauga.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/42443901-c9a3-415c-b479-fd023c4cb963",
+      "observations": "Three-phase management of an operational municipal yard renewal. Issuer construction budget CAD 7.5M excluding management fee and HST. Scope includes removal/replacement of four underground fuel tanks, fuel management and pumping/electrical infrastructure, replacement of two salt domes with a coverall structure, prefab operations hub, EV charging and pavement/curb renewal. Stormwater work is potential. Preconstruction expected March 1, 2027; construction April 1; substantial completion September 30, 2028. Questions January 8 noon. Separate trades are to be tendered by selected construction manager, not open under this RFP.",
+      "reviewed_claims": {
+        "source_url": "https://mississauga.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/42443901-c9a3-415c-b479-fd023c4cb963",
+        "source_project_id": "PRC005633",
+        "address": "2167 Royal Windsor Drive",
+        "scope": "Three-phase management of an operational municipal yard renewal. Issuer construction budget CAD 7.5M excluding management fee and HST. Scope includes removal/replacement of four underground fuel tanks, fuel management and pumping/electrical infrastructure, replacement of two salt domes with a coverall structure, prefab operations hub, EV charging and pavement/curb renewal. Stormwater work is potential. Preconstruction expected March 1, 2027; construction April 1; substantial completion September 30, 2028. Questions January 8 noon. Separate trades are to be tendered by selected construction manager, not open under this RFP.",
+        "source_date": "2026-12-10",
+        "date_basis": "Original issuer publication date; open notice checked December 12, 2026.",
+        "stage": "Open public construction management RFP",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.mississauga.ca/services-and-programs/business/doing-business-with-the-city/bid-opportunities/",
+      "related_source_urls": []
+    },
+    {
+      "record_id": "markham-tender:228-q-26",
+      "source_url": "https://markham.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/103a9e7b-cbac-4a29-96b5-a6135dd59484",
+      "observations": "Wet-well cleaning and vacuum truck services at multiple sewage pumping stations. Questions close January 5 at 5 p.m. CAD 25 document fee plus portal participation requirements. Detailed station list, waste volumes and service frequency not in public summary.",
+      "reviewed_claims": {
+        "source_url": "https://markham.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/103a9e7b-cbac-4a29-96b5-a6135dd59484",
+        "source_project_id": "228-Q-26",
+        "address": "Various city sewage pumping stations",
+        "scope": "Wet-well cleaning and vacuum truck services at multiple sewage pumping stations. Questions close January 5 at 5 p.m. CAD 25 document fee plus portal participation requirements. Detailed station list, waste volumes and service frequency not in public summary.",
+        "source_date": "2026-12-10",
+        "date_basis": "Original issuer publication date; open notice checked December 12, 2026.",
+        "stage": "Open public services RFQ",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://markham.bidsandtenders.ca/Module/Tenders/",
+      "related_source_urls": []
+    },
+    {
+      "record_id": "mississauga-tender:prc005423",
+      "source_url": "https://mississauga.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/fd0e1514-a91e-4574-bec5-cb8ac8e45efa",
+      "observations": "Control of invasive species during 2027–2028 with two optional one-year extensions for 2029 and 2030. Questions January 8 noon. Detailed species, locations, methods and quantities in Appendix C; no guaranteed volume established.",
+      "reviewed_claims": {
+        "source_url": "https://mississauga.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/fd0e1514-a91e-4574-bec5-cb8ac8e45efa",
+        "source_project_id": "PRC005423",
+        "address": "City locations defined in scope appendix",
+        "scope": "Control of invasive species during 2027–2028 with two optional one-year extensions for 2029 and 2030. Questions January 8 noon. Detailed species, locations, methods and quantities in Appendix C; no guaranteed volume established.",
+        "source_date": "2026-12-10",
+        "date_basis": "Original issuer publication date; open notice checked December 12, 2026.",
+        "stage": "Open public environmental services RFP",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.mississauga.ca/services-and-programs/business/doing-business-with-the-city/bid-opportunities/",
+      "related_source_urls": []
+    },
+    {
+      "record_id": "onitconstruction-tender:on2026-lrfthm",
+      "source_url": "https://onitconstruction.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/fd500b45-c124-4f49-a66e-cabfdd89373d",
+      "observations": "ONIT is retained as construction manager for a heritage church adaptive reuse and new six-storey supportive-housing building (30 units, capacity up to 45 residents). Package covers fabrication, supply and installation of hollow metal doors, frames, windows and associated hardware. Public description contains a stray framing/drywall reference; confirm scope against drawings and bid documents. Questions December 18 at 5 p.m.",
+      "reviewed_claims": {
+        "source_url": "https://onitconstruction.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/fd500b45-c124-4f49-a66e-cabfdd89373d",
+        "source_project_id": "ON2026-LRFTHM",
+        "address": "922 Main Street East",
+        "scope": "ONIT is retained as construction manager for a heritage church adaptive reuse and new six-storey supportive-housing building (30 units, capacity up to 45 residents). Package covers fabrication, supply and installation of hollow metal doors, frames, windows and associated hardware. Public description contains a stray framing/drywall reference; confirm scope against drawings and bid documents. Questions December 18 at 5 p.m.",
+        "source_date": "2026-12-10",
+        "date_basis": "Original issuer publication date; open notice checked December 12, 2026.",
+        "stage": "Open advertised trade contractor tender; qualified bidders",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://onitconstruction.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/fd500b45-c124-4f49-a66e-cabfdd89373d",
+      "related_source_urls": []
+    },
+    {
+      "record_id": "onitconstruction-tender:on2026-lrftag",
+      "source_url": "https://onitconstruction.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/0aab5c6c-9ca8-4e73-8aca-b351fc506d01",
+      "observations": "Separate glazing package for Luso's 30-unit heritage conversion and six-storey supportive-housing addition. ONIT is the construction manager and requests qualified contractors for aluminum frames, windows, doors, glazing units, sealants and related components. Questions December 18 at 5 p.m. Quantities and performance requirements in tender documents.",
+      "reviewed_claims": {
+        "source_url": "https://onitconstruction.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/0aab5c6c-9ca8-4e73-8aca-b351fc506d01",
+        "source_project_id": "ON2026-LRFTAG",
+        "address": "922 Main Street East",
+        "scope": "Separate glazing package for Luso's 30-unit heritage conversion and six-storey supportive-housing addition. ONIT is the construction manager and requests qualified contractors for aluminum frames, windows, doors, glazing units, sealants and related components. Questions December 18 at 5 p.m. Quantities and performance requirements in tender documents.",
+        "source_date": "2026-12-10",
+        "date_basis": "Original issuer publication date; open notice checked December 12, 2026.",
+        "stage": "Open advertised trade contractor tender; qualified bidders",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://onitconstruction.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/0aab5c6c-9ca8-4e73-8aca-b351fc506d01",
+      "related_source_urls": []
+    }
+  ]
+}
