@@ -1,0 +1,423 @@
+{
+  "as_of": "2026-12-07",
+  "scope": "17 existing transit and institutional IDs reviewed against prior audit and official December/November pipelines; no new IDs.",
+  "publication": false,
+  "entries": [
+    {
+      "id": "LC-101",
+      "name": "Yonge North stations rail systems",
+      "stage": "Restricted RFP closed August 2026; alliances pending",
+      "findings": [
+        "December 1 pipeline confirms award TBD; November IO estimates design/construction >CAD4b and Jan–Mar 2027 alliance agreements, not final construction awards.",
+        "Three separately competed packages: underground construction, surface construction and design/systems integration."
+      ],
+      "sources": [
+        "https://assets.metrolinx.com/image/upload/v1796151847/Documents/Metrolinx/Procurement_Pipeline_-_Construction_Delivery_Professional_Support_Services_for_Rapid_Transit_and_GO_UP_26_27.pdf",
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://www.infrastructureontario.ca/en/news-and-media/news/yonge-north-subway-extension-stations-rail-and-systems/request-for-proposals-issued-shortlisted-teams-yonge-north-subway-extension-stations-rail-systems-contract/"
+      ],
+      "next_action": "Monitor separate successful proponents and subsequent trade procurements.",
+      "shortlisted_not_awarded": {
+        "underground": [
+          "Trillium Construction Partners (Acciona, Amico)",
+          "NorthLine Partners (Flatiron Dragados, Green Infrastructure Partners)",
+          "CrossTransit (Ferrovial, VINCI)",
+          "NExTA (Aecon, Pomerleau, FCC)"
+        ],
+        "surface": [
+          "Kenaidan Murphy JV",
+          "NorthLine Partners",
+          "NExTA",
+          "True North Corridor Alliance (Ledcor, Bird)"
+        ],
+        "design_systems": [
+          "NorthOne (Arup, Hatch, Egis)",
+          "NovaNorth (AtkinsRéalis, NORR, CIMA)",
+          "WSP–AECOM"
+        ]
+      },
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-107",
+      "name": "OPP modernization phase 3 part 1",
+      "stage": "Restricted prime RFP; selection expected spring 2027",
+      "findings": [
+        "March 26 RFP and November forecast reconfirmed; three bidding teams, none verified awarded. Design/construction range CAD500m–1b."
+      ],
+      "sources": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://www.infrastructureontario.ca/en/news-and-media/news/opp-modernization-phase-3/request-for-proposals-issued-part-1-opp-modernization-phase-3/"
+      ],
+      "next_action": "Track official selection and general trade procurement.",
+      "shortlisted_not_awarded": [
+        "Amico Secure Ontario (Amico, Tom Jones, WZMH)",
+        "Bird Capital (Bird, NORR)",
+        "Ledcor OPP (Ledcor, DIALOG)"
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-108",
+      "name": "MECP MLITSD science facility Oakville",
+      "stage": "Restricted DBFM RFP issued September 10",
+      "findings": [
+        "Official bidder roles reconfirmed; late winter 2027 selection anticipated, Q4 2027 contract execution forecast. Thirty-year maintenance model; CAD200–499m design/construction range."
+      ],
+      "sources": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://www-prod.infrastructureontario.ca/en/news-and-media/news/mecp-mlitsd-science-facility-complex/request-for-proposals-issued-for-new-science-facility-complex/",
+        "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/mecp-mlitsd-science-facility-complex/"
+      ],
+      "next_action": "Monitor prime selection; future lab HVAC and utility needs not open orders.",
+      "shortlisted_not_awarded": [
+        {
+          "team": "Fengate PCL",
+          "construction": "PCL",
+          "design": "Parkin",
+          "facilities": "Honeywell"
+        },
+        {
+          "team": "Amico",
+          "construction": "Amico/Allyant",
+          "design": "HOK/WSP",
+          "facilities": "Dexterra"
+        },
+        {
+          "team": "Plenary/EBC",
+          "construction": "EBC/Plan Group",
+          "design": "DIALOG/Bouthillette Parizeau/HIDI",
+          "facilities": "Equans"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-109",
+      "name": "Brockville correctional complex",
+      "stage": "RFQ issued; construction award not found",
+      "findings": [
+        "Newly retrieved official project page names Architecture49 and Parkin Architects as architects of record. CAD500m–1b cost range; Q3 2027 forecast execution. RFP issue remains unconfirmed."
+      ],
+      "sources": [
+        "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/brockville-correctional-complex-st-lawrence-valley-correctional-and-treatment-centre/",
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "next_action": "Verify subsequent RFP and general construction trade procurement.",
+      "contacts": [
+        {
+          "organization": "Architecture49",
+          "role": "Architect general contact",
+          "url": "https://architecture49.com/en/contact/"
+        },
+        {
+          "organization": "Parkin",
+          "role": "Architect general contact",
+          "url": "https://parkin.ca/contact/"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-110",
+      "name": "Ontario Place administration and maintenance complex",
+      "stage": "Stage-gate RFP; selection not verified",
+      "findings": [
+        "April 24 announcement confirms two-stage process; July 2026 RFP milestone in market table. Forecast Q3 2027 execution and under CAD200m design/construction."
+      ],
+      "sources": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://www.infrastructureontario.ca/en/news-and-media/news/ontario-place-revitalization/request-for-proposals-issued-for-new-administrative-and-maintenance-building-and-opp-detachment-as-part-of-the-ontario-place-revitalization-project/"
+      ],
+      "next_action": "Check original MERX status; distinguish from public realm LC-145.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-119",
+      "name": "OPP modernization phase 3 part 2",
+      "stage": "Pre-procurement",
+      "findings": [
+        "November IO table explicitly confirms RFQ Q1 2027, RFP Q3 2027, execution Q3 2028; design procurement awarded but consultant unidentified. CAD500m–1b estimate."
+      ],
+      "sources": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "next_action": "Track separate RFQ; do not reuse Part 1 bidders.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-120",
+      "name": "Eastern Ontario correctional complex",
+      "stage": "Pre-procurement",
+      "findings": [
+        "November IO market table specifies DBF (prior project page DBFM description discrepancy retained), design procurement awarded, RFQ Q2 2028, RFP Q4 2028, execution Q4 2029; CAD500m–1b estimate."
+      ],
+      "sources": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/eastern-ontario-correctional-complex/"
+      ],
+      "next_action": "Confirm delivery-model discrepancy and design consultant.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-121",
+      "name": "St Thomas OPP complex",
+      "stage": "Pre-procurement",
+      "findings": [
+        "November market table confirms design procurement awarded, CCDC2 delivery and under CAD100m estimate; RFQ/RFP dates TBD. No design firm independently verified."
+      ],
+      "sources": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "next_action": "Identify awarded architect and actual construction solicitation.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-122",
+      "name": "Eglinton Crosstown West airport segment",
+      "stage": "Planning only",
+      "findings": [
+        "Metrolinx confirms Renforth–Pearson link remains potential; up to three additional stations. Existing 9.2 km extension distinct; no airport segment award."
+      ],
+      "sources": [
+        "https://www.metrolinx.com/en/projects-and-programs/eglinton-crosstown-west-extension",
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "next_action": "Track GTAA/Metrolinx approval and future procurement.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-123",
+      "name": "Hamilton LRT Package 2",
+      "stage": "Upcoming, publication TBD",
+      "findings": [
+        "December 1 Metrolinx pipeline gives CAD1b–5b estimate; contracting model and publication date TBD. Package 1 Aecon-led Hamilton Transit Alliance separate; utility investigation notices not package 2 award."
+      ],
+      "sources": [
+        "https://assets.metrolinx.com/image/upload/v1796151847/Documents/Metrolinx/Procurement_Pipeline_-_Construction_Delivery_Professional_Support_Services_for_Rapid_Transit_and_GO_UP_26_27.pdf",
+        "https://www.metrolinx.com/en/projects-and-programs/hamilton-lrt/faqs",
+        "https://www.metrolinx.com/en/projects-and-programs/hamilton-lrt/notices"
+      ],
+      "next_action": "Track rail systems and storage/maintenance facility package RFQ.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-124",
+      "name": "Sheppard East extension",
+      "stage": "Initial business case",
+      "findings": [
+        "Metrolinx current page confirms planning stage; no construction or procurement decision. East and west alternatives considered; permanent ID only for east extension."
+      ],
+      "sources": [
+        "https://www.metrolinx.com/en/projects-and-programs/sheppard-extension",
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "next_action": "Track business case and scope selection.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-138",
+      "name": "Halton courthouse",
+      "stage": "Planning; design RFP reported by secondary sources",
+      "findings": [
+        "Secondary listings agree Jan 26 2027 close for PDC services, posted Nov 25; primary MERX blocked. IO market table confirms Oakville location, DBFM model and Q4 2026 design procurement forecast, not actual live notice."
+      ],
+      "sources": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+        "https://civiciq.com/public-rfp/infrastructure-ontario-pdc-services-for-new-halton-region-courthouse-rfp-2027",
+        "https://www.biddingsource.com/tenders/10661735"
+      ],
+      "next_action": "Verify official notice and addenda before publication as live.",
+      "reported_deadline": "2027-01-26",
+      "verification_hold": true,
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-139",
+      "name": "Emergency preparedness headquarters",
+      "stage": "Planning; functional programming awarded",
+      "findings": [
+        "Ontario primary release explicitly names WZMH Architects; November IO confirms Toronto, DBB model, construction milestones TBD."
+      ],
+      "sources": [
+        "https://news.ontario.ca/en/release/1006831/ontario-building-new-emergency-preparedness-and-response-headquarters-future-home-of-ontario-corps",
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "next_action": "Track design completion and official construction tender.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-140",
+      "name": "OPP Academy",
+      "stage": "Planning; PDC in market per November table",
+      "findings": [
+        "IO confirms Orillia and DBF model. Earlier secondary closed-date claim not independently established; no designer or live notice verified."
+      ],
+      "sources": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "next_action": "Verify actual PDC award and subsequent prime procurement.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-141",
+      "name": "Ontario Police College",
+      "stage": "Planning",
+      "findings": [
+        "November table retains planning only; no new design award or procurement date. Earlier combined funding must not be allocated twice."
+      ],
+      "sources": [
+        "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+      ],
+      "next_action": "Track standalone scope and procurement.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-145",
+      "name": "Ontario Place public realm",
+      "stage": "Construction management awarded July 17",
+      "findings": [
+        "EllisDon Civil confirmed. Final programme price contingent on finalized subcontract and major supply prices; target summer 2030. This is evidence of planned subcontract procurement, not a live bid today."
+      ],
+      "sources": [
+        "https://www.infrastructureontario.ca/en/news-and-media/news/ontario-place-revitalization/contract-awarded-for-public-realm-ontario-place-redevelopment/"
+      ],
+      "next_action": "Check project-specific trade invitations.",
+      "contacts": [
+        {
+          "organization": "EllisDon",
+          "role": "General subcontractor registration",
+          "url": "https://www.ellisdon.com/subcontractors-and-bid-list"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-147",
+      "name": "Quinte detention expansion",
+      "stage": "Fixed-price award October 26",
+      "findings": [
+        "CAD178m EBC contract reconfirmed; current mobilization/remaining trade orders unverified."
+      ],
+      "sources": [
+        "https://www-prod.infrastructureontario.ca/en/news-and-media/news/quinte-detention-centre-expansion/contract-awarded-for-quinte-detention-centre-expansion-project/",
+        "https://www.ebcinc.com/en/contact-us/"
+      ],
+      "next_action": "Check actual construction start and general MEP subcontract awards.",
+      "contacts": [
+        {
+          "organization": "EBC Toronto",
+          "email": "ebc-toronto@ebcinc.com",
+          "role": "Corporate referral, not named purchaser"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    }
+  ],
+  "supplementary_discovery": {
+    "status": "CANDIDATES_ONLY_NOT_REGISTERED_OR_DEDUPLICATED",
+    "source": "https://assets.metrolinx.com/image/upload/v1796151847/Documents/Metrolinx/Procurement_Pipeline_-_Construction_Delivery_Professional_Support_Services_for_Rapid_Transit_and_GO_UP_26_27.pdf",
+    "rail": [
+      {
+        "name": "Mount Pleasant GO",
+        "range_cad": "5–19m",
+        "publication": "TBD"
+      },
+      {
+        "name": "Georgetown GO",
+        "range_cad": "50–199m",
+        "publication": "TBD"
+      },
+      {
+        "name": "Guelph subdivision",
+        "range_cad": "50–199m",
+        "prequalification": "SQ-2023-CCPC-159"
+      },
+      {
+        "name": "Acton rail",
+        "range_cad": "20–49m",
+        "prequalification": "SQ-2023-CCPC-159"
+      },
+      {
+        "name": "Lakeshore West station renovations",
+        "range_cad": "20–49m",
+        "publication": "Q3 2027"
+      }
+    ],
+    "subcontract_routes": [
+      {
+        "project": "GO Expansion On-Corridor",
+        "email": "procurement@onxpress.com"
+      },
+      {
+        "project": "Bowmanville rail extension",
+        "email": "procurement@bcpgp.com"
+      },
+      {
+        "project": "Union Station enhancement",
+        "email": "VendorParticipation.USEP@kiewit.com"
+      },
+      {
+        "project": "East Harbour",
+        "email": "EHTH_Commercial@AtkinsRealis.com"
+      }
+    ],
+    "capital_repairs": {
+      "source": "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+      "total": 141,
+      "target": "March 2027",
+      "categories": {
+        "roof": 65,
+        "hvac": 23,
+        "sanitary_waste": 16,
+        "exterior_walls_windows": 14,
+        "electrical": 12,
+        "other": 11
+      },
+      "regions": {
+        "central": 16,
+        "east": 59,
+        "north": 17,
+        "southwest": 49
+      },
+      "contacts": [
+        {
+          "organization": "BGIS",
+          "email": "ioprocurement@bgis.com",
+          "status": "VOR prequalification always open"
+        },
+        {
+          "organization": "Colliers Project Leaders",
+          "email": "copl-ioprocurement@colliersprojectleaders.com",
+          "status": "VOR refresh spring 2027; inquiries accepted now"
+        }
+      ],
+      "note": "Programme counts not individual tenders; identify and deduplicate individual projects before adding to lifecycle."
+    }
+  },
+  "general_routes": {
+    "metrolinx": "vendors@metrolinx.com",
+    "official_pipeline": "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline",
+    "bid_portal": "https://www.metrolinx.merx.com/"
+  },
+  "limitations": [
+    "No additional project-specific live tender or individual buyer verified; MERX blocked. Some entries reconfirm old evidence. No direct contact outreach or production deployment."
+  ]
+}

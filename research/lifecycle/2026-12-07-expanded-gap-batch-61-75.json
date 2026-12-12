@@ -1,0 +1,463 @@
+{
+  "review_date": "2026-12-07",
+  "scope": "LC-163–177; seven selected repository files reviewed first. Nine incremental research records and six references to existing detailed investigations. Sources accessed this turn for new findings; prior figures expressly labeled. Full archive reconciliation not performed.",
+  "publication": false,
+  "status": "PARTIAL_COMMERCIAL_VALIDATION",
+  "limitations": "No open project-specific RFQ or individual capital purchasing authority verified. Historical awards and estimated cost less expenditure are not available purchasing budgets. Contact roles distinguished. No outreach.",
+  "projects": [
+    {
+      "id": "LC-163",
+      "name": "Simcoe Battery Project",
+      "location": "Norfolk County near Simcoe",
+      "capacity_mw": 150,
+      "energy_mwh": 1200,
+      "stage": "20-year IESO storage agreement executed per July 28 2026 Aecon release; 2030 commercial operation target.",
+      "participants": [
+        "NRStor",
+        "Aecon Concessions",
+        "Six Nations of the Grand River Development Corporation",
+        "Mississaugas of the Credit Business Corporation",
+        "Sitka Power"
+      ],
+      "awards": [
+        {
+          "company": "Aecon",
+          "scope": "Named exclusive intended balance-of-plant EPC provider",
+          "status": "EPC agreement expected to be finalized as of July release, not confirmed executed"
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Fariha Husain",
+          "role": "NRStor Director of Project Development; project inquiries, not verified purchasing authority",
+          "email": "fhusain@nrstor.com",
+          "phone": null
+        },
+        {
+          "organization": "Aecon",
+          "role": "Supplier onboarding information",
+          "url": "https://www.aecon.com/resources"
+        }
+      ],
+      "potential_unverified": [
+        "Battery integration",
+        "Electrical balance of plant",
+        "Thermal management",
+        "Civil works",
+        "Fire protection",
+        "Commissioning"
+      ],
+      "sources": [
+        "https://www.aecon.com/press-room/news/2026/07/28/simcoe-battery-energy-storage",
+        "https://nrstor.com/simcoe-battery-project/",
+        "https://www.aecon.com/resources"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-164",
+      "name": "Pickering refurbishment",
+      "existing_files": [
+        "research/lifecycle/2026-12-02-energy-mining-deep-research.json",
+        "research/lifecycle/2026-12-07-procurement-enrichment-batch-2.json",
+        "research/lifecycle/2026-12-07-lifecycle-batch-3.json"
+      ],
+      "disposition": "REUSE_EXISTING_NO_NEW_INVESTIGATION",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-165",
+      "name": "Darlington New Nuclear",
+      "existing_files": [
+        "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json",
+        "research/lifecycle/2026-12-07-procurement-enrichment-batch-2.json",
+        "research/lifecycle/2026-12-07-industrial-infrastructure-batch-2.json"
+      ],
+      "disposition": "REUSE_EXISTING_NO_NEW_INVESTIGATION",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-166",
+      "name": "Napanee Generating Station expansion",
+      "location": "Greater Napanee",
+      "stage": "Owner describes up to 405 MW simple-cycle output; federal project description uses 430 MW. Do not conflate capacity definitions. Prior repository Q3 audit records installation of turbine, generator and two transformers; not independently rechecked in this pass. Target 2028 per prior audit.",
+      "documented_scope": [
+        "Gas turbine generator",
+        "Step-up transformer",
+        "Grid connection",
+        "Natural gas and ancillary systems"
+      ],
+      "contacts": [
+        {
+          "organization": "Atura Power",
+          "role": "Corporate supplier information",
+          "url": "https://www.aturapower.com/suppliers/"
+        }
+      ],
+      "potential_unverified": [
+        "Commissioning",
+        "Electrical testing",
+        "Maintenance and spares",
+        "Ancillary equipment"
+      ],
+      "sources": [
+        "https://www.aturapower.com/our-projects/natural-gas/napanee-generating-station-expansion/",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90628?culture=en-CA",
+        "https://www.aturapower.com/suppliers/"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-167",
+      "name": "Niagara Hydrogen Centre",
+      "location": "2900 Whirlpool Road, Niagara Falls",
+      "stage": "Construction contract substantially performed July 16 2026; certificate published October 5. Commercial operation not established; classify as commissioning/service follow-up. Prior audit targets 2027; timing not independently revalidated.",
+      "awards": [
+        {
+          "company": "PCL Industrial Constructors",
+          "scope": "Construction contract identified in certificate"
+        },
+        {
+          "company": "Cummins",
+          "scope": "20 MW PEM electrolyzer selected in 2022; Mississauga manufacturing announced; not a new order"
+        },
+        {
+          "company": "CEM Engineering",
+          "scope": "Engineering project portfolio identifies participation"
+        }
+      ],
+      "contacts": [
+        {
+          "organization": "Atura Power",
+          "role": "Corporate supplier information",
+          "url": "https://www.aturapower.com/suppliers/"
+        }
+      ],
+      "potential_unverified": [
+        "Electrolyzer servicing",
+        "Instrumentation",
+        "Water treatment",
+        "Commissioning",
+        "Maintenance"
+      ],
+      "sources": [
+        "https://canada.constructconnect.com/dcn/certificates-and-notices/DFDC5317-5238-4710-B153-56045C969952",
+        "https://www.aturapower.com/news/atura-power-selects-electrolyzer-manufacturer/",
+        "https://cemeng.ca/portfolio-items/niagara-hydrogen-centre/",
+        "https://www.aturapower.com/our-projects/hydrogen/niagara-hydrogen-centre/",
+        "https://www.aturapower.com/suppliers/"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-168",
+      "name": "Kakabeka Falls hydro redevelopment",
+      "location": "Oliver Paipoonge near Thunder Bay",
+      "estimated_cost_cad": 519000000,
+      "cost_basis": "Prior repository Q3 audit; not independently rechecked",
+      "stage": "OPG November Q3 release reports on budget and schedule. Redevelopment underway since March 10 2025.",
+      "documented_scope": [
+        "Powerhouse extension",
+        "Surge system and penstock replacement"
+      ],
+      "awards": [
+        {
+          "company": "Stuart Olson Industrial Constructors / GDB joint venture",
+          "scope": "Construction, Bird award announcement search excerpt and local reporting; Bird full release blocked on open."
+        }
+      ],
+      "contacts": [
+        {
+          "organization": "OPG",
+          "role": "Supplier qualification",
+          "url": "https://www.opg.com/suppliers/"
+        }
+      ],
+      "potential_unverified": [
+        "Mechanical installation",
+        "Penstock and valve service",
+        "Testing and commissioning"
+      ],
+      "sources": [
+        "https://www.opg.com/releases/opg-reports-2026-third-quarter-financial-results/",
+        "https://water.opg.com/sites/kakabeka-falls-generating-station/",
+        "https://www.bird.ca/news/2023/12/19/bird-awarded-energy-power-manufacturing-and-multi-storey-modular-contracts-worth-over-530-million/",
+        "https://fftimes.com/news/district-news/power-station-upgrade-plan-to-seek-noise-rule-exemption/",
+        "https://www.opg.com/suppliers/"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-169",
+      "name": "R.H. Saunders refurbishment",
+      "location": "Cornwall",
+      "stage": "OPG Q3 2026 confirms Unit 12 completed; two of 16 units refurbished. Original program target around 2039; future schedule subject to updates.",
+      "documented_scope": [
+        "Replacement turbine runners and throat ring liners",
+        "Servo motors",
+        "Thrust bearings",
+        "Electrical upgrades",
+        "Machining, welding and coating"
+      ],
+      "participants": [
+        {
+          "company": "Hydro Tech",
+          "scope": "Multi-phase mechanical/civil support: piping and electrical work, discharge rings, machining, abatement and concrete repairs; supplier's own portfolio."
+        }
+      ],
+      "contacts": [
+        {
+          "organization": "Hydro Tech",
+          "email": "info@hydrotech-inc.ca",
+          "phone": "705-946-3182",
+          "role": "General participant inquiry; no project purchasing authority"
+        },
+        {
+          "organization": "OPG",
+          "name": "Mike Woodcock",
+          "role": "Senior Manager Maintenance and Production in historical OPG story; current position unverified",
+          "url": "https://www.opg.com/suppliers/"
+        }
+      ],
+      "potential_unverified": [
+        "Later-unit components",
+        "Field machining",
+        "Coatings and inspection",
+        "Outage support"
+      ],
+      "sources": [
+        "https://www.opg.com/releases/opg-reports-2026-third-quarter-financial-results/",
+        "https://www.opg.com/stories/16-year-overhaul-now-underway-at-r-h-saunders-hydro-station/",
+        "https://hydrotech-inc.ca/services/overhauls-maintenance/",
+        "https://hydrotech-inc.ca/contact/",
+        "https://www.opg.com/suppliers/"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-170",
+      "name": "Otto Holden generating station refurbishment",
+      "location": "Mattawa area / Ottawa River",
+      "stage": "OPG Q3 2026 confirms Unit 6 back in service, four of eight refurbished. Supplier's 2024 release projected completion 2029; current final date unverified. Distinct from Hydro One Otto Holden transmission station refurbishment.",
+      "awards": [
+        {
+          "company": "ANDRITZ Hydro",
+          "scope": "Mid-life turbine refurbishment"
+        },
+        {
+          "company": "Thordon Bearings",
+          "scope": "262 bearings per turbine, bearing and seal kits"
+        },
+        {
+          "company": "RMH Industries",
+          "scope": "Servomotors and bearing distribution"
+        },
+        {
+          "company": "Millstream Engineering",
+          "scope": "Ontario distribution and local support"
+        }
+      ],
+      "contacts": [
+        {
+          "organization": "Thordon Bearings",
+          "phone": "905-335-1440",
+          "role": "General supplier office, service extension 7",
+          "url": "https://thordonbearings.com/contact-us"
+        },
+        {
+          "name": "Greg Auger",
+          "organization": "Millstream Engineering",
+          "role": "Commercial Director per 2024 release; current role unverified"
+        }
+      ],
+      "potential_unverified": [
+        "Field installation",
+        "Inspection",
+        "Machining and maintenance support for subsequent units"
+      ],
+      "sources": [
+        "https://www.opg.com/releases/opg-reports-2026-third-quarter-financial-results/",
+        "https://thordonbearings.com/news/2024/08/20/thordon-supplies-full-suite-of-bearings-to-ontario-generating-station",
+        "https://thordonbearings.com/contact-us",
+        "https://www.opg.com/suppliers/"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-171",
+      "name": "Waasigan",
+      "existing_files": [
+        "research/lifecycle/2026-12-02-energy-mining-deep-research.json"
+      ],
+      "disposition": "REUSE_EXISTING_NO_NEW_INVESTIGATION",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-172",
+      "name": "St. Clair",
+      "existing_files": [
+        "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json"
+      ],
+      "disposition": "REUSE_EXISTING_NO_NEW_INVESTIGATION",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-173",
+      "name": "Centennial Transmission Station",
+      "location": "St. Thomas / London",
+      "estimated_cost_cad": 403000000,
+      "capital_cost_to_date_cad": 270000000,
+      "cost_as_of": "2026-09-30",
+      "target_service_year": 2027,
+      "stage": "Reported in Q3 MD&A, not proof of open procurement",
+      "documented_scope": [
+        "Two phases: station and approximately 2 km connection targeted end 2026, separate approximately 20 km 230 kV double circuit line targeted end 2027; PowerCo customer connection."
+      ],
+      "contacts": [
+        {
+          "organization": "Hydro One",
+          "email": "SupplierContact@HydroOne.com",
+          "role": "Ariba invitation/support, not project buyer",
+          "url": "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx"
+        },
+        {
+          "organization": "Hydro One",
+          "email": "NewVendorInquiries@HydroOne.com",
+          "role": "Vendor directory inquiry",
+          "url": "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx"
+        }
+      ],
+      "potential_unverified": [
+        "Electrical and civil installation",
+        "Testing and commissioning",
+        "Station maintenance"
+      ],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1114445/000111444526000014/a2026q3hoimda.htm",
+        "https://www.hydroone.com/about/corporate-information/major-projects/st-thomas",
+        "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx",
+        "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-174",
+      "name": "Holt Transmission Station",
+      "location": "Bowmanville",
+      "estimated_cost_cad": 137000000,
+      "capital_cost_to_date_cad": 59000000,
+      "cost_as_of": "2026-09-30",
+      "target_service_year": 2027,
+      "stage": "Reported in Q3 MD&A, not proof of open procurement",
+      "documented_scope": [
+        "New transmission station and connection. Hydro One lists Holt Switching Station in EA screening projects; precise equipment orders and relation to separate Bowmanville expansion require reconciliation."
+      ],
+      "contacts": [
+        {
+          "organization": "Hydro One",
+          "email": "SupplierContact@HydroOne.com",
+          "role": "Ariba invitation/support, not project buyer",
+          "url": "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx"
+        },
+        {
+          "organization": "Hydro One",
+          "email": "NewVendorInquiries@HydroOne.com",
+          "role": "Vendor directory inquiry",
+          "url": "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx"
+        }
+      ],
+      "potential_unverified": [
+        "Electrical and civil installation",
+        "Testing and commissioning",
+        "Station maintenance"
+      ],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1114445/000111444526000014/a2026q3hoimda.htm",
+        "https://www.hydroone.com/about/corporate-information/major-projects/class-ea-screening-projects/current-projects",
+        "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx",
+        "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-175",
+      "name": "Keith Intertie Upgrade",
+      "location": "Windsor",
+      "estimated_cost_cad": 109000000,
+      "capital_cost_to_date_cad": 13000000,
+      "cost_as_of": "2026-09-30",
+      "target_service_year": 2028,
+      "stage": "Reported in Q3 MD&A, not proof of open procurement",
+      "documented_scope": [
+        "Transmission station upgrade per Q3 financial disclosure; no project-specific equipment list, award or physical construction milestone verified."
+      ],
+      "contacts": [
+        {
+          "organization": "Hydro One",
+          "email": "SupplierContact@HydroOne.com",
+          "role": "Ariba invitation/support, not project buyer",
+          "url": "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx"
+        },
+        {
+          "organization": "Hydro One",
+          "email": "NewVendorInquiries@HydroOne.com",
+          "role": "Vendor directory inquiry",
+          "url": "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx"
+        }
+      ],
+      "potential_unverified": [
+        "Electrical and civil installation",
+        "Testing and commissioning",
+        "Station maintenance"
+      ],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1114445/000111444526000014/a2026q3hoimda.htm",
+        "https://www.hydroone.com/abouthydroone/Suppliers_/Pages/Ariba.aspx",
+        "https://www.hydroone.com/supportcentre_/Pages/FAQs/supplierspreawardsfaq.aspx"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-176",
+      "name": "Northeast Power Line",
+      "existing_files": [
+        "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json"
+      ],
+      "disposition": "REUSE_EXISTING_NO_NEW_INVESTIGATION",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-177",
+      "name": "North Shore Link",
+      "existing_files": [
+        "research/lifecycle/2026-12-02-smr-mines-transmission-deep-research.json"
+      ],
+      "disposition": "REUSE_EXISTING_NO_NEW_INVESTIGATION",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    }
+  ]
+}

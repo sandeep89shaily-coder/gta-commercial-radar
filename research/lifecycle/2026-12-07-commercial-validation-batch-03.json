@@ -1,0 +1,201 @@
+{
+  "as_of": "2026-12-07",
+  "scope": "Six distinct existing project IDs. Targeted commercial validation; prior research checked; no live tender or individual buyer proven.",
+  "publication": false,
+  "entries": [
+    {
+      "id": "LC-003",
+      "name": "Hitachi Energy London",
+      "stage": "Announced factory, target 2028",
+      "classification": "SUPPLIER_REGISTRATION_GENERAL",
+      "findings": [
+        "Reconfirmed CAD479m, 21,000 m² insulation pressboard and laminates factory; four formers per Ontario.",
+        "Corporate supplier registry active. No plant GC or package award confirmed; prior research already captured registry."
+      ],
+      "contacts": [
+        {
+          "name": "Helmut Bockshammer",
+          "role": "Global product group manager, Insulation & Components; project announcement spokesperson, purchasing authority unverified"
+        },
+        {
+          "name": "Carla Vicente",
+          "role": "Managing Country Director Canada; purchasing authority unverified"
+        },
+        {
+          "role": "General supplier interest",
+          "url": "https://supplier-interest-registry.hitachienergy.com/"
+        }
+      ],
+      "sources": [
+        "https://www.hitachienergy.com/ca/en/news-and-events/press-releases/2026/10/hitachi-energy-invests-479-million-cad-to-bring-critical-transformer-manufacturing-capability-to-canada",
+        "https://news.ontario.ca/en/release/1008149/ontario_welcomes_479_million_advanced_manufacturing_investment_in_london",
+        "https://www.hitachienergy.com/company/supplying"
+      ],
+      "next_action": "Identify plant GC and equipment OEM selection",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-015",
+      "name": "Vianode St. Thomas",
+      "stage": "Site preparation; production delay reported",
+      "classification": "DEFERRED_CAPEX_WATCH",
+      "milestone": "2026-12-04",
+      "findings": [
+        "Multiple local reports indicate production target moved from 2028 to 2029; actual facility construction had not started according to London Inc. December 4.",
+        "Company project page still indicates older schedule; newer date is media reported, not independently confirmed by updated owner announcement. No new award."
+      ],
+      "contacts": [
+        {
+          "role": "Previously recorded company contact",
+          "url": "https://www.vianode.com/contact"
+        }
+      ],
+      "sources": [
+        "https://www.stthomastoday.ca/2026/12/04/vianode-adjusts-st-thomas-expansion-plans-as-ev-market-evolves/",
+        "https://londonincmagazine.ca/2026/12/04/london-inc-weekly-12-04-2026/",
+        "https://www.vianode.com/welcome-to-via-two-2"
+      ],
+      "next_action": "Confirm revised owner's construction schedule; avoid marketing active building procurement",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-017",
+      "name": "Northern Transformer Innisfil",
+      "stage": "Construction underway per August 25 update",
+      "classification": "ACTIVE_CONSTRUCTION_RECONFIRMED",
+      "findings": [
+        "Existing research already names Metrus Construction and Baldassarra Architects; no fresh award found. Owner confirms capability up to 750 MVA and 500 kV."
+      ],
+      "contacts": [
+        {
+          "organization": "Northern Transformer",
+          "email": "sales@northerntransformer.com",
+          "role": "Sales inquiry, not procurement",
+          "url": "https://www.northerntransformer.com/contact-us"
+        },
+        {
+          "organization": "Metrus Construction",
+          "role": "Previously identified project party; purchasing contact unverified",
+          "email": "info@metrusproperties.com",
+          "phone": "905-669-9714",
+          "verification": "Retained from December 1 audit, not independently reconfirmed in current web search"
+        }
+      ],
+      "sources": [
+        "https://www.northerntransformer.com/news",
+        "https://www.northerntransformer.com/",
+        "https://www.northerntransformer.com/contact-us",
+        "https://news.ontario.ca/en/release/1006488/ontario-welcomes-207-million-investment-in-the-advanced-manufacturing-sector"
+      ],
+      "next_action": "Confirm winding, drying, test equipment and heavy handling awards",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-020",
+      "name": "Asahi Kasei Port Colborne",
+      "stage": "Construction; environmental consultation closed, decision not yet posted",
+      "classification": "REGULATORY_PACKAGE_AND_SEPARATE_SERVICING_CONTACTS",
+      "milestone": "2026-12-04",
+      "findings": [
+        "ERO 026-1084 proposal comment period ended December 4; no decision shown as of review. Scope previously recorded: treatment of manufacturing and boiler/cooling tower wastewater, four oil/grit separators, four ponds and potential monitoring.",
+        "Municipal/BMI linear servicing is separate from private plant construction. Municipal notice names Rankin Construction and Associated Engineering with project-specific inquiry contacts; not confirmed buyers or open bids.",
+        "City reports separate sanitary pumping station construction began October 2026, target September 2027."
+      ],
+      "contacts": [
+        {
+          "name": "Colin Donovan",
+          "organization": "Rankin Construction",
+          "role": "BMI servicing project manager/public construction inquiry",
+          "email": "cdonovan@rankin.ca",
+          "phone": "289-241-6466"
+        },
+        {
+          "name": "Andrea LaPlante",
+          "organization": "Associated Engineering",
+          "role": "BMI servicing project manager/public construction inquiry",
+          "email": "laplantea@ae.ca",
+          "phone": "905-346-0990"
+        },
+        {
+          "name": "David De Leeuw",
+          "organization": "BMI Group",
+          "role": "BMI servicing project manager/public construction inquiry",
+          "email": "david@thebmigroup.ca",
+          "phone": "289-479-5002"
+        }
+      ],
+      "sources": [
+        "https://ero.ontario.ca/notice/026-1084",
+        "https://www.portcolborne.ca/government-news/news-notices/2025-12-11-notice-construction-bmi-lands-servicing",
+        "https://www.portcolborne.ca/planning-building-infrastructure/infrastructure/city-infrastructure-projects/east-side-employment"
+      ],
+      "next_action": "Track ECA decision and private wastewater equipment package; verify current relevance of older servicing contacts",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-014",
+      "name": "AtomVie Hamilton",
+      "stage": "Opened September 2026",
+      "classification": "OPERATIONS_AND_QUALIFICATION_NOT_NEW_BUILD",
+      "findings": [
+        "Grand opening reconfirmed at 10 Aeropark Boulevard; industry association confirms commissioning commenced Q2 2026.",
+        "Reported CQV vacancy references qualification of cleanrooms, isolators, hot cells, RABS, cabinets and fume hoods; job posting is operational signal, not an external order. No open purchasing package."
+      ],
+      "contacts": [
+        {
+          "name": "Tina Chainani",
+          "role": "Business Development Manager named in opening announcement; no verified direct email or buying authority"
+        },
+        {
+          "role": "Corporate inquiry retained from previous audit",
+          "email": "info@atomvie.com",
+          "url": "https://www.atomvie.com/"
+        }
+      ],
+      "sources": [
+        "https://investinhamilton.ca/news-resources/atomvie-opens-north-americas-largest-radiopharmaceutical-manufacturing-facility-in-hamilton",
+        "https://www.canadianisotopes.ca/empowering-canadas-radiopharmaceutical-future-inside-atomvies-new-facility/",
+        "https://ca.indeed.com/viewjob?jk=012467c02b466702",
+        "https://www.newswire.ca/news-releases/atomvie-global-radiopharma-celebrates-the-grand-opening-of-its-new-state-of-the-art-radiopharmaceutical-manufacturing-facility-in-hamilton-ontario-812423598.html"
+      ],
+      "next_action": "Verify calibration, validation, service contracts; do not advertise open cleanroom construction",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-096",
+      "name": "Daiken Huntsville",
+      "stage": "Retrofit funding confirmed, delivery unverified",
+      "classification": "RECONFIRMED_PROJECT_VALUE_NO_NEW_AWARD",
+      "findings": [
+        "Ontario July 7 release directly confirms CAD70m laminated-board upgrade, correcting earlier characterization as local reporting estimate.",
+        "Federal June release confirms engineered wood panel retrofit. No new equipment supplier, contractor or completion date identified."
+      ],
+      "contacts": [
+        {
+          "role": "Sales/customer service, not purchasing",
+          "email": "sales@daikennal.com",
+          "url": "https://daikennal.com/contact-us/"
+        }
+      ],
+      "sources": [
+        "https://news.ontario.ca/en/release/1007708/ontario-investing-425000-to-protect-forestry-workers-in-huntsville",
+        "https://www.canada.ca/en/natural-resources-canada/news/2026/06/canada-advances-forest-sector-transformation-to-protect-jobs-and-strengthen-communities-nationwide.html",
+        "https://daikennal.com/contact-us/"
+      ],
+      "next_action": "Verify procurement status of line equipment and wastewater works",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    }
+  ],
+  "limitations": [
+    "Some findings reconfirm prior audit rather than add commercial evidence.",
+    "Vianode revised schedule is media reported; owner confirmation pending.",
+    "Asahi servicing contacts published December 2025; do not imply active buyer status or private plant responsibilities.",
+    "No new public deployment or outreach."
+  ]
+}

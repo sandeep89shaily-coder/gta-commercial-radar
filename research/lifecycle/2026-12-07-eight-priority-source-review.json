@@ -1,0 +1,267 @@
+{
+  "as_of": "2026-12-07",
+  "scope": "Eight IDs from master coverage ledger. Initial source review only; no automatic coverage upgrades.",
+  "publication": false,
+  "limitations": [
+    "Potential requirements are engineering inferences, not open tenders.",
+    "Named contacts are not verified decision-making buyers unless explicitly stated.",
+    "Further primary source, supplier package and buyer verification required. No contact outreach."
+  ],
+  "entries": [
+    {
+      "id": "LC-005",
+      "name": "Tempel Canada",
+      "location": "Burlington",
+      "investment": "CAD 132M per Ontario; company reports approximately $85M without currency specified in announcement; do not sum",
+      "milestones": [
+        "2025-05-12 provincial loan agreement per SEC filing",
+        "2026-06-25 opening announced, 250,000 sq ft"
+      ],
+      "stage": "Opened; operating/ramp-up watch",
+      "documented_scope": "Transformer cores and precision electrical steel laminations",
+      "potential_requirements": [
+        "Press tooling and maintenance",
+        "Material handling",
+        "Electrical and automation maintenance"
+      ],
+      "contact": {
+        "name": "Geoff Gilmore",
+        "role": "Parent company CEO, not buyer",
+        "route": "https://www.tempel.com/en/locations/canada"
+      },
+      "sources": [
+        "https://news.ontario.ca/en/release/1007827/ontario-welcomes-132-million-advanced-manufacturing-investment-in-burlington",
+        "https://www.tempel.com/en/events/tempel-canada-opens-new-manufacturing-facility",
+        "https://www.sec.gov/Archives/edgar/data/1968487/000196848726000026/ws-20260531.htm"
+      ],
+      "open_tender_verified": false,
+      "commercial_completeness": "NEEDS_ENRICHMENT"
+    },
+    {
+      "id": "LC-011",
+      "name": "SEKISUI Canada Modular Solutions",
+      "location": "Burlington",
+      "investment": null,
+      "milestones": [
+        "2026-08-19 launch/expansion announced"
+      ],
+      "stage": "Canadian operations launched",
+      "documented_scope": "Steel-frame factory-built modular buildings for housing, education and commercial/institutional facilities",
+      "potential_requirements": [
+        "Steel fabrication",
+        "MEP module integration",
+        "Lifting fixtures",
+        "Factory QA"
+      ],
+      "contact": {
+        "name": "Peter Schoettle",
+        "role": "VP Sales/media contact; not verified buyer",
+        "email": "Sales@sekisui-cms.com",
+        "email_type": "General sales",
+        "route": "https://www.sekisui-cms.com/"
+      },
+      "sources": [
+        "https://www.newswire.ca/news-releases/sekisui-canada-modular-solutions-launches-burlington-operations-to-advance-made-in-canada-modular-construction-861789357.html",
+        "https://www.sekisui-cms.com/"
+      ],
+      "open_tender_verified": false,
+      "commercial_completeness": "NEEDS_ENRICHMENT"
+    },
+    {
+      "id": "LC-019",
+      "name": "Sandvik",
+      "location": "2555 Maley Drive, Greater Sudbury",
+      "investment": "CAD 85M; up to CAD 4M provincial funding conditional",
+      "milestones": [
+        "2025-12-05 groundbreaking",
+        "2026-09-24 CWB site visit lists DANCOR as GC at 2579 Maley Drive, address discrepancy to resolve",
+        "2027 Q3 planned opening"
+      ],
+      "stage": "Construction / scheduled future opening",
+      "documented_scope": "135,000 sq ft MRO facility with welding, paint booth, BEV facilities and simulator training",
+      "potential_requirements": [
+        "Welding extraction",
+        "Paint ventilation",
+        "Cranes and material handling",
+        "Workshop fit-out",
+        "BEV charging infrastructure"
+      ],
+      "contact": {
+        "name": "Xeryus Divecha",
+        "role": "Marketing manager, routing only",
+        "email": "Xeryus.Divecha@sandvik.com"
+      },
+      "award_evidence": "CWB site record lists DANCOR for Sandvick New office/Shop; 2579 vs 2555 address must be reconciled before treating as exact project award. Coreydale lists 2555 Maley Drive in portfolio; scope not confirmed.",
+      "sources": [
+        "https://www.mining.sandvik/en/news-and-media/news-archive/2025/12/sandvik-breaks-ground-on-new-facility-in-sudbury-ontario/",
+        "https://www.cwbgroup.org/directory/job-site-visits/6723af43-3eb8-f111-aaad-70a8a5abbe81",
+        "https://www.coreydale.com/portfolio"
+      ],
+      "open_tender_verified": false,
+      "commercial_completeness": "NEEDS_ENRICHMENT"
+    },
+    {
+      "id": "LC-096",
+      "name": "Daiken North America",
+      "location": "61 Domtar Road, Huntsville",
+      "investment": "Estimated CAD 70M expansion per local reporting; CAD 10M Ontario support plus CAD 425k subsequent program support, not additive project capex",
+      "milestones": [
+        "2025-10-06 Ontario production-line funding announced",
+        "2026-05-11 sewage ECA decision",
+        "2026-06 federal retrofit funding announcement",
+        "2026-07-07 additional Ontario support"
+      ],
+      "stage": "Retrofit / production acceleration; completion not verified",
+      "documented_scope": "Laminated engineered wood panel production and sewage approval",
+      "potential_requirements": [
+        "Board line integration",
+        "Dust collection",
+        "Conveyors",
+        "Wastewater and mechanical services"
+      ],
+      "contact": {
+        "name": null,
+        "role": "Sales and purchasing switchboard",
+        "phone": "+1 705 789 9683",
+        "email": "sales@daikennal.com",
+        "email_type": "Sales/customer service only"
+      },
+      "sources": [
+        "https://news.ontario.ca/en/release/1006572/ontario-investing-10-million-in-forest-sector-innovation",
+        "https://news.ontario.ca/en/release/1007708/ontario-investing-425000-to-protect-forestry-workers-in-huntsville",
+        "https://ero.ontario.ca/notice/025-0829",
+        "https://www.canada.ca/en/natural-resources-canada/news/2026/06/canada-advances-forest-sector-transformation-to-protect-jobs-and-strengthen-communities-nationwide.html",
+        "https://daikennal.com/contact-us/",
+        "https://doppleronline.ca/huntsville/daiken-north-america-ltd-announces-major-expansion-to-former-panolam-plant-in-huntsville/"
+      ],
+      "open_tender_verified": false,
+      "commercial_completeness": "NEEDS_ENRICHMENT"
+    },
+    {
+      "id": "LC-097",
+      "name": "Siemens Canada",
+      "location": "Oakville headquarters and other Ontario locations",
+      "investment": "CAD 150M overall; CAD 70M component includes CAD 23M federal support",
+      "milestones": [
+        "2025-03-31 global battery R&D centre announcement",
+        "2026-04-21 federal funding announcement"
+      ],
+      "stage": "R&D program development; building procurement unverified",
+      "documented_scope": "AI manufacturing technology R&D for battery production",
+      "potential_requirements": [
+        "Pilot-line automation",
+        "Lab equipment",
+        "Machine vision",
+        "Testing and integration"
+      ],
+      "contact": {
+        "name": null,
+        "role": "No verified project purchasing contact",
+        "route": "https://www.siemens.com/en-us/company/global-locations/"
+      },
+      "sources": [
+        "https://news.ontario.ca/en/release/1005715/ontario-welcomes-siemens-150-million-investment-to-establish-new-technology-centre-in-oakville",
+        "https://www.canada.ca/en/innovation-science-economic-development/news/2026/04/minister-joly-announces-23-million-investment-in-major-siemens-70-million-project-for-a-canadian-rd-centre-while-at-hannover-messe-in-germany.html"
+      ],
+      "open_tender_verified": false,
+      "commercial_completeness": "NEEDS_ENRICHMENT"
+    },
+    {
+      "id": "LC-098",
+      "name": "Hammond Manufacturing",
+      "location": "Fergus and Guelph",
+      "investment": "CAD 87M board-approved plan; separate Palmerston expansion not included",
+      "milestones": [
+        "2026-11-03 Q3 announcement confirms capital plan"
+      ],
+      "stage": "Capital plan approved; construction award not verified",
+      "documented_scope": "Approximately 160,000 sq ft electrical enclosure facility in Fergus and modernization in Guelph",
+      "potential_requirements": [
+        "Civil construction",
+        "Sheet metal processing",
+        "Powder coating",
+        "Electrical distribution",
+        "Material handling"
+      ],
+      "contact": {
+        "name": null,
+        "role": "Guelph corporate switchboard",
+        "phone": "+1 519 822 2960"
+      },
+      "sources": [
+        "https://financialfilings.com/filings/hammond-manufacturing-company-limited/earnings-release/2026/75466449/",
+        "https://www.tradingview.com/news/reuters.com%2C2026-11-03%3Anewsml_Tnw5H9y4t%3A0-hammond-manufacturing-announces-financial-results-for-the-third-quarter-ending-september-25-2026/"
+      ],
+      "open_tender_verified": false,
+      "commercial_completeness": "NEEDS_ENRICHMENT"
+    },
+    {
+      "id": "LC-100",
+      "name": "Ferrero Canada",
+      "location": "1 Ferrero Boulevard, Brantford",
+      "investment": "CAD 445M",
+      "milestones": [
+        "2025-03-07 Rocher Squares production area substantial performance",
+        "2025-04-11 expansion announced",
+        "2025-09-03 CWB site visit identifies G.S. Wark Construction as GC for site; exact package to verify"
+      ],
+      "stage": "Multi-package expansion; one completed package documented",
+      "documented_scope": "New confectionery production lines and advanced food manufacturing",
+      "potential_requirements": [
+        "Sanitary process equipment",
+        "Packaging automation",
+        "Industrial refrigeration",
+        "Maintenance"
+      ],
+      "contact": {
+        "name": "Jake Laforet",
+        "role": "CWB site contact, not confirmed owner buyer",
+        "route": "https://www.ferrerocareers.com/ca/en/jobs/senior-buyer-technical-procurement"
+      },
+      "award_evidence": "Paulsan Construction Inc. named for substantially performed Ferrero Rocher Squares New Production Area contract. G.S. Wark listed separately in CWB site record; do not infer full expansion contract.",
+      "sources": [
+        "https://www.investinontario.com/press-release/ferrero-invests-445-million-ontario-with-global-expansion",
+        "https://certificates.link2build.ca/Search/Detail/9cf9a1fa-b234-4b8b-b794-b2a300d2a45d",
+        "https://www.cwbgroup.org/directory/job-site-visits/3ef9b00b-8e89-f011-b4cc-002248b2c3eb",
+        "https://www.ferrerocareers.com/ca/en/jobs/senior-buyer-technical-procurement"
+      ],
+      "open_tender_verified": false,
+      "commercial_completeness": "NEEDS_ENRICHMENT"
+    },
+    {
+      "id": "LC-194",
+      "name": "NWMO Deep Geological Repository for Canada's Used Nuclear Fuel",
+      "location": "Wabigoon Lake Ojibway Nation–Ignace area",
+      "investment": null,
+      "milestones": [
+        "2024-11-28 site selected",
+        "2026-03-18 further impact assessment decision",
+        "2026-06-24 Major Projects Office referral"
+      ],
+      "stage": "Regulatory assessment and licensing, not construction approval",
+      "documented_scope": "Proposed underground used nuclear fuel isolation facility",
+      "potential_requirements": [
+        "Geotechnical investigation",
+        "Environmental monitoring",
+        "Engineering studies",
+        "Longer-term civil and underground infrastructure"
+      ],
+      "contact": {
+        "name": null,
+        "role": "NWMO Supply Chain",
+        "email": "procurement@nwmo.ca",
+        "phone": "+1 416 934 9814",
+        "phone_type": "Corporate switchboard",
+        "route": "https://www.nwmo.ca/en/procurement"
+      },
+      "sources": [
+        "https://www.nwmo.ca/en/canadas-plan/canadas-deep-geological-repository",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88774/document/165573",
+        "https://www.canada.ca/en/privy-council/major-projects-office/projects/national/geo.html",
+        "https://www.nwmo.ca/en/procurement"
+      ],
+      "open_tender_verified": false,
+      "commercial_completeness": "NEEDS_ENRICHMENT"
+    }
+  ]
+}

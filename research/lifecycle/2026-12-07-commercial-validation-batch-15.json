@@ -1,0 +1,576 @@
+{
+  "as_of": "2026-12-07",
+  "scope": "24 existing industrial IDs; prior funding and supplier records reviewed, targeted public HTML verification; several records are reconfirmations without incremental award evidence.",
+  "publication": false,
+  "entries": [
+    {
+      "id": "LC-061",
+      "name": "Bock North America",
+      "classification": "INSTALLED_MACHINE_SERVICE_PROSPECT",
+      "findings": [
+        "Company confirms Cambridge facility at 18 Cherry Blossom Road and commissioning of vertical injection molding machine with servo-driven rotary table in March; approximately 20 molding machines, two 10-ton cranes. No new OEM or funding linkage established."
+      ],
+      "contacts": [
+        {
+          "organization": "Bock Canada",
+          "phone": "519-653-4500",
+          "role": "Corporate contact; prior audit route",
+          "url": "https://www.bockonline.de/en/contact"
+        }
+      ],
+      "sources": [
+        "https://www.bockonline.de/en/company/canada",
+        "https://www.bockonline.de/en/contact"
+      ],
+      "next_action": "Identify equipment OEM and maintenance/upgrade orders, not new press order.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-062",
+      "name": "Blade Air",
+      "classification": "FUNDED_AUTOMATION_SITE_HOLD",
+      "findings": [
+        "Federal agreement funds manufacturing equipment/site improvements; Scarborough grant location and North York company contact 33 Milvan Drive remain distinct. No new order."
+      ],
+      "contacts": [
+        {
+          "email": "info@bladeair.com",
+          "role": "Official general inquiry",
+          "url": "https://www.bladeair.com/contact-us"
+        }
+      ],
+      "sources": [
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q1-00059,current",
+        "https://www.bladeair.com/contact-us"
+      ],
+      "next_action": "Establish actual funded factory location and equipment vendor.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-063",
+      "name": "Merit Precision",
+      "classification": "FUNDED_RESHORING_AND_NAMED_EXECUTIVE",
+      "findings": [
+        "Federal agreement supports acquisition of advanced production equipment and reshoring. Company contact confirms consolidation at 2035 Fisher Drive. No new vendor found."
+      ],
+      "contacts": [
+        {
+          "name": "Tim Barrie",
+          "email": "tbarrie@meritprecision.com",
+          "role": "President contact published in accessibility plan, current capex signoff unknown",
+          "phone": "705-742-4200",
+          "source": "https://meritprecision.com/accessibility-plan/"
+        }
+      ],
+      "sources": [
+        "https://meritprecision.com/contact/",
+        "https://meritprecision.com/accessibility-plan/",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q2-00092,current"
+      ],
+      "next_action": "Verify funded molding/automation machinery and delivery.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-064",
+      "name": "Benmet Steel & Metal",
+      "classification": "RECYCLING_EQUIPMENT_FUNDED_SCOPE_ONLY",
+      "findings": [
+        "Government investment supports upgrading Guelph recycling facility. No new shredder, sorter or other equipment order found; prior heavy-equipment recruitment not purchase evidence."
+      ],
+      "contacts": [
+        {
+          "organization": "Benmet",
+          "role": "Guelph facility contact",
+          "address": "415 Elizabeth Street, Guelph",
+          "url": "https://www.benmetsteel.com/contact-us/"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-invests-to-help-guelph-businesses-grow-innovate-and-increase-their-resilience.html",
+        "https://www.benmetsteel.com/contact-us/"
+      ],
+      "next_action": "Determine specific funded recycling equipment and installation.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-065",
+      "name": "Cello Products",
+      "classification": "MANUFACTURING_AND_DISPATCH_AUTOMATION_RECONFIRMED",
+      "findings": [
+        "Owner growth announcement confirms production and shipping technology modernization. Historical ERO approval covers CNC/bender exhaust and parts washers, not evidence of fresh orders."
+      ],
+      "contacts": [
+        {
+          "email": "custservice@celloproducts.com",
+          "role": "General customer service",
+          "address": "210 Avenue Road, Cambridge",
+          "url": "https://www.celloproducts.com/contact.html"
+        }
+      ],
+      "sources": [
+        "https://celloproducts.com/investing-in-growth.html",
+        "https://ero.ontario.ca/notice/013-4580",
+        "https://www.celloproducts.com/contact.html"
+      ],
+      "next_action": "Find automation OEM and commissioning status.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-066",
+      "name": "CABN",
+      "classification": "MATERIAL_HANDLING_AND_DIGITAL_LOGISTICS_FUNDED",
+      "findings": [
+        "Agreement 1019309 confirms shipping/receiving expansion, high-capacity material handling, integrated inventory/logistics. Federal disclosure CAD521250 contribution versus earlier CAD521500 retained as discrepancy; do not add overlapping provincial CAD12.339m programme."
+      ],
+      "contacts": [
+        {
+          "organization": "CABN",
+          "name": "Jackson Wyatt",
+          "role": "Founder/CEO previously named; no verified buyer authority",
+          "email": "sales@cabn.co",
+          "phone": "1-888-751-2226",
+          "source": "https://cabn.co/pages/contact"
+        }
+      ],
+      "sources": [
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00109,current",
+        "https://steveclarkmpp.com/ontario-welcomes-12-3-million-manufacturing-investment-in-brockville/",
+        "https://cabn.co/pages/contact"
+      ],
+      "next_action": "Identify material handling and logistics integrator; check building completion.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-068",
+      "name": "Automation Design and Installation",
+      "classification": "CNC_ACQUISITION_NEAR_FUNDING_END",
+      "findings": [
+        "Federal agreement 1019466 confirms CNC machine acquisition and ends December 31 2026. No delivery, OEM or actual commissioning established."
+      ],
+      "contacts": [
+        {
+          "email": "info@adiinc.ca",
+          "phone": "905-662-0006",
+          "role": "General corporate inquiry",
+          "url": "https://www.adiinc.ca/contact"
+        }
+      ],
+      "sources": [
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q1-00061,current",
+        "https://www.adiinc.ca/contact"
+      ],
+      "next_action": "Check acceptance, tooling and service status.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-069",
+      "name": "Armour Alloys",
+      "classification": "HISTORICAL_ASSET_ACQUISITION_SERVICE",
+      "findings": [
+        "Owner April 2025 confirms MFI processing asset acquisition supporting slitting; agreement 1019237 ended June 2026. Not evidence of a new slitter order or current open package."
+      ],
+      "contacts": [
+        {
+          "name": "Paul De Aragon",
+          "role": "President named in company acquisition release",
+          "url": "https://www.armouralloys.com/contact"
+        }
+      ],
+      "sources": [
+        "https://www.armouralloys.com/blog/armour-alloys-acquires-mfi",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00117,current"
+      ],
+      "next_action": "Verify installed assets and ongoing maintenance.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-071",
+      "name": "FELLFAB",
+      "classification": "OFFICIAL_SUPPLY_CHAIN_ROUTE",
+      "findings": [
+        "Official senior management page identifies Maegan Fell VP Operations responsible for equipment and process recommendations. Supplier supply-chain page provides quality-contact route, not an open tender. Funded advanced textile production and facility upgrade remains unawarded publicly."
+      ],
+      "contacts": [
+        {
+          "name": "Maegan Fell",
+          "role": "VP Operations; equipment/process recommendations",
+          "phone": "905-560-9230",
+          "source": "https://www.fellfab.com/senior-management/"
+        },
+        {
+          "role": "Supplier quality and supply-chain information",
+          "url": "https://www.fellfab.com/about-us/supply-chain/"
+        }
+      ],
+      "sources": [
+        "https://www.fellfab.com/senior-management/",
+        "https://www.fellfab.com/about-us/supply-chain/",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q2-00094,current"
+      ],
+      "next_action": "Identify funded textile machinery and verify supplier onboarding.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-072",
+      "name": "Biederman Enterprises",
+      "classification": "PULL_TAB_MANUFACTURING_FUNDED",
+      "findings": [
+        "Federal agreement explicitly supports domestic aluminium pull-tab manufacturing and facility improvements. Older trade-directory management names not treated as current; owner confirms contact form."
+      ],
+      "contacts": [
+        {
+          "organization": "Biederman",
+          "role": "Corporate inquiry",
+          "url": "https://biederman.ca/contact-us/"
+        }
+      ],
+      "sources": [
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q2-00047,current",
+        "https://biederman.ca/contact-us/"
+      ],
+      "next_action": "Find specific metal forming press and packaging machinery suppliers.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-074",
+      "name": "Navitas Vehicle Systems",
+      "classification": "OWNERSHIP_CHANGE_SUPPLIER_REVIEW",
+      "findings": [
+        "Club Car acquisition completed October 1 2026 per owner announcement; prior manufacturing equipment upgrade funding remains distinct. No new plant or equipment order established. Recheck procurement roles after acquisition."
+      ],
+      "contacts": [
+        {
+          "organization": "Navitas",
+          "role": "General company inquiry",
+          "address": "500 Dotzert Court, Waterloo",
+          "url": "https://navitasvs.com/connect"
+        }
+      ],
+      "sources": [
+        "https://navitasvs.com/connect",
+        "https://navitasvs.com/oem",
+        "https://www.clubcar.com/en-us/news/club-car-acquires-navitas-vehicle-systems"
+      ],
+      "next_action": "Verify new corporate procurement route and funded equipment status.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-075",
+      "name": "Trylon TSF",
+      "classification": "PAST_FUNDING_INSTALLED_FACILITY_SERVICE",
+      "findings": [
+        "Prior agreement 1019228 ended March 2026. Company identifies existing 70,000 sq ft Elmira manufacturing facility; old robotic welding grant not current purchase. No new OEM identified."
+      ],
+      "contacts": [
+        {
+          "organization": "Trylon",
+          "role": "General company inquiry",
+          "url": "https://www.trylon.com/"
+        }
+      ],
+      "sources": [
+        "https://search.open.canada.ca/grants/?search_text=%22Trylon+TSF+Inc.%22",
+        "https://www.trylon.com/"
+      ],
+      "next_action": "Identify plant-level maintenance and tooling route.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-076",
+      "name": "Walters Inc.",
+      "classification": "AUTOMATED_PAINT_SYSTEM_SCOPE_PAST_FUNDING",
+      "findings": [
+        "Agreement 1019422 specifies replacing manual painting with automated system; funding ended October 2026. Company coatings capabilities include blasting and booths, but equipment locations and completion of Princeton investment not independently established."
+      ],
+      "contacts": [
+        {
+          "organization": "Walters",
+          "role": "Corporate inquiry",
+          "email": "info@waltersinc.com",
+          "address": "30 Brentwood Drive, Princeton (plant)",
+          "url": "https://www.waltersgroupinc.com/about/contact-us/"
+        }
+      ],
+      "sources": [
+        "https://search.open.canada.ca/grants/?owner_org=feddevontario&page=3&sort=agreement_start_date+desc",
+        "https://www.waltersgroupinc.com/expertise/coatings/",
+        "https://www.waltersgroupinc.com/about/contact-us/"
+      ],
+      "next_action": "Verify paint-line OEM and installation acceptance.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-079",
+      "name": "XLTool",
+      "classification": "PRECISION_TOOLING_MODERNIZATION_SCOPE_ONLY",
+      "findings": [
+        "Federal modernization funding and company existing machining/wire EDM capabilities retained; no newer machine vendor or current named buyer verified. Historic directory executives not treated as current."
+      ],
+      "contacts": [
+        {
+          "email": "sales@xltool.com",
+          "role": "General sales referral",
+          "url": "https://www.xltool.com/contact-us"
+        }
+      ],
+      "sources": [
+        "https://search.open.canada.ca/grants/?search_text=%22XLTool+Inc.%22",
+        "https://www.xltool.com/contact-us"
+      ],
+      "next_action": "Identify new CNC/EDM machine and tooling supplier.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-080",
+      "name": "NV Piping Systems",
+      "classification": "FABRICATION_CAPACITY_SCOPE_ONLY",
+      "findings": [
+        "Official company and TSSA confirm shop piping work, stainless/nickel alloy systems, skids. No new machine supplier or field installation award found."
+      ],
+      "contacts": [
+        {
+          "phone": "519-650-2470",
+          "address": "100 Heroux Devtek Drive, Cambridge",
+          "role": "Corporate inquiry",
+          "url": "https://www.nvps.ca/Contact-Us.htm"
+        }
+      ],
+      "sources": [
+        "https://www.nvps.ca/Home.htm",
+        "https://www.nvps.ca/Contact-Us.htm",
+        "https://www.tssa.org/nv-piping-systems-inc"
+      ],
+      "next_action": "Determine funded welding, forming and fabrication equipment.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-081",
+      "name": "Canada Perforating",
+      "classification": "FUNDED_ADVANCED_MACHINERY_SCOPE_ONLY",
+      "findings": [
+        "Federal programme confirms advanced machinery investment; existing coil-to-coil, coil-to-sheet and sheet-to-sheet capabilities do not establish new press order."
+      ],
+      "contacts": [
+        {
+          "organization": "Canada Perforating",
+          "address": "41 Russell Street, Fort Erie",
+          "role": "Corporate inquiry",
+          "url": "https://canadaperforating.com/contact/"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/thirteen-niagara-region-businesses-receive-support-to-strengthen-resiliency-and-grow.html",
+        "https://canadaperforating.com/",
+        "https://canadaperforating.com/contact/"
+      ],
+      "next_action": "Find OEM and equipment delivery.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-084",
+      "name": "VTR Feeder Solutions",
+      "classification": "MACHINING_AND_PURCHASING_FUNCTION",
+      "findings": [
+        "67,000 sq ft facility and machining capabilities confirmed by owner; purchasing function and CNC hiring signals do not establish open bid. Funded precision machining/additive/inspection project retained."
+      ],
+      "contacts": [
+        {
+          "organization": "VTR",
+          "email": "sales@vtrfeedersolutions.com",
+          "phone": "1-800-313-8655",
+          "role": "General route; request purchasing",
+          "url": "https://vtrfeedersolutions.com/contact/"
+        }
+      ],
+      "sources": [
+        "https://vtrfeedersolutions.com/our-facility/",
+        "https://vtrfeedersolutions.com/careers/",
+        "https://vtrfeedersolutions.com/contact/",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00147,current"
+      ],
+      "next_action": "Identify actual precision machining and metrology OEMs.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-085",
+      "name": "AlumaPower",
+      "classification": "R_AND_D_COMMERCIALIZATION",
+      "findings": [
+        "Sarnia R&D at 235 Henry Drive verified; federal commercialization project not evidence of a commissioned full-scale factory or machinery contract."
+      ],
+      "contacts": [
+        {
+          "organization": "AlumaPower",
+          "role": "Corporate inquiry",
+          "url": "https://www.alumapower.com/contact/"
+        }
+      ],
+      "sources": [
+        "https://www.alumapower.com/who-we-are/",
+        "https://www.alumapower.com/contact/",
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/government-of-canada-supports-growth-and-competitiveness-of-two-businesses-in-sarnia.html"
+      ],
+      "next_action": "Determine pilot scale and actual production site before targeting capex.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-086",
+      "name": "Valbruna ASW",
+      "classification": "FURNACE_MODERNIZATION_AND_HISTORICAL_OEM",
+      "findings": [
+        "Federal grant modernization agreement ends December 31 2026; historical Tenova 2020 EAF scope includes auxiliary equipment, handling and automation. No proven link to 2026 grant or fresh order; do not label historical furnace contract open."
+      ],
+      "contacts": [
+        {
+          "organization": "Valbruna",
+          "role": "Corporate inquiry",
+          "url": "https://www.valbruna.com/contact"
+        }
+      ],
+      "sources": [
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00102,current",
+        "https://tenova.com/newsroom/press-releases/new-tenova-eaf-will-be-supplied-valbruna-asw-inc-canada",
+        "https://www.valbruna.com/contact"
+      ],
+      "next_action": "Confirm current grant-specific upgrade, commissioning and service requirements.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-087",
+      "name": "Accuenergy",
+      "classification": "MANUFACTURING_AND_AI_EXPANSION",
+      "findings": [
+        "Owner July 21 confirms CAD10m programme and CAD2.6m federal support for manufacturing and product innovation. Toronto 440 Comstock Road contact location; no purchase award."
+      ],
+      "contacts": [
+        {
+          "organization": "Accuenergy",
+          "role": "Corporate inquiry",
+          "url": "https://www.accuenergy.com/contact/"
+        }
+      ],
+      "sources": [
+        "https://www.accuenergy.com/press-release/accuenergy-secures-feddev-ontario-support-for-ai-innovation-and-manufacturing-expansion/",
+        "https://www.accuenergy.com/contact/"
+      ],
+      "next_action": "Identify manufacturing and test equipment purchases.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-088",
+      "name": "Canadian Strategic Missions Corporation",
+      "classification": "RESEARCH_AND_COMMERCIALIZATION_ONLY",
+      "findings": [
+        "Waterloo engineering recruitment and government funding indicate technical development. No general industrial procurement scope or verified new equipment order."
+      ],
+      "contacts": [
+        {
+          "organization": "CSMC",
+          "role": "Corporate website",
+          "url": "https://strategicmissions.ca/"
+        }
+      ],
+      "sources": [
+        "https://strategicmissions.ca/",
+        "https://strategicmissions.ca/careers"
+      ],
+      "next_action": "Track authorized public commercial facility announcements; avoid assuming procurement.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-089",
+      "name": "Ostia Sciences",
+      "classification": "GMP_BUILDOUT_SCOPE",
+      "findings": [
+        "Invest Ontario confirms CAD12m three-year expansion including microbiome R&D and manufacturing scale-up/GMP buildout. NRC agreement end December 11 2026 is separate, not overall project completion. Exact site and equipment packages not established."
+      ],
+      "contacts": [
+        {
+          "email": "contact@ostia-sciences.com",
+          "role": "Corporate inquiry",
+          "url": "https://ostiasciences.ca/contact/"
+        }
+      ],
+      "sources": [
+        "https://investinontario.ca/press-release/ostia-sciences-accelerates-growth-new-12-million-expansion-ontario",
+        "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q1-1042498,current",
+        "https://ostiasciences.ca/contact/"
+      ],
+      "next_action": "Verify GMP facility address, clean utilities and process equipment.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-090",
+      "name": "A. Berger Precision",
+      "classification": "ADVANCED_MACHINING_AND_INSPECTION",
+      "findings": [
+        "Current agreement 1019418 ends December 31 2026; supports advanced machining and automated inspection. Prior 2023 CAD13.5m-plus capex not new investment. Current delivery and vendor unverified."
+      ],
+      "contacts": [
+        {
+          "email": "info@aberger.com",
+          "role": "Group general RFQ/sales",
+          "address": "28 Regan Road, Brampton (prior employer posting)",
+          "url": "https://aberger.com/contact/"
+        }
+      ],
+      "sources": [
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00104,current",
+        "https://aberger.com/contact/",
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2023/09/government-of-canada-invests-in-brampton-based-manufacturer-to-grow-domestic-supply-chains.html"
+      ],
+      "next_action": "Identify funded CNC and inspection systems separately.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-093",
+      "name": "EnerQuest",
+      "classification": "SWITCHGEAR_RESHORING_EXISTING_CAPABILITIES",
+      "findings": [
+        "Ontario confirms CAD15.8m manufacturing investment in Harrow; company lists switchgear assembly, paint and fabrication areas. Existing site capabilities not proof of new orders. Placeholder phone excluded."
+      ],
+      "contacts": [
+        {
+          "organization": "EnerQuest",
+          "address": "360 Queen Street, Harrow",
+          "role": "Official email inquiry form",
+          "url": "https://enerquestservices.com/email-us/"
+        }
+      ],
+      "sources": [
+        "https://news.ontario.ca/en/release/1007173/ontario_welcomes_158_million_manufacturing_investment_in_southwestern_ontario",
+        "https://enerquestservices.com/our-facility/",
+        "https://enerquestservices.com/email-us/"
+      ],
+      "next_action": "Identify funded equipment, installation and authorized procurement contact.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    }
+  ],
+  "limitations": [
+    "No live tender or individual package purchasing authority verified. Prior contacts and historical asset disclosures distinguished from new awards. Location/amount discrepancies retained. No production changes or outreach."
+  ]
+}

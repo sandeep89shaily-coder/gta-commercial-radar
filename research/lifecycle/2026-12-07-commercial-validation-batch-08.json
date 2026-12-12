@@ -1,0 +1,355 @@
+{
+  "as_of": "2026-12-07",
+  "scope": "20 distinct healthcare project IDs; compared against previous expanded gap batches. Public-source targeted review; some project records reconfirmed, not comprehensive validation.",
+  "publication": false,
+  "entries": [
+    {
+      "id": "LC-105",
+      "name": "Runnymede Caledon Recovery Centre",
+      "stage": "Combined RFQ issued June 30; subsequent RFP not verified",
+      "finding": "40 residential beds; architect and engineers already contracted; design-bid-build. Late fall 2026 RFP forecast, not confirmed issued; common qualification with LC-106.",
+      "sources": [
+        "https://www-prod.infrastructureontario.ca/en/news-and-media/news/runnymede-healthcare-centre-ptsi-centre/request-for-qualifications-issued-runnymede-healthcare-ptsi-centre-of-excellence/",
+        "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/runnymede-healthcare-centre-ptsi-centre-of-excellence-first-responders-caledon-recovery-centre/"
+      ],
+      "next_action": "Check actual shortlist and Caledon construction RFP; no open bid inferred.",
+      "contacts": [],
+      "classification": "PLANNING_RECONFIRMED_NO_NEW_AWARD",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-106",
+      "name": "Runnymede Station 3434 Toronto",
+      "stage": "Combined RFQ issued; spring 2027 RFP forecast",
+      "finding": "Five-storey ambulatory facility; separate construction solicitation from LC-105; architect and engineers contracted but names unverified.",
+      "sources": [
+        "https://www-prod.infrastructureontario.ca/en/news-and-media/news/runnymede-healthcare-centre-ptsi-centre/request-for-qualifications-issued-runnymede-healthcare-ptsi-centre-of-excellence/",
+        "https://runnymedehc.ca/ptsi-centre-of-excellence-for-first-responders/ptsi-newsroom/"
+      ],
+      "next_action": "Track separate restricted prime RFP; no double counting shared RFQ.",
+      "contacts": [],
+      "classification": "PLANNING_RECONFIRMED_NO_NEW_AWARD",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-112",
+      "name": "Collingwood General and Marine Hospital",
+      "stage": "Site acquired; pre-procurement",
+      "finding": "November owner update explicitly anticipates procurement starting in 2027; 54-acre site transferred April 14. No newly verified design consultant or construction award.",
+      "sources": [
+        "https://cgmh.on.ca/news-article/cgmh-celebrates-progress-at-future-hospital-site",
+        "https://yourfuturehospital.com/project-timelines/"
+      ],
+      "next_action": "Identify design team and confirm 2027 qualification.",
+      "contacts": [],
+      "classification": "PLANNING_RECONFIRMED_NO_NEW_AWARD",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-114",
+      "name": "Juravinski Hospital",
+      "stage": "PDC design phase",
+      "finding": "Salas O'Brien portfolio confirms mechanical, electrical, plumbing and energy modelling on PDC team, names HDR Architects and WalterFedy as partners; patient tower adds over 100 beds. Portfolio 2027 completion estimate not treated as hospital opening.",
+      "sources": [
+        "https://salasobrien.com/projects/hamilton-health-sciences-redevelopment-juravinski-site-pdc/",
+        "https://www.hamiltonhealthsciences.ca/about-us/our-organization/hospital-redevelopment/"
+      ],
+      "next_action": "Track design specifications and later GC/MEP tenders.",
+      "contacts": [
+        {
+          "organization": "Salas O'Brien",
+          "role": "Design consultant general inquiries; not purchasing",
+          "url": "https://salasobrien.com/contact/"
+        }
+      ],
+      "classification": "NEW_NAMED_DESIGN_PARTICIPANTS",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-115",
+      "name": "Muskoka Algonquin Healthcare",
+      "stage": "Stage 1.3 submitted; approval pending",
+      "finding": "Owner strategic plan describes $1B redevelopment of two hospital sites; not firm contract. Stage 1.3 submitted Nov 12 2024; October 2026 discussion reconfirmed. Owner identifies shared procurement partners, not project-specific buyers.",
+      "sources": [
+        "https://www.mahc.ca/about-us/strategic-plan/",
+        "https://www.mahc.ca/news/post/mahc-submits-stage-13-proposal-for-capital-redevelopment/",
+        "https://www.mahc.ca/about-us/accountability-and-transparency/consultants/",
+        "https://www.mymuskokanow.com/151151/news/community/muskoka-algonquin-healthcare-and-save-south-muskoka-hospital-committee-discuss-future-of-healthcare-needs/"
+      ],
+      "next_action": "Verify approval and designer awards.",
+      "contacts": [
+        {
+          "organization": "MAHC",
+          "role": "Owner identifies HealthPro, St Joseph's Capital Group/Medbuy and Mohawk Shared Services Organization as procurement partners; exact redevelopment mandate not verified",
+          "url": "https://www.mahc.ca/about-us/accountability-and-transparency/consultants/"
+        }
+      ],
+      "classification": "PLANNING_RECONFIRMED_NO_NEW_AWARD",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-116",
+      "name": "Unity Health St Joseph's",
+      "stage": "Stage 2; conceptual design",
+      "finding": "Owner August 2026 update confirms planned patient tower southeast campus, over $1B provincial investment; design subject to change.",
+      "sources": [
+        "https://unityhealth.to/about-unity-health/redevelopment/"
+      ],
+      "next_action": "Track PDC procurement and design team.",
+      "contacts": [],
+      "classification": "PLANNING_RECONFIRMED_NO_NEW_AWARD",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-117",
+      "name": "Scarborough Birchmount phase 1A",
+      "stage": "Planning; no new award",
+      "finding": "Owner describes 14 new operating rooms and over 200 new inpatient beds, emergency and imaging; June 2023 functional program submission historic; latest program status needs confirmation.",
+      "sources": [
+        "https://www.shn.ca/about-us/builditforward/",
+        "https://www.shn.ca/milestone-announcement-birchmount-hospital-phase-1a-redevelopment-proposal-submitted-to-the-ministry/"
+      ],
+      "next_action": "Monitor PDC competition; avoid transferring General Hospital cancer project awards.",
+      "contacts": [],
+      "classification": "PLANNING_RECONFIRMED_NO_NEW_AWARD",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-118",
+      "name": "Lakeridge broader redevelopment Whitby",
+      "stage": "Land transfer pending per November secondary report",
+      "finding": "Whitby future hospital separate from LC-144 Bowmanville contract; secondary report quotes mayor on provincial land transfer still being worked on. No new construction award.",
+      "sources": [
+        "https://durhampost.ca/work-on-to-complete-transfer-of-land-for-new-whitby-hospital",
+        "https://www.lh.ca/about-us/our-future/new-hospital-site-selection/"
+      ],
+      "next_action": "Confirm title transfer and phase boundary before consolidating costs.",
+      "contacts": [],
+      "classification": "PLANNING_RECONFIRMED_NO_NEW_AWARD",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-125",
+      "name": "Brant Community Healthcare",
+      "stage": "Stage 1.3 functional program submitted June 2026",
+      "finding": "Owner site identification still underway; Stage 1 of land call closed Feb 10; ED renovation is separate.",
+      "sources": [
+        "https://www.bchsys.org/news/posts/new-hospital-one-step-closer-for-brantford-brant/",
+        "https://reimaginebchs.ca/newhospitalproject/site-identification/",
+        "https://reimaginebchs.ca/new-hospital-site-identification-process-advances-as-stage-1-of-call-for-land-concludes/"
+      ],
+      "next_action": "Track site choice and design appointment.",
+      "contacts": [],
+      "classification": "PLANNING_RECONFIRMED_NO_NEW_AWARD",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-126",
+      "name": "Hotel Dieu Shaver",
+      "stage": "Functional planning and transition toward Stage 2",
+      "finding": "HDR engaged for functional program, not necessarily later PDC award; owner expects new PDC team after stage approval; September 16 update focuses on Stage 2. Construction forecast 2029.",
+      "sources": [
+        "https://www.hoteldieushaver.org/site/new-build-about-the-project",
+        "https://www.hoteldieushaver.org/site/blog/2026/09/16/ceo-expansion-sept26",
+        "https://www.hoteldieushaver.org/site/new-build-faq"
+      ],
+      "next_action": "Identify PDC tender and award; distinguish prior HDR engagement.",
+      "contacts": [],
+      "classification": "PLANNING_RECONFIRMED_NO_NEW_AWARD",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-127",
+      "name": "Kingston General Hospital replacement",
+      "stage": "Planning",
+      "finding": "City commitment of up to 95 acres at Clogg's Road near Hwy 401; owner strategic plan consultation closes December 11 2026, not tender. No new construction award.",
+      "sources": [
+        "https://www.cityofkingston.ca/news/posts/expanded-regional-hospital-access-on-the-horizon-with-proposed-complex-in-kingston-s-west-end/",
+        "https://www.kingstonhsc.ca/future"
+      ],
+      "next_action": "Check formal capital approval and design team.",
+      "contacts": [],
+      "classification": "PLANNING_RECONFIRMED_NO_NEW_AWARD",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-128",
+      "name": "Kenora All Nations Hospital",
+      "stage": "Design/procurement preparation",
+      "finding": "Owner confirms $50M provincial 2025 planning allocation for design and procurement, site due diligence and consultants; not construction budget. September campus planning underway; no hospital-specific procurement notice found.",
+      "sources": [
+        "https://kenorasnewhospital.com/",
+        "https://yourkenora.ca/work-continues-to-prepare-for-campus-of-care/"
+      ],
+      "next_action": "Verify design solicitation and separate hospital scope from LTC.",
+      "contacts": [],
+      "classification": "PLANNING_RECONFIRMED_NO_NEW_AWARD",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-129",
+      "name": "Lansdowne Children's Centre",
+      "stage": "Architect selected",
+      "finding": "Owner May 26 confirms Montgomery Sisam; trade source identifies principal Santiago Kunzle. CAD100M trade estimate not owner budget; no GC award.",
+      "sources": [
+        "https://www.lansdownecentre.ca/post/lansdowne-children-s-centre-takes-major-step-forward-with-selection-of-architect-for-new-brantford-f",
+        "https://ontarioconstructionnews.com/architect-selected-for-brantford-childrens-centre/",
+        "https://www.montgomerysisam.com/team/santiago-kunzle/"
+      ],
+      "next_action": "Track consultant and construction competitions.",
+      "contacts": [
+        {
+          "organization": "Montgomery Sisam",
+          "name": "Santiago Kunzle",
+          "role": "Principal identified in project announcement; purchasing authority unknown",
+          "url": "https://www.montgomerysisam.com/team/santiago-kunzle/"
+        }
+      ],
+      "classification": "DESIGN_AWARD_RECONFIRMED",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-130",
+      "name": "Orillia Soldiers Memorial",
+      "stage": "Planning; land agreement unresolved",
+      "finding": "Hospital July 24 said 25-acre covenant blocked key work; August agreement in principle and September independent legal advice not final release. No construction contract.",
+      "sources": [
+        "https://www.osmh.on.ca/letter-to-the-community-3/",
+        "https://www.osmh.on.ca/new-hospital/",
+        "https://ontarioconstructionnews.com/orillia-seeks-legal-advice-on-hospital-university-lands/"
+      ],
+      "next_action": "Verify executed land release and approved capital plan.",
+      "contacts": [],
+      "classification": "PLANNING_RECONFIRMED_NO_NEW_AWARD",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-131",
+      "name": "Royal Victoria Health Centre phase 1",
+      "stage": "Stage 1.3 functional planning",
+      "finding": "Owner and municipality confirm approval-dependent Barrie and Innisfil expansion; distinct complementary services development not attributed to hospital phase.",
+      "sources": [
+        "https://www.rvh.on.ca/rvhs-capital-expansion-plan/",
+        "https://www.innisfil.ca/building-development/planning-development/proposed-developments/rvh-innisfil-campus"
+      ],
+      "next_action": "Resolve phase-specific scope and design awards.",
+      "contacts": [],
+      "classification": "PLANNING_RECONFIRMED_NO_NEW_AWARD",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-132",
+      "name": "Southlake phase 1",
+      "stage": "Planning; second hospital site selected",
+      "finding": "East Gwillimbury confirmed as new hospital location April 27; land EOI closed January 15 2025. Two-site development; no confirmed package.",
+      "sources": [
+        "https://www.eastgwillimbury.ca/en/news/new-hospital-coming-to-east-gwillimbury.aspx",
+        "https://southlake.ca/newhospitalsite/"
+      ],
+      "next_action": "Reconcile Davis Drive redevelopment vs East Gwillimbury site scope.",
+      "contacts": [],
+      "classification": "PLANNING_RECONFIRMED_NO_NEW_AWARD",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-133",
+      "name": "Sunnybrook Critical Care Tower",
+      "stage": "Planning; limited primary access",
+      "finding": "Indexed owner page describes six interventional radiology suites; direct page access failed so treat as preliminary indexed evidence, not confirmed procurement.",
+      "sources": [
+        "https://sunnybrook.ca/about-sunnybrook/about-us/redevelopment/"
+      ],
+      "next_action": "Reopen official page and verify current scope, design team and tender.",
+      "contacts": [],
+      "classification": "PLANNING_RECONFIRMED_NO_NEW_AWARD",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-135",
+      "name": "UHN Proton/Particle Therapy",
+      "stage": "Early equipment-first procurement planning",
+      "finding": "Current owner vacancy closes Dec 21 2026; approximately 770000 sq ft; lower three basement levels of new podium, connects to TGH and SickKids. Senior director to work with procurement to select particle therapy vendor before design and construction consultants. No vendor tender or award verified; employment closing date not procurement deadline.",
+      "sources": [
+        "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000163539869-senior-director-proton-particle-therapy-project",
+        "https://www.uhn.ca/corporate/AboutUHN/Business_with_UHN/Pages/sap-ariba.aspx"
+      ],
+      "next_action": "Find official equipment sourcing notice and appointment; monitor sequence.",
+      "contacts": [
+        {
+          "organization": "UHN",
+          "email": "aribasupplierenablement@uhn.ca",
+          "role": "SAP Business Network supplier onboarding support; not project buyer",
+          "url": "https://www.uhn.ca/corporate/AboutUHN/Business_with_UHN/Pages/sap-ariba.aspx"
+        }
+      ],
+      "classification": "DOCUMENTED_EQUIPMENT_FIRST_PROCUREMENT_PLAN_NOT_RFQ",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-136",
+      "name": "Waterloo Regional Health Network",
+      "stage": "Functional program resubmitted Oct 9 2026",
+      "finding": "Hospital foundation says HDR and KPMB selected December 2025 for next design stage; owner Oct 2026 update requires approval before detailed design/procurement; phased site and build schedule conditional.",
+      "sources": [
+        "https://wrhnf.ca/impact/future/",
+        "https://www.wrhn.ca/news-stories/redevelopment-wrhn-community-update-continuing-momentum-to-build-waterloo-regions-new-hospital",
+        "https://www.wrhn.ca/redevelopment/redevelopment-at-wrhn"
+      ],
+      "next_action": "Track Ministry approval and construction procurement; distinguish other campus upgrades.",
+      "contacts": [
+        {
+          "organization": "WRHN",
+          "role": "Vendor inquiries",
+          "url": "https://www.wrhn.ca/about-us/purchasing-vendor-inquiries"
+        },
+        {
+          "organization": "KPMB",
+          "role": "Architect general office, not buyer",
+          "phone": "416-977-5104",
+          "url": "https://www.kpmb.com/contact/",
+          "phone_source": "https://www.kpmb.com/accessibility/"
+        }
+      ],
+      "classification": "NEW_NAMED_DESIGN_TEAM",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-137",
+      "name": "William Osler radiation oncology",
+      "stage": "Planning",
+      "finding": "Owner confirms planned expansion to bring radiation therapy to Brampton and Etobicoke community; no verified vendor or current tender.",
+      "sources": [
+        "https://www.williamoslerhs.ca/who-we-are/build-osler/"
+      ],
+      "next_action": "Check radiation oncology-specific budget, approvals, facility design and equipment sourcing.",
+      "contacts": [],
+      "classification": "PLANNING_RECONFIRMED_NO_NEW_AWARD",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    }
+  ],
+  "limitations": [
+    "No new live procurement notice verified; employment and consultation dates not procurement deadlines.",
+    "Most projects in planning; roles and corporate routes not project buyer authority.",
+    "Sunnybrook direct page inaccessible; indexed snippet only. No paid access, outreach or production changes."
+  ]
+}

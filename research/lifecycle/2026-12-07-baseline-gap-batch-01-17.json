@@ -1,0 +1,574 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-07",
+  "scope": "First 17 unresolved baseline industrial LC IDs; LC-042 included as actual 17th. Repository keyword searches returned no results even for indexed names, so no claim of exhaustive duplicate exclusion; permanent IDs reused.",
+  "qualification": "SOURCE_BACKED_INITIAL_RESEARCH_ONLY",
+  "publication": false,
+  "projects": [
+    {
+      "project_id": "LC-012",
+      "name": "Massilly North America",
+      "location": "Brantford",
+      "project_cost_cad": 85000000,
+      "funding_cad": 5000000,
+      "investment_basis": "reported project cost",
+      "milestone_date": "2026-01-27",
+      "documented_scope": "Can manufacturing and coil processing expansion; July federal project $4.55m with $1m contribution may overlap; do not add; September air approval relates to closure facility, not necessarily new can site.",
+      "potential_unverified": [
+        "Coil slitters",
+        "shears",
+        "can welding/forming",
+        "conveyors",
+        "coating",
+        "inspection",
+        "compressed air"
+      ],
+      "contact": {
+        "name": "Garnet Lasby — president",
+        "phone": "226-250-3100",
+        "email": "customerservice@massilly.ca",
+        "route": "https://www.massilly.ca/contact-us/",
+        "role": "Business or executive route; equipment purchasing authority unverified"
+      },
+      "sources": [
+        "https://news.ontario.ca/en/release/1006970/ontario_welcomes_massilly_north_americas_85_million_manufacturing_investment",
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resilience.html",
+        "https://ero.ontario.ca/node/14621",
+        "https://www.massilly.ca/contact-us/"
+      ],
+      "current_stage": "Funding/investment announced; current installation and award status not independently established",
+      "next_verification": "Identify actual purchasing lead, awarded OEM/contractor, remaining orders and completion dates; validate missing contacts",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "project_id": "LC-013",
+      "name": "Lee Li Holdings",
+      "location": "Mississauga",
+      "project_cost_cad": 533000000,
+      "funding_cad": 90000000,
+      "investment_basis": "announced anticipated lower bound; loan ceiling conditional",
+      "milestone_date": "2025-12-04",
+      "documented_scope": "Anticipated beverage expansion, existing plant +15,000 sq ft and new 85,000 sq ft facility; provincial loan up to $90m subject to agreement; September 2 2026 employer Job Bank posting reports ongoing expansion.",
+      "potential_unverified": [
+        "Bottle blowing",
+        "fillers",
+        "packaging",
+        "automated warehouse",
+        "hygienic piping",
+        "refrigeration",
+        "controls"
+      ],
+      "contact": {
+        "name": null,
+        "phone": "905-565-7288",
+        "email": "info@firstchoicebeverage.com",
+        "route": "https://firstchoicebeverage.com/contact/",
+        "role": "Business or executive route; equipment purchasing authority unverified"
+      },
+      "sources": [
+        "https://investinontario.com/press-release/lee-li-invest-533million-expand-farm-to-table-beverage-manufacturing-ontario",
+        "https://news.ontario.ca/en/release/1006814/ontario_welcomes_533_million_investment_in_agri_food_manufacturing",
+        "https://pe.jobbank.gc.ca/jobsearch/jobposting/50209752%3Bjsessionid%3DD8EF6FB9E41A3D8A7CC9C9B602222B1A.jobsearch77",
+        "https://firstchoicebeverage.com/contact/"
+      ],
+      "current_stage": "Funding/investment announced; current installation and award status not independently established",
+      "next_verification": "Identify actual purchasing lead, awarded OEM/contractor, remaining orders and completion dates; validate missing contacts",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "project_id": "LC-016",
+      "name": "Chapman's",
+      "location": "Markdale",
+      "project_cost_cad": 200000000,
+      "funding_cad": 27000000,
+      "investment_basis": "announced lower bound",
+      "milestone_date": "2025-09-19",
+      "documented_scope": "Over $200m, 175,000 sq ft expansion; initial three lines and three later lines; construction target June 2026 passed; actual commissioning unverified.",
+      "potential_unverified": [
+        "Freezers",
+        "refrigeration",
+        "CIP",
+        "sanitary pumps",
+        "future lines",
+        "spares"
+      ],
+      "contact": {
+        "name": "Ashley Chapman — COO",
+        "phone": "519-986-3131",
+        "email": "achapman@chapmans.ca",
+        "route": "https://chapmans.ca/contact-us/",
+        "role": "Business or executive route; equipment purchasing authority unverified"
+      },
+      "sources": [
+        "https://www.investontario.ca/press-release/chapmans-invests-over-200-million-expand-ice-cream-manufacturing-ontario",
+        "https://www.chapmans.ca/press-release/chapmans-expands-production-facility-with-27-million-support-from-invest-ontario/",
+        "https://greyhighlands.civicweb.net/document/370778/#page=116",
+        "https://chapmans.ca/contact-us/"
+      ],
+      "current_stage": "Funding/investment announced; current installation and award status not independently established",
+      "next_verification": "Identify actual purchasing lead, awarded OEM/contractor, remaining orders and completion dates; validate missing contacts",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "project_id": "LC-025",
+      "name": "OFGO Studio",
+      "location": "Concord",
+      "project_cost_cad": 10000000,
+      "funding_cad": 600000,
+      "investment_basis": "reported project cost",
+      "milestone_date": "2026-10-02",
+      "documented_scope": "Furniture manufacturing automation",
+      "potential_unverified": [
+        "CNC woodworking",
+        "panel handling",
+        "finishing",
+        "dust collection"
+      ],
+      "contact": {
+        "name": null,
+        "phone": "905-669-1357",
+        "email": null,
+        "route": "https://ofgo.com/contact/",
+        "role": "Business or executive route; equipment purchasing authority unverified"
+      },
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://ofgo.com/contact/"
+      ],
+      "current_stage": "Funding/investment announced; current installation and award status not independently established",
+      "next_verification": "Identify actual purchasing lead, awarded OEM/contractor, remaining orders and completion dates; validate missing contacts",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "project_id": "LC-027",
+      "name": "SinaLite",
+      "location": "Markham",
+      "project_cost_cad": 3827639,
+      "funding_cad": 2870729,
+      "investment_basis": "reported project cost",
+      "milestone_date": "2026-10-02",
+      "documented_scope": "New printing equipment; October 30 maintenance technician posting; historic Kongsberg installation is not evidence of a new unawarded order.",
+      "potential_unverified": [
+        "Print finishing",
+        "material handling",
+        "maintenance",
+        "controls"
+      ],
+      "contact": {
+        "name": null,
+        "phone": "905-480-8888",
+        "email": null,
+        "route": "https://sinalite.com/en_ca/contact-us",
+        "role": "Business or executive route; equipment purchasing authority unverified"
+      },
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://markhamontario.ca/jobs/maintenance-technician-3158797",
+        "https://www.kongsbergsystems.com/en/news-articles/sinalite-invests-in-automated-kongsberg-pcs-solution-to-boost-productivity-expand-offering-and-meet-growing-demand",
+        "https://www.bbb.org/ca/on/markham/profile/graphic-printing/sinalitecom-0107-1307954",
+        "https://sinalite.com/en_ca/contact-us"
+      ],
+      "current_stage": "Funding/investment announced; current installation and award status not independently established",
+      "next_verification": "Identify actual purchasing lead, awarded OEM/contractor, remaining orders and completion dates; validate missing contacts",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "project_id": "LC-030",
+      "name": "APS Metal Industries",
+      "location": "Pickering",
+      "project_cost_cad": 3000000,
+      "funding_cad": 1000000,
+      "investment_basis": "reported project cost",
+      "milestone_date": "2026-10-02",
+      "documented_scope": "Energy-efficient metalworking modernization",
+      "potential_unverified": [
+        "Laser cutting",
+        "press brakes",
+        "welding automation",
+        "extraction"
+      ],
+      "contact": {
+        "name": null,
+        "phone": "905-831-7698",
+        "email": "info@apsmetalindustries.com",
+        "route": "https://www.apsmetalindustries.com",
+        "role": "Business or executive route; equipment purchasing authority unverified"
+      },
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://www.recyclingmonster.com/recycling-center/aps-metals/56046",
+        "https://www.apsmetalindustries.com"
+      ],
+      "current_stage": "Funding/investment announced; current installation and award status not independently established",
+      "next_verification": "Identify actual purchasing lead, awarded OEM/contractor, remaining orders and completion dates; validate missing contacts",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "project_id": "LC-031",
+      "name": "ICON Digital Productions",
+      "location": "Markham",
+      "project_cost_cad": 2896420,
+      "funding_cad": 1303389,
+      "investment_basis": "reported project cost",
+      "milestone_date": "2026-10-02",
+      "documented_scope": "Printing and production workflow upgrade",
+      "potential_unverified": [
+        "Wide format printers",
+        "finishing",
+        "workflow systems"
+      ],
+      "contact": {
+        "name": "Alex Christopoulos — CEO",
+        "phone": "905-889-2800",
+        "email": "contact@icondigital.com",
+        "route": "https://www.icondigital.com/accessibility",
+        "role": "Business or executive route; equipment purchasing authority unverified"
+      },
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://www.icondigital.com/news/icon-digital-productions-appoints-new-ceo-alex-christopoulos",
+        "https://www.icondigital.com/accessibility"
+      ],
+      "current_stage": "Funding/investment announced; current installation and award status not independently established",
+      "next_verification": "Identify actual purchasing lead, awarded OEM/contractor, remaining orders and completion dates; validate missing contacts",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "project_id": "LC-032",
+      "name": "Future Steel Buildings",
+      "location": "Brampton (funding announcement)",
+      "project_cost_cad": 2675142,
+      "funding_cad": 700000,
+      "investment_basis": "reported project cost",
+      "milestone_date": "2026-10-02",
+      "documented_scope": "Facility and digital technology upgrade",
+      "potential_unverified": [
+        "Roll forming",
+        "fabrication",
+        "production software",
+        "plant services"
+      ],
+      "contact": {
+        "name": null,
+        "phone": "905-477-1894",
+        "email": "customercare@futurebuildings.com",
+        "route": "https://futurebuildings.com/about/contact-us.html",
+        "role": "Business or executive route; equipment purchasing authority unverified"
+      },
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://www.bbb.org/ca/on/markham/profile/metal-building/future-steel-buildings-0107-1090507",
+        "https://futurebuildings.com/about/contact-us.html"
+      ],
+      "current_stage": "Funding/investment announced; current installation and award status not independently established",
+      "next_verification": "Identify actual purchasing lead, awarded OEM/contractor, remaining orders and completion dates; validate missing contacts",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "project_id": "LC-033",
+      "name": "Rapid Aid",
+      "location": "Mississauga",
+      "project_cost_cad": 2595000,
+      "funding_cad": 700000,
+      "investment_basis": "reported project cost",
+      "milestone_date": "2026-10-02",
+      "documented_scope": "Manufacturing and product development modernization",
+      "potential_unverified": [
+        "Gel mixing/filling",
+        "sealing",
+        "packaging",
+        "inspection"
+      ],
+      "contact": {
+        "name": null,
+        "phone": "905-820-4788",
+        "email": null,
+        "route": "https://rapidaid.com/contact-us/",
+        "role": "Business or executive route; equipment purchasing authority unverified"
+      },
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://rapidaid.com/contact-us/"
+      ],
+      "current_stage": "Funding/investment announced; current installation and award status not independently established",
+      "next_verification": "Identify actual purchasing lead, awarded OEM/contractor, remaining orders and completion dates; validate missing contacts",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "project_id": "LC-035",
+      "name": "Sierra Custom Foods",
+      "location": "Brampton",
+      "project_cost_cad": 2292654,
+      "funding_cad": 600000,
+      "investment_basis": "reported project cost",
+      "milestone_date": "2026-10-02",
+      "documented_scope": "Food equipment and digital upgrades; acquired by Amir Group in 2024",
+      "potential_unverified": [
+        "Food processing",
+        "sanitary conveyors",
+        "refrigeration",
+        "controls"
+      ],
+      "contact": {
+        "name": "Casey Topping — company lists director of procurement and commodity sales; capex authority unverified",
+        "phone": null,
+        "email": "info@sierracustomfoods.com",
+        "route": "https://sierracustomfoods.com/contact-us/",
+        "role": "Business or executive route; equipment purchasing authority unverified"
+      },
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://sierracustomfoods.com/contact-us/"
+      ],
+      "current_stage": "Funding/investment announced; current installation and award status not independently established",
+      "next_verification": "Identify actual purchasing lead, awarded OEM/contractor, remaining orders and completion dates; validate missing contacts",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "project_id": "LC-036",
+      "name": "Dascan Industrial Controls",
+      "location": "Toronto",
+      "project_cost_cad": 2032000,
+      "funding_cad": 775000,
+      "investment_basis": "reported project cost",
+      "milestone_date": "2026-10-02",
+      "documented_scope": "Control panel manufacturing expansion and modernization",
+      "potential_unverified": [
+        "Panel fabrication",
+        "wire processing",
+        "electrical testing",
+        "components"
+      ],
+      "contact": {
+        "name": "Shay Friedman — president",
+        "phone": "647-885-9950",
+        "email": "shayf@dascan.com",
+        "route": "https://www.sourcefromontario.com/en/page/delegate/138226/dascan-industrial-controls",
+        "role": "Business or executive route; equipment purchasing authority unverified"
+      },
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://www.sourcefromontario.com/en/page/delegate/138226/dascan-industrial-controls"
+      ],
+      "current_stage": "Funding/investment announced; current installation and award status not independently established",
+      "next_verification": "Identify actual purchasing lead, awarded OEM/contractor, remaining orders and completion dates; validate missing contacts",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "project_id": "LC-037",
+      "name": "Feature Foods",
+      "location": "Brampton",
+      "project_cost_cad": 1989000,
+      "funding_cad": 592200,
+      "investment_basis": "reported project cost",
+      "milestone_date": "2026-10-02",
+      "documented_scope": "Seafood and sauce manufacturing modernization",
+      "potential_unverified": [
+        "Food filling",
+        "packing",
+        "hygienic pumps and refrigeration"
+      ],
+      "contact": {
+        "name": null,
+        "phone": "905-452-7741",
+        "email": null,
+        "route": "https://featurefoods.ca/pages/contact-us-feature-foods",
+        "role": "Business or executive route; equipment purchasing authority unverified"
+      },
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://featurefoods.ca/pages/contact-us-feature-foods"
+      ],
+      "current_stage": "Funding/investment announced; current installation and award status not independently established",
+      "next_verification": "Identify actual purchasing lead, awarded OEM/contractor, remaining orders and completion dates; validate missing contacts",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "project_id": "LC-038",
+      "name": "Metelix Products",
+      "location": "Brampton",
+      "project_cost_cad": 1895880,
+      "funding_cad": 600000,
+      "investment_basis": "reported project cost",
+      "milestone_date": "2026-10-02",
+      "documented_scope": "Plastic production equipment and automation upgrades",
+      "potential_unverified": [
+        "Injection molding",
+        "robots",
+        "tooling",
+        "chillers",
+        "dryers"
+      ],
+      "contact": {
+        "name": null,
+        "phone": "905-495-2374",
+        "email": null,
+        "route": "https://metelixproducts.com/contact/",
+        "role": "Business or executive route; equipment purchasing authority unverified"
+      },
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://metelixproducts.com/contact/"
+      ],
+      "current_stage": "Funding/investment announced; current installation and award status not independently established",
+      "next_verification": "Identify actual purchasing lead, awarded OEM/contractor, remaining orders and completion dates; validate missing contacts",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "project_id": "LC-039",
+      "name": "Technical Steel",
+      "location": "East Gwillimbury",
+      "project_cost_cad": 1839677,
+      "funding_cad": 900000,
+      "investment_basis": "reported project cost",
+      "milestone_date": "2026-10-02",
+      "documented_scope": "Fabrication automation and equipment modernization",
+      "potential_unverified": [
+        "CNC cutting",
+        "welding",
+        "lifting",
+        "beam processing"
+      ],
+      "contact": {
+        "name": null,
+        "phone": "905-761-9330",
+        "email": "info@thetcsgroup.ca",
+        "route": "https://www.technicalsteel.com/blank-3",
+        "role": "Business or executive route; equipment purchasing authority unverified"
+      },
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://www.technicalsteel.com/blank-3"
+      ],
+      "current_stage": "Funding/investment announced; current installation and award status not independently established",
+      "next_verification": "Identify actual purchasing lead, awarded OEM/contractor, remaining orders and completion dates; validate missing contacts",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "project_id": "LC-040",
+      "name": "Canada Smoked Fish",
+      "location": "Mississauga",
+      "project_cost_cad": 1420823,
+      "funding_cad": 639370,
+      "investment_basis": "reported project cost",
+      "milestone_date": "2026-10-02",
+      "documented_scope": "Seafood processing upgrades",
+      "potential_unverified": [
+        "Smoking ovens",
+        "refrigeration",
+        "vacuum packaging",
+        "sanitation"
+      ],
+      "contact": {
+        "name": null,
+        "phone": null,
+        "email": "info@canadasmokedfishco.com",
+        "route": "https://www.canadasmokedfishco.com/say-hello",
+        "role": "Business or executive route; equipment purchasing authority unverified"
+      },
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://www.canadasmokedfishco.com/say-hello"
+      ],
+      "current_stage": "Funding/investment announced; current installation and award status not independently established",
+      "next_verification": "Identify actual purchasing lead, awarded OEM/contractor, remaining orders and completion dates; validate missing contacts",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "project_id": "LC-041",
+      "name": "Scapa Tapes",
+      "location": "Renfrew",
+      "project_cost_cad": 10500000,
+      "funding_cad": 2000000,
+      "investment_basis": "reported project cost",
+      "milestone_date": "2026-10-15",
+      "documented_scope": "Advanced production technology; grant period Dec 21 2024 to Dec 31 2026 is not a commissioning date",
+      "potential_unverified": [
+        "Coating",
+        "slitting",
+        "winding",
+        "adhesive mixing",
+        "ventilation"
+      ],
+      "contact": {
+        "name": null,
+        "phone": "613-432-8545",
+        "email": null,
+        "route": "https://renfrewareachamber.ca/our-members/658/scapa-north-america/",
+        "role": "Business or executive route; equipment purchasing authority unverified"
+      },
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/ten-organizations-in-eastern-ontario-receive-support-to-grow-boost-competitiveness-and-diversify.html",
+        "https://search.open.canada.ca/grants/record/feddevontario%2C062-2025-2026-Q2-00015%2Ccurrent",
+        "https://renfrewareachamber.ca/our-members/658/scapa-north-america/"
+      ],
+      "current_stage": "Funding/investment announced; current installation and award status not independently established",
+      "next_verification": "Identify actual purchasing lead, awarded OEM/contractor, remaining orders and completion dates; validate missing contacts",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "project_id": "LC-042",
+      "name": "Continental Conveyor",
+      "location": "Napanee",
+      "project_cost_cad": 2875000,
+      "funding_cad": 1000000,
+      "investment_basis": "reported project cost",
+      "milestone_date": "2026-10-15",
+      "documented_scope": "Advanced manufacturing technology adoption",
+      "potential_unverified": [
+        "Fabrication automation",
+        "CNC machining",
+        "welding",
+        "inspection"
+      ],
+      "contact": {
+        "name": null,
+        "phone": "613-354-3318",
+        "email": "salesnap@continentalconveyor.ca",
+        "route": "https://continentalconveyor.ca/contact-corporation/",
+        "role": "Business or executive route; equipment purchasing authority unverified"
+      },
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/ten-organizations-in-eastern-ontario-receive-support-to-grow-boost-competitiveness-and-diversify.html",
+        "https://continentalconveyor.ca/contact-corporation/"
+      ],
+      "current_stage": "Funding/investment announced; current installation and award status not independently established",
+      "next_verification": "Identify actual purchasing lead, awarded OEM/contractor, remaining orders and completion dates; validate missing contacts",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    }
+  ]
+}

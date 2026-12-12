@@ -1,0 +1,928 @@
+{
+  "schema": "comintel.lifecycle-reconciliation-review.v1",
+  "date": "2026-12-08",
+  "scope": "65 conversation ordinals 36–100",
+  "publication": false,
+  "counts": {
+    "INDEX_ONLY_NO_MATCHING_APPROVED_BRIEF": 3,
+    "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY": 23,
+    "EXISTING_APPROVED_ARCHIVE": 37,
+    "PRIMARY_SOURCE_PENDING": 2
+  },
+  "limitations": [
+    "Approved archive membership checked from main manifest; no live page verification. Archive-only records are searchable published briefs under current builder, not missing solely because no LC ID exists; do not duplicate them.",
+    "Project identity source supported is not contact-complete or procurement-verified; no new production IDs or archive mutations.",
+    "Full archive alias reconciliation and buyer contact checks still needed before release. Kitchener stable owner detail still needed. Existing index-only records need full briefs.",
+    "No paid tender documents accessed."
+  ],
+  "rows": [
+    {
+      "ordinal": 36,
+      "name": "Mayfair Gold Fenn-Gib",
+      "location": "Matheson",
+      "existing_index_id": "LC-191",
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "INDEX_ONLY_NO_MATCHING_APPROVED_BRIEF",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 37,
+      "name": "Magna Mining Crean Hill",
+      "location": "Sudbury",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY",
+      "evidence": {
+        "source": "https://magnamining.com/magna-mining-reports-results-of-crean-hill-pre-feasibility-study-with-construction-to-begin-in-2027/",
+        "finding": "Pre-feasibility study; construction targeted 2027, not a confirmed purchase order.",
+        "additional_sources": [
+          "https://magnamining.com/magna-mining-announces-filing-of-the-ni-43-101-pre-feasibility-technical-report-for-the-crean-hill-project-in-sudbury-ontario/"
+        ]
+      },
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 38,
+      "name": "Concast Pipe",
+      "location": "Oakville",
+      "existing_index_id": "LC-004",
+      "existing_archive_id": "lifecycle:LC-004",
+      "approved_release_snapshots": [
+        "release-2026-12-07-three-manufacturing"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 39,
+      "name": "Atlas Clinton Building Components",
+      "location": "Vanastra",
+      "existing_index_id": "LC-231",
+      "existing_archive_id": "lifecycle:LC-231",
+      "approved_release_snapshots": [
+        "release-2026-12-07-three-manufacturing"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 40,
+      "name": "Atlas Colborne facility",
+      "location": "Colborne",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY",
+      "evidence": {
+        "source": "https://www.atlasengineeredproducts.com/news/atlas-engineered-products-announces-acquisition-of-42-acres-of-land-in-colborne-ontario-to-support-automation-of-trusses-and-wall-panels",
+        "finding": "42-acre land acquisition for proposed automated truss/wall panel facility; verify recent status, separate from Clinton LC-231.",
+        "additional_sources": []
+      },
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 41,
+      "name": "Piston Automotive",
+      "location": "Mississauga",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY",
+      "evidence": {
+        "source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "finding": "Federal announcement Dec 4 confirms funded project. Validate precise scope, stage, decision-maker and contact before release.",
+        "additional_sources": []
+      },
+      "existing_research_file": "research/lifecycle/2026-12-06-peel-industrial-equipment-review.json"
+    },
+    {
+      "ordinal": 42,
+      "name": "The Produce Counter",
+      "location": "Brampton",
+      "existing_index_id": null,
+      "existing_archive_id": "feddev-peel-20261204:produce-counter",
+      "approved_release_snapshots": [
+        "release-2026-12-06"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": "editorial/captures/comintel-2026-12-06-peel-and-tender-observations.json"
+    },
+    {
+      "ordinal": 43,
+      "name": "Avion Technologies",
+      "location": "Mississauga",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY",
+      "evidence": {
+        "source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "finding": "Federal announcement Dec 4 confirms funded project. Validate precise scope, stage, decision-maker and contact before release.",
+        "additional_sources": []
+      },
+      "existing_research_file": "research/lifecycle/2026-12-06-peel-industrial-equipment-review-part2.json"
+    },
+    {
+      "ordinal": 44,
+      "name": "Van der Graaf",
+      "location": "Brampton",
+      "existing_index_id": null,
+      "existing_archive_id": "feddev-peel-20261204:van-der-graaf",
+      "approved_release_snapshots": [
+        "release-2026-12-06"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": "editorial/captures/comintel-2026-12-06-peel-and-tender-observations.json"
+    },
+    {
+      "ordinal": 45,
+      "name": "Tsubaki Canada",
+      "location": "Mississauga",
+      "existing_index_id": null,
+      "existing_archive_id": "feddev-peel-20261204:tsubaki",
+      "approved_release_snapshots": [
+        "release-2026-12-06"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": "editorial/captures/comintel-2026-12-06-peel-and-tender-observations.json"
+    },
+    {
+      "ordinal": 46,
+      "name": "Vive Crop Protection",
+      "location": "Mississauga",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY",
+      "evidence": {
+        "source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "finding": "Federal announcement Dec 4 confirms funded project. Validate precise scope, stage, decision-maker and contact before release.",
+        "additional_sources": []
+      },
+      "existing_research_file": "research/lifecycle/2026-12-06-peel-industrial-equipment-review-part2.json"
+    },
+    {
+      "ordinal": 47,
+      "name": "A's Precision Machining",
+      "location": "Mississauga",
+      "existing_index_id": null,
+      "existing_archive_id": "feddev-peel-20261204:as-precision",
+      "approved_release_snapshots": [
+        "release-2026-12-06"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": "editorial/captures/comintel-2026-12-06-peel-and-tender-observations.json"
+    },
+    {
+      "ordinal": 48,
+      "name": "Temspec",
+      "location": "Mississauga",
+      "existing_index_id": null,
+      "existing_archive_id": "feddev-peel-20261204:temspec",
+      "approved_release_snapshots": [
+        "release-2026-12-06"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": "editorial/captures/comintel-2026-12-06-peel-and-tender-observations.json"
+    },
+    {
+      "ordinal": 49,
+      "name": "Custom Contract Manufacturing Services",
+      "location": "Bolton",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY",
+      "evidence": {
+        "source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "finding": "Federal announcement Dec 4 confirms funded project. Validate precise scope, stage, decision-maker and contact before release.",
+        "additional_sources": []
+      },
+      "existing_research_file": "research/lifecycle/2026-12-06-peel-industrial-equipment-review.json"
+    },
+    {
+      "ordinal": 50,
+      "name": "CUBE Building Systems",
+      "location": "Brampton",
+      "existing_index_id": null,
+      "existing_archive_id": "feddev-peel-20261204:cube",
+      "approved_release_snapshots": [
+        "release-2026-12-06"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": "editorial/captures/comintel-2026-12-06-peel-and-tender-observations.json"
+    },
+    {
+      "ordinal": 51,
+      "name": "Benson Steel",
+      "location": "Bolton",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY",
+      "evidence": {
+        "source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "finding": "Federal announcement Dec 4 confirms funded project. Validate precise scope, stage, decision-maker and contact before release.",
+        "additional_sources": []
+      },
+      "existing_research_file": "research/lifecycle/2026-12-06-peel-industrial-equipment-review.json"
+    },
+    {
+      "ordinal": 52,
+      "name": "MTD Metro Tool and Die",
+      "location": "Mississauga",
+      "existing_index_id": null,
+      "existing_archive_id": "feddev-peel-20261204:mtd-metro",
+      "approved_release_snapshots": [
+        "release-2026-12-06"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": "editorial/captures/comintel-2026-12-06-peel-and-tender-observations.json"
+    },
+    {
+      "ordinal": 53,
+      "name": "Integran Technologies",
+      "location": "Mississauga",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY",
+      "evidence": {
+        "source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "finding": "Federal announcement Dec 4 confirms funded project. Validate precise scope, stage, decision-maker and contact before release.",
+        "additional_sources": []
+      },
+      "existing_research_file": "research/lifecycle/2026-12-06-peel-industrial-equipment-review.json"
+    },
+    {
+      "ordinal": 54,
+      "name": "TRUELY Foods",
+      "location": "Mississauga",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY",
+      "evidence": {
+        "source": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/fifteen-businesses-in-peel-region-receive-government-of-canada-support-to-modernize-operations-strengthen-supply-chain-resilience-and-accelerate-gr.html",
+        "finding": "Federal announcement Dec 4 confirms funded project. Validate precise scope, stage, decision-maker and contact before release.",
+        "additional_sources": []
+      },
+      "existing_research_file": "research/lifecycle/2026-12-06-peel-industrial-equipment-review-part2.json"
+    },
+    {
+      "ordinal": 55,
+      "name": "Hitachi Construction Truck Manufacturing fleet supply",
+      "location": "Guelph",
+      "existing_index_id": null,
+      "existing_archive_id": "corporate:hitachi-guelph-fleet-manufacturing",
+      "approved_release_snapshots": [
+        "release-2026-12-06",
+        "release-2026-12-07-three-updates"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": "research/lifecycle/2026-12-07-industrial-infrastructure-batch-2.json"
+    },
+    {
+      "ordinal": 56,
+      "name": "Hammond Manufacturing",
+      "location": "Fergus and Guelph",
+      "existing_index_id": "LC-098",
+      "existing_archive_id": "lifecycle:LC-098",
+      "approved_release_snapshots": [
+        "release-2026-12-07-major-industrial-profiles"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 57,
+      "name": "BWXT Cambridge",
+      "location": "Cambridge",
+      "existing_index_id": "LC-230",
+      "existing_archive_id": "lifecycle:LC-230",
+      "approved_release_snapshots": [
+        "release-2026-12-07-three-manufacturing"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 58,
+      "name": "Napanee BESS Phase 2",
+      "location": "Greater Napanee",
+      "existing_index_id": "LC-161",
+      "existing_archive_id": "lifecycle:LC-161",
+      "approved_release_snapshots": [
+        "release-2026-12-07-energy-mining-profiles"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 59,
+      "name": "Bowmanville Hospital",
+      "location": "Bowmanville",
+      "existing_index_id": "LC-144",
+      "existing_archive_id": "lifecycle:LC-144",
+      "approved_release_snapshots": [
+        "release-2026-12-07-eight-lifecycle-profiles"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 60,
+      "name": "DCC data centre WA257004",
+      "location": "National Capital Region",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PRIMARY_SOURCE_PENDING",
+      "evidence": {
+        "source": "https://govbidalerts.org/procurements/f18e69c8-69fc-4fae-b8de-598e7dac8206",
+        "finding": "Secondary mirror only; conditional advance notice WA257004, not an award. Obtain official DCC notice.",
+        "additional_sources": []
+      },
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 61,
+      "name": "Uxbridge Hospital",
+      "location": "Uxbridge",
+      "existing_index_id": "LC-103",
+      "existing_archive_id": "lifecycle:LC-103",
+      "approved_release_snapshots": [
+        "release-2026-12-07-institutional-profiles"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 62,
+      "name": "Fancsy Family Hospital diagnostic and treatment block",
+      "location": "Windsor",
+      "existing_index_id": "LC-104",
+      "existing_archive_id": "lifecycle:LC-104",
+      "approved_release_snapshots": [
+        "release-2026-12-07-institutional-profiles"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 63,
+      "name": "Velan nuclear valve facility",
+      "location": "Durham Region",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY",
+      "evidence": {
+        "source": "https://news.ontario.ca/en/release/1007617/ontario_expanding_small_modular_reactor_supply_chain_into_european_markets",
+        "finding": "Durham nuclear valve manufacturing investment; verify precise facility and contracting packages.",
+        "additional_sources": []
+      },
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 64,
+      "name": "CarbonFree Kynoch",
+      "location": "Iron Bridge",
+      "existing_index_id": "LC-150",
+      "existing_archive_id": "lifecycle:LC-150",
+      "approved_release_snapshots": [
+        "release-2026-12-07-lt2-solar-profiles"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 65,
+      "name": "Ford Oakville",
+      "location": "Oakville",
+      "existing_index_id": "LC-001",
+      "existing_archive_id": "lifecycle:LC-001",
+      "approved_release_snapshots": [
+        "release-2026-12-07-expanded-nine"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 66,
+      "name": "HOPA Sault port",
+      "location": "Sault Ste. Marie",
+      "existing_index_id": "LC-006",
+      "existing_archive_id": "lifecycle:LC-006",
+      "approved_release_snapshots": [
+        "release-2026-12-07-expanded-nine"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 67,
+      "name": "Hitachi Energy transformer insulation",
+      "location": "London",
+      "existing_index_id": "LC-003",
+      "existing_archive_id": "lifecycle:LC-003",
+      "approved_release_snapshots": [
+        "release-2026-12-07-expanded-nine"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 68,
+      "name": "Generation Mining Marathon",
+      "location": "Marathon",
+      "existing_index_id": "LC-007",
+      "existing_archive_id": "lifecycle:LC-007",
+      "approved_release_snapshots": [
+        "release-2026-12-07-four-industrial-profiles"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 69,
+      "name": "Hydro One Northeast Power Line",
+      "location": "Sudbury / Algoma",
+      "existing_index_id": "LC-176",
+      "existing_archive_id": "lifecycle:LC-176",
+      "approved_release_snapshots": [
+        "release-2026-12-07-transmission-profiles"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 70,
+      "name": "Tempel Canada",
+      "location": "Burlington",
+      "existing_index_id": "LC-005",
+      "existing_archive_id": "lifecycle:LC-005",
+      "approved_release_snapshots": [
+        "release-2026-12-07-ten-lifecycle-profiles"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 71,
+      "name": "Kenogamisis Greenstone Solar",
+      "location": "Geraldton",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY",
+      "evidence": {
+        "source": "https://www.kecsolar.com/",
+        "finding": "Proposed 8.5 MWdc/6.3 MWac Greenstone solar facility; not a construction award.",
+        "additional_sources": []
+      },
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 72,
+      "name": "Dundalk wastewater tender 4609-26",
+      "location": "Dundalk",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY",
+      "evidence": {
+        "source": "https://www.southgate.ca/news/posts/rft-dundalk-wastewater-treatment-facility-expansion/",
+        "finding": "Owner confirms tender 4609-26. Verify closing and contacts directly before release.",
+        "additional_sources": []
+      },
+      "existing_research_file": "research/lifecycle/2026-12-06-ontario-water-infrastructure-review.json"
+    },
+    {
+      "ordinal": 73,
+      "name": "Kinross Great Bear",
+      "location": "Red Lake",
+      "existing_index_id": "LC-189",
+      "existing_archive_id": "lifecycle:LC-189",
+      "approved_release_snapshots": [
+        "release-2026-12-07-four-industrial-profiles"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 74,
+      "name": "Sunrise Farms",
+      "location": "Woodstock",
+      "existing_index_id": "LC-009",
+      "existing_archive_id": "lifecycle:LC-009",
+      "approved_release_snapshots": [
+        "release-2026-12-07-ten-lifecycle-profiles"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 75,
+      "name": "Letar",
+      "location": "Vaughan",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY",
+      "evidence": {
+        "source": "https://news.ontario.ca/en/backgrounder/1006890/ontario_protecting_tariff_impacted_workers_and_businesses",
+        "finding": "Letar chemical processing facility investment; distinguish funding phases.",
+        "additional_sources": [
+          "https://laurasmithmpp.ca/ontario-welcomes-over-5-2m-manufacturing-investment-in-thornhill/"
+        ]
+      },
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 76,
+      "name": "Neoen Paradis Bay",
+      "location": "Temiskaming District",
+      "existing_index_id": "LC-158",
+      "existing_archive_id": "lifecycle:LC-158",
+      "approved_release_snapshots": [
+        "release-2026-12-07-lt2-solar-profiles"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 77,
+      "name": "Peel pumping station upgrades 2026-275T",
+      "location": "Peel",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY",
+      "evidence": {
+        "source": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ede7a570-df40-40b7-9027-a2aa02eb1cc5",
+        "finding": "OPEN Dec 18 2026 noon EST; questions Dec 14 noon. Two pumping station upgrades while operations continue.",
+        "additional_sources": []
+      },
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 78,
+      "name": "Honda Alliston",
+      "location": "Alliston",
+      "existing_index_id": "LC-002",
+      "existing_archive_id": "lifecycle:LC-002",
+      "approved_release_snapshots": [
+        "release-2026-12-07-expanded-nine"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 79,
+      "name": "Kiturami Canadian pilot",
+      "location": "Vaughan",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY",
+      "evidence": {
+        "source": "https://www.investontario.ca/press-release/kiturami-environmental-technologies-opens-ontario-office-support-north-american-growth",
+        "finding": "Vaughan showroom and sales office opened Nov 30; pilot site not confirmed; do not claim factory construction.",
+        "additional_sources": []
+      },
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 80,
+      "name": "Ranovus",
+      "location": "Ottawa",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY",
+      "evidence": {
+        "source": "https://news.ontario.ca/en/release/1006340/ontario_welcomes_over_100_million_investment_in_the_critical_technologies_sector",
+        "finding": "Ottawa semiconductor expansion; current package timing needs confirmation.",
+        "additional_sources": [
+          "https://ranovus.com/contact-us/"
+        ]
+      },
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 81,
+      "name": "Neoen Dunns Valley",
+      "location": "Algoma",
+      "existing_index_id": "LC-152",
+      "existing_archive_id": "lifecycle:LC-152",
+      "approved_release_snapshots": [
+        "release-2026-12-07-lt2-solar-profiles"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 82,
+      "name": "Electra cobalt refinery",
+      "location": "Temiskaming Shores",
+      "existing_index_id": "LC-018",
+      "existing_archive_id": "lifecycle:LC-018",
+      "approved_release_snapshots": [
+        "release-2026-12-07-major-industrial-profiles"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 83,
+      "name": "Pharmaline",
+      "location": "London",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY",
+      "evidence": {
+        "source": "https://www.ledc.com/news/pharmaline-chooses-london-new-manufacturing-facility",
+        "finding": "New London manufacturing site selected; founder/CEO Suresh Kolla; procurement not confirmed.",
+        "additional_sources": [
+          "https://pharmalineinc.com/contact-us"
+        ]
+      },
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 84,
+      "name": "Highbury Industrial Park",
+      "location": "London",
+      "existing_index_id": "LC-213",
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "INDEX_ONLY_NO_MATCHING_APPROVED_BRIEF",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 85,
+      "name": "SEKISUI modular manufacturing",
+      "location": "Burlington",
+      "existing_index_id": "LC-011",
+      "existing_archive_id": "lifecycle:LC-011",
+      "approved_release_snapshots": [
+        "release-2026-12-07-major-industrial-profiles"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 86,
+      "name": "Ferrero",
+      "location": "Brantford",
+      "existing_index_id": "LC-100",
+      "existing_archive_id": "lifecycle:LC-100",
+      "approved_release_snapshots": [
+        "release-2026-12-07-major-industrial-profiles"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 87,
+      "name": "Tenaris",
+      "location": "Sault Ste. Marie",
+      "existing_index_id": "LC-008",
+      "existing_archive_id": "lifecycle:LC-008",
+      "approved_release_snapshots": [
+        "release-2026-12-07-major-industrial-profiles"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 88,
+      "name": "Canada Nickel Crawford",
+      "location": "Timmins",
+      "existing_index_id": "LC-190",
+      "existing_archive_id": "lifecycle:LC-190",
+      "approved_release_snapshots": [
+        "release-2026-12-07-energy-mining-profiles"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 89,
+      "name": "Frontier Lithium PAK",
+      "location": "Northwestern Ontario",
+      "existing_index_id": "LC-192",
+      "existing_archive_id": "lifecycle:LC-192",
+      "approved_release_snapshots": [
+        "release-2026-12-07-energy-mining-profiles"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 90,
+      "name": "National Dry Beverages",
+      "location": "Toronto",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY",
+      "evidence": {
+        "source": "https://www.toronto.ca/news/city-of-toronto-marks-construction-milestone-for-first-project-approved-under-edge-incentive-program/",
+        "finding": "Manufacturing expansion construction milestone; permits and servicing recorded. Current packages unverified.",
+        "additional_sources": [
+          "https://www.nationaldry.ca/contact",
+          "https://www.toronto.ca/news/city-of-toronto-announces-first-recipient-of-edge-incentive-funding-reinforcing-support-for-manufacturing-in-toronto/"
+        ]
+      },
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 91,
+      "name": "Heron Industrial Park WP-018-2026",
+      "location": "Mitchell",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY",
+      "evidence": {
+        "source": "https://www.westperth.com/news/posts/contract-award-notice-public-notice-wp-018-2026-heron-industrial-park/",
+        "finding": "Award notice exists; do not list as open. Verify contractor and outstanding subcontract opportunities.",
+        "additional_sources": [
+          "https://westperth.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/db2efa52-2e85-45ff-9bab-434bf4de2b5c"
+        ]
+      },
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 92,
+      "name": "Ross Video",
+      "location": "Ottawa / Iroquois",
+      "existing_index_id": "LC-010",
+      "existing_archive_id": "lifecycle:LC-010",
+      "approved_release_snapshots": [
+        "release-2026-12-07-major-industrial-profiles"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 93,
+      "name": "Ontario Truss and Wall",
+      "location": "Foxboro",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY",
+      "evidence": {
+        "source": "https://news.ontario.ca/en/release/1007703/ontario-investing-over-3-million-to-expand-made-in-ontario-wood-manufacturing",
+        "finding": "Foxboro plant: 20,000 sq ft addition and automation; confirm packages.",
+        "additional_sources": [
+          "https://www.ontariotruss.com/contact-us/",
+          "https://www.duconcontractors.com/project/ontario-truss-and-wall"
+        ]
+      },
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 94,
+      "name": "Bernie McGlynn Lumber",
+      "location": "Mildmay",
+      "existing_index_id": "LC-082",
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "INDEX_ONLY_NO_MATCHING_APPROVED_BRIEF",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 95,
+      "name": "Symington pump station ES-2026-12 T-19-26",
+      "location": "Belleville",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY",
+      "evidence": {
+        "source": "https://belleville.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/fee741f7-2024-4775-8735-6017f03f92fb",
+        "finding": "OPEN until Dec 14 2026 1 pm EST. Question deadline passed Dec 3.",
+        "additional_sources": []
+      },
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 96,
+      "name": "St Andrews pump station T2026-189",
+      "location": "Cambridge",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY",
+      "evidence": {
+        "source": "https://regionofwaterloo.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/1927521b-53ba-43a9-9fd6-7f2e37ed21ba",
+        "finding": "OPEN until Dec 18 2026 2:00:59 pm EST; under PQ2026-19; questions Dec 11 4 pm.",
+        "additional_sources": []
+      },
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 97,
+      "name": "Carson Drive pump station Q26-163",
+      "location": "Kitchener",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PROJECT_IDENTITY_SOURCE_SUPPORTED_NOT_PUBLICATION_READY",
+      "evidence": {
+        "source": "https://opportunities.bidsandtenders.com/?dir=DESC&page=7&pageSize=50&sort=Name&status=Open",
+        "finding": "Platform list shows Q26-163 open until Jan 7 2027 1 pm EST. Obtain stable owner detail URL before release.",
+        "additional_sources": []
+      },
+      "existing_research_file": "research/lifecycle/2026-12-06-ontario-water-infrastructure-review.json"
+    },
+    {
+      "ordinal": 98,
+      "name": "Halton Hills No 4 prequalification S-2689B-A-26",
+      "location": "Halton Hills",
+      "existing_index_id": null,
+      "existing_archive_id": null,
+      "approved_release_snapshots": [],
+      "status": "PRIMARY_SOURCE_PENDING",
+      "evidence": {
+        "source": "https://haltonregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/99901a14-3199-4454-957c-f3b3af4af3b5",
+        "finding": "Owner detail inaccessible; secondary lead only, prequalification not award.",
+        "additional_sources": [
+          "https://muniserv.ca/rfps/99901a14-3199-4454-957c-f3b3af4af3b5"
+        ]
+      },
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 99,
+      "name": "Vianode Via TWO",
+      "location": "St. Thomas",
+      "existing_index_id": "LC-015",
+      "existing_archive_id": "lifecycle:LC-015",
+      "approved_release_snapshots": [
+        "release-2026-12-07-major-industrial-profiles"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    },
+    {
+      "ordinal": 100,
+      "name": "Sandvik workshop",
+      "location": "Sudbury",
+      "existing_index_id": "LC-019",
+      "existing_archive_id": "lifecycle:LC-019",
+      "approved_release_snapshots": [
+        "release-2026-12-07-major-industrial-profiles"
+      ],
+      "status": "EXISTING_APPROVED_ARCHIVE",
+      "evidence": null,
+      "existing_research_file": null
+    }
+  ]
+}

@@ -1,0 +1,2462 @@
+{
+  "as_of": "2026-12-07",
+  "scope": "Copied exact-ID original source records; source claims not revalidated",
+  "source_files": [
+    "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+    "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+    "research/lifecycle/2026-12-07-conversation-series-crosswalk-36-100.json",
+    "research/lifecycle/2026-12-01-ontario-food-life-sciences-audit.json",
+    "research/lifecycle/2026-12-07-industrial-infrastructure-batch-2.json",
+    "research/lifecycle/2026-12-06-toronto-infrastructure-milestone-review.json",
+    "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+    "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+    "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+    "research/lifecycle/2026-12-02-hospital-deep-research.json"
+  ],
+  "records": [
+    {
+      "id": "LC-060",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-060",
+          "name": "Ricci Food Group",
+          "project_cost_cad": 1120871,
+          "federal_contribution_cad": 500000,
+          "announcement_date": "2026-10",
+          "documented_scope_and_gap": "Automated frozen-food manufacturing improvements; equipment models unknown.",
+          "contact_route": "416-798-9900 (trade directory; not purchasing)",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+            "https://www.ctidirectory.com/search/company.cfm?company=121432"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-061",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-061",
+          "name": "Bock North America",
+          "project_cost_cad": 1124893,
+          "federal_contribution_cad": 500000,
+          "announcement_date": "2026-07-23",
+          "documented_scope_and_gap": "High-precision moulding; company confirms vertical injection moulding machine with servo rotary table commissioned in March. About 20 moulding machines and two 10-ton cranes are installed; maintenance lead, not open machine order.",
+          "contact_route": "Corporate Canada contact page",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+            "https://www.bockonline.de/en/company/canada",
+            "https://www.bockonline.de/en/contact"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-062",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-062",
+          "name": "Blade Air",
+          "project_cost_cad": 1275000,
+          "federal_contribution_cad": 446250,
+          "announcement_date": "2026-07-17",
+          "documented_scope_and_gap": "HVAC filter manufacturing automation and site improvements. Agreement ends 2027-12-31; current contact address North York, grant location Scarborough; verify site.",
+          "contact_route": "info@bladeair.com",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/nine-greater-toronto-area-businesses-and-organizations-receive-support-to-innovate-grow-and-compete.html",
+            "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q1-00059,current",
+            "https://www.bladeair.com/contact-us"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-063",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-063",
+          "name": "Merit Precision",
+          "project_cost_cad": 1385000,
+          "federal_contribution_cad": 600000,
+          "announcement_date": "2026-10-15",
+          "documented_scope_and_gap": "Production machinery, product development and reshoring; agreement ends 2027-12-31.",
+          "contact_route": "sales@meritprecision.com",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/ten-organizations-in-eastern-ontario-receive-support-to-grow-boost-competitiveness-and-diversify.html",
+            "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q2-00092,current",
+            "https://meritprecision.com/contact/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-064",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-064",
+          "name": "Benmet Steel & Metal",
+          "project_cost_cad": 1400000,
+          "federal_contribution_cad": 700000,
+          "announcement_date": "2026-07",
+          "documented_scope_and_gap": "Recycling facility improvements; exact equipment and award unknown; approximate cost as reported.",
+          "contact_route": "Company locations/contact page",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-invests-to-help-guelph-businesses-grow-innovate-and-increase-their-resilience.html",
+            "https://www.benmetsteel.com/contact-us/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-065",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-065",
+          "name": "Cello Products",
+          "project_cost_cad": 1414000,
+          "federal_contribution_cad": 500000,
+          "announcement_date": "2026-07-23",
+          "documented_scope_and_gap": "Copper/brass fitting production and dispatch automation. Company confirms modernization; older permit lists CNC and bender exhaust, parts washers, heating; not a new order.",
+          "contact_route": "custservice@celloproducts.com",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+            "https://celloproducts.com/investing-in-growth.html",
+            "https://ero.ontario.ca/notice/013-4580",
+            "https://www.celloproducts.com/contact.html"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-066",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-066",
+          "name": "CABN",
+          "project_cost_cad": 1477010,
+          "federal_contribution_cad": 521500,
+          "announcement_date": "2026-10-15",
+          "documented_scope_and_gap": "October 15 shipping/receiving infrastructure expansion. Separate March 3 provincial announcement reports $12,339,475 investment for production expansion and inventory facility; overlap unresolved, do not add. CEO Jackson Wyatt named in local report, not verified buyer.",
+          "contact_route": "1-888-751-2226; sales@cabn.co (general)",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/ten-organizations-in-eastern-ontario-receive-support-to-grow-boost-competitiveness-and-diversify.html",
+            "https://steveclarkmpp.com/ontario-welcomes-12-3-million-manufacturing-investment-in-brockville/",
+            "https://brockvilleist.com/2026/03/04/12-3m-investment-to-expand-brockville-prefab-housing-manufacturer/",
+            "https://cabn.co/pages/contact",
+            "https://cabn.co/pages/cabn-configuration"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-067",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-067",
+          "name": "Emtek Processed Alloys",
+          "project_cost_cad": 1592332,
+          "federal_contribution_cad": 597125,
+          "announcement_date": "2026-07-23",
+          "documented_scope_and_gap": "Advanced alloy processing machinery; company confirms federal-supported investment, precise package and stage unknown.",
+          "contact_route": "Company contact page",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+            "https://emtekalloys.com/emtek-receives-federal-support/",
+            "https://emtekalloys.com/get-in-touch/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-068",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-068",
+          "name": "Automation Design and Installation",
+          "project_cost_cad": 1800000,
+          "federal_contribution_cad": 675000,
+          "announcement_date": "2026-08-31",
+          "documented_scope_and_gap": "Expand custom manufacturing and robotic/CNC capabilities for mining and nuclear markets; exact purchases not disclosed.",
+          "contact_route": "info@adiinc.ca; 905-662-0006",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/nine-hamilton-businesses-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-growth.html",
+            "https://www.adiinc.ca/contact",
+            "https://ca.linkedin.com/company/automation-design-and-installation"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-069",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-069",
+          "name": "Armour Alloys",
+          "project_cost_cad": 1960000,
+          "federal_contribution_cad": 980000,
+          "announcement_date": "2026-07-23",
+          "documented_scope_and_gap": "Expand steel and aluminium processing capabilities; equipment specs unknown.",
+          "contact_route": "Company contact page",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+            "https://www.armouralloys.com/contact"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-070",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-070",
+          "name": "Promart Industrial Products",
+          "project_cost_cad": null,
+          "federal_contribution_cad": null,
+          "announcement_date": "2026-10-09",
+          "documented_scope_and_gap": "October 9 announcement: almost $2m project and nearly $900k federal funding; additional equipment and plant upgrades. Marc Parizeau, VP Operations, named; purchasing authority unverified.",
+          "contact_route": "info@promart.ca",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/government-of-canada-supports-growth-and-competitiveness-of-two-businesses-in-sarnia.html",
+            "https://www.promart.ca/contact"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-071",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-071",
+          "name": "FELLFAB",
+          "project_cost_cad": 2155808,
+          "federal_contribution_cad": 600000,
+          "announcement_date": "2026-08-31",
+          "documented_scope_and_gap": "Textile production equipment and facility improvements; funding agreement ends 2028-03-31.",
+          "contact_route": "905-560-9230; Hamilton location",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/nine-hamilton-businesses-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-growth.html",
+            "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q2-00094,current",
+            "https://www.fellfab.com/locations/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-072",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-072",
+          "name": "Biederman Enterprises",
+          "project_cost_cad": 2250000,
+          "federal_contribution_cad": 750000,
+          "announcement_date": "2026-08-31",
+          "documented_scope_and_gap": "Reshore manufacturing and upgrade packaging facility; exact systems unknown.",
+          "contact_route": "Company contact form",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/nine-hamilton-businesses-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-growth.html",
+            "https://biederman.ca/contact-us/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-073",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-073",
+          "name": "VueReal",
+          "project_cost_cad": 2385000,
+          "federal_contribution_cad": 750000,
+          "announcement_date": "2026-07-23",
+          "documented_scope_and_gap": "Waterloo microLED/semiconductor facility expansion and specialized production machinery; company confirms expanding line, package status unknown.",
+          "contact_route": "Company contact form; 440 Phillip St Unit 100",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+            "https://vuereal.com/faq/",
+            "https://vuereal.com/aoda/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-074",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-074",
+          "name": "Navitas Vehicle Systems",
+          "project_cost_cad": 2560000,
+          "federal_contribution_cad": 750000,
+          "announcement_date": "2026-07-23",
+          "documented_scope_and_gap": "EV drivetrain production equipment and product development; specific package status unknown.",
+          "contact_route": "Company contact page",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+            "https://navitasvs.com/connect"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-075",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-075",
+          "name": "Trylon TSF",
+          "project_cost_cad": 2660000,
+          "federal_contribution_cad": 1000000,
+          "announcement_date": "2026-07-23",
+          "documented_scope_and_gap": "Advanced equipment to raise steel infrastructure production for grid and hydro projects; company acknowledges funded equipment; no open purchase verified.",
+          "contact_route": "Company website contact section",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+            "https://trylon.com/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-076",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-35-51.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-076",
+          "name": "Walters Inc.",
+          "project_cost_cad": 2872000,
+          "federal_contribution_cad": 700000,
+          "announcement_date": "2026-07-23",
+          "documented_scope_and_gap": "Princeton plant improvements for structural steel and mining-related work; exact packages unknown.",
+          "contact_route": "info@waltersinc.com; Princeton plant 30 Brentwood Dr",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+            "https://www.waltersgroupinc.com/about/contact-us/",
+            "https://www.waltersgroupinc.com/project-inquiry/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-077",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-077",
+          "name": "Corwin Metal Products",
+          "location": "North York",
+          "project_cost_cad": 2950000,
+          "federal_contribution_cad": 900000,
+          "documented_scope_and_gap": "Steel framing automation and digital production integration; agreement 1019537 ends 2027-03-31.",
+          "contact_route": "https://www.corwinmetal.com",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/nine-greater-toronto-area-businesses-and-organizations-receive-support-to-innovate-grow-and-compete.html",
+            "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q1-00055,current"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-078",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-078",
+          "name": "SLACAN Industries",
+          "location": "Brantford",
+          "project_cost_cad": 3560100,
+          "federal_contribution_cad": 1000000,
+          "documented_scope_and_gap": "Utility hardware manufacturing automation and digital systems; machinery and award not disclosed.",
+          "contact_route": "https://www.slacan.com",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-079",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-079",
+          "name": "XLTool",
+          "location": "Kitchener",
+          "project_cost_cad": 4263058,
+          "federal_contribution_cad": 1000000,
+          "documented_scope_and_gap": "Modernize precision tooling operations and diversify markets; machine list unconfirmed.",
+          "contact_route": "https://www.xltool.com",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-080",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-080",
+          "name": "NV Piping Systems",
+          "location": "Cambridge",
+          "project_cost_cad": 4817710,
+          "federal_contribution_cad": 450000,
+          "documented_scope_and_gap": "Increase fabrication capacity for steel and alloy piping; specific equipment unconfirmed.",
+          "contact_route": "https://www.nvps.ca",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-081",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-081",
+          "name": "Canada Perforating",
+          "location": "Fort Erie",
+          "project_cost_cad": 5247000,
+          "federal_contribution_cad": 1000000,
+          "documented_scope_and_gap": "Advanced machinery acquisition for perforated metal products; OEM and order status unknown.",
+          "contact_route": "https://canadaperforating.com",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/thirteen-niagara-region-businesses-receive-support-to-strengthen-resiliency-and-grow.html"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-082",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-082",
+          "name": "Bernie McGlynn Lumber",
+          "location": "Mildmay",
+          "project_cost_cad": 5300000,
+          "federal_contribution_cad": null,
+          "documented_scope_and_gap": "June 2026 provincial funding $1.6m; 30,000 sq ft new building, thermal treatment kiln and double-bladed bandsaw; installation status unknown.",
+          "contact_route": "sawmill@wightman.ca; 1563 Hwy 9, Mildmay",
+          "sources": [
+            "https://budget.ontario.ca/2026/fallstatement/chapter-1a.html",
+            "https://berniemcglynnlumber.ca/products-services/lumber"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-083",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-083",
+          "name": "CMI Heavy Industries",
+          "location": "Stevensville",
+          "project_cost_cad": 5950000,
+          "federal_contribution_cad": 1000000,
+          "documented_scope_and_gap": "Heavy machining equipment acquisition and integration; address 2677 Winger Road; exact machine supplier unknown.",
+          "contact_route": "https://cmihi.com/contact/",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/thirteen-niagara-region-businesses-receive-support-to-strengthen-resiliency-and-grow.html",
+            "https://cmihi.com/contact/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-084",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-084",
+          "name": "VTR Feeder Solutions",
+          "location": "Grimsby",
+          "project_cost_cad": 6015717,
+          "federal_contribution_cad": 3500000,
+          "documented_scope_and_gap": "Facility modernization, precision machining, additive manufacturing and automated inspection; agreement record identified; current awards unknown.",
+          "contact_route": "https://vtrfeedersolutions.com",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/thirteen-niagara-region-businesses-receive-support-to-strengthen-resiliency-and-grow.html",
+            "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00147,current"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-085",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-085",
+          "name": "AlumaPower",
+          "location": "Sarnia",
+          "project_cost_cad": 8000000,
+          "federal_contribution_cad": 4000000,
+          "documented_scope_and_gap": "Commercialization of aluminum-fueled portable energy systems; specific facility and purchasing packages unknown.",
+          "contact_route": "Corporate route not verified",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/government-of-canada-supports-growth-and-competitiveness-of-two-businesses-in-sarnia.html"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-086",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-086",
+          "name": "Valbruna ASW",
+          "location": "Welland",
+          "project_cost_cad": 8607935,
+          "federal_contribution_cad": 1000000,
+          "documented_scope_and_gap": "Steelmaking modernization; disclosed agreement ends 2026-12-31; completion not verified.",
+          "contact_route": "https://www.asw-steel.com",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/thirteen-niagara-region-businesses-receive-support-to-strengthen-resiliency-and-grow.html",
+            "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00102,current"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-087",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-087",
+          "name": "Accuenergy Canada",
+          "location": "Toronto",
+          "project_cost_cad": 10000000,
+          "federal_contribution_cad": 2600000,
+          "documented_scope_and_gap": "Expand production of meters, sensors, transformers and building automation products; manufacturing equipment orders unknown.",
+          "contact_route": "https://www.accuenergy.com",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/nine-greater-toronto-area-businesses-and-organizations-receive-support-to-innovate-grow-and-compete.html"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-088",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-088",
+          "name": "Canadian Strategic Missions Corporation",
+          "location": "Waterloo",
+          "project_cost_cad": 10095066,
+          "federal_contribution_cad": 4500000,
+          "documented_scope_and_gap": "Research and technology commercialization; no confirmed general industrial equipment purchasing package; regulatory and project maturity unknown.",
+          "contact_route": "https://strategicmissions.ca",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-089",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-089",
+          "name": "Ostia Sciences",
+          "location": "Toronto",
+          "project_cost_cad": 12000000,
+          "federal_contribution_cad": null,
+          "documented_scope_and_gap": "April 20 three-year expansion of microbiome R&D and scale-up; separate NRC project end 2026-12-11 not equivalent to overall expansion deadline; equipment orders unknown.",
+          "contact_route": "Corporate route not verified",
+          "sources": [
+            "https://investontario.ca/press-release/ostia-sciences-accelerates-growth-new-12-million-expansion-ontario",
+            "https://search.open.canada.ca/grants/record/nrc-cnrc,172-2026-2027-Q1-1042498,current"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-090",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-090",
+          "name": "A. Berger Precision",
+          "location": "Brampton",
+          "project_cost_cad": null,
+          "federal_contribution_cad": 700000,
+          "documented_scope_and_gap": "Separate current agreement 1019418 for machining and automated inspection ends 2026-12-31. Earlier $13.5m-plus project with $4.7m-plus support announced 2023; do not combine or call historical investment new.",
+          "contact_route": "28 Regan Road per job posting; corporate procurement route not verified",
+          "sources": [
+            "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00104,current",
+            "https://feddev-ontario.canada.ca/en/transparency/departmental-results-report/federal-economic-development-agency-southern-ontarios-2025-26-departmental-results-report",
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2023/09/government-of-canada-invests-in-brampton-based-manufacturer-to-grow-domestic-supply-chains.html",
+            "https://ca.indeed.com/viewjob?jk=756c844595ff197a"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-091",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-091",
+          "name": "Eclipse Automation",
+          "location": "Cambridge",
+          "project_cost_cad": 13665620,
+          "federal_contribution_cad": 6000000,
+          "documented_scope_and_gap": "Innovation centre and digital manufacturing integration; physical capital scope unknown.",
+          "contact_route": "https://www.eclipseautomation.com",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-092",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-092",
+          "name": "Koolatron",
+          "location": "Brantford",
+          "project_cost_cad": 14321666,
+          "federal_contribution_cad": 5009433,
+          "documented_scope_and_gap": "Advanced appliance manufacturing equipment, compact laundry and refrigeration production; recycling program; line suppliers unknown.",
+          "contact_route": "https://www.koolatron.com",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-093",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-093",
+          "name": "EnerQuest",
+          "location": "Harrow",
+          "project_cost_cad": 15800000,
+          "federal_contribution_cad": null,
+          "documented_scope_and_gap": "March 17 Ontario announcement: approximately $15.8m switchgear subassembly reshoring, confirmed customer demand; Malena Marshall director; $1.5m provincial grant per legislative record; no specific supplier awards identified.",
+          "contact_route": "https://enerquestservices.com/email-us/",
+          "sources": [
+            "https://news.ontario.ca/en/release/1007173/ontario_welcomes_158_million_manufacturing_investment_in_southwestern_ontario",
+            "https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-03-24/hansard",
+            "https://enerquestservices.com/email-us/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-094",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-094",
+          "name": "Mariposa Dairy",
+          "location": "Lindsay",
+          "project_cost_cad": 19500000,
+          "federal_contribution_cad": null,
+          "documented_scope_and_gap": "August 17 facility expansion with processing, packaging and shipping automation; federal contribution over $6.5m; separate AAFC automation agreement through 2028-03-31, overlap not established; Bruce and Sharon Vandenberg co-owners.",
+          "contact_route": "Corporate purchasing route not verified",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/government-of-canada-investment-supports-growth-and-innovation-for-two-businesses-in-lindsay.html",
+            "https://search.open.canada.ca/grants/record/aafc-aac,235-2026-2027-Q2-00053,current",
+            "https://www.foodincanada.com/food-business/feddev-ontario-loans-mariposa-dairy-6-5m-164352/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-095",
+      "source_file": "research/lifecycle/2026-12-07-baseline-gap-batch-52-70.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-095",
+          "name": "Ascension Automation Solutions",
+          "location": "Cambridge",
+          "project_cost_cad": 21225000,
+          "federal_contribution_cad": 1000000,
+          "documented_scope_and_gap": "Automated housing production hub; agreement 1019300 ends 2028-02-15; site, integrator and procurement unknown.",
+          "contact_route": "https://www.ascensionas.ca",
+          "sources": [
+            "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+            "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00098,current"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-101",
+      "source_file": "research/lifecycle/2026-12-07-industrial-infrastructure-batch-2.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-101",
+          "name": "Yonge North Subway Extension — Stations, Rail and Systems",
+          "city": "Toronto/York Region",
+          "latest_milestone_date": "2026-08-28",
+          "stage": "RFP closed; award not established on official project page",
+          "milestones": [
+            [
+              "2025-10-16",
+              "RFQ issued"
+            ],
+            [
+              "2026-05-28",
+              "RFP issued"
+            ],
+            [
+              "2026-08-28",
+              "RFP closed"
+            ]
+          ],
+          "documented_scope": "Five stations, bus facilities, traction power substations, track and signalling, train storage and emergency exits",
+          "parties": [
+            "Metrolinx and Infrastructure Ontario — procuring agencies"
+          ],
+          "contacts": [
+            {
+              "role": "General procurement enquiries",
+              "email": "vendors@metrolinx.com",
+              "source": "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline"
+            }
+          ],
+          "sources": [
+            "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/yonge-north-subway-extension-stations-rail-systems/",
+            "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-102",
+      "source_file": "research/lifecycle/2026-12-06-toronto-infrastructure-milestone-review.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-102",
+          "identity_status": "PROPOSED_LINK_REVIEW_REQUIRED",
+          "record_id": "infrastructure-ontario:north-york-general-patient-care-tower-selection",
+          "name": "North York General new patient care tower",
+          "owner": "North York General",
+          "location": "Don Valley North, Toronto",
+          "stage": "Design proponent selected; alliance agreement expected early 2027",
+          "milestones": [
+            {
+              "date": "2025-01-06",
+              "event": "RFQ issued"
+            },
+            {
+              "date": "2025-08-28",
+              "event": "RFP issued"
+            },
+            {
+              "date": "2026-03-05",
+              "event": "RFP closed"
+            },
+            {
+              "date": "2026-11-30",
+              "event": "EllisDon and Parkin selected"
+            }
+          ],
+          "documented_scope": [
+            "11 patient care floors and two underground parking levels",
+            "Up to 317 private bedrooms, approximately 100 additional beds",
+            "Critical care, emergency, surgical, imaging, laboratory and maternal/newborn services"
+          ],
+          "contacts": [
+            {
+              "organization": "EllisDon",
+              "phone": "905-896-8900",
+              "role": "Corporate switchboard, not named purchaser",
+              "source": "https://www.ellisdon.com/contact-us"
+            },
+            {
+              "organization": "EllisDon",
+              "role": "General subcontractor bid route",
+              "source": "https://www.ellisdon.com/subcontractors-and-bid-list"
+            }
+          ],
+          "potential_unverified": [
+            "HVAC and controls",
+            "Medical gas and clinical equipment",
+            "Electrical and emergency power",
+            "Fire protection and plumbing"
+          ],
+          "next_verification": "Monitor alliance agreement, design package dates, named purchasing lead and verified supplier bid packages",
+          "sources": [
+            "https://www.infrastructureontario.ca/en/news-and-media/news/north-york-general-hospital-new-patient-care-tower/successful-proponent-selected-the-north-york-general-new-patient-care/",
+            "https://www-prod.infrastructureontario.ca/en/what-we-do/projectssearch/north-york-general-hospital-patient-care-tower/",
+            "https://www.ellisdon.com/contact-us",
+            "https://www.ellisdon.com/subcontractors-and-bid-list"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false
+        }
+      ]
+    },
+    {
+      "id": "LC-103",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-103",
+          "name": "Oak Valley Health Uxbridge",
+          "cost_band": "Under $200M",
+          "stage": "RFP closed November 10 2026; five proposals received; project-specific release targets spring 2027 selection (November market table estimates Q1 2027 execution; discrepancy retain).",
+          "documented_scope": "140,000 sq ft replacement hospital, beds, ambulatory care, imaging, demolition after commissioning.",
+          "participants": "EBC; EllisDon; Maystar; Multiplex; Pomerleau (bidders, not awards).",
+          "potential_unverified": "HVAC, plumbing, electrical, medical equipment, demolition (potential only).",
+          "contact_route": {
+            "organization": "Infrastructure Ontario",
+            "phone": "416-327-3937",
+            "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+            "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+          },
+          "sources": [
+            "https://www.infrastructureontario.ca/en/news-and-media/news/oak-valley-health-uxbridge-redevelopment/request-for-proposals-closed-for-oak-valley-health-uxbridge-redevelopment/",
+            "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+            "https://www.infrastructureontario.ca/en/contactus/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-104",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-104",
+          "name": "Windsor Fancsy contract 1",
+          "cost_band": "Over $2B",
+          "stage": "RFP issued October 29 2026, restricted to two teams; fall 2027 selection targeted.",
+          "documented_scope": "Five-storey diagnostic/treatment block; DBFM.",
+          "participants": "EllisDon Capital/Corporation, Parkin, EllisDon Facilities Services; Plenary, B+H, Sacyr Canada/Amico, Johnson Controls Canada (competing teams).",
+          "potential_unverified": "Medical systems, mechanical/electrical, building controls, facilities maintenance (potential).",
+          "contact_route": {
+            "organization": "Infrastructure Ontario",
+            "phone": "416-327-3937",
+            "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+            "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+          },
+          "sources": [
+            "https://www-prod.infrastructureontario.ca/en/news-and-media/news/windsor-regional-hospital-fancsy-family-hospital-project-contract-1/request-for-proposals-issued-for-the-windsor-regional-hospital--the-fancsy-family-hospital-project-contract-1-diagnostic-and-treatment-block/",
+            "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+            "https://www.infrastructureontario.ca/en/contactus/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-105",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-105",
+          "name": "Runnymede Caledon",
+          "cost_band": "Under $200M",
+          "stage": "Combined RFQ June 30 2026; RFP forecast Q4 2026; execution Q3 2027; actual RFP issue not independently located.",
+          "documented_scope": "About 40 residential beds; DBB.",
+          "participants": "Architect and engineers under owner contract, names not established.",
+          "potential_unverified": "HVAC, plumbing, site works, furnishings (potential).",
+          "contact_route": {
+            "organization": "Infrastructure Ontario",
+            "phone": "416-327-3937",
+            "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+            "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+          },
+          "sources": [
+            "https://www-prod.infrastructureontario.ca/en/news-and-media/news/runnymede-healthcare-centre-ptsi-centre/request-for-qualifications-issued-runnymede-healthcare-ptsi-centre-of-excellence/",
+            "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/runnymede-healthcare-centre-ptsi-centre-of-excellence-first-responders-caledon-recovery-centre/",
+            "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+            "https://www.infrastructureontario.ca/en/contactus/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-106",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-106",
+          "name": "Runnymede Toronto Station 3434",
+          "cost_band": "Under $200M",
+          "stage": "Combined RFQ June 30 2026; RFP Q2 2027; execution Q4 2027 forecast.",
+          "documented_scope": "Five-storey ambulatory therapy centre; DBB.",
+          "participants": "Architect and engineers under owner contract; names not established.",
+          "potential_unverified": "Mechanical/electrical, clinical fitout, furnishings (potential).",
+          "contact_route": {
+            "organization": "Infrastructure Ontario",
+            "phone": "416-327-3937",
+            "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+            "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+          },
+          "sources": [
+            "https://www-prod.infrastructureontario.ca/en/news-and-media/news/runnymede-healthcare-centre-ptsi-centre/request-for-qualifications-issued-runnymede-healthcare-ptsi-centre-of-excellence/",
+            "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+            "https://www.infrastructureontario.ca/en/contactus/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-107",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-107",
+          "name": "OPP modernization phase 3 part 1",
+          "cost_band": "$500M–$1B",
+          "stage": "RFP March 26 2026; execution forecast Q2 2027.",
+          "documented_scope": "11 detachments and regional headquarters; DBF.",
+          "participants": "Amico/Tom Jones/WZMH; Bird/NORR; Ledcor/DIALOG (bidders only).",
+          "potential_unverified": "Commercial building services and construction trades (potential).",
+          "contact_route": {
+            "organization": "Infrastructure Ontario",
+            "phone": "416-327-3937",
+            "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+            "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+          },
+          "sources": [
+            "https://www.infrastructureontario.ca/en/news-and-media/news/opp-modernization-phase-3/request-for-proposals-issued-part-1-opp-modernization-phase-3/",
+            "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+            "https://www.infrastructureontario.ca/en/contactus/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-108",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-108",
+          "name": "MECP–MLITSD science facility Oakville",
+          "cost_band": "$200M–$499M",
+          "stage": "RFP September 10 2026; announcement anticipates late winter 2027 selection; November table Q4 2027 execution.",
+          "documented_scope": "Consolidated government science/laboratory complex; DBFM.",
+          "participants": "Fengate/PCL/Parkin/Honeywell; Amico/Allyant/HOK/WSP/Dexterra; Plenary/EBC/Plan Group/DIALOG/Bouthillette Parizeau/HIDI/Equans (bidders only).",
+          "potential_unverified": "Laboratory HVAC, fume extraction, clean utilities, controls, lab fitout (potential).",
+          "contact_route": {
+            "organization": "Infrastructure Ontario",
+            "phone": "416-327-3937",
+            "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+            "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+          },
+          "sources": [
+            "https://www-prod.infrastructureontario.ca/en/news-and-media/news/mecp-mlitsd-science-facility-complex/request-for-proposals-issued-for-new-science-facility-complex/",
+            "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/mecp-mlitsd-science-facility-complex/",
+            "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+            "https://www.infrastructureontario.ca/en/contactus/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-109",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-109",
+          "name": "Brockville correctional complex",
+          "cost_band": "$500M–$1B",
+          "stage": "RFQ March 16 2026; RFP forecast Q4 2026, execution Q3 2027; issue and bidder names not verified.",
+          "documented_scope": "New correctional complex and expansion of treatment centre; DBB.",
+          "participants": "Design stage awarded per market table; consultant name not found.",
+          "potential_unverified": "General building trades and mechanical/electrical services (potential).",
+          "contact_route": {
+            "organization": "Infrastructure Ontario",
+            "phone": "416-327-3937",
+            "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+            "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+          },
+          "sources": [
+            "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/brockville-correctional-complex-st-lawrence-valley-correctional-and-treatment-centre/",
+            "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+            "https://www.infrastructureontario.ca/en/contactus/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-110",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-110",
+          "name": "Ontario Place admin/maintenance and OPP",
+          "cost_band": "Under $200M",
+          "stage": "Stage-gate RFP announced April 24 2026; market table lists July 2026 RFP and Q3 2027 execution target. Current bidding status unverified.",
+          "documented_scope": "Administration/maintenance building and detachment; DB.",
+          "participants": "No confirmed bidders or awards.",
+          "potential_unverified": "Commercial HVAC, electrical, plumbing and building maintenance (potential).",
+          "contact_route": {
+            "organization": "Infrastructure Ontario",
+            "phone": "416-327-3937",
+            "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+            "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+          },
+          "sources": [
+            "https://www.infrastructureontario.ca/en/news-and-media/news/ontario-place-revitalization/request-for-proposals-issued-for-new-administrative-and-maintenance-building-and-opp-detachment-as-part-of-the-ontario-place-revitalization-project/",
+            "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+            "https://www.infrastructureontario.ca/en/contactus/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-111",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-111",
+          "name": "Windsor Fancsy contract 2",
+          "cost_band": "$1B–$2B",
+          "stage": "Pre-procurement; RFQ Q2 2027; RFP Q4 2027; development phase agreement Q4 2028; execution Q1 2030 forecast.",
+          "documented_scope": "Separate inpatient tower; progressive design-build.",
+          "participants": "Design procurement awarded per market table; no construction award identified; contract 1 bidder list not carried over.",
+          "potential_unverified": "Clinical fitout, building systems, medical equipment (potential).",
+          "contact_route": {
+            "organization": "Infrastructure Ontario",
+            "phone": "416-327-3937",
+            "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+            "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+          },
+          "sources": [
+            "https://www-prod.infrastructureontario.ca/en/news-and-media/news/windsor-regional-hospital-fancsy-family-hospital-project-contract-1/request-for-proposals-issued-for-the-windsor-regional-hospital--the-fancsy-family-hospital-project-contract-1-diagnostic-and-treatment-block/",
+            "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+            "https://www.infrastructureontario.ca/en/contactus/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-112",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-112",
+          "name": "Collingwood General and Marine Hospital",
+          "cost_band": "TBD",
+          "stage": "54-acre site transfer April 14 2026; November hospital update confirms 2027 procurement plans; RFQ Q2 2027; RFP Q4 2027; execution Q4 2028 forecast.",
+          "documented_scope": "Replacement hospital at Poplar Sideroad and Raglan Street.",
+          "participants": "Di Poce Management and Town involved in land transfer, not contractors; design procurement awarded per market table.",
+          "potential_unverified": "Site works and hospital building systems (potential).",
+          "contact_route": {
+            "organization": "Infrastructure Ontario",
+            "phone": "416-327-3937",
+            "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+            "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+          },
+          "sources": [
+            "https://cgmh.on.ca/news-article/cgmh-celebrates-progress-at-future-hospital-site",
+            "https://cgmh.on.ca/news-article/new-hospital-reaches-milestone-with-official-land-transfer",
+            "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+            "https://www.infrastructureontario.ca/en/contactus/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-113",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-113",
+          "name": "SickKids Project Horizon ambulatory tower",
+          "cost_band": "$1B–$2B",
+          "stage": "November 19 2026 provincial approval and PDC RFP announced; RFQ Q3 2027; construction RFP Q2 2028; execution Q2 2029 forecast.",
+          "documented_scope": "Outpatient clinics and day surgeries; Grosvenor Street; separate from critical care tower.",
+          "participants": "PDC team selection underway; no award found.",
+          "potential_unverified": "Design consultants and future medical/building systems (potential).",
+          "contact_route": {
+            "organization": "Infrastructure Ontario",
+            "phone": "416-327-3937",
+            "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+            "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+          },
+          "sources": [
+            "https://www.sickkids.ca/en/news/archive/2026/government-of-ontario-announces-approval-of-sickkids-ambulatory-care-tower/",
+            "https://news.ontario.ca/en/release/1008299/ontario-building-new-ambulatory-care-tower-at-sickkids-hospital",
+            "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+            "https://www.infrastructureontario.ca/en/contactus/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-114",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-114",
+          "name": "Juravinski Hospital",
+          "cost_band": "$500M–$1B",
+          "stage": "Detailed planning; design procurement awarded per November table; RFQ Q1 2028; RFP Q3 2028; execution Q3 2029 forecast.",
+          "documented_scope": "Redevelopment of aging hospital infrastructure.",
+          "participants": "Design party name not established.",
+          "potential_unverified": "HVAC, utilities, clinical fitout (potential).",
+          "contact_route": {
+            "organization": "Infrastructure Ontario",
+            "phone": "416-327-3937",
+            "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+            "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+          },
+          "sources": [
+            "https://www.hamiltonhealthsciences.ca/about-us/our-organization/hospital-redevelopment/",
+            "https://www.ontario.ca/page/published-plans-and-annual-reports-2025-2026-ministry-health",
+            "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+            "https://www.infrastructureontario.ca/en/contactus/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-115",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-115",
+          "name": "Muskoka Algonquin Healthcare",
+          "cost_band": "$500M–$1B",
+          "stage": "Pre-procurement; October 28 reporting says awaiting Stage 1.3 approval; design procurement Q4 2026 forecast; RFQ Q3 2028; RFP H1 2029; execution Oct 2029–Apr 2030 forecast.",
+          "documented_scope": "Two replacement sites, Huntsville and Bracebridge.",
+          "participants": "Design team not established.",
+          "potential_unverified": "Site infrastructure, HVAC, electrical and medical systems (potential).",
+          "contact_route": {
+            "organization": "Infrastructure Ontario",
+            "phone": "416-327-3937",
+            "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+            "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+          },
+          "sources": [
+            "https://www.mahc.ca/get-involved/planning-for-our-future/future-model/",
+            "https://www.mymuskokanow.com/151151/news/community/muskoka-algonquin-healthcare-and-save-south-muskoka-hospital-committee-discuss-future-of-healthcare-needs/",
+            "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+            "https://www.infrastructureontario.ca/en/contactus/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-116",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-116",
+          "name": "Unity Health St Joseph's",
+          "cost_band": "$1B–$2B",
+          "stage": "August 2026 conceptual design update; PDC Q2 2027; RFQ Q3 2028; RFP Q1 2029; execution Q1 2030 forecast.",
+          "documented_scope": "Redevelopment and expanded west-end services.",
+          "participants": "No construction award found.",
+          "potential_unverified": "Hospital building systems and clinical fitout (potential).",
+          "contact_route": {
+            "organization": "Infrastructure Ontario",
+            "phone": "416-327-3937",
+            "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+            "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+          },
+          "sources": [
+            "https://unityhealth.to/about-unity-health/redevelopment/",
+            "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+            "https://www.infrastructureontario.ca/en/contactus/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-117",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-01-15.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-117",
+          "name": "Scarborough Birchmount phase 1A",
+          "cost_band": "$500M–$1B",
+          "stage": "Pre-procurement; PDC Q3 2027; RFQ Q1 2029; RFP Q3 2029; execution Q3 2030 forecast.",
+          "documented_scope": "Functional program outlines capacity, equipment and space needs; specific equipment list not retrieved.",
+          "participants": "No construction award found.",
+          "potential_unverified": "Hospital construction, medical equipment and facilities systems (potential).",
+          "contact_route": {
+            "organization": "Infrastructure Ontario",
+            "phone": "416-327-3937",
+            "role": "General procurement referral, not project buyer; use official solicitation channel for bidding",
+            "url": "https://www.infrastructureontario.ca/en/partner-with-us/procurement/major-projects-p3-procurement2/"
+          },
+          "sources": [
+            "https://www.shn.ca/about-us/builditforward/",
+            "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf",
+            "https://www.infrastructureontario.ca/en/contactus/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-118",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-118",
+          "name": "Lakeridge broader redevelopment",
+          "location": "Whitby / Durham",
+          "stage": "Preferred Whitby new hospital site selected in 2022; planning grant in 2024; November 2026 reporting indicates land transfer work continues. Keep separate from Bowmanville LC-144, already awarded.",
+          "documented_scope": "Master plan includes nearly 1,000 additional inpatient beds over 25 years across system, not a single project bed count.",
+          "contact_route": "Owner project page; IO general procurement",
+          "potential_unverified": "Site servicing, design, future hospital systems; speculative.",
+          "sources": [
+            "https://www.lh.ca/about-us/our-future/new-hospital-site-selection/",
+            "https://www.whitby.ca/newhospital",
+            "https://durhampost.ca/work-on-to-complete-transfer-of-land-for-new-whitby-hospital",
+            "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-119",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-119",
+          "name": "OPP modernization phase 3 part 2",
+          "location": "Various Ontario sites",
+          "stage": "Pre-procurement per existing Dec 1 audit; forecast Q3 2028 milestone; no independent part 2 procurement release located. Part 1 bidders must not be transferred.",
+          "documented_scope": "Separate modernization phase; site list and contract scope unresolved.",
+          "contact_route": "IO general procurement",
+          "potential_unverified": "Future general construction and building services; unverified.",
+          "sources": [
+            "https://www.infrastructureontario.ca/en/news-and-media/news/opp-modernization-phase-3/request-for-proposals-issued-part-1-opp-modernization-phase-3/",
+            "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-120",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-120",
+          "name": "Eastern Ontario correctional complex",
+          "location": "Kemptville",
+          "stage": "Owner page confirms DBFM delivery; contract value not announced; prior audit estimates $500M–$1B and Q4 2029 milestone, conditional.",
+          "documented_scope": "235-bed correctional facility, LEED Silver design target.",
+          "contact_route": "IO general procurement",
+          "potential_unverified": "HVAC, plumbing, electrical and general building work; no tender verified.",
+          "sources": [
+            "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/eastern-ontario-correctional-complex/",
+            "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-121",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-121",
+          "name": "St Thomas OPP complex",
+          "location": "St Thomas",
+          "stage": "July 8 2026 trade listing describes architectural design procurement, status not independently confirmed with owner. Prior audit pre-procurement under $100M.",
+          "documented_scope": "Three-building complex on approximately 7.7 acres, per trade listing.",
+          "contact_route": "IO general procurement; no named buyer",
+          "potential_unverified": "Design and general building trades; no current open package verified.",
+          "sources": [
+            "https://projects.constructconnect.com/details/6637980-rfp-design-architectural-design-services-for-project-connect-opp-complex%26find_loc%3D-N5P-3S7",
+            "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-122",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-122",
+          "name": "Eglinton Crosstown West airport extension",
+          "location": "Renforth to Pearson Airport",
+          "stage": "Metrolinx confirms airport extension remains under exploration with GTAA. Do not conflate with already active 9.2 km extension or tunnel contracts.",
+          "documented_scope": "Potential airport link; alignment and project funding not finalized.",
+          "contact_route": "vendors@metrolinx.com (general procurement)",
+          "potential_unverified": "Future rail and station systems; conditional.",
+          "sources": [
+            "https://www.metrolinx.com/en/projects-and-programs/eglinton-crosstown-west-extension",
+            "https://www.metrolinx.com/en/projects-and-programs/eglinton-crosstown-west-extension/faqs",
+            "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-123",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-123",
+          "name": "Hamilton LRT package 2",
+          "location": "Hamilton",
+          "stage": "Package 1 successful proponent Hamilton Transit Alliance led by Aecon; package 2 not verified awarded. Separate project record, avoid double counting.",
+          "documented_scope": "Package 2 includes stops, tracks, rail systems and operations/maintenance/storage facility. Entire line 14 km, 17 stops.",
+          "contact_route": "vendors@metrolinx.com (procurement); Hamilton@Metrolinx.com (public project enquiries)",
+          "potential_unverified": "Rail systems, traction power, maintenance facility equipment; packages not confirmed open.",
+          "sources": [
+            "https://www.metrolinx.com/en/projects-and-programs/hamilton-lrt/faqs",
+            "https://search.open.canada.ca/grants/record/infc%2C278-2026-2027-Q1-00042%2Ccurrent",
+            "https://www.metrolinx.com/en/projects-and-programs/hamilton-lrt",
+            "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-124",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-124",
+          "name": "Line 4 Sheppard East extension",
+          "location": "Toronto",
+          "stage": "Metrolinx identifies initial business case stage; broader options include east and west extension. No construction award.",
+          "documented_scope": "Potential links to TTC Lines 1 and 2 and up to three GO lines; alignment not finalized.",
+          "contact_route": "vendors@metrolinx.com (general procurement)",
+          "potential_unverified": "Future design and rail equipment; conditional.",
+          "sources": [
+            "https://www.metrolinx.com/en/projects-and-programs/sheppard-extension",
+            "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-125",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-125",
+          "name": "Brant Community Healthcare redevelopment",
+          "location": "Brantford-Brant",
+          "stage": "Stage 1.3 functional program submitted June 2026; site identification ongoing per owner pages; $12.5M additional planning grant reported earlier in 2026.",
+          "documented_scope": "New hospital on new site; distinct from ED renovation.",
+          "contact_route": "Owner redevelopment portal; Don Shilton chair of site task force, not buyer",
+          "potential_unverified": "Site works, design, hospital equipment; no open bid.",
+          "sources": [
+            "https://www.bchsys.org/news/posts/new-hospital-one-step-closer-for-brantford-brant/",
+            "https://reimaginebchs.ca/newhospitalproject/site-identification/",
+            "https://reimaginebchs.ca/momentum-building-as-plans-for-new-hospital-accelerate/",
+            "https://www.bchsys.org/news/posts/call-for-land-now-open-for-new-hospital-in-brantford-brant/",
+            "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-126",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-126",
+          "name": "Hotel Dieu Shaver",
+          "location": "St Catharines",
+          "stage": "HDR Architecture Associates engaged May 2025; owner projects design 2026–28 and construction 2029, opening early 2030s. Planning grant up to $2.5M, not total capital.",
+          "documented_scope": "Rehabilitation and complex care expansion.",
+          "contact_route": "David Ceglie CEO david.ceglie@hoteldieushaver.org (executive, not buyer)",
+          "potential_unverified": "Rehab fitout, HVAC and clinical utilities; not open.",
+          "sources": [
+            "https://www.hoteldieushaver.org/site/blog/2025/05/08/hospital-expansion-hits-key-early-stage-milestone",
+            "https://www.hoteldieushaver.org/site/new-build",
+            "https://www.hoteldieushaver.org/site/new-build-faq",
+            "https://www.hoteldieushaver.org/site/team",
+            "https://www.hoteldieushaver.org/site/capitalexpansion",
+            "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-127",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-127",
+          "name": "Kingston General Hospital redevelopment",
+          "location": "Kingston west end",
+          "stage": "July 3 2025 city commits up to 95 acres near Clogg's Road and Hwy 401; old tower plan paused in 2022. New campus proposal remains planning; do not represent as old tower construction.",
+          "documented_scope": "New KHSC hospital campus; exact approved scope and funding unknown.",
+          "contact_route": "KHSC capital redevelopment via corporate channel; no direct verified buyer",
+          "potential_unverified": "Site infrastructure and future clinical fitout; unverified.",
+          "sources": [
+            "https://www.cityofkingston.ca/news/posts/expanded-regional-hospital-access-on-the-horizon-with-proposed-complex-in-kingston-s-west-end/",
+            "https://uhkf.ca/your-impact/news-stories/news/new-chapter-southeastern-ontario",
+            "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-128",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-128",
+          "name": "Lake of the Woods District Hospital",
+          "location": "1060 Lakeview Dr, Kenora",
+          "stage": "Master plan approved September 2026; $50M provincial planning allocation 2025; IO to support design procurement. 2027 construction reporting relates to first campus component, not established hospital start.",
+          "documented_scope": "81-bed All Nations Hospital, distinct from separate 160-bed long-term care facility.",
+          "contact_route": "Project office 40 Minnesota St; Charlene Kissick ckissick@lwdh.on.ca community project planner (not procurement); capital planning VP Alison Wesley-James ajames@lwdh.on.ca 807-468-9861 ext 2265 per hospital recruitment post, current role verify.",
+          "potential_unverified": "Detailed design, site services and hospital systems; no verified open procurement.",
+          "sources": [
+            "https://kenorasnewhospital.com/about/",
+            "https://www.kenorachiefs.org/2026/09/14/master-site-plan-update/",
+            "https://kenorasnewhospital.com/get-involved/",
+            "https://www.linkedin.com/posts/lake-of-the-woods-district-hospital_about-lake-of-the-woods-district-hospital-activity-7365920977144197120-kfQ1",
+            "https://fftimes.com/news/district-news/construction-on-kenoras-campus-of-care-to-begin-in-2027/",
+            "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-129",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-129",
+          "name": "Lansdowne Children's Treatment Centre",
+          "location": "168 Colborne St W, Brantford",
+          "stage": "May 26 2026 Montgomery Sisam Architects selected competitively; detailed design and site development. Trade reporting estimates $100M, not owner-confirmed budget.",
+          "documented_scope": "Three-storey approximately 100,000 sq ft centre.",
+          "contact_route": "Rita-Marie Hadley executive director; Santiago Kunzle architect principal; info@lansdownecc.com 1-800-454-7186 general",
+          "potential_unverified": "Building services and accessible clinical fitout; no prime construction award.",
+          "sources": [
+            "https://www.lansdownecentre.ca/post/lansdowne-children-s-centre-takes-major-step-forward-with-selection-of-architect-for-new-brantford-f",
+            "https://www.lansdownecentre.ca/contact",
+            "https://ontarioconstructionnews.com/architect-selected-for-brantford-childrens-centre/",
+            "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-130",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-130",
+          "name": "Orillia Soldiers Memorial Hospital",
+          "location": "500 University Ave, Orillia preferred site",
+          "stage": "June 5 2026 next capital planning stage confirmed; land covenant issue reported July and legal work September; final transfer not verified.",
+          "documented_scope": "New hospital proposed on portion of Lakehead campus.",
+          "contact_route": "Katherine McCleary director redevelopment and Bob Currie WalterFedy architect per June trade/local reporting; no verified buyer email",
+          "potential_unverified": "Planning and design, future site and building systems; conditional.",
+          "sources": [
+            "https://www.osmh.on.ca/deputy-premier-minister-of-health-unveils-ontario-builds-sign-at-preferred-site-of-new-osmh-as-planning-advances-to-next-stage/",
+            "https://www.osmh.on.ca/letter-to-the-community-3/",
+            "https://ontarioconstructionnews.com/orillia-seeks-legal-advice-on-hospital-university-lands",
+            "https://www.orilliamatters.com/local-news/incredible-project-new-orillia-hospital-still-a-decade-away-12445138",
+            "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-131",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-131",
+          "name": "Royal Victoria Health Centre phase 1",
+          "location": "Barrie / Innisfil",
+          "stage": "Functional program stage planning continues, approvals needed. Separate Vital Infrastructure services building partnership Feb 2026 must not be combined with hospital phase 1.",
+          "documented_scope": "Expansion of Barrie acute/regional services and new Innisfil campus; phase boundaries still unresolved.",
+          "contact_route": "RVH capital expansion website, no individual buyer",
+          "potential_unverified": "Future design, utility and clinical systems; unverified.",
+          "sources": [
+            "https://www.rvh.on.ca/rvhs-capital-expansion-plan/",
+            "https://www.innisfil.ca/building-development/planning-development/proposed-developments/rvh-innisfil-campus",
+            "https://www.rvh.on.ca/2026/02/rvh-partners-with-vital-infrastructure-to-expand-complementary-services-next-to-health-centre/",
+            "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-132",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-16-30.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-132",
+          "name": "Southlake Regional Health Sciences phase 1",
+          "location": "Newmarket / East Gwillimbury",
+          "stage": "April 2026 $10M planning investment for Davis Drive redevelopment and second acute hospital; scope split of IO phase 1 still to reconcile.",
+          "documented_scope": "Two-site distributed health network; new location near future Bradford Bypass.",
+          "contact_route": "John Marshman VP capital facilities and business development in earlier site call, current role verify; historical land call closed, do not use as equipment tender.",
+          "potential_unverified": "Site works and clinical systems; no current open package.",
+          "sources": [
+            "https://news.ontario.ca/en/release/1007364/ontario-building-new-hospital-in-york-region",
+            "https://southlake.ca/news/southlake-health-invites-king-township-residents-to-learn-more-about-the-future-of-regional-health-care/",
+            "https://southlake.ca/news/southlake-launches-site-selection-process-to-build-a-new-hospital/",
+            "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-133",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-133",
+          "name": "Sunnybrook Critical Care Tower",
+          "location": "Toronto",
+          "stage": "Planning; historical $5M provincial planning allocation in 2022, not construction budget.",
+          "documented_scope": "Additional critical care beds and expanded services; no new construction milestone or equipment award established.",
+          "contact_route": "Owner redevelopment page; no named buyer",
+          "sources": [
+            "https://sunnybrook.ca/about-sunnybrook/about-us/redevelopment/",
+            "https://news.ontario.ca/en/release/1002142/ontario_building_state_of_the_art_critical_care_tower_at_sunnybrook"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-134",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-134",
+          "name": "SickKids Critical Care Tower",
+          "location": "Toronto",
+          "stage": "Owner confirms future critical care phase; planning concurrent with ambulatory tower construction. Do not transfer LC-113 design RFP.",
+          "documented_scope": "Replacement of older hospital buildings and modernization of existing University Avenue campus.",
+          "contact_route": "SickKids Project Horizon; no named buyer",
+          "sources": [
+            "https://www.sickkids.ca/ProjectHorizon",
+            "https://www.sickkids.ca/en/news/archive/2026/government-of-ontario-announces-approval-of-sickkids-ambulatory-care-tower/"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-135",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-135",
+          "name": "UHN proton/particle therapy facility",
+          "location": "Toronto",
+          "stage": "Recent owner recruitment seeks senior director responsible for planning, procurement, construction and commissioning; position listing not procurement notice.",
+          "documented_scope": "Approximately 770,000 sq ft per recruitment; partners SickKids, Pediatric Oncology Group of Ontario and Ontario Health Cancer Care Ontario. Specific equipment OEM not established.",
+          "contact_route": "UHN recruitment is evidence only, not a vendor contact; no project buyer established.",
+          "sources": [
+            "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000163539869-senior-director-proton-particle-therapy-project",
+            "https://oaa.on.ca/knowledge-and-resources/careers-and-opportunities/employment-opportunities/employment-opportunities-detail/Senior-Director-Proton-and-Particle-Therapy-Planning-and-Redevelopment"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-136",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-136",
+          "name": "Waterloo Regional Health Network",
+          "location": "North Waterloo",
+          "stage": "October 2026 update: phased development; target site groundbreaking 2027, building construction 2029 subject to ministry approvals.",
+          "documented_scope": "University of Waterloo research and technology park; revised site plan endorsed in July. Separate existing-site upgrades.",
+          "contact_route": "Kate Traianopoulos, VP Redevelopment and Facilities; corporate contact page; not confirmed purchasing authority.",
+          "sources": [
+            "https://www.wrhn.ca/redevelopment/redevelopment-at-wrhn",
+            "https://www.wrhn.ca/redevelopment/redevelopment-at-wrhn/the-university",
+            "https://www.wrhn.ca/personnel/kate-traianopoulos",
+            "https://www.wrhn.ca/contact-us"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-137",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-137",
+          "name": "William Osler radiation oncology",
+          "location": "Brampton Civic Hospital",
+          "stage": "Owner continues to plan comprehensive cancer care including radiation therapy. No project-specific contract, budget or schedule found.",
+          "documented_scope": "Expanded oncology and radiation treatment; potential clinical equipment and building services only.",
+          "contact_route": "Build Osler owner page; no purchasing contact established.",
+          "sources": [
+            "https://www.williamoslerhs.ca/who-we-are/build-osler/",
+            "https://www.williamoslerhs.ca/news/posts/osler-leads-the-way-as-first-in-canada-to-offer-life-changing-precision-cancer-care-technology/"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-138",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-138",
+          "name": "New Halton Region Courthouse",
+          "location": "Halton",
+          "stage": "Third-party tender listing reports PDC RFP posted Nov 25 2026, closing Jan 26 2027, respondent meeting Dec 7. Primary MERX notice blocked; not verified live.",
+          "documented_scope": "Planning, design and conformance consulting for consolidated courthouse replacing Milton and Burlington facilities.",
+          "contact_route": "Monica Silaghi, reported primary solicitation contact; direct email/phone not verified; use original procurement portal.",
+          "sources": [
+            "https://civiciq.com/public-rfp/infrastructure-ontario-pdc-services-for-new-halton-region-courthouse-rfp-2027",
+            "https://datameshconsulting.co.uk/tenders/ca/notice/cmwwquolk3wb0uvhyptbl0tn7",
+            "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-139",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-139",
+          "name": "Ontario emergency preparedness headquarters",
+          "location": "Ontario; specific site not verified",
+          "stage": "Functional programming contract awarded Dec 9 2025; WZMH Architects named by trade reporting. Not a construction award.",
+          "documented_scope": "New headquarters and Ontario Corps home; future building systems subject to design.",
+          "contact_route": "IO procurement; WZMH Architects (functional programming, not buyer).",
+          "sources": [
+            "https://news.ontario.ca/en/release/1006831/ontario-building-new-emergency-preparedness-and-response-headquarters-future-home-of-ontario-corps",
+            "https://canada.constructconnect.com/dcn/news/infrastructure/2025/12/ontario-awards-contract-for-new-emergency-preparedness-hq",
+            "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-140",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-140",
+          "name": "OPP Academy",
+          "location": "Orillia",
+          "stage": "Planning; third-party index shows PDC consulting RFP closed Dec 3 2026, underlying listing inaccessible; award not verified.",
+          "documented_scope": "New training facility. Combined provincial commitment over $1B covers academy plus Aylmer college, not standalone cost.",
+          "contact_route": "IO general procurement channel.",
+          "sources": [
+            "https://budget.ontario.ca/2026/chapter-1b-safety.html",
+            "https://civiciq.com/public-rfp/infrastructure-ontario-pdc-services-for-new-halton-region-courthouse-rfp-2027",
+            "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-141",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-141",
+          "name": "Ontario Police College",
+          "location": "Aylmer",
+          "stage": "Planning; October 2026 legislative discussion confirms modernization intent. No design or construction award verified.",
+          "documented_scope": "Expansion and renovation of training facilities; shared funding with LC-140 must not be counted twice.",
+          "contact_route": "IO general procurement channel.",
+          "sources": [
+            "https://budget.ontario.ca/2026/chapter-1b-safety.html",
+            "https://www.ola.org/fr/affaires-legislatives/comites/justice/legislature-44/transcriptions/transcription-comite-2026-oct-07",
+            "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-142",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-142",
+          "name": "Trillium Mississauga",
+          "disposition": "REUSE_EXISTING_NO_NEW_INVESTIGATION",
+          "existing_files": [
+            "research/lifecycle/2026-12-02-hospital-deep-research.json"
+          ],
+          "existing_contact": "THPM-JV-Administration@edpcl.com (prior record; not reverified in this pass)"
+        }
+      ]
+    },
+    {
+      "id": "LC-143",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-143",
+          "name": "Queensway Health Centre",
+          "disposition": "REUSE_EXISTING_NO_NEW_INVESTIGATION",
+          "existing_files": [
+            "research/lifecycle/2026-12-02-hospital-deep-research.json"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "LC-144",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-144",
+          "name": "Bowmanville Hospital",
+          "disposition": "REUSE_EXISTING_NO_NEW_INVESTIGATION",
+          "existing_files": [
+            "research/lifecycle/2026-12-02-hospital-deep-research.json",
+            "research/lifecycle/2026-12-07-industrial-infrastructure-batch-2.json",
+            "research/lifecycle/2026-12-07-procurement-enrichment.json"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "LC-145",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-145",
+          "name": "Ontario Place public realm",
+          "location": "Toronto",
+          "stage": "Construction management contract awarded EllisDon Civil July 17 2026; completion target summer 2030; final cost dependent on subcontract and supply pricing.",
+          "documented_scope": "Waterfront and public space improvements, landscaping, site works and structural amenities; specific live subcontracts not verified.",
+          "contact_route": "EllisDon official subcontractor bid list; no project-specific buyer identified.",
+          "sources": [
+            "https://www.infrastructureontario.ca/en/news-and-media/news/ontario-place-revitalization/contract-awarded-for-public-realm-ontario-place-redevelopment/",
+            "https://www.ellisdon.com/subcontractors-and-bid-list"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-146",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-146",
+          "name": "Ottawa Hospital Civic campus",
+          "location": "Ottawa",
+          "stage": "Development phase agreement Feb 20 2024 to PCL/EllisDon JV; site civil works ongoing per owner; IO current project page still says contract value to be announced after financial close, so prior audit execution status requires reconciliation.",
+          "documented_scope": "641 inpatient beds including nearly 100 critical care beds; Parkin and Adamson design team per development release; 30-year maintenance term in proposed delivery model.",
+          "contact_route": "NCDequipment@toh.ca official new-campus supplier planning/design channel; psarequests@toh.ca general procurement; Mohawk Medbuy sourcing partner; not a live tender.",
+          "sources": [
+            "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/the-ottawa-hospital--civic-campus-redevelopment-project/",
+            "https://www.ottawahospital.on.ca/en/newsroom/development-phase-agreement-begins-ottawa-hospitals-new-campus",
+            "https://www.ottawahospital.on.ca/en/who-we-are/new-campus-development/progress",
+            "https://www.ottawahospital.on.ca/en/patients-and-visitors/doing-business-ottawa-hospital"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-147",
+      "source_file": "research/lifecycle/2026-12-07-expanded-gap-batch-31-45.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "id": "LC-147",
+          "name": "Quinte Detention Centre",
+          "location": "Greater Napanee",
+          "stage": "EBC Inc. fixed-price $178M construction award Oct 26 2026; start anticipated later in 2026, actual start unverified.",
+          "documented_scope": "General building expansion, health services and other institutional spaces; no specific open trade packages confirmed.",
+          "contact_route": "EBC Mississauga 905-678-2249; ebc-toronto@ebcinc.com; Ottawa 613-564-0600 ebc-ottawa@ebcinc.com; corporate referral not buyer.",
+          "sources": [
+            "https://www-prod.infrastructureontario.ca/en/news-and-media/news/quinte-detention-centre-expansion/contract-awarded-for-quinte-detention-centre-expansion-project/",
+            "https://ebcinc.com/en/contact-us/"
+          ],
+          "disposition": "INCREMENTAL_RESEARCH",
+          "buyer_verified": false,
+          "open_supplier_package_verified": false
+        }
+      ]
+    },
+    {
+      "id": "LC-142",
+      "source_file": "research/lifecycle/2026-12-02-hospital-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-142",
+          "name": "Peter Gilgan Mississauga Hospital and Shah Family Hospital",
+          "location": "Mississauga",
+          "contract_cad": 13900000000,
+          "contract_basis": "DBFM fixed-price award; not equipment budget",
+          "stage": "Construction; foundation concrete underway June 19 2026",
+          "milestones": [
+            {
+              "date": "2025-07-10",
+              "event": "Financial close and award"
+            },
+            {
+              "date": "2026-06-19",
+              "event": "Foundation concrete placement announced"
+            },
+            {
+              "date": "2033-04",
+              "event": "Target substantial completion; not actual completion"
+            },
+            {
+              "date": "2033 summer",
+              "event": "Target hospital opening"
+            }
+          ],
+          "documented_scope": [
+            "22 storeys, 2.8 million square feet according to prime contractor",
+            "950+ beds, diagnostic imaging, pharmacy, clinical laboratory, emergency department"
+          ],
+          "participants": [
+            {
+              "company": "ED+PCL Healthcare Partners",
+              "role": "Construction prime; manages construction procurement and supplier engagement"
+            },
+            {
+              "company": "EllisDon Facilities Services",
+              "role": "Facilities management prime"
+            },
+            {
+              "company": "H.H. Angus & Associates; Smith+Andersen",
+              "role": "Mechanical design consultants"
+            },
+            {
+              "company": "Mulvey & Banani; Smith+Andersen",
+              "role": "Electrical and ICAT design consultants"
+            },
+            {
+              "company": "Plan Group",
+              "role": "Electrical and technology delivery contractor"
+            }
+          ],
+          "documented_assigned_scope": [
+            {
+              "company": "Plan Group",
+              "scope": "Power distribution, backup power, generators, UPS, lighting, fire alarm, nurse call, data cabling, wireless and clinical technology infrastructure",
+              "quantities_reported_by_contractor": {
+                "receptacles": 60000,
+                "light_fixtures": 50000,
+                "data_drops": 60000,
+                "fire_alarm_devices": 15000,
+                "nurse_call_devices": 13000
+              },
+              "source": "https://www.plan-group.com/project/trillium-mississauga-hospital",
+              "caution": "Trade scope assigned; individual OEM orders or unawarded packages not verified"
+            }
+          ],
+          "supplier_contacts": [
+            {
+              "organization": "ED+PCL Healthcare Partners",
+              "email": "THPM-JV-Administration@edpcl.com",
+              "role": "Official project-specific construction procurement inquiry route, not an individual purchasing authority",
+              "source": "https://www.trilliumhealthworks.ca/economic-impact-for-the-region.html"
+            },
+            {
+              "organization": "Plan Group",
+              "phone": "416-635-9040",
+              "address": "2740 Steeles Avenue West, Vaughan, ON L4K 4T4",
+              "role": "Corporate contact for assigned electrical and technology scope; exact purchasing contact unknown",
+              "source": "https://ww4.yorkmaps.ca/locateit/BusinessDirectory/Vaughan/23/96119.html",
+              "contact_url": "https://www.plan-group.com/contact"
+            }
+          ],
+          "potential_unverified": [
+            "Mechanical plant and HVAC equipment",
+            "Medical gas and plumbing systems",
+            "Electrical OEM component orders through assigned trade contractor",
+            "Testing, commissioning and calibration",
+            "Long-term facilities maintenance through named FM prime"
+          ],
+          "sources": [
+            "https://www.infrastructureontario.ca/en/news-and-media/news/trillium-health-partners-broader-redevelopment-the-peter-gilgan-mississauga-hospital/Contract-Awarded-Trillium-Health-Partners-Peter-Gilgan-Mississauga-Hospital-Shah-Family-Hospital-for-Women-Children/",
+            "https://www.pcl.com/ca/en/newsroom/press-releases/ed-pcl-healthcare-partners-reach-financial-close-on-the-peter-gilgan-mississauga-hospital-and-shah-family-hospital-for-women-and-children",
+            "https://www.trilliumhealthpartners.ca/newsroom/Pages/2026/THP-marks-major-milestone-laying-the-foundation-at-Mississauga%E2%80%99s-future-hospital.aspx",
+            "https://www.plan-group.com/project/trillium-mississauga-hospital",
+            "https://www.trilliumhealthworks.ca/economic-impact-for-the-region.html"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-143",
+      "source_file": "research/lifecycle/2026-12-02-hospital-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-143",
+          "name": "Gilgan Family Queensway Health Centre",
+          "location": "Etobicoke, Toronto",
+          "contract_cad": 1300000000,
+          "contract_basis": "Build-finance fixed-price award",
+          "stage": "Construction; structural steel topped out January 16 2026; interior work described by contractor",
+          "milestones": [
+            {
+              "date": "2024-02",
+              "event": "Financial close"
+            },
+            {
+              "date": "2024-04",
+              "event": "Construction underway per hospital release"
+            },
+            {
+              "date": "2026-01-16",
+              "event": "Final structural beam raised"
+            },
+            {
+              "date": "2029",
+              "event": "Target opening"
+            }
+          ],
+          "participants": [
+            {
+              "company": "EllisDon",
+              "role": "Build-finance prime"
+            }
+          ],
+          "documented_scope": [
+            "New inpatient tower, existing-space renovation; rehabilitation and complex continuing care",
+            "Contractor identifies interior rooms, mechanical spaces and electrical work as subsequent construction activities"
+          ],
+          "supplier_contacts": [
+            {
+              "organization": "EllisDon",
+              "role": "Corporate subcontractor bid list and registration route; not project-specific open solicitation",
+              "source": "https://www.ellisdon.com/subcontractors-and-bid-list"
+            }
+          ],
+          "potential_unverified": [
+            "Mechanical and electrical fit-out",
+            "Building controls",
+            "Clinical furnishings and rehabilitation equipment",
+            "Commissioning and maintenance"
+          ],
+          "sources": [
+            "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/trillium-health-partners-broader-redevelopment-project--the-future-home-of-the-gilgan-family-queensway-health-centre/",
+            "https://www.trilliumhealthpartners.ca/newsroom/Pages/2026/Final-Beam-Raised-at-The-Future-Home-of-The-Gilgan-Family-Queensway-Health-Centre.aspx",
+            "https://staging.ellisdon.com/news/final-structural-beam-placed-at-the-future-home-of-the-gilgan-family-queensway-health-centre",
+            "https://www.ellisdon.com/subcontractors-and-bid-list"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    },
+    {
+      "id": "LC-144",
+      "source_file": "research/lifecycle/2026-12-02-hospital-deep-research.json",
+      "match": "EXACT_PERMANENT_ID",
+      "data": [
+        {
+          "project_id": "LC-144",
+          "name": "Lakeridge Bowmanville Hospital redevelopment",
+          "location": "Bowmanville",
+          "contract_cad": 861400000,
+          "contract_basis": "Design-build-finance fixed-price award",
+          "stage": "Awarded November 3 2026; construction expected early 2027, actual start unverified",
+          "milestones": [
+            {
+              "date": "2026-11-03",
+              "event": "Prime awarded"
+            },
+            {
+              "date": "2027 early",
+              "event": "Anticipated construction start"
+            }
+          ],
+          "participants": [
+            {
+              "company": "PCL Investments",
+              "role": "Development lead"
+            },
+            {
+              "company": "PCL Constructors Canada",
+              "role": "Design builder"
+            },
+            {
+              "company": "Diamond Schmitt Architects; Cumulus Architects",
+              "role": "Design team"
+            },
+            {
+              "company": "TD Securities",
+              "role": "Financial advisor"
+            }
+          ],
+          "documented_scope": [
+            "Critical care expansion",
+            "Ambulatory care",
+            "Haemodialysis centre",
+            "Rooftop helipad"
+          ],
+          "supplier_contacts": [
+            {
+              "organization": "PCL Toronto",
+              "role": "Corporate district contact; ask for project estimating team",
+              "source": "https://www.pcl.com/ca/en/who-we-are/our-offices/toronto-buildings-and-civil"
+            }
+          ],
+          "potential_unverified": [
+            "Mechanical plant",
+            "Electrical distribution and standby power",
+            "Dialysis water treatment",
+            "Medical gas",
+            "Building automation",
+            "Helipad systems and commissioning"
+          ],
+          "sources": [
+            "https://www-prod.infrastructureontario.ca/en/news-and-media/news/bowmanville-hospital-redevelopment/contract-awarded-for-lakeridge-health-bowmanville-hospital/",
+            "https://www-prod.infrastructureontario.ca/en/what-we-do/projectssearch/bowmanville-hospital-redevelopment-project/",
+            "https://www.pcl.com/ca/en/newsroom/press-releases/contract-awarded-for-the-bowmanville-hospital-redevelopment-project"
+          ],
+          "buyer_verified": false,
+          "open_supplier_package_verified": false,
+          "publication": false,
+          "qualification": "SOURCE_BACKED_INTERNAL_RESEARCH_ONLY"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "id": "LC-098",
+      "name": "Hammond Manufacturing",
+      "file": "research/lifecycle/2026-12-07-conversation-series-crosswalk-36-100.json",
+      "reason": "No exact permanent ID in source rows; retain original ledger pointer and review manually",
+      "candidates": [
+        {
+          "name": "Mayfair Gold Fenn-Gib",
+          "id": null
+        },
+        {
+          "name": "Magna Mining Crean Hill",
+          "id": null
+        },
+        {
+          "name": "Concast Pipe",
+          "id": null
+        },
+        {
+          "name": "Atlas Clinton Building Components",
+          "id": null
+        },
+        {
+          "name": "Atlas Colborne facility",
+          "id": null
+        },
+        {
+          "name": "Piston Automotive",
+          "id": null
+        },
+        {
+          "name": "The Produce Counter",
+          "id": null
+        },
+        {
+          "name": "Avion Technologies",
+          "id": null
+        },
+        {
+          "name": "Van der Graaf",
+          "id": null
+        },
+        {
+          "name": "Tsubaki Canada",
+          "id": null
+        },
+        {
+          "name": "Vive Crop Protection",
+          "id": null
+        },
+        {
+          "name": "A's Precision Machining",
+          "id": null
+        },
+        {
+          "name": "Temspec",
+          "id": null
+        },
+        {
+          "name": "Custom Contract Manufacturing Services",
+          "id": null
+        },
+        {
+          "name": "CUBE Building Systems",
+          "id": null
+        }
+      ]
+    },
+    {
+      "id": "LC-100",
+      "name": "Ferrero",
+      "file": "research/lifecycle/2026-12-07-conversation-series-crosswalk-36-100.json",
+      "reason": "No exact permanent ID in source rows; retain original ledger pointer and review manually",
+      "candidates": [
+        {
+          "name": "Mayfair Gold Fenn-Gib",
+          "id": null
+        },
+        {
+          "name": "Magna Mining Crean Hill",
+          "id": null
+        },
+        {
+          "name": "Concast Pipe",
+          "id": null
+        },
+        {
+          "name": "Atlas Clinton Building Components",
+          "id": null
+        },
+        {
+          "name": "Atlas Colborne facility",
+          "id": null
+        },
+        {
+          "name": "Piston Automotive",
+          "id": null
+        },
+        {
+          "name": "The Produce Counter",
+          "id": null
+        },
+        {
+          "name": "Avion Technologies",
+          "id": null
+        },
+        {
+          "name": "Van der Graaf",
+          "id": null
+        },
+        {
+          "name": "Tsubaki Canada",
+          "id": null
+        },
+        {
+          "name": "Vive Crop Protection",
+          "id": null
+        },
+        {
+          "name": "A's Precision Machining",
+          "id": null
+        },
+        {
+          "name": "Temspec",
+          "id": null
+        },
+        {
+          "name": "Custom Contract Manufacturing Services",
+          "id": null
+        },
+        {
+          "name": "CUBE Building Systems",
+          "id": null
+        }
+      ]
+    },
+    {
+      "id": "LC-099",
+      "name": "Coca-Cola Canada Bottling",
+      "file": "research/lifecycle/2026-12-01-ontario-food-life-sciences-audit.json",
+      "reason": "No exact permanent ID in source rows; retain original ledger pointer and review manually",
+      "candidates": [
+        {
+          "name": "Coca-Cola Canada Bottling Limited",
+          "id": null
+        },
+        {
+          "name": "Moyer's Apple Products Inc.",
+          "id": null
+        },
+        {
+          "name": "Piramal Healthcare Canada Ltd.",
+          "id": null
+        },
+        {
+          "name": "Traferox Technologies Inc.",
+          "id": null
+        },
+        {
+          "name": "Nestle Canada",
+          "id": null
+        }
+      ]
+    }
+  ],
+  "publication": false
+}

@@ -1,0 +1,384 @@
+{
+  "review_date": "2026-12-07",
+  "scope": "LC-148–162; 14 incremental records and one detailed record reused. Six selected repository files inspected, including IESO audit, ERO audit and crosswalk. Capacity numbers reused from repository audit, not independently re-read from IESO PDF in this pass.",
+  "publication": false,
+  "status": "PARTIAL_COMMERCIAL_VALIDATION",
+  "prior_audit": "research/lifecycle/2026-12-01-ieso-lt2-portfolio-audit.json",
+  "limitations": "Energy/capacity contracts are not construction or equipment awards. Project contacts are not confirmed procurement authorities. Some developer pages inaccessible on open; search snippets identified as such. No current RFQs or equipment awards confirmed, no outreach, no exhaustive archive reconciliation.",
+  "projects": [
+    {
+      "id": "LC-148",
+      "name": "Chatsworth Solar",
+      "contract_mw": 15.75,
+      "developer": "Sitka Power; legal proponent 1001285733 Ontario Inc.",
+      "stage": "Owner describes 20.17 MWdc, municipal support obtained, agrivoltaic grazing/beehive concept. Owner page gives conflicting site addresses (317098 Highway 6 & 10 vs 145 Boundary Road); verify before mapping.",
+      "contact": "Cory St. Croix; 587-437-5869; 866-467-4852; Chatsworth.Solar@sitka-power.ca",
+      "contact_role": "Project contact, not buyer",
+      "sources": [
+        "https://sitka-power.ca/chatsworth-solar/"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "potential_unverified": [
+        "PV modules",
+        "racking",
+        "inverters",
+        "transformers",
+        "electrical installation",
+        "civil works",
+        "O&M"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "equipment_award_verified": false
+    },
+    {
+      "id": "LC-149",
+      "name": "CarbonFree Fort Frances",
+      "contract_mw": 167.2,
+      "developer": "CarbonFree; Couchiching First Nation partnership",
+      "stage": "April 2026 IESO contract, owner targets operation by May 1 2030; ~210 MWdc; Miscampbell Township near Hwy 611. Separate from LC-154.",
+      "contact": "416-975-8800 ext 662; fortfrancessolar@carbonfree.com",
+      "contact_role": "Project office",
+      "sources": [
+        "https://carbonfree.com/fort-frances/",
+        "https://carbonfree.com/projects/"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "potential_unverified": [
+        "PV modules",
+        "racking",
+        "inverters",
+        "transformers",
+        "electrical installation",
+        "civil works",
+        "O&M"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "equipment_award_verified": false
+    },
+    {
+      "id": "LC-150",
+      "name": "CarbonFree Kynoch",
+      "contract_mw": 154,
+      "developer": "CarbonFree; Mississauga First Nation partnership",
+      "stage": "154 MWac/185 MWdc along Hwy 554 in Algoma; public meeting November 2025, owner group confirms 2026 contract; no EPC award found.",
+      "contact": "Doug Deeks, VP Projects named in consultation reporting; project contact form",
+      "contact_role": "Project development referral",
+      "sources": [
+        "https://carbonfreekynoch.com/",
+        "https://carbonfree.com/2026/04/10/three-solar-contracts-381-mw-in-ontario/",
+        "https://www.elliotlaketoday.com/local-news/public-meeting-set-for-proposed-solar-project-near-kynoch-11324136"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "potential_unverified": [
+        "PV modules",
+        "racking",
+        "inverters",
+        "transformers",
+        "electrical installation",
+        "civil works",
+        "O&M"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "equipment_award_verified": false
+    },
+    {
+      "id": "LC-151",
+      "name": "CarbonFree Rainy River",
+      "contract_mw": 60,
+      "developer": "CarbonFree; Rainy River First Nation partnership",
+      "stage": "April 2026 contract, 82 MWdc design, operation by May 2030; Chapple Township, Hwy 71/Mather Road vicinity.",
+      "contact": "416-975-8800 ext 663; rainyriversolar@carbonfree.com",
+      "contact_role": "Project office",
+      "sources": [
+        "https://carbonfree.com/rainy-river/",
+        "https://carbonfree.com/projects/"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "potential_unverified": [
+        "PV modules",
+        "racking",
+        "inverters",
+        "transformers",
+        "electrical installation",
+        "civil works",
+        "O&M"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "equipment_award_verified": false
+    },
+    {
+      "id": "LC-152",
+      "name": "Dunns Valley Solar",
+      "contract_mw": 200,
+      "developer": "Neoen and Garden River First Nation",
+      "stage": "Owner records public/community meetings November 2–3 2026; April 9 selection, permits and approvals still required; owner FAQ frames progression toward PPA, distinguish selection from executed agreement.",
+      "contact": "Project website inquiry channel; no individual direct contact verified",
+      "contact_role": "Project referral",
+      "sources": [
+        "https://canada.neoen.com/dunns-valley-solar/"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "potential_unverified": [
+        "PV modules",
+        "racking",
+        "inverters",
+        "transformers",
+        "electrical installation",
+        "civil works",
+        "O&M"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "equipment_award_verified": false
+    },
+    {
+      "id": "LC-153",
+      "name": "Elmbrook Agrivoltaics",
+      "contract_mw": 19.2,
+      "developer": "Compass Greenfield Development with Capstone Infrastructure",
+      "stage": "Owner project page and OEB application list establish development; OEB application listed Aug 19 2026; no equipment award established.",
+      "contact": "info@elmbrookagrivoltaics.ca",
+      "contact_role": "Project inquiry",
+      "sources": [
+        "https://elmbrookagrivoltaics.ca/",
+        "https://www.oeb.ca/applications/applications-oeb"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "potential_unverified": [
+        "PV modules",
+        "racking",
+        "inverters",
+        "transformers",
+        "electrical installation",
+        "civil works",
+        "O&M"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "equipment_award_verified": false
+    },
+    {
+      "id": "LC-154",
+      "name": "Fort Frances Solar",
+      "contract_mw": 57.2,
+      "developer": "FirstLight; Caelo Energy current project page; Lac Des Mille Lacs First Nation 50%",
+      "stage": "May 8 2026 PPA announced; Fort Frances Power Corporation connection announced June 11. Caelo lists September 29 open house, target operation 2029. Municipal/private lands north of town. Not CarbonFree LC-149. Legal relationship between FirstLight and Caelo not independently established.",
+      "contact": "FortFrancesSolar@caeloenergy.com (French owner page; English page formatting garbled; previous FirstLight address displayed separately)",
+      "contact_role": "Project inquiry",
+      "sources": [
+        "https://firstlight.energy/firstlight-executes-power-purchase-agreement-for-fort-frances-solar-project/",
+        "https://ffpc.ca/fort-frances-power-corporation-connect-and-serve-firstlight%E2%80%99s-572-mw-fort-frances-solar-project-new",
+        "https://caeloenergy.com/",
+        "https://caeloenergy.com/fr"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "potential_unverified": [
+        "PV modules",
+        "racking",
+        "inverters",
+        "transformers",
+        "electrical installation",
+        "civil works",
+        "O&M"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "equipment_award_verified": false
+    },
+    {
+      "id": "LC-155",
+      "name": "Golden Leaf Agrivoltaics",
+      "contract_mw": 9,
+      "developer": "Compass Greenfield Development and Algonquins of Pikwakanagan First Nation",
+      "stage": "April 2026 contract; engineering and permits underway. Owner specifies motorized elevated racks, modules, inverters, combiner boxes, transformers and access roads. OEB application listed Aug 19. No orders verified.",
+      "contact": "info@goldenleafagrivoltaics.ca",
+      "contact_role": "Project inquiry",
+      "sources": [
+        "https://goldenleafagrivoltaics.ca/",
+        "https://www.oeb.ca/applications/applications-oeb"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "potential_unverified": [
+        "PV modules",
+        "racking",
+        "inverters",
+        "transformers",
+        "electrical installation",
+        "civil works",
+        "O&M"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "equipment_award_verified": false
+    },
+    {
+      "id": "LC-156",
+      "name": "Cedar Agrivoltaics",
+      "contract_mw": 17.6,
+      "developer": "Compass Greenfield Development",
+      "stage": "West Grey near Hanover; owner website describes up to 20 MWac proposal, prior audit contract 17.6 MW; distinguish planned maximum from contracted capacity. Agrivoltaic design under development.",
+      "contact": "info@cedaragrivoltaics.ca",
+      "contact_role": "Project inquiry",
+      "sources": [
+        "https://cedaragrivoltaics.ca/"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "potential_unverified": [
+        "PV modules",
+        "racking",
+        "inverters",
+        "transformers",
+        "electrical installation",
+        "civil works",
+        "O&M"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "equipment_award_verified": false
+    },
+    {
+      "id": "LC-157",
+      "name": "Massey Solar",
+      "contract_mw": 141.25,
+      "developer": "Potentia Renewables",
+      "stage": "April 10 2026 selection announcement; project site 8 km northeast of Massey, Sables-Spanish Rivers; owner search snippet estimates 150 construction jobs over 1.5 years. Full project page blocked on open; no confirmed purchase award.",
+      "contact": "Potentia contact page; project team channel listed, exact email not retrieved",
+      "contact_role": "Corporate/project referral",
+      "sources": [
+        "https://www.potentiarenewables.com/2026/04/10/massey-solar-project-selected-through-ontario-lt2-procurement/",
+        "https://www.potentiarenewables.com/our-portfolio/massey-solar-project/",
+        "https://www.potentiarenewables.com/contact-us/"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "potential_unverified": [
+        "PV modules",
+        "racking",
+        "inverters",
+        "transformers",
+        "electrical installation",
+        "civil works",
+        "O&M"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "equipment_award_verified": false
+    },
+    {
+      "id": "LC-158",
+      "name": "Paradis Bay Solar",
+      "contract_mw": 50,
+      "developer": "Neoen and Matachewan First Nation (50/50)",
+      "stage": "Owner confirms 65 MWp DC design approx 30 km south of Temiskaming Shores; permitting and project development. No EPC award found.",
+      "contact": "Project page; no individual buyer verified",
+      "contact_role": "Project referral",
+      "sources": [
+        "https://canada.neoen.com/paradis-bay-solar/"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "potential_unverified": [
+        "PV modules",
+        "racking",
+        "inverters",
+        "transformers",
+        "electrical installation",
+        "civil works",
+        "O&M"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "equipment_award_verified": false
+    },
+    {
+      "id": "LC-159",
+      "name": "Northern Breeze Wind",
+      "contract_mw": 200,
+      "developer": "EDF power solutions 50%; Red Rock Indian Band 25%; Fort William First Nation 25%",
+      "stage": "May 22 2026 PPA executed; developer announces over CAD700M investment, up to 34 turbines, Jacques Township, approx 250 construction jobs. Owner portfolio lists 2029; October trade reporting differs on turbine count (35), retain owner release and flag layout evolving.",
+      "contact": "Mark Gallagher, Senior Director Development, named in release; corporate site, media email not purchasing route",
+      "contact_role": "Named executive, no direct procurement contact",
+      "sources": [
+        "https://www.edf-re.com/press-release/edf-power-solutions-north-america-red-rock-indian-band-and-fort-william-first-nation-announce-the-selection-of-northern-breeze/",
+        "https://www.edf-re.com/projects/",
+        "https://www.northernontariobusiness.com/industry-news/design-build/proposed-700m-wind-farm-targetted-for-thunder-bay-area-12900178"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "potential_unverified": [
+        "Turbines",
+        "foundations",
+        "collection system",
+        "substation",
+        "access roads",
+        "maintenance"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "equipment_award_verified": false
+    },
+    {
+      "id": "LC-160",
+      "name": "Timmins Mountjoy Solar",
+      "contract_mw": 23.9,
+      "developer": "Sitka Power and reconcept Canada",
+      "stage": "715 Dalton Road; 30.01 MWdc proposed, owner timeline 2029 commercial operations. Municipal support obtained. No order confirmed.",
+      "contact": "Cory St. Croix; 587-437-5869; 866-467-4852; Timmins.Solar@sitka-power.ca",
+      "contact_role": "Project contact",
+      "sources": [
+        "https://sitka-power.ca/timmins-mountjoy-solar/"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "potential_unverified": [
+        "PV modules",
+        "racking",
+        "inverters",
+        "transformers",
+        "electrical installation",
+        "civil works",
+        "O&M"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "equipment_award_verified": false
+    },
+    {
+      "id": "LC-161",
+      "name": "Napanee BESS Phase 2",
+      "contract_mw": 300,
+      "disposition": "REUSE_EXISTING_NO_NEW_INVESTIGATION",
+      "existing_files": [
+        "research/lifecycle/2026-12-02-energy-mining-deep-research.json"
+      ],
+      "contact": "https://www.aturapower.com/suppliers/",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-162",
+      "name": "Eagle Lake Power Reserve",
+      "contract_mw": 190,
+      "developer": "Neoen and Eagle Lake First Nation 50/50",
+      "stage": "June 23 2026 20-year capacity contract 190 MW/8h; installed system 200 MW/1600 MWh; west of Dryden, construction target 2028 and service 2030. No battery OEM award found.",
+      "contact": "Benoit Pinot de Villechenon, Ontario Province Director, named in owner announcement; project page (open blocked)",
+      "contact_role": "Named executive, no direct procurement contact",
+      "sources": [
+        "https://canada.neoen.com/neoen-and-eagle-lake-first-nation-awarded-a-20-year-contract-for-a-new-8-hour-battery-in-ontario/non-classe/",
+        "https://canada.neoen.com/eagle-lake-power-reserve/"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "potential_unverified": [
+        "Battery integration",
+        "PCS",
+        "transformers",
+        "fire protection",
+        "thermal management",
+        "civil and commissioning"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "equipment_award_verified": false
+    }
+  ]
+}

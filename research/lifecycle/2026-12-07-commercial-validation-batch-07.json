@@ -1,0 +1,255 @@
+{
+  "as_of": "2026-12-07",
+  "scope": "Ten distinct registered hospital IDs; incremental commercial review with primary contractor/owner sources. Existing earlier audits preserved.",
+  "publication": false,
+  "entries": [
+    {
+      "id": "LC-144",
+      "name": "Lakeridge Bowmanville Hospital",
+      "stage": "Prime awarded; mobilization fall 2026, major construction planned 2027",
+      "classification": "NEW_NAMED_ELECTRICAL_ICAT_TRADE",
+      "findings": [
+        "CAD861.4m fixed-price IO award confirmed November 3.",
+        "PCL November 5 identifies Entuitive and Smith + Andersen as structural and mechanical/electrical/ICAT design consultants.",
+        "Symtech directly identifies entire electrical and ICAT installation scope: power distribution, standby generators, lighting and controls, fire alarm, security, EV chargers, cabling, wireless, clinical communication and RTLS. Award date and purchase orders not published."
+      ],
+      "contacts": [
+        {
+          "organization": "Symtech",
+          "role": "Head office referral to estimating/procurement, not named buyer",
+          "phone": "905-940-8044",
+          "address": "20 West Beaver Creek Road, Richmond Hill, ON L4B 3L6",
+          "url": "https://www.symtech.com/contact/"
+        }
+      ],
+      "sources": [
+        "https://www.symtech.com/projects/lakeridge-health-bowmanville-hospital-redevelopment/",
+        "https://www.pcl.com/ca/en/newsroom/press-releases/contract-awarded-for-the-bowmanville-hospital-redevelopment-project",
+        "https://www-prod.infrastructureontario.ca/en/news-and-media/news/bowmanville-hospital-redevelopment/contract-awarded-for-lakeridge-health-bowmanville-hospital/"
+      ],
+      "next_action": "Verify Symtech OEM purchase status and mechanical contractor; do not label assigned trade scope as open.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-143",
+      "name": "Gilgan Family Queensway Health Centre",
+      "stage": "Electrical and technology installations underway",
+      "classification": "NAMED_TRADE_AND_EQUIPMENT_QUANTITIES",
+      "findings": [
+        "Plan Group confirms entire electrical and technology delivery and central utility plant integration; April 2026 milestone describes installations underway.",
+        "Contractor identifies 600,000 sq ft, 353 private patient rooms, four 1.5 MW generators and modifications to existing 27.6 kV switchboard. Not evidence of open generator order.",
+        "Hospital confirms January 16 topping out and CAD1.3b build-finance award. Plan Group calls delivery PDBFM; owner model retained as controlling."
+      ],
+      "contacts": [
+        {
+          "organization": "Plan Group",
+          "name": "Ken Lewis",
+          "role": "VP Industrial & Corporate Development; corporate business-development route, not project purchaser",
+          "email": "ken.lewis@plan-group.com",
+          "phone": "416-635-9040",
+          "source": "https://www.plan-group.com/contact"
+        }
+      ],
+      "sources": [
+        "https://www.plan-group.com/project/trillium-queensway-health-centre",
+        "https://www.plan-group.com/news-articles/project-milestone-installations-are-underway-trillium-q",
+        "https://www.trilliumhealthpartners.ca/newsroom/Pages/2026/Final-Beam-Raised-at-The-Future-Home-of-The-Gilgan-Family-Queensway-Health-Centre.aspx"
+      ],
+      "next_action": "Find actual OEMs and mechanical trade contractor, verify remaining installation and commissioning work.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-142",
+      "name": "Peter Gilgan Mississauga and Shah Family hospitals",
+      "stage": "Construction, opening target summer 2033",
+      "classification": "PROJECT_SPECIFIC_SUPPLIER_ROUTE_RECONFIRMED",
+      "findings": [
+        "Owner expressly confirms ED+PCL handles all construction-related procurement and supplier engagement; project email reconfirmed.",
+        "Plan Group previously identified in Dec 2 audit; corporate business-development contact newly recorded."
+      ],
+      "contacts": [
+        {
+          "organization": "ED+PCL Healthcare Partners",
+          "email": "THPM-JV-Administration@edpcl.com",
+          "role": "Official project construction procurement inquiry",
+          "source": "https://www.trilliumhealthworks.ca/economic-impact-for-the-region.html"
+        },
+        {
+          "organization": "Plan Group",
+          "name": "Ken Lewis",
+          "role": "VP Industrial & Corporate Development; corporate business-development route, not project purchaser",
+          "email": "ken.lewis@plan-group.com",
+          "phone": "416-635-9040",
+          "source": "https://www.plan-group.com/contact"
+        }
+      ],
+      "sources": [
+        "https://www.trilliumhealthworks.ca/economic-impact-for-the-region.html",
+        "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/trillium-health-partners-broader-redevelopment-the-peter-gilgan-mississauga-hospital/"
+      ],
+      "next_action": "Find mechanical trade award, OEM packages and project-specific RFQs.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-146",
+      "name": "Ottawa Hospital Civic campus",
+      "stage": "Development phase / civil works; final financial close not established",
+      "classification": "VERIFIED_OPEN_PROFESSIONAL_SERVICES_RFP",
+      "findings": [
+        "CanadaBuys primary notice TOH-2026-055 expressly Open; November 13 publication, December 3 amendment, December 14 2026 14:00 EST close. Cost consulting and quantity surveying for new campus development, 60-month estimated term, proposed January 11 2027 start.",
+        "PCL/EllisDon JV development agreement reconfirmed; not a newly executed final construction contract."
+      ],
+      "packages": [
+        {
+          "number": "TOH-2026-055",
+          "status": "OPEN",
+          "verified_as_of": "2026-12-07",
+          "closing": "2026-12-14T14:00:00-05:00",
+          "published": "2026-11-13",
+          "amended": "2026-12-03",
+          "duration_months": 60,
+          "scope": "New campus cost consulting and quantity surveying",
+          "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/mx-243100827462",
+          "amount_cad": null,
+          "documents": "MERX; fees may apply; detailed documents not reviewed"
+        }
+      ],
+      "contacts": [
+        {
+          "organization": "The Ottawa Hospital",
+          "email": "NCDequipment@toh.ca",
+          "role": "New campus equipment planning and design inquiry, not tender submission address",
+          "source": "https://www.ottawahospital.on.ca/en/patients-and-visitors/doing-business-ottawa-hospital"
+        }
+      ],
+      "sources": [
+        "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/mx-243100827462",
+        "https://www.ottawahospital.on.ca/en/patients-and-visitors/doing-business-ottawa-hospital",
+        "https://www.infrastructureontario.ca/en/news-and-media/news/the-ottawa-hospital--civic-campus-redevelopment-project/development-phase-begins-for-the-ottawa-hospital-civic-campus-redevelopment-project/"
+      ],
+      "next_action": "Prioritize official notice; consult MERX for submission rules and addenda.",
+      "open_tender_verified": true,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-113",
+      "name": "SickKids ambulatory care tower",
+      "stage": "PDC design RFP announced November 19",
+      "classification": "RFP_CONFIRMED_CURRENT_DEADLINE_CONFLICT_HOLD",
+      "findings": [
+        "Official province confirms PDC solicitation, distinct from future critical care tower.",
+        "Secondary listings for 24-1423 conflict: Starbridge Dec 3 closed; CivicIQ page heading Jan 13 2027 and summary Dec 17 2026. MERX blocked; no official latest deadline established."
+      ],
+      "contacts": [
+        {
+          "organization": "SickKids",
+          "role": "General supplier portal (Biddingo)",
+          "url": "https://www.sickkids.ca/en/about/accountability/doing-business-with-sickkids/"
+        }
+      ],
+      "sources": [
+        "https://news.ontario.ca/en/release/1008299/ontario-building-new-ambulatory-care-tower-at-sickkids-hospital",
+        "https://starbridge.ai/rfp/24-1423-pdc-services-for-hospital-for-sick-children",
+        "https://civiciq.com/public-rfp/infrastructure-ontario-pdc-services-for-hospital-for-sick-children-project-horizon-phase-1-act-2026"
+      ],
+      "next_action": "Verify official addenda and current closing before publishing as live.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-134",
+      "name": "SickKids critical care tower",
+      "stage": "Future phase",
+      "classification": "SEPARATE_PHASE_NO_CURRENT_PACKAGE",
+      "findings": [
+        "Owner Project Horizon two-site model reconfirmed; ambulatory tower design solicitation belongs to LC-113 only."
+      ],
+      "sources": [
+        "https://www.sickkids.ca/ProjectHorizon",
+        "https://wprod.sickkids.ca/en/news/archive/2026/government-of-ontario-announces-approval-of-sickkids-ambulatory-care-tower/"
+      ],
+      "next_action": "Keep separate phase and avoid duplicate procurement/capex.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-102",
+      "name": "North York General new patient care tower",
+      "stage": "Successful proponent selected November 30; alliance agreement expected early 2027",
+      "classification": "DESIGN_PROPONENT_SELECTED_NOT_EXECUTED_CONSTRUCTION_AWARD",
+      "findings": [
+        "Official IO and hospital confirm EllisDon and Parkin; EllisDon named applicant and construction team. Prior proposed identity link to LC-102 consistent with permanent index name and location; retain identity review history."
+      ],
+      "contacts": [
+        {
+          "organization": "EllisDon",
+          "role": "General subcontractor bid list",
+          "url": "https://www.ellisdon.com/subcontractors-and-bid-list"
+        }
+      ],
+      "sources": [
+        "https://www-prod.infrastructureontario.ca/en/news-and-media/news/north-york-general-hospital-new-patient-care-tower/successful-proponent-selected-the-north-york-general-new-patient-care/",
+        "https://www.nygh.on.ca/news/team-selected-to-design-of-nygs-new-patient-care-tower/"
+      ],
+      "next_action": "Track signed alliance agreement and named trades.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-103",
+      "name": "Oak Valley Health Uxbridge",
+      "stage": "Prime RFP closed November 10, selection pending",
+      "classification": "RECONFIRMED_CLOSED_PRIME_COMPETITION",
+      "findings": [
+        "IO confirms five proposals received; prior list EBC, EllisDon, Maystar, Multiplex, Pomerleau retained as bidders, not awarded contractors. No new trade package identified."
+      ],
+      "sources": [
+        "https://www.infrastructureontario.ca/en/news-and-media/news/oak-valley-health-uxbridge-redevelopment/request-for-proposals-closed-for-oak-valley-health-uxbridge-redevelopment/",
+        "https://www-prod.infrastructureontario.ca/en/what-we-do/projectssearch/oak-valley-health-uxbridge-redevelopment/"
+      ],
+      "next_action": "Track successful proponent announcement in 2027.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-104",
+      "name": "Windsor Fancsy contract 1 diagnostic/treatment",
+      "stage": "Restricted prime RFP issued October 29",
+      "classification": "RESTRICTED_PRIME_RFP_NOT_PUBLIC_TRADE_TENDER",
+      "findings": [
+        "EllisDon Infrastructure Healthcare and Windsor Health Infrastructure Partners confirmed competing. EDIH: EllisDon/Parkin/EllisDon Facilities Services; WHIP: Plenary/B+H/Sacyr Canada/Amico/Johnson Controls Canada. No winning team yet.",
+        "Separate enabling works led by EllisDon; first foundation pour September 30 not proof that Contract 1 was awarded."
+      ],
+      "sources": [
+        "https://www-prod.infrastructureontario.ca/en/news-and-media/news/windsor-regional-hospital-fancsy-family-hospital-project-contract-1/request-for-proposals-issued-for-the-windsor-regional-hospital--the-fancsy-family-hospital-project-contract-1-diagnostic-and-treatment-block/",
+        "https://www.wrh.on.ca/Chronology"
+      ],
+      "next_action": "Approach only through authorized bid channels; monitor 2027 selection.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-111",
+      "name": "Windsor Fancsy contract 2 inpatient tower",
+      "stage": "Pre-procurement, separate competition anticipated 2027",
+      "classification": "RECONFIRMED_FUTURE_PACKAGE",
+      "findings": [
+        "Hospital October 29 announcement confirms inpatient tower procurement expected in 2027. IO January RFQ announcement identifies planned nine-storey tower. Do not apply contract 1 bidders to this phase."
+      ],
+      "sources": [
+        "https://wrh.on.ca/newsroom?newsid=15480",
+        "https://www.infrastructureontario.ca/en/news-and-media/news/windsor-regional-hospital-fancsy-family-hospital-project-contract-1/request-for-qualifications-released-windsor-regional-hospital-contract-1-diagnostic-treatment/"
+      ],
+      "next_action": "Track separate RFQ/RFP and design-team award.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    }
+  ],
+  "limitations": [
+    "One primary-verified open RFP, for professional services rather than equipment. MERX full documents not accessible. SickKids secondary dates conflict and not counted as live.",
+    "Several project stages reconfirm existing work; no verified named individual purchasing manager. No public deployment or outreach."
+  ]
+}

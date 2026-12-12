@@ -1,0 +1,313 @@
+{
+  "review_date": "2026-12-07",
+  "scope": "Incremental public-source follow-up to baseline-gap-batch-52-70; existing 19 IDs retained, no new project records.",
+  "status": "PUBLIC_SOURCE_REVIEW_PARTIAL_COMMERCIAL_VALIDATION",
+  "publication": false,
+  "notes": "Funding end dates are not tender deadlines. Historic vendors and general contacts do not establish current awards or purchasing authority. No outreach. Archive duplication check remains limited as noted in baseline.",
+  "projects": [
+    {
+      "id": "LC-077",
+      "name": "Corwin Metal Products",
+      "findings": "Owner identifies automated trim line, additional steel-stud roll forming line, digital monitoring, facility reconfiguration and training. Award, delivery status unknown.",
+      "contact": "416-245-2929; info@corwinmetal.com; 40 Colville Rd, North York",
+      "agreement_end": "2027-03-31 (prior record)",
+      "sources": [
+        "https://www.corwinmetal.com/about-1",
+        "https://www.corwinmetal.com/contact"
+      ],
+      "qualification": "specific_funded_scope",
+      "open_supplier_package_verified": false,
+      "new_purchase_award_verified": false,
+      "capital_purchase_authority_verified": false
+    },
+    {
+      "id": "LC-078",
+      "name": "SLACAN Industries",
+      "findings": "Agreement 1019381 funds forging and marking automation. Owner describes new automated forging hammers under modernization; connection to current agreement and actual installation dates unclear.",
+      "contact": "145 Roy Blvd Brantford; company contact page",
+      "agreement_end": "2027-02-15",
+      "sources": [
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00095,current",
+        "https://www.slacan.com/slacan-news/investing-automation",
+        "https://www.slacan.com/contact"
+      ],
+      "qualification": "specific_funded_scope",
+      "open_supplier_package_verified": false,
+      "new_purchase_award_verified": false,
+      "capital_purchase_authority_verified": false
+    },
+    {
+      "id": "LC-079",
+      "name": "XLTool",
+      "findings": "Federal disclosure describes equipment modernization; historical directory identifies Gord Jokic president and Chris Hergott GM; confirm present roles. Existing wire EDM not new order.",
+      "contact": "sales@xltool.com; company contact page",
+      "agreement_end": null,
+      "sources": [
+        "https://search.open.canada.ca/grants/?search_text=%22XLTool+Inc.%22",
+        "https://www.xltool.com/contact-us",
+        "https://www.companylisting.ca/XL_TOOL_INC/default.aspx",
+        "https://www.zycon.com/Profile/XL-Tool-Inc-226259/"
+      ],
+      "qualification": "scope_and_referral",
+      "open_supplier_package_verified": false,
+      "new_purchase_award_verified": false,
+      "capital_purchase_authority_verified": false
+    },
+    {
+      "id": "LC-080",
+      "name": "NV Piping Systems",
+      "findings": "Official site confirms stainless and nickel-alloy pressure piping, skids and supports. TSSA lists shop-only power piping authorization. No specific new machinery located.",
+      "contact": "519-650-2470; 100 Heroux Devtek Drive Cambridge; contact form",
+      "agreement_end": null,
+      "sources": [
+        "https://www.nvps.ca/Contact-Us.htm",
+        "https://www.nvps.ca/Home.htm",
+        "https://www.tssa.org/nv-piping-systems-inc"
+      ],
+      "qualification": "scope_and_referral",
+      "open_supplier_package_verified": false,
+      "new_purchase_award_verified": false,
+      "capital_purchase_authority_verified": false
+    },
+    {
+      "id": "LC-081",
+      "name": "Canada Perforating",
+      "findings": "Owner confirms existing coil-to-coil, coil-to-sheet and sheet-to-sheet perforating; not proof of new press order. No OEM located.",
+      "contact": "41 Russell St Fort Erie; official contact form",
+      "agreement_end": null,
+      "sources": [
+        "https://canadaperforating.com/",
+        "https://canadaperforating.com/contact/"
+      ],
+      "qualification": "scope_and_referral",
+      "open_supplier_package_verified": false,
+      "new_purchase_award_verified": false,
+      "capital_purchase_authority_verified": false
+    },
+    {
+      "id": "LC-082",
+      "name": "Bernie McGlynn Lumber",
+      "findings": "Trade and local reporting corroborate 30,000 sq ft expansion, thermal-treatment kiln, double-bladed bandsaw. No supplier or GC located; installation status unverified.",
+      "contact": "sawmill@wightman.ca; Bernie via company contact; 1563 Hwy 9 Mildmay",
+      "agreement_end": null,
+      "sources": [
+        "https://www.lesprom.com/en/news/Bernie_McGlynn_Lumber_to_more_than_double_production_space_at_Mildmay_Ontario_sawmill_123619/",
+        "https://berniemcglynnlumber.ca/contact-us",
+        "https://berniemcglynnlumber.ca/products-services/lumber"
+      ],
+      "qualification": "specific_funded_scope",
+      "open_supplier_package_verified": false,
+      "new_purchase_award_verified": false,
+      "capital_purchase_authority_verified": false
+    },
+    {
+      "id": "LC-083",
+      "name": "CMI Heavy Industries",
+      "findings": "Federal agreement 1019375 specifically funds acquisition and installation of CNC floor boring mill; $1m contribution. Existing boring mills and lathes not evidence of new vendor.",
+      "contact": "905-382-7000; sales@cmihi.com; 2677 Winger Rd Stevensville",
+      "agreement_end": "2028-03-31",
+      "sources": [
+        "https://search.open.canada.ca/grants/?owner_org=feddevontario&page=3&sort=agreement_start_date+desc",
+        "https://cmihi.com/contact/",
+        "https://cmihi.com/cmi_capability/machining/"
+      ],
+      "qualification": "specific_funded_scope",
+      "open_supplier_package_verified": false,
+      "new_purchase_award_verified": false,
+      "capital_purchase_authority_verified": false
+    },
+    {
+      "id": "LC-084",
+      "name": "VTR Feeder Solutions",
+      "findings": "Owner lists 67,000 sq ft facility with milling and turning capabilities; careers page indicates existing purchasing team and CNC recruitment. Not proof of orders.",
+      "contact": "1-800-313-8655; sales@vtrfeedersolutions.com; request purchasing department",
+      "agreement_end": null,
+      "sources": [
+        "https://vtrfeedersolutions.com/our-facility/",
+        "https://vtrfeedersolutions.com/careers/",
+        "https://vtrfeedersolutions.com/contact/"
+      ],
+      "qualification": "purchasing_function_signal",
+      "open_supplier_package_verified": false,
+      "new_purchase_award_verified": false,
+      "capital_purchase_authority_verified": false
+    },
+    {
+      "id": "LC-085",
+      "name": "AlumaPower",
+      "findings": "Company confirms Sarnia R&D facility, not verified full-scale new factory. October government announcement confirms commercialization focus; no equipment orders identified.",
+      "contact": "235 Henry Drive Sarnia; owner contact form",
+      "agreement_end": null,
+      "sources": [
+        "https://www.alumapower.com/who-we-are/",
+        "https://www.alumapower.com/contact/",
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/government-of-canada-supports-growth-and-competitiveness-of-two-businesses-in-sarnia.html"
+      ],
+      "qualification": "scope_and_referral",
+      "open_supplier_package_verified": false,
+      "new_purchase_award_verified": false,
+      "capital_purchase_authority_verified": false
+    },
+    {
+      "id": "LC-086",
+      "name": "Valbruna ASW",
+      "findings": "Tenova announced historical electric arc furnace supply including auxiliaries, material handling and automation in 2020. No linkage to 2026 funding proven; service prospect only.",
+      "contact": "Group contact; SSINA directory lists tim.clutterbuck@asw-steel.com, current role/address unverified",
+      "agreement_end": "2026-12-31 (prior record)",
+      "sources": [
+        "https://tenova.com/newsroom/press-releases/new-tenova-eaf-will-be-supplied-valbruna-asw-inc-canada",
+        "https://www.valbruna.com/contact",
+        "https://www.ssina.com/companycards/valbruna-asw-inc/"
+      ],
+      "qualification": "historical_oem_relationship",
+      "open_supplier_package_verified": false,
+      "new_purchase_award_verified": false,
+      "capital_purchase_authority_verified": false
+    },
+    {
+      "id": "LC-087",
+      "name": "Accuenergy",
+      "findings": "Owner July 21 confirms $10m modernization and $2.6m support, expanded manufacturing, AI and new energy monitoring/building automation products. No specific equipment awards.",
+      "contact": "440 Comstock Rd Toronto; official contact page",
+      "agreement_end": null,
+      "sources": [
+        "https://www.accuenergy.com/press-release/accuenergy-secures-feddev-ontario-support-for-ai-innovation-and-manufacturing-expansion/",
+        "https://www.accuenergy.com/contact/",
+        "https://www.accuenergy.com/news/fostering-growth-and-creativity-accuenergy-moves-into-new-office/"
+      ],
+      "qualification": "scope_and_referral",
+      "open_supplier_package_verified": false,
+      "new_purchase_award_verified": false,
+      "capital_purchase_authority_verified": false
+    },
+    {
+      "id": "LC-088",
+      "name": "Canadian Strategic Missions Corporation",
+      "findings": "Company careers lists Waterloo engineering positions; not evidence of an open purchasing package. Retain as R&D/commercialization, no confirmed general industrial scope.",
+      "contact": "Corporate website only",
+      "agreement_end": null,
+      "sources": [
+        "https://strategicmissions.ca/",
+        "https://strategicmissions.ca/careers"
+      ],
+      "qualification": "research_only",
+      "open_supplier_package_verified": false,
+      "new_purchase_award_verified": false,
+      "capital_purchase_authority_verified": false
+    },
+    {
+      "id": "LC-089",
+      "name": "Ostia Sciences",
+      "findings": "Invest Ontario corroborates $12m biotech expansion. Owner lists 124 Edward St Toronto, but exact funded production facility and equipment packages not established.",
+      "contact": "contact@ostia-sciences.com; corporate inquiry",
+      "agreement_end": null,
+      "sources": [
+        "https://investinontario.com/press-release/ostia-sciences-accelerates-growth-new-12-million-expansion-ontario",
+        "https://ostiasciences.ca/contact/"
+      ],
+      "qualification": "scope_and_referral",
+      "open_supplier_package_verified": false,
+      "new_purchase_award_verified": false,
+      "capital_purchase_authority_verified": false
+    },
+    {
+      "id": "LC-090",
+      "name": "A. Berger Precision",
+      "findings": "Federal agreement confirms advanced machining, automated inspection and compliance capacity; CNC hiring at Brampton indicates operational activity only.",
+      "contact": "info@aberger.com (group RFQ/sales, not purchasing); 28 Regan Road Brampton",
+      "agreement_end": "2026-12-31 (prior record)",
+      "sources": [
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00104,current",
+        "https://aberger.com/contact/",
+        "https://ca.indeed.com/viewjob?jk=756c844595ff197a"
+      ],
+      "qualification": "specific_funded_scope",
+      "open_supplier_package_verified": false,
+      "new_purchase_award_verified": false,
+      "capital_purchase_authority_verified": false
+    },
+    {
+      "id": "LC-091",
+      "name": "Eclipse Automation",
+      "findings": "Owner confirms Project Neuron and new Neuron Centre on Cambridge campus, incubator already housing Mirsee Robotics and immersive lab; Steve Mai CEO. Procurement lead recruitment describes supplier management, not centre-specific RFQ.",
+      "contact": "485 Pinebush Rd Cambridge; official contact page; request strategic sourcing",
+      "agreement_end": null,
+      "sources": [
+        "https://www.eclipseautomation.com/resource/press-releases/eclipse-automation-6million-investment/",
+        "https://www.eclipseautomation.com/contact-us/",
+        "https://ca.linkedin.com/jobs/view/project-procurement-lead-at-eclipse-automation-4495252054"
+      ],
+      "qualification": "purchasing_function_signal",
+      "open_supplier_package_verified": false,
+      "new_purchase_award_verified": false,
+      "capital_purchase_authority_verified": false
+    },
+    {
+      "id": "LC-092",
+      "name": "Koolatron",
+      "findings": "Agreement 1019217 supports onshoring appliance production to March 2028. Abcott Construction reports historical 58,000 sq ft addition at 27 Catherine Ave with 2024 target; do not attribute to 2026 project. Arun Kulkarni listed president in BBB, verify current role.",
+      "contact": "service@koolatron.com; 1-800-265-8456 customer service only; confirm funded site",
+      "agreement_end": "2028-03-31",
+      "sources": [
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00032,current",
+        "https://abcott.ca/project/koolatron/",
+        "https://www.koolatron.ca/pages/about-us",
+        "https://www.bbb.org/ca/on/brantford/profile/major-appliance-dealers/koolatron-corporation-0107-1277682"
+      ],
+      "qualification": "historical_contractor_and_funded_scope",
+      "open_supplier_package_verified": false,
+      "new_purchase_award_verified": false,
+      "capital_purchase_authority_verified": false
+    },
+    {
+      "id": "LC-093",
+      "name": "EnerQuest",
+      "findings": "Ontario confirms Harrow switchgear subassembly reshoring; owner lists existing assembly, paint, fabrication and switchgear bays. Site phone appears to be placeholder (512-555-0184); exclude. Specific suppliers not found.",
+      "contact": "360 Queen Street Harrow; owner email inquiry page (masked email); Malena Marshall from prior record, buyer not verified",
+      "agreement_end": null,
+      "sources": [
+        "https://news.ontario.ca/en/release/1007173/ontario_welcomes_158_million_manufacturing_investment_in_southwestern_ontario",
+        "https://enerquestservices.com/our-facility/",
+        "https://enerquestservices.com/email-us/"
+      ],
+      "qualification": "scope_and_referral",
+      "open_supplier_package_verified": false,
+      "new_purchase_award_verified": false,
+      "capital_purchase_authority_verified": false
+    },
+    {
+      "id": "LC-094",
+      "name": "Mariposa Dairy",
+      "findings": "AAFC disclosure specifically lists automated cheese processing and packaging, ERP and reverse-osmosis polisher. Separate older disclosure has identical scope/end date; do not sum or assume separate purchase packages. FedDev expansion overlap unresolved.",
+      "contact": "705-324-9306; info@mariposadairy.ca; 201 St George St Lindsay",
+      "agreement_end": "2028-03-31 (AAFC scope, not FedDev deadline)",
+      "sources": [
+        "https://search.open.canada.ca/grants/record/aafc-aac,235-2026-2027-Q2-00053,current",
+        "https://search.open.canada.ca/grants/record/aafc-aac,235-2023-2024-Q2-00041,current",
+        "https://mariposadairy.ca/contact-us/",
+        "https://mariposadairy.ca/",
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/government-of-canada-investment-supports-growth-and-innovation-for-two-businesses-in-lindsay.html"
+      ],
+      "qualification": "specific_funded_scope",
+      "open_supplier_package_verified": false,
+      "new_purchase_award_verified": false,
+      "capital_purchase_authority_verified": false
+    },
+    {
+      "id": "LC-095",
+      "name": "Ascension Automation Solutions",
+      "findings": "Owner confirms move to 100,000 sq ft Cambridge facility, Nebula modular housing subsidiary and planned automated production facility. Andrew Morgan CEO and Jesse Cutting CTO named. New housing production site not independently established; no supplier awards.",
+      "contact": "519-650-9000; 100-325 Allendale Rd Cambridge; corporate inquiry",
+      "agreement_end": "2028-02-15 (prior record)",
+      "sources": [
+        "https://www.ascensionas.ca/post/2026-ascension-automation-s-year-in-review",
+        "https://www.ascensionas.ca/post/ascension-s-new-headquarters",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00098,current"
+      ],
+      "qualification": "specific_development_scope",
+      "open_supplier_package_verified": false,
+      "new_purchase_award_verified": false,
+      "capital_purchase_authority_verified": false
+    }
+  ]
+}

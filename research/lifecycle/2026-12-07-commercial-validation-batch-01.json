@@ -1,0 +1,228 @@
+{
+  "as_of": "2026-12-07",
+  "scope": "Targeted incremental validation of six existing IDs; no new project IDs; prior evidence preserved",
+  "entries": [
+    {
+      "id": "LC-018",
+      "name": "Electra Battery Materials",
+      "location": "Temiskaming Shores",
+      "classification": "DOCUMENTED_TENDER_PREPARATION_RECONFIRMED_NOT_LIVE",
+      "prior_record": "research/lifecycle/2026-12-01-deep-research-batch-2.json",
+      "reconfirmed": {
+        "date": "2026-11-09",
+        "package": "Third-party commissioning services",
+        "status": "Preparing tender; no live solicitation or award found in current search",
+        "source": "https://www.electrabmc.com/news-releases/news/electra-reports-third-quarter-2026-results-as-it-builds-north-americas-battery-grade-cobalt-refinery"
+      },
+      "incremental": [
+        {
+          "date": "2026-12-03",
+          "fact": "Company laboratory testing supports potential addition of pressure oxidation/autoclave leach circuit to Ontario refinery for North American concentrates; not approved capital or order.",
+          "source": "https://www.electrabmc.com/news-releases/news/electra-advances-idaho-program-to-diversify-north-american-cobalt-supply"
+        },
+        {
+          "fact": "WB Melback further construction contracts announced May 13, CAD 24.9M; retained as historical award, not additive to overall commitments",
+          "source": "https://www.sec.gov/Archives/edgar/data/1907184/000117184326007252/exh_992.htm"
+        },
+        {
+          "fact": "Metso retained as solvent extraction advisor; crystallization and process control specialists being engaged",
+          "source": "https://www.electrabmc.com/news-releases/news/electra-reports-third-quarter-2026-results-as-it-builds-north-americas-battery-grade-cobalt-refinery"
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Garzon Duenas",
+          "organization": "Electra",
+          "role": "GM and commissioning leader; previously identified; purchasing signoff not verified",
+          "source": "https://www.electrabmc.com/news-releases/news/electra-appoints-general-manager-to-lead-cobalt-refinery-commissioning-and-operations",
+          "general_email": "Info@ElectraBMC.com",
+          "email_source": "https://electrabmc.com/contact/contact-details/"
+        },
+        {
+          "organization": "Kilmarnock Enterprise North",
+          "role": "Awarded mechanical contractor; general business route",
+          "phone": "705-647-4461",
+          "email": "salesandsupport@kilmarnock.ca",
+          "source": "https://www.kilmarnock.ca/contact-us/"
+        },
+        {
+          "organization": "FRP Systems",
+          "name": "Jason Figliomeni",
+          "role": "General Manager of FRP supplier; project buying authority unverified",
+          "email": "jason.figliomeni@frpsystems.com",
+          "phone": "807-345-2171",
+          "source": "https://frpsystems.com/contact/"
+        }
+      ],
+      "next_action": "Check commissioning solicitation release/award; monitor autoclave concept separately",
+      "open_tender_verified": false,
+      "individual_purchasing_authority_verified": false,
+      "publication": false
+    },
+    {
+      "id": "LC-019",
+      "name": "Sandvik",
+      "location": "Sudbury",
+      "classification": "CONTRACTOR_ROUTE_STRENGTHENED_ADDRESS_HOLD",
+      "incremental": [
+        {
+          "date": "2026-09-24",
+          "fact": "CWB lists Dancor and site superintendent Mike Dalchand for Sandvick new office/shop at 2579 Maley Drive; Canam identified for steel joist fabrication certification. Owner states 2555 Maley Drive; Dancor contact page lists 2555 as Sudbury office; exact package/address still needs confirmation.",
+          "source": "https://www.cwbgroup.org/directory/job-site-visits/4e3555e4-3fb8-f111-aaad-70a8a5abbe81"
+        },
+        {
+          "fact": "Sandvik owner confirms 2555 Maley Drive and Q3 2027 opening target",
+          "source": "https://www.mining.sandvik/en/news-and-media/news-archive/2025/12/sandvik-breaks-ground-on-new-facility-in-sudbury-ontario/"
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Mike Dalchand",
+          "organization": "Dancor",
+          "role": "Site manager and named site contact, not verified buyer",
+          "source": "https://dancor.ca/about"
+        },
+        {
+          "name": "Sina Fahidi",
+          "organization": "Dancor",
+          "role": "Chief Estimator and Project Manager; project assignment unverified",
+          "source": "https://dancor.ca/about",
+          "office_phone": "905-790-2333",
+          "contact_url": "https://dancor.ca/contact"
+        }
+      ],
+      "next_action": "Resolve site address and identify specific outstanding subcontract packages",
+      "open_tender_verified": false,
+      "individual_purchasing_authority_verified": false,
+      "publication": false
+    },
+    {
+      "id": "LC-098",
+      "name": "Hammond Manufacturing",
+      "location": "Fergus/Guelph",
+      "classification": "EARLY_CAPITAL_PLAN_WITH_TARGETS",
+      "incremental": [
+        {
+          "date": "2026-11-03",
+          "fact": "Fergus 160,000 sq ft new facility expected operational H2 2028; Guelph modernization H2 2029. Separate Palmerston expansion H2 2027 excluded from CAD 87M plan.",
+          "source": "https://financialfilings.com/filings/hammond-manufacturing-company-limited/earnings-release/2026/75466449/"
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Paul Heuts",
+          "organization": "Hammond",
+          "role": "CFO and public investor inquiry; not buyer",
+          "phone": "519-822-2960",
+          "email": "ir@hammfg.com",
+          "source": "https://financialfilings.com/filings/hammond-manufacturing-company-limited/earnings-release/2026/75466449/"
+        }
+      ],
+      "next_action": "Find planning application, engineer, GC selection and actual machinery orders",
+      "open_tender_verified": false,
+      "individual_purchasing_authority_verified": false,
+      "publication": false
+    },
+    {
+      "id": "LC-099",
+      "name": "Coca-Cola Canada Bottling",
+      "location": "Brampton",
+      "classification": "AWARDED_PRIME_CONTRACTOR_ROUTING",
+      "incremental": [
+        {
+          "date": "2026-02-17",
+          "fact": "Province reports construction by Canadian trades and at least 75 percent domestic materials sourcing; not an open tender",
+          "source": "https://news.ontario.ca/en/release/1007050/ontario-welcomes-141-million-investment-in-brampton-from-coca-cola-canada-bottling"
+        },
+        {
+          "date": "2026-03-09",
+          "fact": "Broccolini selection reconfirmed",
+          "source": "https://www.broccolini.com/en/media/broccolini-selected-to-deliver-major-expansion-for-coke-canada-bottling-in-brampton"
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Pat Lauzon",
+          "organization": "Broccolini",
+          "role": "Director, Estimation, Ontario; project-specific assignment not verified",
+          "phone": "416-242-7772",
+          "phone_type": "Toronto office",
+          "source": "https://www.broccolini.com/en/team",
+          "contact_url": "https://www.broccolini.com/en/contact"
+        },
+        {
+          "name": "Daniel Giannini",
+          "organization": "Broccolini",
+          "role": "Director, Construction, Ontario; project assignment unverified",
+          "source": "https://www.broccolini.com/en/team",
+          "contact_url": "https://www.broccolini.com/en/contact"
+        }
+      ],
+      "next_action": "Verify individual package procurement and tender status; no direct buyer email found",
+      "open_tender_verified": false,
+      "individual_purchasing_authority_verified": false,
+      "publication": false
+    },
+    {
+      "id": "LC-100",
+      "name": "Ferrero",
+      "location": "Brantford",
+      "classification": "DOCUMENTED_PROCUREMENT_CATEGORIES_NOT_PROJECT_RFQ",
+      "incremental": [
+        {
+          "fact": "Official Brantford Senior Buyer Technical Procurement job 78626 describes sourcing of logistics, process equipment, primary/secondary packaging equipment, construction services, energy and machinery. Role listing is not a tender and does not establish unsatisfied expansion-specific requirements.",
+          "source": "https://www.ferrerocareers.com/lu/en/jobs/senior-buyer-technical-procurement"
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Eric Houdet",
+          "organization": "Ferrero",
+          "role": "Senior VP Canada Industrial, Brantford Plant, named in 2025 provincial announcement; current assignment and buyer authority not established",
+          "source": "https://news.ontario.ca/en/release/1005775/ontario-welcomes-ferrero-groups-445-million-investment-in-brantford"
+        }
+      ],
+      "next_action": "Identify actual incumbent technical buyer and verify expansion package status",
+      "open_tender_verified": false,
+      "individual_purchasing_authority_verified": false,
+      "publication": false
+    },
+    {
+      "id": "LC-011",
+      "name": "SEKISUI Canada Modular Solutions",
+      "location": "955 Maple Avenue, Burlington",
+      "classification": "OPERATING_MANUFACTURING_FACILITY",
+      "incremental": [
+        {
+          "date": "2026-08-19",
+          "fact": "CAD 15M investment announced by Invest Ontario (prior record omitted amount); press release index corroborates; full release access failed",
+          "source": "https://www.investontario.ca/press-room",
+          "detail_url": "https://investinontario.com/press-release/invest-ontario-welcomes-sekisui-canada-modular-solutions-expansion-burlington"
+        },
+        {
+          "fact": "Owner website reports official ribbon cutting and certifications W47.1, A660, A277; operations route confirmed, no new construction award or RFQ found",
+          "source": "https://www.sekisui-cms.com/"
+        }
+      ],
+      "contacts": [
+        {
+          "organization": "SEKISUI CMS",
+          "role": "General sales and inquiry route",
+          "phone": "905-638-1433",
+          "email": "Sales@Sekisui-cms.com",
+          "source": "https://www.sekisui-cms.com/"
+        }
+      ],
+      "next_action": "Track operating supply needs, not new facility construction",
+      "open_tender_verified": false,
+      "individual_purchasing_authority_verified": false,
+      "publication": false
+    }
+  ],
+  "limitations": [
+    "No live RFQ, award of commissioning services or individual procurement signoff verified. Named roles and corporate contact routes are not necessarily buyers.",
+    "Some older project evidence reconfirmed rather than newly discovered; source dates retained.",
+    "No public deployment or outreach."
+  ],
+  "publication": false
+}

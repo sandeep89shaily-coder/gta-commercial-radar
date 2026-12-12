@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-07",
+  "scope": "Gap-only follow-up of 17 permanent IDs in baseline-gap-batch-01-17; supplement, not replacement",
+  "status": "PUBLIC_SOURCE_REVIEW_PARTIAL_COMMERCIAL_VALIDATION",
+  "notes": "Grant agreement end dates are not purchasing deadlines or completion dates. Hiring and installed equipment are indirect signals only. No verified open supplier order or named project-specific capital purchasing authority found in this pass. Direct owner confirmation required; no outreach sent.",
+  "publication": false,
+  "projects": [
+    {
+      "id": "LC-012",
+      "name": "Massilly",
+      "finding": "Employer recruitment identifies 370 Elgin Street and planned January 2027 coil slitting/cut-to-length launch; near-term commissioning/maintenance prospect, not verified order.",
+      "sources": [
+        "https://taleez.com/apply/production-driver-material-handlers-brantford-massilly-north-america-cdi",
+        "https://mybrantfordontario.ca/jobs/coil-operator-6269242"
+      ],
+      "open_supplier_package_verified": false,
+      "capex_buyer_verified": false
+    },
+    {
+      "id": "LC-013",
+      "name": "Lee Li",
+      "finding": "Trade coverage identifies First Choice Beverage as construction lead, not named general contractor; executive route Spiteri, EVP/CAO; legal name and direct contact not established here.",
+      "sources": [
+        "https://www.connectcre.ca/stories/lee-li-holdings-invests-533m-in-mississauga-existing-new-bottling-plants/",
+        "https://www.link2build.ca/news/posts/lee-li-holdings-to-expand-mississauga-plant/"
+      ],
+      "open_supplier_package_verified": false,
+      "capex_buyer_verified": false
+    },
+    {
+      "id": "LC-016",
+      "name": "Chapman's",
+      "finding": "April 30 2026 municipal servicing agreement reported; prior gap file records Shannon Steel and Profile Deck & Shear Studs on a March 2025 extension site, phase linkage unverified; no new equipment award.",
+      "sources": [
+        "https://www.collingwoodtoday.ca/the-blue-mountains-and-grey-highlands/grey-highlands-approves-servicing-deal-for-chapmans-expansion-12214449",
+        "https://www.cwbgroup.org/directory/job-site-visits/f506e5d7-d8fd-ef11-bae3-002248adb7ed"
+      ],
+      "open_supplier_package_verified": false,
+      "capex_buyer_verified": false
+    },
+    {
+      "id": "LC-025",
+      "name": "OFGO",
+      "finding": "Manufacturing engineer recruitment specifically includes machinery selection, installation and commissioning; evidence of relevant role, not order; current occupancy unknown.",
+      "sources": [
+        "https://ca.linkedin.com/jobs/view/manufacturing-engineer-at-ofgo-studio-4472087075"
+      ],
+      "open_supplier_package_verified": false,
+      "capex_buyer_verified": false
+    },
+    {
+      "id": "LC-027",
+      "name": "SinaLite",
+      "finding": "Strategic sourcing manager advertisement describes packaging materials and supplier contracts; role route, no named incumbent. Existing Heidelberg equipment inventory is not new award evidence.",
+      "sources": [
+        "https://builtin.com/job/strategic-sourcing-manager/11778929",
+        "https://sinalite.com/en_ca/aboutus-equipment"
+      ],
+      "open_supplier_package_verified": false,
+      "capex_buyer_verified": false
+    },
+    {
+      "id": "LC-030",
+      "name": "APS Metal Industries",
+      "finding": "Thomasnet lists Wilson Wai as plant manager; current role and purchase authority unverified. Job Bank September 21 press brake recruitment indicates operating capability.",
+      "sources": [
+        "https://www.thomasnet.com/company/aps-metal-industries-10104186/profile",
+        "https://www.on.jobbank.gc.ca/jobsearch/jobsearch?empl=APS+Metal+Industries"
+      ],
+      "open_supplier_package_verified": false,
+      "capex_buyer_verified": false
+    },
+    {
+      "id": "LC-031",
+      "name": "ICON Digital",
+      "finding": "Owner October 2026 states intention to source from Canadian suppliers where possible; federal agreement through 2027-12-31; company contact print.info@icondigital.com is general route, not purchasing.",
+      "sources": [
+        "https://www.icondigital.com/news/icon-lands-1-3-million-to-expand-production",
+        "https://search.open.canada.ca/grants/record/feddevontario%2C062-2026-2027-Q1-00037%2Ccurrent",
+        "https://www.icondigital.com/contact"
+      ],
+      "open_supplier_package_verified": false,
+      "capex_buyer_verified": false
+    },
+    {
+      "id": "LC-032",
+      "name": "Future Steel",
+      "finding": "Federal agreement 1019357 explicitly covers automated equipment, ends 2028-03-31; no award or delivery date confirmed.",
+      "sources": [
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00163,current"
+      ],
+      "open_supplier_package_verified": false,
+      "capex_buyer_verified": false
+    },
+    {
+      "id": "LC-033",
+      "name": "Rapid Aid",
+      "finding": "Federal disclosure agreement 1019414 ends 2028-02-15; advanced machinery and testing/development centre scope. Specific models and awards unknown.",
+      "sources": [
+        "https://search.open.canada.ca/grants/?page=574&search_text=Verschuren+Centre&sort=score+desc&wbdisable=true"
+      ],
+      "open_supplier_package_verified": false,
+      "capex_buyer_verified": false
+    },
+    {
+      "id": "LC-035",
+      "name": "Sierra",
+      "finding": "Existing Casey Topping procurement/commodity sales role reconfirmed on owner site, capex authority unknown. Owner careers lists maintenance/electrician roles; ongoing service prospect.",
+      "sources": [
+        "https://sierracustomfoods.com/contact-us/",
+        "https://sierracustomfoods.com/careers/"
+      ],
+      "open_supplier_package_verified": false,
+      "capex_buyer_verified": false
+    },
+    {
+      "id": "LC-036",
+      "name": "Dascan",
+      "finding": "Federal disclosure specifies facility expansion and automated production equipment; no OEM or GC award found.",
+      "sources": [
+        "https://search.open.canada.ca/grants/?search_text=%22Dascan+Consulting+Limited%22"
+      ],
+      "open_supplier_package_verified": false,
+      "capex_buyer_verified": false
+    },
+    {
+      "id": "LC-037",
+      "name": "Feature Foods",
+      "finding": "Public company contact confirms 30 Finley Road; no more precise purchasing/award evidence located; retain prior scope only.",
+      "sources": [
+        "https://featurefoods.ca/pages/contact-us-feature-foods"
+      ],
+      "open_supplier_package_verified": false,
+      "capex_buyer_verified": false
+    },
+    {
+      "id": "LC-038",
+      "name": "Metelix",
+      "finding": "Federal agreement 1019697 covers repurposing/core machinery upgrade through 2027-03-31. Company confirms Brampton blow molding, not generic injection molding assumption. Public email inquiry@metelixinc.com; process engineer job mentions equipment/tool coordination.",
+      "sources": [
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q1-00074,current",
+        "https://metelixproducts.com/quality/",
+        "https://metelixproducts.com/",
+        "https://ca.indeed.com/viewjob?jk=4503b5cb76777f42"
+      ],
+      "open_supplier_package_verified": false,
+      "capex_buyer_verified": false
+    },
+    {
+      "id": "LC-039",
+      "name": "Technical Steel",
+      "finding": "Owner lists six existing 10-ton MUNCK cranes; replacement/service prospect only, not awarded funded equipment.",
+      "sources": [
+        "https://www.technicalsteel.com/blank"
+      ],
+      "open_supplier_package_verified": false,
+      "capex_buyer_verified": false
+    },
+    {
+      "id": "LC-040",
+      "name": "Canada Smoked Fish",
+      "finding": "No incremental equipment awards or buyer located; retain federal modernization scope, not verified machinery demand.",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html"
+      ],
+      "open_supplier_package_verified": false,
+      "capex_buyer_verified": false
+    },
+    {
+      "id": "LC-041",
+      "name": "Scapa",
+      "finding": "Existing March 13 permit equipment list reconfirmed; cooling tower, two extruder/calenders, silos and dust collection; no unplaced orders established.",
+      "sources": [
+        "https://ero.ontario.ca/notice/025-0790"
+      ],
+      "open_supplier_package_verified": false,
+      "capex_buyer_verified": false
+    },
+    {
+      "id": "LC-042",
+      "name": "Continental Conveyor",
+      "finding": "Federal automation project agreement spans 2026-01-01 through 2028-02-15. No vendor award verified.",
+      "sources": [
+        "https://search.open.canada.ca/grants/record/feddevontario%2C062-2025-2026-Q4-00028%2Ccurrent"
+      ],
+      "open_supplier_package_verified": false,
+      "capex_buyer_verified": false
+    }
+  ]
+}

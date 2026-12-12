@@ -1,0 +1,260 @@
+{
+  "review_date": "2026-12-07",
+  "scope": "LC-118–132; existing index, expansion and Dec 1 IO audit plus selected research files checked. Incremental enrichment only. Not exhaustive archive check.",
+  "publication": false,
+  "status": "PUBLIC_SOURCE_ENRICHMENT_PARTIAL_COMMERCIAL_VALIDATION",
+  "notes": "All cost figures distinguish planning grants from capital budgets. No current open supplier packages or individual purchasing authority confirmed. Prior audit forecasts not independently revalidated in this pass. No outreach.",
+  "projects": [
+    {
+      "id": "LC-118",
+      "name": "Lakeridge broader redevelopment",
+      "location": "Whitby / Durham",
+      "stage": "Preferred Whitby new hospital site selected in 2022; planning grant in 2024; November 2026 reporting indicates land transfer work continues. Keep separate from Bowmanville LC-144, already awarded.",
+      "documented_scope": "Master plan includes nearly 1,000 additional inpatient beds over 25 years across system, not a single project bed count.",
+      "contact_route": "Owner project page; IO general procurement",
+      "potential_unverified": "Site servicing, design, future hospital systems; speculative.",
+      "sources": [
+        "https://www.lh.ca/about-us/our-future/new-hospital-site-selection/",
+        "https://www.whitby.ca/newhospital",
+        "https://durhampost.ca/work-on-to-complete-transfer-of-land-for-new-whitby-hospital",
+        "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-119",
+      "name": "OPP modernization phase 3 part 2",
+      "location": "Various Ontario sites",
+      "stage": "Pre-procurement per existing Dec 1 audit; forecast Q3 2028 milestone; no independent part 2 procurement release located. Part 1 bidders must not be transferred.",
+      "documented_scope": "Separate modernization phase; site list and contract scope unresolved.",
+      "contact_route": "IO general procurement",
+      "potential_unverified": "Future general construction and building services; unverified.",
+      "sources": [
+        "https://www.infrastructureontario.ca/en/news-and-media/news/opp-modernization-phase-3/request-for-proposals-issued-part-1-opp-modernization-phase-3/",
+        "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-120",
+      "name": "Eastern Ontario correctional complex",
+      "location": "Kemptville",
+      "stage": "Owner page confirms DBFM delivery; contract value not announced; prior audit estimates $500M–$1B and Q4 2029 milestone, conditional.",
+      "documented_scope": "235-bed correctional facility, LEED Silver design target.",
+      "contact_route": "IO general procurement",
+      "potential_unverified": "HVAC, plumbing, electrical and general building work; no tender verified.",
+      "sources": [
+        "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/eastern-ontario-correctional-complex/",
+        "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-121",
+      "name": "St Thomas OPP complex",
+      "location": "St Thomas",
+      "stage": "July 8 2026 trade listing describes architectural design procurement, status not independently confirmed with owner. Prior audit pre-procurement under $100M.",
+      "documented_scope": "Three-building complex on approximately 7.7 acres, per trade listing.",
+      "contact_route": "IO general procurement; no named buyer",
+      "potential_unverified": "Design and general building trades; no current open package verified.",
+      "sources": [
+        "https://projects.constructconnect.com/details/6637980-rfp-design-architectural-design-services-for-project-connect-opp-complex%26find_loc%3D-N5P-3S7",
+        "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-122",
+      "name": "Eglinton Crosstown West airport extension",
+      "location": "Renforth to Pearson Airport",
+      "stage": "Metrolinx confirms airport extension remains under exploration with GTAA. Do not conflate with already active 9.2 km extension or tunnel contracts.",
+      "documented_scope": "Potential airport link; alignment and project funding not finalized.",
+      "contact_route": "vendors@metrolinx.com (general procurement)",
+      "potential_unverified": "Future rail and station systems; conditional.",
+      "sources": [
+        "https://www.metrolinx.com/en/projects-and-programs/eglinton-crosstown-west-extension",
+        "https://www.metrolinx.com/en/projects-and-programs/eglinton-crosstown-west-extension/faqs",
+        "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-123",
+      "name": "Hamilton LRT package 2",
+      "location": "Hamilton",
+      "stage": "Package 1 successful proponent Hamilton Transit Alliance led by Aecon; package 2 not verified awarded. Separate project record, avoid double counting.",
+      "documented_scope": "Package 2 includes stops, tracks, rail systems and operations/maintenance/storage facility. Entire line 14 km, 17 stops.",
+      "contact_route": "vendors@metrolinx.com (procurement); Hamilton@Metrolinx.com (public project enquiries)",
+      "potential_unverified": "Rail systems, traction power, maintenance facility equipment; packages not confirmed open.",
+      "sources": [
+        "https://www.metrolinx.com/en/projects-and-programs/hamilton-lrt/faqs",
+        "https://search.open.canada.ca/grants/record/infc%2C278-2026-2027-Q1-00042%2Ccurrent",
+        "https://www.metrolinx.com/en/projects-and-programs/hamilton-lrt",
+        "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-124",
+      "name": "Line 4 Sheppard East extension",
+      "location": "Toronto",
+      "stage": "Metrolinx identifies initial business case stage; broader options include east and west extension. No construction award.",
+      "documented_scope": "Potential links to TTC Lines 1 and 2 and up to three GO lines; alignment not finalized.",
+      "contact_route": "vendors@metrolinx.com (general procurement)",
+      "potential_unverified": "Future design and rail equipment; conditional.",
+      "sources": [
+        "https://www.metrolinx.com/en/projects-and-programs/sheppard-extension",
+        "https://www.metrolinx.com/en/about-us/doing-business-with-metrolinx/procurement-pipeline"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-125",
+      "name": "Brant Community Healthcare redevelopment",
+      "location": "Brantford-Brant",
+      "stage": "Stage 1.3 functional program submitted June 2026; site identification ongoing per owner pages; $12.5M additional planning grant reported earlier in 2026.",
+      "documented_scope": "New hospital on new site; distinct from ED renovation.",
+      "contact_route": "Owner redevelopment portal; Don Shilton chair of site task force, not buyer",
+      "potential_unverified": "Site works, design, hospital equipment; no open bid.",
+      "sources": [
+        "https://www.bchsys.org/news/posts/new-hospital-one-step-closer-for-brantford-brant/",
+        "https://reimaginebchs.ca/newhospitalproject/site-identification/",
+        "https://reimaginebchs.ca/momentum-building-as-plans-for-new-hospital-accelerate/",
+        "https://www.bchsys.org/news/posts/call-for-land-now-open-for-new-hospital-in-brantford-brant/",
+        "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-126",
+      "name": "Hotel Dieu Shaver",
+      "location": "St Catharines",
+      "stage": "HDR Architecture Associates engaged May 2025; owner projects design 2026–28 and construction 2029, opening early 2030s. Planning grant up to $2.5M, not total capital.",
+      "documented_scope": "Rehabilitation and complex care expansion.",
+      "contact_route": "David Ceglie CEO david.ceglie@hoteldieushaver.org (executive, not buyer)",
+      "potential_unverified": "Rehab fitout, HVAC and clinical utilities; not open.",
+      "sources": [
+        "https://www.hoteldieushaver.org/site/blog/2025/05/08/hospital-expansion-hits-key-early-stage-milestone",
+        "https://www.hoteldieushaver.org/site/new-build",
+        "https://www.hoteldieushaver.org/site/new-build-faq",
+        "https://www.hoteldieushaver.org/site/team",
+        "https://www.hoteldieushaver.org/site/capitalexpansion",
+        "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-127",
+      "name": "Kingston General Hospital redevelopment",
+      "location": "Kingston west end",
+      "stage": "July 3 2025 city commits up to 95 acres near Clogg's Road and Hwy 401; old tower plan paused in 2022. New campus proposal remains planning; do not represent as old tower construction.",
+      "documented_scope": "New KHSC hospital campus; exact approved scope and funding unknown.",
+      "contact_route": "KHSC capital redevelopment via corporate channel; no direct verified buyer",
+      "potential_unverified": "Site infrastructure and future clinical fitout; unverified.",
+      "sources": [
+        "https://www.cityofkingston.ca/news/posts/expanded-regional-hospital-access-on-the-horizon-with-proposed-complex-in-kingston-s-west-end/",
+        "https://uhkf.ca/your-impact/news-stories/news/new-chapter-southeastern-ontario",
+        "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-128",
+      "name": "Lake of the Woods District Hospital",
+      "location": "1060 Lakeview Dr, Kenora",
+      "stage": "Master plan approved September 2026; $50M provincial planning allocation 2025; IO to support design procurement. 2027 construction reporting relates to first campus component, not established hospital start.",
+      "documented_scope": "81-bed All Nations Hospital, distinct from separate 160-bed long-term care facility.",
+      "contact_route": "Project office 40 Minnesota St; Charlene Kissick ckissick@lwdh.on.ca community project planner (not procurement); capital planning VP Alison Wesley-James ajames@lwdh.on.ca 807-468-9861 ext 2265 per hospital recruitment post, current role verify.",
+      "potential_unverified": "Detailed design, site services and hospital systems; no verified open procurement.",
+      "sources": [
+        "https://kenorasnewhospital.com/about/",
+        "https://www.kenorachiefs.org/2026/09/14/master-site-plan-update/",
+        "https://kenorasnewhospital.com/get-involved/",
+        "https://www.linkedin.com/posts/lake-of-the-woods-district-hospital_about-lake-of-the-woods-district-hospital-activity-7365920977144197120-kfQ1",
+        "https://fftimes.com/news/district-news/construction-on-kenoras-campus-of-care-to-begin-in-2027/",
+        "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-129",
+      "name": "Lansdowne Children's Treatment Centre",
+      "location": "168 Colborne St W, Brantford",
+      "stage": "May 26 2026 Montgomery Sisam Architects selected competitively; detailed design and site development. Trade reporting estimates $100M, not owner-confirmed budget.",
+      "documented_scope": "Three-storey approximately 100,000 sq ft centre.",
+      "contact_route": "Rita-Marie Hadley executive director; Santiago Kunzle architect principal; info@lansdownecc.com 1-800-454-7186 general",
+      "potential_unverified": "Building services and accessible clinical fitout; no prime construction award.",
+      "sources": [
+        "https://www.lansdownecentre.ca/post/lansdowne-children-s-centre-takes-major-step-forward-with-selection-of-architect-for-new-brantford-f",
+        "https://www.lansdownecentre.ca/contact",
+        "https://ontarioconstructionnews.com/architect-selected-for-brantford-childrens-centre/",
+        "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-130",
+      "name": "Orillia Soldiers Memorial Hospital",
+      "location": "500 University Ave, Orillia preferred site",
+      "stage": "June 5 2026 next capital planning stage confirmed; land covenant issue reported July and legal work September; final transfer not verified.",
+      "documented_scope": "New hospital proposed on portion of Lakehead campus.",
+      "contact_route": "Katherine McCleary director redevelopment and Bob Currie WalterFedy architect per June trade/local reporting; no verified buyer email",
+      "potential_unverified": "Planning and design, future site and building systems; conditional.",
+      "sources": [
+        "https://www.osmh.on.ca/deputy-premier-minister-of-health-unveils-ontario-builds-sign-at-preferred-site-of-new-osmh-as-planning-advances-to-next-stage/",
+        "https://www.osmh.on.ca/letter-to-the-community-3/",
+        "https://ontarioconstructionnews.com/orillia-seeks-legal-advice-on-hospital-university-lands",
+        "https://www.orilliamatters.com/local-news/incredible-project-new-orillia-hospital-still-a-decade-away-12445138",
+        "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-131",
+      "name": "Royal Victoria Health Centre phase 1",
+      "location": "Barrie / Innisfil",
+      "stage": "Functional program stage planning continues, approvals needed. Separate Vital Infrastructure services building partnership Feb 2026 must not be combined with hospital phase 1.",
+      "documented_scope": "Expansion of Barrie acute/regional services and new Innisfil campus; phase boundaries still unresolved.",
+      "contact_route": "RVH capital expansion website, no individual buyer",
+      "potential_unverified": "Future design, utility and clinical systems; unverified.",
+      "sources": [
+        "https://www.rvh.on.ca/rvhs-capital-expansion-plan/",
+        "https://www.innisfil.ca/building-development/planning-development/proposed-developments/rvh-innisfil-campus",
+        "https://www.rvh.on.ca/2026/02/rvh-partners-with-vital-infrastructure-to-expand-complementary-services-next-to-health-centre/",
+        "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-132",
+      "name": "Southlake Regional Health Sciences phase 1",
+      "location": "Newmarket / East Gwillimbury",
+      "stage": "April 2026 $10M planning investment for Davis Drive redevelopment and second acute hospital; scope split of IO phase 1 still to reconcile.",
+      "documented_scope": "Two-site distributed health network; new location near future Bradford Bypass.",
+      "contact_route": "John Marshman VP capital facilities and business development in earlier site call, current role verify; historical land call closed, do not use as equipment tender.",
+      "potential_unverified": "Site works and clinical systems; no current open package.",
+      "sources": [
+        "https://news.ontario.ca/en/release/1007364/ontario-building-new-hospital-in-york-region",
+        "https://southlake.ca/news/southlake-health-invites-king-township-residents-to-learn-more-about-the-future-of-regional-health-care/",
+        "https://southlake.ca/news/southlake-launches-site-selection-process-to-build-a-new-hospital/",
+        "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    }
+  ]
+}

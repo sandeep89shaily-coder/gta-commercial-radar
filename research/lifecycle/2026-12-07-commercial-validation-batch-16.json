@@ -1,0 +1,395 @@
+{
+  "as_of": "2026-12-07",
+  "scope": "16 previously unreviewed commercial IDs, verified 194 unique prior batch IDs before selection; targeted public search results and prior-record contact provenance distinguished.",
+  "entries": [
+    {
+      "id": "LC-097",
+      "name": "Siemens Canada",
+      "stage": "R&D development, not factory construction",
+      "findings": [
+        "2025 CAD150m five-year AI battery manufacturing R&D programme; federal briefing reports on track as of April 2026. April 2026 announcement identifies CAD70m scale-up project with CAD23m federal investment; overlap with original programme unresolved, do not sum.",
+        "Official Siemens supplier portal provides sourcing and PO processes; project-specific opportunity not verified."
+      ],
+      "sources": [
+        "https://investontario.ca/press-release/siemens-canada-establishes-global-rd-centre-battery-production-ontario",
+        "https://www.canada.ca/en/innovation-science-economic-development/news/2026/04/minister-joly-announces-23-million-investment-in-major-siemens-70-million-project-for-a-canadian-rd-centre-while-at-hannover-messe-in-germany.html",
+        "https://ised-isde.canada.ca/site/ised/en/parliamentary-committee-briefing-materials/appearance-standing-committee-industry-and-technology-indu-minister-industry-and-minister-0",
+        "https://www.siemens.com/en-us/company/about/supply-chain-management/supplier-cockpit/"
+      ],
+      "next_action": "Identify actual R&D equipment and lab buildout, not assume new battery factory.",
+      "contacts": [
+        {
+          "organization": "Siemens",
+          "role": "Corporate supplier portal",
+          "url": "https://www.siemens.com/en-us/company/about/supply-chain-management/supplier-cockpit/"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-199",
+      "name": "Baylis Medical Technologies",
+      "stage": "Funded regulated manufacturing scale-up",
+      "findings": [
+        "Prior CAD13.1m investment retained; supplier quality audit role reconfirmed in employer Quality Engineer III posting. Quality systems and supply chain are operating functions; no current supplier award."
+      ],
+      "sources": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://ca.linkedin.com/jobs/view/quality-engineer-iii-at-baylis-medical-technologies-4473560211"
+      ],
+      "next_action": "Locate authorized procurement route and specific manufacturing line awards.",
+      "contacts": [
+        {
+          "organization": "Baylis",
+          "email": "info@baylismedtech.com",
+          "phone": "1-888-505-4885",
+          "role": "Prior-record corporate contact, not reverified this pass",
+          "url": "https://baylismedtech.com/contact/"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-200",
+      "name": "Cosm Medical",
+      "stage": "Production scale-up",
+      "findings": [
+        "Prior CAD7.4m programme retained; employer production operator listing details 3D printing, mould processing, silicone injection, curing, finishing, coating, labeling, packaging and inspection. Autodesk confirms central or contract manufacturing model; no equipment vendor named."
+      ],
+      "sources": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://ca.linkedin.com/jobs/view/production-operator-at-cosm-medical-4440789215",
+        "https://www.autodesk.com/technology-centers/projects/cosm-medical"
+      ],
+      "next_action": "Verify selected printers, silicone processing equipment and actual manufacturing partner.",
+      "contacts": [
+        {
+          "organization": "Cosm",
+          "email": "info@cosm.care",
+          "role": "Prior-record corporate inquiry",
+          "url": "https://www.cosm.care/about-ourstory/contact"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-201",
+      "name": "Flosonics Medical",
+      "stage": "Commercial scale-up and product development",
+      "findings": [
+        "July 9 Denka strategic investment and September 1 BARDA development contract reconfirmed. These are financing and development agreements, not procurement awards for Ontario equipment; prior CAD7.1m Ontario programme retained."
+      ],
+      "sources": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://flosonicsmedical.com/flosonics-medical-secures-strategic-investment-from-denka/",
+        "https://flosonicsmedical.com/flosonics-medical-partners-with-barda-to-develop-ai-enabled-trauma-capability-for-flopatch/"
+      ],
+      "next_action": "Identify Ontario manufacturing site and production partners.",
+      "contacts": [
+        {
+          "organization": "Flosonics",
+          "role": "Corporate inquiry",
+          "url": "https://flosonicsmedical.com/contact-us/"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-202",
+      "name": "Genomadix",
+      "stage": "Diagnostic platform commercialization",
+      "findings": [
+        "Health Canada active licence confirms Cube CYP2C19 system, kit and cartridge, January 20 2025. Owner confirms Kanata platform presence; UK register shows different Canadian office address, not proof of new manufacturing site. Prior CAD6m scale-up retained."
+      ],
+      "sources": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://health-products.canada.ca/mdall-limh/information?companyId=173098&lang=eng",
+        "https://genomadix.com/cube-platform/",
+        "https://find-and-update.company-information.service.gov.uk/company/FC041785"
+      ],
+      "next_action": "Confirm actual manufacturing address and cartridge/assembly equipment orders.",
+      "contacts": [
+        {
+          "organization": "Genomadix",
+          "phone": "613-228-7756",
+          "role": "Prior-record corporate route",
+          "url": "https://genomadix.com/contact-us/"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-203",
+      "name": "Octane Clinical Systems",
+      "stage": "Funded consumables development; older facility operational",
+      "findings": [
+        "Prior CAD5.2m PET consumables project retained. Octane's December 2020 announcement confirms existing 40,000 sq ft Kingston building and cleanroom manufacturing; not new 2026 construction. No newly identified award."
+      ],
+      "sources": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://www.octaneco.com/news/octane-completes-major-expansion-of-state-of-the-art-facility-in-kingston-ontario"
+      ],
+      "next_action": "Verify Clinical Systems legal entity and current PET consumables equipment.",
+      "contacts": [
+        {
+          "organization": "Octane Medical Group",
+          "email": "info@octane.bio",
+          "phone": "613-634-6345",
+          "role": "Prior-record group-level contact",
+          "url": "https://www.octane.bio/contact"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-204",
+      "name": "Vital Biosciences",
+      "stage": "Transition from validation to commercial production",
+      "findings": [
+        "December 4 dated job mirror describes instrument assembly, verification and validation in transition to commercial production. Official manufacturing engineer recruitment describes pilot-to-full-production scaling and equipment recommendations; October controls recruitment describes robotics, vision and PLC commissioning. No external tender or specific OEM."
+      ],
+      "sources": [
+        "https://vitalbio.na.teamtailor.com/jobs/722416-manufacturing-engineer-ii",
+        "https://myoakvilleontario.ca/jobs/assembly-technician-i-instrument-9154880",
+        "https://movojobs.ca/vitalbio/jobs/automation-controls-engineer-8083683",
+        "https://www.eluta.ca/spl/senior-buyer-5f40efeb4143508adcd212d8781af992"
+      ],
+      "next_action": "Verify actual buyer incumbent, equipment acceptance and automation supplier qualification.",
+      "contacts": [],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-205",
+      "name": "IDENTOS",
+      "stage": "Digital software scope only",
+      "findings": [
+        "Company July 23 confirms CAD3m digital trust infrastructure programme and CAD975645 funding. Not a physical industrial construction or equipment opportunity."
+      ],
+      "sources": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://www.identos.com/news/identos-lssuf-digital-trust-exchange"
+      ],
+      "next_action": "Retain software category; exclude from industrial equipment leads.",
+      "contacts": [],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-206",
+      "name": "MolecuLight",
+      "stage": "Product platform development",
+      "findings": [
+        "Prior CAD1.15m funded imaging development retained. Company news page shows historical health GPO agreements, not equipment procurement; no fresh manufacturing award discovered."
+      ],
+      "sources": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://moleculight.com/news/"
+      ],
+      "next_action": "Find manufacturing scale-up evidence before treating as plant opportunity.",
+      "contacts": [
+        {
+          "organization": "MolecuLight",
+          "role": "Prior corporate route",
+          "url": "https://us.moleculight.com/contact-us/"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-207",
+      "name": "Epineuron Technologies",
+      "stage": "Regulatory clearance and commercial development",
+      "findings": [
+        "Ontario Brain Institute May 14 confirms FDA clearance of Evala device. Regulatory milestone not evidence of new production facility or order. Prior CAD699660 programme retained."
+      ],
+      "sources": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://braininstitute.ca/news-events/2026/ontario-neurotech-company-epineuron-receives-fda-510k-clearance-for-evala-nerve-stimulator"
+      ],
+      "next_action": "Find contract manufacturing and production site.",
+      "contacts": [
+        {
+          "organization": "Epineuron",
+          "email": "info@epineurontech.com",
+          "phone": "905-206-0466",
+          "role": "Prior-record contact",
+          "url": "https://www.epineurontech.com/contact-us"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-209",
+      "name": "Piramal Healthcare Canada",
+      "stage": "API site infrastructure upgrade",
+      "findings": [
+        "September 29 company release confirms CAD5.314m Aurora infrastructure project. New November company blog confirms supplier expression-of-interest registration; Vendor Connect sourcing portal exists. Canada-specific acceptance not verified."
+      ],
+      "sources": [
+        "https://www.prnewswire.com/in/news-releases/ontario-contributes-1-7-million-investment-to-advance-life-sciences-innovation-at-piramal-pharmas-aurora-facility-302893371.html",
+        "https://www.piramalpharma.com/news-and-media/blogs/responsible-sourcing-in-pharma",
+        "https://vendorconnect.piramal.com/"
+      ],
+      "next_action": "Identify specific site utilities, reactors and installation contracts; verify Ontario onboarding.",
+      "contacts": [
+        {
+          "organization": "Piramal",
+          "role": "Supplier expression of interest and sourcing",
+          "url": "https://vendorconnect.piramal.com/"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-210",
+      "name": "Traferox Technologies",
+      "stage": "Regulated manufacturing transfer and assembly",
+      "findings": [
+        "November 2 dated assembly recruitment describes cleanroom/general manufacturing, assembly, testing, packaging and inspection at 2400 Skymark. Official careers page confirms design-to-manufacturing transfer work. Prior CAD7.4m investment retained; no equipment award."
+      ],
+      "sources": [
+        "https://news.ontario.ca/en/backgrounder/1007650/ontario-scaling-up-innovation-in-life-sciences-sector",
+        "https://traferox.com/company/careers/",
+        "https://vaughanontario.com/jobs/assembly-technician-3262870?before=WyIyMDI2LTExLTAyVDE1OjMxOjIxLjkzOFoiLCIzMjYzMjI3IiwwXQ"
+      ],
+      "next_action": "Verify cleanroom and test equipment supplier packages.",
+      "contacts": [
+        {
+          "organization": "Traferox",
+          "email": "info@traferox.com",
+          "role": "Prior-record general inquiry",
+          "url": "https://traferox.com/contact-us/"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-211",
+      "name": "Urbacon DC4/DC5",
+      "stage": "DC4 construction; DC5 development",
+      "findings": [
+        "Owner confirms DC4 36MW and construction/power on site; November trade report says civil works complete and 2027 planned opening. DC5 65MW design; no actual start verified. Campus financing CAD320m covers DC4–6 and is not available procurement balance. Free-air/liquid/hybrid cooling and high-density capability documented; individual OEM awards unknown."
+      ],
+      "sources": [
+        "https://udcsdatacentres.com/available-sites/",
+        "https://udcsdatacentres.com/services/item/toronto-dc4/",
+        "https://new.udcsdatacentres.com.urbacon.net/services/item/toronto-dc5/",
+        "https://underthehardhat.org/infrastructure/urbacon-data-center-campus/",
+        "https://www.newswire.ca/news-releases/-320-million-secured-by-urbacon-data-centre-solutions-udcs-to-accelerate-data-centre-expansion-850238052.html",
+        "https://udcsdatacentres.com/contact-us/"
+      ],
+      "next_action": "Identify mechanical/electrical trade contractors and actual cooling and power awards; do not assume rack cooling configuration selected.",
+      "contacts": [
+        {
+          "organization": "UDCS",
+          "phone": "416-342-1359",
+          "role": "Official general inquiry; email from prior record",
+          "email": "info@udcsdatacentres.com",
+          "url": "https://udcsdatacentres.com/contact-us/"
+        },
+        {
+          "name": "Bernie Marcotte",
+          "role": "VP Marketing and Business Development, company 2025 financing announcement; not buyer",
+          "phone": "416-342-1347",
+          "source": "https://www.newswire.ca/news-releases/-320-million-secured-by-urbacon-data-centre-solutions-udcs-to-accelerate-data-centre-expansion-850238052.html"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-212",
+      "name": "King Jane Business Park",
+      "stage": "Construction, LG tenant commitment",
+      "findings": [
+        "Town September 4 confirms LG nearly one million sq ft across two buildings; November 2 report confirms 984k sq ft and 2027 completion target. September trade report identifies TriAxis construction manager; project site offers immediate tenant fixturing, not proof of completion of LG buildings B/C."
+      ],
+      "sources": [
+        "https://www.king.ca/your-local-government/news-and-notices/news-releases/king-jane-business-park-drives-economic-growth",
+        "https://www.connectcre.ca/stories/85-of-new-gta-industrial-space-remains-unleased/",
+        "https://www.gtaconstructionreport.com/lg-electronics-to-anchor-major-industrial-development-at-king-jane-business-park/",
+        "https://www.kingjanebusinesspark.com/construction-update/"
+      ],
+      "next_action": "Identify LG tenant fit-out and warehouse automation contractors; confirm scope before calling open.",
+      "contacts": [
+        {
+          "organization": "TriAxis",
+          "phone": "416-613-1333",
+          "role": "Prior-record construction manager corporate route",
+          "url": "https://triaxis.ca/contact/"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-213",
+      "name": "Highbury Industrial Park",
+      "stage": "Preconstruction",
+      "findings": [
+        "November trade report estimates CAD80m and pre-construction/negotiated status as of November 5. Dancor official company bio identifies Andy Bauer estimator and civil design coordinator, joined Feb 2026; not project-specific authority. Earlier zoning order retained; no awarded construction or site start verified."
+      ],
+      "sources": [
+        "https://canada.constructconnect.com/dcn/news/projects/2026/11/london-industrial-park-to-service-vw-battery-plant-gets-provincial-fast-track",
+        "https://ero.ontario.ca/notice/026-0014",
+        "https://dancor.ca/about",
+        "https://dancor.ca/"
+      ],
+      "next_action": "Confirm site servicing and trade packages with project developer.",
+      "contacts": [
+        {
+          "name": "Andy Bauer",
+          "organization": "Dancor",
+          "role": "Estimator/civil design coordinator, company-wide role",
+          "url": "https://dancor.ca/about"
+        },
+        {
+          "organization": "Dancor",
+          "phone": "905-790-2333",
+          "role": "Prior-record general office",
+          "url": "https://dancor.ca/contact"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-226",
+      "name": "Sanofi Charles Best Building",
+      "stage": "Operational building; production pending regulatory approval",
+      "findings": [
+        "September 16 owner confirms inaugurated building, early 2027 production target conditional on regulatory approval. CAD925m investment reported in Canadian press; distinct from prior plant and AI centre. Corporate supplier hub registration verified; no live facility-specific RFQ."
+      ],
+      "sources": [
+        "https://sanoficanada.mediaroom.com/2026-09-16-Sanofi-inaugurates-new-flu-vaccine-facility%2C-Canadas-largest-biomanufacturing-investment",
+        "https://toronto.citynews.ca/2026/09/16/sanofi-flu-vaccine-facility-toronto-doug-ford/",
+        "https://suppliers.sanofi.com/en"
+      ],
+      "next_action": "Track actual production release and maintenance/validation/service opportunities.",
+      "contacts": [
+        {
+          "organization": "Sanofi",
+          "role": "Supplier hub",
+          "url": "https://suppliers.sanofi.com/en"
+        }
+      ],
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    }
+  ],
+  "publication": false,
+  "limitations": [
+    "No new live RFQ or package-level purchasing authority verified. Some source pages accessible only through indexed text; government backgrounder returned JavaScript shell on direct open. Prior contact routes explicitly qualified. No PDF analysis, outreach, website deployment."
+  ]
+}

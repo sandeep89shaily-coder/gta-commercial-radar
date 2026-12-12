@@ -1,0 +1,294 @@
+{
+  "as_of": "2026-12-07",
+  "scope": "Eight existing manufacturing IDs. Compared to previous audit and followups; current official government and company HTML sources checked. No new IDs.",
+  "publication": false,
+  "entries": [
+    {
+      "id": "LC-021",
+      "name": "Daybar Industries",
+      "investment_cad": 12475650,
+      "classification": "FUNDED_NEW_MANUFACTURING_FACILITY_ADDRESS_HOLD",
+      "stage": "New manufacturing capacity funded; agreement ends December 31 2027",
+      "findings": [
+        "Federal agreement 1019320 reconfirmed new manufacturing facility scope, September 1 2025 to December 31 2027; location field says Brampton but postal code L4W 2M2 and riding Mississauga–Malton. Company lists 50 West Drive Brampton as Canadian manufacturing address; not evidence that it is the funded new site.",
+        "No specific machinery award, new facility address or contractor found."
+      ],
+      "contacts": [
+        {
+          "organization": "Daybar Industries",
+          "phone": "905-625-8000",
+          "role": "Previously recorded general corporate line, not verified project buyer",
+          "url": "https://daybar.com/contact"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2025-2026-Q4-00047,current",
+        "https://daybar.com/contact"
+      ],
+      "next_action": "Find municipal permit or owner's new site confirmation before mapping and targeting building trades.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-022",
+      "name": "Oxygen8 Solutions",
+      "investment_cad": 15492151,
+      "classification": "FUNDED_HVAC_MANUFACTURING_LOCATION_HOLD",
+      "stage": "Funded manufacturing capability, agreement through March 2028",
+      "findings": [
+        "Federal disclosure agreement 1019471 explicitly records Ajax ON L1Z 1W3 and CAD2.532m contribution, April 1 2026–March 31 2028. Owner website separately identifies Toronto location at 10-670 Progress Avenue, Scarborough; no verification that this is the funded facility.",
+        "Company's Vancouver and Burnaby locations excluded from Ontario project location."
+      ],
+      "contacts": [
+        {
+          "organization": "Oxygen8",
+          "email": "applications@oxygen8.ca",
+          "role": "Applications engineering/general technical referral, not purchasing",
+          "url": "https://oxygen8.ca/contact/"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q2-00069,current",
+        "https://oxygen8.ca/contact/"
+      ],
+      "next_action": "Confirm Ajax site, production equipment and local facility decision-makers.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-023",
+      "name": "Dy-Tech",
+      "investment_cad": 14660000,
+      "classification": "NAMED_ENGINEERING_CONTACTS_FUNDED_BATTERY_ASSEMBLY",
+      "stage": "Expansion of module and pack assembly capability",
+      "findings": [
+        "Owner engagement page confirms expansion into advanced battery module and pack assembly, not battery-cell production; federal funding supports assembly capacity.",
+        "Owner team page publishes engineering manager, process engineer and project engineer contacts; none explicitly procurement-authorized."
+      ],
+      "contacts": [
+        {
+          "name": "Aurel Lonian",
+          "role": "President",
+          "email": "aurel@dytechinc.com",
+          "organization": "Dy-Tech",
+          "office_phone": "905-404-2821",
+          "address": "7 Progress Drive, Courtice ON L1E 2T3",
+          "source": "https://www.dytechinc.com/about",
+          "purchasing_authority_verified": false
+        },
+        {
+          "name": "Jeff Wilson",
+          "role": "Engineering Manager",
+          "email": "jeff@dytechinc.com",
+          "organization": "Dy-Tech",
+          "office_phone": "905-404-2821",
+          "address": "7 Progress Drive, Courtice ON L1E 2T3",
+          "source": "https://www.dytechinc.com/about",
+          "purchasing_authority_verified": false
+        },
+        {
+          "name": "Pritesh Patel",
+          "role": "Process Engineer",
+          "email": "pritesh@dytechinc.com",
+          "organization": "Dy-Tech",
+          "office_phone": "905-404-2821",
+          "address": "7 Progress Drive, Courtice ON L1E 2T3",
+          "source": "https://www.dytechinc.com/about",
+          "purchasing_authority_verified": false
+        },
+        {
+          "name": "Saeed Nazarian",
+          "role": "Project Engineer",
+          "email": "saeed@dytechinc.com",
+          "organization": "Dy-Tech",
+          "office_phone": "905-404-2821",
+          "address": "7 Progress Drive, Courtice ON L1E 2T3",
+          "source": "https://www.dytechinc.com/about",
+          "purchasing_authority_verified": false
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://www.dytechinc.com/about",
+        "https://www.dytechinc.com/engagement-partnerships"
+      ],
+      "next_action": "Verify specific assembly, test and handling equipment supplier selection; contact roles not buying approval.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-024",
+      "name": "Nelson Industrial",
+      "investment_cad": 10032500,
+      "classification": "DOCUMENTED_AUTOMATED_PAINT_LINE_INSTALLATION_STATUS_UNKNOWN",
+      "stage": "Multi-year automation programme",
+      "findings": [
+        "President's May 2026 statement describes planned roughly CAD9m advanced manufacturing equipment investment over two years and automated paint line; separate October federal project value CAD10.0325m from prior record. Programme overlap unresolved; do not sum.",
+        "No OEM or installation date confirmed."
+      ],
+      "contacts": [
+        {
+          "name": "Jeff Nelson",
+          "organization": "Nelson Industrial",
+          "role": "President, project spokesperson; no direct verified buyer email",
+          "office_phone": "905-428-2240",
+          "url": "https://nelsonii.com/contact"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://www.durhamradionews.com/archives/212475",
+        "https://www.linkedin.com/posts/jeff-nelson-08710ab_over-the-next-two-years-well-invest-roughly-activity-7463559520749998080-zBQI",
+        "https://nelsonii.com/contact"
+      ],
+      "next_action": "Identify paint line OEM and status of ovens, conveyors and controls; these are potential related categories only.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-026",
+      "name": "Exco Engineering",
+      "investment_cad": 4252000,
+      "classification": "SPECIFIC_MACHINE_SCOPE_VERIFIED_PARENT_CAPEX_MODERATION",
+      "stage": "Funded acquisition; exact machine delivery and installation unknown",
+      "findings": [
+        "March 5 MPP announcement specifies acquisition of advanced large-scale horizontal CNC milling machine; CAD4.252m project. October federal funding reports same total; no additive capex assumed.",
+        "December 2 owner results say major group capital projects completed and spending moderating, but do not confirm this individual machine commissioned. Newmarket nuclear division qualification continues.",
+        "Owner Exco Energy site describes current installed 30 CNC machines, six large metal additive centres and 100-ton crane capacity; existing inventory not new purchases."
+      ],
+      "contacts": [
+        {
+          "name": "Jeff Blackburn",
+          "organization": "Exco Engineering",
+          "role": "VP named in March project coverage, current package authority unknown",
+          "office_phone": "905-853-8568",
+          "address": "1314 Ringwell Drive, Newmarket ON L3Y 9C6",
+          "url": "https://www.excoeng.com/"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://dawngallaghermurphympp.ca/ontario-investing-1700800-to-protect-tariff-impacted-workers-and-businesses-in-newmarket/",
+        "https://www.newmarkettoday.ca/local-news/17m-provincial-grant-helping-newmarket-firm-protect-jobs-amid-us-tariffs-11962019",
+        "https://www.excocorp.com/2026/12/02/exco-results-for-fourth-quarter-and-year-ended-september-30-2026/",
+        "https://www.excoenergy.ca/",
+        "https://www.excoeng.com/"
+      ],
+      "next_action": "Identify machine OEM, acceptance date, tooling and maintenance; no open purchase order inferred.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-034",
+      "name": "Brannon Steel",
+      "investment_cad": 2551000,
+      "classification": "FUNDED_ACQUISITION_SEPARATE_HISTORICAL_OEM",
+      "stage": "Agreement through March 2028",
+      "findings": [
+        "Federal agreement 1019553 (April 2026–March 2028) reconfirms equipment acquisition; machine category not disclosed. Owner April 14 2025 announcement identifies Bystronic ByStar Fiber high-speed cutting machine, six lasers in total; historical purchase, not evidence of 2026 award."
+      ],
+      "contacts": [
+        {
+          "organization": "Brannon Steel",
+          "email": "info@brannonsteel.com",
+          "phone": "905-453-4730",
+          "role": "General inquiry; email reconfirmed via owner indexed snippet, direct contact page failed; phone retained prior record",
+          "url": "https://brannonsteel.com/contact-brannon/"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://search.open.canada.ca/grants/record/feddevontario,062-2026-2027-Q2-00072,current",
+        "https://brannonsteel.com/enhancing-productivity-through-expansion-of-our-large-laser-capacity/",
+        "https://brannonsteel.com/contact-brannon/"
+      ],
+      "next_action": "Verify new machine category and OEM; keep historical Bystronic service prospect separate.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-048",
+      "name": "Hooper Welding",
+      "investment_cad": 4534890,
+      "classification": "FUNDED_FABRICATION_UPGRADE_CONTACTS_RECONFIRMED",
+      "stage": "Modernization and facility upgrade; delivery unknown",
+      "findings": [
+        "August federal contribution CAD1m toward CAD4.53489m project reconfirmed. Owner facilities page distinguishes Hamilton heavy fabrication site from Oakville headquarters; actual funded equipment installation site not verified.",
+        "Existing machine portfolio not proof of newly purchased machines. Previously recorded Darlington contract is separate customer order, not same capex."
+      ],
+      "contacts": [
+        {
+          "organization": "Hooper Welding Hamilton",
+          "phone": "905-547-3900",
+          "email": "reception@hooperwelding.com",
+          "address": "405 Eastport Boulevard, Hamilton",
+          "role": "General reception",
+          "url": "https://hooperwelding.com/contact/"
+        },
+        {
+          "organization": "Hooper Welding Oakville",
+          "phone": "905-827-2600",
+          "email": "reception@hooperwelding.com",
+          "address": "1390 Advance Road, Oakville",
+          "role": "Head office general reception",
+          "url": "https://hooperwelding.com/contact/"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/nine-hamilton-businesses-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-growth.html",
+        "https://hooperwelding.com/facilities/",
+        "https://hooperwelding.com/service/plants-machines/",
+        "https://hooperwelding.com/contact/"
+      ],
+      "next_action": "Identify funded plant location, machinery OEM, installation and tooling.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-049",
+      "name": "Canadian Metal Buildings",
+      "investment_cad": 3390000,
+      "investment_basis": "Funded modernization programme, not complete factory capex",
+      "classification": "CONFIRMED_NEW_FACTORY_GROUNDBREAKING",
+      "stage": "Groundbreaking October 19; full construction status unknown",
+      "findings": [
+        "Owner October announcement reconfirms 100000 sq ft facility at River Road and explicitly associates CAD750k contribution with CAD3.39m modernization investment, not entire factory.",
+        "City March release described initial 85000 sq ft; updated October owner size retained as latest. City confirms 460 River Road and 12.34 acres. No GC verified; ceremonial attendees not classified as contractors."
+      ],
+      "contacts": [
+        {
+          "name": "Justin Bruzzese",
+          "role": "President, named owner announcement",
+          "organization": "Canadian Metal Buildings",
+          "office_phone": "289-525-0115",
+          "email": "sales@canadianmetalbuildings.com",
+          "email_role": "General sales referral, not direct email",
+          "source": "https://www.canadianmetalbuildings.com/"
+        },
+        {
+          "name": "Lucas Bruzzese",
+          "role": "COO, named owner announcement",
+          "organization": "Canadian Metal Buildings",
+          "office_phone": "289-525-0115",
+          "email": "sales@canadianmetalbuildings.com",
+          "email_role": "General sales referral, not direct email",
+          "source": "https://www.canadianmetalbuildings.com/"
+        }
+      ],
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/nine-hamilton-businesses-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-growth.html",
+        "https://legacy.welland.ca/Media/releases/2026/MR-03-16-2026.asp",
+        "https://www.canadianmetalbuildings.com/post/canadian-metal-buildings-breaks-ground-on-new-100-000-square-foot-manufacturing-facility-in-welland",
+        "https://www.canadianmetalbuildings.com/"
+      ],
+      "next_action": "Identify contractor, equipment installation schedule, permit and actual procurement packages.",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    }
+  ],
+  "limitations": [
+    "No verified live tender or new OEM order. Exco acquisition class is confirmed but purchase/installation status unknown. Named contacts are publicly posted business roles, not purchasing signoff. Brannon direct contact page failed; indexed email and prior phone clearly qualified. No outreach or production changes."
+  ]
+}

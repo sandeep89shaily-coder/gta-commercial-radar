@@ -1,0 +1,230 @@
+{
+  "as_of": "2026-12-07",
+  "scope": "Eight additional permanent lifecycle IDs; primary owner/regulator/SEC HTML sources preferred; earlier records reused and historical awards clearly distinguished",
+  "publication": false,
+  "entries": [
+    {
+      "id": "LC-191",
+      "name": "Mayfair Gold Fenn-Gib",
+      "classification": "DOCUMENTED_ACTIVE_SOURCING_AWARD_TARGET_NOT_LIVE_RFQ",
+      "stage": "Detailed engineering selection and early equipment sourcing",
+      "milestone": "2026-11-12",
+      "incremental": [
+        "Q3 MD&A confirms early sourcing for long-lead electrical equipment and advanced mechanical vendor discussions; Q4 work includes selection of detailed engineering and expected awards of long-lead electrical and primary mechanical equipment.",
+        "October 14 CAD10m strategic equity closed; proposed CAD300m project facility nonbinding. Do not treat financing as committed.",
+        "December 3 secondary transcript reports tendered HV/MV equipment and EPCM, intended awards before year end; transcript not primary verified."
+      ],
+      "contacts": [
+        {
+          "name": "Des Tranquilla",
+          "role": "Chief Projects Officer; previously identified; not verified package buyer",
+          "source": "https://www.sec.gov/Archives/edgar/data/1823255/000211634026000011/mfg_ex99z1.htm"
+        },
+        {
+          "name": "Daniel Janusauskas",
+          "role": "VP Technical Services effective November 1, not verified buyer",
+          "source": "https://www.sec.gov/Archives/edgar/data/1823255/000211634026000014/mfg_ex99z1.htm"
+        },
+        {
+          "organization": "Mayfair Gold",
+          "email": "info@mayfairgold.ca",
+          "role": "General corporate inquiry, prior record",
+          "url": "https://mayfairgold.ca/contact/"
+        }
+      ],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1823255/000110465926126371/tm2629661d1_ex99-2.htm",
+        "https://www.sec.gov/Archives/edgar/data/1823255/000106299326006129/exhibit99-1.htm",
+        "https://newsfilter.io/articles/earnings-call-mayfair-gold-corp-a871763d4f9e5f92b9ffe2a6ddb8bf5b/transcript"
+      ],
+      "next_action": "Check announced EPCM and electrical/mechanical awards before year end; no public solicitation deadline found",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-190",
+      "name": "Canada Nickel Crawford",
+      "classification": "ENGINEERING_AWARDS_AND_CONDITIONAL_FLEET_SELECTION",
+      "stage": "Detailed engineering; financing and permits ahead of construction decision",
+      "incremental": [
+        "January 26 Ausenco awarded detailed process-plant and supporting infrastructure engineering (not entire future EPCM award).",
+        "March 9 two Hydro One connection engineering agreements for Porcupine Station; construction agreement subsequent to engineering.",
+        "July 31 federal impact assessment decision statement confirms federal effects justified subject to conditions.",
+        "December 4 secondary reporting points to Q1 2027 financing/permit milestones. September Komatsu/SMS fleet selection remains conditional; CAD1.5b over mine life not a new firm purchase order."
+      ],
+      "contacts": [
+        {
+          "organization": "Canada Nickel",
+          "role": "Corporate routing",
+          "url": "https://canadanickel.com/contact/"
+        }
+      ],
+      "sources": [
+        "https://www.prnewswire.com/news-releases/canada-nickel-announces-ausenco-as-lead-engineering-consultant-for-detailed-engineering-of-the-crawford-nickel-sulphide-project-302669429.html",
+        "https://canadanickel.com/document/canada-nickel-secures-agreements-with-hydro-one-to-commence-engineering-for-crawford-nickel-project-power-connection/",
+        "https://www.canada.ca/en/impact-assessment-agency/news/2026/07/the-federal-government-announces-major-milestone-for-the-crawford-nickel-project.html",
+        "https://www.cruxinvestor.com/posts/canada-nickels-first-quarter-2027-catalysts-set-up-crawfords-construction-decision"
+      ],
+      "next_action": "Verify final grid construction agreement, process plant package awards and definitive fleet agreement",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-189",
+      "name": "Kinross Great Bear",
+      "classification": "PROJECT_SPECIFIC_SUPPLIER_REGISTRATION_AND_RECRUITMENT_SIGNAL",
+      "stage": "Main project engineering and procurement",
+      "incremental": [
+        "Official project registration and dedicated procurement email reconfirmed; no new individual package found.",
+        "October 28 and November 26 third-party job listings identify procurement/contracts manager and advisor roles; recruitment signal only, no incumbent identified."
+      ],
+      "contacts": [
+        {
+          "organization": "Kinross Great Bear Procurement",
+          "email": "GreatBearProcurement@kinross.com",
+          "url": "https://greatbear.kinross.com/suppliers",
+          "role": "Official project procurement team and supplier registration"
+        }
+      ],
+      "sources": [
+        "https://greatbear.kinross.com/suppliers",
+        "https://www.sec.gov/Archives/edgar/data/701818/000110465926119698/tm2628014d1_ex99-1.htm",
+        "https://movojobs.ca/kinross-gold-corporation/jobs/manager-procurement-and-contracts-4139042",
+        "https://movojobs.ca/kinross-gold-corporation/jobs/advisor-contracts-and-procurement-2950943"
+      ],
+      "next_action": "Find package-level award recipients and open bid evidence; no current named buyer",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-192",
+      "name": "Frontier Lithium PAK",
+      "classification": "FUNDED_PRECONSTRUCTION_ROAD_AND_POWER_DESIGN",
+      "stage": "Junction Road permitting; mine/mill feasibility update",
+      "incremental": [
+        "Company November update reports CAD6.1m nonrepayable CMIF funding supporting road and transmission connection preconstruction, not a road construction award.",
+        "56 km Junction Road permit milestone Q1 2027; broader key permits target Q4 2027. Construction funding alignment still being pursued."
+      ],
+      "contacts": [
+        {
+          "organization": "PAK project",
+          "email": "pak@frontierlithium.com",
+          "role": "Community/project general inquiry, not procurement",
+          "url": "https://www.paklithiumproject.com/contact"
+        }
+      ],
+      "sources": [
+        "https://www.newswire.ca/news-releases/frontier-lithium-highlights-continued-advancement-through-1p1p-to-support-regional-road-infrastructure-838651346.html",
+        "https://www.newswire.ca/news-releases/frontier-lithium-reports-results-for-the-six-months-ended-september-30-2026-and-highlights-recent-developments-895317633.html",
+        "https://www.paklithiumproject.com/contact"
+      ],
+      "next_action": "Track funding and road tender after permits; respect Indigenous participation requirements",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-193",
+      "name": "First Mining Springpole",
+      "classification": "ENGINEERING_ENGAGEMENT_AND_PREPARATORY_WORK",
+      "stage": "EA approvals received, feasibility and construction decision pending",
+      "incremental": [
+        "Q3 filing confirms WSP engaged for geotechnical/geochemistry/hydrogeology/hydrology and AGP Mining for feasibility-level engineering gap analysis.",
+        "June 16 Cat Lake First Nation road agreement includes up to CAD4m for permitting, ROW clearing, geotechnical fieldwork and detailed design; community access road distinct from mine construction and no new bid verified.",
+        "November provincial EA approval reconfirmed."
+      ],
+      "contacts": [
+        {
+          "organization": "First Mining Gold",
+          "email": "info@firstmininggold.com",
+          "phone": "1-844-306-8827",
+          "role": "General corporate inquiry"
+        }
+      ],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1641229/000165495426009670/firstmining_ex992.htm",
+        "https://firstmininggold.com/news/2026/first-mining-secures-provincial-environmental-assessment-approval-for-springpole-gold-project-marking-landmark-milestone-toward-development"
+      ],
+      "next_action": "Distinguish road program, mine enabling works and later process EPCM; track approvals and awards",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-164",
+      "name": "OPG Pickering refurbishment",
+      "classification": "RECONFIRMED_AWARDS_REGULATORY_GATE",
+      "stage": "Units 5–8 offline; refurbishment authorization pending",
+      "incremental": [
+        "Unit 5 RFBR CAD1.7b JV award confirmed, subsequent units 6–8 anticipated subject to approval. Turbine-generator CAD1.3b award already recorded.",
+        "CNSC hearing and current licence through December 31 confirmed; no final refurbishment authorization identified in sources checked. New suppliers must submit OPG supplier self-request form."
+      ],
+      "contacts": [
+        {
+          "organization": "OPG Supply Chain",
+          "role": "Supplier qualification route",
+          "url": "https://www.opg.com/suppliers/"
+        }
+      ],
+      "sources": [
+        "https://www.atkinsrealisusn.com/en/media/press-releases/2026/2026-09-21",
+        "https://www.cnsc-ccsn.gc.ca/eng/the-commission/hearings-meetings/hearings/pngs-renewal/",
+        "https://www.opg.com/suppliers/"
+      ],
+      "next_action": "Check CNSC decision and subsequent unit packages; previously awarded work not open",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-165",
+      "name": "Darlington New Nuclear",
+      "classification": "PROJECT_SPECIFIC_PROCUREMENT_ROUTE_RECONFIRMED",
+      "stage": "First SMR under construction; cost and schedule reassessment",
+      "incremental": [
+        "Existing November awards not counted again. OPG confirms project procurement contact form and corporate qualification procedure.",
+        "December 2 Ontario export announcement references Origin Nuclear overseas initiatives; not Ontario construction orders, excluded.",
+        "December 4 CNSC webinar on construction and operation licence application; not an operating licence grant."
+      ],
+      "contacts": [
+        {
+          "organization": "DNNP Procurement Team",
+          "role": "Project-specific supplier contact form",
+          "url": "https://www.opg.com/projects-services/projects/nuclear/smr/darlington-smr/"
+        }
+      ],
+      "sources": [
+        "https://www.opg.com/projects-services/projects/nuclear/smr/darlington-smr/",
+        "https://www.cnsc-ccsn.gc.ca/eng/reactors/new-reactor-power-plant-projects/new-reactor-power-plant-facilities/darlington-new-nuclear-project/",
+        "https://news.ontario.ca/en/release/1008348/ontario_opening_new_export_markets_for_provinces_nuclear_supply_chain"
+      ],
+      "next_action": "Investigate sub-tier procurement of previously awarded suppliers; do not aggregate contracts as outstanding",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-194",
+      "name": "NWMO Deep Geological Repository",
+      "classification": "PROCUREMENT_PORTAL_ROUTE_REGULATORY_STAGE",
+      "stage": "Initial licence application, not approved construction",
+      "incremental": [
+        "NWMO confirms Biddingo is used to advertise and receive bids for many purchases. No project-specific live notice inspected or established in this pass.",
+        "CNSC confirms initial licence sought for Wabigoon Lake Ojibway Nation–Ignace site."
+      ],
+      "contacts": [
+        {
+          "organization": "NWMO Procurement",
+          "role": "Official procurement page and bid portal route",
+          "url": "https://www.nwmo.ca/procurement"
+        }
+      ],
+      "sources": [
+        "https://www.nwmo.ca/procurement",
+        "https://www.cnsc-ccsn.gc.ca/eng/waste/deep-geological-repositories/deep-geological-repository-canadas-nuclear-fuel-project/"
+      ],
+      "next_action": "Inspect authorized Biddingo notices for specific live opportunities and eligibility",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    }
+  ],
+  "limitations": [
+    "No live solicitation deadline or individual buyer verified. Some findings reconfirm existing records; secondary transcript/hiring claims are not primary verified. No outreach or production publication."
+  ]
+}

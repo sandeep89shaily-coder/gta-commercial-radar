@@ -1,0 +1,187 @@
+{
+  "as_of": "2026-12-07",
+  "scope": "Six registered IDs; current-turn revalidation following interrupted save; not a commercial completeness audit",
+  "publication": false,
+  "entries": [
+    {
+      "id": "LC-007",
+      "name": "Generation Mining Marathon",
+      "stage": "Construction",
+      "classification": "PROJECT_SUPPLIER_EOI_NOT_SPECIFIC_RFQ",
+      "milestone": "2026-11-24",
+      "findings": [
+        "Procurement commitments exceed CAD500m; major long-lead equipment secured.",
+        "Metso crushing and grinding equipment secured; flotation equipment, pumps and long-term service agreement discussions ongoing as of November 24.",
+        "Project supplier expression of interest page available; no specific live RFQ established."
+      ],
+      "contacts": [
+        {
+          "organization": "Generation Mining procurement",
+          "url": "https://genmining.com/contact/procurement/",
+          "role": "Project supplier EOI"
+        },
+        {
+          "organization": "Metso",
+          "name": "Vashee Mahalingasivam",
+          "role": "Regional Sales Manager Central Canada; supplier-side contact, not mine buyer"
+        }
+      ],
+      "sources": [
+        "https://genmining.com/news/2026/generation-mining-secures-all-major-long-lead-equi-21206/",
+        "https://genmining.com/contact/procurement/",
+        "https://genmining.com/news/2026/generation-mining-closes-marathon-project-financin-23236/"
+      ],
+      "next_action": "Track definitive flotation, pump and service agreements; seek remaining construction packages",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-227",
+      "name": "PowerCo St. Thomas",
+      "stage": "Structural topping out for CP1 and FA1; further building and utilities work",
+      "milestone": "2026-12-02",
+      "classification": "ACTIVE_CONSTRUCTION_NAMED_PROJECT_DIRECTOR",
+      "findings": [
+        "EllisDon named GC September 24; scope includes MEP, shell, energy, utilities and site services.",
+        "December 2 EDC report confirms final structural steel beam installed for CP1 and FA1; SteelCon participated in topping out. Next works include slabs, external panels and roofing; underground water, power and sanitary infrastructure documented.",
+        "No live bid package or individual direct email confirmed."
+      ],
+      "contacts": [
+        {
+          "organization": "EllisDon",
+          "name": "Mike Stewart",
+          "role": "Project Director, specifically identified on PowerCo site"
+        },
+        {
+          "organization": "PowerCo Canada",
+          "name": "Joel Karlsberg",
+          "role": "Chief Procurement Officer; package-specific purchasing authority unknown"
+        }
+      ],
+      "sources": [
+        "https://www.st-thomas.org/megasite/powerco-advances-st-thomas-gigafactory-with-ellisdon-appointment-and-phased-development-approach",
+        "https://www.st-thomas.org/megasite/full-speed-ahead-at-the-powerco-gigafactory-with-ellisdon-from-the-beehive-e157"
+      ],
+      "next_action": "Identify awarded roofing, envelope, MEP and utility trades; verify vendor submission route",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-008",
+      "name": "Tenaris Sault Ste. Marie",
+      "stage": "Modernization announced; awards unverified",
+      "classification": "CORPORATE_SUPPLIER_REGISTRATION",
+      "findings": [
+        "May 22 owner confirms over CAD300m investment including additional threading line.",
+        "Tenaris directs prospective suppliers to registration; Exiros handles procurement and supplier account support. No project-specific package identified."
+      ],
+      "contacts": [
+        {
+          "organization": "Tenaris",
+          "url": "https://www.tenaris.com/en/contact",
+          "role": "Prospective supplier inquiry"
+        },
+        {
+          "organization": "Exiros",
+          "phone": "+1 281 241 2707",
+          "role": "Canada/USA supplier account support, not buyer",
+          "url": "https://accounts.exiros.com/Login/ContactUs/?culture=en-US"
+        }
+      ],
+      "sources": [
+        "https://www.tenaris.com/en/news/2026/tenaris-announces-300-million-investment-in-its-sault-ste-marie-industrial-centre",
+        "https://www.tenaris.com/en/contact",
+        "https://accounts.exiros.com/Login/ContactUs/?culture=en-US"
+      ],
+      "next_action": "Locate OEM, engineering and equipment installation awards",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-002",
+      "name": "Honda Alliston",
+      "stage": "Funded retooling",
+      "milestone": "2026-11-10",
+      "classification": "FUNDED_RETOOLING_NO_AWARD_FOUND",
+      "findings": [
+        "CAD166m for upgrades and retooling, including return of engine manufacturing; not the suspended EV value chain.",
+        "No new award or buying contact identified."
+      ],
+      "contacts": [
+        {
+          "organization": "Honda Canada Manufacturing",
+          "email": "HCMInfo@hcm.honda.com",
+          "role": "Previously recorded general inquiry; not buyer",
+          "url": "https://www.hondacanadamfg.ca/contact-us/"
+        }
+      ],
+      "sources": [
+        "https://global.honda/en/newsroom/news/2026/c261110ceng.html"
+      ],
+      "next_action": "Find retooling-specific GC and OEM awards",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-230",
+      "name": "BWXT Cambridge",
+      "stage": "Expansion completed; manufacturing qualification",
+      "milestone": "2026-11-23",
+      "classification": "QUALIFICATION_PURCHASE_ORDERS_NOT_PRODUCTION",
+      "findings": [
+        "CAD80m expansion completed November 12, adding 55,000 sq ft.",
+        "Westinghouse purchase orders for steam generator demonstration pieces apply to Cambridge; reactor vessel internals demonstration belongs to York Pennsylvania and is excluded.",
+        "Future production contracts conditional; no live supplier package identified."
+      ],
+      "contacts": [
+        {
+          "organization": "BWXT",
+          "name": "John MacQuarrie",
+          "role": "President Commercial Operations, not verified buyer"
+        },
+        {
+          "organization": "Westinghouse Canada",
+          "name": "John Gorman",
+          "role": "President, not verified buyer"
+        }
+      ],
+      "sources": [
+        "https://www.bwxt.com/westinghouse-canada-awards-bwxt-ap1000-manufacturing-qualification-contracts/",
+        "https://investors.bwxt.com/news-releases/news-release-details/bwxt-completes-cambridge-facility-expansion-prepares-future"
+      ],
+      "next_action": "Monitor qualification and subsequent production orders",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    },
+    {
+      "id": "LC-001",
+      "name": "Ford Oakville",
+      "stage": "Operational ramp-up; completed construction package",
+      "milestone": "2026-09-09",
+      "classification": "COMPLETED_BUILDING_MRO_ROUTE",
+      "findings": [
+        "Construction Act certificate confirms EllisDon-Walbridge JV new stamping building and CAL/frame additions substantially performed September 9; not proof of whole plant completion.",
+        "State Group lists resident multi-trade services under Ford CCM since 1997; individual current work orders unknown."
+      ],
+      "contacts": [
+        {
+          "organization": "The State Group",
+          "email": "info@stategroup.com",
+          "role": "Corporate inquiry; Oakville resident contractor route",
+          "url": "https://stategroup.com/our-locations/"
+        }
+      ],
+      "sources": [
+        "https://certificates.link2build.ca/Search/Detail/af6fdd48-6391-4942-b2e2-b4c0010cbc7c",
+        "https://stategroup.com/projects/ford-motor-co-construction-commodity-management/",
+        "https://stategroup.com/our-locations/"
+      ],
+      "next_action": "Investigate maintenance and replacement requirements, not completed construction",
+      "open_tender_verified": false,
+      "individual_package_purchasing_authority_verified": false
+    }
+  ],
+  "limitations": [
+    "No new live RFQ verified. Project roles and general supplier routes do not establish package purchasing authority. No website deployment."
+  ]
+}

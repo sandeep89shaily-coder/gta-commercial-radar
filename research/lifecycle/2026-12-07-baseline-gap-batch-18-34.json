@@ -1,0 +1,269 @@
+{
+  "review_date": "2026-12-07",
+  "scope": "Coverage check of next sequential 17 indexed baseline IDs LC-043–059. Existing permanent IDs reused. Twelve selected detailed archive files checked by ID and name; no matches detected, but full archive scan exceeded tool limits and baseline workbook is not re-read in this pass. These are not claims of new unique projects or entirely novel research.",
+  "status": "SOURCE_BACKED_COVERAGE_REVIEW_NOT_FULLY_VALIDATED",
+  "publication": false,
+  "projects": [
+    {
+      "id": "LC-043",
+      "name": "Soluroc Cobourg",
+      "project_cost_cad": 1713890,
+      "federal_contribution_cad": 700000,
+      "announcement_date": "2026-10-15",
+      "documented_scope_and_gap": "Federal modernization project; separate provincial $5,411,130 investment announced Sep 24, overlap unresolved. Local reporting Sep 15 confirms opening of 16,252 sq ft expansion; provincial announcement refers to 18,000 sq ft and waterjet, automated welding, roll forming, grinding and digital connectivity. Do not present building as upcoming.",
+      "contact_route": "Sara Parsons, Cobourg GM; company contact form",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/ten-organizations-in-eastern-ontario-receive-support-to-grow-boost-competitiveness-and-diversify.html",
+        "https://davidpiccinimpp.ca/ontario-welcomes-over-5-4m-manufacturing-investment-in-cobourg/",
+        "https://todaysnorthumberland.ca/2026/09/15/video-photo-gallery-canadian-manufacturer-goes-on-the-offense-with-major-cobourg-expansion/amp/",
+        "https://soluroc.com/en/contact/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-044",
+      "name": "Grayler Metals",
+      "project_cost_cad": 1039000,
+      "federal_contribution_cad": 500000,
+      "announcement_date": "2026-10-15",
+      "documented_scope_and_gap": "Manufacturing equipment acquisition; specific models not disclosed.",
+      "contact_route": "Company contact page",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/ten-organizations-in-eastern-ontario-receive-support-to-grow-boost-competitiveness-and-diversify.html",
+        "https://www.graylermetalscorp.com/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-045",
+      "name": "Kawartha Metals",
+      "project_cost_cad": 1000000,
+      "federal_contribution_cad": 500000,
+      "announcement_date": "2026-10-15",
+      "documented_scope_and_gap": "Specialized steel processing equipment; model and award unverified.",
+      "contact_route": "705-748-6993; sales@kawarthametals.com; general sales",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/ten-organizations-in-eastern-ontario-receive-support-to-grow-boost-competitiveness-and-diversify.html",
+        "https://kawarthametals.com/about-us/contact/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-046",
+      "name": "Max Aicher",
+      "project_cost_cad": 9333333,
+      "federal_contribution_cad": 7000000,
+      "announcement_date": "2026-08-31",
+      "documented_scope_and_gap": "Rolling mill system upgrades; potential drives, controls and mill spares; specific orders unknown.",
+      "contact_route": "Hamilton Chamber business directory; corporate site",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/nine-hamilton-businesses-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-growth.html",
+        "https://www.hamiltonchamber.ca/member/max-aicher-north-america-limited/",
+        "https://www.mana-barmill.com/en/home/about-us"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-047",
+      "name": "Whitebird / Moyy",
+      "project_cost_cad": 7077022,
+      "federal_contribution_cad": 600000,
+      "announcement_date": "2026-08-31",
+      "documented_scope_and_gap": "Corrugated packaging production and facility expansion; equipment model not disclosed.",
+      "contact_route": "sales@whitebird.ca; general sales",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/nine-hamilton-businesses-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-growth.html",
+        "https://www.parcorr.com/contact-us"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-048",
+      "name": "Hooper Welding",
+      "project_cost_cad": 4534890,
+      "federal_contribution_cad": 1000000,
+      "announcement_date": "2026-08-31",
+      "documented_scope_and_gap": "Fabrication machinery and site upgrades; potential welding, positioning and lifting equipment.",
+      "contact_route": "reception@hooperwelding.com",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/nine-hamilton-businesses-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-growth.html",
+        "https://hooperwelding.com/contact/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-049",
+      "name": "Canadian Metal Buildings",
+      "project_cost_cad": 3390000,
+      "federal_contribution_cad": 750000,
+      "announcement_date": "2026-08-31",
+      "documented_scope_and_gap": "Manufacturing technology upgrade; owner confirms groundbreaking Oct 19 for 100,000 sq ft Welland facility on River Road. Do not equate funding project cost to full facility cost. Potential construction, steel forming, cranes and electrical services; contractor awards unknown.",
+      "contact_route": "Justin Bruzzese, president per owner announcement; company website",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/nine-hamilton-businesses-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-growth.html",
+        "https://www.canadianmetalbuildings.com/post/canadian-metal-buildings-breaks-ground-on-new-100-000-square-foot-manufacturing-facility-in-welland",
+        "https://www.canadianmetalbuildings.com/post/feddev-ontario-investment"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-050",
+      "name": "Superior Radiant Products",
+      "project_cost_cad": 3290100,
+      "federal_contribution_cad": 1000000,
+      "announcement_date": "2026-08-31",
+      "documented_scope_and_gap": "Technology and facility modernization for heating equipment production.",
+      "contact_route": "sales@superiorradiant.com",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/nine-hamilton-businesses-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-growth.html",
+        "https://www.superiorradiant.com/contact-2/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-051",
+      "name": "Brentwood Classics",
+      "project_cost_cad": 264585,
+      "federal_contribution_cad": 132292,
+      "announcement_date": "2026-10-02",
+      "documented_scope_and_gap": "Automated cutting system acquisition and integration; order status unknown.",
+      "contact_route": "905-761-0195; directory phone, reconfirm",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://contactbook.ca/business/brentwood-classics/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-052",
+      "name": "Niko Apparel",
+      "project_cost_cad": 400000,
+      "federal_contribution_cad": 200000,
+      "announcement_date": "2026-08-31",
+      "documented_scope_and_gap": "Apparel production equipment upgrade.",
+      "contact_route": "905-318-0845; general contact form",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/nine-hamilton-businesses-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-growth.html",
+        "https://nikoapparel.ca/contact/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-053",
+      "name": "Dieform Automation",
+      "project_cost_cad": 460000,
+      "federal_contribution_cad": 230000,
+      "announcement_date": "2026-10-02",
+      "documented_scope_and_gap": "Manufacturing asset modernization; machining and fixturing business, equipment model unknown.",
+      "contact_route": "Company website listed in funding announcement",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://dieformautomation.com/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-054",
+      "name": "Rawcology",
+      "project_cost_cad": 554928,
+      "federal_contribution_cad": 277464,
+      "announcement_date": "2026-08-27",
+      "documented_scope_and_gap": "Snack production modernization; potential food processing and packing systems.",
+      "contact_route": "647-404-8845; info@rawcology.com",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/08/five-etobicoke-businesses-receive-support-to-grow-strengthen-competitiveness-and-diversify.html",
+        "https://rawcology.com/pages/contact-us"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-055",
+      "name": "Fowler Metal Industries",
+      "project_cost_cad": 610000,
+      "federal_contribution_cad": 305000,
+      "announcement_date": "2026-07-23",
+      "documented_scope_and_gap": "Machinery, network/software and welding fixtures upgrades. Exact supplier awards not disclosed.",
+      "contact_route": "Company contact form",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+        "https://thefmigroup.com/contact/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-056",
+      "name": "Ranfar Steel",
+      "project_cost_cad": 679500,
+      "federal_contribution_cad": 339750,
+      "announcement_date": "2026-10-02",
+      "documented_scope_and_gap": "Fabrication equipment and facility improvements.",
+      "contact_route": "reception@ranfarsteel.com",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://ranfarsteel.com/contact/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-057",
+      "name": "Qualified Metal Fabricators",
+      "project_cost_cad": 775500,
+      "federal_contribution_cad": 387750,
+      "announcement_date": "2026-10-02",
+      "documented_scope_and_gap": "New machinery installation; exact models unknown.",
+      "contact_route": "qmfinfo@qmf.com; older company contact page, reconfirm",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://www.qmf.com/contact.php",
+        "https://qmf.com/contact/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-058",
+      "name": "Canada Steel Corporation",
+      "project_cost_cad": 900000,
+      "federal_contribution_cad": 450000,
+      "announcement_date": "2026-07-23",
+      "documented_scope_and_gap": "Machinery for steel framing manufacturing expansion.",
+      "contact_route": "sales@canadasteelcorp.com",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html",
+        "https://canadasteelcorp.com/about-us/"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-059",
+      "name": "MAS Precision Parts",
+      "project_cost_cad": 930000,
+      "federal_contribution_cad": 465000,
+      "announcement_date": "2026-10-02",
+      "documented_scope_and_gap": "Machining equipment and digital workflows; supplier terms published, not evidence of a specific open order.",
+      "contact_route": "905-850-3159; info@masprecisionparts.com",
+      "sources": [
+        "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/10/thirty-one-greater-toronto-area-businesses-and-organizations-receive-government-of-canada-support-to-strengthen-canadian-supply-chains-and-drive-gr.html",
+        "https://masprecisionparts.com/locations/toronto",
+        "https://masprecisionparts.com/supplier-terms-and-conditions"
+      ],
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    }
+  ]
+}

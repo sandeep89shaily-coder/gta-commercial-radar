@@ -1,0 +1,225 @@
+{
+  "review_date": "2026-12-07",
+  "scope": "LC-133–147; 12 incremental investigations and 3 previously detailed records reused. Six selected repository files inspected; full archive reconciliation pending.",
+  "publication": false,
+  "status": "PARTIAL_COMMERCIAL_VALIDATION",
+  "prior_audit": "research/lifecycle/2026-12-01-infrastructure-ontario-coverage-audit.json",
+  "limitations": "No confirmed live equipment or subcontract packages, no individual purchase authority confirmed. Halton design RFP reported on secondary listing only; no primary solicitation access. OPP Academy closure reported on related listing only. No outreach. Cost figures not remaining purchasing budgets.",
+  "projects": [
+    {
+      "id": "LC-133",
+      "name": "Sunnybrook Critical Care Tower",
+      "location": "Toronto",
+      "stage": "Planning; historical $5M provincial planning allocation in 2022, not construction budget.",
+      "documented_scope": "Additional critical care beds and expanded services; no new construction milestone or equipment award established.",
+      "contact_route": "Owner redevelopment page; no named buyer",
+      "sources": [
+        "https://sunnybrook.ca/about-sunnybrook/about-us/redevelopment/",
+        "https://news.ontario.ca/en/release/1002142/ontario_building_state_of_the_art_critical_care_tower_at_sunnybrook"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-134",
+      "name": "SickKids Critical Care Tower",
+      "location": "Toronto",
+      "stage": "Owner confirms future critical care phase; planning concurrent with ambulatory tower construction. Do not transfer LC-113 design RFP.",
+      "documented_scope": "Replacement of older hospital buildings and modernization of existing University Avenue campus.",
+      "contact_route": "SickKids Project Horizon; no named buyer",
+      "sources": [
+        "https://www.sickkids.ca/ProjectHorizon",
+        "https://www.sickkids.ca/en/news/archive/2026/government-of-ontario-announces-approval-of-sickkids-ambulatory-care-tower/"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-135",
+      "name": "UHN proton/particle therapy facility",
+      "location": "Toronto",
+      "stage": "Recent owner recruitment seeks senior director responsible for planning, procurement, construction and commissioning; position listing not procurement notice.",
+      "documented_scope": "Approximately 770,000 sq ft per recruitment; partners SickKids, Pediatric Oncology Group of Ontario and Ontario Health Cancer Care Ontario. Specific equipment OEM not established.",
+      "contact_route": "UHN recruitment is evidence only, not a vendor contact; no project buyer established.",
+      "sources": [
+        "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000163539869-senior-director-proton-particle-therapy-project",
+        "https://oaa.on.ca/knowledge-and-resources/careers-and-opportunities/employment-opportunities/employment-opportunities-detail/Senior-Director-Proton-and-Particle-Therapy-Planning-and-Redevelopment"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-136",
+      "name": "Waterloo Regional Health Network",
+      "location": "North Waterloo",
+      "stage": "October 2026 update: phased development; target site groundbreaking 2027, building construction 2029 subject to ministry approvals.",
+      "documented_scope": "University of Waterloo research and technology park; revised site plan endorsed in July. Separate existing-site upgrades.",
+      "contact_route": "Kate Traianopoulos, VP Redevelopment and Facilities; corporate contact page; not confirmed purchasing authority.",
+      "sources": [
+        "https://www.wrhn.ca/redevelopment/redevelopment-at-wrhn",
+        "https://www.wrhn.ca/redevelopment/redevelopment-at-wrhn/the-university",
+        "https://www.wrhn.ca/personnel/kate-traianopoulos",
+        "https://www.wrhn.ca/contact-us"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-137",
+      "name": "William Osler radiation oncology",
+      "location": "Brampton Civic Hospital",
+      "stage": "Owner continues to plan comprehensive cancer care including radiation therapy. No project-specific contract, budget or schedule found.",
+      "documented_scope": "Expanded oncology and radiation treatment; potential clinical equipment and building services only.",
+      "contact_route": "Build Osler owner page; no purchasing contact established.",
+      "sources": [
+        "https://www.williamoslerhs.ca/who-we-are/build-osler/",
+        "https://www.williamoslerhs.ca/news/posts/osler-leads-the-way-as-first-in-canada-to-offer-life-changing-precision-cancer-care-technology/"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-138",
+      "name": "New Halton Region Courthouse",
+      "location": "Halton",
+      "stage": "Third-party tender listing reports PDC RFP posted Nov 25 2026, closing Jan 26 2027, respondent meeting Dec 7. Primary MERX notice blocked; not verified live.",
+      "documented_scope": "Planning, design and conformance consulting for consolidated courthouse replacing Milton and Burlington facilities.",
+      "contact_route": "Monica Silaghi, reported primary solicitation contact; direct email/phone not verified; use original procurement portal.",
+      "sources": [
+        "https://civiciq.com/public-rfp/infrastructure-ontario-pdc-services-for-new-halton-region-courthouse-rfp-2027",
+        "https://datameshconsulting.co.uk/tenders/ca/notice/cmwwquolk3wb0uvhyptbl0tn7",
+        "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-139",
+      "name": "Ontario emergency preparedness headquarters",
+      "location": "Ontario; specific site not verified",
+      "stage": "Functional programming contract awarded Dec 9 2025; WZMH Architects named by trade reporting. Not a construction award.",
+      "documented_scope": "New headquarters and Ontario Corps home; future building systems subject to design.",
+      "contact_route": "IO procurement; WZMH Architects (functional programming, not buyer).",
+      "sources": [
+        "https://news.ontario.ca/en/release/1006831/ontario-building-new-emergency-preparedness-and-response-headquarters-future-home-of-ontario-corps",
+        "https://canada.constructconnect.com/dcn/news/infrastructure/2025/12/ontario-awards-contract-for-new-emergency-preparedness-hq",
+        "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-140",
+      "name": "OPP Academy",
+      "location": "Orillia",
+      "stage": "Planning; third-party index shows PDC consulting RFP closed Dec 3 2026, underlying listing inaccessible; award not verified.",
+      "documented_scope": "New training facility. Combined provincial commitment over $1B covers academy plus Aylmer college, not standalone cost.",
+      "contact_route": "IO general procurement channel.",
+      "sources": [
+        "https://budget.ontario.ca/2026/chapter-1b-safety.html",
+        "https://civiciq.com/public-rfp/infrastructure-ontario-pdc-services-for-new-halton-region-courthouse-rfp-2027",
+        "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-141",
+      "name": "Ontario Police College",
+      "location": "Aylmer",
+      "stage": "Planning; October 2026 legislative discussion confirms modernization intent. No design or construction award verified.",
+      "documented_scope": "Expansion and renovation of training facilities; shared funding with LC-140 must not be counted twice.",
+      "contact_route": "IO general procurement channel.",
+      "sources": [
+        "https://budget.ontario.ca/2026/chapter-1b-safety.html",
+        "https://www.ola.org/fr/affaires-legislatives/comites/justice/legislature-44/transcriptions/transcription-comite-2026-oct-07",
+        "https://www.infrastructureontario.ca/en/partner-with-us/procurement/"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-142",
+      "name": "Trillium Mississauga",
+      "disposition": "REUSE_EXISTING_NO_NEW_INVESTIGATION",
+      "existing_files": [
+        "research/lifecycle/2026-12-02-hospital-deep-research.json"
+      ],
+      "existing_contact": "THPM-JV-Administration@edpcl.com (prior record; not reverified in this pass)"
+    },
+    {
+      "id": "LC-143",
+      "name": "Queensway Health Centre",
+      "disposition": "REUSE_EXISTING_NO_NEW_INVESTIGATION",
+      "existing_files": [
+        "research/lifecycle/2026-12-02-hospital-deep-research.json"
+      ]
+    },
+    {
+      "id": "LC-144",
+      "name": "Bowmanville Hospital",
+      "disposition": "REUSE_EXISTING_NO_NEW_INVESTIGATION",
+      "existing_files": [
+        "research/lifecycle/2026-12-02-hospital-deep-research.json",
+        "research/lifecycle/2026-12-07-industrial-infrastructure-batch-2.json",
+        "research/lifecycle/2026-12-07-procurement-enrichment.json"
+      ]
+    },
+    {
+      "id": "LC-145",
+      "name": "Ontario Place public realm",
+      "location": "Toronto",
+      "stage": "Construction management contract awarded EllisDon Civil July 17 2026; completion target summer 2030; final cost dependent on subcontract and supply pricing.",
+      "documented_scope": "Waterfront and public space improvements, landscaping, site works and structural amenities; specific live subcontracts not verified.",
+      "contact_route": "EllisDon official subcontractor bid list; no project-specific buyer identified.",
+      "sources": [
+        "https://www.infrastructureontario.ca/en/news-and-media/news/ontario-place-revitalization/contract-awarded-for-public-realm-ontario-place-redevelopment/",
+        "https://www.ellisdon.com/subcontractors-and-bid-list"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-146",
+      "name": "Ottawa Hospital Civic campus",
+      "location": "Ottawa",
+      "stage": "Development phase agreement Feb 20 2024 to PCL/EllisDon JV; site civil works ongoing per owner; IO current project page still says contract value to be announced after financial close, so prior audit execution status requires reconciliation.",
+      "documented_scope": "641 inpatient beds including nearly 100 critical care beds; Parkin and Adamson design team per development release; 30-year maintenance term in proposed delivery model.",
+      "contact_route": "NCDequipment@toh.ca official new-campus supplier planning/design channel; psarequests@toh.ca general procurement; Mohawk Medbuy sourcing partner; not a live tender.",
+      "sources": [
+        "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/the-ottawa-hospital--civic-campus-redevelopment-project/",
+        "https://www.ottawahospital.on.ca/en/newsroom/development-phase-agreement-begins-ottawa-hospitals-new-campus",
+        "https://www.ottawahospital.on.ca/en/who-we-are/new-campus-development/progress",
+        "https://www.ottawahospital.on.ca/en/patients-and-visitors/doing-business-ottawa-hospital"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "id": "LC-147",
+      "name": "Quinte Detention Centre",
+      "location": "Greater Napanee",
+      "stage": "EBC Inc. fixed-price $178M construction award Oct 26 2026; start anticipated later in 2026, actual start unverified.",
+      "documented_scope": "General building expansion, health services and other institutional spaces; no specific open trade packages confirmed.",
+      "contact_route": "EBC Mississauga 905-678-2249; ebc-toronto@ebcinc.com; Ottawa 613-564-0600 ebc-ottawa@ebcinc.com; corporate referral not buyer.",
+      "sources": [
+        "https://www-prod.infrastructureontario.ca/en/news-and-media/news/quinte-detention-centre-expansion/contract-awarded-for-quinte-detention-centre-expansion-project/",
+        "https://ebcinc.com/en/contact-us/"
+      ],
+      "disposition": "INCREMENTAL_RESEARCH",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    }
+  ]
+}
