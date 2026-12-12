@@ -4,7 +4,7 @@
 **Master lifecycle register:** LC-169 — OPG R.H. Saunders refurbishment  
 **Owner / operator:** Ontario Power Generation Inc. (OPG)  
 **Location:** R.H. Saunders Generating Station, 2500 Second Street West, Cornwall, Ontario, Canada; St. Lawrence River; part of the Moses-Saunders Power Dam  
-**Program stage:** Active multi-year refurbishment; two of 16 capital-refurbishment units reported complete by Q3 2026; Unit G4 is the next unit underway  
+**Program stage:** Active multi-year refurbishment; two of 16 capital-refurbishment units reported complete by Q3 2026; G4 is the next unit identified in OPG's August 2026 sequencing update (its exact December 2026 work stage was not independently verified)  
 **Program value:** OPG publicly described an investment of more than CAD $600 million for the 16-unit program (May 2024)  
 **Program completion horizon:** Early 2040s in OPG's May 2024 description; an earlier 2023 description said around 2039. Treat the end date as approximate, not a fixed contractual completion date.  
 **Station capacity:** 1,045 MW  
@@ -18,7 +18,7 @@ OPG's R.H. Saunders Generating Station is a 16-unit, 1,045 MW hydroelectric stat
 
 The public program announcement in May 2024 described investment of more than CAD $600 million, an approximately 16-year execution period and up to 160 GWh/year of additional clean electricity once the program is complete. The 2023 OPG launch article described the program as beginning in January 2023 and completing around 2039; the 2024 OPG article described completion in the early 2040s. These are broad program horizons, not a single guaranteed completion date.
 
-**Current progress:** OPG's November 10, 2026 Q3 financial update confirms Unit G12 refurbishment was completed in Q3 2026, the second of 16 units planned for refurbishment. OPG's August 12, 2026 workforce story says G12 was nearing return to service and work would next begin on G4. This establishes a clear near-term execution sequence: G9 and G12 complete, G4 now the next unit. It does not establish the exact outage completion date for G4 or a complete schedule for the remaining 13 units.
+**Current progress:** OPG's November 10, 2026 Q3 financial update confirms Unit G12 refurbishment was completed in Q3 2026, the second of 16 units planned for refurbishment. OPG's August 12, 2026 workforce story says G12 was nearing return to service and work would next begin on G4. This establishes a clear sequence: G9 and G12 complete, with G4 identified as the next unit. The August 2026 article said G4 work would begin soon; no later public source reviewed here independently confirms its exact December 2026 outage stage or completion date. A complete schedule for the remaining units was not located.
 
 The unit scopes are technically substantial and repeatable, but not identical. OPG's OEB filings distinguish the Canadian General Electric (CGE) and Canadian Westinghouse Company (CWC) unit designs. G9 is a CGE unit; G12 and G16 are CWC units. OPG told the OEB that the broad refurbishment scope is similar but the two unit families have distinct electrical and mechanical components and different disassembly/reassembly requirements. The program addresses runner and turbine wear, discharge-ring and pivot-ring condition, bearings, generator stator/rotor condition, field poles, excitation and control systems, cooling and auxiliary systems, embedded components and concrete deterioration associated with alkali-aggregate reaction (AAR).
 
@@ -65,7 +65,7 @@ The overall initiative is a sequence of unit-level capital refurbishments and re
 |---|---|---:|---|---:|
 | G9 | CGE | #83495 | First unit refurbished; returned to service in August 2025 per OPG's 2025 regulatory filing | CAD $42.7M capital estimate in OPG's 2025 filing; separate OM&A overhaul #83371 |
 | G12 | CWC | #86587 | Refurbishment completed in Q3 2026 per OPG's Q3 2026 results; OPG's August 2026 story said G12 was due back in August | CAD $30.4M capital estimate in OPG's 2025 filing; separate OM&A overhaul #86593 |
-| G4 | Unit-specific design details not established here | Unit-level capital project identification not confirmed as a Saunders capital project in the cited sources | OPG's August 12, 2026 story says G4 is the next unit to be refurbished after G12 | Do not infer G4's full capital scope/cost from the unrelated Sir Adam Beck G4 project #86570 |
+| G4 | Unit-specific design details not established here | Unit-level capital project identification not confirmed as a Saunders capital project in the cited sources | OPG's August 12, 2026 story identifies G4 as the next unit after G12 and says work would begin soon; exact December 2026 stage not independently verified | Do not infer G4's full capital scope/cost from the unrelated Sir Adam Beck G4 project #86570 |
 | G16 | CWC | #86937 | Capital refurbishment planned / progressing through execution; associated OM&A overhaul #86945 | CAD $49.3M capital project cost; separate OM&A project cost also disclosed |
 
 **Important unit-numbering distinction:** OPG has a separate Sir Adam Beck 1 GS G4 refurbishment project #86570. That is not the Saunders G4 unit. Saunders G4 is identified as the next unit at R.H. Saunders in OPG's August 2026 workforce story. Do not conflate these two projects or their costs.
