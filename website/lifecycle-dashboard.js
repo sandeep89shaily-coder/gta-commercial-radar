@@ -48,6 +48,9 @@
   if (!grid) return;
   const cards = Array.from(grid.querySelectorAll(".lc-card"));
   const inputs = ["lc-search","lc-industry","lc-location","lc-stage","lc-sort"].map(el);
+  const normalize = value => String(value || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+  const searchable = new Map(cards.map(c => [c, normalize([c.dataset.projectId,c.dataset.name,c.dataset.search,c.textContent].join(" "))]));
+  const titleText = c => normalize(c.querySelector("h3")?.textContent || c.dataset.name);
   let view = "grid", map = null, markers = [], loading = null, selected = cards.slice();
   let mapVersion = 0;
   const buttons = Array.from(document.querySelectorAll(".lc-view button"));
@@ -112,10 +115,12 @@
   }
   function render() {
     const [search,industry,location,stage,sort] = inputs.map(i => i.value);
-    const words = search.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const query = normalize(search);
+    const words = query.split(/\s+/).filter(Boolean);
+    const relevance = c => !query ? 0 : normalize(c.dataset.projectId) === query ? 4 : titleText(c) === query ? 3 : titleText(c).includes(query) ? 2 : words.every(w => titleText(c).includes(w)) ? 1 : 0;
     selected = cards.filter(c => {
       const d=c.dataset;
-      return (!industry||d.industry===industry)&&(!location||d.location===location)&&(!stage||d.stage===stage)&&words.every(w=>d.search.toLowerCase().includes(w));
+      return (!industry||d.industry===industry)&&(!location||d.location===location)&&(!stage||d.stage===stage)&&words.every(w=>searchable.get(c).includes(w));
     });
     const now = Date.now();
     const active = c => fresh(c.dataset.publicationKind,c.dataset.publicationAt,now);
@@ -126,11 +131,11 @@
     });
     const cmp = (a,b) => {
       const af = active(a), bf = active(b);
-      return Number(bf)-Number(af) ||
+      return relevance(b)-relevance(a) || Number(bf)-Number(af) ||
         (af && bf ? Date.parse(b.dataset.publicationAt)-Date.parse(a.dataset.publicationAt) : 0) ||
         b.dataset.date.localeCompare(a.dataset.date);
     };
-    selected.sort((a,b)=> sort==="value" ? Number(b.dataset.value)-Number(a.dataset.value)||cmp(a,b) : sort==="name" ? a.dataset.name.localeCompare(b.dataset.name)||cmp(a,b) : cmp(a,b));
+    selected.sort((a,b)=> (query ? relevance(b)-relevance(a) : 0) || (sort==="value" ? Number(b.dataset.value)-Number(a.dataset.value)||cmp(a,b) : sort==="name" ? a.dataset.name.localeCompare(b.dataset.name)||cmp(a,b) : cmp(a,b)));
     const visible = new Set(selected);
     cards.forEach(c=>{c.hidden=!visible.has(c);});
     selected.forEach(c=>grid.appendChild(c));
@@ -146,6 +151,12 @@
     renderMap();
   }
   inputs.forEach(i=>i.addEventListener(i.type==="search"?"input":"change",render));
+  const searchInput = el("lc-search");
+  searchInput.addEventListener("change",render);
+  searchInput.addEventListener("search",render);
+  searchInput.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();render();}});
+  const applySearch = el("lc-apply-search");
+  if(applySearch) applySearch.addEventListener("click",()=>{view="grid";render();});
   buttons.forEach(b=>b.addEventListener("click",()=>{view=b.dataset.view;render();}));
   el("lc-reset").addEventListener("click",()=>{inputs.forEach(i=>i.value=i.id==="lc-sort"?"recent":"");render();});
   render();
