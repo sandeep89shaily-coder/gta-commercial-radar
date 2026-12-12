@@ -164,3 +164,32 @@ S18 Hydro One Class EA current projects and community contact: https://www.hydro
 ## 10. Editorial disposition
 
 Detailed research record prepared for batch publication in the existing unified searchable directory. Preserve all evidence dates, limitations, cost distinctions, public contact purposes, and inferred versus confirmed package status. Do not create a separate directory or treat this record as a confirmed live bid. No public deployment claimed.
+
+
+## 11. Second-pass commercial investigation — December 12, 2026
+
+### New federal funding evidence
+Natural Resources Canada's First and Last Mile Fund and Critical Minerals Infrastructure Fund listings identify six signed agreements, each for $50,000, for partnership formation and community engagement relating to the proposed Greenstone Transmission Line upgrade and Rock Tech's Georgia Lake lithium mining project:
+- Animbiigoo Zaagi’igan Anishinaabek (Beardmore)
+- Aroland First Nation
+- Bingwi Neyaashi Anishinaabek (Sand Point)
+- Biinjitiwaabik Zaaging Anishinaabek (Macdiarmid)
+- Ginoogaming First Nation
+- Red Rock Indian Band (Nipigon)
+
+Total of these six listed agreements: CAD 300,000. These are community engagement funding agreements, not construction contracts, not evidence of completed consultation or consent, and not an amount to add to the line capital estimate. No equivalent entry for Long Lake #58 was found in these six listed agreements; no inference about its overall funding or participation. The two federal pages report the same agreements and must not be counted twice.
+
+Sources:
+- https://www.canada.ca/en/campaign/critical-minerals-in-canada/federal-support-for-critical-mineral-projects-and-value-chains/first-and-last-mile-fund.html
+- https://www.canada.ca/en/campaign/critical-minerals-in-canada/federal-support-for-critical-mineral-projects-and-value-chains/first-and-last-mile-fund1.html
+
+### Primary document verification
+OEB EB-2026-0164, filed October 7, 2026, Exhibit B-2-1 section 2.1 page 28, lines 29–31 (PDF page 188), visually rechecked: proposed $95m over 2028–2032 explicitly applies to station works necessary for connecting the 230 kV line. Page 29 cross-references TSP 2.12 T-SS-10. Summary portfolio table identifies it as System Service Investment T-SS-10; no itemized equipment schedule located. https://www.rds.oeb.ca/CMWebDrawer/Record/967524/File/document#page=188
+
+### Commercial gap audit
+- Consultant and prime contractor: targeted searches with engineering, EA, WSP, Stantec, Dillon, tender and award terms did not establish project-specific appointments. Results concerning Greenstone Mine and Waasigan are separate and must not be imported.
+- Project-specific procurement and bidder list: no publicly verified tender ID or award found. Hydro One private Ariba sourcing inaccessible.
+- Detailed station BOM: T-SS-10 identified but detailed investment sheet not retrieved; do not claim exact ratings or quantities.
+- Partnership execution: official sources establish consortium and equity opportunity; actual executed equity transaction not established. A public professional-network search result suggests negotiations, but the post date/context was not verified; do not treat it as proof.
+- Hydro One project page direct retrieval again returned a maintenance notice; search-index content is not equivalent to full source retrieval. ConstructConnect project listing 6270703 describes a summer 2027 draft EA target and proposed Geraldton transformer station and Nipigon Bay/Aroland switching stations; secondary evidence, not a tender or final design. https://projects.constructconnect.com/details/7416927-greenstone-transmission-line%26find_loc%3D-P0L-1B0
+- Status: researched, further commercial verification required. Do not certify exhaustive completion or publish unknown items as confirmed. Review C051–C053 for the same evidence gaps before treating the research batch as commercially verified.
