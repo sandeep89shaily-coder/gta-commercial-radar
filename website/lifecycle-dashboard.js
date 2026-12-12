@@ -117,10 +117,10 @@
     const [search,industry,location,stage,sort] = inputs.map(i => i.value);
     const query = normalize(search);
     const words = query.split(/\s+/).filter(Boolean);
-    const relevance = c => !query ? 0 : normalize(c.dataset.projectId) === query ? 4 : titleText(c) === query ? 3 : titleText(c).includes(query) ? 2 : words.every(w => titleText(c).includes(w)) ? 1 : 0;
+    const relevance = c => !query ? 0 : (normalize(c.dataset.projectId) === query || normalize(c.dataset.dossierId) === query) ? 4 : titleText(c) === query ? 3 : titleText(c).includes(query) ? 2 : words.every(w => titleText(c).includes(w)) ? 1 : 0;
     selected = cards.filter(c => {
       const d=c.dataset;
-      return (!industry||d.industry===industry)&&(!location||d.location===location)&&(!stage||(stage==="Detailed research"?d.detailed==="true":d.stage===stage))&&words.every(w=>searchable.get(c).includes(w));
+      return (!industry||d.industry===industry||d.dossierIndustry===industry)&&(!location||d.location===location)&&(!stage||(stage==="Detailed research"?d.detailed==="true":d.stage===stage))&&words.every(w=>searchable.get(c).includes(w));
     });
     const now = Date.now();
     const active = c => fresh(c.dataset.publicationKind,c.dataset.publicationAt,now);
