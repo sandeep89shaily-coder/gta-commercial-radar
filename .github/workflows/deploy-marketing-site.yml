@@ -13,6 +13,7 @@ on:
     paths:
       - 'website/index.html'
       - 'website/original-50-projects.html'
+      - 'website/original-50/**'
       - 'website/app.js'
       - 'website/styles.css'
       - 'website/premium.css'
@@ -63,6 +64,8 @@ jobs:
       - name: Assemble public assets without the local editorial publisher
         run: |
           mkdir -p _site/data
+          mkdir -p _site/original-50
+          cp website/original-50/*.html _site/original-50/
           cp website/index.html website/original-50-projects.html website/styles.css website/premium.css website/app.js website/analytics.js _site/
           test -s _site/analytics.js
           cp website/opportunities.html website/opportunities.css website/premium-opportunities.css website/opportunities.js _site/
