@@ -1,0 +1,12 @@
+# C062 LC-194 — December 12 2026
+NWMO owner; Ignace/Wabigoon Lake Ojibway Nation selected Nov 28 2024. Owner cost page https://www.nwmo.ca/Who-we-are/Funding/Project-Costs gives CAD4.5bn construction in 2020 dollars and CAD12bn lifecycle funding from 2026 in 2026 present value; different bases, not additive. Update in development. No award prices or actual cumulative expenditure verified.
+## Awards
+May 12 2025 integrated project delivery selections: WSP architectural/engineering; Kiewit above-ground construction planning; Hatch mining engineering and nuclear facilities design; Thyssen Mining underground construction planning; Kinectrics nuclear management and QA advice. Construction conditional on approvals. https://www.nwmo.ca/en/news/the-nwmo-chooses-vendors-to-design-and-plan-canadas-dgr
+## Near-term commercial lead
+Separate CAD50m Ignace Centre of Expertise, 55,000 sqft, 160–200 employees. CIMA+ prime consultant selected Aug 14 2025 with Unity Design Studio, i4architecture, Warrior Engineering, Turner & Townsend, Woodland Heritage Northwest, Scatliff + Miller + Murray. CIMA+ owner engineering representative and procurement support. Aug 11 2026 construction RFP announced, closed Sep 10, anticipated award early Jan 2027, construction early 2027. Local proximity preference. Potential building HVAC, electrical, plumbing, finishes, landscaping, O&M (inferred packages not open tenders). Sources https://www.nwmo.ca/en/News/NWMO-awards-design-contract-for-Ignace-Centre-of-Expertise and https://www.nwmo.ca/en/News/The-NWMO-seeks-construction-firm-for-Centre-of-Expertise
+## Schedule
+IAAC 88774 initial description Jan 5 2026; review panel referral Mar 23; impact assessment commencement June 26; tailored guidelines July 3; engagement report Oct 16. Impact statement underway. Hearings 2029, decision/site preparation licence 2030, repository construction 2033 estimated. Indigenous-led approval also required. https://iaac-aeic.gc.ca/050/evaluations/proj/88774?culture=en-CA and https://www.nwmo.ca/regulatory-process
+## Contacts
+NWMO contactus@nwmo.ca 416-934-9814 / 866-249-6966 general contact. Laurie Swami CEO (2025 announcement), Chris Boyle VP chief engineer (2025 announcement), Christina Van Drunen VP operations (Aug 2026). Not verified buyers. 
+## Gaps
+Current procurement portal, actual expenditures, individual award values, Centre award status and non-sensitive building equipment schedules require targeted follow-up. No outreach or deployment. No sensitive nuclear facility design details collected.
