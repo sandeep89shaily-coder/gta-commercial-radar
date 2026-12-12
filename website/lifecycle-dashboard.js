@@ -142,7 +142,7 @@
     const published = selected.filter(c=>c.dataset.kind==="published").length;
     const tracked = selected.filter(c=>c.dataset.kind==="tracking").length;
     const dossiers = selected.filter(c=>c.dataset.detailed==="true").length;
-    el("lc-count").textContent = selected.length + " project listings match · " + dossiers + " with detailed research · " + tracked + " tracking only";
+    el("lc-count").textContent = published + " published research records match · " + dossiers + " with detailed research · " + tracked + " tracking only";
     el("lc-empty").hidden=selected.length!==0;
     grid.hidden=view==="map";
     grid.classList.toggle("lc-list",view==="list");
