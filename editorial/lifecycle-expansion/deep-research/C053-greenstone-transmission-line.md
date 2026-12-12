@@ -181,7 +181,7 @@ Total of these six listed agreements: CAD 300,000. These are community engagemen
 
 Sources:
 - https://www.canada.ca/en/campaign/critical-minerals-in-canada/federal-support-for-critical-mineral-projects-and-value-chains/first-and-last-mile-fund.html
-- https://www.canada.ca/en/campaign/critical-minerals-in-canada/federal-support-for-critical-mineral-projects-and-value-chains/first-and-last-mile-fund1.html
+- https://www.canada.ca/en/campaign/critical-minerals-in-canada/federal-support-for-critical-mineral-projects-and-value-chains/critical-minerals-infrastructure-fund1.html
 
 ### Primary document verification
 OEB EB-2026-0164, filed October 7, 2026, Exhibit B-2-1 section 2.1 page 28, lines 29–31 (PDF page 188), visually rechecked: proposed $95m over 2028–2032 explicitly applies to station works necessary for connecting the 230 kV line. Page 29 cross-references TSP 2.12 T-SS-10. Summary portfolio table identifies it as System Service Investment T-SS-10; no itemized equipment schedule located. https://www.rds.oeb.ca/CMWebDrawer/Record/967524/File/document#page=188
@@ -193,3 +193,18 @@ OEB EB-2026-0164, filed October 7, 2026, Exhibit B-2-1 section 2.1 page 28, line
 - Partnership execution: official sources establish consortium and equity opportunity; actual executed equity transaction not established. A public professional-network search result suggests negotiations, but the post date/context was not verified; do not treat it as proof.
 - Hydro One project page direct retrieval again returned a maintenance notice; search-index content is not equivalent to full source retrieval. ConstructConnect project listing 6270703 describes a summer 2027 draft EA target and proposed Geraldton transformer station and Nipigon Bay/Aroland switching stations; secondary evidence, not a tender or final design. https://projects.constructconnect.com/details/7416927-greenstone-transmission-line%26find_loc%3D-P0L-1B0
 - Status: researched, further commercial verification required. Do not certify exhaustive completion or publish unknown items as confirmed. Review C051–C053 for the same evidence gaps before treating the research batch as commercially verified.
+
+
+## 12. Third-pass evidence reconciliation — December 12, 2026
+
+Federal agreement records independently reconfirm six $50,000 awards (aggregate $300,000) for community engagement and partnership development; the two program listings duplicate the same funding and must not be added together. The January 2026 federal backgrounder also confirms the grant purpose; this funding is not evidence of construction procurement. These records correct the alternate source URL in section 11:
+- https://www.canada.ca/en/campaign/critical-minerals-in-canada/federal-support-for-critical-mineral-projects-and-value-chains/first-and-last-mile-fund.html
+- https://www.canada.ca/en/campaign/critical-minerals-in-canada/federal-support-for-critical-mineral-projects-and-value-chains/critical-minerals-infrastructure-fund1.html
+- https://www.canada.ca/en/natural-resources-canada/news/2026/01/backgrounder-strengthening-indigenous-participation-in-critical-minerals-development.html
+
+OEB EB-2026-0164 Exhibit B-2-1 section 2.1 p.28, PDF page 188 visually verified again: $95m proposed station work over 2028–32; T-SS-10 detailed investment sheet remains to be obtained. Do not attribute the separately reported $1,272.7m Northern Ontario reinforcement portfolio to Greenstone. The OEB priority projects page explicitly states that budget, schedule and risk reporting may be required by the regulator. Seek those specific reports rather than relying only on general press announcements. Hydro One 2024 sustainability report's indexed excerpt identifies six communities involved in earlier Greenstone planning; later Jan 2026 announcement identifies seven. Do not equate either historical grouping with executed equity ownership.
+- https://www.rds.oeb.ca/CMWebDrawer/Record/967524/File/document#page=188
+- https://www.oeb.ca/industry/policy-initiatives-and-consultations/priority-transmission-projects
+- https://www.hydroone.com/Sustainability/Documents/CSR_2024/HydroOne_CSR_2024.pdf#page=21 (indexed excerpt only)
+
+Specific ECI/EPC, EA consultant, named buyer and project award searches did not produce an attributable record. Exclude unrelated Greenstone mine, construction firms with similar names, and other Hydro One transmission awards. Private Ariba and supplier purchasing records remain inaccessible. No direct enquiry made. Commercial completion remains open; no new unique project counted.
