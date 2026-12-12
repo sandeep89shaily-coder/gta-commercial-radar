@@ -14,7 +14,7 @@ The proposed first single-circuit 500 kV overhead transmission line connects Han
 |---|---|
 | Formal estimate | TBD in Hydro One Inc. Q3 MD&A, p.7, first line |
 | Capital cost to date | CAD 9 million at September 30, 2026 |
-| Media estimate | CAD 1.6 billion reported by Sudbury.com / Northern Ontario Business in late November/early December; not an approved baseline |
+| Primary planning estimate | CAD 1.4–1.6 billion, IESO September 2025 plan p.11; not an approved baseline; $1.6 billion also reported in media. See second-pass section. |
 | Corporate schedule | In-service date TBD in Q3 table, footnote 6 says scope/timing under review and IESO target 2032 |
 | Public project schedule | 2029 construction, 2032 energization; subject to change |
 | Awarded or unspent package value | Not established; do not subtract capital-to-date from media estimate |
@@ -126,3 +126,23 @@ S13 Hydro One supplier pre-award FAQ: https://www.hydroone.com/supportcentre_/Pa
 
 ## 11. Editorial disposition
 Research draft saved for review. Public facts and potential supplier needs distinguished; no verified open procurement asserted. Publication into the existing unified directory should occur after batch review without adding a separate directory. Source document for November route notice linked from owner page was not directly retrievable; midpoint claim cross-checked against municipal notice. Additional evidence needed on consultant contracts, procurement packages, and exact technical scope. No live public dossier deployment claimed.
+
+
+## 12. Second-pass commercial verification — December 12, 2026
+
+**Correction to earlier cost evidence:** IESO's September 25, 2025 North-South Transmission Reinforcement Plan p.11 (PDF page 12, visually inspected) estimates $1.4–$1.6 billion for a new 500 kV series-compensated single circuit; estimate uncertainty stated as −30% to +100%. Earlier planning length was approximately 270 km; subsequent public consultation states approximately 300 km. This is a primary planning estimate, not a current approved budget. Hydro One Q3 2026 still reports TBD and $9m cumulative costs.
+
+IESO p.49 Table 9.11 separately compares an uncompensated line at $1.3–$1.5bn and an incremental $75m for series compensation. The latter is a planning cost, not an awarded or open procurement package; do not add it to the p.11 compensated-line estimate. Page 12 anticipates 1,500 MW additional northward and 1,000 MW southward transfer capability for one new circuit. These are system transfer improvements, not individual equipment ratings. Specialist potential requirements now include series capacitor banks and associated protection, bypass switching, controls and commissioning, subject to final engineering. No confirmed vendor, rating or quantity.
+
+October 7, 2026 rate filing EB-2026-0164 Exhibit B-2-1 section 2.1 p.28 (visually checked) includes Hanmer–Essa in a proposed $1,272.7m Northern Ontario transmission reinforcement portfolio for 2028–32. This amount includes other projects and is not C051's project budget or an incremental amount to add to the IESO estimate. TSP 2.12 T-SS-11 is the next detailed cost target. No project-specific allocation established.
+
+December 2026 Georgian Bay Mnidoo Gamii Biosphere statement directs public submissions to a Dillon project routing map. This strengthens the evidence that Dillon is associated with the consultation mapping function, but does not establish its legal engagement, scope, contract value or prime consultant status. Targeted exact-name searches with Dillon/WSP/Stantec, engineering, ECI, tender and awards terms and the OEB current major applications / priority-project records did not establish a project-specific award or construction decision. Owner private Ariba events, subcontractor lists and procurement managers remain unverified; no direct enquiry has been sent. Obtain the regulator's required budget/timing/risk progress reports and named supplier evidence before certifying commercial completion.
+
+Sources:
+- https://www.ieso.ca/-/media/Files/IESO/Document-Library/engage/bulk-planning/nobp-north-south-transmission-reinforcement-plan.pdf (pp.11–12,49)
+- https://www.rds.oeb.ca/CMWebDrawer/Record/967524/File/document#page=188
+- https://georgianbaybiosphere.com/transmission-line-statement/
+- https://www.oeb.ca/industry/policy-initiatives-and-consultations/priority-transmission-projects
+- https://www.springwater.ca/news/posts/have-your-say-on-hydro-one-s-proposed-sudbury-to-barrie-transmission-line/
+
+Status: reviewed again; material primary cost and engineering evidence added, contractor identity/awards and equipment quantities unresolved. Not certified exhaustive.
