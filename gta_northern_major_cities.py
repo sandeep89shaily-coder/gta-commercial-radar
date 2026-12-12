@@ -376,6 +376,18 @@ def _sudbury_official_notice_documents(markup):
     return result
 
 
+def _nb_notice_url(url):
+    # Both municipal detail routes are in use. Exclude the listing itself,
+    # unrelated pages, query-only pagination and external hosts.
+    if not any(_safe_url(url, "northbay.ca", prefix) for prefix in
+               ("/public-notices/", "/city-government/media-room/public-notices/")):
+        return False
+    p = urlsplit(url)
+    if p.query:
+        return False
+    return p.path.rstrip("/") not in ("/public-notices", "/city-government/media-room/public-notices")
+
+
 def _nb_links(markup):
     soup = BeautifulSoup(markup, "html.parser")
     main = soup.find("main") or soup
@@ -384,8 +396,7 @@ def _nb_links(markup):
         text = _clean(a.get_text(" ", strip=True))
         url = urljoin(NORTH_BAY, a["href"])
         p = urlsplit(url)
-        if (not _safe_url(url,"northbay.ca","/public-notices/")
-                or p.path.rstrip("/") == "/public-notices"
+        if (not _nb_notice_url(url)
                 or not NB_RELEVANT.search(text + " " + p.path.replace("-", " "))
                 or url in seen):
             continue
@@ -397,7 +408,7 @@ def _nb_links(markup):
 
 
 def _nb_detail(markup, url):
-    if not _safe_url(url, "northbay.ca", "/public-notices/"):
+    if not _nb_notice_url(url):
         raise ValueError("NORTH_BAY_OFFICIAL_HOST_ONLY")
     soup = BeautifulSoup(markup, "html.parser")
     main = soup.find("main") or soup
@@ -518,12 +529,19 @@ def run(results, *, today=None, html_fetch=None, json_fetch=None):
     nb = {"city":"North Bay","lane":"PUBLIC_PLANNING_NOTICES",
           "source":NORTH_BAY,"records":0,"status":"SOURCE_HELD",
           "notices_examined":0,"detail_errors":[],
-          "policy_notices_excluded":0}
+          "policy_notices_excluded":0,"index_errors":[],"index_pages_fetched":0}
     try:
         links = []
-        for pg in range(1,MAX_NB_PAGES+1):
-            page = NORTH_BAY+"?page="+str(pg)
-            links.extend(_nb_links(fetch_html(page)))
+        # The first listing is the canonical URL without a page parameter;
+        # the actual pagination is zero-based. A failed later page must not
+        # discard the notices already retrieved from earlier pages.
+        for pg in range(MAX_NB_PAGES):
+            page = NORTH_BAY if pg==0 else NORTH_BAY+"?page="+str(pg)
+            try:
+                links.extend(_nb_links(fetch_html(page)))
+                nb["index_pages_fetched"]+=1
+            except Exception as exc:
+                nb["index_errors"].append({"url":page,"error":type(exc).__name__+":"+str(exc)[:150]})
         unique = list(dict(links).items())[:MAX_NB_DETAILS]
         for url,_ in unique:
             try:
@@ -540,7 +558,8 @@ def run(results, *, today=None, html_fetch=None, json_fetch=None):
                 nb["detail_errors"].append({"url":url,"error":
                     type(exc).__name__+":"+str(exc)[:150]})
             nb["notices_examined"]+=1
-        nb["status"]=("PARTIAL_NOTICE_SOURCE" if nb["detail_errors"] else
+        nb["status"]=("SOURCE_HELD" if not nb["index_pages_fetched"] else
+            "PARTIAL_NOTICE_SOURCE" if nb["detail_errors"] or nb["index_errors"] else
             "PUBLIC_NOTICES_WITH_PROJECT_CONTENT_REVIEW_ONLY" if nb["records"] else
             "NO_EXACT_PLANNING_NOTICES_DISCOVERED")
     except Exception as exc:
