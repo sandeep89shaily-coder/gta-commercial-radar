@@ -249,7 +249,7 @@ Primary and project-owner sources are prioritized. The following source list is 
 5. **Hydro One Q1 2026 MD&A (SEC-hosted filing).** Holt at C$137M estimate and C$31M capital cost to date at March 31, 2026.  
    https://www.sec.gov/Archives/edgar/data/1114445/000111444526000005/a2026q1hoimda.htm
 6. **Hydro One Q2 2026 results / MD&A.** Holt at C$137M estimate and C$47M capital cost to date at June 30, 2026.  
-   https://www.marketscreener.com/news/hydro-one-2q26-results-ce7859d8da8af12c/
+   https://www.sec.gov/Archives/edgar/data/1114445/000111444526000011/a2026q2hoimda.htm
 
 ### IESO and OPG — system need and nuclear interface
 7. **IESO, Connection Approach for Ontario's First Small Modular Nuclear Reactors (February 15, 2024).** Connection approach, revised connection point and switching-station requirement.  
