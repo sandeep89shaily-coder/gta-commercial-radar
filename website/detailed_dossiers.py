@@ -1,0 +1,116 @@
+"""Format the already-public C001-C050 dossiers and expose their directory metadata."""
+import html
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+
+
+def inline(text):
+    # Escape all source text; only http(s) links and simple bold are generated.
+    parts = re.split(r'(https?://[^\s<>]+)', text)
+    out = []
+    for i, part in enumerate(parts):
+        if i % 2:
+            url = part.rstrip('.,;:)]')
+            out.append('<a href="' + html.escape(url, quote=True) + '" rel="noopener noreferrer">' + html.escape(url) + '</a>' + html.escape(part[len(url):]))
+        else:
+            out.append(re.sub(r'\*\*([^*]+)\*\*', r'<strong>\1</strong>', html.escape(part)))
+    return ''.join(out)
+
+
+def sections(markdown):
+    result, title, lines = [], "Research overview", []
+    for line in markdown.splitlines():
+        if line.startswith("# "):
+            continue
+        if re.match(r'^#{2,6}\s+', line):
+            if any(x.strip() for x in lines):
+                result.append((title, lines))
+            title, lines = re.sub(r'^#{2,6}\s+', '', line), []
+        else:
+            lines.append(line)
+    if any(x.strip() for x in lines):
+        result.append((title, lines))
+    return result
+
+
+def render_lines(lines):
+    out, i = [], 0
+    while i < len(lines):
+        line = lines[i].strip()
+        if not line or line in ("---", "***"):
+            i += 1
+            continue
+        if line.startswith("|"):
+            rows = []
+            while i < len(lines) and lines[i].strip().startswith("|"):
+                rows.append([x.strip() for x in lines[i].strip().strip("|").split("|")])
+                i += 1
+            if len(rows) > 1 and all(re.fullmatch(r':?-{2,}:?', x) for x in rows[1]):
+                rows.pop(1)
+            head = ''.join('<th scope="col">' + inline(x) + '</th>' for x in rows[0])
+            body = ''.join('<tr>' + ''.join('<td>' + inline(x) + '</td>' for x in row) + '</tr>' for row in rows[1:])
+            out.append('<div class="dossier-table"><table><thead><tr>' + head + '</tr></thead><tbody>' + body + '</tbody></table></div>')
+            continue
+        match = re.match(r'^([-*+]|\d+\.)\s+(.*)', line)
+        if match:
+            tag = "ol" if match.group(1).endswith(".") else "ul"
+            bullets = []
+            while i < len(lines):
+                m = re.match(r'^([-*+]|\d+\.)\s+(.*)', lines[i].strip())
+                if not m or ("ol" if m.group(1).endswith(".") else "ul") != tag:
+                    break
+                bullets.append('<li>' + inline(m.group(2)) + '</li>')
+                i += 1
+            out.append('<' + tag + '>' + ''.join(bullets) + '</' + tag + '>')
+            continue
+        if line.startswith(">"):
+            out.append('<blockquote>' + inline(line.lstrip("> ")) + '</blockquote>')
+        else:
+            out.append('<p>' + inline(line) + '</p>')
+        i += 1
+    return ''.join(out)
+
+
+def load_dossiers(root=ROOT):
+    index = root / "original-50-projects.html"
+    if not index.is_file():
+        return []
+    pattern = r'<tr><td>(C\d{3})</td><td><strong>(.*?)</strong></td><td>(.*?)</td><td><a href="\./(original-50/[a-z0-9-]+\.html)">'
+    result = []
+    for pid, title, sector, path in re.findall(pattern, index.read_text(encoding="utf-8")):
+        source = (root / path).read_text(encoding="utf-8")
+        match = re.search(r'<article class="profile">(.*?)</article>', source, re.S)
+        if not match:
+            raise ValueError("Missing dossier body: " + path)
+        markdown = html.unescape(match.group(1))
+        result.append(dict(id=pid, title=html.unescape(title), sector=html.unescape(sector), path=path, markdown=markdown))
+    if len(result) != 50 or len({r["id"] for r in result}) != 50:
+        raise ValueError("Expected 50 distinct published dossier IDs")
+    return result
+
+
+def render_profile(r):
+    esc = html.escape
+    parts = sections(r["markdown"])
+    toc = ''.join(f'<li><a href="#section-{i}">{esc(title)}</a></li>' for i,(title,_) in enumerate(parts,1))
+    body = ''.join(f'<section class="seo-card" id="section-{i}"><h2>{esc(title)}</h2>{render_lines(lines)}</section>' for i,(title,lines) in enumerate(parts,1))
+    return ('<style>.dossier-table{overflow-x:auto;margin:1rem 0}.dossier-table table{border-collapse:collapse;width:100%;font-size:.92rem}.dossier-table th,.dossier-table td{border:1px solid #bdcad3;padding:.65rem;text-align:left;vertical-align:top}.dossier-table th{background:#e8eef3;color:#18334a}.seo-card{margin-bottom:1rem;overflow-wrap:anywhere}.seo-card p,.seo-card li{line-height:1.65}</style>'
+            f'<p class="seo-eyebrow">ONTARIO PROJECT LIFECYCLE RESEARCH · {esc(r["id"])}</p><h1>{esc(r["title"])}</h1><p class="seo-lead">{esc(r["sector"])} · Detailed research dossier</p>'
+            '<p class="seo-notice">Dated research, not a confirmed open procurement. Candidate identifiers and evidence limitations are preserved.</p>'
+            '<p><a href="/project-lifecycles.html">Back to project lifecycle directory</a></p>'
+            '<nav class="seo-card" aria-label="Contents"><h2>Project research contents</h2><ul>' + toc + '</ul></nav>' + body)
+
+
+def render_card(r):
+    esc = html.escape
+    search = " ".join((r["id"], r["title"], r["sector"], r["markdown"]))
+    topics = " · ".join(title for title,_ in sections(r["markdown"]) if title != "Research overview")
+    href = "/" + r["path"]
+    return (f'<article class="lc-card" data-kind="dossier" data-project-id="{esc(r["id"])}" data-industry="{esc(r["sector"])}" '
+            f'data-location="Ontario" data-stage="Detailed research" data-date="" data-name="{esc(r["title"])}" data-value="-1" '
+            f'data-search="{esc(search)}" data-href="{esc(href)}">'
+            f'<div class="lc-card-top"><span>{esc(r["id"])}</span><span class="lc-chip">Detailed research</span></div>'
+            f'<h3><a href="{esc(href)}">{esc(r["title"])}</a></h3><p class="lc-location">Ontario · {esc(r["sector"])}</p>'
+            f'<p class="lc-summary">{esc(topics)}</p><a class="lc-action" href="{esc(href)}">View detailed project profile →</a></article>')
