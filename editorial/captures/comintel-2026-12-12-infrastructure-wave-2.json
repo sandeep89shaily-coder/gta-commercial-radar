@@ -1,0 +1,106 @@
+{
+  "capture_type": "Independent factual review of original government notices, corporate release and public professional contact channels; no source documents reproduced.",
+  "captured_at": "2026-12-12T14:43:04.550Z",
+  "records": [
+    {
+      "record_id": "ontario-ero:026-0271",
+      "source_url": "https://ero.ontario.ca/notice/026-0271",
+      "observations": "MECP granted a sewage ECA for Stinson powerhouse spill containment. The decision specifies an oil/water separator and an oil storage tank equipped with level sensors and alarms; treated discharge passes to the Wanapitei River through the tailrace. The March proposal listed the separator but did not specify the tank and instrumentation. Approval does not establish construction status or an open order.",
+      "reviewed_claims": {
+        "source_url": "https://ero.ontario.ca/notice/026-0271",
+        "source_project_id": "ERO 026-0271 / 1000408520",
+        "address": "333 Stinson Hydro Road, Sudbury",
+        "scope": "MECP granted a sewage ECA for Stinson powerhouse spill containment. The decision specifies an oil/water separator and an oil storage tank equipped with level sensors and alarms; treated discharge passes to the Wanapitei River through the tailrace. The March proposal listed the separator but did not specify the tank and instrumentation. Approval does not establish construction status or an open order.",
+        "source_date": "2026-12-11",
+        "date_basis": "Decision posted December 11; March 13 original proposal is retained separately on the same notice.",
+        "stage": "Environmental compliance approval granted; procurement status unknown",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.opg.com/suppliers/",
+      "related_source_urls": []
+    },
+    {
+      "record_id": "ontario-newsroom:1008380",
+      "source_url": "https://news.ontario.ca/en/release/1008380/ontario_beginning_work_to_expand_qew_from_burlington_skyway_to_st_catharines",
+      "observations": "AECOM Canada ULC was selected for preliminary design and environmental assessment covering roughly 45 km of highway. Study expected to take about four years; plan includes an HOV lane each direction and potential additional general traffic lane if supported by analysis. Separate construction procurement, timing and budget not established.",
+      "reviewed_claims": {
+        "source_url": "https://news.ontario.ca/en/release/1008380/ontario_beginning_work_to_expand_qew_from_burlington_skyway_to_st_catharines",
+        "source_project_id": "Ontario announcement 1008380",
+        "address": "QEW corridor, Burlington Skyway to Highway 406",
+        "scope": "AECOM Canada ULC was selected for preliminary design and environmental assessment covering roughly 45 km of highway. Study expected to take about four years; plan includes an HOV lane each direction and potential additional general traffic lane if supported by analysis. Separate construction procurement, timing and budget not established.",
+        "source_date": "2026-12-08",
+        "date_basis": "Original provincial announcement December 8; local municipal corroboration December 9 and trade report December 11.",
+        "stage": "Preliminary design and environmental assessment awarded; future construction unverified",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://aecom.com/en-ca/contact-us/",
+      "related_source_urls": [
+        "https://www.grimsby.ca/news/post/town-of-grimsby-welcomes-next-steps-in-qew-expansion/"
+      ]
+    },
+    {
+      "record_id": "ontario-newsroom:1008391",
+      "source_url": "https://news.ontario.ca/en/release/1008391/ontario-completes-track-installation-and-elevated-guideway-construction-for-hazel-mccallion-line",
+      "observations": "Track installation and elevated guideway are complete along the base 18 km route; 12 of 14 substations powered, 17 platform bases finished and vehicle tests underway. Port Credit interior works continue; separate Brampton extension ground-condition assessment has started. No new unawarded electrical, commissioning or maintenance package verified.",
+      "reviewed_claims": {
+        "source_url": "https://news.ontario.ca/en/release/1008391/ontario-completes-track-installation-and-elevated-guideway-construction-for-hazel-mccallion-line",
+        "source_project_id": "Ontario announcement 1008391",
+        "address": "Port Credit GO to Brampton Gateway Terminal, Hurontario corridor",
+        "scope": "Track installation and elevated guideway are complete along the base 18 km route; 12 of 14 substations powered, 17 platform bases finished and vehicle tests underway. Port Credit interior works continue; separate Brampton extension ground-condition assessment has started. No new unawarded electrical, commissioning or maintenance package verified.",
+        "source_date": "2026-12-11",
+        "date_basis": "Provincial announcement December 11; Metrolinx FAQ and provincial stakeholder backgrounder corroborate project scope.",
+        "stage": "Construction milestone completed; vehicle testing underway",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.metrolinx.com/en/projects-and-programs/hazel-mccallion-lrt/faqs",
+      "related_source_urls": [
+        "https://andreampp.com/ontario-completes-track-installation-and-elevated-guideway-construction-for-hazel-mccallion-line/"
+      ]
+    },
+    {
+      "record_id": "lifecycle:LC-165",
+      "source_url": "https://news.ontario.ca/en/backgrounder/1008396/ontario-awards-10-contracts-to-southwestern-manufacturers-to-build-g7-s-first-small-modular-reactor",
+      "observations": "Ontario announced ten contracts to nine southwestern suppliers: Dean Marine ($110M water intake marine works), ATS ($28.7M robotic plate welding), Aecon–Six Nations ($21M utility corridor), Salit Steel ($10M total rebar cages), BOS Innovations ($9.2M stud welding), ATCO ($1.9M temporary modular facilities), Price Schonstrom ($1M sump pits), plus Thermon and Niagara Energy Products packages without individual disclosed values. Earlier 304-tonne containment installation on December 1 remains recorded. No new available subcontract verified.",
+      "reviewed_claims": {
+        "source_url": "https://news.ontario.ca/en/backgrounder/1008396/ontario-awards-10-contracts-to-southwestern-manufacturers-to-build-g7-s-first-small-modular-reactor",
+        "source_project_id": "LC-165",
+        "address": "Darlington new nuclear site, Clarington",
+        "scope": "Ontario announced ten contracts to nine southwestern suppliers: Dean Marine ($110M water intake marine works), ATS ($28.7M robotic plate welding), Aecon–Six Nations ($21M utility corridor), Salit Steel ($10M total rebar cages), BOS Innovations ($9.2M stud welding), ATCO ($1.9M temporary modular facilities), Price Schonstrom ($1M sump pits), plus Thermon and Niagara Energy Products packages without individual disclosed values. Earlier 304-tonne containment installation on December 1 remains recorded. No new available subcontract verified.",
+        "source_date": "2026-12-11",
+        "date_basis": "December 11 provincial award announcement; prior December 1 construction milestone retained as historical context.",
+        "stage": "Under construction; ten awarded packages announced; licensing underway",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.opg.com/suppliers/",
+      "related_source_urls": [
+        "https://news.ontario.ca/en/release/1008397/ontario-awards-contracts-to-southwestern-ontario-manufacturers-to-build-g7s-first-small-modular-reactor",
+        "https://canada.constructconnect.com/dcn/news/infrastructure/2026/12/opg-announces-another-smr-milestone-as-project-budget-and-timelines-shift"
+      ]
+    },
+    {
+      "record_id": "lifecycle:LC-230",
+      "source_url": "https://news.ontario.ca/en/release/1008397/ontario-awards-contracts-to-southwestern-ontario-manufacturers-to-build-g7s-first-small-modular-reactor",
+      "observations": "Ontario reconfirmed BWXT Cambridge's completed $80M expansion December 11, adding 55,000 sq ft (BWXT November 12 announcement). BWXT reports manufacturing 48 replacement steam generators for Pickering refurbishment and the Darlington SMR reactor pressure vessel; Westinghouse November 23 demonstration-piece orders are separate qualification work. No newly available equipment order identified.",
+      "reviewed_claims": {
+        "source_url": "https://news.ontario.ca/en/release/1008397/ontario-awards-contracts-to-southwestern-ontario-manufacturers-to-build-g7s-first-small-modular-reactor",
+        "source_project_id": "LC-230 / BWXT Cambridge manufacturing expansion",
+        "address": "581 Coronation Boulevard, Cambridge",
+        "scope": "Ontario reconfirmed BWXT Cambridge's completed $80M expansion December 11, adding 55,000 sq ft (BWXT November 12 announcement). BWXT reports manufacturing 48 replacement steam generators for Pickering refurbishment and the Darlington SMR reactor pressure vessel; Westinghouse November 23 demonstration-piece orders are separate qualification work. No newly available equipment order identified.",
+        "source_date": "2026-12-11",
+        "date_basis": "December 11 government reconfirmation; BWXT first announced expansion completion November 12 and qualification award November 23.",
+        "stage": "Facility expansion completed; manufacturing qualification underway",
+        "buyer_verified": false,
+        "open_supplier_package_verified": false
+      },
+      "contact_source_url": "https://www.bwxt.com/who-we-are/locations/",
+      "related_source_urls": [
+        "https://investors.bwxt.com/news-releases/news-release-details/bwxt-completes-cambridge-facility-expansion-prepares-future",
+        "https://info.westinghousenuclear.com/en-ca/news-insights/westinghouse-canada-awards-bwxt-ap1000-manufacturing-qualification-contracts"
+      ]
+    }
+  ]
+}
