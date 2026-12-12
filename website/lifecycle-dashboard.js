@@ -136,7 +136,8 @@
     selected.forEach(c=>grid.appendChild(c));
     const published = selected.filter(c=>c.dataset.kind==="published").length;
     const tracked = selected.filter(c=>c.dataset.kind==="tracking").length;
-    el("lc-count").textContent = published + " published briefs · " + tracked + " tracked entries match";
+    const dossiers = selected.filter(c=>c.dataset.kind==="dossier").length;
+    el("lc-count").textContent = published + " published briefs · " + dossiers + " detailed dossiers · " + tracked + " tracked entries match";
     el("lc-empty").hidden=selected.length!==0;
     grid.hidden=view==="map";
     grid.classList.toggle("lc-list",view==="list");

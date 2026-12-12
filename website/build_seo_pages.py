@@ -12,6 +12,7 @@ from xml.etree.ElementTree import Element, SubElement, ElementTree
 from validate_public_feed import validate_publication, select_live_rows
 from evergreen_guides import GUIDES
 from project_archive import project_rows
+from detailed_dossiers import load_dossiers, render_profile, render_card
 
 ROOT = Path(__file__).resolve().parent
 BASE = "https://comintel.ca/"
@@ -395,11 +396,11 @@ def lifecycle_publication_events(path, items, public_ids):
             href=BASE + project_path(eligible[event["record_id"]])) for event in latest.values()}
 
 
-def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=None, master_stats=None, publication_events=None):
+def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=None, master_stats=None, publication_events=None, dossiers=()):
     items = lifecycle_items(rows)
     public_ids = public_ids or {}
     publication_events = publication_events or {}
-    if not items and not tracking:
+    if not items and not tracking and not dossiers:
         return "<p>No project records available yet.</p>"
     today = today or dt.datetime.now(ZoneInfo("America/Toronto")).date()
     recent = sum(0 <= (today - dt.date.fromisoformat(r["source_date"])).days <= 6 for r in items)
@@ -414,12 +415,12 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
                           'Published briefs can include several milestones for a project; '
                           'the remaining identity-only entries are shown separately.</p>')
     controls = f'''<section class="lc-dashboard" aria-label="Project directory">{master_summary}
-      <div class="lc-stats"><div><strong>{len(tracking)}</strong><span>Tracked register entries</span></div><div><strong>{len(items)}</strong><span>Published project briefs</span></div><div><strong>{recent}</strong><span>Published briefs with milestones in the last 7 days</span></div></div><p class="lc-note">Search covers the entire tracking register and published briefs. Tracking-only entries have not passed detailed publication review. These counts may overlap and are not a unique-project total.</p>
+      <div class="lc-stats"><div><strong>{len(tracking)}</strong><span>Tracked register entries</span></div><div><strong>{len(items)}</strong><span>Published project briefs</span></div><div><strong>{len(dossiers)}</strong><span>Detailed research dossiers</span></div><div><strong>{recent}</strong><span>Published briefs with milestones in the last 7 days</span></div></div><p class="lc-note">Search covers the entire tracking register and published briefs. Tracking-only entries have not passed detailed publication review. Detailed dossiers retain candidate IDs and may overlap existing project records. These counts are not a unique-project total.</p>
       <div class="lc-controls"><label>Search<input id="lc-search" type="search" placeholder="Company, project, equipment…"></label>
-      <label>Industry<select id="lc-industry">{options([lifecycle_industry(r) for r in items] + (["Unclassified"] if tracking else []),"All industries")}</select></label>
-      <label>Location<select id="lc-location">{options([r["city"] for r in items] + [r["location"] for r in tracking],"All Ontario")}</select></label>
-      <label>Stage<select id="lc-stage">{options([lifecycle_stage(r) for r in items] + (["Tracking / verification pending"] if tracking else []),"All stages")}</select></label></div>
-      <div class="lc-toolbar"><p id="lc-count" aria-live="polite">{len(items)} published briefs · {len(tracking)} tracked entries</p>
+      <label>Industry<select id="lc-industry">{options([lifecycle_industry(r) for r in items] + [r["sector"] for r in dossiers] + (["Unclassified"] if tracking else []),"All industries")}</select></label>
+      <label>Location<select id="lc-location">{options([r["city"] for r in items] + [r["location"] for r in tracking] + (["Ontario"] if dossiers else []),"All Ontario")}</select></label>
+      <label>Stage<select id="lc-stage">{options([lifecycle_stage(r) for r in items] + (["Detailed research"] if dossiers else []) + (["Tracking / verification pending"] if tracking else []),"All stages")}</select></label></div>
+      <div class="lc-toolbar"><p id="lc-count" aria-live="polite">{len(items)} published briefs · {len(dossiers)} detailed dossiers · {len(tracking)} tracked entries</p>
       <label>Sort <select id="lc-sort"><option value="recent">Latest updates first</option><option value="value">Highest reported value</option><option value="name">Company A–Z</option></select></label>
       <div class="lc-view" role="group" aria-label="Display view"><button type="button" data-view="grid" aria-pressed="true">Grid</button><button type="button" data-view="list" aria-pressed="false">List</button><button type="button" data-view="map" aria-pressed="false">Map</button></div>
       <button type="button" id="lc-reset">Clear filters</button></div>
@@ -462,7 +463,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
                 f'<h3>{esc(r["name"])}</h3><p class="lc-location">{esc(r["location"])}</p>'
                 '<p class="lc-note">Project identity, current status and commercial details await publication review.</p>'
                 '<details><summary>Tracking details</summary><p>This entry is part of the research register. No verified milestone, investment, contact or live procurement package is asserted here. A published brief may exist separately until identities are reconciled.</p></details></article>')
-    return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + "".join(tracking_card(r) for r in tracking) + '</div></section><script defer src="/lifecycle-dashboard.js"></script>'
+    return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + "".join(render_card(r) for r in dossiers) + "".join(tracking_card(r) for r in tracking) + '</div></section><script defer src="/lifecycle-dashboard.js"></script>'
 
 
 def generate(out, today=None):
@@ -576,7 +577,10 @@ def generate(out, today=None):
         tracking, lifecycle_rows, ROOT.parent / "editorial/lifecycle-master-register.json")
     publication_events = lifecycle_publication_events(ROOT / "data/lifecycle-publication-events.json", lifecycle_items(lifecycle_rows), public_ids)
     (out / "lifecycle-publication-events.json").write_text(json.dumps(list(publication_events.values()), ensure_ascii=False), encoding="utf-8")
-    lifecycle_body = '<p class="seo-eyebrow">AI-ASSISTED ONTARIO INDUSTRIAL &amp; COMMERCIAL INTELLIGENCE</p><h1>Ontario project lifecycle intelligence</h1><p class="seo-lead">ComIntel combines AI-assisted research with source review to organize named commercial and industrial investments, documented project stages, available business contacts and supplier follow-up questions. Follow projects from planning through construction and operations; dates represent source milestones, not necessarily recent changes.</p><p>' + link("opportunities.html","Live procurement") + ' · ' + link("project-archive.html","All dated research and past tenders") + '</p><h2>Latest project updates first</h2><p>New and updated projects are prioritized for 72 hours after publication; remaining projects are ordered by source milestone. Tracking entries remain searchable; a routine review does not make a project new.</p>' + lifecycle_dossiers(lifecycle_rows, lifecycle_contact_ids, today, tracking, public_ids, master_stats, publication_events)
+    dossiers = load_dossiers()
+    for dossier in dossiers:
+        write(dossier["path"], dossier["title"] + " — detailed project research", "Detailed Ontario project lifecycle research: " + dossier["title"], render_profile(dossier), [("","Home"),("project-lifecycles.html","Project lifecycles"),(dossier["path"],dossier["title"])])
+    lifecycle_body = '<p class="seo-eyebrow">AI-ASSISTED ONTARIO INDUSTRIAL &amp; COMMERCIAL INTELLIGENCE</p><h1>Ontario project lifecycle intelligence</h1><p class="seo-lead">ComIntel combines AI-assisted research with source review to organize named commercial and industrial investments, documented project stages, available business contacts and supplier follow-up questions. Follow projects from planning through construction and operations; dates represent source milestones, not necessarily recent changes.</p><p>' + link("opportunities.html","Live procurement") + ' · ' + link("project-archive.html","All dated research and past tenders") + '</p><h2>Latest project updates first</h2><p>New and updated projects are prioritized for 72 hours after publication; remaining projects are ordered by source milestone. Tracking entries remain searchable; a routine review does not make a project new.</p>' + lifecycle_dossiers(lifecycle_rows, lifecycle_contact_ids, today, tracking, public_ids, master_stats, publication_events, dossiers)
     write("project-lifecycles.html","AI-assisted Ontario industrial and commercial project lifecycle research","Explore source-reviewed Ontario industrial and commercial project lifecycles, planning and investment milestones, public business contacts and possible supplier follow-up. Not all projects have open bids.",lifecycle_body,[("","Home"),("project-lifecycles.html","Project lifecycles")])
     lifecycle_ids = {r["id"] for r in lifecycle_items(archive_rows)}
     for r in archive_rows:
