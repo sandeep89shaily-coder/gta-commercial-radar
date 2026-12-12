@@ -5,7 +5,7 @@
 **Proponent:** Hydro One Networks Inc.
 **Location:** Windsor and Municipality of Lakeshore, Essex County, Ontario.
 **Stage:** Class Environmental Assessment (EA); preferred Route 2A announced November 2026; landowner outreach and environmental/technical studies underway.
-**Commercial disposition:** Development-stage lead; no verified open project-specific tender.
+**Commercial disposition:** Development-stage lead; environmental consultancy and two early-contractor-involvement EPC awards confirmed; no verified currently open project-specific tender.
 **In-service target:** 2032 (IESO and public project planning); formal corporate in-service date remains TBD.
 
 ## 1. Scope and identity
@@ -22,7 +22,7 @@ The project addresses the supply constraint in the West Essex/Windsor subsystem,
 | Hydro One corporate estimate | TBD at September 30, 2026; Q3 MD&A p.7. |
 | Capital cost recorded | CAD 8 million as at September 30, 2026; development phase. |
 | Current formal completion date | TBD in Q3 table; footnote 7 describes review of scope/timing and IESO 2032 need date. |
-| Awarded contract values | Not identified in reviewed public sources. |
+| Awarded contract values | Three development awards confirmed; individual prices not disclosed in retrieved reports. |
 | Remaining procurement budget | Unknown; do not calculate as $235m less $8m. Different bases and dates. |
 
 The alternatives studied in April 2025 were a single-circuit 230 kV line (approximately $120m / 360 MW incremental transfer), double-circuit 230 kV line ($235m / 510 MW), and 500 kV line (approximately $350m, comparable transfer to double circuit). Only the second option was recommended. These options are alternatives, not three funded work packages. The IRRP wording around the $235m number is awkward; it supplies no second bound, so report it as approximate, not a range. Q3 corporate results supersede any assertion of a finalized construction budget. [S2,S5]
@@ -68,8 +68,8 @@ Hydro One evaluated four alternatives and selected 2A based on environmental, cu
 | Municipality of Lakeshore | Local government; publishes project consultation notice | No project package purchasing role inferred |
 | City of Windsor | Local municipality, host of Lauzon TS and consultation | No Hydro One package authority inferred |
 | Indigenous communities | Consultation and potential partnership/economic participation | Specific equity partners, actual equity closing and package rights not established |
-| EA/environmental and engineering consultant | Detailed studies underway according to owner notice | Prime consultant identity, appointment and contract value not verified |
-| Civil contractor / transmission EPC / station EPC | Potential future execution roles | No confirmed selection or award |
+| EA/environmental and engineering consultant | Environmental consultant contract awarded during May–October 2025 | Name and contract value not verified |
+| Transmission ECI-EPC contractors | Two early-involvement awards confirmed by April 30, 2026 | Names and prices undisclosed in retrieved reports; final construction award not established |
 | Electrical and steel OEMs | Potential technical supply roles | No confirmed orders, quantities, or named vendors |
 
 The provincial ERO notice describes Hydro One's general First Nation equity participation model, including a potential 50% interest in qualifying new line projects above $100m. This does not establish a Windsor–Lakeshore project-specific executed partnership, equity split or procurement award. Obtain owner confirmation before representing any group as a co-owner. [S3]
@@ -103,7 +103,7 @@ No basis to infer power-transformer purchase from the term transformer station. 
 
 ## 8. Awarded packages, outstanding procurement and business action
 
-No project-specific RFQ/RFP/tender ID, bid deadline, award notice, EPC appointment, or equipment purchase order was located in targeted searches of indexed owner, regulatory, local news and general public procurement material. Private sourcing invitations, internal purchase orders, supplier rosters and non-public agreements are not accessible. Absence of public evidence is not evidence that no award exists.
+The second-pass OEB progress reports establish an awarded environmental consultancy and two awarded early-involvement EPC contracts. The original RFP identifiers, awardee names, individual contract values, final construction EPC award, and equipment orders remain unverified. See section 13. Private sourcing invitations, internal purchase orders, supplier rosters and non-public agreements are not accessible. Absence of public evidence is not evidence that no award exists.
 
 | Timing | Supplier priority | Evidence-based next action |
 |---|---|---|
@@ -155,3 +155,44 @@ S16 — OEB Longwood to Lakeshore project case (separate project, identity contr
 ## 12. Editorial disposition
 
 Detailed investigation saved to the existing research sequence. Public-facing release should retain source dates, distinguish IESO planning estimate from Hydro One current budget, identify equipment opportunities as inferred, and avoid unsupported award and quantity claims. Await batch publication in the existing unified directory; no separate directory or public deployment implied by this research commit.
+
+
+## 13. Commercial verification pass — December 12, 2026 (supersedes earlier negative procurement findings)
+
+### Procurement evidence and dated package ledger
+OEB file EB-2022-0142, Hydro One semiannual progress reports filed November 21, 2025 (Project 4 pp. 7–8) and May 21, 2026 (Project 4 pp. 7–10; May report award and cost pages visually verified).
+- May–October 2025: environmental consultant procurement completed and contract awarded for route options and Class EA. Name, RFP identifier, individual award price and exact award date not disclosed in retrieved section.
+- September 2025: competitive early contractor involvement (ECI) RFP issued for two engineering, procurement and construction contractors. Intended scope: preliminary engineering, EA inputs and delivery/design/material/procurement optimization.
+- November 2025–April 2026 reporting period: two ECI-EPC contracts awarded; preliminary transmission line engineering began February 2026. These are development contracts; do not infer final construction contract award, or that either contractor has placed all materials orders.
+- Lauzon and Lakeshore terminal preliminary engineering underway, with technical information package preparation identified in November 2025 report. Separate station EPC awards not established.
+- Names of three awardees, subcontractors and package-level prices are not stated in the reviewed sections. Search for named contractors and a November 2026 progress report did not yield a verified result. Private Ariba invitations and award notices are not accessible.
+
+### Development budget (CAD millions)
+May 21, 2026 report, Table 2, Project 4 p.9; period November 1, 2025–April 30, 2026.
+
+| Category | Period spend | Cumulative spent | Development budget | Remaining reported |
+|---|---:|---:|---:|---:|
+| Real estate | 0.33 | 0.43 | 13.02 | 12.59 |
+| Engineering/design | 0.82 | 1.18 | 7.54 | 6.36 |
+| Environmental approvals | 0.44 | 0.77 | 5.17 | 4.40 |
+| Indigenous consultation | 0.00 | 0.00 | 10.93 | 10.93 |
+| Project management | 0.65 | 1.01 | 5.89 | 4.89 |
+| Contingency | 0.00 | 0.00 | 5.79 | 5.79 |
+| Other consultation | 0.11 | 0.15 | 2.56 | 2.41 |
+| Interest/overhead | 0.10 | 0.19 | 8.00 | 7.81 |
+| Total (as reported, rounding) | 2.45 | 3.73 | 58.90 | 55.18 |
+
+The development budget is distinct from the $235m indicative IESO option cost and the $8m September 2026 corporate cumulative cost. The $55.18m balance was a dated accounting budget, not available purchasing orders or current uncommitted procurement.
+
+### Timing and actionable follow-up
+- The May report targets draft ESR spring 2027, final ESR summer 2027 and Section 92 filing late 2027; preferred route was actually announced November 2026, earlier than the May schedule. Do not assume other milestones accelerated.
+- Regulatory reporting is scheduled semiannually (November and May) under OEB letter May 24, 2022. Obtain the next report from docket EB-2022-0142 rather than assuming it has not been filed merely because it did not surface in indexed searches.
+- Supplier outreach through Hydro One's official channels should ask which two ECI teams and EA consultant are designated, and whether material qualification or subcontract enquiries are accepted. Do not describe the closed ECI procurement as open. Obtain actual tender reference, award date, price, contractor name and public buyer contact before marking that field verified.
+
+Sources:
+S17 https://www.rds.oeb.ca/CMWebDrawer/Record/922559/File/document#page=29
+S18 https://www.rds.oeb.ca/CMWebDrawer/Record/942324/File/document#page=19
+S19 https://www.rds.oeb.ca/CMWebDrawer/Record/942324/File/document#page=21
+S20 https://www.rds.oeb.ca/CMWebDrawer/Record/942324/File/document#page=22
+
+**Disposition:** commercial verification materially improved; three development awards confirmed; names, individual values, construction awards and detailed BOM remain unresolved. Do not certify exhaustive completion.
