@@ -247,7 +247,7 @@ Primary and project-owner sources are prioritized. The following source list is 
 4. **Hydro One 2025 Annual Report / MD&A.** Holt at C$137M estimated cost and C$28M capital cost to date at December 31, 2025.  
    https://www.hydroone.com/investorrelations/Reports/2025-YE-HOI-MDA.pdf
 5. **Hydro One Q1 2026 MD&A (SEC-hosted filing).** Holt at C$137M estimate and C$31M capital cost to date at March 31, 2026.  
-   https://www.sec.gov/Archives/edgar/data/1114445/000162828026008011/a2025yehoimda.htm
+   https://www.sec.gov/Archives/edgar/data/1114445/000111444526000005/a2026q1hoimda.htm
 6. **Hydro One Q2 2026 results / MD&A.** Holt at C$137M estimate and C$47M capital cost to date at June 30, 2026.  
    https://www.marketscreener.com/news/hydro-one-2q26-results-ce7859d8da8af12c/
 
