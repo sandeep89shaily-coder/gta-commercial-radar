@@ -1,0 +1,181 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 34,
+  "scope": "Actual pandas audit of original CSV: 161 distinct prior primary IDs, 152/209 distinct frozen in-progress baseline covered; five selected from 57 remaining and individually confirmed by official registry. Now 157/209 covered, 52 remaining, 166 total primary IDs including nine outside baseline. Excludes quarantined batch 28 and invalid initial batch 32 selections.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "No new lifecycle identities. CFIA assessments related by property but purchasing packages not merged. Rouge study suspended. Private alias and physical completion checks outstanding.",
+  "records": [
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "81623",
+      "name": "Soil Remediation at Slate Island Coast Guard Site, Patterson Island, Ontario",
+      "owner": "Fisheries and Oceans Canada",
+      "location": "Patterson Island, Lake Superior, Ontario",
+      "baseline_updated_at": "2021-12-16",
+      "priority": "HISTORICAL_AWARD_TRACKING",
+      "scope": "Remediate approximately 5060 m2 of contaminated soil, estimated 2047 m3; excavation, clean backfill, compaction and revegetation.",
+      "milestones": [
+        {
+          "date": "2022-02-23",
+          "detail": "CanadaBuys original solicitation published, closed March 24."
+        },
+        {
+          "date": "2022-04-19",
+          "detail": "CanadaBuys confirms award to Englobe Corp."
+        },
+        {
+          "date": "2023-09-26",
+          "detail": "Contract amended and expired; total amended value CAD 4459619.58."
+        }
+      ],
+      "procurement": "Direct CanadaBuys award history confirms prime contract; not open. Registry still in progress despite historical awarded works. Physical completion and residual works unverified.",
+      "award": {
+        "contractor": "Englobe Corp.",
+        "contract": "CW2230648",
+        "solicitation": "WS3353943302",
+        "date": "2022-04-19",
+        "amended_value_cad": 4459619.58,
+        "expiry": "2023-09-26"
+      },
+      "regulatory_contact": "Chris Davis, Chris.Davis@dfo-mpo.gc.ca; 519-331-0870",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/81623",
+        "https://canadabuys.canada.ca/en/tender-opportunities/contract-history/cw2230648-001"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "81567",
+      "name": "Backflow Preventer Wastewater Capture Tank",
+      "owner": "Canadian Food Inspection Agency",
+      "location": "Ottawa, Ontario",
+      "baseline_updated_at": "2021-05-26",
+      "priority": "DETERMINATION_ISSUED_AWARD_UNVERIFIED",
+      "scope": "Campus wastewater backflow prevention system with 200000 L fibreglass capture tank, supporting building, piping and electrical installation; civil and mechanical works.",
+      "milestones": [
+        {
+          "date": "2021-04-22",
+          "detail": "Original CSV assessment start."
+        },
+        {
+          "date": null,
+          "detail": "Retrieved official page confirms favourable environmental determination subject to mitigation; exact date not retrieved."
+        }
+      ],
+      "procurement": "No matching current open tender, award or completion verified. Do not equate separate biohazardous waste, grounds maintenance or heating plant operations contracts with construction award.",
+      "related_assessment_ids": [
+        "81751",
+        "88505"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/81567",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/81567?culture=en-CA",
+        "https://canadabuys.canada.ca/en/tender-opportunities/contract-history/cw2345721-000"
+      ],
+      "limitations": "Follow-up determination-date retrieval failed; no date asserted."
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "81751",
+      "name": "Ottawa-Fallowfield Laboratory - Underground Storage Tank Removal",
+      "owner": "Canadian Food Inspection Agency",
+      "location": "Ottawa, Ontario",
+      "baseline_updated_at": "2021-06-29",
+      "priority": "DETERMINATION_ISSUED_AWARD_UNVERIFIED",
+      "scope": "Decommission and remove two underground fuel storage tanks as part of larger boiler upgrades; excavation, licensed disposal of affected materials and site restoration.",
+      "milestones": [
+        {
+          "date": "2021-06-29",
+          "detail": "Original CSV start date."
+        },
+        {
+          "date": null,
+          "detail": "Retrieved official project page reports favourable environmental determination subject to mitigation; date not retrieved."
+        }
+      ],
+      "procurement": "No matching direct award or current solicitation verified. Separate heating and cooling plant operations contract CW2345721 is not evidence of tank-removal or boiler construction award.",
+      "related_assessment_ids": [
+        "81567"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/81751",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/81751?culture=en-CA",
+        "https://canadabuys.canada.ca/en/tender-opportunities/contract-history/cw2345721-000"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "81075",
+      "name": "Dock Removal - Georgian Bay Islands National Park",
+      "owner": "Parks Canada",
+      "location": "Georgian Bay Islands National Park, Ontario",
+      "baseline_updated_at": "2021-02-23",
+      "priority": "HISTORICAL_CONSTRUCTION_TRACKING",
+      "scope": "Remove damaged dock crib structures by marine contractor; timber and stone removal. Replacement docks require separate assessments.",
+      "milestones": [
+        {
+          "date": "2020-10-14",
+          "detail": "Notice of intent; comments closed November 13."
+        },
+        {
+          "date": "2020-11-12",
+          "detail": "Registry document list dates favourable determination."
+        },
+        {
+          "date": "2026-11-03",
+          "detail": "Latest registry update reports favourable determination; discrepancy with document date noted. Assessment completed."
+        }
+      ],
+      "procurement": "No matching award or current open removal package verified; no physical completion confirmation. Tobey Dock assessment 81716 separately researched, not presumed same package.",
+      "regulatory_contact": "info.gbi-ibg@pc.gc.ca; 705-527-7200",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/81075?culture=en-CA&wbdisable=true"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "84459",
+      "name": "Rouge National Urban Park Study",
+      "owner": "Impact Assessment Agency of Canada",
+      "location": "Greater Toronto Area, Ontario",
+      "baseline_updated_at": "2025-09-23",
+      "priority": "HOLD_SUSPENDED_STUDY",
+      "scope": "Study of potential cumulative impacts of nearby development on park integrity; not a construction project.",
+      "milestones": [
+        {
+          "date": "2023-03-21",
+          "detail": "Ministerial request for study."
+        },
+        {
+          "date": "2023-04-03",
+          "detail": "Study launched."
+        },
+        {
+          "date": "2023-09-25",
+          "detail": "Minister suspended study after Ontario restored Greenbelt protections; agency stopped accepting funding applications. Retrieved latest update remains suspension."
+        }
+      ],
+      "procurement": "No verified open consulting or construction package. Hold as regulatory context only; not a capital project or available funding opportunity.",
+      "regulatory_contact": "information@iaac-aeic.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84459"
+      ]
+    }
+  ]
+}
