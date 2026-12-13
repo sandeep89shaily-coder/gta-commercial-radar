@@ -1,0 +1,132 @@
+{
+  "status": "MANUAL_DOSSIER_MENTIONS_REVIEW_ONLY",
+  "reviewed_on": "2026-12-13",
+  "notes": "Names transcribed from project narratives and supporting dossier links; roles are historical or reported, not confirmed current procurement or permission. No project titles inferred. Do not silently merge aliases.",
+  "mentions": [
+    {
+      "dossier_id": "C101",
+      "name": "Embassy Ingredients",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C102",
+      "name": "City of Burlington",
+      "role": "project owner"
+    },
+    {
+      "dossier_id": "C102",
+      "name": "Halton Region",
+      "role": "project owner"
+    },
+    {
+      "dossier_id": "C102",
+      "name": "King Paving & Construction Ltd.",
+      "role": "contract awardee"
+    },
+    {
+      "dossier_id": "C103",
+      "name": "Atlas Engineered Products",
+      "role": "project owner"
+    },
+    {
+      "dossier_id": "C104",
+      "name": "Hitachi Construction Truck Manufacturing",
+      "role": "manufacturer"
+    },
+    {
+      "dossier_id": "C104",
+      "name": "Wajax",
+      "role": "delivery and support"
+    },
+    {
+      "dossier_id": "C104",
+      "name": "Algoma Steel",
+      "role": "named steel supplier"
+    },
+    {
+      "dossier_id": "C105",
+      "name": "Kenogamisis Energy",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C105",
+      "name": "Stantec",
+      "role": "environmental consultant"
+    },
+    {
+      "dossier_id": "C106",
+      "name": "Letar Inc.",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C107",
+      "name": "Magna Mining",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C107",
+      "name": "SGS Canada",
+      "role": "technical report participant"
+    },
+    {
+      "dossier_id": "C107",
+      "name": "Libertas Metallurgy",
+      "role": "technical report participant"
+    },
+    {
+      "dossier_id": "C108",
+      "name": "Menkes",
+      "role": "developer"
+    },
+    {
+      "dossier_id": "C108",
+      "name": "QuadReal",
+      "role": "developer"
+    },
+    {
+      "dossier_id": "C108",
+      "name": "Turner Fleischer Architects",
+      "role": "historically named designer"
+    },
+    {
+      "dossier_id": "C108",
+      "name": "IBI Group",
+      "role": "historically named designer"
+    },
+    {
+      "dossier_id": "C109",
+      "name": "Milhaus SRG",
+      "role": "developer"
+    },
+    {
+      "dossier_id": "C109",
+      "name": "RBC",
+      "role": "financing"
+    },
+    {
+      "dossier_id": "C110",
+      "name": "National Dry Beverages",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C110",
+      "name": "Tacoma Engineers",
+      "role": "reported designer"
+    },
+    {
+      "dossier_id": "C111",
+      "name": "Ducon Contractors & Homes Ltd.",
+      "role": "design-build contractor"
+    },
+    {
+      "dossier_id": "C111",
+      "name": "Ontario Truss & Wall",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C112",
+      "name": "Pharmaline",
+      "role": "operator"
+    }
+  ]
+}
