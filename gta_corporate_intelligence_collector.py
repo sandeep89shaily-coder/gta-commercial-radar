@@ -258,7 +258,7 @@ if __name__=="__main__":
     selection.add_argument("--tickers",nargs="+")
     selection.add_argument("--watchlist",type=Path,help="CSV candidate register with ticker and sector columns")
     p.add_argument("--sector",help="Only collect this sector from --watchlist")
-    p.add_argument("--batch-size",type=int,default=50)
+    p.add_argument("--batch-size",type=int,help="Optional diagnostic batch size; omitted scans the entire selected watchlist")
     p.add_argument("--batch-index",type=int,default=0,help="Zero-based deterministic watchlist batch")
     p.add_argument("--self-test",action="store_true")
     a=p.parse_args()
@@ -267,15 +267,20 @@ if __name__=="__main__":
     if not a.results or not 1<=a.days<=365 or "@" not in agent:
         p.error("Set SEC_USER_AGENT to real organization/contact email; provide --results and --days 1-365.")
     if a.sector and not a.watchlist: p.error("--sector requires --watchlist")
-    if not 1<=a.batch_size<=700 or a.batch_index<0: p.error("Invalid batch arguments")
+    if a.batch_index<0 or (a.batch_size is not None and a.batch_size<1): p.error("Invalid batch arguments")
+    if (a.batch_size is not None or a.batch_index!=0) and not a.watchlist: p.error("Batch arguments require --watchlist")
+    if a.batch_index!=0 and a.batch_size is None: p.error("--batch-index requires --batch-size")
     tickers=a.tickers or TICKERS
     if a.watchlist:
         with a.watchlist.open(encoding="utf-8-sig",newline="") as handle:
             rows=list(csv.DictReader(handle))
         tickers=list(dict.fromkeys(row["ticker"].strip().upper() for row in rows if not a.sector or row["sector"]==a.sector))
         if not tickers or any(not re.fullmatch(r"[A-Z0-9.-]{1,15}",t) for t in tickers): p.error("Empty or invalid watchlist selection")
-        start=a.batch_index*a.batch_size
-        if start>=len(tickers): p.error("Batch exceeds selected watchlist")
-        print(f"Candidate batch {a.batch_index}: {start+1}-{min(start+a.batch_size,len(tickers))} of {len(tickers)}")
-        tickers=tickers[start:start+a.batch_size]
+        if a.batch_size is not None:
+            start=a.batch_index*a.batch_size
+            if start>=len(tickers): p.error("Batch exceeds selected watchlist")
+            print(f"Diagnostic batch {a.batch_index}: {start+1}-{min(start+a.batch_size,len(tickers))} of {len(tickers)}")
+            tickers=tickers[start:start+a.batch_size]
+        else:
+            print(f"Full selected watchlist: {len(tickers)} ticker candidates")
     raise SystemExit(run(a.results,agent,[s.upper() for s in tickers],a.days))
