@@ -1,0 +1,249 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 1,
+  "shortlist_size": 16,
+  "reviewed": 5,
+  "remaining": 11,
+  "verified_open_packages": 0,
+  "publication": false,
+  "limitations": "Targeted indexed public procurement searches do not establish absence of all notices; private register, full alias check and live deployment verification outstanding. Consultant/contractor identities not inferred where evidence unavailable.",
+  "records": [
+    {
+      "iaac_id": "81483",
+      "title": "Campbellford second Trent River crossing",
+      "owner": "Northumberland County",
+      "location": "Campbellford",
+      "priority": "HIGH_FUNDING_DEPENDENT",
+      "value_cad": 55000000,
+      "value_basis": "Approximate owner estimate",
+      "county_commitment_cad": 10000000,
+      "scope": "New 188 m bridge, associated intersections and active transportation facilities.",
+      "milestones": [
+        [
+          "2017",
+          "Municipal environmental assessment approved"
+        ],
+        [
+          "2019",
+          "Design commenced"
+        ],
+        [
+          "2025",
+          "Property acquisition and utility relocation commenced"
+        ],
+        [
+          "2026-10-08",
+          "Local reporting indicates preparatory demolition by Eddy's; main bridge procurement remains unverified"
+        ],
+        [
+          "2026-12-13",
+          "Owner page still indicates near-complete design and funding-dependent construction"
+        ]
+      ],
+      "named_parties": [
+        {
+          "name": "Eddy's Demolition & Excavation Ltd.",
+          "role": "Preparatory demolition, reported by local news, not main bridge contractor",
+          "reported_value_cad": 75694,
+          "verification": "Secondary reporting only"
+        }
+      ],
+      "potential_supplier_scope": [
+        "Bridge steel and concrete",
+        "Bearings and expansion joints",
+        "Civil works and drainage",
+        "Road construction"
+      ],
+      "contact": {
+        "email": "campbellfordbridge@northumberland.ca",
+        "type": "Public project inquiry"
+      },
+      "procurement_route": "https://northumberlandcounty.bidsandtenders.ca/",
+      "procurement": "No current main bridge tender or award established in targeted public searches. Existing County Road 30 bridge rehab is a separate project. The early-2026 tender target is stale; no firm revised date established.",
+      "sources": [
+        "https://joinin.northumberland.ca/trentrivercrossing",
+        "https://northumberland.ca/annual-report/what-were-working-on/",
+        "https://joinin.northumberland.ca/trentrivercrossing/widgets/134161/team_members",
+        "https://www.trenthillsnews.com/p/betting-on-a-bridge",
+        "https://www.trenthillsnews.com/p/demo-day-on-grand-road",
+        "https://northumberland.ca/news/northumberland-county-advances-major-infrastructure-projects-through-2026-construction-season/"
+      ],
+      "prior_record_rechecked": true,
+      "source_date": "2026-12-13",
+      "verified_open_package": false,
+      "new_lifecycle_id": null,
+      "publication_approved": false,
+      "identity_status": "PROVISIONAL_DISTINCT_ACCESSIBLE_NAME_SCREEN_ONLY"
+    },
+    {
+      "iaac_id": "85898",
+      "title": "Blair Road transit priority and HOV lanes",
+      "owner": "City of Ottawa",
+      "location": "Ottawa",
+      "priority": "HIGH_PRECONSTRUCTION",
+      "value_cad": 60000000,
+      "value_basis": "July 31 2026 municipal funding memorandum estimated project cost",
+      "funding_requested_cad": 21600000,
+      "scope": "Road widening, transit priority, cycling, pedestrian and drainage improvements.",
+      "milestones": [
+        [
+          "2021-05-21",
+          "Environmental assessment notice of completion"
+        ],
+        [
+          "2024-04-30",
+          "Public design meeting"
+        ],
+        [
+          "2026-07-31",
+          "Funding memorandum identifies cost and requested contribution"
+        ]
+      ],
+      "named_parties": [
+        {
+          "name": "Parsons Inc.",
+          "role": "Retained design consultant",
+          "verification": "Official city indexed page"
+        }
+      ],
+      "potential_supplier_scope": [
+        "Road and drainage works",
+        "Traffic controls",
+        "Asphalt and concrete",
+        "Cycling facilities"
+      ],
+      "procurement": "No matching construction tender or award verified. Funding request is not an award. Owner page directly inaccessible; official index confirms design consultant and scope.",
+      "sources": [
+        "https://ottawa.ca/en/city-hall/public-engagement/public-engagement-project-search/blair-road-transit-priority-and-high-occupancy-vehicle-lanes",
+        "https://ottawa.ca/en/city-hall/open-transparent-and-accountable-government/public-disclosure/memoranda-issued-members-council/memoranda-issued-infrastructure-and-water-services/memo-build-communities-strong-fund-bcsf-july-31-2026"
+      ],
+      "prior_record_rechecked": true,
+      "source_date": "2026-12-13",
+      "verified_open_package": false,
+      "new_lifecycle_id": null,
+      "publication_approved": false,
+      "identity_status": "PROVISIONAL_DISTINCT_ACCESSIBLE_NAME_SCREEN_ONLY"
+    },
+    {
+      "iaac_id": "80502",
+      "title": "Baseline–Heron Transitway",
+      "owner": "City of Ottawa",
+      "location": "Ottawa",
+      "priority": "HIGH_FUNDING_DEPENDENT",
+      "value_cad": 295800000,
+      "value_basis": "2026 draft capital budget request project 907436 for Algonquin College–Billings Bridge; do not attribute to entire Bayshore–Heron corridor",
+      "scope": "Median bus rapid transit with active transportation and intersection works.",
+      "milestones": [
+        [
+          "2017-07-13",
+          "Transit environmental project report available for public review"
+        ],
+        [
+          "2025-08",
+          "City FAQ identifies phase 2 as designed and awaiting funds; Bayshore phase is longer term"
+        ],
+        [
+          "2026",
+          "Draft capital budget requests implementation authority conditional on executed CPTF agreement"
+        ],
+        [
+          "2026-03",
+          "Related Greenbank intersection work resumed for 2026 construction season"
+        ]
+      ],
+      "potential_supplier_scope": [
+        "Civil and drainage works",
+        "Pavement and concrete",
+        "Transit stops and traffic systems"
+      ],
+      "procurement": "No matching main corridor award or open construction tender established. Separate interim Greenbank works already underway. Ottawa general CPTF allocation not proof of a project-specific agreement. PDF text extracted; draft budget page screenshot failed; phase FAQ screenshot inspected.",
+      "sources": [
+        "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274818#page=117",
+        "https://documents.ottawa.ca/sites/default/files/CP789_Aug2025_QA_en.pdf#page=3",
+        "https://ottawa.ca/en/city-hall/public-engagement/public-engagement-project-search/baselinegreenbank-transit-priority-intersection-improvements",
+        "https://ottawa.ca/en/parking-roads-and-travel/transportation-planning/environmental-assessment-completed-projects/baseline-road-rapid-transit-corridor-bayshore-station-heron-station-planning-and-environmental-assessment-study/notice-completion-transit-project-assessment"
+      ],
+      "prior_record_rechecked": true,
+      "source_date": "2026-12-13",
+      "verified_open_package": false,
+      "new_lifecycle_id": null,
+      "publication_approved": false,
+      "identity_status": "PROVISIONAL_DISTINCT_ACCESSIBLE_NAME_SCREEN_ONLY"
+    },
+    {
+      "iaac_id": "90664",
+      "title": "Cecil and Wilma Graham Park improvements",
+      "owner": "City of Kingston",
+      "location": "Kingston",
+      "priority": "CONDITIONAL_2027",
+      "scope": "Boat launch, floating dock, parking, trails and park improvements.",
+      "milestones": [
+        [
+          "2026",
+          "Earlier city engagement page listed 2026 construction"
+        ],
+        [
+          "2026-12-13",
+          "Current city portfolio lists basic impact assessment and anticipated 2027 completion; revised engagement page indicates 2027 start conditional on permits and budget"
+        ]
+      ],
+      "potential_supplier_scope": [
+        "Precast concrete",
+        "Floating docks",
+        "Marine construction",
+        "Excavation and landscaping"
+      ],
+      "contact": {
+        "email": "procurement@cityofkingston.ca",
+        "type": "General procurement, not named buyer"
+      },
+      "procurement_route": "https://www.cityofkingston.ca/council-and-city-administration/procurement/",
+      "procurement": "No matching open bid, confirmed award or capital budget established. Monitor city Biddingo postings. Earlier schedule is superseded; budget and permits remain conditional.",
+      "sources": [
+        "https://getinvolved.cityofkingston.ca/parks-and-outdoor-recreation-projects",
+        "https://getinvolved.cityofkingston.ca/cecil-and-wilma-graham-park-improvements?tool=survey_tool",
+        "https://www.cityofkingston.ca/council-and-city-administration/procurement/"
+      ],
+      "prior_record_rechecked": true,
+      "source_date": "2026-12-13",
+      "verified_open_package": false,
+      "new_lifecycle_id": null,
+      "publication_approved": false,
+      "identity_status": "PROVISIONAL_DISTINCT_ACCESSIBLE_NAME_SCREEN_ONLY"
+    },
+    {
+      "iaac_id": "90653",
+      "title": "MBQ flood-affected property rehabilitation",
+      "owner": "Mohawks of the Bay of Quinte",
+      "location": "Tyendinaga Mohawk Territory",
+      "priority": "REGULATORY_MILESTONE_MONITOR",
+      "scope": "Flood-affected property and shoreline rehabilitation.",
+      "milestones": [
+        [
+          "2026-10-01",
+          "Official indexed project record identifies assessment start"
+        ],
+        [
+          "2026-12-07",
+          "Newer official registry index lists assessment completed; decision wording and conditions not independently retrieved"
+        ]
+      ],
+      "potential_supplier_scope": [
+        "Shoreline restoration",
+        "Erosion control",
+        "Flood-damage remediation"
+      ],
+      "procurement": "No matching tender, award, budget or physical completion verified. Community-authorized procurement inquiry required. Do not confuse regulatory completion with construction completion.",
+      "sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90653?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?activeProjects=true&document_type=project&showMap=true&wbdisable=false"
+      ],
+      "prior_record_rechecked": true,
+      "source_date": "2026-12-13",
+      "verified_open_package": false,
+      "new_lifecycle_id": null,
+      "publication_approved": false,
+      "identity_status": "PROVISIONAL_DISTINCT_ACCESSIBLE_NAME_SCREEN_ONLY"
+    }
+  ]
+}
