@@ -1,0 +1,172 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 36,
+  "scope": "Actual pandas comparison of original 1324-row CSV and 171 prior counted primary IDs: no absent IDs; 162 of 209 distinct in-progress baseline covered before batch. Five selected from 47 remaining, independently opened official project pages. Now 167/209 reviewed, 42 remaining, 176 total primary IDs (nine outside baseline).",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "No new lifecycle identities. Recurring award related to earlier vegetation program; not identical year contract. Private recreational works excluded from commercial publication. Private lifecycle register and outstanding awards unverified.",
+  "records": [
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "80948",
+      "name": "TSW Water Soldier Herbicide Control 2023",
+      "owner": "Parks Canada",
+      "location": "Trent-Severn Waterway, Ontario",
+      "baseline_updated_at": "2023-06-12",
+      "priority": "RECURRING_CONTRACT_MONITOR",
+      "scope": "2023 invasive aquatic vegetation management program, approximately 160 hectares proposed for treatment. Later annual work includes ecological monitoring and research.",
+      "milestones": [
+        {
+          "date": "2023-07-12",
+          "detail": "Original public consultation closed; retrieved registry still in progress."
+        },
+        {
+          "date": "2026-07-03",
+          "detail": "Separate recurring services solicitation 5P300-26-0021A closed."
+        },
+        {
+          "date": "2026-07-27",
+          "detail": "Official CanadaBuys award index confirms award notice date. ContractTrail reports Ready Scout LLC and CAD 44558 original award; vendor profile reports CAD 72173 latest scientific-services contract disclosure, not additive and exact linkage not independently verified."
+        },
+        {
+          "date": "2026-10-05",
+          "detail": "Partner program page describes proposed treatment week, not confirmation of completion."
+        }
+      ],
+      "procurement": "Related 2026 recurring services contract awarded; term through June 30 2027 with two optional one-year extensions. Direct award page inaccessible; contractor and original award amount secondary, not primary confirmed. Monitor renewal rather than active bid. Separate mechanical control trial 85688 not counted as primary.",
+      "regulatory_contact": "trentsevern@pc.gc.ca; 705-750-4900 or 1-888-773-8888 (regulatory contact, not purchasing authority)",
+      "related_assessment_ids": [
+        "85688"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80948?culture=en-CA",
+        "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-439-92476032",
+        "https://canadabuys.canada.ca/en/tender-opportunities/award-notice/cb-207-68717612",
+        "https://canadabuys.canada.ca/en/tender-opportunities?current_tab=t&items_per_page=50&order=award_ifnot_amended&sort=desc&wbdisable=true&words=81171601",
+        "https://contracttrail.ca/tender/water-soldier-herbicide-treatment-trent-severn-waterway-national-histo-cb-439-92476032",
+        "https://contracttrail.ca/vendor/ready-scout-llc",
+        "https://www.invadingspecies.com/programs/responding-to-water-soldier/",
+        "https://www.parks.canada.ca/lhn-nhs/on/trentsevern/info/plan/rapport-mise-en-oeuvre-implementation-report"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "80781",
+      "name": "Impeed the Reed",
+      "owner": "Parks Canada",
+      "location": "Georgian Bay Islands National Park",
+      "baseline_updated_at": "2021-02-23",
+      "priority": "DETERMINATION_ISSUED_AWARD_UNVERIFIED",
+      "scope": "Mechanical removal of invasive reeds and ecological shoreline restoration. Registry historical estimate describes 19 hectares affected, not a confirmed work quantity.",
+      "milestones": [
+        {
+          "date": "2020-06-15",
+          "detail": "Public consultation began."
+        },
+        {
+          "date": "2026-10-27",
+          "detail": "Newer indexed project page reports favourable determination. Direct determination document confirms decision but not date; older cached project page still in progress."
+        }
+      ],
+      "procurement": "No verified matching open bid, award or budget. Potential environmental restoration and vegetation management services; no outsourced scope confirmed.",
+      "regulatory_contact": "info.gbi-ibg@pc.gc.ca; 705-527-7200",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80781",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80781?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80781/document/168290"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "80612",
+      "name": "Dockside Dredge Trent-Severn In-Water and Shoreline Works Permit 190113",
+      "owner": "Dockside Services (registry proponent)",
+      "location": "Trent-Severn Waterway, Ontario",
+      "baseline_updated_at": "2020-04-21",
+      "priority": "LOW_VALUE_HISTORICAL_DETERMINATION",
+      "scope": "Dredging approximately 300 m2 adjacent to existing recreational dock.",
+      "milestones": [
+        {
+          "date": "2020-04-21",
+          "detail": "Consultation opened."
+        },
+        {
+          "date": "2021-02-22",
+          "detail": "Project document table dates favourable determination; search index gives February 21."
+        },
+        {
+          "date": "2026-10-08",
+          "detail": "Latest update reports favourable determination; assessment completed. Direct document confirms decision."
+        }
+      ],
+      "procurement": "No verified contract award, value or physical completion. Historical small private works; exclude from commercial capital-project publication.",
+      "regulatory_contact": "trentsevern@pc.gc.ca; 705-750-4900 or 1-888-773-8888 (regulatory contact, not purchasing authority)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80612",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80612/document/168138",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?culture=en-CA&projDocs=80612"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "90168",
+      "name": "Private Property dock side dredge Balsam Lake Trent-Severn Waterway",
+      "owner": "Private property applicant; Parks Canada listed proponent and assessment authority",
+      "location": "Balsam Lake, Ontario",
+      "baseline_updated_at": "2026-01-22",
+      "priority": "LOW_VALUE_PRIVATE_WORKS",
+      "scope": "Recreational dredging of 144 m2 in previously dredged area; permit mitigation proposed.",
+      "milestones": [
+        {
+          "date": "2026-01-22",
+          "detail": "Consultation opened."
+        },
+        {
+          "date": "2026-02-21",
+          "detail": "Consultation closed; retrieved registry in progress."
+        }
+      ],
+      "procurement": "No verified contract award, construction start, permit issuance or open bid. Small private residential work, not commercial industrial lead; do not identify private owner or contact.",
+      "regulatory_contact": "trentsevern@pc.gc.ca; 705-750-4900 or 1-888-773-8888 (regulatory contact, not purchasing authority)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90168"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "90175",
+      "name": "Private Property boathouse dredge, Severn River, Trent-Severn Waterway",
+      "owner": "Private property applicant",
+      "location": "Severn River, Ontario",
+      "baseline_updated_at": "2026-01-22",
+      "priority": "LOW_VALUE_PRIVATE_WORKS",
+      "scope": "Recreational dredging of 50 m2 for boat access; permit mitigation proposed.",
+      "milestones": [
+        {
+          "date": "2026-01-22",
+          "detail": "Consultation opened; comment deadline February 21."
+        }
+      ],
+      "procurement": "Retrieved registry notice does not establish determination, issued permit, contractor or open bid. Small private residential work; exclude from commercial leads and do not identify private owner or contact.",
+      "regulatory_contact": "trentsevern@pc.gc.ca; 705-750-4900 or 1-888-773-8888 (regulatory contact, not purchasing authority)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90175"
+      ]
+    }
+  ]
+}
