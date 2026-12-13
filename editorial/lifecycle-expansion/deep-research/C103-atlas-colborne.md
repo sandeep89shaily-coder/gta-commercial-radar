@@ -1,0 +1,12 @@
+# C103 — Atlas Engineered Products Colborne greenfield automation
+LC-235; cutoff Dec12 2026.
+## Confirmed investment and timeline
+281 Purdy Road Colborne, 42 acres, CAD2.8m inclusive fees, closed Dec12 2024 announced Dec17. Planned truss and wall panel automation, Ontario western Quebec and US markets. Management engaged unnamed European vendors, generic industry benchmark 100–200% capacity increase and >50% operating cost reduction not site-specific guarantee. https://www.atlasengineeredproducts.com/news/atlas-engineered-products-announces-acquisition-of-42-acres-of-land-in-colborne-ontario-to-support-automation-of-trusses-and-wall-panels
+2025 acquisition Truss-Worthy nearby provides customer base ahead of potential development, reaffirmed April30 2026 https://www.atlasengineeredproducts.com/news/atlas-engineered-products-reports-fourth-quarter-and-year-ended-2025-financial-and-operating-results-including-yoy-revenue-increases-of-17-in-q4-and-12-annu
+Latest Q3 results focus on Clinton commissioning, no Colborne construction milestone identified https://www.atlasengineeredproducts.com/news/atlas-engineered-products-reports-q3-2026-financial-and-operating-results
+## Financial separation
+Clinton federal CAD4m and provincial conditional CAD3.6m loan not Colborne. 2025 equipment advances CAD3,349,629 explicitly Clinton https://www.atlasengineeredproducts.com/dist/assets/images/misc/AEP-F2025-MDA-final-Compressed.pdf#page=12. Colborne total construction budget, spend beyond land, funding, schedule unknown.
+## Contacts
+Hadi Abassi CEO/president 2507541400; Jake Bouma investor representative 6043173936; Melissa MacRae CFO; Eastern regional office 200 King Street Ilderton ON N0M2A0. https://atlasengineeredproducts.com/ Buyer authority unverified.
+## Procurement
+Early-stage lead only. Potential civil/site servicing, industrial building, robotic truss and panel assembly, integrated saws, material conveyors, dust extraction, compressed air, electrical distribution, safety controls and commissioning. No verified tender, award, equipment quantity/model, consultant or construction contractor. Targeted verification next: municipal planning, zoning, acquisition details, vendor identity. No outreach or publication.
