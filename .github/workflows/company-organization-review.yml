@@ -5,6 +5,9 @@ on:
     paths:
       - 'gta_lifecycle_organization_registry.py'
       - 'gta_company_endpoint_discovery.py'
+      - 'gta_company_wikidata.py'
+      - 'tests/test_company_wikidata.py'
+      - 'editorial/company-public-directory-names.json'
       - 'tests/test_company_endpoint_discovery.py'
       - 'editorial/lifecycle-master-register.json'
       - 'editorial/company-dossier-party-review.json'
@@ -25,7 +28,9 @@ jobs:
         with:
           python-version: '3.12'
       - name: Test bulk endpoint discovery
-        run: python -m unittest discover -s tests -p test_company_endpoint_discovery.py
+        run: |
+          python -m unittest discover -s tests -p test_company_endpoint_discovery.py
+          python -m unittest discover -s tests -p test_company_wikidata.py
       - name: Extract complete lifecycle review queue
         run: |
           python gta_lifecycle_organization_registry.py --results "${RUNNER_TEMP}/company-review"
@@ -43,5 +48,6 @@ jobs:
           path: |
             ${{ runner.temp }}/company-review/COMPANY_ORGANIZATION_REVIEW.json
             ${{ runner.temp }}/company-review/COMPANY_ENDPOINT_DISCOVERY.json
+            ${{ runner.temp }}/company-review/COMPANY_WIKIDATA_EVIDENCE.json
           retention-days: 14
           if-no-files-found: error
