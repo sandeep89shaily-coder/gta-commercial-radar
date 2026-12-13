@@ -5,16 +5,16 @@
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 110,
-    "consolidated_register": 341,
+    "added_project_identities": 113,
+    "consolidated_register": 344,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 341,
+    "projects_with_linked_public_records": 344,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 380,
+    "unique_public_records": 383,
     "dispositions": {
       "linked_existing_project": 232,
       "procurement_record_not_counted": 35,
-      "new_project_identity": 110,
+      "new_project_identity": 113,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -3089,6 +3089,33 @@
       "public_record_ids": [
         "lifecycle:LC-341"
       ]
+    },
+    {
+      "id": "LC-342",
+      "name": "Seine River First Nation — Water treatment plant replacement and servicing",
+      "location": "Seine River First Nation",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-342"
+      ]
+    },
+    {
+      "id": "LC-343",
+      "name": "Dokis First Nation — Water treatment plant replacement",
+      "location": "Dokis First Nation",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-343"
+      ]
+    },
+    {
+      "id": "LC-344",
+      "name": "Hydro One Networks Inc. — D6 transmission line relocation",
+      "location": "Petawawa / Chalk River",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-344"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -4954,6 +4981,21 @@
       "status": "new_project_identity",
       "project_id": "LC-341",
       "basis": "Official IAAC 88716; accessible register candidate review; private aliases unavailable."
+    },
+    "lifecycle:LC-342": {
+      "status": "new_project_identity",
+      "project_id": "LC-342",
+      "basis": "Official IAAC 89406; accessible register candidate review; private aliases unavailable."
+    },
+    "lifecycle:LC-343": {
+      "status": "new_project_identity",
+      "project_id": "LC-343",
+      "basis": "Official IAAC 87224; accessible register candidate review; private aliases unavailable."
+    },
+    "lifecycle:LC-344": {
+      "status": "new_project_identity",
+      "project_id": "LC-344",
+      "basis": "Official IAAC 90695 / 90878; accessible register candidate review; private aliases unavailable."
     }
   }
 }
