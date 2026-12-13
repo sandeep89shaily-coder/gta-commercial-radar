@@ -11,6 +11,23 @@ from urllib.error import HTTPError
 TICKERS = "GM F STLA TM HMC MGA LEA APTV BWA ALV LIN APD NUE STLD CLF X DOW DD BASF B TECK AEM AGI KGC IAG NEM WPM FNV PAAS ERO LAC MP UUUU CCJ NXE CCO CNQ SU IMO ENB TRP FTS BEP BIP CNI CP WCN RSG WM EQIX DLR AMZN MSFT GOOGL META IBM ORCL SHOP ABT JNJ PFE".split()
 FORMS = {"8-K","6-K","10-K","10-Q","20-F","40-F","F-1","F-3","S-1","S-3"}
 FORMS |= {form+"/A" for form in FORMS}
+# Prospectus supplements often describe use of proceeds and project milestones.
+FORMS |= {"424B1","424B2","424B3","424B4","424B5","424B7","F-10","F-10/A","F-10 POS"}
+# SEC filing identities confirmed against original issuer filings, 2026-12-13.
+# Direct CIK fallback covers OTC issuers and missing symbol-map entries.
+PINNED_ISSUERS = {
+    "FFMGF": {"cik_str":1641229,"title":"First Mining Gold Corp."},
+    "MINE": {"cik_str":1823255,"title":"Mayfair Gold Corp."},
+    "ELBM": {"cik_str":1907184,"title":"Electra Battery Materials Corp"},
+    "DNN": {"cik_str":1063259,"title":"Denison Mines Corp."},
+    "MUX": {"cik_str":314203,"title":"McEwen Inc."},
+}
+def resolve_issuer(ticker, index):
+    pinned=PINNED_ISSUERS.get(ticker)
+    current=index.get(ticker)
+    if pinned and current and int(current["cik_str"])!=pinned["cik_str"]:
+        raise ValueError("Ticker mapping conflicts with verified CIK; identity review required")
+    return pinned or current
 EXHIBIT_TYPE = re.compile(r"^EX-(?:99|10|96)(?:\.[\w.]+)?$", re.I)
 MAX_EXHIBITS = 35
 class AccessHold(RuntimeError): pass
@@ -146,7 +163,11 @@ def run(root,agent,tickers,days):
         return 1
     by_ticker={v["ticker"].upper():v for v in index.values()}
     for ticker in dict.fromkeys(tickers):
-        issuer=by_ticker.get(ticker)
+        try:
+            issuer=resolve_issuer(ticker,by_ticker)
+        except ValueError as exc:
+            errors.append({"ticker":ticker,"error":str(exc)})
+            unresolved.append(ticker); continue
         if not issuer:
             unresolved.append(ticker); continue
         cik=str(issuer["cik_str"])
@@ -226,7 +247,9 @@ def self_test():
     try: exhibit_documents("<html>error</html>",idx)
     except ValueError: pass
     else: raise AssertionError("missing table must fail")
-    print("Eight offline smoke checks passed.")
+    assert resolve_issuer("FFMGF",{})["cik_str"]==1641229
+    assert "424B5" in FORMS
+    print("Ten offline smoke checks passed.")
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--results",type=Path)
