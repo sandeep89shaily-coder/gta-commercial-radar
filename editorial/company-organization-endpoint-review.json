@@ -489,6 +489,114 @@
       "access_status": "PENDING_VERIFICATION",
       "automated_collection_approved": false,
       "checked_on": "2026-12-13"
+    },
+    {
+      "name": "RWDI",
+      "project_reference": "C160",
+      "website": "https://rwdi.com/",
+      "careers": "https://rwdi.com/careers/",
+      "evidence": "https://rwdi.com/careers/",
+      "career_status": "OFFICIAL_CAREER_PAGE_SEARCH_MATCH_NOT_FEED_APPROVAL",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "Virica Biotech",
+      "project_reference": "C127",
+      "website": "https://www.viricabiotech.com/",
+      "careers": "https://www.viricabiotech.com/careers/",
+      "evidence": "https://www.viricabiotech.com/careers/",
+      "career_status": "OFFICIAL_CAREER_PAGE_SEARCH_MATCH_NOT_FEED_APPROVAL",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "TYLin",
+      "project_reference": "C143",
+      "website": "https://www.tylin.com/",
+      "careers": "https://www.tylin.com/careers",
+      "evidence": "https://www.tylin.com/careers",
+      "career_status": "OFFICIAL_CAREER_PAGE_SEARCH_MATCH_NOT_FEED_APPROVAL",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "Fotenn",
+      "project_reference": "C120; C145",
+      "website": "https://fotenn.com/contact/",
+      "careers": "https://fotenn.com/career/?lang=fr",
+      "evidence": "https://fotenn.com/career/?lang=fr",
+      "career_status": "OFFICIAL_CAREER_PAGE_SEARCH_MATCH_NOT_FEED_APPROVAL",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "Chandos",
+      "project_reference": "C154",
+      "website": "https://www.chandos.com/",
+      "careers": "https://www.chandos.com/join-our-team/",
+      "evidence": "https://www.chandos.com/join-our-team/",
+      "career_status": "OFFICIAL_CAREER_PAGE_SEARCH_MATCH_NOT_FEED_APPROVAL",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "MHBC",
+      "project_reference": "C143; C156",
+      "website": "https://www.mhbcplan.com/",
+      "careers": "https://www.mhbcplan.com/careers/",
+      "evidence": "https://www.mhbcplan.com/careers/",
+      "career_status": "OFFICIAL_CAREER_PAGE_SEARCH_MATCH_NOT_FEED_APPROVAL",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "Con-Cast Pipe",
+      "project_reference": "C144",
+      "website": "https://www.concastpipe.com/",
+      "careers": "https://www.concastpipe.com/careers/",
+      "evidence": "https://www.concastpipe.com/careers/",
+      "career_status": "OFFICIAL_CAREER_PAGE_SEARCH_MATCH_NOT_FEED_APPROVAL",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "Ward & Burke",
+      "project_reference": "C092",
+      "website": "https://www.wardandburke.com/",
+      "careers": "https://www.wardandburke.com/careers/current-vacancies/",
+      "evidence": "https://www.wardandburke.com/careers/current-vacancies/",
+      "career_status": "OFFICIAL_CAREER_PAGE_SEARCH_MATCH_NOT_FEED_APPROVAL",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "Gradient Wind",
+      "project_reference": "C156",
+      "website": "https://www.gradientwind.com/about/leadership-team/",
+      "careers": "https://www.gradientwind.com/careers/",
+      "evidence": "https://www.gradientwind.com/careers/",
+      "career_status": "OFFICIAL_CAREER_PAGE_SEARCH_MATCH_NOT_FEED_APPROVAL",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
     }
   ]
 }
