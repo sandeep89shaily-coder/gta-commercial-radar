@@ -1,0 +1,144 @@
+{
+  "review_date": "2026-12-13",
+  "scope": "Five primary IDs from uploaded 1324-record CSV. Recounted prior 85 unique primary IDs against CSV, 76 in-progress; adding five gives 90 primary and 81/209 in-progress. Related IDs excluded from primary count.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "No new lifecycle IDs; full register reconciliation outstanding.",
+  "records": [
+    {
+      "iaac_id": "89692",
+      "related_iaac_ids": [
+        "90824"
+      ],
+      "name": "Evergreen Hospice development",
+      "owner": "Evergreen Hospice",
+      "priority": "HIGH_CONSTRUCTION_TRACKING",
+      "milestones": [
+        {
+          "date": "2026-10-06",
+          "detail": "Original assessment terminated due to scope change."
+        },
+        {
+          "date": "2026-10-07",
+          "detail": "Replacement assessment 90824 public notice."
+        },
+        {
+          "date": "2026-10",
+          "detail": "Owner confirms construction commenced; opening expected early summer 2027."
+        }
+      ],
+      "contractor": "Zgemi Inc. (owner-confirmed builder)",
+      "scope": "Three-bed hospice, nursing station, shared kitchen, multipurpose space, associated utility and site works. Longer term network of 12 beds is separate future objective.",
+      "procurement": "No open package verified; monitor appointed builder.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?culture=en-CA&projDocs=89692",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90824",
+        "https://www.evgcares.org/residence",
+        "https://www.evgcares.org/post/evergreen-hospice-celebrates-groundbreaking-of-the-region-s-first-residential-hospice"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90209",
+      "name": "Kizell Municipal Drain Maintenance and Improvements",
+      "owner": "City of Ottawa",
+      "priority": "HIGH_STATUS_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2026-03-07",
+          "detail": "Consultation closed; NCC and ECCC determination pending in accessible registry."
+        }
+      ],
+      "scope": "Approximately 2.8 km drain rehabilitation, culverts, trenchless crossing, erosion protection, excavation, channel shaping and habitat restoration.",
+      "schedule": "Original target after July 15 2026 conditional on federal approvals; 3–6 months. Actual commencement unverified.",
+      "regulatory_contact": "IA-EI@ncc-ccn.ca",
+      "procurement": "No matching award or open package verified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90209",
+        "https://engage.ottawa.ca/kanata-lakes-golf-course-proposed-redevelopment/news_feed/independent-drainage-review-update"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "88691",
+      "related_iaac_ids": [
+        "87322"
+      ],
+      "name": "Sault Ste. Marie Canal downstream stop-log gains",
+      "owner": "Parks Canada",
+      "priority": "AWARD_TRACKING",
+      "milestones": [
+        {
+          "date": "2024-07-03",
+          "detail": "Indexed registry notice; consultation July 4–August 3."
+        },
+        {
+          "date": "2026-02-02",
+          "detail": "Related stop-log restoration solicitation 5P468-25-0167/A issued, official tender document indexed."
+        }
+      ],
+      "scope": "Canal lock asset rehabilitation; related stop-log restoration procurement identified, precise linkage to assessment not confirmed.",
+      "procurement": "Secondary award index reports $447843 to Soo Foundry & Machine (1980) Ltd for related stop-log restoration. Official contract detail and linkage not confirmed; no open package.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?projDocs=88691",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/87322",
+        "https://canadabuys.canada.ca/en/tender-opportunities?current_tab=c&words=Holiday+Inn+Express+Sault+Ste-Marie",
+        "https://wonable.io/awards/parks-canada-agency-pc-soo-foundry-machine-1980-ltd-fa2cb5c8"
+      ],
+      "limitation": "Original 88691 detail page inaccessible; indexed registry notice used.",
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "89831",
+      "name": "YMCA Camp Kitchikewana pumphouse replacement",
+      "owner": "YMCA Camp Kitchikewana",
+      "priority": "MEDIUM_STATUS_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2025-09-19",
+          "detail": "Consultation closed; no later determination located."
+        }
+      ],
+      "scope": "Replacement of deteriorated 8 by 16 foot water treatment building and stairs, reuse existing intake piping. No new treatment train or pump replacement specified.",
+      "regulatory_contact": "info.gbi-ibg@pc.gc.ca; 705-527-7200",
+      "procurement": "No tender or award verified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89831?culture=en-CA"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "80182",
+      "name": "Global First Power Micro Modular Reactor Project",
+      "owner": "Global First Power",
+      "priority": "HOLD",
+      "milestones": [
+        {
+          "date": "2024-08",
+          "detail": "CNSC paused assessment and licence review."
+        },
+        {
+          "date": "2024-10",
+          "detail": "Parent Ultra Safe Nuclear Corporation filed US Chapter 11."
+        },
+        {
+          "date": "2026-09-10",
+          "detail": "CNL announced closure of invitation program effective July 2026; initial Chalk River and Whiteshell proposals no longer active within CNL process."
+        }
+      ],
+      "scope": "Historical proposed demonstration project; no active construction or current procurement established.",
+      "procurement": "Exclude from active commercial opportunity queue; monitor documented regulatory resumption.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80182",
+        "https://www.cnsc-ccsn.gc.ca/eng/reactors/new-reactor-power-plant-projects/new-reactor-power-plant-facilities/global-first-micro-modular-reactor-project/",
+        "https://www.cnl.ca/canadian-nuclear-laboratories-transitions-clean-energy-program-to-support-growing-momentum-in-domestic-nuclear-power-industry/"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    }
+  ]
+}
