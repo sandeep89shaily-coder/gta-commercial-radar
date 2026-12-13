@@ -1,0 +1,164 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 2,
+  "shortlist_size": 16,
+  "reviewed_this_batch": 5,
+  "cumulative_reviewed": 10,
+  "remaining": 6,
+  "verified_open_packages": 0,
+  "publication": false,
+  "limitations": "Targeted public searches, not exhaustive procurement clearance. Private register, identity reconciliation and live deployment verification remain outstanding. No confirmed contractor or project-specific budget for these five.",
+  "records": [
+    {
+      "iaac_id": "90647",
+      "title": "Pine View Golf Course clubhouse replacement",
+      "owner": "Pine View Golf Course",
+      "location": "Ottawa",
+      "priority": "CONSTRUCTION_STAGE_MONITOR",
+      "milestones": [
+        [
+          "2026-09-11",
+          "NCC determination for demolition favourable with mitigation"
+        ],
+        [
+          "2026-10-12",
+          "Operator announced clubhouse closure for new building construction"
+        ]
+      ],
+      "scope": "Demolition followed by replacement building. Potential structural, mechanical, electrical, plumbing and kitchen trades are inferred, not specified.",
+      "procurement": "No current matching award, live solicitation or project budget verified. Demolition determination does not establish approval of replacement scope.",
+      "sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90647/document/168413",
+        "https://pineview.com/en/events",
+        "https://pineview.com/en/contact"
+      ],
+      "review_date": "2026-12-13",
+      "identity_status": "PROVISIONAL_DISTINCT_ACCESSIBLE_NAME_SCREEN_ONLY",
+      "verified_open_package": false,
+      "new_lifecycle_id": null,
+      "publication_approved": false
+    },
+    {
+      "iaac_id": "90356",
+      "title": "Eccolands Park boat launch rehabilitation",
+      "owner": "City of Ottawa",
+      "location": "Ottawa",
+      "priority": "PROCUREMENT_STATUS_RECHECK",
+      "municipal_project_code": "CF000385",
+      "municipal_project_manager": "Matthew Knight (January 22, 2026 forecast)",
+      "scope": "Replacement launch in reinforced precast and cast-in-place concrete; potential marine works and environmental mitigation.",
+      "milestones": [
+        [
+          "2025",
+          "Councillor update reports completed design drawings, permit applications underway and conditional late-summer 2026 construction"
+        ],
+        [
+          "2026-01-22",
+          "Municipal forecast lists June 2026 tender closing; page 6 visually checked"
+        ],
+        [
+          "2026-04-09",
+          "Federal consultation opened"
+        ],
+        [
+          "2026-05-09",
+          "Federal consultation closed"
+        ]
+      ],
+      "procurement": "No matching current open tender or award verified in targeted searches. Forecast is historical and not a live notice.",
+      "sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90356?culture=en-CA",
+        "https://oca.ca/app/uploads/2026/01/Forecasted-Tender-Listing-January-22-2026.pdf#page=6",
+        "https://gloucestersouthgate.ca/eccolands-boat-launch-replacement/"
+      ],
+      "review_date": "2026-12-13",
+      "identity_status": "PROVISIONAL_DISTINCT_ACCESSIBLE_NAME_SCREEN_ONLY",
+      "verified_open_package": false,
+      "new_lifecycle_id": null,
+      "publication_approved": false
+    },
+    {
+      "iaac_id": "89886",
+      "title": "Mitaanjigamiing First Nation subdivision",
+      "owner": "Mitaanjigamiing First Nation",
+      "priority": "COMMUNITY_AUTHORIZED_CIVIL_MONITOR",
+      "scope": "28 residential lots, septic fields, 708 m road, 1200 m watermain extension, culverts and electrical distribution.",
+      "contact": {
+        "phone": "807-274-2188",
+        "type": "General administration, not confirmed project buyer"
+      },
+      "procurement": "No verified current tender, award, committed project budget or construction status. Official project indexed content recovered; direct retrieval unsuccessful.",
+      "sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89886?culture=en-CA",
+        "https://mitaanjigamiing.ca/staff-directory/"
+      ],
+      "review_date": "2026-12-13",
+      "identity_status": "PROVISIONAL_DISTINCT_ACCESSIBLE_NAME_SCREEN_ONLY",
+      "verified_open_package": false,
+      "new_lifecycle_id": null,
+      "publication_approved": false
+    },
+    {
+      "iaac_id": "88927",
+      "title": "Eabametoong First Nation 10-lot subdivision",
+      "owner": "Eabametoong First Nation",
+      "priority": "COMMUNITY_AUTHORIZED_CIVIL_MONITOR",
+      "scope": "10 lots, road, water and sanitary extensions, hydrants and electrical servicing.",
+      "milestones": [
+        [
+          "2024-10-20",
+          "Comments closed; direct official registry page still in progress"
+        ],
+        [
+          "2026-07-09",
+          "Separate East End subdivision 89982 received favourable determination per official index; do not attribute to 88927"
+        ]
+      ],
+      "procurement": "No matching current tender or award verified. Reconcile against larger East End development before assigning identity or aggregating value.",
+      "sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88927?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89982?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?projDocs=89982"
+      ],
+      "review_date": "2026-12-13",
+      "identity_status": "PROVISIONAL_DISTINCT_ACCESSIBLE_NAME_SCREEN_ONLY",
+      "verified_open_package": false,
+      "new_lifecycle_id": null,
+      "publication_approved": false
+    },
+    {
+      "iaac_id": "89002",
+      "title": "Chippewas of Nawash lot servicing",
+      "owner": "Chippewas of Nawash Unceded First Nation",
+      "priority": "COMMUNITY_AUTHORIZED_CIVIL_MONITOR",
+      "scope": "15,000 square metres of proposed housing lot servicing, clearing, grading and utilities.",
+      "milestones": [
+        [
+          "2024-10-24",
+          "Assessment commenced"
+        ],
+        [
+          "2026-12-13",
+          "Direct registry still lists in progress"
+        ]
+      ],
+      "contact": {
+        "name": "Bill Jones",
+        "role": "Public Works/Capital Manager",
+        "phone": "519-534-3266 ext 100",
+        "type": "Publicly listed departmental contact; not confirmed project buyer"
+      },
+      "procurement": "No matching current tender, award or project budget verified. Other housing bid forms cannot be attributed to this specific assessment.",
+      "sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89002",
+        "https://nawash.ca/capital-management-the-public-works/",
+        "https://nawash.ca/housing/"
+      ],
+      "review_date": "2026-12-13",
+      "identity_status": "PROVISIONAL_DISTINCT_ACCESSIBLE_NAME_SCREEN_ONLY",
+      "verified_open_package": false,
+      "new_lifecycle_id": null,
+      "publication_approved": false
+    }
+  ]
+}
