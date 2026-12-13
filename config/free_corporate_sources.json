@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "reviewed": "2026-12-13",
+  "publication": false,
+  "sources": [
+    {
+      "id": "OCL_REGISTRATIONS",
+      "catalogue": "https://open.canada.ca/data/en/dataset/70ef2117-1095-4d77-80eb-b87f2bada2a4",
+      "download": "https://lobbycanada.gc.ca/media/zwcjycef/registrations_enregistrements_ocl_cal.zip",
+      "dictionary": "https://lobbycanada.gc.ca/media/hcvmsu4e/dictionary_registrations_dictionnaire_enregistrements.xlsx",
+      "licence": "https://lobbycanada.gc.ca/en/open-data/open-data-licence-agreement/",
+      "commercial_use": "PERMITTED_SUBJECT_TO_TERMS",
+      "personal_information": "EXCLUDED_FROM_LICENCE",
+      "status": "SCHEMA_VALIDATION_REQUIRED",
+      "enabled": false
+    },
+    {
+      "id": "OCL_COMMUNICATIONS",
+      "catalogue": "https://open.canada.ca/data/en/dataset/a34eb330-7136-4f5e-9f5f-3ba41df58b06",
+      "download": "https://lobbycanada.gc.ca/media/mqbbmaqk/communications_ocl_cal.zip",
+      "dictionary": "https://lobbycanada.gc.ca/media/ilifarxv/communications_dictionary_dictionnaire_communication.xlsx",
+      "licence": "https://lobbycanada.gc.ca/en/open-data/open-data-licence-agreement/",
+      "commercial_use": "PERMITTED_SUBJECT_TO_TERMS",
+      "personal_information": "EXCLUDED_FROM_LICENCE",
+      "status": "SCHEMA_VALIDATION_REQUIRED",
+      "enabled": false
+    },
+    {
+      "id": "INFRASTRUCTURE_CANADA_PROJECTS",
+      "catalogue": "https://open.canada.ca/data/en/dataset/beee0771-dab9-4be8-9b80-f8e8b3fdfd9d",
+      "download": "https://www.infrastructure.gc.ca/alt-format/opendata/project-list-liste-de-projets-bil.csv",
+      "dictionary": "https://www.infrastructure.gc.ca/alt-format/opendata/project-list-dictionary-liste-de-projets-dictionnaire-en.txt",
+      "status": "CHECK_EXISTING_COVERAGE_AND_LICENCE",
+      "enabled": false
+    }
+  ]
+}
