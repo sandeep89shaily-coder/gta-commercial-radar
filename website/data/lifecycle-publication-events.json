@@ -280,6 +280,48 @@
       "kind": "updated",
       "published_at": "2026-12-11T15:06:39-05:00",
       "summary": "Contractor reports structural topping-out at Brampton expansion; exact event date unverified. Existing September source date retained."
+    },
+    {
+      "project_id": "LC-361",
+      "record_id": "lifecycle:LC-361",
+      "kind": "new",
+      "published_at": "2026-12-13T14:51:39-05:00",
+      "summary": "New source-reviewed project brief. County reports near-complete design and a $10 million commitment toward an estimated $55 million second crossing. Earlier tender target was conditional and has passed; current award or tender not verified."
+    },
+    {
+      "project_id": "LC-362",
+      "record_id": "lifecycle:LC-362",
+      "kind": "new",
+      "published_at": "2026-12-13T14:51:39-05:00",
+      "summary": "New source-reviewed project brief. Design and funding-dependent planning; 2023 regulatory consultation closed. No verified current construction award, budget or tender in this final source review."
+    },
+    {
+      "project_id": "LC-363",
+      "record_id": "lifecycle:LC-363",
+      "kind": "new",
+      "published_at": "2026-12-13T14:51:39-05:00",
+      "summary": "New source-reviewed project brief. Adopted 2026 capital budget lists $295.8 million for project 907436, Algonquin College to Billings Bridge. Funding agreement, construction schedule and contract award not verified. Separate intersection works are not the full corridor."
+    },
+    {
+      "project_id": "LC-364",
+      "record_id": "lifecycle:LC-364",
+      "kind": "new",
+      "published_at": "2026-12-13T14:51:39-05:00",
+      "summary": "New source-reviewed project brief. Related plant received favourable environmental determination. Septic rehabilitation assessment lists equipment scope; no current purchase order, award or open tender verified. Related assessments grouped for monitoring, without aggregating project values."
+    },
+    {
+      "project_id": "LC-365",
+      "record_id": "lifecycle:LC-365",
+      "kind": "new",
+      "published_at": "2026-12-13T14:51:39-05:00",
+      "summary": "New source-reviewed project brief. Historic June 2026 forecast for CF000385 is not an open solicitation. Federal assessment consultation closed May 9; award, current budget and completion unverified."
+    },
+    {
+      "project_id": "LC-366",
+      "record_id": "lifecycle:LC-366",
+      "kind": "new",
+      "published_at": "2026-12-13T14:51:39-05:00",
+      "summary": "New source-reviewed project brief. Owner targets 2027 construction subject to permits and budget approval. Federal consultation closed August 23, 2026. No verified current bid or award."
     }
   ]
 }

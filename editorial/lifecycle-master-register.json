@@ -5,16 +5,16 @@
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 129,
-    "consolidated_register": 360,
+    "added_project_identities": 135,
+    "consolidated_register": 366,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 360,
+    "projects_with_linked_public_records": 366,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 399,
+    "unique_public_records": 405,
     "dispositions": {
       "linked_existing_project": 232,
       "procurement_record_not_counted": 35,
-      "new_project_identity": 129,
+      "new_project_identity": 135,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -3260,6 +3260,60 @@
       "public_record_ids": [
         "lifecycle:LC-360"
       ]
+    },
+    {
+      "id": "LC-361",
+      "name": "Northumberland County — Campbellford second Trent River crossing",
+      "location": "Campbellford",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-361"
+      ]
+    },
+    {
+      "id": "LC-362",
+      "name": "City of Ottawa — Blair Road transit priority and HOV lanes",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-362"
+      ]
+    },
+    {
+      "id": "LC-363",
+      "name": "City of Ottawa — Baseline–Heron Transitway, Algonquin College to Billings Bridge",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-363"
+      ]
+    },
+    {
+      "id": "LC-364",
+      "name": "Shoal Lake 40 First Nation — Shoal Lake 40 wastewater infrastructure",
+      "location": "Shoal Lake 40",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-364"
+      ]
+    },
+    {
+      "id": "LC-365",
+      "name": "City of Ottawa — Eccolands Park boat launch rehabilitation",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-365"
+      ]
+    },
+    {
+      "id": "LC-366",
+      "name": "City of Kingston — Cecil and Wilma Graham Park improvements",
+      "location": "Kingston",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-366"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -5220,6 +5274,36 @@
       "status": "new_project_identity",
       "project_id": "LC-360",
       "basis": "Official IAAC 80122 and supporting regulator records; accessible register review; private aliases unavailable."
+    },
+    "lifecycle:LC-361": {
+      "status": "new_project_identity",
+      "project_id": "LC-361",
+      "basis": "Public sources IAAC 81483; accessible master, lifecycle configuration, tracking index and current feed checked; separate private aliases unavailable."
+    },
+    "lifecycle:LC-362": {
+      "status": "new_project_identity",
+      "project_id": "LC-362",
+      "basis": "Public sources IAAC 85898; accessible master, lifecycle configuration, tracking index and current feed checked; separate private aliases unavailable."
+    },
+    "lifecycle:LC-363": {
+      "status": "new_project_identity",
+      "project_id": "LC-363",
+      "basis": "Public sources IAAC 80502; accessible master, lifecycle configuration, tracking index and current feed checked; separate private aliases unavailable."
+    },
+    "lifecycle:LC-364": {
+      "status": "new_project_identity",
+      "project_id": "LC-364",
+      "basis": "Public sources IAAC 89407 / 90590; accessible master, lifecycle configuration, tracking index and current feed checked; separate private aliases unavailable."
+    },
+    "lifecycle:LC-365": {
+      "status": "new_project_identity",
+      "project_id": "LC-365",
+      "basis": "Public sources IAAC 90356; accessible master, lifecycle configuration, tracking index and current feed checked; separate private aliases unavailable."
+    },
+    "lifecycle:LC-366": {
+      "status": "new_project_identity",
+      "project_id": "LC-366",
+      "basis": "Public sources IAAC 90664; accessible master, lifecycle configuration, tracking index and current feed checked; separate private aliases unavailable."
     }
   }
 }

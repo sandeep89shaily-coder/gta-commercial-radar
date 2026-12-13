@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-13",
+  "method": "Original factual summaries of public source evidence, without copied documents or imagery. Source dates are original milestones. Current award status and private-register aliases not established.",
+  "observations": [
+    {
+      "record_id": "lifecycle:LC-361",
+      "source_url": "https://joinin.northumberland.ca/trentrivercrossing?tool=survey_tool",
+      "source_date": "2026-01-14",
+      "reviewed_factual_summary": "Proposed new Trent River crossing and related road network, with design, property acquisition and utility relocation underway. Main bridge construction remains dependent on funding and permits.",
+      "limitation": "County reports near-complete design and a $10 million commitment toward an estimated $55 million second crossing. Earlier tender target was conditional and has passed; current award or tender not verified.",
+      "additional_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/81483",
+      "timeline": "2017: municipal EA approved; 2025: land acquisition and utility relocation initiated; 2026 capital summary: preparatory works funded from carryover."
+    },
+    {
+      "record_id": "lifecycle:LC-362",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/85898",
+      "source_date": "2023-10-12",
+      "reviewed_factual_summary": "Proposed transit priority lanes between Blair LRT station and Innes Road, with walking, cycling and drainage improvements.",
+      "limitation": "Design and funding-dependent planning; 2023 regulatory consultation closed. No verified current construction award, budget or tender in this final source review.",
+      "additional_source_url": "https://ottawa.ca/en/city-hall/public-engagement/public-engagement-project-search/blair-road-transit-priority-and-high-occupancy-vehicle-lanes",
+      "timeline": "October 12, 2023: federal consultation closed; current city planning material reviewed."
+    },
+    {
+      "record_id": "lifecycle:LC-363",
+      "source_url": "https://documents.ottawa.ca/sites/default/files/2026%20Adopted%20Budget%20Book%20English%20Condensed.pdf",
+      "source_date": "2025-12-10",
+      "reviewed_factual_summary": "Median bus rapid transit corridor with related intersection and active transportation improvements. Separate Baseline–Greenbank works are already underway and are not the wider corridor contract.",
+      "limitation": "Adopted 2026 capital budget lists $295.8 million for project 907436, Algonquin College to Billings Bridge. Funding agreement, construction schedule and contract award not verified. Separate intersection works are not the full corridor.",
+      "additional_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/80502",
+      "timeline": "2017: transit environmental assessment process; 2026: adopted capital authority; March 2026: separate Greenbank intersection work."
+    },
+    {
+      "record_id": "lifecycle:LC-364",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90590/document/167502?culture=en-CA",
+      "source_date": "2026-08-07",
+      "reviewed_factual_summary": "Septic rehabilitation and related wastewater treatment infrastructure. Treat related assessments as one editorial group, not two independent investments.",
+      "limitation": "Related plant received favourable environmental determination. Septic rehabilitation assessment lists equipment scope; no current purchase order, award or open tender verified. Related assessments grouped for monitoring, without aggregating project values.",
+      "additional_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/89407?culture=en-CA",
+      "timeline": "March 18, 2021: funding announcement; August 7, 2026: related plant favourable determination and historical RFQ deadline."
+    },
+    {
+      "record_id": "lifecycle:LC-365",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90356?culture=en-CA",
+      "source_date": "2026-05-09",
+      "reviewed_factual_summary": "Replacement of existing public boat launch, concrete and marine civil works. Municipal project code CF000385.",
+      "limitation": "Historic June 2026 forecast for CF000385 is not an open solicitation. Federal assessment consultation closed May 9; award, current budget and completion unverified.",
+      "additional_source_url": "https://oca.ca/app/uploads/2026/01/Forecasted-Tender-Listing-January-22-2026.pdf",
+      "timeline": "January 22, 2026: municipal tender forecast; April 9: consultation opened; May 9: consultation closed."
+    },
+    {
+      "record_id": "lifecycle:LC-366",
+      "source_url": "https://getinvolved.cityofkingston.ca/cecil-and-wilma-graham-park-improvements?tool=news_feed",
+      "source_date": "2026-08-31",
+      "reviewed_factual_summary": "Proposed boat launch, floating dock, parking, trails and park improvements.",
+      "limitation": "Owner targets 2027 construction subject to permits and budget approval. Federal consultation closed August 23, 2026. No verified current bid or award.",
+      "additional_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90664",
+      "timeline": "2026 budget proposal: deferral; 2026 owner engagement page: revised 2027 target."
+    }
+  ]
+}

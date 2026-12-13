@@ -743,6 +743,19 @@
         "lifecycle:LC-359": "b9e64f3d6bff3a56ac14944bcd7375029cb7294b150b649749b399a8117947d5",
         "lifecycle:LC-360": "27c459ad0301fd013818b7834b2a207bff9f894bfce0bc20bc17838f6c5906c5"
       }
+    },
+    {
+      "snapshot": "release-2026-12-13-iaac-six-civilian",
+      "archive_approved_on": "2026-12-13",
+      "archive_reviewer": "Operator authorized source-reviewed public project release",
+      "record_digests": {
+        "lifecycle:LC-361": "aded0ec2bfaa90f4042c986239030b48a89709284331c8966e3e8b03e3a20789",
+        "lifecycle:LC-362": "344b7325f1f34c8c7db357ce6b5d21a30bf934842579ef78f1ec3445a5274487",
+        "lifecycle:LC-363": "67c04367bb6deecad882d5cba5819960a6ed14e119bf2d1046f9bc962a40a581",
+        "lifecycle:LC-364": "63859603d8252cb55ddfd74e7100729a34335f2faa033032830958e248cbd69f",
+        "lifecycle:LC-365": "c516f3d89f40ffd014262be8051bb7e7ce54413ae5d718ee85ff79519ff3ab1e",
+        "lifecycle:LC-366": "090a9506a4e9b3791974e12b178caae313b1da7a7233d1e4e5ade22bfc8e150f"
+      }
     }
   ],
   "revoked_record_ids": []
