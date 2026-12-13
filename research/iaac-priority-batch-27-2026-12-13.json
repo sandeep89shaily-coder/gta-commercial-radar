@@ -1,0 +1,211 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 27,
+  "scope": "Five distinct primary IDs verified against CSV frozen baseline and 131 prior primary IDs. Original 209 in-progress, prior 122 reviewed, now 127 reviewed, 82 remaining. Total primary IDs 136.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "Carling 90559 and 90560 linked to previously investigated 90561; Whitefish combined funding not duplicated. No lifecycle identities assigned; private alias clearance outstanding.",
+  "website_verification": {
+    "source": "https://comintel.ca/project-lifecycles.html",
+    "published_research_records": 596,
+    "detailed_investigations": 202,
+    "registered_identities": 360,
+    "published_directory_entries": 494,
+    "limitations": "Directory counters and C202 listing confirmed. Direct C202 page and sitemap retrieval failed."
+  },
+  "records": [
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "90560",
+      "name": "Carling Cooling Equipment Replacement – Buildings 8 and 9",
+      "owner": "Public Services and Procurement Canada",
+      "location": "Ottawa, Ontario",
+      "baseline_updated_at": "2026-06-23",
+      "priority": "RELATED_SCOPE_REVIEW",
+      "scope": "Replace ageing chillers and cooling towers, update refrigerant and centralize cooling. Commercial equipment categories include pumps, heat exchangers, piping and controls; final award and selected models unverified.",
+      "milestones": [
+        {
+          "date": "2026-06-19",
+          "detail": "Federal public consultation notice."
+        },
+        {
+          "date": "2025-12-10",
+          "detail": "Indexed BGIS commissioning services notice reports closing date; original notice inaccessible."
+        },
+        {
+          "date": "2026-12-12",
+          "detail": "ConstructConnect mechanical package updated; explicitly Post-Bid, describes future tender following prequalification."
+        },
+        {
+          "date": "2026-12-11",
+          "detail": "Secondary records report steel and demolition RFQs closed; roofing secondary sources inconsistent, no original addenda inspected."
+        }
+      ],
+      "procurement": "Part of same program as 90559 and previously reviewed 90561; BGIS indexed reference RP4P000342/338/340 covers all three. EllisDon identified as prequalification issuer by OCA, not a verified prime award value. Mechanical industry listing value CAD 470000 not owner-confirmed or total project budget. No live package or award verified. Track future eligible mechanical tender, roofing, steel and demolition results via MERX.",
+      "supplier_route": "https://www.merx.com/ellisdoncorporation",
+      "related_assessment_ids": [
+        "90559",
+        "90561"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90560",
+        "https://www.bgis.merx.com/public/solicitations/3411907214/abstract",
+        "https://www.bgis.merx.com/public/solicitations/3744096210/abstract",
+        "https://projects.constructconnect.com/details/7674342-carling-cooling-equipment-replacement&find_loc=-K2H-8E9",
+        "https://oca.ca/bids-projects/bid-closing-calendar/",
+        "https://tenderpipe.com/tender/carling-cooling-equipment-replacement-rfq-004-structural-steel-package-784e810a/",
+        "https://tenderpipe.com/tender/carling-cooling-equipment-replacement-rfq-009-demolition-package-56eb772c/"
+      ],
+      "limitations": "Original BGIS bid documents and decision status not retrievable in this pass; source-level mechanical scope retrieved, not a current open solicitation."
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "90559",
+      "name": "Carling Cooling Equipment Replacement – Buildings 10 West and Building 10 East",
+      "owner": "Public Services and Procurement Canada",
+      "location": "Ottawa, Ontario",
+      "baseline_updated_at": "2026-06-23",
+      "priority": "RELATED_SCOPE_REVIEW",
+      "scope": "Renew ageing cooling equipment and refrigerant, using existing connections for consolidated cooling. Same three-project procurement program as 90560 and 90561. Do not sum separate assessments as independent capital programs.",
+      "milestones": [
+        {
+          "date": "2026-06-19",
+          "detail": "Federal public consultation notice."
+        },
+        {
+          "date": "2026-12-12",
+          "detail": "Latest retrieved mechanical listing post-bid; industry describes three-plant program across six buildings."
+        }
+      ],
+      "procurement": "Refer to shared procurement evidence in 90560. No independent current award or open package verified. OCA identifies EllisDon as issuer for roofing RFQ-006, steel RFQ-004 and demolition RFQ-009; verify original tender and addenda before outreach.",
+      "related_assessment_ids": [
+        "90560",
+        "90561"
+      ],
+      "supplier_route": "https://www.merx.com/ellisdoncorporation",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90559",
+        "https://www.bgis.merx.com/public/solicitations/3411907214/abstract",
+        "https://www.bgis.merx.com/public/solicitations/3744096210/abstract",
+        "https://projects.constructconnect.com/details/7674342-carling-cooling-equipment-replacement&find_loc=-K2H-8E9",
+        "https://oca.ca/bids-projects/bid-closing-calendar/",
+        "https://tenderpipe.com/tender/carling-cooling-equipment-replacement-rfq-004-structural-steel-package-784e810a/",
+        "https://tenderpipe.com/tender/carling-cooling-equipment-replacement-rfq-009-demolition-package-56eb772c/"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "88714",
+      "name": "City of Kawartha Lakes - Repair of Existing Stormwater Outlet",
+      "owner": "City of Kawartha Lakes",
+      "location": "Old Mill Park, Lindsay",
+      "baseline_updated_at": "2024-07-11",
+      "priority": "MAINTENANCE_MONITOR",
+      "scope": "Stabilize bank adjacent to stormwater outlet and install approximately 16 m2 rock erosion protection at Scugog River, part of Old Mill Park reconstruction.",
+      "milestones": [
+        {
+          "date": "2024-07-11",
+          "detail": "Parks Canada notice."
+        },
+        {
+          "date": "2024-08-10",
+          "detail": "Comments closed; retrieved registry still in progress."
+        }
+      ],
+      "procurement": "No matching award, current budget or open tender verified. Separate boardwalk and park rehabilitation not necessarily same contract. Small civil/erosion control scope; monitor city portal.",
+      "regulatory_contact": "trentsevern@pc.gc.ca; 705-750-4900 or 1-888-773-8888",
+      "supplier_route": "https://kawarthalakes.bidsandtenders.ca/",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88714",
+        "https://www.kawarthalakes.ca/business-development/doing-business-with-the-city/procurement/",
+        "https://kawarthalakes.bidsandtenders.ca/"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "84059",
+      "name": "WRFN Septic Bed Assessment/Replacement Program",
+      "owner": "Whitefish River First Nation",
+      "location": "Whitefish River First Nation, Ontario",
+      "baseline_updated_at": "2022-10-20",
+      "priority": "FUNDED_PROGRAM_RECONCILIATION",
+      "scope": "Septic bed replacement and repairs. Related 82815 covers lagoon and septic bed program; broader funding must not be assigned solely to 84059.",
+      "milestones": [
+        {
+          "date": "2021-03",
+          "detail": "Ontario funding backgrounder identifies federal CAD 2,219,850, provincial CAD 542,531 and recipient CAD 197,419 for combined lagoon/septic program; arithmetic total CAD 2,959,800."
+        },
+        {
+          "date": "2022-11-20",
+          "detail": "Indexed 84059 notice indicates comments closed; official index still in progress."
+        },
+        {
+          "date": "2023-06-15",
+          "detail": "Separate related 82815 favourable determination."
+        }
+      ],
+      "procurement": "No current septic-specific tender or award verified. Separate 2024 watermain project and waste transfer facility not evidence of septic contract. Related program funding is not remaining procurement value. Original registry full page inaccessible; indexed official evidence used.",
+      "related_assessment_ids": [
+        "82815",
+        "89969"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84059",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/82815",
+        "https://iaac-aeic.gc.ca/050/evaluations/document/152039",
+        "https://news.ontario.ca/en/backgrounder/60807/canada-and-ontario-invest-in-clean-water-wastewater-and-storm-water-projects-in-37-first-nation-comm"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "88657",
+      "name": "Windigo Island Dock Replacement Project",
+      "owner": "Animakee Wa Zhing #37 First Nation",
+      "location": "Lake of the Woods, Ontario",
+      "baseline_updated_at": "2024-06-21",
+      "priority": "PRIORITY_COMMERCIAL_REVIEW",
+      "scope": "Flood damage repair involving replacement of 19 existing crib docks with fixed shore and floating sections, shoreline erosion protection and replacement pedestrian boardwalk.",
+      "milestones": [
+        {
+          "date": "2024-06-20",
+          "detail": "ISC notice of intent."
+        },
+        {
+          "date": "2024-07-20",
+          "detail": "Public comment deadline; retrieved registry in progress."
+        },
+        {
+          "date": "2026-12-13",
+          "detail": "Award search found certificates for separate housing, health centre and helipad contracts. None establishes the dock award."
+        }
+      ],
+      "procurement": "Potential dock fabrication, ramps, marine installation, riprap and boardwalk materials. No current matching open tender, contractor award or budget verified. Earlier accessibility project 80314 is separate assessed scope; confirm overlap with owner.",
+      "regulatory_contact": "Robyn Bolton, ISC; robyn.bolton@sac-isc.gc.ca; 807-358-1698 (regulatory only)",
+      "related_assessment_ids": [
+        "80314"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88657",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80314?culture=en-CA",
+        "https://canada.constructconnect.com/dcn/certificates-and-notices/2ED63991-7BBB-451B-A15D-93D1716DA91C",
+        "https://canada.constructconnect.com/dcn/certificates-and-notices/1B5A877E-6CD4-4634-9F7F-ACD0182974F6",
+        "https://canada.constructconnect.com/dcn/certificates-and-notices/8D34C99B-ADEB-4C04-839D-42A06F3C1638"
+      ]
+    }
+  ]
+}
