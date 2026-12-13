@@ -18,9 +18,23 @@
       "status": "PERMISSION_HOLD",
       "enabled": false,
       "endpoint": null,
-      "reference": "https://www.newsfilecorp.com/search",
+      "reference": "https://www.newsfilecorp.com/news/",
       "rights_reference": "https://www.newsfilecorp.com/termsofuse.php",
-      "notes": "Public RSS directory exists; commercial reuse and automated processing permission must be confirmed. No bypass of bot controls."
+      "notes": "Public website terms limit use to personal/noncommercial. Full text RSS available on request. No automated commercial collection before permission.",
+      "contact_email": "office@newsfilecorp.com",
+      "contact_url": "https://www.newsfilecorp.com/contact.php",
+      "delivery": "RSS_BY_AGREEMENT",
+      "pricing_status": "UNKNOWN",
+      "permission": {
+        "status": "NOT_CONFIRMED",
+        "agreement_reference": null,
+        "valid_until": null,
+        "automated_ingestion": false,
+        "internal_analysis": false,
+        "derived_facts_publication": false,
+        "retention_days": null
+      },
+      "commercial_commitment": false
     },
     {
       "id": "GLOBENEWSWIRE",
@@ -28,9 +42,23 @@
       "status": "PERMISSION_HOLD",
       "enabled": false,
       "endpoint": null,
-      "reference": "https://www.globenewswire.com/Rss/List",
+      "reference": "https://www.globenewswire.com/en/newswire-press-release-content",
       "rights_reference": "https://www.globenewswire.com/newswire-press-release-content",
-      "notes": "Public feeds and custom delivery; request terms for automated commercial intelligence and factual summaries. Contact media@globenewswire.com."
+      "notes": "Custom feeds are offered; confirm automated commercial use, retention and factual summary publication in writing.",
+      "contact_email": "media@globenewswire.com",
+      "contact_url": "https://www.globenewswire.com/home/about/media-relations",
+      "delivery": "RSS_OR_CUSTOM_FEED",
+      "pricing_status": "UNKNOWN",
+      "permission": {
+        "status": "NOT_CONFIRMED",
+        "agreement_reference": null,
+        "valid_until": null,
+        "automated_ingestion": false,
+        "internal_analysis": false,
+        "derived_facts_publication": false,
+        "retention_days": null
+      },
+      "commercial_commitment": false
     },
     {
       "id": "SEDAR_PLUS_DDS",
@@ -38,9 +66,24 @@
       "status": "LICENSE_HOLD",
       "enabled": false,
       "endpoint": null,
-      "reference": "https://www.securities-administrators.ca/about/contact-us/",
+      "reference": "https://www.securities-administrators.ca/national-systems/data-distribution-services/",
       "rights_reference": "https://systems.securities-administrators.ca/terms-of-use/",
-      "notes": "Structured DDS access; ask about pricing and commercial rights. No public-site scraping; no purchase authorized."
+      "notes": "CSA offers license scoping for AI and market intelligence products. Request sample schema and permissions for internal processing and factual summaries. Public-site scraping not authorized.",
+      "delivery": "SFTP",
+      "frequency": "REAL_TIME",
+      "contact_url": "https://www.securities-administrators.ca/national-systems/data-distribution-services/",
+      "scope": "SEDAR+ reporting issuer filings, issuer profiles, metadata and document references; exclude NRD and SEDI",
+      "pricing_status": "QUOTE_REQUIRED",
+      "permission": {
+        "status": "NOT_CONFIRMED",
+        "agreement_reference": null,
+        "valid_until": null,
+        "automated_ingestion": false,
+        "internal_analysis": false,
+        "derived_facts_publication": false,
+        "retention_days": null
+      },
+      "commercial_commitment": false
     },
     {
       "id": "ISSUER_IR",
@@ -50,7 +93,17 @@
       "endpoint": null,
       "reference": null,
       "rights_reference": null,
-      "notes": "Approve individual issuer endpoints and document rights; prioritize Ontario non-SEC issuers and private facility owners."
+      "notes": "Approve individual issuer endpoints and document rights; prioritize Ontario non-SEC issuers and private facility owners.",
+      "permission": {
+        "status": "NOT_CONFIRMED",
+        "agreement_reference": null,
+        "valid_until": null,
+        "automated_ingestion": false,
+        "internal_analysis": false,
+        "derived_facts_publication": false,
+        "retention_days": null
+      },
+      "commercial_commitment": false
     }
   ]
 }
