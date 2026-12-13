@@ -1,0 +1,190 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 32,
+  "scope": "Actual pandas audit of original 1324-record CSV: 151 prior primary IDs all present, 142 of 209 distinct frozen in-progress baseline IDs covered. Five replacements confirmed in remaining 67. Now 147/209, 62 remaining; 156 total primary IDs. Initial unfinished batch 32 selection excluded, not counted.",
+  "excluded_initial_ids": [
+    {
+      "id": "90577",
+      "reason": "Absent CSV; official page inaccessible"
+    },
+    {
+      "id": "90652",
+      "reason": "Absent CSV; official page inaccessible"
+    },
+    {
+      "id": "89893",
+      "reason": "British Columbia fibre assessment, not Ontario drainage"
+    },
+    {
+      "id": "89877",
+      "reason": "PEI postal paving, not Ontario drainage"
+    },
+    {
+      "id": "89613",
+      "reason": "Nova Scotia assessment, not Ontario culvert"
+    }
+  ],
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "No new lifecycle IDs. Existing airport segment update candidate. Private aliases and award verification incomplete.",
+  "records": [
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "85830",
+      "name": "Geotechnical Investigation for a Future Potential Airport Connection",
+      "owner": "Metrolinx",
+      "location": "Pearson Airport, Ontario",
+      "baseline_updated_at": "2023-08-08",
+      "priority": "EXISTING_PROFILE_UPDATE_REVIEW",
+      "scope": "Investigatory boreholes, monitoring wells, soil/rock/groundwater sampling for possible airport extension of Eglinton Crosstown West Extension.",
+      "milestones": [
+        {
+          "date": "2023-09-08",
+          "detail": "Public comment period closed; retrieved registry in progress."
+        },
+        {
+          "date": "2026-12-13",
+          "detail": "Metrolinx project page still describes airport link as under exploration; existing ComIntel rail industry page lists airport segment."
+        }
+      ],
+      "procurement": "No matching open investigation tender or award verified. Main Mount Dennis to Renforth construction is separate; do not attribute its funding to airport segment. Reconcile existing profile before publication.",
+      "regulatory_contact": "environment@gtaa.com",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/85830?culture=en-CA",
+        "https://www.metrolinx.com/en/projects-and-programs/eglinton-crosstown-west-extension",
+        "https://comintel.ca/industries/rail-transit.html"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "83297",
+      "name": "Beaver Narrows Resort dredging",
+      "owner": "External proponent; resort site",
+      "location": "Pigeon Lake, Omemee, Ontario",
+      "baseline_updated_at": "2022-01-13",
+      "priority": "DETERMINATION_ISSUED_AWARD_UNVERIFIED",
+      "scope": "7500 m2 dredging area, approximately 4500 m3 material removal, 9100 m2 vegetation harvesting, licensed offsite sediment disposal.",
+      "milestones": [
+        {
+          "date": "2022-01-13",
+          "detail": "Public consultation notice."
+        },
+        {
+          "date": "2026-10-08",
+          "detail": "Registry latest update reports favourable determination; document list instead dates determination June 2 2023. Current assessment completed."
+        }
+      ],
+      "procurement": "No matching current tender, award or physical completion verified. Earlier 2019 provincial sewage approval names Parkbridge but does not establish dredging contractor or current legal proponent.",
+      "regulatory_contact": "trentsevern@pc.gc.ca; 705-750-4900",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83297",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83297/document/168144",
+        "https://ero.ontario.ca/notice/013-5088"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "81664",
+      "name": "Port of Oshawa - Relocation of Floating Dock",
+      "owner": "Hamilton-Oshawa Port Authority",
+      "location": "Oshawa, Ontario",
+      "baseline_updated_at": "2021-05-28",
+      "priority": "HISTORICAL_AWARD_TRACKING",
+      "scope": "Relocate existing floating dock, construct vehicle turning area and concrete pedestrian ramp; concrete mooring blocks.",
+      "milestones": [
+        {
+          "date": "2021-05-28",
+          "detail": "Assessment start; retrieved registry in progress."
+        }
+      ],
+      "procurement": "No matching current tender, award or completion verified. Do not conflate with broader wharf expansion or related port redevelopment. Historical scope not a live opportunity.",
+      "regulatory_contact": "environment@hopaports.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/81664?culture=en-CA"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "81716",
+      "name": "Tobey Dock Reconstruction",
+      "owner": "Parks Canada",
+      "location": "Georgian Bay Islands National Park, Ontario",
+      "baseline_updated_at": "2021-06-21",
+      "priority": "HISTORICAL_AWARDED_CONSTRUCTION",
+      "scope": "Replacement dock with steel supports, sheet piling, precast concrete decking and floating finger piers.",
+      "milestones": [
+        {
+          "date": "2021-06",
+          "detail": "Federal announcement of more than CAD 700000 investment; intended fall construction."
+        },
+        {
+          "date": "2021-09-10",
+          "detail": "CanadaBuys indexed award notice."
+        },
+        {
+          "date": "2023",
+          "detail": "Public Accounts indexed entry shows CAD 697831 contract and cumulative amount; underlying table unavailable in this retrieval, verify column labels before using as definitive award value."
+        },
+        {
+          "date": "2026-10-27",
+          "detail": "Registry latest update reports favourable determination, completed. Document list instead gives August 6 2021; date discrepancy recorded."
+        }
+      ],
+      "procurement": "Historical awarded project; no verified live package. Contractor identity and final physical completion not independently retrieved.",
+      "regulatory_contact": "info.gbi-ibg@pc.gc.ca; 705-527-7200",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/81716",
+        "https://www.canada.ca/en/parks-canada/news/2021/06/the-government-of-canada-invests-700k-in-important-visitor-dock-at-georgian-bay-islands-national-park.html",
+        "https://www.tpsgc-pwgsc.gc.ca/recgen/cpc-pac/2023/vol3/ds4/index-eng.html",
+        "https://canadabuys.canada.ca/en/tender-opportunities?current_tab=c&items_per_page=50&order=field_award_contract_number&sort=asc&words=Best+Western+Plus+Georgian+Inn"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "81040",
+      "name": "Kashechewan First Nation Road To Site 5 Project",
+      "owner": "Kashechewan First Nation",
+      "location": "Kashechewan, Ontario",
+      "baseline_updated_at": "2020-10-06",
+      "priority": "HOLD_FEASIBILITY_CONCERNS",
+      "scope": "Historical proposed vegetation clearing along 32.645 km winter-road corridor and later conversion to all-season access.",
+      "milestones": [
+        {
+          "date": "2020-01",
+          "detail": "Federal briefing records engagement of road design consultant, name not disclosed."
+        },
+        {
+          "date": "2020-10-01",
+          "detail": "Federal assessment start; retrieved registry remains in progress."
+        },
+        {
+          "date": "2026-03-16",
+          "detail": "APTN reports preliminary feasibility results indicate Site 5 not suitable for further construction."
+        }
+      ],
+      "procurement": "Hold historical access-road development pending revised relocation plan and owner confirmation. Do not equate broader CAD 34.5m federal relocation and interim safety commitment with road budget. No verified current tender or award.",
+      "regulatory_contact": "aaron.dorland@canada.ca (registry officer, not buyer)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/81040?culture=en-CA",
+        "https://search.open.canada.ca/qpnotes/record/isc-sac%2CISC-2020-10022",
+        "https://www.aptnnews.ca/national-news/kashechewan-evacuees-told-water-repairs-still-2-months-away-from-being-finished/",
+        "https://search.open.canada.ca/qpnotes/record/isc-sac%2CISC-2026-QP-00841"
+      ]
+    }
+  ]
+}
