@@ -2,6 +2,7 @@
 from __future__ import annotations
 import argparse, csv, datetime as dt, hashlib, json, os, re, time
 from html.parser import HTMLParser
+from io import BytesIO
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.parse import quote, urlsplit, urljoin, parse_qs
@@ -42,7 +43,9 @@ STAGES = [
  ("financing",r"\b(?:financial close|project financ\w+|final investment decision)\b"),
  ("planning",r"\b(?:feasibility|engineering|expansion|moderniz\w*|retool\w*)\b")]
 FIELDS = ["signal_id","source","company","ticker","cik","form","filing_date","source_url","location_mentioned","stage_hint","signal_terms","evidence_excerpt","first_seen_utc","classification","existing_project_id","open_supplier_package_verified","buyer_verified","next_verification_action"]
-FIELDS += ["document_type","accession","filing_index_url"]
+FIELDS += ["document_type","accession","filing_index_url","pdf_page_number"]
+MAX_PDF_PAGES = 250
+MAX_PDF_PAGE_TEXT = 250_000
 class FilingText(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -59,8 +62,10 @@ class FilingText(HTMLParser):
         return [" ".join(x.split()) for x in "".join(self.parts).splitlines() if x.strip()]
 def extract(text):
     parser=FilingText(); parser.feed(text)
+    yield from extract_lines(parser.lines())
+def extract_lines(lines):
     seen=set()
-    for line in parser.lines():
+    for line in lines:
         # Require co-location within a bounded excerpt; city name alone is ambiguous.
         for location in GEO.finditer(line):
             excerpt=line[max(0,location.start()-350):location.end()+350].strip()
@@ -70,6 +75,36 @@ def extract(text):
             terms=sorted({m.group(0).lower() for m in ACTION.finditer(excerpt)})
             stage=next((name for name,pattern in STAGES if re.search(pattern,excerpt,re.I)),"investment")
             yield location.group(0), stage, "; ".join(terms), excerpt
+def document_signals(data, url):
+    """Return (signals, coverage gaps); page numbers are 1-based PDF indices."""
+    if not (urlsplit(url).path.lower().endswith(".pdf") or data.lstrip().startswith(b"%PDF-")):
+        return [(None, *signal) for signal in extract(data.decode("utf-8",errors="replace"))], []
+    from pypdf import PdfReader
+    if not data.lstrip().startswith(b"%PDF-"):
+        raise ValueError("Expected PDF signature")
+    reader=PdfReader(BytesIO(data),strict=False)
+    if reader.is_encrypted: raise ValueError("Encrypted PDF held for manual review")
+    total=len(reader.pages)
+    rows=[]; gaps=[]
+    if total==0: raise ValueError("Empty PDF")
+    if total>MAX_PDF_PAGES:
+        gaps.append({"reason":"PDF page cap","page_count":total,"pages_attempted":MAX_PDF_PAGES})
+    for index in range(min(total,MAX_PDF_PAGES)):
+        try:
+            text=reader.pages[index].extract_text() or ""
+        except Exception as exc:
+            gaps.append({"reason":"PDF page extraction failed","page":index+1,"error_type":type(exc).__name__})
+            continue
+        if not text.strip():
+            gaps.append({"reason":"PDF page has no extractable text; manual review required","page":index+1})
+            continue
+        if len(text)>MAX_PDF_PAGE_TEXT:
+            gaps.append({"reason":"PDF page text cap","page":index+1})
+            text=text[:MAX_PDF_PAGE_TEXT]
+        # PDFs frequently wrap sentences at line breaks; keep match windows bounded.
+        line=" ".join(text.split())
+        rows.extend((index+1,*signal) for signal in extract_lines([line]))
+    return rows,gaps
 class DocumentTable(HTMLParser):
     """Read the SEC filing index Document Format Files table, not link labels alone."""
     def __init__(self):
@@ -112,8 +147,8 @@ def exhibit_documents(html,index_url):
             if len(direct)==1 and direct[0].startswith("/Archives/"):
                 href=urljoin(index_url,direct[0]); parsed=urlsplit(href)
         name=parsed.path.removeprefix(parent)
-        if parsed.scheme!="https" or parsed.hostname!="www.sec.gov" or parsed.query or parsed.fragment or not parsed.path.startswith(parent) or not re.fullmatch(r"[A-Za-z0-9_.-]+\.(?:htm|html|txt)",name,re.I):
-            unsupported.append({"type":kind,"name":cells[2],"reason":"non-text or nonlocal exhibit"}); continue
+        if parsed.scheme!="https" or parsed.hostname!="www.sec.gov" or parsed.query or parsed.fragment or not parsed.path.startswith(parent) or not re.fullmatch(r"[A-Za-z0-9_.-]+\.(?:htm|html|txt|pdf)",name,re.I):
+            unsupported.append({"type":kind,"name":cells[2],"reason":"unsupported format or nonlocal exhibit"}); continue
         if href in seen: continue
         seen.add(href)
         if len(docs)>=MAX_EXHIBITS:
@@ -199,14 +234,26 @@ def run(root,agent,tickers,days):
                     for doc_type, doc_url in [(form,url)]+exhibits:
                         dkey=key+":"+doc_url
                         if dkey in processed_docs: continue
-                        body=download(doc_url,agent).decode("utf-8",errors="replace")
-                        for location,stage,terms,excerpt in extract(body):
+                        try:
+                            rows, gaps=document_signals(download(doc_url,agent),doc_url)
+                        except AccessHold: raise
+                        except Exception as exc:
+                            gap={"type":doc_type,"url":doc_url,"reason":"document read failed","error_type":type(exc).__name__}
+                            skipped.append(gap)
+                            unsupported.append(dict(gap,ticker=ticker,accession=acc))
+                            continue
+                        for gap in gaps:
+                            item=dict(gap,type=doc_type,url=doc_url)
+                            skipped.append(item)
+                            unsupported.append(dict(item,ticker=ticker,accession=acc))
+                        for page,location,stage,terms,excerpt in rows:
                             sid=hashlib.sha256((key+"|"+excerpt).encode()).hexdigest()[:24]
                             if sid in signals: continue
                             row=dict(zip(FIELDS,[sid,"SEC_EDGAR",sub.get("name",issuer["title"]),ticker,cik,form,date,doc_url,location,stage,terms,excerpt,now,"UNVERIFIED_CORPORATE_SIGNAL","","False","False","Confirm Ontario location, project name, current status and evidence; match existing lifecycle ID first; check procurement separately."]))
-                            row.update({"document_type":doc_type,"accession":accession,"filing_index_url":index_url})
+                            row.update({"document_type":doc_type,"accession":accession,"filing_index_url":index_url,"pdf_page_number":page})
                             signals[sid]=row; fresh.append(row)
-                        processed_docs.add(dkey); documents_checked+=1
+                        if not gaps: processed_docs.add(dkey)
+                        documents_checked+=1
                         if doc_type!=form: exhibits_checked+=1
                     # Unsupported exhibits are explicit coverage gaps, not silent success.
                     if not skipped: processed.add(key); checked+=1
@@ -229,7 +276,7 @@ def run(root,agent,tickers,days):
         tmp.replace(path)
     write("GTA_RADAR_CORPORATE_REVIEW_QUEUE.csv",signals.values())
     write("GTA_RADAR_CORPORATE_NEW_SIGNALS.csv",fresh)
-    status={"run_utc":now,"cutoff":str(cutoff),"resolved_issuers":len(issuers),"requested_tickers":len(set(tickers)),"unresolved_tickers":unresolved,"completed_accessions":checked,"new_documents_checked":documents_checked,"new_exhibits_checked":exhibits_checked,"unsupported_exhibits":unsupported,"new_candidate_signals":len(fresh),"cumulative_candidate_signals":len(signals),"errors":errors,"status":"ACCESS_HOLD" if hold else ("PARTIAL" if errors or unresolved or unsupported else "PASSED"),"publication":"REVIEW_ONLY","coverage":"Primary documents and local text EX-99/10/96 exhibits; no PDF/image or historical archive coverage; keyword signals are not verified projects."}
+    status={"run_utc":now,"cutoff":str(cutoff),"resolved_issuers":len(issuers),"requested_tickers":len(set(tickers)),"unresolved_tickers":unresolved,"completed_accessions":checked,"new_documents_checked":documents_checked,"new_exhibits_checked":exhibits_checked,"unsupported_exhibits":unsupported,"new_candidate_signals":len(fresh),"cumulative_candidate_signals":len(signals),"errors":errors,"status":"ACCESS_HOLD" if hold else ("PARTIAL" if errors or unresolved or unsupported else "PASSED"),"publication":"REVIEW_ONLY","coverage":"Primary documents and local HTML/text/PDF EX-99/10/96 exhibits; PDF extraction is bounded and has no OCR; no historical archive coverage; keyword signals are not verified projects."}
     save_json(root/"GTA_RADAR_CORPORATE_STATUS.json",status)
     print(json.dumps(status,indent=2))
     return 1 if errors or unresolved or unsupported else 0
@@ -242,8 +289,8 @@ def self_test():
     idx="https://www.sec.gov/Archives/edgar/data/123/000000012326000001/0000000123-26-000001-index.htm"
     fixture='<table summary="Document Format Files"><tr><td>2</td><td>Press release</td><td><a href="ex99.htm">ex99.htm</a></td><td>EX-99.1</td><td>100</td></tr><tr><td>3</td><td>Technical report</td><td><a href="report.pdf">report.pdf</a></td><td>EX-96.1</td><td>100</td></tr><tr><td>4</td><td>Graphic</td><td><a href="chart.png">chart.png</a></td><td>GRAPHIC</td><td>100</td></tr></table>'
     docs,skipped=exhibit_documents(fixture,idx)
-    assert docs==[("EX-99.1",urljoin(idx,"ex99.htm"))]
-    assert len(skipped)==1 and skipped[0]["type"]=="EX-96.1"
+    assert docs==[("EX-99.1",urljoin(idx,"ex99.htm")),("EX-96.1",urljoin(idx,"report.pdf"))]
+    assert not skipped
     try: exhibit_documents("<html>error</html>",idx)
     except ValueError: pass
     else: raise AssertionError("missing table must fail")
