@@ -1,5 +1,6 @@
 """Format the already-public C001-C050 dossiers and expose their directory metadata."""
 import html
+import json
 import re
 from pathlib import Path
 
@@ -111,6 +112,18 @@ def load_dossiers(root=ROOT):
         result.append(dict(id=pid, title=title, sector=sector, path="detailed-projects/" + pid.lower() + ".html", markdown=markdown))
     if len(result) != 100 or len({r["id"] for r in result}) != 100:
         raise ValueError("Expected 100 distinct approved dossiers")
+    # Explicitly curated, identity-linked research; never render raw internal dossiers.
+    approved = root / "data/linked-detailed-dossiers.json"
+    if approved.is_file():
+        linked = json.loads(approved.read_text(encoding="utf-8"))
+        ids = [r["id"] for r in linked]
+        records = [r["record_id"] for r in linked]
+        if len(set(ids)) != len(ids) or len(set(records)) != len(records) or set(ids) & {r["id"] for r in result}:
+            raise ValueError("Duplicate detailed research identity")
+        for row in linked:
+            if not re.fullmatch(r"C\d{3}", row["id"]) or row["path"] != "detailed-projects/" + row["id"].lower() + ".html" or not re.fullmatch(r"LC-\d{3}", row["lc_id"]):
+                raise ValueError("Invalid linked detailed research")
+        result.extend(linked)
     return result
 
 
