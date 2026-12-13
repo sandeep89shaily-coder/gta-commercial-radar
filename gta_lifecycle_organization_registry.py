@@ -192,7 +192,12 @@ def main():
     tmp = path.with_suffix(".tmp")
     tmp.write_text(json.dumps(report,indent=2,ensure_ascii=False),encoding="utf-8")
     tmp.replace(path)
+    from gta_company_endpoint_discovery import write as write_discovery
+    directory_path = args.results / "COMPANY_LICENSED_DIRECTORY_EVIDENCE.json"
+    directory_rows = json.loads(directory_path.read_text(encoding="utf-8"))["organizations"] if directory_path.is_file() else []
+    discovery = write_discovery(report, args.results, directory_rows)
     print(json.dumps(report["counts"]))
+    print(json.dumps({"endpoint_discovery": discovery["counts"]}))
     return 0
 
 if __name__ == "__main__":
