@@ -4,10 +4,12 @@
   "counts": {
     "total": 25,
     "first_release_candidates": 6,
-    "remaining_rechecks": 19,
-    "template_corrections": 3
+    "remaining_rechecks": 0,
+    "template_corrections": 3,
+    "official_identity_rechecks": 25,
+    "additional_milestone_and_location_repairs": 3
   },
-  "release_rule": "First group has official identity and scope rechecked; full private-register clearance remains unavailable, no IDs assigned and no live publication. Remaining group retains earlier sources but requires fresh official identity check. Open bid claims excluded.",
+  "release_rule": "All 25 candidate official identities checked. Private register and exhaustive alias clearance outstanding; no IDs or live publication. Procurement and regulatory status limitations retained.",
   "records": [
     {
       "iaac_id": "82960",
@@ -63,8 +65,13 @@
       "identity_status": "NO_EXACT_ALIAS_MATCH_IN_ACCESSIBLE_SCREEN",
       "identity_evidence": "Candidate-specific alias screen of accessible master register, current opportunity records and primary C-series filenames found no exact project identity. Not proof of uniqueness.",
       "review_batch": 2,
-      "official_identity_recheck": null,
-      "editorial_status": "AWAITING_OFFICIAL_RECHECK",
+      "official_identity_recheck": {
+        "source": "https://iaac-aeic.gc.ca/050/evaluations/proj/90337?culture=en-CA",
+        "note": "Odenak connection is a specific district energy distribution extension; preserve separate package from broader ESAP.",
+        "checked_on": "2026-12-13",
+        "scope": "Official registry identity and selected scope/status evidence; not full procurement or duplicate clearance."
+      },
+      "editorial_status": "OFFICIAL_IDENTITY_RECHECKED_PRIVATE_CHECK_OUTSTANDING",
       "corrections": [],
       "source_link_count": 4,
       "seo": {
@@ -73,7 +80,7 @@
         "canonical_policy": "Assign only after identity and editorial approval.",
         "publication_approved": false
       },
-      "markdown": "# ESAP Distribution Piping, Odenak Connection Phase I/II\n\n## Project overview\n\n- Owner/proponent: THEIA Group (proponent); PSPC owns extension infrastructure\n- Location: LeBreton Flats, Ottawa\n- IAAC assessment: 90337\n- Research date: 2026-12-13\n\n## Scope\n\nFour underground pipes (two heating and two cooling) from Commissioner Street across LRT corridor to 665 Albert Street; trench up to 2.5 m wide, soil management and restoration. Theia identifies LeBreton utility as four-pipe network.\n\n## Procurement status\n\nBroader Innovate Energy consortium includes PCL, Equans, Black & McDonald; extension-specific contractor or open package not confirmed.\n\n## Supplier route\n\nhttps://theiapartners.com/energy.html\n\n## Dated evidence\n\n- 2026-05-01 — Public comment period closed; assessment still in progress.\n- 2026-06-23 — Federal government marked launch of broader modernized district energy system; not confirmation of Odenak extension completion.\n\n## Commercial follow-up\n\nTrack the Odenak connection package separately from the wider ESAP network.\n\nNo verified open supplier package. General and regulatory contacts are not confirmed package buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90337\n- https://theiapartners.com/energy.html\n- https://www.canada.ca/en/public-services-procurement/news/2026/06/government-of-canada-marks-launch-of-modernized-national-capital-region-district-energy-system.html",
+      "markdown": "# ESAP Distribution Piping, Odenak Connection Phase I/II\n\n## Project overview\n\n- Owner/proponent: THEIA Group (proponent); PSPC owns extension infrastructure\n- Location: LeBreton Flats, Ottawa\n- IAAC assessment: 90337\n- Research date: 2026-12-13\n\n## Scope\n\nFour underground pipes (two heating and two cooling) from Commissioner Street across LRT corridor to 665 Albert Street; trench up to 2.5 m wide, soil management and restoration. Theia identifies LeBreton utility as four-pipe network.\n\n## Procurement status\n\nBroader Innovate Energy consortium includes PCL, Equans, Black & McDonald; extension-specific contractor or open package not confirmed.\n\n## Supplier route\n\nhttps://theiapartners.com/energy.html\n\n## Dated evidence\n\n- 2026-05-01 — Public comment period closed; assessment still in progress.\n- 2026-06-23 — Federal government marked launch of broader modernized district energy system; not confirmation of Odenak extension completion.\n\n## Commercial follow-up\n\nTrack the Odenak connection package separately from the wider ESAP network.\n\nNo verified open supplier package. General and regulatory contacts are not confirmed package buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90337\n- https://theiapartners.com/energy.html\n- https://www.canada.ca/en/public-services-procurement/news/2026/06/government-of-canada-marks-launch-of-modernized-national-capital-region-district-energy-system.html\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90337?culture=en-CA",
       "new_id": null,
       "publication": false,
       "verified_open_package": false
@@ -84,8 +91,13 @@
       "identity_status": "NO_EXACT_ALIAS_MATCH_IN_ACCESSIBLE_SCREEN",
       "identity_evidence": "Candidate-specific alias screen of accessible master register, current opportunity records and primary C-series filenames found no exact project identity. Not proof of uniqueness.",
       "review_batch": 2,
-      "official_identity_recheck": null,
-      "editorial_status": "AWAITING_OFFICIAL_RECHECK",
+      "official_identity_recheck": {
+        "source": "https://iaac-aeic.gc.ca/050/evaluations/proj/90882?culture=en-CA",
+        "note": "90882 explicitly references completed 90200; same water development, not new identity. Registry lists 90882 completed December 7.",
+        "checked_on": "2026-12-13",
+        "scope": "Official registry identity and selected scope/status evidence; not full procurement or duplicate clearance."
+      },
+      "editorial_status": "OFFICIAL_IDENTITY_RECHECKED_PRIVATE_CHECK_OUTSTANDING",
       "corrections": [],
       "source_link_count": 4,
       "seo": {
@@ -94,7 +106,7 @@
         "canonical_policy": "Assign only after identity and editorial approval; no URL created.",
         "publication_approved": false
       },
-      "markdown": "# Michipicoten First Nation Water Treatment Plant Upgrades\n\n## Project overview\n\n- Owner/proponent: Michipicoten First Nation\n- Location: Michipicoten First Nation\n- IAAC assessment: 90200\n- Research date: 2026-12-13\n\n## Project scope\n\n176 m2 extension; two 4 L/s conventional treatment trains, UV and chlorination, chemical feed, 32 L/s fire flow, intake screen, reservoir, electrical service/panels, HVAC, generator and pumps. Reservoir figures in registry inconsistent: 179 to 327 m3 versus at least 173 m3 additional; verify design before specifying.\n\n## Procurement status\n\nTrade listing Sept 1 reports main construction tender May 2027 at earliest, approximate 20 month duration; not owner-confirmed. Treatment equipment RFP mirror Sept 8; no current open bid or award verified.\n\n## Regulatory contact\n\nmaryjane.moses@sac-isc.gc.ca\n\n## Regulatory telephone\n\n873-452-2426\n\n## Dated evidence\n\n- 2025-10-30 — Federal contribution agreement CAD 10,834,746 through March 31 2032; not total capex.\n- 2026-10-08 — Favourable environmental determination under HICC.\n- 2026-12-07 — Favourable determination under ISC, additional funding requested based on Class A estimate; same development.\n\n## Supplier qualification and follow-up\n\nVerify owner tender schedule and treatment equipment status; trade listing is not a confirmed open tender.\n\nNo verified open supplier package. Public project and regulatory contacts are not confirmed buyers.\n\n## Related assessments\n\n90882. Do not assume independent project identity or add program values.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90200\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90882\n- https://search.open.canada.ca/grants/record/infc,278-2025-2026-Q3-00036,current\n- https://projects.constructconnect.com/details/7322939-rfp-engineering-michipicoten-first-nation-wtp-upgrades%26find_loc%3D-P0S-1K0",
+      "markdown": "# Michipicoten First Nation Water Treatment Plant Upgrades\n\n## Project overview\n\n- Owner/proponent: Michipicoten First Nation\n- Location: Michipicoten First Nation\n- IAAC assessment: 90200\n- Research date: 2026-12-13\n\n## Project scope\n\n176 m2 extension; two 4 L/s conventional treatment trains, UV and chlorination, chemical feed, 32 L/s fire flow, intake screen, reservoir, electrical service/panels, HVAC, generator and pumps. Reservoir figures in registry inconsistent: 179 to 327 m3 versus at least 173 m3 additional; verify design before specifying.\n\n## Procurement status\n\nTrade listing Sept 1 reports main construction tender May 2027 at earliest, approximate 20 month duration; not owner-confirmed. Treatment equipment RFP mirror Sept 8; no current open bid or award verified.\n\n## Regulatory contact\n\nmaryjane.moses@sac-isc.gc.ca\n\n## Regulatory telephone\n\n873-452-2426\n\n## Dated evidence\n\n- 2025-10-30 — Federal contribution agreement CAD 10,834,746 through March 31 2032; not total capex.\n- 2026-10-08 — Favourable environmental determination under HICC.\n- 2026-12-07 — Favourable determination under ISC, additional funding requested based on Class A estimate; same development.\n\n## Supplier qualification and follow-up\n\nVerify owner tender schedule and treatment equipment status; trade listing is not a confirmed open tender.\n\nNo verified open supplier package. Public project and regulatory contacts are not confirmed buyers.\n\n## Related assessments\n\n90882. Do not assume independent project identity or add program values.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90200\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90882\n- https://search.open.canada.ca/grants/record/infc,278-2025-2026-Q3-00036,current\n- https://projects.constructconnect.com/details/7322939-rfp-engineering-michipicoten-first-nation-wtp-upgrades%26find_loc%3D-P0S-1K0\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90882?culture=en-CA",
       "new_id": null,
       "publication": false,
       "verified_open_package": false
@@ -105,8 +117,13 @@
       "identity_status": "NO_EXACT_ALIAS_MATCH_IN_ACCESSIBLE_SCREEN",
       "identity_evidence": "Candidate-specific alias screen of accessible master register, current opportunity records and primary C-series filenames found no exact project identity. Not proof of uniqueness.",
       "review_batch": 2,
-      "official_identity_recheck": null,
-      "editorial_status": "AWAITING_OFFICIAL_RECHECK",
+      "official_identity_recheck": {
+        "source": "https://iaac-aeic.gc.ca/050/evaluations/proj/90629/document/167286?culture=en-CA",
+        "note": "Two-phase short-term water/wastewater upgrades; registry index lists completed November 30.",
+        "checked_on": "2026-12-13",
+        "scope": "Official registry identity and selected scope/status evidence; not full procurement or duplicate clearance."
+      },
+      "editorial_status": "OFFICIAL_IDENTITY_RECHECKED_PRIVATE_CHECK_OUTSTANDING",
       "corrections": [],
       "source_link_count": 1,
       "seo": {
@@ -115,7 +132,7 @@
         "canonical_policy": "Assign only after identity and editorial approval; no URL created.",
         "publication_approved": false
       },
-      "markdown": "# Pikangikum First Nation Short Term Water and Wastewater Upgrades\n\n## Project overview\n\n- Owner/proponent: Pikangikum First Nation\n- Location: Pikangikum First Nation\n- IAAC assessment: 90629\n- Research date: 2026-12-13\n\n## Project scope\n\nPhase 1 mechanical and electrical component replacement; phase 2 containerized 10 L/s membrane filtration, containerized MBBR, new sewage pumping station and rerouted forcemain, automation and redundancy. Longer-term infrastructure recommended 5–7 years after phases 1 and 2.\n\n## Procurement status\n\nNo verified open package, purchasing contact or construction award.\n\n## Regulatory contact\n\nmaryjane.moses@sac-isc.gc.ca\n\n## Regulatory telephone\n\n873-452-2426\n\n## Dated evidence\n\n- 2026-11-30 — ISC issued favourable environmental determination, assessment completed.\n\n## Supplier qualification and follow-up\n\nVerify funding, procurement authority and package status before advertising opportunities.\n\nNo verified open supplier package. Public project and regulatory contacts are not confirmed buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90629",
+      "markdown": "# Pikangikum First Nation Short Term Water and Wastewater Upgrades\n\n## Project overview\n\n- Owner/proponent: Pikangikum First Nation\n- Location: Pikangikum First Nation\n- IAAC assessment: 90629\n- Research date: 2026-12-13\n\n## Project scope\n\nPhase 1 mechanical and electrical component replacement; phase 2 containerized 10 L/s membrane filtration, containerized MBBR, new sewage pumping station and rerouted forcemain, automation and redundancy. Longer-term infrastructure recommended 5–7 years after phases 1 and 2.\n\n## Procurement status\n\nNo verified open package, purchasing contact or construction award.\n\n## Regulatory contact\n\nmaryjane.moses@sac-isc.gc.ca\n\n## Regulatory telephone\n\n873-452-2426\n\n## Dated evidence\n\n- 2026-11-30 — ISC issued favourable environmental determination, assessment completed.\n\n## Supplier qualification and follow-up\n\nVerify funding, procurement authority and package status before advertising opportunities.\n\nNo verified open supplier package. Public project and regulatory contacts are not confirmed buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90629\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90629/document/167286?culture=en-CA",
       "new_id": null,
       "publication": false,
       "verified_open_package": false
@@ -126,8 +143,13 @@
       "identity_status": "NO_EXACT_ALIAS_MATCH_IN_ACCESSIBLE_SCREEN",
       "identity_evidence": "Candidate-specific alias screen of accessible master register, current opportunity records and primary C-series filenames found no exact project identity. Not proof of uniqueness.",
       "review_batch": 2,
-      "official_identity_recheck": null,
-      "editorial_status": "AWAITING_OFFICIAL_RECHECK",
+      "official_identity_recheck": {
+        "source": "https://iaac-aeic.gc.ca/050/evaluations/proj/89406?culture=en-CA",
+        "note": "Seine River treatment plant identity confirmed; reconcile inconsistent water/wastewater wording in notice before final specifications.",
+        "checked_on": "2026-12-13",
+        "scope": "Official registry identity and selected scope/status evidence; not full procurement or duplicate clearance."
+      },
+      "editorial_status": "OFFICIAL_IDENTITY_RECHECKED_PRIVATE_CHECK_OUTSTANDING",
       "corrections": [],
       "source_link_count": 2,
       "seo": {
@@ -136,7 +158,7 @@
         "canonical_policy": "Assign only after identity and editorial approval.",
         "publication_approved": false
       },
-      "markdown": "# Seine River First Nation Water Treatment Plant Construction\n\n## Project overview\n\n- Owner/proponent: Seine River First Nation\n- Location: Seine River First Nation\n- IAAC assessment: 89406\n- Research date: 2026-12-13\n\n## Scope\n\nRegistry proposes replacement WTP, 90 m 200 mm intake, low lift station with 400 m 200 mm pipe, ~100 m3 reservoir, ~1300 m each water/sewer extensions, booster and sewage pumping stations and existing watermain replacement.\n\n## Procurement status\n\nNo open tender or award verified.\n\n## Regulatory contact\n\namenda.hong@sac-isc.gc.ca\n\n## Dated evidence\n\n- 2025-05-01 — Comment period closed; registry remains in progress.\n- 2026-05-07 — ISC tracker reports funded design of plant upgrades and expansion, operational improvements and standpipe project. Reconcile replacement vs expansion wording; current detailed scope not independently confirmed.\n\n## Commercial follow-up\n\nCheck final treatment design, procurement authority and construction award.\n\nNo verified open supplier package. General and regulatory contacts are not confirmed package buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/89406\n- https://www.sac.gc.ca/eng/1770650447418/1770650669369",
+      "markdown": "# Seine River First Nation Water Treatment Plant Construction\n\n## Project overview\n\n- Owner/proponent: Seine River First Nation\n- Location: Seine River First Nation\n- IAAC assessment: 89406\n- Research date: 2026-12-13\n\n## Scope\n\nRegistry proposes replacement WTP, 90 m 200 mm intake, low lift station with 400 m 200 mm pipe, ~100 m3 reservoir, ~1300 m each water/sewer extensions, booster and sewage pumping stations and existing watermain replacement.\n\n## Procurement status\n\nNo open tender or award verified.\n\n## Regulatory contact\n\namenda.hong@sac-isc.gc.ca\n\n## Dated evidence\n\n- 2025-05-01 — Comment period closed; registry remains in progress.\n- 2026-05-07 — ISC tracker reports funded design of plant upgrades and expansion, operational improvements and standpipe project. Reconcile replacement vs expansion wording; current detailed scope not independently confirmed.\n\n## Commercial follow-up\n\nCheck final treatment design, procurement authority and construction award.\n\nNo verified open supplier package. General and regulatory contacts are not confirmed package buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/89406\n- https://www.sac.gc.ca/eng/1770650447418/1770650669369\n- https://iaac-aeic.gc.ca/050/evaluations/proj/89406?culture=en-CA",
       "new_id": null,
       "publication": false,
       "verified_open_package": false
@@ -147,8 +169,13 @@
       "identity_status": "NO_EXACT_ALIAS_MATCH_IN_ACCESSIBLE_SCREEN",
       "identity_evidence": "Candidate-specific alias screen of accessible master register, current opportunity records and primary C-series filenames found no exact project identity. Not proof of uniqueness.",
       "review_batch": 2,
-      "official_identity_recheck": null,
-      "editorial_status": "AWAITING_OFFICIAL_RECHECK",
+      "official_identity_recheck": {
+        "source": "https://iaac-aeic.gc.ca/050/evaluations/proj/87224?culture=en-CA",
+        "note": "Official Dokis plant assessment confirmed; final treatment technology and capital budget remain unverified.",
+        "checked_on": "2026-12-13",
+        "scope": "Official registry identity and selected scope/status evidence; not full procurement or duplicate clearance."
+      },
+      "editorial_status": "OFFICIAL_IDENTITY_RECHECKED_PRIVATE_CHECK_OUTSTANDING",
       "corrections": [],
       "source_link_count": 2,
       "seo": {
@@ -157,7 +184,7 @@
         "canonical_policy": "Assign only after identity and editorial approval.",
         "publication_approved": false
       },
-      "markdown": "# Dokis First Nation Water Treatment Plant\n\n## Project overview\n\n- Owner/proponent: Dokis First Nation\n- Location: Dokis, Ontario\n- IAAC assessment: 87224\n- Research date: 2026-12-13\n\n## Scope\n\nReplacement of 1992 treatment facility; three newer groundwater wells, two production and one backup; monitoring to establish GUDI classification and select treatment. Potential pumps, disinfection, treatment, controls, piping; exact specifications unverified.\n\n## Regulatory contact\n\nchristine.bolle@sac-isc.gc.ca\n\n## Regulatory phone\n\n416-807-0489\n\n## Dated evidence\n\n- 2024-01-18 — Assessment initiated; registry still in progress.\n- 2026-05-19 — Trade listing updated, project in design, construction estimate $5,465,778; not owner-confirmed.\n\n## Commercial follow-up\n\nVerify groundwater classification and resulting treatment technology selection.\n\nNo verified open supplier package. General and regulatory contacts are not confirmed package buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/87224\n- https://projects.constructconnect.com/details/5914039-dokis-first-nation-wtp-replacement%26find_loc%3DON-P0M-2K0",
+      "markdown": "# Dokis First Nation Water Treatment Plant\n\n## Project overview\n\n- Owner/proponent: Dokis First Nation\n- Location: Dokis, Ontario\n- IAAC assessment: 87224\n- Research date: 2026-12-13\n\n## Scope\n\nReplacement of 1992 treatment facility; three newer groundwater wells, two production and one backup; monitoring to establish GUDI classification and select treatment. Potential pumps, disinfection, treatment, controls, piping; exact specifications unverified.\n\n## Regulatory contact\n\nchristine.bolle@sac-isc.gc.ca\n\n## Regulatory phone\n\n416-807-0489\n\n## Dated evidence\n\n- 2024-01-18 — Assessment initiated; registry still in progress.\n- 2026-05-19 — Trade listing updated, project in design, construction estimate $5,465,778; not owner-confirmed.\n\n## Commercial follow-up\n\nVerify groundwater classification and resulting treatment technology selection.\n\nNo verified open supplier package. General and regulatory contacts are not confirmed package buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/87224\n- https://projects.constructconnect.com/details/5914039-dokis-first-nation-wtp-replacement%26find_loc%3DON-P0M-2K0\n- https://iaac-aeic.gc.ca/050/evaluations/proj/87224?culture=en-CA",
       "new_id": null,
       "publication": false,
       "verified_open_package": false
@@ -168,8 +195,13 @@
       "identity_status": "NO_EXACT_ALIAS_MATCH_IN_ACCESSIBLE_SCREEN",
       "identity_evidence": "Candidate-specific alias screen of accessible master register, current opportunity records and primary C-series filenames found no exact project identity. Not proof of uniqueness.",
       "review_batch": 2,
-      "official_identity_recheck": null,
-      "editorial_status": "AWAITING_OFFICIAL_RECHECK",
+      "official_identity_recheck": {
+        "source": "https://iaac-aeic.gc.ca/050/evaluations/proj/88716",
+        "note": "Official scope includes mainland lagoon, Post Island expansion and wastewater collection. No open bid verified.",
+        "checked_on": "2026-12-13",
+        "scope": "Official registry identity and selected scope/status evidence; not full procurement or duplicate clearance."
+      },
+      "editorial_status": "OFFICIAL_IDENTITY_RECHECKED_PRIVATE_CHECK_OUTSTANDING",
       "corrections": [],
       "source_link_count": 4,
       "seo": {
@@ -189,8 +221,13 @@
       "identity_status": "NO_EXACT_ALIAS_MATCH_IN_ACCESSIBLE_SCREEN",
       "identity_evidence": "Candidate-specific alias screen of accessible master register, current opportunity records and primary C-series filenames found no exact project identity. Not proof of uniqueness.",
       "review_batch": 2,
-      "official_identity_recheck": null,
-      "editorial_status": "AWAITING_OFFICIAL_RECHECK",
+      "official_identity_recheck": {
+        "source": "https://iaac-aeic.gc.ca/050/evaluations/proj/90878",
+        "note": "Related 90878 is the broader D6 relocation component; one corridor project. DND component determination separately documented.",
+        "checked_on": "2026-12-13",
+        "scope": "Official registry identity and selected scope/status evidence; not full procurement or duplicate clearance."
+      },
+      "editorial_status": "OFFICIAL_IDENTITY_RECHECKED_PRIVATE_CHECK_OUTSTANDING",
       "corrections": [],
       "source_link_count": 5,
       "seo": {
@@ -210,8 +247,13 @@
       "identity_status": "NO_EXACT_ALIAS_MATCH_IN_ACCESSIBLE_SCREEN",
       "identity_evidence": "Candidate-specific alias screen of accessible master register, current opportunity records and primary C-series filenames found no exact project identity. Not proof of uniqueness.",
       "review_batch": 2,
-      "official_identity_recheck": null,
-      "editorial_status": "AWAITING_OFFICIAL_RECHECK",
+      "official_identity_recheck": {
+        "source": "https://iaac-aeic.gc.ca/050/evaluations/proj/90451",
+        "note": "Four tank replacement project confirmed; registry completed; award unknown.",
+        "checked_on": "2026-12-13",
+        "scope": "Official registry identity and selected scope/status evidence; not full procurement or duplicate clearance."
+      },
+      "editorial_status": "OFFICIAL_IDENTITY_RECHECKED_PRIVATE_CHECK_OUTSTANDING",
       "corrections": [],
       "source_link_count": 2,
       "seo": {
@@ -303,8 +345,13 @@
       "identity_status": "NO_EXACT_ALIAS_MATCH_IN_ACCESSIBLE_SCREEN",
       "identity_evidence": "Candidate-specific alias screen of accessible master register, current opportunity records and primary C-series filenames found no exact project identity. Not proof of uniqueness.",
       "review_batch": 2,
-      "official_identity_recheck": null,
-      "editorial_status": "AWAITING_OFFICIAL_RECHECK",
+      "official_identity_recheck": {
+        "source": "https://iaac-aeic.gc.ca/050/evaluations/proj/80122?culture=en-CA",
+        "note": "Official NSDF assessment identity confirmed; not verification of outstanding legal conditions.",
+        "checked_on": "2026-12-13",
+        "scope": "Official registry identity and selected scope/status evidence; not full procurement or duplicate clearance."
+      },
+      "editorial_status": "OFFICIAL_IDENTITY_RECHECKED_PRIVATE_CHECK_OUTSTANDING",
       "corrections": [],
       "source_link_count": 5,
       "seo": {
@@ -313,7 +360,7 @@
         "canonical_policy": "Assign only after identity and editorial approval; no URL created.",
         "publication_approved": false
       },
-      "markdown": "# Near Surface Disposal Facility\n\n## Project overview\n\n- Owner/proponent: Canadian Nuclear Laboratories\n- Location: Chalk River\n- IAAC assessment: 80122\n- Research date: 2026-12-13\n\n## Project scope\n\nEngineered low-level radioactive waste disposal facility. Potential qualified civil, environmental and water management contractors.\n\n## Procurement status\n\nCurrent construction schedule, package awards and separate permit status not verified; do not imply unrestricted readiness.\n\n## Dated evidence\n\n- 2024-01-09 — CNSC announced construction authorization via licence amendment.\n- 2026-06-01 — CNL reported unsuccessful appeal concerning separate Species at Risk Act permit.\n- 2026-10-16 — Federal Court of Appeal allowed CNL appeal and dismissed Kebaowek cross-appeal concerning CNSC decision and UNDRIP; separate SARA issue not resolved by this judgment.\n\n## Supplier qualification and follow-up\n\nTrack separate regulatory and legal conditions before classifying construction readiness.\n\nNo verified open supplier package. Public project and regulatory contacts are not confirmed buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/80122\n- https://www.cnsc-ccsn.gc.ca/eng/reactors/research-reactors/chalk-river/near-surface-disposal-facility-regulatory-review/\n- https://www.fca-caf.ca/en/pages/decisions/plain-language-decision-summaries/2026-fca-174\n- https://www.cnl.ca/public_disclosures/update-on-cnl-appeal-related-to-nsdf-and-the-application-of-undrip/\n- https://www.cnl.ca/public_disclosures/update-on-cnl-appeal-concerning-sara-permit-for-nsdf/",
+      "markdown": "# Near Surface Disposal Facility\n\n## Project overview\n\n- Owner/proponent: Canadian Nuclear Laboratories\n- Location: Chalk River\n- IAAC assessment: 80122\n- Research date: 2026-12-13\n\n## Project scope\n\nEngineered low-level radioactive waste disposal facility. Potential qualified civil, environmental and water management contractors.\n\n## Procurement status\n\nCurrent construction schedule, package awards and separate permit status not verified; do not imply unrestricted readiness.\n\n## Dated evidence\n\n- 2024-01-09 — CNSC announced construction authorization via licence amendment.\n- 2026-06-01 — CNL reported unsuccessful appeal concerning separate Species at Risk Act permit.\n- 2026-10-16 — Federal Court of Appeal allowed CNL appeal and dismissed Kebaowek cross-appeal concerning CNSC decision and UNDRIP; separate SARA issue not resolved by this judgment.\n\n## Supplier qualification and follow-up\n\nTrack separate regulatory and legal conditions before classifying construction readiness.\n\nNo verified open supplier package. Public project and regulatory contacts are not confirmed buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/80122\n- https://www.cnsc-ccsn.gc.ca/eng/reactors/research-reactors/chalk-river/near-surface-disposal-facility-regulatory-review/\n- https://www.fca-caf.ca/en/pages/decisions/plain-language-decision-summaries/2026-fca-174\n- https://www.cnl.ca/public_disclosures/update-on-cnl-appeal-related-to-nsdf-and-the-application-of-undrip/\n- https://www.cnl.ca/public_disclosures/update-on-cnl-appeal-concerning-sara-permit-for-nsdf/\n- https://iaac-aeic.gc.ca/050/evaluations/proj/80122?culture=en-CA",
       "new_id": null,
       "publication": false,
       "verified_open_package": false
@@ -324,8 +371,13 @@
       "identity_status": "NO_EXACT_ALIAS_MATCH_IN_ACCESSIBLE_SCREEN",
       "identity_evidence": "Candidate-specific alias screen of accessible master register, current opportunity records and primary C-series filenames found no exact project identity. Not proof of uniqueness.",
       "review_batch": 2,
-      "official_identity_recheck": null,
-      "editorial_status": "AWAITING_OFFICIAL_RECHECK",
+      "official_identity_recheck": {
+        "source": "https://iaac-aeic.gc.ca/050/evaluations/proj/90727/document/168059",
+        "note": "Family services building determination confirmed; no construction award established.",
+        "checked_on": "2026-12-13",
+        "scope": "Official registry identity and selected scope/status evidence; not full procurement or duplicate clearance."
+      },
+      "editorial_status": "OFFICIAL_IDENTITY_RECHECKED_PRIVATE_CHECK_OUTSTANDING",
       "corrections": [],
       "source_link_count": 2,
       "seo": {
@@ -345,8 +397,13 @@
       "identity_status": "NO_EXACT_ALIAS_MATCH_IN_ACCESSIBLE_SCREEN",
       "identity_evidence": "Candidate-specific alias screen of accessible master register, current opportunity records and primary C-series filenames found no exact project identity. Not proof of uniqueness.",
       "review_batch": 2,
-      "official_identity_recheck": null,
-      "editorial_status": "AWAITING_OFFICIAL_RECHECK",
+      "official_identity_recheck": {
+        "source": "https://iaac-aeic.gc.ca/050/evaluations/proj/90735",
+        "note": "Roof and rainwater leader renewal project identity confirmed; tender status unverified.",
+        "checked_on": "2026-12-13",
+        "scope": "Official registry identity and selected scope/status evidence; not full procurement or duplicate clearance."
+      },
+      "editorial_status": "OFFICIAL_IDENTITY_RECHECKED_PRIVATE_CHECK_OUTSTANDING",
       "corrections": [],
       "source_link_count": 3,
       "seo": {
@@ -366,8 +423,13 @@
       "identity_status": "NO_EXACT_ALIAS_MATCH_IN_ACCESSIBLE_SCREEN",
       "identity_evidence": "Candidate-specific alias screen of accessible master register, current opportunity records and primary C-series filenames found no exact project identity. Not proof of uniqueness.",
       "review_batch": 2,
-      "official_identity_recheck": null,
-      "editorial_status": "AWAITING_OFFICIAL_RECHECK",
+      "official_identity_recheck": {
+        "source": "https://iaac-aeic.gc.ca/050/evaluations/proj/90732?culture=en-CA",
+        "note": "Official North Bay petroleum storage renewal identity confirmed; no current award verified.",
+        "checked_on": "2026-12-13",
+        "scope": "Official registry identity and selected scope/status evidence; not full procurement or duplicate clearance."
+      },
+      "editorial_status": "OFFICIAL_IDENTITY_RECHECKED_PRIVATE_CHECK_OUTSTANDING",
       "corrections": [],
       "source_link_count": 1,
       "seo": {
@@ -387,8 +449,13 @@
       "identity_status": "NO_EXACT_ALIAS_MATCH_IN_ACCESSIBLE_SCREEN",
       "identity_evidence": "Candidate-specific alias screen of accessible master register, current opportunity records and primary C-series filenames found no exact project identity. Not proof of uniqueness.",
       "review_batch": 2,
-      "official_identity_recheck": null,
-      "editorial_status": "AWAITING_OFFICIAL_RECHECK",
+      "official_identity_recheck": {
+        "source": "https://iaac-aeic.gc.ca/050/evaluations/proj/90358/document/166041",
+        "note": "Bracebridge site confirmed; April 9 2026 consultation notice.",
+        "checked_on": "2026-12-13",
+        "scope": "Official registry identity and selected scope/status evidence; not full procurement or duplicate clearance."
+      },
+      "editorial_status": "OFFICIAL_IDENTITY_RECHECKED_PRIVATE_CHECK_OUTSTANDING",
       "corrections": [
         "Removed malformed template lines; date/source gap remains."
       ],
@@ -399,7 +466,7 @@
         "canonical_policy": "Assign only after identity and editorial approval.",
         "publication_approved": false
       },
-      "markdown": "# 98 Manitoba Street environmental remediation\n\n## Project overview\n\n- Owner/proponent: PSPC\n- Location: Ontario; exact site requires confirmation\n- IAAC assessment: 90358\n- Research date: 2026-12-13\n\n## Scope\n\nBuilding demolition, thermal soil and groundwater remediation using vacuum extraction, reinstatement and monitoring. Registry targets remediation spring/summer 2027 and monitoring spring 2029.\n\n## Procurement status\n\nDemolition tender reported closed; contractor and future remediation packages unverified.\n\n## Regulatory contact\n\nPWGSC.ONTECMP-LVEE.TPSGC@tpsgc-pwgsc.gc.ca\n\n## Dated evidence\n\n\n## Commercial follow-up\n\nVerify remediation contract, technology selection and conditional schedule.\n\nNo verified open supplier package. General and regulatory contacts are not confirmed package buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90358\n- https://www.bracebridge.ca/news/posts/long-term-parking-and-lane-closure-to-facilitate-building-demolition-at-98-manitoba-street/\n- https://tendering.ca/tenders/eq754-270127-building-demolition-98-manitoba-street-bracebridge-ontario-dc6e6aa8",
+      "markdown": "# 98 Manitoba Street environmental remediation\n\n## Project overview\n\n- Owner/proponent: PSPC\n- Location: Bracebridge, Ontario\n- IAAC assessment: 90358\n- Research date: 2026-12-13\n\n## Scope\n\nBuilding demolition, thermal soil and groundwater remediation using vacuum extraction, reinstatement and monitoring. Registry targets remediation spring/summer 2027 and monitoring spring 2029.\n\n## Procurement status\n\nDemolition tender reported closed; contractor and future remediation packages unverified.\n\n## Regulatory contact\n\nPWGSC.ONTECMP-LVEE.TPSGC@tpsgc-pwgsc.gc.ca\n\n## Dated evidence\n\n- 2026-04-09 — Federal environmental consultation notice issued.\n\n## Commercial follow-up\n\nVerify remediation contract, technology selection and conditional schedule.\n\nNo verified open supplier package. General and regulatory contacts are not confirmed package buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90358\n- https://www.bracebridge.ca/news/posts/long-term-parking-and-lane-closure-to-facilitate-building-demolition-at-98-manitoba-street/\n- https://tendering.ca/tenders/eq754-270127-building-demolition-98-manitoba-street-bracebridge-ontario-dc6e6aa8\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90358/document/166041",
       "new_id": null,
       "publication": false,
       "verified_open_package": false
@@ -436,8 +503,13 @@
       "identity_status": "NO_EXACT_ALIAS_MATCH_IN_ACCESSIBLE_SCREEN",
       "identity_evidence": "Candidate-specific alias screen of accessible master register, current opportunity records and primary C-series filenames found no exact project identity. Not proof of uniqueness.",
       "review_batch": 2,
-      "official_identity_recheck": null,
-      "editorial_status": "AWAITING_OFFICIAL_RECHECK",
+      "official_identity_recheck": {
+        "source": "https://iaac-aeic.gc.ca/050/evaluations/proj/90611/document/168255",
+        "note": "September 11 2026 favourable environmental determination; tender status remains unresolved.",
+        "checked_on": "2026-12-13",
+        "scope": "Official registry identity and selected scope/status evidence; not full procurement or duplicate clearance."
+      },
+      "editorial_status": "OFFICIAL_IDENTITY_RECHECKED_PRIVATE_CHECK_OUTSTANDING",
       "corrections": [
         "Removed malformed template lines; date/source gap remains."
       ],
@@ -448,7 +520,7 @@
         "canonical_policy": "Assign only after identity and editorial approval.",
         "publication_approved": false
       },
-      "markdown": "# Bearskin Lake First Nation micro subdivision\n\n## Project overview\n\n- Owner/proponent: Bearskin Lake First Nation\n- Location: Bearskin Lake First Nation\n- IAAC assessment: 90611\n- Research date: 2026-12-13\n\n## Scope\n\n18 residential lots, access road, utility servicing, grading, ditches and culverts.\n\n## Procurement status\n\nWCA postponed and ConstructConnect post-bid status conflict; MERX official addendum and award not verified.\n\n## Solicitation reference\n\n26-0965-001\n\n## Named consultant\n\nKGS Group (named by tender listing)\n\n## Reported estimate (CAD)\n\n1400000\n\n## Estimate qualification\n\nConstructConnect listing, not verified owner budget.\n\n## Procurement contacts\n\n- rdobson@kgsgroup.com\n- jkeast@kgsgroup.com\n\n## Planroom contact\n\ncis@winnipegconstruction.ca; 204-774-2431\n\n## Dated evidence\n\n\n## Commercial follow-up\n\nVerify solicitation status and consultant role; do not treat estimates as awards.\n\nNo verified open supplier package. General and regulatory contacts are not confirmed package buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90611\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90611/document/167066\n- https://login.onlineplanservice.com/canada/projects/preview/bearskin-lake-first-nation-micro-subdivision-development-project-civil-works-bearskin-lake-3361062oacw\n- https://projects.constructconnect.com/details/7717972-micro-subdivision-development-project-civil-works%26find_loc%3D-P0V-1G0\n- https://starbridge.ai/rfp/26-0965-001-micro-subdivision-development-project",
+      "markdown": "# Bearskin Lake First Nation micro subdivision\n\n## Project overview\n\n- Owner/proponent: Bearskin Lake First Nation\n- Location: Bearskin Lake First Nation\n- IAAC assessment: 90611\n- Research date: 2026-12-13\n\n## Scope\n\n18 residential lots, access road, utility servicing, grading, ditches and culverts.\n\n## Procurement status\n\nWCA postponed and ConstructConnect post-bid status conflict; MERX official addendum and award not verified.\n\n## Solicitation reference\n\n26-0965-001\n\n## Named consultant\n\nKGS Group (named by tender listing)\n\n## Reported estimate (CAD)\n\n1400000\n\n## Estimate qualification\n\nConstructConnect listing, not verified owner budget.\n\n## Procurement contacts\n\n- rdobson@kgsgroup.com\n- jkeast@kgsgroup.com\n\n## Planroom contact\n\ncis@winnipegconstruction.ca; 204-774-2431\n\n## Dated evidence\n\n- 2026-09-11 — Indigenous Services Canada issued favourable environmental determination. Construction procurement remains unverified.\n\n## Commercial follow-up\n\nVerify solicitation status and consultant role; do not treat estimates as awards.\n\nNo verified open supplier package. General and regulatory contacts are not confirmed package buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90611\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90611/document/167066\n- https://login.onlineplanservice.com/canada/projects/preview/bearskin-lake-first-nation-micro-subdivision-development-project-civil-works-bearskin-lake-3361062oacw\n- https://projects.constructconnect.com/details/7717972-micro-subdivision-development-project-civil-works%26find_loc%3D-P0V-1G0\n- https://starbridge.ai/rfp/26-0965-001-micro-subdivision-development-project\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90611/document/168255",
       "new_id": null,
       "publication": false,
       "verified_open_package": false
@@ -459,8 +531,13 @@
       "identity_status": "NO_EXACT_ALIAS_MATCH_IN_ACCESSIBLE_SCREEN",
       "identity_evidence": "Candidate-specific alias screen of accessible master register, current opportunity records and primary C-series filenames found no exact project identity. Not proof of uniqueness.",
       "review_batch": 2,
-      "official_identity_recheck": null,
-      "editorial_status": "AWAITING_OFFICIAL_RECHECK",
+      "official_identity_recheck": {
+        "source": "https://iaac-aeic.gc.ca/050/evaluations/proj/90301/document/165499?culture=en-CA",
+        "note": "Official cultural centre and associated utilities scope confirmed; tender postponement not resolved.",
+        "checked_on": "2026-12-13",
+        "scope": "Official registry identity and selected scope/status evidence; not full procurement or duplicate clearance."
+      },
+      "editorial_status": "OFFICIAL_IDENTITY_RECHECKED_PRIVATE_CHECK_OUTSTANDING",
       "corrections": [],
       "source_link_count": 3,
       "seo": {
@@ -469,7 +546,7 @@
         "canonical_policy": "Assign only after identity and editorial approval.",
         "publication_approved": false
       },
-      "markdown": "# Mikinaak Community Youth Recreation and Cultural Centre\n\n## Project overview\n\n- Owner/proponent: Ojibways of Onigaming First Nation\n- Location: Nestor Falls\n- IAAC assessment: 90301\n- Research date: 2026-12-13\n\n## Scope\n\n13510 m2 development footprint, building, access road, parking, transformer, generator, firewater pump house and underground reservoir, septic tank, pump chamber and leaching bed.\n\n## Procurement status\n\nWCA postponed; ConstructConnect GC bidding listing with elapsed date. Latest addendum, consultant, award and current deadline unverified.\n\n## Reported value range (CAD)\n\n- 5000000\n- 10000000\n\n## Value qualification\n\nConstructConnect industry listing, not owner-confirmed\n\n## Regulatory contact\n\namenda.hong@sac-isc.gc.ca\n\n## Owner telephone\n\n807-484-2162\n\n## Dated evidence\n\n- 2026-03-18 — Assessment notice, comments due April 18.\n- 2026-08-11 — Reported GC bid date; WCA listing currently marked postponed.\n\n## Commercial follow-up\n\nTrack building and utility systems; verify tender and investment scope.\n\nNo verified open supplier package. General and regulatory contacts are not confirmed package buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90301\n- https://login.onlineplanservice.com/canada/projects/preview/onigaming-first-nation-mikinaak-community-youth-recreation-cultural-centre-nestor-falls-2811062oacw\n- https://canada.constructconnect.com/joc/canadian-construction-tenders/E6961361-AA70-4667-8620-EBD3F7B52787",
+      "markdown": "# Mikinaak Community Youth Recreation and Cultural Centre\n\n## Project overview\n\n- Owner/proponent: Ojibways of Onigaming First Nation\n- Location: Nestor Falls\n- IAAC assessment: 90301\n- Research date: 2026-12-13\n\n## Scope\n\n13510 m2 development footprint, building, access road, parking, transformer, generator, firewater pump house and underground reservoir, septic tank, pump chamber and leaching bed.\n\n## Procurement status\n\nWCA postponed; ConstructConnect GC bidding listing with elapsed date. Latest addendum, consultant, award and current deadline unverified.\n\n## Reported value range (CAD)\n\n- 5000000\n- 10000000\n\n## Value qualification\n\nConstructConnect industry listing, not owner-confirmed\n\n## Regulatory contact\n\namenda.hong@sac-isc.gc.ca\n\n## Owner telephone\n\n807-484-2162\n\n## Dated evidence\n\n- 2026-03-18 — Assessment notice, comments due April 18.\n- 2026-08-11 — Reported GC bid date; WCA listing currently marked postponed.\n\n## Commercial follow-up\n\nTrack building and utility systems; verify tender and investment scope.\n\nNo verified open supplier package. General and regulatory contacts are not confirmed package buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90301\n- https://login.onlineplanservice.com/canada/projects/preview/onigaming-first-nation-mikinaak-community-youth-recreation-cultural-centre-nestor-falls-2811062oacw\n- https://canada.constructconnect.com/joc/canadian-construction-tenders/E6961361-AA70-4667-8620-EBD3F7B52787\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90301/document/165499?culture=en-CA",
       "new_id": null,
       "publication": false,
       "verified_open_package": false
@@ -480,8 +557,13 @@
       "identity_status": "NO_EXACT_ALIAS_MATCH_IN_ACCESSIBLE_SCREEN",
       "identity_evidence": "Candidate-specific alias screen of accessible master register, current opportunity records and primary C-series filenames found no exact project identity. Not proof of uniqueness.",
       "review_batch": 2,
-      "official_identity_recheck": null,
-      "editorial_status": "AWAITING_OFFICIAL_RECHECK",
+      "official_identity_recheck": {
+        "source": "https://iaac-aeic.gc.ca/050/evaluations/proj/90824?version=27704",
+        "note": "Replacement assessment 90824 identifies Elgin Mills Road in Rouge National Urban Park; newer registry index lists completed November 23, older cached version in progress. Use one project identity; detailed determination not inspected.",
+        "checked_on": "2026-12-13",
+        "scope": "Official registry identity and selected scope/status evidence; not full procurement or duplicate clearance."
+      },
+      "editorial_status": "OFFICIAL_IDENTITY_RECHECKED_PRIVATE_CHECK_OUTSTANDING",
       "corrections": [],
       "source_link_count": 4,
       "seo": {
@@ -490,7 +572,7 @@
         "canonical_policy": "Assign only after identity and editorial approval.",
         "publication_approved": false
       },
-      "markdown": "# Evergreen Hospice development\n\n## Project overview\n\n- Owner/proponent: Evergreen Hospice\n- Location: Ontario; exact site requires confirmation\n- IAAC assessment: 89692\n- Research date: 2026-12-13\n\n## Scope\n\nThree-bed hospice, nursing station, shared kitchen, multipurpose space, associated utility and site works. Longer term network of 12 beds is separate future objective.\n\n## Procurement status\n\nNo open package verified; monitor appointed builder.\n\n## Named contractor\n\nZgemi Inc. (owner-confirmed builder)\n\n## Dated evidence\n\n- 2026-10-06 — Original assessment terminated due to scope change.\n- 2026-10-07 — Replacement assessment 90824 public notice.\n- 2026-10 — Owner confirms construction commenced; opening expected early summer 2027.\n\n## Commercial follow-up\n\nDistinguish three-bed facility from longer-term network and check actual remaining packages.\n\nNo verified open supplier package. General and regulatory contacts are not confirmed package buyers.\n\n## Related assessments\n\n90824. Do not treat related assessments as independent investments without reconciliation.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/exploration?culture=en-CA&projDocs=89692\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90824\n- https://www.evgcares.org/residence\n- https://www.evgcares.org/post/evergreen-hospice-celebrates-groundbreaking-of-the-region-s-first-residential-hospice",
+      "markdown": "# Evergreen Hospice development\n\n## Project overview\n\n- Owner/proponent: Evergreen Hospice\n- Location: Elgin Mills Road, Rouge National Urban Park, Ontario\n- IAAC assessment: 89692\n- Research date: 2026-12-13\n\n## Scope\n\nThree-bed hospice, nursing station, shared kitchen, multipurpose space, associated utility and site works. Longer term network of 12 beds is separate future objective.\n\n## Procurement status\n\nNo open package verified; monitor appointed builder.\n\n## Named contractor\n\nZgemi Inc. (owner-confirmed builder)\n\n## Dated evidence\n\n- 2026-10-06 — Original assessment terminated due to scope change.\n- 2026-10-07 — Replacement assessment 90824 public notice.\n- 2026-10 — Owner confirms construction commenced; opening expected early summer 2027.\n- 2026-11-23 — Newer registry index lists replacement assessment 90824 completed; decision text not independently inspected.\n\n## Commercial follow-up\n\nDistinguish three-bed facility from longer-term network and check actual remaining packages.\n\nNo verified open supplier package. General and regulatory contacts are not confirmed package buyers.\n\n## Related assessments\n\n90824. Do not treat related assessments as independent investments without reconciliation.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/exploration?culture=en-CA&projDocs=89692\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90824\n- https://www.evgcares.org/residence\n- https://www.evgcares.org/post/evergreen-hospice-celebrates-groundbreaking-of-the-region-s-first-residential-hospice\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90824?version=27704",
       "new_id": null,
       "publication": false,
       "verified_open_package": false
@@ -501,8 +583,13 @@
       "identity_status": "NO_EXACT_ALIAS_MATCH_IN_ACCESSIBLE_SCREEN",
       "identity_evidence": "Candidate-specific alias screen of accessible master register, current opportunity records and primary C-series filenames found no exact project identity. Not proof of uniqueness.",
       "review_batch": 2,
-      "official_identity_recheck": null,
-      "editorial_status": "AWAITING_OFFICIAL_RECHECK",
+      "official_identity_recheck": {
+        "source": "https://iaac-aeic.gc.ca/050/evaluations/proj/90209",
+        "note": "Official Kizell drain improvements confirmed; construction stage not established.",
+        "checked_on": "2026-12-13",
+        "scope": "Official registry identity and selected scope/status evidence; not full procurement or duplicate clearance."
+      },
+      "editorial_status": "OFFICIAL_IDENTITY_RECHECKED_PRIVATE_CHECK_OUTSTANDING",
       "corrections": [],
       "source_link_count": 2,
       "seo": {
@@ -522,8 +609,13 @@
       "identity_status": "NO_EXACT_ALIAS_MATCH_IN_ACCESSIBLE_SCREEN",
       "identity_evidence": "Candidate-specific alias screen of accessible master register, current opportunity records and primary C-series filenames found no exact project identity. Not proof of uniqueness.",
       "review_batch": 2,
-      "official_identity_recheck": null,
-      "editorial_status": "AWAITING_OFFICIAL_RECHECK",
+      "official_identity_recheck": {
+        "source": "https://iaac-aeic.gc.ca/050/evaluations/proj/83878",
+        "note": "Official sediment remediation project identity confirmed; separate engineering award from construction procurement.",
+        "checked_on": "2026-12-13",
+        "scope": "Official registry identity and selected scope/status evidence; not full procurement or duplicate clearance."
+      },
+      "editorial_status": "OFFICIAL_IDENTITY_RECHECKED_PRIVATE_CHECK_OUTSTANDING",
       "corrections": [],
       "source_link_count": 3,
       "seo": {
@@ -543,8 +635,13 @@
       "identity_status": "NO_EXACT_ALIAS_MATCH_IN_ACCESSIBLE_SCREEN",
       "identity_evidence": "Candidate-specific alias screen of accessible master register, current opportunity records and primary C-series filenames found no exact project identity. Not proof of uniqueness.",
       "review_batch": 2,
-      "official_identity_recheck": null,
-      "editorial_status": "AWAITING_OFFICIAL_RECHECK",
+      "official_identity_recheck": {
+        "source": "https://iaac-aeic.gc.ca/050/evaluations/proj/87150",
+        "note": "Official Cave Creek collector sewer phase 1 on NCC lands, linked to LeBreton Flats; not proof of Odenak district energy package overlap.",
+        "checked_on": "2026-12-13",
+        "scope": "Official registry identity and selected scope/status evidence; not full procurement or duplicate clearance."
+      },
+      "editorial_status": "OFFICIAL_IDENTITY_RECHECKED_PRIVATE_CHECK_OUTSTANDING",
       "corrections": [],
       "source_link_count": 2,
       "seo": {
