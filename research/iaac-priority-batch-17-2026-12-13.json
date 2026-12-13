@@ -1,0 +1,140 @@
+{
+  "review_date": "2026-12-13",
+  "scope": "Five primary assessment IDs checked against uploaded CSV and original registry pages. Procurement listings checked; no verified open package. Cumulative reported count 85 primary reviews, 76/209 in-progress baseline; earlier cumulative counts not independently re-audited.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "Full register reconciliation outstanding; no new lifecycle IDs.",
+  "records": [
+    {
+      "iaac_id": "90301",
+      "name": "Mikinaak Community Youth Recreation and Cultural Centre",
+      "owner": "Ojibways of Onigaming First Nation",
+      "location": "Nestor Falls",
+      "priority": "HIGH_PROCUREMENT_FOLLOWUP",
+      "milestones": [
+        {
+          "date": "2026-03-18",
+          "detail": "Assessment notice, comments due April 18."
+        },
+        {
+          "date": "2026-08-11",
+          "detail": "Reported GC bid date; WCA listing currently marked postponed."
+        }
+      ],
+      "scope": "13510 m2 development footprint, building, access road, parking, transformer, generator, firewater pump house and underground reservoir, septic tank, pump chamber and leaching bed.",
+      "reported_value_range_cad": [
+        5000000,
+        10000000
+      ],
+      "value_basis": "ConstructConnect industry listing, not owner-confirmed",
+      "procurement": "WCA postponed; ConstructConnect GC bidding listing with elapsed date. Latest addendum, consultant, award and current deadline unverified.",
+      "owner_phone": "807-484-2162",
+      "regulatory_contact": "amenda.hong@sac-isc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90301",
+        "https://login.onlineplanservice.com/canada/projects/preview/onigaming-first-nation-mikinaak-community-youth-recreation-cultural-centre-nestor-falls-2811062oacw",
+        "https://canada.constructconnect.com/joc/canadian-construction-tenders/E6961361-AA70-4667-8620-EBD3F7B52787"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90468",
+      "name": "Serpent River First Nation Micro Subdivision Development",
+      "owner": "Serpent River First Nation",
+      "priority": "MEDIUM_HIGH",
+      "milestones": [
+        {
+          "date": "2026-06-12",
+          "detail": "Assessment notice, public comments due July 13; no later determination located."
+        }
+      ],
+      "scope": "16250 m2 development, 18 residential lots, septic systems, stormwater infrastructure, extensions to existing water systems, roads and earthworks.",
+      "procurement": "No verified matching tender, award or construction schedule.",
+      "regulatory_contact": "amenda.hong@sac-isc.gc.ca; julieta.werner@sac-isc.gc.ca; 807-355-1196",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90468?culture=en-CA"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90295",
+      "name": "Mississaugas of Scugog Island First Nation Microsubdivision",
+      "owner": "Mississaugas of Scugog Island First Nation",
+      "priority": "MEDIUM_HIGH",
+      "milestones": [
+        {
+          "date": "2026-03-16",
+          "detail": "Assessment notice; comments due April 16; no later determination located."
+        }
+      ],
+      "scope": "20 homes of 65–100 m2, approximately 8600 m2 total construction area, extension of sanitary sewers and potable water networks, roadway construction.",
+      "procurement": "No matching open tender or award verified.",
+      "regulatory_contact": "shawn.green@sac-isc.gc.ca; amenda.hong@sac-isc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90295"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "89426",
+      "name": "John G. Diefenbaker Site Podium Deck, Driveway and Sidewalk Rehabilitation",
+      "owner": "PSPC",
+      "location": "Ottawa",
+      "priority": "AWARD_TRACKING",
+      "milestones": [
+        {
+          "date": "2025-01-22",
+          "detail": "Question deadline in trade RFQ listing."
+        },
+        {
+          "date": "2025-02-28",
+          "detail": "ConstructConnect listing updated, post-bid."
+        },
+        {
+          "date": "2026-04-07",
+          "detail": "Favourable environmental determination despite registry still marked in progress."
+        }
+      ],
+      "scope": "Roof membrane and insulation replacement, heritage pavers, drainage and concrete curb repairs.",
+      "reported_value_cad": 500000,
+      "value_basis": "2025 trade RFQ listing; not verified award value",
+      "procurement": "BGIS MERX historical RFQ; final award and construction completion unverified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89426",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89426/document/165927?culture=en-CA",
+        "https://projects.constructconnect.com/details/6935090-rfq-contractor-replace-inverted-deck-podium-sussex-pavilion-ottawa%26find_loc%3D-K1N-1J1?_hsmi=null"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90311",
+      "name": "Fish Habitat, Ojibway Shores",
+      "owner": "Windsor Port Authority",
+      "location": "Detroit River, Windsor",
+      "priority": "CONSTRUCTION_STATUS_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2026-04-21",
+          "detail": "Assessment notice."
+        },
+        {
+          "date": "2026-05-22",
+          "detail": "Comment period closed; no subsequent determination located."
+        }
+      ],
+      "scope": "Nearshore rock barrier islands for wave attenuation and fish habitat; registry reports Fisheries Act authorization. Planned mid-July to December 31 2026 construction; actual progress unverified.",
+      "procurement": "No exact matching award verified. Separate Peche Island habitat works not conflated.",
+      "public_project_contact": "Peter Berry, COO/Harbour Master, pberry@portwindsor.ca, 519-258-5741 (project contact, purchasing authority unverified)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90311?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90311/document/166180"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    }
+  ]
+}
