@@ -140,6 +140,8 @@ def exhibit_documents(html,index_url):
     parser=DocumentTable(); parser.feed(html)
     if not parser.found or not parser.rows: raise ValueError("SEC document table missing or empty")
     parent=urlsplit(index_url).path.rsplit("/",1)[0]+"/"
+    accession=parent.rstrip("/").rsplit("/",1)[-1]
+    if not re.fullmatch(r"\d{18}",accession): raise ValueError("Invalid filing accession directory")
     docs=[]; unsupported=[]; seen=set()
     for cells,links in parser.rows:
         kind=cells[3].upper()
@@ -151,8 +153,11 @@ def exhibit_documents(html,index_url):
             direct=parse_qs(parsed.query).get("doc",[])
             if len(direct)==1 and direct[0].startswith("/Archives/"):
                 href=urljoin(index_url,direct[0]); parsed=urlsplit(href)
-        name=parsed.path.removeprefix(parent)
-        if parsed.scheme!="https" or parsed.hostname!="www.sec.gov" or parsed.query or parsed.fragment or not parsed.path.startswith(parent) or not re.fullmatch(r"[A-Za-z0-9_.-]+\.(?:htm|html|txt|pdf)",name,re.I):
+        # Joint SEC filings can store exhibits under a co-filer's CIK.
+        # Trust only explicit index links to the exact same accession, never
+        # an arbitrary alternate filing, host, or traversal path.
+        valid_path=re.fullmatch(r"/Archives/edgar/data/\d{1,10}/"+re.escape(accession)+r"/[A-Za-z0-9_.-]+\.(?:htm|html|txt|pdf)",parsed.path,re.I)
+        if parsed.scheme!="https" or parsed.hostname!="www.sec.gov" or parsed.port not in {None,443} or parsed.username or parsed.password or parsed.query or parsed.fragment or not valid_path:
             unsupported.append({"type":kind,"name":cells[2],"reason":"unsupported format or nonlocal exhibit"}); continue
         if href in seen: continue
         seen.add(href)
