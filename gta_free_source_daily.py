@@ -9,6 +9,8 @@ from gta_lobbying_intelligence_review import run as lobbying
 from gta_official_project_snapshot_review import run as snapshot
 from gta_corporate_source_readiness import run as readiness
 from gta_free_dataset_cache import refresh as refresh_grants
+from gta_iaac_live_inventory import run as iaac_live
+from gta_federal_news_commercial_review import run as news_review
 ROOT=Path(__file__).resolve().parent
 def save(path,data):
     temp=path.with_suffix(".tmp")
@@ -48,6 +50,8 @@ def run_daily(results,*,day=None):
         lane(name,lambda:operation(*paths))
     if os.environ.get("COMINTEL_FEDERAL_NEWS_ENABLE")=="1":
         lane("federal_news",lambda:news(root/"federal_news",today=day))
+        if summary["sources"]["federal_news"].get("status") in {"ALL_FEEDS_PARSED","PARTIAL_FEEDS_PARSED"}:
+            lane("federal_news_commercial_review",lambda:news_review(root/"federal_news"))
     else:summary["sources"]["federal_news"]={"status":"DISABLED_PENDING_LIVE_VALIDATION"}
     cache=os.environ.get("COMINTEL_GRANTS_CACHE","").strip()
     if os.environ.get("COMINTEL_GRANTS_AUTO_DOWNLOAD")=="1" and cache:
@@ -67,9 +71,12 @@ def run_daily(results,*,day=None):
     local("lobbying",["COMINTEL_LOBBYING_NORMALIZED_CSV","COMINTEL_LOBBYING_WATCHLIST_CSV"],lambda p,w:lobbying(p,w,root/"lobbying",today=day))
     for name,prefix in (("HICC_PROJECTS","COMINTEL_HICC"),("IAAC_ASSESSMENTS","COMINTEL_IAAC")):
         local(name,[prefix+"_CSV",prefix+"_MAPPING"],lambda p,m:snapshot(name,p,m,root/"snapshots",observed=str(day)))
+    if os.environ.get("COMINTEL_IAAC_LIVE_ENABLE")=="1":
+        lane("iaac_live",lambda:iaac_live(root/"iaac_live",day=str(day)))
+    else:summary["sources"]["iaac_live"]={"status":"DISABLED_NOT_OPTED_IN"}
     lane("licensed_feed_readiness",lambda:dict(readiness(),status="CONFIGURATION_AUDITED_NO_LIVE_ACCESS"))
     summary["status"]="REVIEW_LANES_EVALUATED"
-    summary["collection_performed_this_run"]=summary["sources"]["federal_news"].get("status") in {"ALL_FEEDS_PARSED","PARTIAL_FEEDS_PARSED","NO_FEEDS_PARSED"}
+    summary["collection_performed_this_run"]=summary["sources"]["federal_news"].get("status") in {"ALL_FEEDS_PARSED","PARTIAL_FEEDS_PARSED","NO_FEEDS_PARSED"} or summary["sources"]["iaac_live"].get("status") in {"ALL_LAYERS_REVIEW_READY","PARTIAL_OR_EMPTY_SNAPSHOT_HELD"}
     summary["lifecycle_updates_applied"]=False
     summary["local_snapshot_freshness_verified"]=False
     save(marker,summary)
