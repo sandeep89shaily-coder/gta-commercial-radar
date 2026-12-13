@@ -1,0 +1,154 @@
+{
+  "review_date": "2026-12-13",
+  "scope": "Five primary in-progress IDs verified in uploaded CSV and original ZIP; cumulative 55 primary records and 46/209 in-progress based on prior reported counts.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "LC-194 existing candidate; no new lifecycle IDs, full register reconciliation outstanding.",
+  "records": [
+    {
+      "iaac_id": "90481",
+      "name": "Area 15A temporary concrete batch plants and laydown site",
+      "owner": "GTAA",
+      "baseline_status": "In progress",
+      "priority": "HIGH",
+      "milestones": [
+        {
+          "date": "2026-10-15",
+          "detail": "GTAA favourable environmental determination."
+        }
+      ],
+      "scope": "Two concrete batching plants, silos, recycling/crushing and stockpile areas, washout, site utilities and electrical works. Part of LIFT, not a separate confirmed program budget.",
+      "procurement": "No verified award or open package.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90481",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90481/document/168193"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "88774",
+      "name": "Deep Geological Repository for Canada's Used Nuclear Fuel",
+      "owner": "NWMO",
+      "existing_lifecycle_candidate": "LC-194",
+      "baseline_status": "In progress",
+      "priority": "VERY_HIGH_LONG_TERM",
+      "milestones": [
+        {
+          "date": "2025-05-12",
+          "detail": "Five design/planning vendors announced."
+        },
+        {
+          "date": "2026-06-24",
+          "detail": "Major Projects Office referral, not approval."
+        },
+        {
+          "date": "2026-06-26",
+          "detail": "Impact assessment commencement."
+        },
+        {
+          "date": "2026-10-16",
+          "detail": "Planning engagement report posted."
+        },
+        {
+          "date": "2026-11-25",
+          "detail": "NWMO reports continuing environmental baseline studies."
+        }
+      ],
+      "scope": "Long-term civil, engineering, environmental services and qualified industrial supply chain; subject to federal and Indigenous-led regulatory processes.",
+      "named_vendors": {
+        "WSP": "Architecture and engineering",
+        "Kiewit": "Above-ground construction planning",
+        "Hatch": "Mining design and nuclear facility engineering",
+        "Thyssen Mining": "Underground construction planning",
+        "Kinectrics": "Nuclear management and quality assurance advice"
+      },
+      "procurement_contact": "procurement@nwmo.ca",
+      "procurement": "Biddingo portal; no current package verified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88774",
+        "https://www.nwmo.ca/en/news/the-nwmo-chooses-vendors-to-design-and-plan-canadas-dgr",
+        "https://www.nwmo.ca/en/regulatory-process",
+        "https://www.nwmo.ca/News/The-NWMO-continues-studies-in-the-northwest-to-protect-the-environment",
+        "https://www.nwmo.ca/en/procurement"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "81552",
+      "name": "Peel East to West Wastewater Diversion",
+      "owner": "Peel Region",
+      "baseline_status": "In progress",
+      "priority": "HIGH_AWARD_TRACKING",
+      "milestones": [
+        {
+          "date": "2020-11",
+          "detail": "Contract 1 began."
+        },
+        {
+          "date": "2022-11",
+          "detail": "Contract 2 began."
+        },
+        {
+          "date": "2023-04-06",
+          "detail": "Airport-land assessment comment period closed; only connection shaft location assessed under this record."
+        }
+      ],
+      "scope": "Approximately 11 km, 2400 mm diameter trunk sewer; seven access shafts in IAAC full-project description, regional page describes four access points in its described corridor.",
+      "named_contractors": [
+        "McNally Construction — contract 1 (owner confirmed)",
+        "Technicore Underground — contract 2 (industry reporting)",
+        "Jacobs Canada — designer (industry reporting)"
+      ],
+      "procurement": "Main contracts already underway. Remaining scope and construction completion not verified. Historical 2023 industry estimate $350m, not current budget.",
+      "public_project_contact": "construction@peelregion.ca; 905-791-7800 ext. 4409",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/81552",
+        "https://peelregion.ca/construction/project-16-2291",
+        "https://canada.constructconnect.com/dcn/news/infrastructure/2023/04/digging-into-peels-350m-east-to-west-sewer-diversion-project"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "89564",
+      "name": "Oshawa West Wharf stormwater, surfacing and access gate",
+      "owner": "HOPA",
+      "baseline_status": "In progress",
+      "priority": "HIGH_STATUS_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2025-07-11",
+          "detail": "Comment period closed; no later determination located."
+        }
+      ],
+      "scope": "Storm sewers, catch basins, oil/grit separator, outfall, lighting and electrical upgrades, grading and pavement, gated entry.",
+      "procurement": "No matching open tender or award verified.",
+      "procurement_route": "https://www.hopaports.ca/tenders/",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89564",
+        "https://www.hopaports.ca/tenders/"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "83345",
+      "name": "Oshawa shore power and security upgrades",
+      "owner": "HOPA",
+      "baseline_status": "In progress",
+      "priority": "HISTORICAL_HOLD",
+      "milestones": [
+        {
+          "date": "2022-04-20",
+          "detail": "Favourable determination despite registry status label still in progress."
+        }
+      ],
+      "scope": "Shore power connections, lights, security cameras, underground electrical and communication services.",
+      "procurement": "No contemporary procurement or completion verified; hold from active queue.",
+      "regulatory_contact": "environment@hopaports.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83345",
+        "https://www.hopaports.ca/tenders/"
+      ],
+      "open_package_verified": false
+    }
+  ]
+}
