@@ -120,9 +120,9 @@ def build(master, briefs, dossiers, reviewed_mentions=()):
 def alias_review_key(name):
     # Similar names are review candidates only: never collapse subsidiaries or JVs.
     value = key(name)
-    if re.search(r"[/;]|\\b(?:joint venture|jv|consortium)\\b", value):
+    if re.search(r"[/;]|\b(?:joint venture|jv|consortium)\b", value):
         return None
-    value = re.sub(r"[^\\w\\s]", " ", value)
+    value = re.sub(r"[^\w\s]", " ", value)
     words = value.split()
     while words and words[-1] in {"inc", "incorporated", "ltd", "limited", "corp", "corporation", "llc", "llp", "lp"}:
         words.pop()
