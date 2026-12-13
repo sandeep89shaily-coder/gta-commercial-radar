@@ -23,6 +23,7 @@ class CorporateDailyTests(unittest.TestCase):
             self.assertEqual(batch,expected)
             self.assertEqual(days,30)
             d.save_json(root/"GTA_RADAR_CORPORATE_STATUS.json",{"status":"PASSED","new_candidate_signals":1})
+            (root/"GTA_RADAR_CORPORATE_REVIEW_QUEUE.csv").write_text("signal_id,cik,accession,source_url,evidence_excerpt\n",encoding="utf-8")
             return 0
         with tempfile.TemporaryDirectory() as folder, patch.dict(os.environ,{"COMINTEL_CORPORATE_ENABLE":"1","SEC_USER_AGENT":"Mock test@example.com"}),patch.object(d,"collect",side_effect=fake_collect) as collect,patch.object(d,"match",return_value={"existing_project_review_count":1}):
             day=dt.date(2026,12,13)
@@ -30,6 +31,7 @@ class CorporateDailyTests(unittest.TestCase):
             b=d.run_daily(folder,day=day)
             c=d.run_daily(folder,day=day+dt.timedelta(days=1))
             self.assertEqual(a["status"],"REVIEW_READY")
+            self.assertEqual(a["consolidated_review"]["raw_signal_count"],0)
             self.assertTrue(b["reused_same_day_status"])
             self.assertFalse(b["collection_performed_this_run"])
             self.assertEqual(a["coverage_mode"],"FULL_WATCHLIST_DAILY")
