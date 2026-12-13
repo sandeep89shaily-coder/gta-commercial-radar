@@ -1,0 +1,190 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 33,
+  "scope": "CSV audit using 156 distinct prior primary IDs, 209 unique original in-progress baseline, 62 unreviewed before batch; all five selected from actual remaining list. 152/209 reviewed, 57 remaining; 161 total primary records including nine outside baseline. Quarantined IDs excluded.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "Warner building assessments share property but procurement relationship not verified. No new lifecycle IDs, full existing-register and private alias checks pending.",
+  "records": [
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "90305",
+      "name": "Expansion of Storage Courtyard - Warner Building",
+      "owner": "Natural Resources Canada / PSPC",
+      "location": "Ottawa",
+      "baseline_updated_at": "2026-04-09",
+      "priority": "CIVIL_CONSTRUCTION_MONITOR",
+      "scope": "Remove earth berm, grade and asphalt-pave an additional 1282 m2, using existing stormwater drainage. Registry reports existing 6396 m2 and resulting 7679 m2; rounding difference retained.",
+      "milestones": [
+        {
+          "date": "2026-04-09",
+          "detail": "Notice of intent."
+        },
+        {
+          "date": "2026-05-10",
+          "detail": "Comments closed; retrieved registry still in progress."
+        }
+      ],
+      "procurement": "No matching live bid, award or capital budget located in public search. Potential paving, earthworks and vegetation clearing; coordinate with 90262 without assuming shared contract.",
+      "regulatory_contact": "TPSGC.RCNLVEEListedeControle-NCRECMPChecklist.PWGSC@tpsgc-pwgsc.gc.ca",
+      "related_assessment_ids": [
+        "90262"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90305",
+        "https://iaac-aeic.gc.ca/050/evaluations/document/165993"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "90262",
+      "name": "Installation of an Electrical Vehicle Charging System - Warner Building",
+      "owner": "PSPC",
+      "location": "Ottawa",
+      "baseline_updated_at": "2026-02-26",
+      "priority": "ELECTRICAL_INFRASTRUCTURE_MONITOR",
+      "scope": "Electrical infrastructure to accommodate future charging stations and transition two fleet pickups to EVs; existing two indoor Level 2 units serve other equipment. New charger quantity and rating not specified.",
+      "milestones": [
+        {
+          "date": "2026-02-26",
+          "detail": "Notice of intent."
+        },
+        {
+          "date": "2026-03-29",
+          "detail": "Public comments closed; retrieved page in progress."
+        }
+      ],
+      "procurement": "Potential electrical works and future charging supply, not confirmed equipment purchase. No matching award, tender or budget verified. Same site as 90305, contractual relationship unknown.",
+      "regulatory_contact": "TPSGC.RCNLVEEListedeControle-NCRECMPChecklist.PWGSC@tpsgc-pwgsc.gc.ca",
+      "related_assessment_ids": [
+        "90305"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90262",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90262/document/165240?culture=en-CA"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "90525",
+      "name": "Demolition of Silo and Garage – 3160 Ramsayville Road, Ottawa",
+      "owner": "National Capital Commission",
+      "location": "Ottawa",
+      "baseline_updated_at": "2026-06-08",
+      "priority": "DETERMINATION_ISSUED_AWARD_UNVERIFIED",
+      "scope": "Controlled demolition of two deteriorated agricultural structures, removal of above- and below-ground components, compensatory tree planting.",
+      "milestones": [
+        {
+          "date": "2026-06-08",
+          "detail": "Frozen baseline update; indexed project notice."
+        },
+        {
+          "date": "2026-07-30",
+          "detail": "Direct NCC determination favourable subject to mitigation."
+        }
+      ],
+      "procurement": "No matching 2026 demolition award or live tender verified. 2017 barn restoration at same address is different historical procurement. Potential demolition, waste disposal and landscape restoration; physical completion not verified.",
+      "regulatory_contact": "Civil-Enviro@ncc-ccn.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90525",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90525/document/168109",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90525?culture=fr-CA&wbdisable=true"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "83058",
+      "name": "Burlington Light Tower Relocation",
+      "owner": "Hamilton-Oshawa Port Authority",
+      "location": "Hamilton/Burlington canal",
+      "baseline_updated_at": "2021-09-28",
+      "priority": "AWARD_TRACKING_RESIDUAL_MONITOR",
+      "scope": "Relocation of historic lighthouse to HOPA property, new foundation and restoration of former site; broader Fisherman's Pier public realm is related, not same contract.",
+      "milestones": [
+        {
+          "date": "2021-09-28",
+          "detail": "Assessment start; retrieved IAAC page still in progress."
+        },
+        {
+          "date": "2022-01",
+          "detail": "Federal ownership transfer agreement announced by HOPA."
+        },
+        {
+          "date": "2023-04-05",
+          "detail": "HOPA-2023-08 published, closed April 20."
+        },
+        {
+          "date": "2023-05-11",
+          "detail": "HOPA official award summary names Triple Crown Enterprises LTD; separate vendor table empty."
+        },
+        {
+          "date": "2023",
+          "detail": "Heritage group confirms new foundation completed."
+        },
+        {
+          "date": "2025-12",
+          "detail": "Industry report quoting HOPA confirms cottage restoration and earlier foundation works."
+        }
+      ],
+      "procurement": "Foundation package awarded and completed, no award value published. Remaining lighthouse relocation timetable, funding and contract not verified. Do not promote existing foundation works as available. Monitor HOPA official tenders.",
+      "award": {
+        "contractor": "Triple Crown Enterprises LTD",
+        "reference": "HOPA-2023-08",
+        "date": "2023-05-11",
+        "value_cad": null
+      },
+      "supplier_route": "https://hopa.bidsandtenders.ca/Module/Tenders/en",
+      "historical_bid_email": "BIDS@HOPAPORTS.CA",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83058",
+        "https://hopa.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/71fdb879-0fff-4ce3-a06a-e6d9b1e72bff",
+        "https://www.bclg.ca/about-the-bclg/",
+        "https://www.bclg.ca/current-state-of-the-structure/",
+        "https://www.hopaports.ca/agreement-reached-to-transfer-ownership-of-historic-hamilton-lighthouse-and-cottage/",
+        "https://canada.constructconnect.com/dcn/news/projects/2025/12/preserving-history-hopa-restores-burlington-canal-lighthouse-keepers-cottage"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "81333",
+      "name": "TCG National Storage Facility, Spring St., Pickering Ontario",
+      "owner": "TCG National Inc.",
+      "location": "Pickering",
+      "baseline_updated_at": "2021-01-29",
+      "priority": "HISTORICAL_INDUSTRIAL_DEVELOPMENT_MONITOR",
+      "scope": "Proposed gravel site preparation, soil berm, asphalt driveway and storage dome on Transport Canada land.",
+      "milestones": [
+        {
+          "date": "2021-01-25",
+          "detail": "Assessment start; retrieved registry remains in progress."
+        },
+        {
+          "date": "2026-12-13",
+          "detail": "Company contact page retrieved; current head office in Pickering, not confirmation that assessed storage project was built."
+        }
+      ],
+      "procurement": "No matching open tender, construction award, current lease or physical completion verified. Potential fabric storage structure and civil works only if owner confirms outstanding scope.",
+      "regulatory_contact": "enviroont@tc.gc.ca; 416-952-0491 (historic registry contact)",
+      "owner_contact": "905-427-8326 (public general office)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/81333",
+        "https://tcgnational.ca/contact_us/"
+      ]
+    }
+  ]
+}
