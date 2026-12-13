@@ -25,7 +25,7 @@ Outputs:
 
 SEC official company ticker map, submissions API and filing archives. Sequential requests below SEC's published limit; stop and investigate access failures. No bypass. See https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data and https://www.sec.gov/search-filings/edgar-application-programming-interfaces.
 
-Reads primary documents plus local HTML/text EX-99, EX-10 and EX-96 exhibits from official SEC filing index tables, including amended forms. PDF/image/nonlocal exhibits and exhibit caps are reported as coverage gaps; incomplete accessions are retried within the requested date window. SEC 403/429 or access denial stops collection. The v2 ledger revisits v1 accessions within the window and records per-document completion. No claim of exhaustive discovery; Ontario place names may be ambiguous. Candidate signal excerpts are internal review evidence, not verified facts or content licensed for republication. Do not equate a filing date to a project announcement date.
+Reads primary documents plus local HTML/text EX-99, EX-10 and EX-96 exhibits from official SEC filing index tables, including amended forms. Local PDF exhibits are processed using pypdf (up to 250 pages and 250,000 extracted characters per page; existing 25 MB download limit). Evidence retains one-based PDF page numbers. Scanned/blank pages, encrypted or unreadable documents, image/nonlocal exhibits and extraction caps are reported as coverage gaps; incomplete accessions are retried within the requested date window. SEC 403/429 or access denial stops collection. The v2 ledger revisits v1 accessions within the window and records per-document completion. No claim of exhaustive discovery; Ontario place names may be ambiguous. Candidate signal excerpts are internal review evidence, not verified facts or content licensed for republication. Do not equate a filing date to a project announcement date.
 
 For each signal confirm location, company, project stage, date and amount in issuer evidence; check existing lifecycle register by owner/project/location; update an existing ID before creating a new project. Never infer a confirmed open supplier package from a capital plan. Preserve the original filing URL. Validate public business contacts separately. Store verified facts in existing research workflow; do not automatically publish excerpts.
 
@@ -34,7 +34,7 @@ RSS sources (TMX Newsfile, GlobeNewswire, issuer investor relations): endpoint a
 ## Release gates
 
 1. Run offline smoke checks and a live SEC pilot with a valid user agent; inspect status and evidence.
-2. Validate new exhibit discovery against real SEC filings, add PDF handling where permitted, and expand verified Ontario issuer watchlist (target 700, not yet reached).
+2. Validate new exhibit discovery against real SEC filings, validate bounded PDF extraction against representative real filings, and expand verified Ontario issuer watchlist (target 700, not yet reached).
 3. Enable only authorized RSS endpoints and test source health.
 4. Implement lifecycle matching and existing daily-run orchestration after reviewing schemas; ensure failures preserve old data and do not mark projects removed.
 5. Review facts and publish via existing approval workflow. No automatic public deployment from this pilot.
@@ -90,3 +90,5 @@ $env:SEC_USER_AGENT = "ComIntel info@comintel.ca"
 ```
 
 The optional pilot checks six issuers and runs offline corporate tests first. It does not enable the daily runner. Inspect `GTA_RADAR_CORPORATE_STATUS.json`, including access holds, document counts and unresolved tickers. A passing offline test is not evidence that the SEC connection works. After confirming live access, omit `--pilot` to collect the entire register. Keep the same full-scan directory for incremental runs. Only enable the integrated daily lane once live evidence is reviewed. No live collection performed by this change.
+
+PDF text matching is review-only: layout, figures and tables can be misread, and no OCR is performed. Incomplete documents remain eligible for retry within the lookback. Analysts must consult the original page before asserting commercial facts. Synthetic PDF regression fixtures are included; no real PDF collection test is claimed.
