@@ -22,6 +22,11 @@ PINNED_ISSUERS = {
     "ELBM": {"cik_str":1907184,"title":"Electra Battery Materials Corp"},
     "DNN": {"cik_str":1063259,"title":"Denison Mines Corp."},
     "MUX": {"cik_str":314203,"title":"McEwen Inc."},
+    # Historical/alternate symbols verified from issuer filings, Dec 13 2026.
+    "CCO": {"cik_str":1009001,"title":"Cameco Corp"},
+    "CGI": {"cik_str":1061574,"title":"CGI Inc"},
+    "AECOM": {"cik_str":868857,"title":"AECOM"},
+    "PSTG": {"cik_str":1474432,"title":"Everpure Inc"},
 }
 def resolve_issuer(ticker, index):
     pinned=PINNED_ISSUERS.get(ticker)

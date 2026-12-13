@@ -13,11 +13,32 @@ def location_matches(mention,project_location):
     city=" ".join(re.findall(r"[a-z0-9]+",str(mention).casefold()))
     loc=" ".join(re.findall(r"[a-z0-9]+",str(project_location).casefold()))
     return bool(city and city!="ontario" and re.search(r"(?<![a-z0-9])"+re.escape(city)+r"(?![a-z0-9])",loc))
+# CIK-specific project review hints from the December 13 live pilot.
+# No alias proves site identity, a fresh milestone, or procurement.
+ISSUER_PROJECT_HINTS={
+    "1823255":("LC-191",r"\b(?:fenn[- ]gib|mayfair gold)\b"),
+    "1907184":("LC-018",r"\b(?:refiner\w*|cobalt|nickel)\b"),
+    "1641229":("LC-193",r"\b(?:springpole|gold project ni 43-101)\b"),
+}
+def quality_flags(row):
+    text=str(row.get("evidence_excerpt") or "")
+    flags=[]
+    if re.search(r"\b(?:Alamos is a Canadian-based intermediate gold producer|Mayfair Gold is a Canadian development-stage gold company)\b",text,re.I):
+        flags.append("COMPANY_BACKGROUND_VERIFY_MILESTONE")
+    if re.search(r"\b(?:Toronto|TORONTO),?\s*(?:Ontario|Nov\.|Dec\.|\()",text[:100],re.I):
+        flags.append("PRESS_RELEASE_DATELINE_NOT_SITE")
+    if str(row.get("cik"))=="70145" and re.search(r"\bNew York and Pennsylvania\b",text,re.I) and re.search(r"\bNiagara River\b",text,re.I):
+        flags.append("NON_ONTARIO_PROJECT_CONTEXT")
+    if re.search(r"\bNI 43-101 Technical Report and Pre-Feasibility Study\b",text,re.I):
+        flags.append("TECHNICAL_REPORT_REFERENCE_VERIFY_EVENT")
+    return flags
 def match_signal(row,projects):
     company=tokens(row.get("company"))
     evidence=tokens(row.get("evidence_excerpt"))
     city=row.get("location_mentioned","")
     candidates=[]
+    flags=quality_flags(row)
+    hint=ISSUER_PROJECT_HINTS.get(str(row.get("cik","")))
     for p in projects:
         name=tokens(p["name"]+" "+p.get("search_name",""))
         locality=tokens(p.get("location"))
@@ -25,11 +46,12 @@ def match_signal(row,projects):
         issuer_overlap=(name & company)-locality
         specific=location_matches(city,p.get("location",""))
         source=bool(row.get("source_url") and row["source_url"] in p.get("source_urls",[]))
-        if not (source or (specific and len(overlap)>=2)):
+        alias=bool(hint and p["project_id"]==hint[0] and re.search(hint[1],str(row.get("evidence_excerpt") or ""),re.I))
+        if "NON_ONTARIO_PROJECT_CONTEXT" in flags or not (alias or source or (specific and len(overlap)>=2)):
             continue
-        candidates.append({"project_id":p["project_id"],"project_name":p["name"],"location":p.get("location"),"same_source_url":source,"specific_location_match":specific,"shared_distinctive_terms":sorted(overlap),"issuer_name_overlap":sorted(issuer_overlap),"qualification":"CANDIDATE_ONLY"})
+        candidates.append({"project_id":p["project_id"],"project_name":p["name"],"location":p.get("location"),"same_source_url":source,"issuer_project_hint":alias,"specific_location_match":specific,"shared_distinctive_terms":sorted(overlap),"issuer_name_overlap":sorted(issuer_overlap),"qualification":"CANDIDATE_ONLY"})
     candidates.sort(key=lambda m:(-int(m["same_source_url"]),-int(m["specific_location_match"]),-len(m["issuer_name_overlap"]),-len(m["shared_distinctive_terms"]),m["project_id"]))
-    return {"signal_id":row["signal_id"],"company":row.get("company"),"location_mentioned":city,"filing_date":row.get("filing_date"),"source_url":row.get("source_url"),"stage_hint":row.get("stage_hint"),"evidence_excerpt":row.get("evidence_excerpt"),"pdf_page_number":row.get("pdf_page_number"),"candidates":candidates,"status":"EXISTING_PROJECT_REVIEW" if candidates else "UNMATCHED_REVIEW_REQUIRED","confirmed_project_id":None,"publication":False,"open_supplier_package_verified":False,"buyer_verified":False}
+    return {"signal_id":row["signal_id"],"cik":row.get("cik"),"quality_flags":flags,"company":row.get("company"),"location_mentioned":city,"filing_date":row.get("filing_date"),"source_url":row.get("source_url"),"stage_hint":row.get("stage_hint"),"evidence_excerpt":row.get("evidence_excerpt"),"pdf_page_number":row.get("pdf_page_number"),"candidates":candidates,"status":"NON_ONTARIO_CONTEXT_HELD" if "NON_ONTARIO_PROJECT_CONTEXT" in flags else ("EXISTING_PROJECT_REVIEW" if candidates else "UNMATCHED_REVIEW_REQUIRED"),"confirmed_project_id":None,"publication":False,"open_supplier_package_verified":False,"buyer_verified":False}
 def run(results,projects=None,coverage=None):
     root=Path(results).resolve()
     if root.is_relative_to((ROOT/"website").resolve()):
