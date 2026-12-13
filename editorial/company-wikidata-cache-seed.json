@@ -1,0 +1,943 @@
+{
+  "aaroc aggregates": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "abbarch architecture": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "acier duval steel": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "aecom": {
+    "checked": "2026-12-13",
+    "rows": [
+      {
+        "name": "AECOM",
+        "website": "https://aecom.com/",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q2825507",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      }
+    ]
+  },
+  "aecon": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "ageye": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "agrowtek": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "algoma steel": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "alstom": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "amrize canada": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "arboretum": {
+    "checked": "2026-12-13",
+    "rows": [
+      {
+        "name": "Arboretum",
+        "website": "https://www.rbg.ca/gardens-trails/by-attraction/arboretum/",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q106307855",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      },
+      {
+        "name": "Arboretum",
+        "website": "https://renegadegamestudios.com/arboretum/",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q124833018",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      }
+    ]
+  },
+  "arcadis": {
+    "checked": "2026-12-13",
+    "rows": [
+      {
+        "name": "Arcadis",
+        "website": "https://www.arcadis.com",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q631507",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      }
+    ]
+  },
+  "architecttura": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "architecture unfolded": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "armtec": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "artspan": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "asc environmental": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "atlas engineered products": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "ausenco": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "autodesk": {
+    "checked": "2026-12-13",
+    "rows": [
+      {
+        "name": "Autodesk",
+        "website": "https://www.autodesk.com/",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q628051",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      }
+    ]
+  },
+  "axiom plastics": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "azimuth": {
+    "checked": "2026-12-13",
+    "rows": [
+      {
+        "name": "Azimuth",
+        "website": "https://azimuth.ru",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q30890991",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      }
+    ]
+  },
+  "a’s precision machining": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "b. m. ross": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "barocco coffee company": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "baylis medical technologies": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "bbs construction": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "benson steel": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "black & veatch": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "blackwood": {
+    "checked": "2026-12-13",
+    "rows": [
+      {
+        "name": "Blackwood",
+        "website": "https://www.blackwoodgroup.org.uk/",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q61930916",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      },
+      {
+        "name": "Blackwood",
+        "website": "https://art19.com/shows/blackwood",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q110555829",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      }
+    ]
+  },
+  "blakes": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "boralex": {
+    "checked": "2026-12-13",
+    "rows": [
+      {
+        "name": "Boralex",
+        "website": "https://www.boralex.com/",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q2910597",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      }
+    ]
+  },
+  "brouwer building systems": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "bunn": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "business point": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "caivan": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "can art aluminum": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "caron equipment": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "celebright": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "chandos": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "char bioveld": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "cibc": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "cima+": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "clean soils services": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "clearspring capital partners": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "comcor": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "con-cast pipe": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "cosm medical": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "court holding limited": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "cube building systems": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "custom contract manufacturing services": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "dancor construction": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "decast": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "dieform automation": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "dieform tool": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "drycore": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "ducon contractors & homes ltd.": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "dufferin aggregates": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "eagle restoration": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "ellisdon": {
+    "checked": "2026-12-13",
+    "rows": [
+      {
+        "name": "EllisDon",
+        "website": "https://www.ellisdon.com/",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q5365823",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      }
+    ]
+  },
+  "embassy ingredients": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "epineuron technologies": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "equispheres": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "evik diagnostic innovations": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "faema": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "figurr": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "first mining gold": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "flosonics medical": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "fluor": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "fogler rubinoff": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "ford": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "ford motor company of canada": {
+    "checked": "2026-12-13",
+    "rows": [
+      {
+        "name": "Ford Motor Company of Canada",
+        "website": "https://www.ford.ca/",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q1436921",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      }
+    ]
+  },
+  "formtek construction": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "fotenn": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "frontier lithium": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "g. williams paving": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "gay lea foods": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "gcl builds": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "genomadix": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "geoprocess": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "ghd": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "glencore canada": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "gradient wind": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "groundwater environmental management": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "growcer": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "growdirector": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "growlink": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "guild electric": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "hatch": {
+    "checked": "2026-12-13",
+    "rows": [
+      {
+        "name": "Hatch",
+        "website": "https://gethatch.com",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q25213032",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      }
+    ]
+  },
+  "hgc": {
+    "checked": "2026-12-13",
+    "rows": [
+      {
+        "name": "HGC",
+        "website": "https://www.hgc.nl/site/Default.asp",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q1563595",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      }
+    ]
+  },
+  "hitachi construction truck manufacturing": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "hyatt": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "identos": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "igan partners": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "in4structure ltd.": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "indwell": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "integran technologies": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "intex tooling technologies": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "intrinsik": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "invizij architects": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "j-aar": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "jacobs": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "kasian": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "kenogamisis energy": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "king paving & construction ltd.": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "knight piesold": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "komatsu": {
+    "checked": "2026-12-13",
+    "rows": [
+      {
+        "name": "Komatsu",
+        "website": "https://www.city.komatsu.lg.jp/",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q646898",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      }
+    ]
+  },
+  "landtek": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "letar inc.": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "libertas metallurgy": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "luminultra": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "magna mining": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "mayfair gold": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "mccann redi-mix": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "menkes": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "mhbc": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "milhaus srg": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "modern niagara": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "moleculight": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "moyers apple products": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "mtd metro tool & die": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "mte consultants": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "national bank": {
+    "checked": "2026-12-13",
+    "rows": [
+      {
+        "name": "National Bank",
+        "website": "https://www.nblbd.com/",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q6970876",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      }
+    ]
+  },
+  "national dry beverages": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "neoen": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "new leaf venture partners": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "norton rose fulbright": {
+    "checked": "2026-12-13",
+    "rows": [
+      {
+        "name": "Norton Rose Fulbright",
+        "website": "https://www.nortonrosefulbright.com",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q3344263",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      }
+    ]
+  },
+  "octane clinical systems": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "ontario redimix": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "ontario truss & wall": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "ottawa rapid fc": {
+    "checked": "2026-12-13",
+    "rows": [
+      {
+        "name": "Ottawa Rapid FC",
+        "website": "https://www.rapidfc.ca/",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q130131175",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      }
+    ]
+  },
+  "ottawa valley grain products": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "parkin architects": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "pcl constructors canada": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "pharmaline": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "piramal pharma": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "piston automotive": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "pomerleau inc.": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "potentia renewables": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "powerco": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "primepoint": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "quadreal": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "rangar constructors": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "ranovus": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "rbc": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "rinomato": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "river valley developments": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "roynat": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "ruks engineering": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "rwdi": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "s.g. cunningham (kitchener) ltd.": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "sanofi": {
+    "checked": "2026-12-13",
+    "rows": [
+      {
+        "name": "Sanofi",
+        "website": "https://www.sanofi.com/",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q158205",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      },
+      {
+        "name": "Sanofi",
+        "website": "https://www.sanofi.it/it/",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q30269314",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      }
+    ]
+  },
+  "sciemetric instruments": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "secant engineers": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "sensient colors": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "sgs canada": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "slr": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "smart attend": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "sms equipment": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "sovda": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "spring impact capital": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "stantec": {
+    "checked": "2026-12-13",
+    "rows": [
+      {
+        "name": "Stantec",
+        "website": "https://www.stantec.com/",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q2331913",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      }
+    ]
+  },
+  "steelcon": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "stllr gold": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "stonehenge commercial interiors": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "sun rich fresh foods": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "systemair": {
+    "checked": "2026-12-13",
+    "rows": [
+      {
+        "name": "Systemair",
+        "website": "https://www.systemair.com/Global/",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q2084093",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      }
+    ]
+  },
+  "tacoma engineers": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "temspec": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "the produce counter": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "torbear contracting": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "traferox technologies": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "truely foods": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "tsubaki of canada": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "turner fleischer architects": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "twd": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "twin equipment": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "tylin": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "vale base metals": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "van der graaf": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "virica biotech": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "vital biosciences": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "vizient": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "wajax": {
+    "checked": "2026-12-13",
+    "rows": [
+      {
+        "name": "Wajax",
+        "website": "https://www.wajax.com/",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q128694016",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      }
+    ]
+  },
+  "ward & burke": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "ward99": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "westmont hospitality group": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "winshear metals": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "witzeldyce": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "wsp": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "xypex": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "zuccarini": {
+    "checked": "2026-12-13",
+    "rows": []
+  }
+}
