@@ -1,0 +1,41 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 45,
+  "scope": "Frozen baseline: original 1324-row CSV has 209 In progress rows. Set difference against consolidated review and batches 21–44 produced exactly two remaining IDs. Both now screened; 209/209 baseline IDs covered. Earlier three limited-source follow-ups remain; regulatory screening is not full commercial diligence.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "procurement_review_scope": "Regulatory classification only. Procurement not independently investigated.",
+  "reconciliation": "No new lifecycle IDs. Private-register reconciliation and consolidated validation pending.",
+  "records": [
+    {
+      "iaac_id": "83790",
+      "owner": "Department of National Defence",
+      "baseline_status": "In progress",
+      "retrieved_registry_status": "In progress",
+      "research_status": "REGULATORY_SCREENED_ONLY",
+      "priority": "HOLD_REGULATORY_ONLY",
+      "publication": false,
+      "new_project_id": null,
+      "open_package_verified": false,
+      "source_quality": "Direct official registry page",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83790?culture=en-CA"
+      ]
+    },
+    {
+      "iaac_id": "90600",
+      "owner": "Department of National Defence",
+      "baseline_status": "In progress",
+      "retrieved_registry_status": "In progress",
+      "research_status": "REGULATORY_SCREENED_ONLY_INDEX",
+      "priority": "HOLD_REGULATORY_ONLY",
+      "publication": false,
+      "new_project_id": null,
+      "open_package_verified": false,
+      "source_quality": "Official indexed registry result; direct retrieval failed",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90600"
+      ]
+    }
+  ]
+}
