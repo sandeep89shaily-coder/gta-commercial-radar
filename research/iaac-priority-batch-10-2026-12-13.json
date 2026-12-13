@@ -1,0 +1,135 @@
+{
+  "review_date": "2026-12-13",
+  "scope": "Five primary in-progress baseline IDs checked in uploaded CSV and direct regulator pages. Cumulative primary reviews 50, in-progress baseline reviews 41/209, based on previous batch counts.",
+  "reconciliation": "Related airport packages, no combined project value attributed to all five. Full lifecycle register reconciliation pending.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "procurement_resources": {
+    "strategic_sourcing": "Strategic-Sourcing@gtaa.com (industry forum materials/general procurement, not individual buyer)",
+    "environmental_contact": "environment@gtaa.com (assessment only)",
+    "supplier_registry": "https://author.torontopearson.com/en/corporate/suppliers/gtaa-supplier-registry",
+    "active_opportunities": "https://www.torontopearson.com/en/corporate/suppliers/active-opportunities",
+    "source_urls": [
+      "https://www.torontopearson.com/en/corporate/suppliers/pearson-lift",
+      "https://www.torontopearson.com/en/corporate/suppliers/gtaa-resources-for-suppliers"
+    ],
+    "limitation": "MERX direct access blocked by robots.txt; no tender verified."
+  },
+  "records": [
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "existing_lifecycle_candidate": null,
+      "iaac_id": "90761",
+      "name": "Terminal 1 East renovation",
+      "owner": "GTAA",
+      "baseline_updated_at": "2026-09-11",
+      "priority": "VERY_HIGH_TRADE_PACKAGE_TRACKING",
+      "milestones": [
+        {
+          "date": "2026-07-21",
+          "detail": "GTAA announced $1.5bn broader T1/T3 revitalization investment with NORR–DIALOG and PCL."
+        },
+        {
+          "date": "2026-12-10",
+          "detail": "Favourable environmental determination; assessment completed."
+        }
+      ],
+      "scope": "Terminal renovations, exterior civil works, structural steel and foundations, baggage equipment modifications, mechanical and electrical services, controls and drainage.",
+      "procurement": "Broader program design and construction partners appointed; exact T1 East trade awards unverified. Do not attribute $1.5bn to this package alone.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90761",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90761/document/168691",
+        "https://www.torontopearson.com/en/corporate/media/press-releases/2026-07-21"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "existing_lifecycle_candidate": null,
+      "iaac_id": "90766",
+      "name": "Baggage Handling Systems Building",
+      "owner": "GTAA",
+      "baseline_updated_at": "2026-09-11",
+      "priority": "VERY_HIGH",
+      "milestones": [
+        {
+          "date": "2026-11-13",
+          "detail": "Favourable environmental determination; assessment completed."
+        }
+      ],
+      "scope": "Approximately 4000 m2 building footprint, sorting and screening buildings, baggage carousels, enclosed elevated conveyors; potential controls, motors, electrical and mechanical systems.",
+      "procurement": "Historical PCL–BEUMER Baggage 2025 master agreement is not evidence of an award for this new facility. New package contractor unverified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90766?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90766/document/168392",
+        "https://www.beumergroup.com/press/beumer-pcl-awarded-gtaa-baggage-2025-master-agreement/"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "existing_lifecycle_candidate": null,
+      "iaac_id": "90724",
+      "name": "T1Clean Heat Central Utility Plant Decarbonization – Geoexchange Test Boreholes",
+      "owner": "GTAA",
+      "baseline_updated_at": "2026-08-25",
+      "priority": "HIGH_EARLY_STAGE",
+      "milestones": [
+        {
+          "date": "2026-11-13",
+          "detail": "Favourable environmental determination; assessment completed."
+        }
+      ],
+      "scope": "Three test boreholes, polyethylene U-loops, thermally enhanced grout, pressure and flow testing, 48-hour thermal conductivity tests. Future borefield conditional on test results; not approved by this determination.",
+      "procurement": "Test-drilling contractor and full-system equipment awards unverified; prospective heat pumps and heat exchangers are not confirmed specifications.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90724?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90724/document/168389"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "existing_lifecycle_candidate": null,
+      "iaac_id": "90380",
+      "name": "CDF Glycol Storage Structural Rehabilitation",
+      "owner": "GTAA",
+      "baseline_updated_at": "2026-04-16",
+      "priority": "HIGH_EQUIPMENT_REPLACEMENT",
+      "milestones": [
+        {
+          "date": "2026-05-16",
+          "detail": "Comment period closed; assessment in progress, no later determination verified."
+        }
+      ],
+      "scope": "Pumping and control system renewal, piping, valves, ventilation, insulation, structural rehabilitation, electrical services.",
+      "procurement": "No current tender or award verified. Monitor GTAA procurement.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90380",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90380/document/166139"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "existing_lifecycle_candidate": null,
+      "iaac_id": "90030",
+      "name": "PIFFC aviation fuel infrastructure connection",
+      "owner": "PIFFC",
+      "baseline_updated_at": "2025-11-25",
+      "priority": "MEDIUM_STATUS_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2025-12-25",
+          "detail": "Public comment period closed; no subsequent determination located."
+        }
+      ],
+      "scope": "Industrial fuel transfer piping, associated equipment and monitoring systems.",
+      "procurement": "Current status, package purchaser and contractor unverified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90030?culture=en-CA"
+      ]
+    }
+  ]
+}
