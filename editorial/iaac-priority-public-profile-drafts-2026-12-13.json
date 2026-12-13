@@ -68,6 +68,27 @@
         }
       ],
       "limit": "Keyword screen of archived opportunity records only; does not prove all aliases, private registers or project packages reconciled."
+    },
+    "wave_1": {
+      "as_of": "2026-12-13",
+      "base_commit": "761678cbf098bfe32c4cce93db90ffa45f7fedc9",
+      "primary_c101_c177_filenames_screened": 77,
+      "targeted_dossier_bodies_read": [
+        "C164",
+        "C126",
+        "C159",
+        "C107",
+        "C158",
+        "C082",
+        "C083",
+        "C084"
+      ],
+      "master_register_entries": 335,
+      "master_and_current_opportunities_alias_screen": "Targeted aliases for Upper Beaver, Wesleyville, TerraCanada, Transportation Safety hub, Peel diversion and Pearson; no additional exact identity match established.",
+      "provisional_distinct_candidates": 5,
+      "related_airport_package_reviews": 5,
+      "additional_package_lead_drafts": 2,
+      "limitations": "Not an exhaustive full-body scan. Private registers not accessible in installed repository list; full alias reconciliation and approval remain outstanding. Eastern Bridge direct notice was not retrievable in this pass, so earlier recorded status was not independently refreshed. No new ID, no public changes."
     }
   },
   "counts": {
@@ -129,6 +150,12 @@
         "description": "Upper Beaver Gold Project in Kirkland Lake area: dated mining project research, supplier scope and procurement qualification.",
         "canonical_policy": "Assign only after identity and editorial approval; no URL created.",
         "publication_approved": false
+      },
+      "identity_wave_1": {
+        "date": "2026-12-13",
+        "disposition": "PROVISIONAL_DISTINCT_FROM_TARGETED_COMPARATORS",
+        "evidence": "Distinct from LC-296/C164 Agnico Eagle Sawbill Bay near Atikokan; Upper Beaver is a Kirkland Lake area mine-development project.",
+        "full_identity_clearance": false
       }
     },
     {
@@ -222,6 +249,12 @@
         "description": "New Nuclear at Wesleyville in Port Hope: dated nuclear energy project research, supplier scope and procurement qualification.",
         "canonical_policy": "Assign only after identity and editorial approval; no URL created.",
         "publication_approved": false
+      },
+      "identity_wave_1": {
+        "date": "2026-12-13",
+        "disposition": "PROVISIONAL_DISTINCT_FROM_TARGETED_COMPARATORS",
+        "evidence": "Distinct from LC-164 Pickering refurbishment and LC-165/C033 Darlington new nuclear; Wesleyville is in Port Hope.",
+        "full_identity_clearance": false
       }
     },
     {
@@ -298,7 +331,7 @@
       "publication": false,
       "new_id": null,
       "verified_open_package": false,
-      "markdown": "# Carling Cooling Equipment Replacement\n\n## Project overview\n\n- Owner/proponent: PSPC\n- Location: Carling Campus, Ottawa\n- IAAC assessment: 90561\n- Research date: 2026-12-13\n\n## Scope\n\nThree chiller plants serving six buildings, with interbuilding chilled-water piping, pumps, cooling towers, air-cooled chillers, controls, rigging and staged installation preserving cooling service.\n\n## Procurement status\n\nBGIS procurement history and trade listing identify package activity; EllisDon named in trade listing scheduling instructions, role/award not independently confirmed. No open package verified. Treat three assessment IDs as related packages, not three unrelated investments.\n\n## Supplier route\n\nhttps://www.bgis.merx.com/public/solicitations/3411907214/abstract\n\n## Dated evidence\n\n- 2026-07-19 — Registry public comment period closed for buildings 6/7.\n- 2026-12-12 — Public trade listing updated; mechanical prequalification shown post-bid, bid date September 1. Structural steel listing reports December 11 tender to construction manager.\n\n## Commercial follow-up\n\nTrack staged chiller, cooling tower, pump and controls replacements and related assessments.\n\nNo verified open supplier package. General and regulatory contacts are not confirmed package buyers.\n\n## Related assessments\n\n90560, 90559. Do not treat related assessments as independent investments without reconciliation.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90561\n- https://aeic-iaac.gc.ca/050/evaluations/proj/90560\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90559\n- https://projects.constructconnect.com/details/7674342-carling-cooling-equipment-replacement%26find_loc%3D-K2H-8E9\n- https://www.construction.com/projects/carling-cooling-equipment-replacement-structural-steel-202600481100\n- https://www.bgis.merx.com/public/solicitations/3411907214/abstract",
+      "markdown": "# Carling Cooling Equipment Replacement\n\n## Project overview\n\n- Owner/proponent: PSPC\n- Location: Carling Campus, Ottawa\n- IAAC assessment: 90561\n- Research date: 2026-12-13\n\n## Scope\n\nThree chiller plants serving six buildings, with interbuilding chilled-water piping, pumps, cooling towers, air-cooled chillers, controls, rigging and staged installation preserving cooling service.\n\n## Procurement status\n\nBGIS procurement history and trade listing identify package activity; EllisDon named in trade listing scheduling instructions, role/award not independently confirmed. No open package verified. Treat three assessment IDs as related packages, not three unrelated investments.\n\n## Supplier route\n\nhttps://www.bgis.merx.com/public/solicitations/3411907214/abstract\n\n## Dated evidence\n\n- 2026-07-19 — Registry public comment period closed for buildings 6/7.\n- 2026-12-12 — Public trade listing updated; mechanical prequalification shown post-bid, bid date September 1. Structural steel listing reports December 11 tender to construction manager.\n\n## Commercial follow-up\n\nTrack staged chiller, cooling tower, pump and controls replacements and related assessments.\n\nNo verified open supplier package. General and regulatory contacts are not confirmed package buyers.\n\n## Related assessments\n\n90560, 90559. Do not treat related assessments as independent investments without reconciliation.\n\n## Additional procurement evidence — 2026-12-13\n\nThe Ottawa Construction Association calendar names EllisDon Corporation on three prequalification entries: RFQ-006 roofing, RFQ-004 structural steel and RFQ-009 demolition, all at the Carling Campus. This corroborates trade-package activity and the named organization, but does not establish a current closing date, a prime award, bid eligibility or an open package. Track these under the existing grouped assessment dossier; do not create new project identities for the packages.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90561\n- https://aeic-iaac.gc.ca/050/evaluations/proj/90560\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90559\n- https://projects.constructconnect.com/details/7674342-carling-cooling-equipment-replacement%26find_loc%3D-K2H-8E9\n- https://www.construction.com/projects/carling-cooling-equipment-replacement-structural-steel-202600481100\n- https://www.bgis.merx.com/public/solicitations/3411907214/abstract\n- https://oca.ca/bids-projects/bid-closing-calendar/",
       "identity_screen": {
         "status": "SCREENED_NO_EXACT_IDENTITY_ESTABLISHED",
         "related_package_note": null,
@@ -318,6 +351,14 @@
         "description": "Carling Cooling Equipment Replacement: Ontario mechanical infrastructure project milestones, commercial scope and procurement evidence.",
         "canonical_policy": "Assign only after identity and editorial approval.",
         "publication_approved": false
+      },
+      "additional_review": {
+        "date": "2026-12-13",
+        "status": "PACKAGE_LEADS_ONLY",
+        "sources": [
+          "https://oca.ca/bids-projects/bid-closing-calendar/"
+        ],
+        "verified_open": false
       }
     },
     {
@@ -708,7 +749,7 @@
       "publication": false,
       "new_id": null,
       "verified_open_package": false,
-      "markdown": "# TerraCanada National Capital Area Phase 2\n\n## Project overview\n\n- Owner/proponent: PSPC\n- Location: 1200 Montreal Road, Ottawa\n- IAAC assessment: 89958\n- Research date: 2026-12-13\n\n## Scope\n\n33,564 m2 Component 1 facility with structural steel and mass timber, labs, geoscience/mineral processing facilities, mechanical/electrical systems, geothermal loop and site infrastructure. Target completion 2031.\n\n## Procurement status\n\nPublished trade listings for plumbing, electrical, geothermal, concrete reinforcement, concrete supply, embeds. Dodge reports December 15 sub-bid deadline, but listing's $1.5bn value differs from official $1.05bn and no exact package or original tender confirmed. Verify with EBC before advertising.\n\n## Named contractor\n\nEBC Inc.\n\n## Named consultant\n\nAECOM Canada ULC\n\n## Reported project value (CAD)\n\n1050000000\n\n## Value qualification\n\nOfficial PSPC project overview, updated November 19 2026\n\n## General contractor contact\n\nebc-ottawa@ebcinc.com (general office, not verified package buyer)\n\n## Public project email\n\ntpsgc.laboratoirescanada-laboratoriescanada.pwgsc@tpsgc-pwgsc.gc.ca\n\n## Dated evidence\n\n- 2023-12 — AECOM Canada ULC awarded prime design consultant contract.\n- 2024-05 — EBC awarded construction management contract; July 26 announcement states base contract $78.8 million.\n- 2026-04-01 — Phase 2 regulatory comment period closed.\n- 2026-07 — Groundbreaking and major construction began, per PSPC.\n- 2026-12-08 — Trade listing published with reported subcontract bid date December 15 2026 at 2 PM EST; exact package and official amendment not verified.\n\n## Commercial follow-up\n\nTrack trade packages through appointed project partners; do not market the prime contract as unawarded.\n\nNo verified open supplier package. General and regulatory contacts are not confirmed package buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/89958?culture=en-CA\n- https://www.canada.ca/en/public-services-procurement/services/infrastructure-buildings/construction/terracanada-science-innovation-hub.html\n- https://www.canada.ca/en/public-services-procurement/news/2024/07/government-of-canada-announces-milestones-for-new-science-facilities-in-national-capital-area.html\n- https://ebcinc.com/en/realisation/terracanada-nca-2/\n- https://www.ebcinc.com/en/contact-us/\n- https://www.construction.com/projects/nrcc-new-terra-canada-national-capital-area-202600190585\n- https://projects.constructconnect.com/details/7728982-rfq-contractor-terra-canada-nca-plumbing-pre-qualification%26find_loc%3D-K1A-0R6\n- https://projects.constructconnect.com/details/7728980-rfq-contractor-terra-canada-nca-electrical-pre-qualification%26find_loc%3D-K1A-0R6\n- https://projects.constructconnect.com/details/7728984-rfq-contractor-terra-canada-nca%26find_loc%3D-K1A-0R6\n- https://projects.constructconnect.com/details/7537100-12447-terra-canada-nca%26find_loc%3D-K1A-0R6\n- https://projects.constructconnect.com/details/7743835-rfq-contractor-12447-terra-canada-nca%26find_loc%3D-K1A-0R6",
+      "markdown": "# TerraCanada National Capital Area Phase 2\n\n## Project overview\n\n- Owner/proponent: PSPC\n- Location: 1200 Montreal Road, Ottawa\n- IAAC assessment: 89958\n- Research date: 2026-12-13\n\n## Scope\n\n33,564 m2 Component 1 facility with structural steel and mass timber, labs, geoscience/mineral processing facilities, mechanical/electrical systems, geothermal loop and site infrastructure. Target completion 2031.\n\n## Procurement status\n\nPublished trade listings for plumbing, electrical, geothermal, concrete reinforcement, concrete supply, embeds. Dodge reports December 15 sub-bid deadline, but listing's $1.5bn value differs from official $1.05bn and no exact package or original tender confirmed. Verify with EBC before advertising.\n\n## Named contractor\n\nEBC Inc.\n\n## Named consultant\n\nAECOM Canada ULC\n\n## Reported project value (CAD)\n\n1050000000\n\n## Value qualification\n\nOfficial PSPC project overview, updated November 19 2026\n\n## General contractor contact\n\nebc-ottawa@ebcinc.com (general office, not verified package buyer)\n\n## Public project email\n\ntpsgc.laboratoirescanada-laboratoriescanada.pwgsc@tpsgc-pwgsc.gc.ca\n\n## Dated evidence\n\n- 2023-12 — AECOM Canada ULC awarded prime design consultant contract.\n- 2024-05 — EBC awarded construction management contract; July 26 announcement states base contract $78.8 million.\n- 2026-04-01 — Phase 2 regulatory comment period closed.\n- 2026-07 — Groundbreaking and major construction began, per PSPC.\n- 2026-12-08 — Trade listing published with reported subcontract bid date December 15 2026 at 2 PM EST; exact package and official amendment not verified.\n\n## Commercial follow-up\n\nTrack trade packages through appointed project partners; do not market the prime contract as unawarded.\n\nNo verified open supplier package. General and regulatory contacts are not confirmed package buyers.\n\n## Additional procurement evidence — 2026-12-13\n\nOttawa Construction Association calendar lists EBC project 12447 prequalification packages for 18 unit trailers and architectural precast concrete panels (RFPQ-C1CM-CN-ENV-CM-034500-00). The Link2Build detail pages did not expose closing dates or addenda to this review. The embeds trade listing, updated November 18, is post-bid and names tcnca.tender@ebcinc.com as the general tender mailbox and MERX as the official document/submission platform. Verify qualification eligibility and current package status directly; no open bid or award is established by these additional signals.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/89958?culture=en-CA\n- https://www.canada.ca/en/public-services-procurement/services/infrastructure-buildings/construction/terracanada-science-innovation-hub.html\n- https://www.canada.ca/en/public-services-procurement/news/2024/07/government-of-canada-announces-milestones-for-new-science-facilities-in-national-capital-area.html\n- https://ebcinc.com/en/realisation/terracanada-nca-2/\n- https://www.ebcinc.com/en/contact-us/\n- https://www.construction.com/projects/nrcc-new-terra-canada-national-capital-area-202600190585\n- https://projects.constructconnect.com/details/7728982-rfq-contractor-terra-canada-nca-plumbing-pre-qualification%26find_loc%3D-K1A-0R6\n- https://projects.constructconnect.com/details/7728980-rfq-contractor-terra-canada-nca-electrical-pre-qualification%26find_loc%3D-K1A-0R6\n- https://projects.constructconnect.com/details/7728984-rfq-contractor-terra-canada-nca%26find_loc%3D-K1A-0R6\n- https://projects.constructconnect.com/details/7537100-12447-terra-canada-nca%26find_loc%3D-K1A-0R6\n- https://projects.constructconnect.com/details/7743835-rfq-contractor-12447-terra-canada-nca%26find_loc%3D-K1A-0R6\n- https://oca.ca/bids-projects/bid-closing-calendar/\n- https://tenders.link2build.ca/project/info/789eeb90-f3e4-11f1-ba53-a75992d6c5ed\n- https://tenders.link2build.ca/project/info/9e6de180-ee7d-11f1-b8fa-af96d965e725",
       "identity_screen": {
         "status": "SCREENED_NO_EXACT_IDENTITY_ESTABLISHED",
         "related_package_note": null,
@@ -728,6 +769,22 @@
         "description": "TerraCanada National Capital Area Phase 2: Ontario laboratory infrastructure project milestones, commercial scope and procurement evidence.",
         "canonical_policy": "Assign only after identity and editorial approval.",
         "publication_approved": false
+      },
+      "additional_review": {
+        "date": "2026-12-13",
+        "status": "PACKAGE_LEADS_ONLY",
+        "sources": [
+          "https://oca.ca/bids-projects/bid-closing-calendar/",
+          "https://tenders.link2build.ca/project/info/789eeb90-f3e4-11f1-ba53-a75992d6c5ed",
+          "https://tenders.link2build.ca/project/info/9e6de180-ee7d-11f1-b8fa-af96d965e725"
+        ],
+        "verified_open": false
+      },
+      "identity_wave_1": {
+        "date": "2026-12-13",
+        "disposition": "PROVISIONAL_DISTINCT_FROM_TARGETED_COMPARATORS",
+        "evidence": "Distinct from Transportation Safety and Technology Science project per PSPC owner overview (two new science facilities) and C126 University of Ottawa Health Innovation Hub (different owner, purpose and funding).",
+        "full_identity_clearance": false
       }
     },
     {
@@ -792,6 +849,12 @@
         "description": "Transportation Safety and Technology Science Hub: Ontario laboratory infrastructure project milestones, commercial scope and procurement evidence.",
         "canonical_policy": "Assign only after identity and editorial approval.",
         "publication_approved": false
+      },
+      "identity_wave_1": {
+        "date": "2026-12-13",
+        "disposition": "PROVISIONAL_DISTINCT_FROM_TARGETED_COMPARATORS",
+        "evidence": "Separate facility from TerraCanada per PSPC owner overview; C126 University of Ottawa Health Innovation Hub is a different project.",
+        "full_identity_clearance": false
       }
     },
     {
@@ -856,6 +919,12 @@
         "description": "Terminal 1 East renovation in Toronto Pearson Airport: dated airport infrastructure project research, supplier scope and procurement qualification.",
         "canonical_policy": "Assign only after identity and editorial approval; no URL created.",
         "publication_approved": false
+      },
+      "identity_wave_1": {
+        "date": "2026-12-13",
+        "disposition": "RELATED_AIRPORT_PACKAGE_REVIEW",
+        "evidence": "GTAA Pearson airport assessment; retain distinct package evidence but reconcile parent program, award and budget before any new independent lifecycle ID. Do not assume all five are within the same capital program.",
+        "full_identity_clearance": false
       }
     },
     {
@@ -888,6 +957,12 @@
         "description": "Baggage Handling Systems Building in Toronto Pearson Airport: dated airport systems project research, supplier scope and procurement qualification.",
         "canonical_policy": "Assign only after identity and editorial approval; no URL created.",
         "publication_approved": false
+      },
+      "identity_wave_1": {
+        "date": "2026-12-13",
+        "disposition": "RELATED_AIRPORT_PACKAGE_REVIEW",
+        "evidence": "GTAA Pearson airport assessment; retain distinct package evidence but reconcile parent program, award and budget before any new independent lifecycle ID. Do not assume all five are within the same capital program.",
+        "full_identity_clearance": false
       }
     },
     {
@@ -920,6 +995,12 @@
         "description": "T1Clean Heat Central Utility Plant Decarbonization – Geoexchange Test Boreholes in Toronto Pearson Airport: dated airport energy systems project research, supplier scope and procurement qualification.",
         "canonical_policy": "Assign only after identity and editorial approval; no URL created.",
         "publication_approved": false
+      },
+      "identity_wave_1": {
+        "date": "2026-12-13",
+        "disposition": "RELATED_AIRPORT_PACKAGE_REVIEW",
+        "evidence": "GTAA Pearson airport assessment; retain distinct package evidence but reconcile parent program, award and budget before any new independent lifecycle ID. Do not assume all five are within the same capital program.",
+        "full_identity_clearance": false
       }
     },
     {
@@ -952,6 +1033,12 @@
         "description": "CDF Glycol Storage Structural Rehabilitation in Toronto Pearson Airport: dated airport equipment project research, supplier scope and procurement qualification.",
         "canonical_policy": "Assign only after identity and editorial approval; no URL created.",
         "publication_approved": false
+      },
+      "identity_wave_1": {
+        "date": "2026-12-13",
+        "disposition": "RELATED_AIRPORT_PACKAGE_REVIEW",
+        "evidence": "GTAA Pearson airport assessment; retain distinct package evidence but reconcile parent program, award and budget before any new independent lifecycle ID. Do not assume all five are within the same capital program.",
+        "full_identity_clearance": false
       }
     },
     {
@@ -984,6 +1071,12 @@
         "description": "Area 15A temporary concrete batch plants and laydown site: Ontario airport civil infrastructure project milestones, commercial scope and procurement evidence.",
         "canonical_policy": "Assign only after identity and editorial approval.",
         "publication_approved": false
+      },
+      "identity_wave_1": {
+        "date": "2026-12-13",
+        "disposition": "RELATED_AIRPORT_PACKAGE_REVIEW",
+        "evidence": "GTAA Pearson airport assessment; retain distinct package evidence but reconcile parent program, award and budget before any new independent lifecycle ID. Do not assume all five are within the same capital program.",
+        "full_identity_clearance": false
       }
     },
     {
@@ -1038,6 +1131,12 @@
         "description": "Peel East to West Wastewater Diversion in Peel Region: dated wastewater infrastructure project research, supplier scope and procurement qualification.",
         "canonical_policy": "Assign only after identity and editorial approval; no URL created.",
         "publication_approved": false
+      },
+      "identity_wave_1": {
+        "date": "2026-12-13",
+        "disposition": "PROVISIONAL_DISTINCT_FROM_TARGETED_COMPARATORS",
+        "evidence": "Distinct project 16-2291; C082 G.E. Booth outfall project 22-2944, C083 Clarkson liquids 22-2950, C084 Queensway East trunk sewer 22-2255 are related regional assets, not the same identified project.",
+        "full_identity_clearance": false
       }
     },
     {
