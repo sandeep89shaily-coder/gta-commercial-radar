@@ -54,3 +54,16 @@ python gta_corporate_intelligence_collector.py --results ".\corporate-review" --
 Full candidate coverage requires ten batches (indices 0 through 9 at batch size 50). Use `--sector industrial_manufacturing` for a sector-only batch; indices are relative to that selection. The per-run status and new-signals CSV describe only the selected batch; the review queue and ledger accumulate across batches. Do not run batches concurrently. Unresolved tickers require identity review. The 700 verified-company goal remains outstanding.
 
 `corporate_intelligence_sources.json` is a rights/status register, not an active RSS adapter. TMX Newsfile, GlobeNewswire, SEDAR+ DDS and issuer feeds are disabled pending documented source permissions; no RSS connections were made or subscriptions purchased. Contact providers to establish pricing and terms for automated commercial intelligence, derived facts, retention and public summaries.
+
+## Canadian operator discovery and lifecycle review
+
+The separate `corporate_canadian_operator_candidates.csv` has 181 organization names, including private operators, utilities, real estate owners, and mining/manufacturing candidates. Some names overlap SEC tickers, represent subsidiaries, or may reflect former corporate names. They are research candidates, not current verified companies, and must not be added to the SEC ticker count as unique issuers. No claim that any named company lacks SEC filings. Resolve current identity and Ontario project/asset from official sources; establish permitted disclosure channels before automation.
+
+After collecting SEC evidence, run:
+
+```powershell
+python gta_corporate_lifecycle_review.py --results ".\corporate-review"
+python -m unittest discover -s tests -p "test_corporate*.py" -v
+```
+
+The review module reuses `gta_lifecycle_public_review.load_projects`, which loads the private 100-project baseline if installed, or the 50-seed fallback, plus the existing expansion register. The output `GTA_RADAR_CORPORATE_LIFECYCLE_REVIEW.json` reports actual loaded registry count and baseline coverage. Exact source URLs or specific location plus distinctive name evidence produce candidate matches only; unmatched signals require research, not automatic creation. Existing-project candidates appear first, and no lifecycle ID is assigned without verification. No change to the existing registry or public site. The five new lifecycle tests are written, not yet executed.
