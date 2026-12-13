@@ -65,6 +65,29 @@ class FilingText(HTMLParser):
         if not self.hidden: self.parts.append(data)
     def lines(self):
         return [" ".join(x.split()) for x in "".join(self.parts).splitlines() if x.strip()]
+# Named Ontario project anchors checked against live filing evidence. A named
+# project is a contextual hint, not independent proof of the event or its site.
+PROJECT_ANCHORS={
+    "1641229":r"\bSpringpole(?: Gold Project)?\b",
+    "1823255":r"\bFenn[- ]Gib(?: Gold Project)?\b",
+    "1178819":r"\b(?:Island Gold(?: Mine| District)?|Magino(?: Mine| Mill)?)\b",
+    "1907184":r"\b(?:Temiskaming Shores|Electra(?:'s|’s)? (?:cobalt )?refinery)\b",
+}
+PROJECT_MILESTONE=re.compile(r"\b(?:environmental (?:assessment |impact )?approv\w*|permitting|detailed engineering|definitive feasibility study|construction decision|site preparation|all.weather access road|construction camp|aggregate sourcing|power connection|mechanical completion|commission\w*|term sheet|project financ\w*|equipment order|contract award|procurement|capacity expansion|construction commencement)\b",re.I)
+def contextual_signals(lines,cik):
+    anchor=PROJECT_ANCHORS.get(str(cik))
+    if not anchor:return
+    seen=set()
+    for line in lines:
+        for hit in re.finditer(anchor,line,re.I):
+            excerpt=line[max(0,hit.start()-550):hit.end()+850].strip()
+            terms=sorted({m.group(0).lower() for m in PROJECT_MILESTONE.finditer(excerpt)})
+            if not terms or excerpt in seen:continue
+            seen.add(excerpt)
+            stage=next((name for name,pattern in STAGES if re.search(pattern,excerpt,re.I)),"planning")
+            # Location field is explicitly the source's named project mention,
+            # not a guessed city or a Toronto press-release dateline.
+            yield hit.group(0),stage,"; ".join(terms),excerpt
 def extract(text):
     parser=FilingText(); parser.feed(text)
     yield from extract_lines(parser.lines())
@@ -80,10 +103,14 @@ def extract_lines(lines):
             terms=sorted({m.group(0).lower() for m in ACTION.finditer(excerpt)})
             stage=next((name for name,pattern in STAGES if re.search(pattern,excerpt,re.I)),"investment")
             yield location.group(0), stage, "; ".join(terms), excerpt
-def document_signals(data, url):
+def document_signals(data, url, cik=None):
     """Return (signals, coverage gaps); page numbers are 1-based PDF indices."""
     if not (urlsplit(url).path.lower().endswith(".pdf") or data.lstrip().startswith(b"%PDF-")):
-        return [(None, *signal) for signal in extract(data.decode("utf-8",errors="replace"))], []
+        parser=FilingText();parser.feed(data.decode("utf-8",errors="replace"))
+        lines=parser.lines()
+        rows=list(extract_lines(lines))
+        if cik is not None:rows.extend(contextual_signals(lines,cik))
+        return [(None,*signal) for signal in dict.fromkeys(rows)], []
     from pypdf import PdfReader
     if not data.lstrip().startswith(b"%PDF-"):
         raise ValueError("Expected PDF signature")
@@ -108,7 +135,9 @@ def document_signals(data, url):
             text=text[:MAX_PDF_PAGE_TEXT]
         # PDFs frequently wrap sentences at line breaks; keep match windows bounded.
         line=" ".join(text.split())
-        rows.extend((index+1,*signal) for signal in extract_lines([line]))
+        signals=list(extract_lines([line]))
+        if cik is not None:signals.extend(contextual_signals([line],cik))
+        rows.extend((index+1,*signal) for signal in dict.fromkeys(signals))
     return rows,gaps
 class DocumentTable(HTMLParser):
     """Read the SEC filing index Document Format Files table, not link labels alone."""
@@ -245,7 +274,7 @@ def run(root,agent,tickers,days):
                         dkey=key+":"+doc_url
                         if dkey in processed_docs: continue
                         try:
-                            rows, gaps=document_signals(download(doc_url,agent),doc_url)
+                            rows, gaps=document_signals(download(doc_url,agent),doc_url,cik=cik)
                         except AccessHold: raise
                         except Exception as exc:
                             gap={"type":doc_type,"url":doc_url,"reason":"document read failed","error_type":type(exc).__name__}
