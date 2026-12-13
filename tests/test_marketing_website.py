@@ -225,6 +225,18 @@ class WebsiteTests(unittest.TestCase):
                          "2026-11-30","Track procurement packages","Contact source"):
             self.assertIn(expected, result)
         self.assertNotIn("Do not include tender",result)
+        dossier = {"id":"C101","record_id":row["id"],"lc_id":"LC-233",
+                   "title":"Detailed patient care research","sector":"Institutional construction",
+                   "summary":"Reviewed scope","markdown":"Specialist equipment keyword",
+                   "path":"detailed-projects/c101.html"}
+        linked = seo.lifecycle_dossiers([row],{row["id"]},public_ids={row["id"]:"LC-233"},dossiers=[dossier])
+        for expected in ('data-detailed="true"', 'data-dossier-id="C101"',
+                         'data-dossier-industry="Institutional construction"',
+                         'Specialist equipment keyword', '/detailed-projects/c101.html',
+                         '1 published research records · 1 with detailed research'):
+            self.assertIn(expected,linked)
+        self.assertEqual(linked.count('data-kind="published"'),1)
+
         for feature in ("lc-search","lc-industry","lc-location","lc-stage","lc-sort","lc-map","lc-count","View project profile"):
             self.assertIn(feature,result)
         profile = seo.lifecycle_profile(row,{row["id"]})

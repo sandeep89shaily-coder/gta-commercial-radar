@@ -422,7 +422,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
       <label>Industry<select id="lc-industry">{options([lifecycle_industry(r) for r in items] + [r["sector"] for r in dossiers] + (["Unclassified"] if tracking else []),"All industries")}</select></label>
       <label>Location<select id="lc-location">{options([r["city"] for r in items] + [r["location"] for r in tracking] + (["Ontario"] if dossiers else []),"All Ontario")}</select></label>
       <label>Stage<select id="lc-stage">{options([lifecycle_stage(r) for r in items] + (["Detailed research"] if dossiers else []) + (["Tracking / verification pending"] if tracking else []),"All stages")}</select></label></div>
-      <div class="lc-toolbar"><p id="lc-count" aria-live="polite">{len(items) + len(standalone_dossiers)} published research records · {len(tracking)} tracking-only entries</p>
+      <div class="lc-toolbar"><p id="lc-count" aria-live="polite">{len(items) + len(standalone_dossiers)} published research records · {len(dossiers)} with detailed research · {len(tracking)} tracking-only entries</p>
       <label>Sort <select id="lc-sort"><option value="recent">Latest updates first</option><option value="value">Highest reported value</option><option value="name">Company A–Z</option></select></label>
       <div class="lc-view" role="group" aria-label="Display view"><button type="button" data-view="grid" aria-pressed="true">Grid</button><button type="button" data-view="list" aria-pressed="false">List</button><button type="button" data-view="map" aria-pressed="false">Map</button></div>
       <button type="button" id="lc-apply-search">Search projects</button><button type="button" id="lc-reset">Clear filters</button></div>
@@ -445,7 +445,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
         freshness = (f' data-publication-kind="{esc(event["kind"])}" data-publication-at="{esc(event["published_at"])}"' if event else "")
         change = (f'<p class="lc-change"><strong>What changed:</strong> {esc(event["summary"])} · Published <time datetime="{esc(event["published_at"])}">{esc(event["published_at"][:10])}</time></p>' if event else "")
         dossier = linked_dossiers.get(r["id"])
-        detailed_attr = ' data-detailed="true"' if dossier else ""
+        detailed_attr = (f' data-detailed="true" data-dossier-id="{esc(dossier["id"])}" data-dossier-industry="{esc(dossier["sector"])}"' if dossier else "")
         detail_link = (f'<p class="lc-change"><strong>Detailed investigation {esc(dossier["id"])}:</strong> {esc(dossier["summary"])} <a href="/{esc(dossier["path"])}">Read detailed research</a></p>' if dossier else "")
         search = " ".join([pid] + [str(r.get(k,"")) for k in ("company","title","city","scope","equipment_quantity_summary","supplier_follow_up","address")] + ([dossier["id"], dossier["markdown"]] if dossier else []))
         return (f'<article class="lc-card" data-kind="published"{detailed_attr} data-project-id="{esc(pid)}" data-industry="{esc(lifecycle_industry(r))}" data-location="{esc(r["city"])}" data-stage="{esc(lifecycle_stage(r))}"'
