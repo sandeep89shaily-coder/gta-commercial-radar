@@ -1,0 +1,174 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 30,
+  "scope": "Original CSV programmatic membership audit: 209 distinct in-progress IDs, 132 previously covered after batch 28 quarantine, these five distinct unreviewed IDs confirmed. Now 137/209 covered, 72 remaining; total primary IDs counted 146 including nine outside baseline.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "Related 89897/89259 same proposed wastewater system; no new lifecycle IDs. Batch 28 quarantine preserved. Private alias and remaining contract verification outstanding.",
+  "records": [
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "88491",
+      "name": "Kinonjeoshtegon CHRT 41 CFS Centre and Associated Buildings",
+      "owner": "Kitchenuhmaykoosib Inninuwug First Nation",
+      "location": "Kitchenuhmaykoosib Inninuwug, Ontario",
+      "baseline_updated_at": "2024-04-16",
+      "priority": "PRIORITY_COMMERCIAL_REVIEW",
+      "scope": "Two-site proposed family wellness campus. Main site includes 1290 m2 wellness centre, 670 m2 community centre, 270 m2 family therapy building, 558 m2 emergency housing, 336 m2 storage building, 950 m2 maintenance garage and four 220 m2 lodging houses; calculated main-site building area 4954 m2. Approximately 650 m of access road and watermain, stormwater pond and sewage holding tanks. Youth camp is separate site within same assessment.",
+      "milestones": [
+        {
+          "date": "2024-04-16",
+          "detail": "Official indexed public notice."
+        }
+      ],
+      "procurement": "No matching prime construction award, open solicitation or capital budget verified. Separate police services building, wastewater works and JP new building/renovation assessment are not evidence of this campus award. Potential institutional building systems, equipment and civil services subject to owner confirmation.",
+      "related_assessment_ids": [
+        "88557",
+        "88716"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88491",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?culture=en-CA&projDocs=88491",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88557",
+        "https://bids.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/5c022d10-6d71-45e7-b81b-ac6883963dee"
+      ],
+      "limitations": "Primary project scope retrieved; subsequent status lookup failed. Current determination and physical construction stage unverified."
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "89897",
+      "name": "Anishinaabeg of Naongashiing Sewage Lagoon",
+      "owner": "Anishinaabeg of Naongashiing",
+      "location": "Morson area, Ontario",
+      "baseline_updated_at": "2025-09-18",
+      "priority": "URGENT_STATUS_VERIFICATION_RELATED_SCOPE",
+      "scope": "Replace existing treatment plant with lagoon, new access road, gravity sewers, forcemains, discharge line and lift station upgrades. Secondary tender summaries describe aerated lagoon, SAGR treatment, liner, aeration, UV, phosphorus removal, controls and standby power; original specifications not inspected.",
+      "milestones": [
+        {
+          "date": "2025-09-18",
+          "detail": "HICC assessment start; retrieved page remains in progress."
+        },
+        {
+          "date": "2026-12-13",
+          "detail": "Winnipeg Construction Association current listing explicitly postponed, despite displaying December 17, 2026 bid date."
+        }
+      ],
+      "procurement": "Related to previously reviewed 89259; treat as one potential wastewater investment unless owner proves otherwise. Secondary tender aggregator identifies AECOM Canada Ltd. and December 17 closing; original MERX blocked by robots. Do not advertise as open. Obtain current addendum and revised date from authorized issuer or planroom; preselected owner equipment is not necessarily available for supply.",
+      "regulatory_contact": "Noah Giles, HICC, Noah.Giles@infc.gc.ca, 343-571-3945; Calvin Kemm, Calvin.Kemm@infc.gc.ca, 613-292-8120 (regulatory only)",
+      "supplier_route": "https://login.onlineplanservice.com/canada/projects/preview/anishinaabeg-of-naongashiing-wastewater-system-upgrades-morson-1291062oacw",
+      "planroom_contact": "cis@winnipegconstruction.ca; 204-774-2431",
+      "related_assessment_ids": [
+        "89259"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89897",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89259?culture=en-CA",
+        "https://login.onlineplanservice.com/canada/projects/preview/anishinaabeg-of-naongashiing-wastewater-system-upgrades-morson-1291062oacw",
+        "https://datameshconsulting.co.uk/tenders/ca/notice/cmwftotcu0gpm12q5hrndes1l",
+        "https://govmarket.ca/tender/construction-of-new-wastewater-treatment-system-anishinaabeg-of-naongashiing"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "90118",
+      "name": "NCC River House Sauna",
+      "owner": "National Capital Commission / Saunoa operator",
+      "location": "Ottawa, Ontario",
+      "baseline_updated_at": "2025-12-24",
+      "priority": "OPERATIONAL_RESIDUAL_MONITOR",
+      "scope": "Federal assessment principally covers new shore electrical infrastructure supporting a floating sauna and future waterfront amenities. Operator now advertises operating sauna and booking service; installation of all separately assessed electrical works not independently verified.",
+      "milestones": [
+        {
+          "date": "2025-12-24",
+          "detail": "Frozen CSV update. Registry text gives January 24 2025 comment closure despite winter 2025–26 schedule; discrepancy retained, not silently corrected."
+        },
+        {
+          "date": "2026-11-23",
+          "detail": "Secondary reporting identifies public opening after earlier November 13 target was delayed."
+        },
+        {
+          "date": "2026-12-13",
+          "detail": "Operator live website lists Ottawa facility, hours and bookings."
+        }
+      ],
+      "procurement": "Do not advertise sauna design/build as open. No current residual electrical or maintenance tender verified.",
+      "operator_contact": "ottawa@saunoa.ca (public customer inquiry, not purchasing authority)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90118",
+        "https://saunoa.ca/ottawa",
+        "https://ncc-ccn.gc.ca/places/ncc-river-house",
+        "https://www.saunanews.com/article/saunoa-floating-saunas-ottawa-toronto-open-november-13"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "89928",
+      "name": "Beerfarm Agrotourism Site",
+      "owner": "Private leaseholder; Parks Canada assessment proponent",
+      "location": "Rouge National Urban Park, Ontario",
+      "baseline_updated_at": "2025-10-06",
+      "priority": "SMALL_COMMERCIAL_DEVELOPMENT_MONITOR",
+      "scope": "Proposed farm hospitality and retail use, 30-car gravel lot approximately 1200 m2, seasonal mobile washroom and market tent, reuse of food truck and containers, gravel paths.",
+      "milestones": [
+        {
+          "date": "2025-10-06",
+          "detail": "Public notice."
+        },
+        {
+          "date": "2025-11-05",
+          "detail": "Comments closed; retrieved assessment in progress."
+        }
+      ],
+      "procurement": "No verified operator legal identity, current approval, contractor, budget or open bid. Potential grading, aggregate, temporary facilities and fit-up, not major industrial project.",
+      "regulatory_contact": "rouge@pc.gc.ca; 416-264-2020",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89928?culture=en-CA"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "89914",
+      "name": "7 and 9 Reesor Road Event Venue",
+      "owner": "1000982983 Ontario Corporation (registry applicant)",
+      "location": "Scarborough, Toronto, Ontario",
+      "baseline_updated_at": "2025-10-02",
+      "priority": "COMMERCIAL_CONSTRUCTION_MONITOR",
+      "scope": "Proposed event venue and gazebo, building renovations, parking, access road and circulation improvements, septic systems, wells, gas and electrical upgrades and landscaping.",
+      "milestones": [
+        {
+          "date": "2024-04-18",
+          "detail": "CanadaBuys index lists amended commercial lease procurement; lease tender is not construction award."
+        },
+        {
+          "date": "2025-10-02",
+          "detail": "Parks Canada assessment notice."
+        },
+        {
+          "date": "2025-11-01",
+          "detail": "Public comments closed; no subsequent determination established."
+        }
+      ],
+      "procurement": "No current construction tender, award, budget or verified schedule. Registry applicant is not independently confirmed awarded lessee. Potential civil, building trades, utilities and landscaping. Historical commercial lease notice not treated as live works contract.",
+      "regulatory_contact": "rouge@pc.gc.ca; 416-264-2020",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89914",
+        "https://canadabuys.canada.ca/en/tender-opportunities?current_tab=c&items_per_page=50&order=dummy_notice_title&sort=asc&wbdisable=true&words=Cayenne+Creative"
+      ]
+    }
+  ]
+}
