@@ -43,6 +43,8 @@ def run_daily(results, *, day=None):
             summary["status"]="COLLECTION_HELD"
         else:
             summary["lifecycle_review"]=match(root)
+            from gta_corporate_signal_consolidation import run as consolidate
+            summary["consolidated_review"]=consolidate(root)
             summary["status"]="REVIEW_READY" if rc==0 else "PARTIAL_REVIEW_READY"
     except Exception as exc:
         summary.update(status="CORPORATE_REVIEW_HELD",error_type=type(exc).__name__)
