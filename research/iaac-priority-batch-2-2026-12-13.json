@@ -1,0 +1,177 @@
+{
+  "review_date": "2026-12-13",
+  "scope": "Five further investigations from user-supplied IAAC baseline",
+  "reconciliation": "LC-180 match; null IDs remain candidate-only because full private lifecycle register unavailable. No new ID assigned.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "records": [
+    {
+      "iaac_id": "90677",
+      "name": "Hydro One Orléans Area Reinforcement",
+      "owner": "Hydro One Networks Inc.",
+      "location": "Ottawa, Hawthorne to Orléans corridor",
+      "existing_lifecycle_candidate": "LC-180",
+      "priority": "VERY_HIGH_NEAR_TERM",
+      "baseline_updated_at": "2026-07-31",
+      "milestones": [
+        {
+          "date": "2026-10-07",
+          "detail": "NCC found no likely significant adverse environmental effects on federal lands."
+        },
+        {
+          "date": "2026-11-26",
+          "detail": "OEB decision EB-2026-0018 granted leave to construct approximately 10 km of new 115 kV line and associated facilities."
+        }
+      ],
+      "confirmed_scope": "New 115 kV circuit, conversion of existing circuit to 230 kV, poles and steel structures, access and work pads, culvert and watercourse crossing. Registry construction plan early 2027 to end 2029; use final OEB decision for approved line length.",
+      "potential_supplier_scope": [
+        "Transmission structures",
+        "Foundations and civil works",
+        "Line installation",
+        "Heavy equipment"
+      ],
+      "supplier_contact": "SupplierContact@HydroOne.com",
+      "contact_type": "General procurement support, not confirmed package buyer",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90677",
+        "https://www.oeb.ca/node/5791",
+        "https://www.hydroone.com/about/suppliers"
+      ]
+    },
+    {
+      "iaac_id": "88771",
+      "name": "Bruce C Nuclear Project",
+      "owner": "Bruce Power",
+      "location": "Kincardine",
+      "existing_lifecycle_candidate": null,
+      "priority": "VERY_HIGH_LONG_TERM",
+      "baseline_updated_at": "2026-06-16",
+      "milestones": [
+        {
+          "date": "2026-11-27",
+          "detail": "Impact statement and licence to prepare site application submitted."
+        },
+        {
+          "date": "2026-12-09",
+          "detail": "IAAC reported review of submitted impact statement; public comment period to be announced."
+        }
+      ],
+      "confirmed_scope": "Proposed up to 4,800 MW; reactor technology under consideration. No construction approval verified.",
+      "potential_supplier_scope": [
+        "Engineering",
+        "Civil construction",
+        "Nuclear-qualified mechanical and electrical systems",
+        "Balance of plant"
+      ],
+      "supplier_registration": "https://www.brucepower.com/become-a-supplier/prequalification-portal/",
+      "contact_type": "General vendor qualification",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88771",
+        "https://www.brucepower.com/2026/11/27/bruce-c-project-meets-key-milestone-with-submission-of-impact-statement-and-licence-to-prepare-site-application-as-bruce-power-advances-plan-to-power-ontario-and-its-economy/",
+        "https://www.brucepower.com/become-a-supplier/procurement-calendar-outlook/procurement-calendar/",
+        "https://www.brucepower.com/become-a-supplier/supply-chain-contacts/"
+      ]
+    },
+    {
+      "iaac_id": "89802",
+      "name": "New Nuclear at Wesleyville",
+      "owner": "Ontario Power Generation",
+      "location": "Port Hope",
+      "existing_lifecycle_candidate": null,
+      "priority": "VERY_HIGH_LONG_TERM",
+      "baseline_updated_at": "2026-07-10",
+      "milestones": [
+        {
+          "date": "2025-12",
+          "detail": "Initial project description submitted."
+        },
+        {
+          "date": "2026-07-10",
+          "detail": "Integrated impact assessment commenced; guidelines issued."
+        },
+        {
+          "date": "2026-12-07",
+          "detail": "Virtual public information sessions; local reporting published December 12."
+        }
+      ],
+      "confirmed_scope": "Early assessment; 8–10 GW economic-study scenario, not finalized capacity or reactor selection.",
+      "potential_supplier_scope": [
+        "Site and environmental studies",
+        "Engineering",
+        "Future civil and mechanical/electrical construction"
+      ],
+      "public_project_phone": "1-800-461-0034",
+      "contact_type": "General project/community inquiries",
+      "supplier_registration": "https://www.opg.com/suppliers/",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://www.opg.com/projects-services/projects/new-generation-opportunities/wesleyville/",
+        "https://www.cnsc-ccsn.gc.ca/eng/reactors/new-reactor-power-plant-projects/new-reactor-power-plant-facilities/wesleyville/",
+        "https://www.hamiltontownship.ca/news/posts/opg-to-host-public-information-session-on-proposed-wesleyville-nuclear-project-in-hamilton-township/",
+        "https://kawarthanow.com/2026/12/12/residents-ask-how-port-hope-would-handle-growth-from-proposed-wesleyville-nuclear-plant/"
+      ]
+    },
+    {
+      "iaac_id": "90689",
+      "name": "Transformer Replacement - Fallowfield Road",
+      "owner": "Canadian Food Inspection Agency",
+      "authority": "CFIA; PSPC handles public notice",
+      "location": "Ottawa Fallowfield campus",
+      "existing_lifecycle_candidate": null,
+      "priority": "HIGH",
+      "baseline_updated_at": "2026-08-06",
+      "milestones": [
+        {
+          "date": "2026-10-05",
+          "detail": "Public notice issued; comment deadline November 5, 2026. No later determination verified."
+        }
+      ],
+      "confirmed_scope": "Replacement of end-of-life 1972 transformer T1; removal, installation, testing and electrical maintenance to maintain operations.",
+      "potential_supplier_scope": [
+        "Transformer supply",
+        "Electrical installation",
+        "Testing and commissioning",
+        "Equipment removal"
+      ],
+      "public_regulatory_contact": "TPSGC.RCNLVEEListedeControle-NCRECMPChecklist.PWGSC@tpsgc-pwgsc.gc.ca",
+      "contact_type": "Environmental assessment only, not purchasing contact",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90689?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90689/document/168102",
+        "https://canadabuys.canada.ca/en/tender-opportunities"
+      ]
+    },
+    {
+      "iaac_id": "88684",
+      "name": "Penstock #4 Replacement, Jones Falls Generating Station",
+      "owner": "EO Generation LP (Portage Power)",
+      "authority": "Parks Canada",
+      "location": "Rideau Canal",
+      "existing_lifecycle_candidate": null,
+      "priority": "MONITOR_STALE",
+      "baseline_updated_at": "2024-07-03",
+      "milestones": [
+        {
+          "date": "2024-08-02",
+          "detail": "Public comment period closed; no later determination verified."
+        }
+      ],
+      "confirmed_scope": "Proposed replacement of approximately 115 m by 2.2 m diameter penstock; likely HDPE with wood covering, drainage and access road works, contaminated soil handling.",
+      "potential_supplier_scope": [
+        "Large diameter pipe",
+        "Civil and mechanical installation",
+        "Soil remediation"
+      ],
+      "public_regulatory_contact": "rideau@pc.gc.ca",
+      "public_regulatory_phone": "613-283-5170",
+      "contact_type": "Parks Canada regulatory/site contact, not purchasing contact",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88684?culture=en-CA"
+      ]
+    }
+  ]
+}
