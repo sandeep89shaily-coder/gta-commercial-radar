@@ -8,7 +8,10 @@
     "original_c_count": 50,
     "linked_dossiers": "website/data/linked-detailed-dossiers.json",
     "linked_c_count": 77,
-    "remaining_limit": "C051–C100 individual dossier titles not independently loaded. Candidate profiles require full identity check, including aliases and related packages, before new IDs."
+    "remaining_limit": "C051–C100 filenames screened, two matches confirmed against source dossier bodies. Other alias, related-package, and private-register reconciliation remains required before assigning new IDs.",
+    "second_release_directory": "editorial/lifecycle-expansion/deep-research/",
+    "second_release_filename_count": 50,
+    "second_release_method": "Screened C051–C100 primary filenames; read the C057 and C062 source dossiers to confirm exact identity and LC crosswalk. Other dossier bodies not exhaustively compared."
   },
   "counts": {
     "total": 51,
@@ -22,14 +25,16 @@
       "title": "Great Bear Gold Project",
       "action": "UPDATE_EXISTING",
       "existing_reference": {
-        "lc_id": "LC-189"
+        "lc_id": "LC-189",
+        "c_id": "C057"
       },
       "source_dossier": "research/iaac-priority-batch-1-2026-12-13.json",
       "procurement_recheck": null,
       "publication": false,
       "new_id": null,
       "verified_open_package": false,
-      "markdown": "# Great Bear Gold Project\n\n## Project overview\n\n- Owner/proponent: Kinross Gold Corporation\n- Location: Red Lake area\n- IAAC reference: 85832\n- Research date: 2026-12-13\n\nSee dated milestones and the procurement qualification below.\n\n## Dated milestones\n\n- 2026-09-02 — Detailed federal permitting plan posted.\n\n- 2026-10-28 — Kinross reported combined exploration declines over 500 m, substantially completed advanced-exploration surface construction and main-project engineering over 55%.\n\n## Procurement and commercial scope\n\nMill motors, transformers and power plant generators in manufacturing; camp and administration building contracts awarded as reported Oct 28. Do not advertise these as open packages.\n\n- Potential requirement, not confirmed open package: Remaining electrical and mechanical installation\n\n- Potential requirement, not confirmed open package: Underground services\n\n- Potential requirement, not confirmed open package: Process plant integration\n\nNo verified open supplier package is asserted by this profile. Confirm latest tender documents directly before bidding.\n\n## Organizations and published contact channels\n\n- supplier contact: GreatBearProcurement@kinross.com\n\n- public project phone: 807-631-6769\n\nRegulatory, community and general office contacts are not verified purchasing authorities.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/85832\n\n- https://www.kinross.com/news-and-investors/news-releases/press-release-details/2026/Kinross-reports-2026-third-quarter-results/default.aspx\n\n- https://greatbear.kinross.com/suppliers\n\n- https://greatbear.kinross.com/contact"
+      "markdown": "# Great Bear Gold Project\n\n## Project overview\n\n- Owner/proponent: Kinross Gold Corporation\n- Location: Red Lake area\n- IAAC reference: 85832\n- Research date: 2026-12-13\n\nSee dated milestones and the procurement qualification below.\n\n## Dated milestones\n\n- 2026-09-02 — Detailed federal permitting plan posted.\n\n- 2026-10-28 — Kinross reported combined exploration declines over 500 m, substantially completed advanced-exploration surface construction and main-project engineering over 55%.\n\n## Procurement and commercial scope\n\nMill motors, transformers and power plant generators in manufacturing; camp and administration building contracts awarded as reported Oct 28. Do not advertise these as open packages.\n\n- Potential requirement, not confirmed open package: Remaining electrical and mechanical installation\n\n- Potential requirement, not confirmed open package: Underground services\n\n- Potential requirement, not confirmed open package: Process plant integration\n\nNo verified open supplier package is asserted by this profile. Confirm latest tender documents directly before bidding.\n\n## Organizations and published contact channels\n\n- supplier contact: GreatBearProcurement@kinross.com\n\n- public project phone: 807-631-6769\n\nRegulatory, community and general office contacts are not verified purchasing authorities.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/85832\n\n- https://www.kinross.com/news-and-investors/news-releases/press-release-details/2026/Kinross-reports-2026-third-quarter-results/default.aspx\n\n- https://greatbear.kinross.com/suppliers\n\n- https://greatbear.kinross.com/contact",
+      "identity_evidence": "editorial/lifecycle-expansion/deep-research/C057-great-bear-kinross.md"
     },
     {
       "iaac_id": "82960",
@@ -250,7 +255,7 @@
         "as_of": "2026-12-13",
         "status": "POSTPONED_STATUS_CONFLICT",
         "listed_closing_date": "2026-12-17",
-        "detail": "WCA planroom still displays bid postponed alongside December 17. No confirmed current closing date.",
+        "detail": "WCA planroom still displays bid postponed alongside December 17. No confirmed current closing date. Public WCA planroom checked again on December 13: explicitly postponed; December 17 cannot be relied upon.",
         "source_urls": [
           "https://login.onlineplanservice.com/canada/projects/preview/anishinaabeg-of-naongashiing-wastewater-system-upgrades-morson-1291062oacw"
         ]
@@ -433,14 +438,16 @@
       "title": "Deep Geological Repository for Canada's Used Nuclear Fuel",
       "action": "UPDATE_EXISTING",
       "existing_reference": {
-        "lc_id": "LC-194"
+        "lc_id": "LC-194",
+        "c_id": "C062"
       },
       "source_dossier": "research/iaac-priority-batch-11-2026-12-13.json",
       "procurement_recheck": null,
       "publication": false,
       "new_id": null,
       "verified_open_package": false,
-      "markdown": "# Deep Geological Repository for Canada's Used Nuclear Fuel\n\n## Project overview\n\n- Owner/proponent: NWMO\n- IAAC reference: 88774\n- Research date: 2026-12-13\n\nLong-term civil, engineering, environmental services and qualified industrial supply chain; subject to federal and Indigenous-led regulatory processes.\n\n## Dated milestones\n\n- 2025-05-12 — Five design/planning vendors announced.\n\n- 2026-06-24 — Major Projects Office referral, not approval.\n\n- 2026-06-26 — Impact assessment commencement.\n\n- 2026-10-16 — Planning engagement report posted.\n\n- 2026-11-25 — NWMO reports continuing environmental baseline studies.\n\n## Procurement and commercial scope\n\nBiddingo portal; no current package verified.\n\nNo verified open supplier package is asserted by this profile. Confirm latest tender documents directly before bidding.\n\n## Organizations and published contact channels\n\n- named vendors: WSP: Architecture and engineering; Kiewit: Above-ground construction planning; Hatch: Mining design and nuclear facility engineering; Thyssen Mining: Underground construction planning; Kinectrics: Nuclear management and quality assurance advice\n\n- procurement contact: procurement@nwmo.ca\n\nRegulatory, community and general office contacts are not verified purchasing authorities.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/88774\n\n- https://www.nwmo.ca/en/news/the-nwmo-chooses-vendors-to-design-and-plan-canadas-dgr\n\n- https://www.nwmo.ca/en/regulatory-process\n\n- https://www.nwmo.ca/News/The-NWMO-continues-studies-in-the-northwest-to-protect-the-environment\n\n- https://www.nwmo.ca/en/procurement"
+      "markdown": "# Deep Geological Repository for Canada's Used Nuclear Fuel\n\n## Project overview\n\n- Owner/proponent: NWMO\n- IAAC reference: 88774\n- Research date: 2026-12-13\n\nLong-term civil, engineering, environmental services and qualified industrial supply chain; subject to federal and Indigenous-led regulatory processes.\n\n## Dated milestones\n\n- 2025-05-12 — Five design/planning vendors announced.\n\n- 2026-06-24 — Major Projects Office referral, not approval.\n\n- 2026-06-26 — Impact assessment commencement.\n\n- 2026-10-16 — Planning engagement report posted.\n\n- 2026-11-25 — NWMO reports continuing environmental baseline studies.\n\n## Procurement and commercial scope\n\nBiddingo portal; no current package verified.\n\nNo verified open supplier package is asserted by this profile. Confirm latest tender documents directly before bidding.\n\n## Organizations and published contact channels\n\n- named vendors: WSP: Architecture and engineering; Kiewit: Above-ground construction planning; Hatch: Mining design and nuclear facility engineering; Thyssen Mining: Underground construction planning; Kinectrics: Nuclear management and quality assurance advice\n\n- procurement contact: procurement@nwmo.ca\n\nRegulatory, community and general office contacts are not verified purchasing authorities.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/88774\n\n- https://www.nwmo.ca/en/news/the-nwmo-chooses-vendors-to-design-and-plan-canadas-dgr\n\n- https://www.nwmo.ca/en/regulatory-process\n\n- https://www.nwmo.ca/News/The-NWMO-continues-studies-in-the-northwest-to-protect-the-environment\n\n- https://www.nwmo.ca/en/procurement",
+      "identity_evidence": "editorial/lifecycle-expansion/deep-research/C062-nwmo-dgr.md"
     },
     {
       "iaac_id": "81552",
