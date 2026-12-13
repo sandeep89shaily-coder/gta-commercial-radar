@@ -1,0 +1,46 @@
+{
+  "directory": "https://www.canada.ca/en/news/subscribe-emails.html",
+  "publication": false,
+  "feeds": [
+    {
+      "id": "FEDNOR",
+      "endpoint": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=FedNor&dept=fednor&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+      "status": "OFFICIAL_DIRECTORY_LINK_LIVE_VALIDATION_PENDING"
+    },
+    {
+      "id": "CER",
+      "endpoint": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canada+Energy+Regulator&dept=nationalenergyboard&format=atom&orderBy=desc&pick=100&publishedDate%3E=2021-10-25&sort=publishedDate",
+      "status": "OFFICIAL_DIRECTORY_LINK_LIVE_VALIDATION_PENDING"
+    },
+    {
+      "id": "CIB",
+      "endpoint": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canada+Infrastructure+Bank&dept=canadainfrastructurebank&format=atom&orderBy=desc&pick=100&publishedDate%3E=2021-10-25&sort=publishedDate",
+      "status": "OFFICIAL_DIRECTORY_LINK_LIVE_VALIDATION_PENDING"
+    },
+    {
+      "id": "CNSC",
+      "endpoint": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Canadian+Nuclear+Safety+Commission&dept=canadiannuclearsafetycommission&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+      "status": "OFFICIAL_DIRECTORY_LINK_LIVE_VALIDATION_PENDING"
+    },
+    {
+      "id": "ISED",
+      "endpoint": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Innovation%2C+Science+and+Economic+Development+Canada&dept=departmentofindustry&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+      "status": "OFFICIAL_DIRECTORY_LINK_LIVE_VALIDATION_PENDING"
+    },
+    {
+      "id": "NRCan",
+      "endpoint": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Natural+Resources+Canada&dept=naturalresourcescanada&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+      "status": "OFFICIAL_DIRECTORY_LINK_LIVE_VALIDATION_PENDING"
+    },
+    {
+      "id": "HICC",
+      "endpoint": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Housing+Infrastructure%2C+and+Communities+Canada&dept=officeinfrastructure&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+      "status": "OFFICIAL_DIRECTORY_LINK_LIVE_VALIDATION_PENDING"
+    },
+    {
+      "id": "FEDERAL_ONTARIO",
+      "endpoint": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Ontario&format=atom&location=on35&orderBy=desc&pick=100&publishedDate%3E=2021-10-25&sort=publishedDate",
+      "status": "OFFICIAL_DIRECTORY_LINK_LIVE_VALIDATION_PENDING"
+    }
+  ]
+}
