@@ -1517,6 +1517,246 @@
       "dossier_id": "C068",
       "name": "Autodesk",
       "role": "historical R&D case party"
+    },
+    {
+      "dossier_id": "C069",
+      "name": "Flosonics Medical",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C069",
+      "name": "NORCAT",
+      "role": "historical prototype support"
+    },
+    {
+      "dossier_id": "C069",
+      "name": "New Leaf Venture Partners",
+      "role": "financing lead"
+    },
+    {
+      "dossier_id": "C069",
+      "name": "Arboretum",
+      "role": "historical investor"
+    },
+    {
+      "dossier_id": "C069",
+      "name": "Genesys",
+      "role": "historical investor"
+    },
+    {
+      "dossier_id": "C069",
+      "name": "iGan",
+      "role": "historical investor"
+    },
+    {
+      "dossier_id": "C069",
+      "name": "Vizient",
+      "role": "sales contract counterparty"
+    },
+    {
+      "dossier_id": "C070",
+      "name": "Genomadix",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C070",
+      "name": "Mayo Clinic",
+      "role": "historical collaborator"
+    },
+    {
+      "dossier_id": "C070",
+      "name": "LuminUltra",
+      "role": "historical licensee"
+    },
+    {
+      "dossier_id": "C071",
+      "name": "Octane Clinical Systems",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C071",
+      "name": "Jubilant DraxImage",
+      "role": "historical collaborator"
+    },
+    {
+      "dossier_id": "C071",
+      "name": "Lonza",
+      "role": "group transaction party"
+    },
+    {
+      "dossier_id": "C071",
+      "name": "B Braun",
+      "role": "group transaction party"
+    },
+    {
+      "dossier_id": "C071",
+      "name": "BioOra",
+      "role": "separate group LOI party"
+    },
+    {
+      "dossier_id": "C072",
+      "name": "Vital Biosciences",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C073",
+      "name": "IDENTOS",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C074",
+      "name": "MolecuLight",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C074",
+      "name": "BDC Capital",
+      "role": "historical financing"
+    },
+    {
+      "dossier_id": "C074",
+      "name": "iGan Ventures",
+      "role": "historical financing"
+    },
+    {
+      "dossier_id": "C075",
+      "name": "Epineuron Technologies",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C075",
+      "name": "Saint John Regional Hospital",
+      "role": "historical deployment"
+    },
+    {
+      "dossier_id": "C075",
+      "name": "Sunnybrook",
+      "role": "early clinical use"
+    },
+    {
+      "dossier_id": "C076",
+      "name": "Moyers Apple Products",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C076",
+      "name": "Brouwer Building Systems",
+      "role": "builder"
+    },
+    {
+      "dossier_id": "C076",
+      "name": "Court Holding Limited",
+      "role": "certificate owner"
+    },
+    {
+      "dossier_id": "C076",
+      "name": "TLG Inc o/a Trenchline & Roads",
+      "role": "historical contractor"
+    },
+    {
+      "dossier_id": "C076",
+      "name": "MTE Consultants",
+      "role": "historical payment certifier"
+    },
+    {
+      "dossier_id": "C077",
+      "name": "Piramal Pharma",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C078",
+      "name": "Traferox Technologies",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C079",
+      "name": "Urbacon Data Centre Solutions",
+      "role": "developer"
+    },
+    {
+      "dossier_id": "C079",
+      "name": "Alectra",
+      "role": "reported utility expansion party"
+    },
+    {
+      "dossier_id": "C080",
+      "name": "LG",
+      "role": "anchor tenant"
+    },
+    {
+      "dossier_id": "C080",
+      "name": "King Jane Industrial Holdings Ltd",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C080",
+      "name": "Blackwood",
+      "role": "associated owner or manager"
+    },
+    {
+      "dossier_id": "C080",
+      "name": "MHBC",
+      "role": "planning agent"
+    },
+    {
+      "dossier_id": "C080",
+      "name": "Nicola Value Add Real Estate LP",
+      "role": "investment party"
+    },
+    {
+      "dossier_id": "C081",
+      "name": "Dancor Construction",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C081",
+      "name": "Arcadis",
+      "role": "planning consultant"
+    },
+    {
+      "dossier_id": "C081",
+      "name": "Upper Thames River Conservation Authority",
+      "role": "land dedication party"
+    },
+    {
+      "dossier_id": "C082",
+      "name": "Region of Peel",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C083",
+      "name": "Region of Peel",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C084",
+      "name": "Region of Peel",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C084",
+      "name": "Stantec",
+      "role": "shared design awardee"
+    },
+    {
+      "dossier_id": "C084",
+      "name": "AtkinsRealis",
+      "role": "shared geotechnical awardee"
+    },
+    {
+      "dossier_id": "C085",
+      "name": "Region of Peel",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C085",
+      "name": "Stantec",
+      "role": "shared design awardee"
+    },
+    {
+      "dossier_id": "C085",
+      "name": "AtkinsRealis",
+      "role": "shared geotechnical awardee"
     }
   ]
 }
