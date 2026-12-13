@@ -8,6 +8,7 @@ from gta_federal_grant_intelligence import run as grants
 from gta_lobbying_intelligence_review import run as lobbying
 from gta_official_project_snapshot_review import run as snapshot
 from gta_corporate_source_readiness import run as readiness
+from gta_free_dataset_cache import refresh as refresh_grants
 ROOT=Path(__file__).resolve().parent
 def save(path,data):
     temp=path.with_suffix(".tmp")
@@ -48,7 +49,21 @@ def run_daily(results,*,day=None):
     if os.environ.get("COMINTEL_FEDERAL_NEWS_ENABLE")=="1":
         lane("federal_news",lambda:news(root/"federal_news",today=day))
     else:summary["sources"]["federal_news"]={"status":"DISABLED_PENDING_LIVE_VALIDATION"}
-    local("federal_grants",["COMINTEL_GRANTS_CSV"],lambda p:grants(p,root/"grants",today=day))
+    cache=os.environ.get("COMINTEL_GRANTS_CACHE","").strip()
+    if os.environ.get("COMINTEL_GRANTS_AUTO_DOWNLOAD")=="1" and cache:
+        cache_path=Path(cache).expanduser().resolve()
+        if cache_path.is_relative_to(Path(results).resolve()):
+            summary["sources"]["grants_download"]={"status":"CACHE_INSIDE_RESULTS_HELD"}
+        else:
+            lane("grants_download",lambda:refresh_grants(cache_path))
+        download=summary["sources"]["grants_download"]
+        if not os.environ.get("COMINTEL_GRANTS_CSV","").strip() and download.get("cache_available"):
+            lane("federal_grants",lambda:grants(cache_path/"grants.csv",root/"grants",today=day))
+        else:
+            local("federal_grants",["COMINTEL_GRANTS_CSV"],lambda p:grants(p,root/"grants",today=day))
+    else:
+        summary["sources"]["grants_download"]={"status":"AUTO_DOWNLOAD_NOT_CONFIGURED"}
+        local("federal_grants",["COMINTEL_GRANTS_CSV"],lambda p:grants(p,root/"grants",today=day))
     local("lobbying",["COMINTEL_LOBBYING_NORMALIZED_CSV","COMINTEL_LOBBYING_WATCHLIST_CSV"],lambda p,w:lobbying(p,w,root/"lobbying",today=day))
     for name,prefix in (("HICC_PROJECTS","COMINTEL_HICC"),("IAAC_ASSESSMENTS","COMINTEL_IAAC")):
         local(name,[prefix+"_CSV",prefix+"_MAPPING"],lambda p,m:snapshot(name,p,m,root/"snapshots",observed=str(day)))
