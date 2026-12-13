@@ -1,0 +1,12 @@
+# C107 — Magna Mining Crean Hill
+LC-239; cutoff Dec13 2026.
+## Capital and schedule
+Owner acquired Lonmin Canada Nov2022; historic mine closed2002. 2024 PEA initial CAD27.7m sustaining212.8m superseded by Oct20/21 2026 PFS initial127m including17.9m contingency, sustaining261.7m, annual initial33/35/59m 2027–29, net funding72.4m after assumed17.2m tax credits and37.4m precommercial cash flow. Equipment financing timing included. Board approved construction H1 2027, first ore late2027 commercial early2030. Q3 engineering long-lead procurement site preparation; Q4 exploration drilling. Actual expenditure not isolated. https://magnamining.com/magna-mining-reports-results-of-crean-hill-pre-feasibility-study-with-construction-to-begin-in-2027/
+## Engineering and equipment
+11.4m short tons probable reserves, 2400 short tons/day, 12yr commercial life. New portal and ramp, rehabilitation historic shaft2, hoisting from 2000 level, 50-ton trucks, electric hydraulic longhole drills, ventilation/heating, sandfill plant, shops warehouses, jaw and cone crushing to 1.5in top size, sampling tower, clarifiers and later advanced water treatment. Third-party Sudbury milling, lots2000–4000 tons; mill award unknown. No confirmed OEM or quantities beyond design capacities. 
+## Consultants and approvals
+SGS Canada and Libertas Metallurgy technical report Nov30 effective Sept30 filed Dec1 https://magnamining.com/magna-mining-announces-filing-of-the-ni-43-101-pre-feasibility-technical-report-for-the-crean-hill-project-in-sudbury-ontario/. QPs Allan Armitage, William van Breugel, Johnny Canosa, Henri Gouin, David Middleditch. FS recommended CAD7.23m: exploration3.9m, hydro/environment0.4m, geotech/mining/backfill0.8m, infrastructure0.7m, shaft/hoist1m, metallurgy0.13m, reserve/report0.3m. Not awarded. Air ECA amendment with Vale and sewage ECA amendment recommended. https://financialfilings.com/filings/magna-mining-inc/environmental-social-information/2026/77128724/
+## Contacts
+Jason Jessup CEO; Paul Fowler EVP 7054829667 info@magnamining.com; 1300 Kelly Lake Road Sudbury P3E5P4. Buyer not verified.
+## Commercial assessment
+High priority approved development; prospective mobile fleet, hoisting, ventilation, water treatment, electrical grid, civil, crushing and backfill packages. No open RFQ or specific new award verified. Targeted verification next for technical report fleet counts, contractors and procurement contacts. No outreach or deployment.
