@@ -93,7 +93,7 @@ def stages(workspace, results, *, industrial_limit=10, skip_collection=False, al
         # Consolidate official ERO equipment notices with independently
         # cited industrial investment announcements: offline, zero extra spend.
         ("lifecycle_organization_review",
-         ["gta_lifecycle_organization_registry.py", "--results", out], False),
+         ["gta_lifecycle_organization_registry.py", "--results", out, "--directory-live"], False),
         ("company_hiring_and_website_changes",
          ["gta_company_change_daily.py", "--results", out], False),
         ("equipment_commercial_index",
