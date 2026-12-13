@@ -89,10 +89,10 @@ def load_dossiers(root=ROOT):
     if len(result) != 50 or len({r["id"] for r in result}) != 50:
         raise ValueError("Expected 50 distinct published dossier IDs")
 
-    # Explicitly approved second release, C051–C080 only.
+    # Explicitly approved second release, C051–C100 only.
     research = root.parent / "editorial/lifecycle-expansion/deep-research"
-    sectors = ["Electricity transmission"] * 6 + ["Mining"] * 5 + ["Nuclear infrastructure", "District energy", "District energy", "Mining", "Manufacturing"] + ["Life sciences"] * 4 + ["Life sciences"] * 5 + ["Food manufacturing", "Pharmaceuticals", "Medical devices", "Data centres", "Industrial real estate"]
-    for number, sector in zip(range(51, 81), sectors):
+    sectors = ["Electricity transmission"] * 6 + ["Mining"] * 5 + ["Nuclear infrastructure", "District energy", "District energy", "Mining", "Manufacturing"] + ["Life sciences"] * 4 + ["Life sciences"] * 5 + ["Food manufacturing", "Pharmaceuticals", "Medical devices", "Data centres", "Industrial real estate"] + ["Industrial real estate"] + ["Water and wastewater"] * 12 + ["Pharmaceuticals", "Battery manufacturing", "Plastics manufacturing", "Food manufacturing", "Nuclear manufacturing", "Building products", "Electrical manufacturing"]
+    for number, sector in zip(range(51, 101), sectors):
         pid = f"C{number:03d}"
         paths = sorted(research.glob(pid + "-*.md"))
         primary = [p for p in paths if not re.search(r'addendum|verification|supplement', p.name, re.I)]
@@ -109,8 +109,8 @@ def load_dossiers(root=ROOT):
                 if not re.search(r'internal|editorial|search log|research log', heading, re.I))
         markdown = "\n\n".join(public_text(p) for p in [main] + [p for p in paths if p != main])
         result.append(dict(id=pid, title=title, sector=sector, path="detailed-projects/" + pid.lower() + ".html", markdown=markdown))
-    if len(result) != 80 or len({r["id"] for r in result}) != 80:
-        raise ValueError("Expected 80 distinct approved dossiers")
+    if len(result) != 100 or len({r["id"] for r in result}) != 100:
+        raise ValueError("Expected 100 distinct approved dossiers")
     return result
 
 
