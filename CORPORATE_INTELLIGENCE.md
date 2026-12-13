@@ -43,7 +43,7 @@ Offline smoke and mocked regression tests are included; no executed test or live
 
 ## Expanded candidate register and batch operation
 
-`corporate_intelligence_watchlist.csv` contains 454 distinct ticker candidates across eight sectors. These are neither 454 verified issuers nor 454 Ontario facilities. Some symbols can be stale, acquired, foreign-only, or unrelated to Ontario. Resolve against the SEC ticker map, confirm legal entity/CIK, and verify Ontario operations using issuer evidence. Do not count aliases as unique issuers. No automatic publication.
+`corporate_intelligence_watchlist.csv` contains 459 distinct ticker candidates across eight sectors. These are neither 459 verified issuers nor 459 Ontario facilities. Some symbols can be stale, acquired, foreign-only, or unrelated to Ontario. Resolve against the SEC ticker map, confirm legal entity/CIK, and verify Ontario operations using issuer evidence. Do not count aliases as unique issuers. No automatic publication.
 
 For manual troubleshooting only, run one 50-symbol batch at a time, retaining the same ledger. The integrated daily runner does not use these batches:
 
@@ -51,7 +51,7 @@ For manual troubleshooting only, run one 50-symbol batch at a time, retaining th
 python gta_corporate_intelligence_collector.py --results ".\corporate-review" --days 14 --watchlist corporate_intelligence_watchlist.csv --batch-index 0 --batch-size 50
 ```
 
-When using the optional manual batch command, full candidate coverage requires ten batches (indices 0 through 9 at batch size 50). Use `--sector industrial_manufacturing` for a sector-only batch; indices are relative to that selection. The per-run status and new-signals CSV describe only the selected batch; the review queue and ledger accumulate across batches. Do not run batches concurrently. Unresolved tickers require identity review. The 700 verified-company goal remains outstanding.
+When using the optional manual batch command, full candidate coverage requires ten batches (indices 0 through 9 at batch size 50). Use `--sector industrial_manufacturing` for a sector-only batch; indices are relative to that selection. Omit both batch arguments to scan the entire selected watchlist in one run. The per-run status and new-signals CSV describe only the selected batch when batching; the review queue and ledger accumulate across batches. Do not run batches concurrently. Unresolved tickers require identity review. The 700 verified-company goal remains outstanding.
 
 `corporate_intelligence_sources.json` is a rights/status register, not an active RSS adapter. TMX Newsfile, GlobeNewswire, SEDAR+ DDS and issuer feeds are disabled pending documented source permissions; no RSS connections were made or subscriptions purchased. Contact providers to establish pricing and terms for automated commercial intelligence, derived facts, retention and public summaries.
 
@@ -78,4 +78,15 @@ $env:COMINTEL_CORPORATE_ENABLE = "1"
 .\RUN_GTA_RADAR_TODAY.bat --no-paid-ai
 ```
 
-The entire ticker register is attempted once per Toronto calendar day (currently 454 candidates; new rows are picked up automatically), using a 30-day filing lookback. There is no multi-day rotation or fixed ticker cap in the daily lane. Previously completed filing documents are skipped, and duplicate CIKs are consolidated within the run. Source requests remain sequential and subject to SEC access limits. The initial run can take longer than incremental runs. Access holds or unresolved symbols are not represented as full coverage. Sequential repeated runs reuse that day's status; do not run concurrent collectors. Failed or interrupted same-day runs are held rather than automatically retried. The daily lane writes inside `GTA_RADAR_RESULTS/CORPORATE_INTELLIGENCE_REVIEW` and adds review artifacts and status to the existing internal ZIP archive. Source access holds, missing timezone data and missing contact are explicit statuses. No auto-publication or paid requests; corporate failure does not gate the municipal run. Four additional mocked daily tests are included. No live run is claimed.
+The entire ticker register is attempted once per Toronto calendar day (currently 459 candidates; new rows are picked up automatically), using a 30-day filing lookback. There is no multi-day rotation or fixed ticker cap in the daily lane. Previously completed filing documents are skipped, and duplicate CIKs are consolidated within the run. Source requests remain sequential and subject to SEC access limits. The initial run can take longer than incremental runs. Access holds or unresolved symbols are not represented as full coverage. Sequential repeated runs reuse that day's status; do not run concurrent collectors. Failed or interrupted same-day runs are held rather than automatically retried. The daily lane writes inside `GTA_RADAR_RESULTS/CORPORATE_INTELLIGENCE_REVIEW` and adds review artifacts and status to the existing internal ZIP archive. Source access holds, missing timezone data and missing contact are explicit statuses. No auto-publication or paid requests; corporate failure does not gate the municipal run. Four additional mocked daily tests are included. No live run is claimed.
+
+## Windows standalone live acceptance
+
+After this revision is installed, confirm that the public contact mailbox listed on ComIntel's website is monitored. From PowerShell in the repository folder, use a private results folder outside the public website:
+
+```powershell
+$env:SEC_USER_AGENT = "ComIntel info@comintel.ca"
+.\RUN_CORPORATE_SEC_REVIEW.bat "$env:USERPROFILE\Desktop\ComIntel_SEC_Pilot" --pilot
+```
+
+The optional pilot checks six issuers and runs offline corporate tests first. It does not enable the daily runner. Inspect `GTA_RADAR_CORPORATE_STATUS.json`, including access holds, document counts and unresolved tickers. A passing offline test is not evidence that the SEC connection works. After confirming live access, omit `--pilot` to collect the entire register. Keep the same full-scan directory for incremental runs. Only enable the integrated daily lane once live evidence is reviewed. No live collection performed by this change.
