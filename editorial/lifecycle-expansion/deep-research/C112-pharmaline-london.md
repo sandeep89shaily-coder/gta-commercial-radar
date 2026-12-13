@@ -1,0 +1,10 @@
+﻿# C112 — Pharmaline London manufacturing
+LC-244; Dec13 2026.
+## Scope and timeline
+LEDC Oct14 2026 announces 90000 sqft on five acres Innovation Industrial Park, >300 products, up to70 jobs, tablets capsules powders gummies softgels. https://www.ledc.com/news/pharmaline-chooses-london-new-manufacturing-facility . Council land sale approved Oct14 per Oct22 secondary https://www.connectcre.ca/stories/pharmaline-buys-land-for-90k-sf-manufacturing-plant-in-london/ . Listed 5.14 acre parcel CAD1.542m at300k/acre not confirmed transaction. Capital budget undisclosed. Construction within next year reported https://my.headtopics.com/news/pharmaline-to-build-new-facility-in-london-creating-70-jobs-88820135 secondary CTV mirror; no confirmed start or closing.
+## Equipment and regulatory
+Existing Mississauga 35000 sqft, owner reports site licence302847, 400+ NPN formulations, V-blending, compression, encapsulation, softgel drying, gummy depositing, HPLC, FTIR, bottling induction sealing, blister and sachet filling, serialization. https://pharmalineinc.com/ https://pharmalineinc.com/about-us . Existing capabilities not new awards. NSF Dec12 listing confirms units3 and5 2835 Argentia Road, NSF455-2 GMP, coating dry formulation encapsulation packaging QA compression warehousing, not London certification. https://info.nsf.org/Certified/455GMP/Listings.asp?Company=C0494887&Standard=455-2GMP
+## Contacts
+Suresh Kolla founder CEO; corporate 9054873916 per NSF, unit5 2835 Argentia Road Mississauga L5N8G6 https://pharmalineinc.com/contact-us . Ashley Conyngham LEDC marketing communications 5194949716 not buyer. Kapil Lakhotia LEDC CEO.
+## Opportunities and gaps
+Prospective GMP HVAC cleanrooms dust control, humidity control, process water, compressed air, stainless process equipment, tablet presses, encapsulators, gummy depositors, softgel drying, powder blenders, packaging and lab instruments, validation. No confirmed OEM, quantities, budget, actual expenditure, GC, architect, permit, RFQ or buyer. Targeted verification next. No outreach or publication.
