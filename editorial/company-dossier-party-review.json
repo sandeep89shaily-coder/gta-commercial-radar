@@ -1232,6 +1232,291 @@
       "dossier_id": "C202",
       "name": "Canadian Nuclear Laboratories",
       "role": "operator"
+    },
+    {
+      "dossier_id": "C055",
+      "name": "Hydro One Networks",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C056",
+      "name": "Hydro One",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C056",
+      "name": "Wataynikaneyap Power",
+      "role": "separate station buyer"
+    },
+    {
+      "dossier_id": "C058",
+      "name": "Canada Nickel Company",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C058",
+      "name": "Ausenco Engineering Canada",
+      "role": "engineering awardee"
+    },
+    {
+      "dossier_id": "C058",
+      "name": "SMS Equipment",
+      "role": "selected fleet vendor"
+    },
+    {
+      "dossier_id": "C058",
+      "name": "Komatsu",
+      "role": "selected fleet vendor"
+    },
+    {
+      "dossier_id": "C058",
+      "name": "Stantec",
+      "role": "historical impact report author"
+    },
+    {
+      "dossier_id": "C058",
+      "name": "Taykwa Tagamou Nation",
+      "role": "financing discussions"
+    },
+    {
+      "dossier_id": "C058",
+      "name": "SSH Mining",
+      "role": "secondary reported party"
+    },
+    {
+      "dossier_id": "C059",
+      "name": "Mayfair Gold",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C059",
+      "name": "Ausenco",
+      "role": "FEED consultant"
+    },
+    {
+      "dossier_id": "C059",
+      "name": "T Maunula",
+      "role": "geological consultant"
+    },
+    {
+      "dossier_id": "C059",
+      "name": "AGP",
+      "role": "open pit consultant"
+    },
+    {
+      "dossier_id": "C059",
+      "name": "Knight Piesold",
+      "role": "study consultant"
+    },
+    {
+      "dossier_id": "C059",
+      "name": "Ecometrix",
+      "role": "study consultant"
+    },
+    {
+      "dossier_id": "C059",
+      "name": "Macquarie",
+      "role": "financing party"
+    },
+    {
+      "dossier_id": "C060",
+      "name": "Frontier Lithium",
+      "role": "project owner"
+    },
+    {
+      "dossier_id": "C060",
+      "name": "Mitsubishi",
+      "role": "reported equity partner"
+    },
+    {
+      "dossier_id": "C060",
+      "name": "DRA Americas",
+      "role": "feasibility awardee"
+    },
+    {
+      "dossier_id": "C060",
+      "name": "SLR",
+      "role": "study consultant"
+    },
+    {
+      "dossier_id": "C060",
+      "name": "Fluor",
+      "role": "reported planning party"
+    },
+    {
+      "dossier_id": "C061",
+      "name": "First Mining Gold",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C061",
+      "name": "Ausenco",
+      "role": "PFS consultant"
+    },
+    {
+      "dossier_id": "C061",
+      "name": "AGP",
+      "role": "PFS consultant"
+    },
+    {
+      "dossier_id": "C061",
+      "name": "SRK",
+      "role": "PFS consultant"
+    },
+    {
+      "dossier_id": "C061",
+      "name": "WSP",
+      "role": "PFS consultant"
+    },
+    {
+      "dossier_id": "C061",
+      "name": "Forest Helicopter",
+      "role": "reported support"
+    },
+    {
+      "dossier_id": "C061",
+      "name": "First Majestic",
+      "role": "stream financing"
+    },
+    {
+      "dossier_id": "C063",
+      "name": "Markham District Energy",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C063",
+      "name": "GHD Contractors Limited",
+      "role": "construction manager"
+    },
+    {
+      "dossier_id": "C063",
+      "name": "FVB",
+      "role": "engineer of record"
+    },
+    {
+      "dossier_id": "C063",
+      "name": "RVA",
+      "role": "civil consultant"
+    },
+    {
+      "dossier_id": "C063",
+      "name": "Baldassarra",
+      "role": "architect"
+    },
+    {
+      "dossier_id": "C063",
+      "name": "Quasar",
+      "role": "electrical consultant"
+    },
+    {
+      "dossier_id": "C063",
+      "name": "Noventa",
+      "role": "technology provider"
+    },
+    {
+      "dossier_id": "C063",
+      "name": "York Region",
+      "role": "sewer owner"
+    },
+    {
+      "dossier_id": "C063",
+      "name": "HUBER",
+      "role": "reported equipment brand"
+    },
+    {
+      "dossier_id": "C064",
+      "name": "University of Toronto",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C064",
+      "name": "MCW Custom Energy Solutions",
+      "role": "delivery partner"
+    },
+    {
+      "dossier_id": "C064",
+      "name": "Ecosystem",
+      "role": "delivery partner"
+    },
+    {
+      "dossier_id": "C064",
+      "name": "MGAC",
+      "role": "project manager"
+    },
+    {
+      "dossier_id": "C064",
+      "name": "RBC",
+      "role": "financing party"
+    },
+    {
+      "dossier_id": "C065",
+      "name": "Glencore Canada",
+      "role": "joint development party"
+    },
+    {
+      "dossier_id": "C065",
+      "name": "Vale Base Metals",
+      "role": "joint development party"
+    },
+    {
+      "dossier_id": "C066",
+      "name": "3143 Holdings Inc",
+      "role": "applicant"
+    },
+    {
+      "dossier_id": "C066",
+      "name": "Times Group",
+      "role": "developer"
+    },
+    {
+      "dossier_id": "C066",
+      "name": "Macaulay Shiomi Howson",
+      "role": "planning consultant"
+    },
+    {
+      "dossier_id": "C066",
+      "name": "Times 3143 GP Inc",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C066",
+      "name": "Tung Kee Investment",
+      "role": "historical owner"
+    },
+    {
+      "dossier_id": "C066",
+      "name": "Pacifica",
+      "role": "historical joint letter party"
+    },
+    {
+      "dossier_id": "C067",
+      "name": "Baylis Medical Technologies",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C068",
+      "name": "Cosm Medical",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C068",
+      "name": "iGan Partners",
+      "role": "investor"
+    },
+    {
+      "dossier_id": "C068",
+      "name": "Spring Impact Capital",
+      "role": "investor"
+    },
+    {
+      "dossier_id": "C068",
+      "name": "Hamilton Health Sciences",
+      "role": "historical collaborator"
+    },
+    {
+      "dossier_id": "C068",
+      "name": "Autodesk",
+      "role": "historical R&D case party"
     }
   ]
 }
