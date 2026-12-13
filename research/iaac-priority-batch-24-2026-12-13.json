@@ -1,0 +1,213 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 24,
+  "scope": "Six additional primary IDs checked against frozen user-uploaded 209 in-progress baseline and prior 115 primary IDs; all distinct. Cumulative 121 primary IDs, 112/209 in-progress baseline reviewed, 97 remaining. Related assessment 90813 not counted as primary.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "No new lifecycle IDs. Existing-register and private alias reconciliation pending. Shared Pine View land and Attawapiskat combined procurement flagged.",
+  "records": [
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "85898",
+      "name": "Blair Road Transit Priority and High Occupancy Vehicle Lanes",
+      "owner": "City of Ottawa",
+      "location": "Blair LRT Station to Innes Road, Ottawa",
+      "baseline_updated_at": "2023-09-11",
+      "priority": "PRIORITY_COMMERCIAL_REVIEW",
+      "scope": "Road widening for transit and HOV lanes, pedestrian and cycle facilities, grading, drainage, stormwater works and landscaping. Federal assessment covers a strip of NCC land approximately 1.1 km long, not the entire capital project.",
+      "milestones": [
+        {
+          "date": "2021",
+          "detail": "Municipal environmental study report completed."
+        },
+        {
+          "date": "2023-10-12",
+          "detail": "Federal comments closed; retrieved assessment remains in progress."
+        },
+        {
+          "date": "2024-04-30",
+          "detail": "Municipal public meeting on improvements."
+        },
+        {
+          "date": "2026-07-31",
+          "detail": "City funding memorandum identifies estimated CAD 60 million project and proposed CAD 21.6 million federal contribution."
+        }
+      ],
+      "procurement": "Funding request is not approval; no matching current construction award or open tender verified. Monitor civil roadworks, drainage, traffic systems and active transportation. Shared NCC property with Pine View clubhouse 90647, but distinct scope; reconcile existing lifecycle transit projects.",
+      "regulatory_contact": "IA-EI@ncc-ccn.ca (NCC environmental inquiries)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/85898",
+        "https://ottawa.ca/en/city-hall/public-engagement/public-engagement-project-search/blair-road-transit-priority-and-high-occupancy-vehicle-lanes",
+        "https://ottawa.ca/en/city-hall/open-transparent-and-accountable-government/public-disclosure/memoranda-issued-members-council/memoranda-issued-infrastructure-and-water-services/memo-build-communities-strong-fund-bcsf-july-31-2026"
+      ],
+      "limitations": "City memo figures verified through official indexed result; direct memo retrieval failed. No funding award established."
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "89886",
+      "name": "Mitaanjigamiing First Nation Subdivision Development",
+      "owner": "Mitaanjigamiing First Nation",
+      "location": "Mitaanjigamiing First Nation, Ontario",
+      "baseline_updated_at": "2025-09-15",
+      "priority": "PRIORITY_COMMERCIAL_REVIEW",
+      "scope": "28 residential lots with septic fields, 708 m of road, 1,200 m watermain extension, drainage culverts and electrical distribution; site preparation and utility connections.",
+      "milestones": [
+        {
+          "date": "2025-09-15",
+          "detail": "Federal consultation notice; retrieved project remains in progress."
+        },
+        {
+          "date": "2026-06-01",
+          "detail": "Community land code adopted per community land code site; confirm relevant authority before assuming approvals."
+        }
+      ],
+      "procurement": "No verified tender, contractor, budget or final determination. Potential earthworks, pipes, culverts, septic and power distribution. Separate three-phase power assessment is a related infrastructure project, not necessarily the same contract.",
+      "regulatory_contact": "Robyn Bolton, ISC environment officer; robyn.bolton@sac-isc.gc.ca; 807-358-1698",
+      "community_contact": "reception@18C.ca; 807-274-0946 ext 222 (general administration, not buyer)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89886",
+        "https://mfnlandcode.ca/",
+        "https://mitaanjigamiing.ca/staff-directory/"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "88927",
+      "name": "Development of 10 Lot Residential Subdivision on Eabametoong First Nation",
+      "owner": "Eabametoong First Nation",
+      "location": "Eabametoong First Nation, Ontario",
+      "baseline_updated_at": "2024-09-20",
+      "priority": "PRIORITY_COMMERCIAL_REVIEW",
+      "scope": "Ten future residential lots, 200 m access road, drainage and culverts, individual driveways, PVC watermain and gravity sanitary extensions, hydrants and overhead electrical service. Registry's stated overall area appears inconsistent with road dimensions; no area adopted.",
+      "milestones": [
+        {
+          "date": "2024-09-21",
+          "detail": "Federal assessment began."
+        },
+        {
+          "date": "2024-10-20",
+          "detail": "Comments closed; retrieved registry remains in progress."
+        }
+      ],
+      "procurement": "No award, verified open bid, budget or current construction stage established. Monitor community-authorized civil and utility procurement; distinguish East End subdivision.",
+      "regulatory_contact": "Hannah Silvaggio, ISC; hannah.silvaggio@sac-isc.gc.ca; 807-624-5921",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88927?culture=en-CA"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "89002",
+      "name": "Chippewas of Nawash Lot Servicing",
+      "owner": "Chippewas of Nawash Unceded First Nation",
+      "location": "Farm Road, Chippewas of Nawash First Nation, Ontario",
+      "baseline_updated_at": "2024-10-24",
+      "priority": "PRIORITY_COMMERCIAL_REVIEW",
+      "scope": "Proposed clearing, grading and servicing of residential lots totalling 15,000 m2, subject to environmental constraints. Lot number and utility specifications not confirmed.",
+      "milestones": [
+        {
+          "date": "2024-10-24",
+          "detail": "Federal assessment began; retrieved registry remains in progress."
+        }
+      ],
+      "procurement": "No matching open bid, award, budget or construction start verified. General housing program is not evidence of this project procurement. Distinguish community roads, water upgrades and multi-use building assessments.",
+      "regulatory_contact": "Brian Studer, ISC; Brian.Studer@sac-isc.gc.ca; 647-391-5686",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89002?culture=en-CA",
+        "https://nawash.ca/housing/"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "90188",
+      "name": "Winter Road Bridge Crossing Construction on Nibinamik First Nation",
+      "owner": "Nibinamik First Nation",
+      "location": "Nibinamik First Nation, Ontario",
+      "baseline_updated_at": "2026-01-27",
+      "priority": "INSTALLATION_MONITOR",
+      "scope": "Install an already purchased portable bridge to address inadequate culvert capacity at winter road crossing. Bridge supply is not an unawarded requirement.",
+      "milestones": [
+        {
+          "date": "2026-01-28",
+          "detail": "Federal consultation notice."
+        },
+        {
+          "date": "2026-02-26",
+          "detail": "Comment deadline; retrieved registry remains in progress."
+        },
+        {
+          "date": "2026-12",
+          "detail": "Ontario announces winter roads program contribution CAD 248,654 for Nibinamik–Webequie route; not proven specific bridge funding."
+        }
+      ],
+      "procurement": "Potential installation, civil and environmental work only; no verified matching tender, award or budget. Do not treat provincial route contribution as bridge capital cost.",
+      "regulatory_contact": "Hannah Silvaggio, ISC; hannah.silvaggio@sac-isc.gc.ca; 807-624-5921",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90188",
+        "https://news.ontario.ca/en/release/1008345/ontario_investing_8_million_to_build_winter_roads_in_the_north"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "85993",
+      "name": "Attawapiskat First Nation Airport Heights Residential Subdivision",
+      "owner": "Attawapiskat First Nation",
+      "location": "Attawapiskat First Nation, Ontario",
+      "baseline_updated_at": "2023-10-11",
+      "priority": "AWARD_TRACKING",
+      "scope": "Official registry: up to 28 serviced lots, preliminary design and site development. Secondary industry listing describes combined Airport Heights and 12 Tiny Homes works including water/sewer, pumping station, roads, drainage, electrical and telecommunications. Original tender documents not inspected; do not treat details as owner-confirmed specifications.",
+      "milestones": [
+        {
+          "date": "2023-10-11",
+          "detail": "Federal assessment notice."
+        },
+        {
+          "date": "2025-01-15",
+          "detail": "Industry listing reports historical design RFP question deadline, reference 0000284067."
+        },
+        {
+          "date": "2026-06-10",
+          "detail": "Secondary combined construction listing 6150919 updated, labelled post-bid."
+        },
+        {
+          "date": "2026-11-02",
+          "detail": "ISC favourable determination for Airport Heights, completed."
+        },
+        {
+          "date": "2026-11-03",
+          "detail": "Separate Tiny Homes 90813 favourable determination; related scope in combined historical procurement."
+        }
+      ],
+      "procurement": "Secondary listing quotes CAD 10m combined value, not verified owner budget or award; reports historical May 22 question deadline, not open bid. MERX original notice and award not retrieved. Verify prime contractor, materials already purchased and residual subcontracting. Avoid duplicating Tiny Homes 90813 in capital totals.",
+      "regulatory_contact": "Christine Bolle, ISC; christine.bolle@sac-isc.gc.ca; 416-807-0489",
+      "related_assessment_ids": [
+        "90813"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/85993",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/85993/document/153223",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90813",
+        "https://projects.constructconnect.com/details/7550773-afn-airport-heights-subdivision-and-afn-tiny-homes%26find_loc%3D-K1S-1N4",
+        "https://projects.constructconnect.com/details/6916414-rfp-airport-heights-subdivision-design-and-contract-administration%26find_loc%3D-P0L-1A0"
+      ]
+    }
+  ]
+}
