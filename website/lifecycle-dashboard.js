@@ -139,10 +139,11 @@
     const visible = new Set(selected);
     cards.forEach(c=>{c.hidden=!visible.has(c);});
     selected.forEach(c=>grid.appendChild(c));
-    const published = selected.filter(c=>c.dataset.kind==="published").length;
+    const publishedCards = selected.filter(c=>c.dataset.kind==="published");
+    const published = publishedCards.reduce((count,c)=>count + (c.dataset.researchRecordCount==="2" ? 2 : 1),0);
     const tracked = selected.filter(c=>c.dataset.kind==="tracking").length;
     const dossiers = selected.filter(c=>c.dataset.detailed==="true").length;
-    el("lc-count").textContent = published + " published research records match · " + dossiers + " with detailed research · " + tracked + " tracking only";
+    el("lc-count").textContent = published + " published research records match · " + dossiers + " with detailed research · " + publishedCards.length + " published directory entries · " + tracked + " tracking only";
     el("lc-empty").hidden=selected.length!==0;
     grid.hidden=view==="map";
     grid.classList.toggle("lc-list",view==="list");

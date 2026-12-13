@@ -231,11 +231,19 @@ class WebsiteTests(unittest.TestCase):
                    "path":"detailed-projects/c101.html"}
         linked = seo.lifecycle_dossiers([row],{row["id"]},public_ids={row["id"]:"LC-233"},dossiers=[dossier])
         for expected in ('data-detailed="true"', 'data-dossier-id="C101"',
-                         'data-dossier-industry="Institutional construction"',
+                         'data-dossier-industry="Institutional construction"', 'data-research-record-count="2"',
                          'Specialist equipment keyword', '/detailed-projects/c101.html',
-                         '1 published research records · 1 with detailed research'):
+                         '2 published research records · 1 with detailed research · 1 published directory entries'):
             self.assertIn(expected,linked)
         self.assertEqual(linked.count('data-kind="published"'),1)
+        self.assertIn('<strong>2</strong><span>Published project research records</span>', linked)
+        standalone = {k:v for k,v in dossier.items() if k not in ("record_id","lc_id")}
+        standalone_result = seo.lifecycle_dossiers([row],{row["id"]},dossiers=[standalone])
+        self.assertEqual(standalone_result.count('data-kind="published"'),2)
+        self.assertNotIn('data-research-record-count="2"',standalone_result)
+        self.assertIn('<strong>2</strong><span>Published project research records</span>', standalone_result)
+        script = (ROOT / "lifecycle-dashboard.js").read_text(encoding="utf-8")
+        self.assertIn('c.dataset.researchRecordCount==="2" ? 2 : 1',script)
 
         for feature in ("lc-search","lc-industry","lc-location","lc-stage","lc-sort","lc-map","lc-count","View project profile"):
             self.assertIn(feature,result)

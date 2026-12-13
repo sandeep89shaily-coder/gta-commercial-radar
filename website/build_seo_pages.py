@@ -400,6 +400,9 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
     items = lifecycle_items(rows)
     linked_dossiers = {r["record_id"]: r for r in dossiers if r.get("record_id")}
     standalone_dossiers = [r for r in dossiers if not r.get("record_id")]
+    # Count distinct published documents, not just directory cards. Linked dossiers
+    # have their own published pages but share a card with their lifecycle brief.
+    published_document_count = len(items) + len(dossiers)
     public_ids = public_ids or {}
     publication_events = publication_events or {}
     if not items and not tracking and not dossiers:
@@ -417,12 +420,12 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
                           'Published briefs can include several milestones for a project; '
                           'the remaining identity-only entries are shown separately.</p>')
     controls = f'''<section class="lc-dashboard" aria-label="Project directory">{master_summary}
-      <div class="lc-stats"><div><strong>{len(items) + len(standalone_dossiers)}</strong><span>Published project research records</span></div><div><strong>{len(tracking)}</strong><span>Tracking-only entries</span></div><div><strong>{len(dossiers)}</strong><span>Detailed investigations available</span></div><div><strong>{recent}</strong><span>Published briefs with milestones in the last 7 days</span></div></div><p class="lc-note">Search every published brief and detailed dossier in one directory. The published total includes both types of research records, not tracking-only entries. Some records may describe related milestones or the same underlying project.</p>
+      <div class="lc-stats"><div><strong>{published_document_count}</strong><span>Published project research records</span></div><div><strong>{len(tracking)}</strong><span>Tracking-only entries</span></div><div><strong>{len(dossiers)}</strong><span>Detailed investigations available</span></div><div><strong>{recent}</strong><span>Published briefs with milestones in the last 7 days</span></div></div><p class="lc-note">Search every published brief and detailed dossier in one directory. The published total counts each brief and each separately published investigation as a research document. Linked investigations share a directory card with their project brief. The total is not a count of unique projects; tracking-only entries are excluded.</p>
       <div class="lc-controls"><label>Search<input id="lc-search" type="search" placeholder="Company, project, equipment…"></label>
       <label>Industry<select id="lc-industry">{options([lifecycle_industry(r) for r in items] + [r["sector"] for r in dossiers] + (["Unclassified"] if tracking else []),"All industries")}</select></label>
       <label>Location<select id="lc-location">{options([r["city"] for r in items] + [r["location"] for r in tracking] + (["Ontario"] if dossiers else []),"All Ontario")}</select></label>
       <label>Stage<select id="lc-stage">{options([lifecycle_stage(r) for r in items] + (["Detailed research"] if dossiers else []) + (["Tracking / verification pending"] if tracking else []),"All stages")}</select></label></div>
-      <div class="lc-toolbar"><p id="lc-count" aria-live="polite">{len(items) + len(standalone_dossiers)} published research records · {len(dossiers)} with detailed research · {len(tracking)} tracking-only entries</p>
+      <div class="lc-toolbar"><p id="lc-count" aria-live="polite">{published_document_count} published research records · {len(dossiers)} with detailed research · {len(items) + len(standalone_dossiers)} published directory entries · {len(tracking)} tracking-only entries</p>
       <label>Sort <select id="lc-sort"><option value="recent">Latest updates first</option><option value="value">Highest reported value</option><option value="name">Company A–Z</option></select></label>
       <div class="lc-view" role="group" aria-label="Display view"><button type="button" data-view="grid" aria-pressed="true">Grid</button><button type="button" data-view="list" aria-pressed="false">List</button><button type="button" data-view="map" aria-pressed="false">Map</button></div>
       <button type="button" id="lc-apply-search">Search projects</button><button type="button" id="lc-reset">Clear filters</button></div>
@@ -445,7 +448,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
         freshness = (f' data-publication-kind="{esc(event["kind"])}" data-publication-at="{esc(event["published_at"])}"' if event else "")
         change = (f'<p class="lc-change"><strong>What changed:</strong> {esc(event["summary"])} · Published <time datetime="{esc(event["published_at"])}">{esc(event["published_at"][:10])}</time></p>' if event else "")
         dossier = linked_dossiers.get(r["id"])
-        detailed_attr = (f' data-detailed="true" data-dossier-id="{esc(dossier["id"])}" data-dossier-industry="{esc(dossier["sector"])}"' if dossier else "")
+        detailed_attr = (f' data-detailed="true" data-research-record-count="2" data-dossier-id="{esc(dossier["id"])}" data-dossier-industry="{esc(dossier["sector"])}"' if dossier else "")
         detail_link = (f'<p class="lc-change"><strong>Detailed investigation {esc(dossier["id"])}:</strong> {esc(dossier["summary"])} <a href="/{esc(dossier["path"])}">Read detailed research</a></p>' if dossier else "")
         search = " ".join([pid] + [str(r.get(k,"")) for k in ("company","title","city","scope","equipment_quantity_summary","supplier_follow_up","address")] + ([dossier["id"], dossier["markdown"]] if dossier else []))
         return (f'<article class="lc-card" data-kind="published"{detailed_attr} data-project-id="{esc(pid)}" data-industry="{esc(lifecycle_industry(r))}" data-location="{esc(r["city"])}" data-stage="{esc(lifecycle_stage(r))}"'
@@ -468,7 +471,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
                 f'<h3>{esc(r["name"])}</h3><p class="lc-location">{esc(r["location"])}</p>'
                 '<p class="lc-note">Project identity, current status and commercial details await publication review.</p>'
                 '<details><summary>Tracking details</summary><p>This entry is part of the research register. No verified milestone, investment, contact or live procurement package is asserted here. A published brief may exist separately until identities are reconciled.</p></details></article>')
-    return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + "".join(render_card(r).replace('data-kind="dossier"', 'data-kind="published" data-detailed="true"', 1) for r in standalone_dossiers) + "".join(tracking_card(r) for r in tracking) + '</div></section><script defer src="/lifecycle-dashboard.js?v=20261212-unified3"></script>'
+    return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + "".join(render_card(r).replace('data-kind="dossier"', 'data-kind="published" data-detailed="true"', 1) for r in standalone_dossiers) + "".join(tracking_card(r) for r in tracking) + '</div></section><script defer src="/lifecycle-dashboard.js?v=20261213-document-count"></script>'
 
 
 def generate(out, today=None):
