@@ -1,0 +1,279 @@
+{
+  "review_date": "2026-12-13",
+  "status": "EDITORIAL_RECHECK_ONLY",
+  "baseline": 366,
+  "operator_release_intent": true,
+  "counts": {
+    "reviewed": 10,
+    "priority_release_review": 1,
+    "monitor": 7,
+    "hold": 2,
+    "verified_open_tenders": 0,
+    "new_lifecycle_ids": 0,
+    "published": 0
+  },
+  "limitations": "Accessible main register name/alias keyword and crosswalk screen only; separate private register not retrieved. Several primary detail pages returned retrieval errors; indexed excerpts and prior dossiers used for those cases, not direct current status confirmation. No public deployment changes or release hashes generated. No community procurement authority established.",
+  "records": [
+    {
+      "iaac_id": "90647",
+      "title": "Pine View Golf Course clubhouse replacement",
+      "owner": "Pine View Golf Course Inc.",
+      "city": "Ottawa",
+      "stage": "Construction announced; award unverified",
+      "scope": "Operator states clubhouse closed from October 12, 2026 for construction of a replacement building. NCC demolition determination dated September 11, 2026.",
+      "supplier_scope": "Demolition, building trades, mechanical and electrical systems; replacement specifications and remaining packages unconfirmed.",
+      "source_date": "2026-10-12",
+      "source_url": "https://pineview.com/en/events",
+      "additional_sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90647/document/168413",
+        "https://www.pineview.com/en/contact/facility-direction"
+      ],
+      "disposition": "PRIORITY_RELEASE_REVIEW",
+      "limitation": "Owner confirms closure for construction; contractor, budget and live packages not verified.",
+      "review_date": "2026-12-13",
+      "identity_status": "NO_MATCH_IN_ACCESSIBLE_366_IDENTITY_REGISTER_NAME_AND_CROSSWALK_SCREEN",
+      "new_lifecycle_id": null,
+      "approved_for_publication": false,
+      "open_supplier_package_verified": false,
+      "seo": {
+        "title": "Pine View Golf Course clubhouse replacement | ComIntel",
+        "description": "Ottawa, Ontario: Construction announced; award unverified. Operator states clubhouse closed from October 12, 2026 for construction of a replacement building. NCC demolition determination dated September 11, 2026. No verified open tender.",
+        "proposed_slug": "pine-view-golf-course-clubhouse-replacement",
+        "canonical_status": "Not assigned until release"
+      }
+    },
+    {
+      "iaac_id": "84402",
+      "title": "Conlins Road stormwater outfall restoration",
+      "owner": "City of Toronto",
+      "city": "Scarborough",
+      "stage": "Historical assessed scope; delivery status unknown",
+      "scope": "Rehabilitation of stormwater outfall and Morningside Creek confluence, structural culvert liner and outlet erosion protection.",
+      "supplier_scope": "Trenchless lining, civil restoration, erosion control and concrete.",
+      "source_date": "2023",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/84402?culture=en-CA",
+      "additional_sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84403?culture=en-CA"
+      ],
+      "disposition": "MONITOR",
+      "limitation": "Casebridge outfall is a separate assessment; no matching current Conlins award or tender verified.",
+      "review_date": "2026-12-13",
+      "identity_status": "NO_MATCH_IN_ACCESSIBLE_366_IDENTITY_REGISTER_NAME_AND_CROSSWALK_SCREEN",
+      "new_lifecycle_id": null,
+      "approved_for_publication": false,
+      "open_supplier_package_verified": false,
+      "seo": {
+        "title": "Conlins Road stormwater outfall restoration | ComIntel",
+        "description": "Scarborough, Ontario: Historical assessed scope; delivery status unknown. Rehabilitation of stormwater outfall and Morningside Creek confluence, structural culvert liner and outlet erosion protection. No verified open tender.",
+        "proposed_slug": "conlins-road-stormwater-outfall-restoration",
+        "canonical_status": "Not assigned until release"
+      }
+    },
+    {
+      "iaac_id": "84220",
+      "title": "Deer Lake First Nation Small Business Centre",
+      "owner": "Deer Lake First Nation",
+      "city": "Deer Lake First Nation",
+      "stage": "Environmental assessment in progress in retrieved registry",
+      "scope": "Proposed commercial centre exceeding 1,000 square metres with site preparation and utility connections.",
+      "supplier_scope": "Building trades and utilities; no confirmed purchasing scope.",
+      "source_date": "2023-01-09",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/84220?culture=en-CA",
+      "additional_sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84220/document/146012"
+      ],
+      "disposition": "MONITOR",
+      "limitation": "Old assessment, current funding and physical construction status unverified.",
+      "review_date": "2026-12-13",
+      "identity_status": "NO_MATCH_IN_ACCESSIBLE_366_IDENTITY_REGISTER_NAME_AND_CROSSWALK_SCREEN",
+      "new_lifecycle_id": null,
+      "approved_for_publication": false,
+      "open_supplier_package_verified": false,
+      "seo": {
+        "title": "Deer Lake First Nation Small Business Centre | ComIntel",
+        "description": "Deer Lake First Nation, Ontario: Environmental assessment in progress in retrieved registry. Proposed commercial centre exceeding 1,000 square metres with site preparation and utility connections. No verified open tender.",
+        "proposed_slug": "deer-lake-first-nation-small-business-centre",
+        "canonical_status": "Not assigned until release"
+      }
+    },
+    {
+      "iaac_id": "90653",
+      "title": "MBQ flood-affected property rehabilitation",
+      "owner": "Mohawks of the Bay of Quinte / Indigenous Services Canada",
+      "city": "Tyendinaga Mohawk Territory",
+      "stage": "Registry index reports completed assessment; physical progress unknown",
+      "scope": "Rehabilitation of flood-affected residential areas and shoreline work.",
+      "supplier_scope": "Civil restoration, shoreline stabilization and erosion control; no confirmed packages.",
+      "source_date": "2026-12-07",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90653?culture=en-CA",
+      "additional_sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?culture=en-CA&showMap=trueandsearch&wbdisable=true",
+        "https://mbq-tmt.org/community-infrastructure/current-projects/"
+      ],
+      "disposition": "MONITOR",
+      "limitation": "Newer index says completed Dec 7; older detail page says in progress. Regulatory completion is not construction completion. Community procurement confirmation required.",
+      "review_date": "2026-12-13",
+      "identity_status": "NO_MATCH_IN_ACCESSIBLE_366_IDENTITY_REGISTER_NAME_AND_CROSSWALK_SCREEN",
+      "new_lifecycle_id": null,
+      "approved_for_publication": false,
+      "open_supplier_package_verified": false,
+      "seo": {
+        "title": "MBQ flood-affected property rehabilitation | ComIntel",
+        "description": "Tyendinaga Mohawk Territory, Ontario: Registry index reports completed assessment; physical progress unknown. Rehabilitation of flood-affected residential areas and shoreline work. No verified open tender.",
+        "proposed_slug": "mbq-flood-affected-property-rehabilitation",
+        "canonical_status": "Not assigned until release"
+      }
+    },
+    {
+      "iaac_id": "89886",
+      "title": "Mitaanjigamiing First Nation subdivision development",
+      "owner": "Mitaanjigamiing First Nation",
+      "city": "Mitaanjigamiing First Nation",
+      "stage": "Proposed subdivision; current procurement unverified",
+      "scope": "28 residential lots with septic fields, 708 m road and 1,200 m watermain extension, drainage and power distribution.",
+      "supplier_scope": "Civil works, watermain, septic systems, culverts and electrical distribution; assessed quantities only.",
+      "source_date": "2025-09-15",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/89886?culture=en-CA",
+      "additional_sources": [
+        "https://mitaanjigamiing.ca/",
+        "https://mfnlandcode.ca/"
+      ],
+      "disposition": "MONITOR",
+      "limitation": "Community land code passed June 1, 2026; does not itself establish subdivision funding or award. Respect community governance.",
+      "review_date": "2026-12-13",
+      "identity_status": "NO_MATCH_IN_ACCESSIBLE_366_IDENTITY_REGISTER_NAME_AND_CROSSWALK_SCREEN",
+      "new_lifecycle_id": null,
+      "approved_for_publication": false,
+      "open_supplier_package_verified": false,
+      "seo": {
+        "title": "Mitaanjigamiing First Nation subdivision development | ComIntel",
+        "description": "Mitaanjigamiing First Nation, Ontario: Proposed subdivision; current procurement unverified. 28 residential lots with septic fields, 708 m road and 1,200 m watermain extension, drainage and power distribution. No verified open tender.",
+        "proposed_slug": "mitaanjigamiing-first-nation-subdivision-development",
+        "canonical_status": "Not assigned until release"
+      }
+    },
+    {
+      "iaac_id": "88927",
+      "title": "Eabametoong First Nation ten-lot subdivision",
+      "owner": "Eabametoong First Nation",
+      "city": "Eabametoong First Nation",
+      "stage": "Proposed residential subdivision",
+      "scope": "Ten lots and associated PVC watermain and servicing works.",
+      "supplier_scope": "Civil infrastructure, watermain and utilities; no verified tender.",
+      "source_date": "2024",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/88927",
+      "additional_sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89982?culture=en-CA"
+      ],
+      "disposition": "MONITOR",
+      "limitation": "Separate East End assessment 89982 requires package and identity reconciliation before aggregation.",
+      "review_date": "2026-12-13",
+      "identity_status": "NO_MATCH_IN_ACCESSIBLE_366_IDENTITY_REGISTER_NAME_AND_CROSSWALK_SCREEN",
+      "new_lifecycle_id": null,
+      "approved_for_publication": false,
+      "open_supplier_package_verified": false,
+      "seo": {
+        "title": "Eabametoong First Nation ten-lot subdivision | ComIntel",
+        "description": "Eabametoong First Nation, Ontario: Proposed residential subdivision. Ten lots and associated PVC watermain and servicing works. No verified open tender.",
+        "proposed_slug": "eabametoong-first-nation-ten-lot-subdivision",
+        "canonical_status": "Not assigned until release"
+      }
+    },
+    {
+      "iaac_id": "89002",
+      "title": "Chippewas of Nawash lot servicing",
+      "owner": "Chippewas of Nawash Unceded First Nation",
+      "city": "Neyaashiinigmiing",
+      "stage": "Environmental assessment in progress",
+      "scope": "Proposed servicing of lots totaling 15,000 square metres near Farm Road, with clearing, grading and utilities.",
+      "supplier_scope": "Civil works and utility servicing; no confirmed purchasing scope.",
+      "source_date": "2024-10-24",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/89002",
+      "additional_sources": [
+        "https://nawash.ca/housing/"
+      ],
+      "disposition": "MONITOR",
+      "limitation": "Housing page includes a lot-clearing bid form but its date and relationship to this assessment are unverified.",
+      "review_date": "2026-12-13",
+      "identity_status": "NO_MATCH_IN_ACCESSIBLE_366_IDENTITY_REGISTER_NAME_AND_CROSSWALK_SCREEN",
+      "new_lifecycle_id": null,
+      "approved_for_publication": false,
+      "open_supplier_package_verified": false,
+      "seo": {
+        "title": "Chippewas of Nawash lot servicing | ComIntel",
+        "description": "Neyaashiinigmiing, Ontario: Environmental assessment in progress. Proposed servicing of lots totaling 15,000 square metres near Farm Road, with clearing, grading and utilities. No verified open tender.",
+        "proposed_slug": "chippewas-of-nawash-lot-servicing",
+        "canonical_status": "Not assigned until release"
+      }
+    },
+    {
+      "iaac_id": "88657",
+      "title": "Windigo Island dock replacement",
+      "owner": "Animakee Wa Zhing #37 First Nation",
+      "city": "Windigo Island",
+      "stage": "Proposed flood-damage repair; current award unverified",
+      "scope": "Replacement of 19 existing docks, shoreline protection and boardwalk works on Windigo and Windfall islands.",
+      "supplier_scope": "Marine construction, dock fabrication and shoreline stabilization; assessed scope only.",
+      "source_date": "2024",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/88657?culture=en-CA",
+      "additional_sources": [],
+      "disposition": "MONITOR",
+      "limitation": "Community confirmation of funding, current stage and procurement required.",
+      "review_date": "2026-12-13",
+      "identity_status": "NO_MATCH_IN_ACCESSIBLE_366_IDENTITY_REGISTER_NAME_AND_CROSSWALK_SCREEN",
+      "new_lifecycle_id": null,
+      "approved_for_publication": false,
+      "open_supplier_package_verified": false,
+      "seo": {
+        "title": "Windigo Island dock replacement | ComIntel",
+        "description": "Windigo Island, Ontario: Proposed flood-damage repair; current award unverified. Replacement of 19 existing docks, shoreline protection and boardwalk works on Windigo and Windfall islands. No verified open tender.",
+        "proposed_slug": "windigo-island-dock-replacement",
+        "canonical_status": "Not assigned until release"
+      }
+    },
+    {
+      "iaac_id": "82816",
+      "title": "Neskantaga community recreation centre",
+      "owner": "Neskantaga First Nation",
+      "city": "Neskantaga First Nation",
+      "stage": "Hold — funding and power constraints",
+      "scope": "Arena renovation and accessible addition. Prior community statements describe non-operational facilities and funding and electricity constraints.",
+      "supplier_scope": "Do not promote as an active opportunity.",
+      "source_date": "2025-09",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/82816",
+      "additional_sources": [
+        "https://toronto.citynews.ca/2025/12/10/inside-the-ring-of-fire-a-tale-of-two-first-nations-and-a-road-that-could-change-everything/",
+        "https://thepointer.com/index.php/article/2026-08-03/our-community-was-in-panic-neskantaga-first-nation-tells-the-tale-of-hidden-supply-chain-crisis-behind-ontario-s-wildfire-emergency"
+      ],
+      "disposition": "HOLD",
+      "limitation": "No verified new funding or current approved scope.",
+      "review_date": "2026-12-13",
+      "identity_status": "NO_MATCH_IN_ACCESSIBLE_366_IDENTITY_REGISTER_NAME_AND_CROSSWALK_SCREEN",
+      "new_lifecycle_id": null,
+      "approved_for_publication": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "iaac_id": "84477",
+      "title": "Big Grassy First Nation cultural space",
+      "owner": "Big Grassy First Nation",
+      "city": "Morson",
+      "stage": "Hold — historical funding and current scope unverified",
+      "scope": "Federal funding of $1.8 million announced December 21, 2022 for cultural space and shelter.",
+      "supplier_scope": "Do not promote as an active opportunity.",
+      "source_date": "2022-12-21",
+      "source_url": "https://www.canada.ca/en/crown-indigenous-relations-northern-affairs/news/2022/12/canada-and-the-big-grassy-first-nation-partner-to-launch-the-big-grassy-first-nation-cultural-space-and-shelter-building-project.html",
+      "additional_sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?projDocs=84477",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88839?culture=en-CA"
+      ],
+      "disposition": "HOLD",
+      "limitation": "Separate community office assessment is not evidence of this project's completion; avoid promoting sensitive shelter facilities as commercial leads.",
+      "review_date": "2026-12-13",
+      "identity_status": "NO_MATCH_IN_ACCESSIBLE_366_IDENTITY_REGISTER_NAME_AND_CROSSWALK_SCREEN",
+      "new_lifecycle_id": null,
+      "approved_for_publication": false,
+      "open_supplier_package_verified": false
+    }
+  ]
+}
