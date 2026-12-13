@@ -1,7 +1,7 @@
 {
   "status": "IDENTITY_AND_ENDPOINT_REVIEW_ONLY",
   "checked_on": "2026-12-13",
-  "notes": "These URLs are manually located employer web and career destinations, not approval for automated access or commercial reuse. Ontario-only filtering, source-level permission and adapter tests are required. Embassy corporate site requires JavaScript and its history content was not validated by the text reader; King career page is an application/contact page, not necessarily a job feed. Project references are dossier mentions, not automatic alias joins. Six additional entries have official-page search evidence. Null career URLs are unresolved; no automated permission inferred.",
+  "notes": "These URLs are manually located employer web and career destinations, not approval for automated access or commercial reuse. Ontario-only filtering, source-level permission and adapter tests are required. Embassy corporate site requires JavaScript and its history content was not validated by the text reader; King career page is an application/contact page, not necessarily a job feed. Project references are dossier mentions, not automatic alias joins. Six additional entries have official-page search evidence. Null career URLs are unresolved; no automated permission inferred. December 13 follow-up distinguishes actual job search, landing pages, placeholder pages and directory-only corporate URLs. No automated collection approved.",
   "organizations": [
     {
       "name": "Ford Motor Company of Canada",
@@ -70,11 +70,13 @@
       "name": "Atlas Engineered Products",
       "project_reference": "C103 / LC-235",
       "website": "https://www.atlasengineeredproducts.com/",
-      "careers": null,
+      "careers": "https://www.atlasengineeredproducts.com/careers/",
       "evidence": "https://www.atlasengineeredproducts.com/",
       "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
       "access_status": "PENDING_VERIFICATION",
-      "automated_collection_approved": false
+      "automated_collection_approved": false,
+      "career_status": "OFFICIAL_LANDING_PAGE_NO_LISTINGS_VERIFIED",
+      "career_evidence": "https://www.atlasengineeredproducts.com/careers/"
     },
     {
       "name": "Hitachi Construction Truck Manufacturing",
@@ -125,6 +127,68 @@
       "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
       "access_status": "PENDING_VERIFICATION",
       "automated_collection_approved": false
+    },
+    {
+      "identity_evidence_status": "OFFICIAL_PAGE_MATCH",
+      "name": "EllisDon",
+      "project_reference": "C095",
+      "website": "https://www.ellisdon.com/",
+      "careers": "https://www.ellisdon.com/work-with-us",
+      "evidence": "https://www.ellisdon.com/work-with-us",
+      "career_status": "OFFICIAL_LANDING_PAGE_LINKS_WORKDAY_AND_ULTIPRO",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "identity_evidence_status": "OFFICIAL_PAGE_MATCH",
+      "name": "Sanofi",
+      "project_reference": "C094",
+      "website": "https://www.sanofi.com/en/canada",
+      "careers": "https://jobs.sanofi.com/en/canada",
+      "evidence": "https://www.sanofi.com/en/canada",
+      "career_evidence": "https://jobs.sanofi.com/en/search_jobs/canada",
+      "career_status": "OFFICIAL_JOB_SEARCH_ON_FILTER_REQUIRED",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "identity_evidence_status": "OFFICIAL_PAGE_MATCH",
+      "name": "Barocco Coffee Company",
+      "project_reference": "C097",
+      "website": "https://baroccocoffee.com/pages/barocco-coffee-company",
+      "careers": "https://baroccocoffee.com/pages/careers",
+      "evidence": "https://baroccocoffee.com/pages/barocco-coffee-company",
+      "career_status": "PLACEHOLDER_COMING_SOON_NOT_A_JOB_FEED",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "identity_evidence_status": "DIRECTORY_LINK_CORPORATE_PAGE_UNRETRIEVED",
+      "name": "PowerCo",
+      "project_reference": "C095",
+      "website": "https://www.powerco.ca/en/about-us/locations/st--thomas",
+      "careers": "https://careers.powerco.de/go/View-all-Jobs/5401101/",
+      "evidence": "https://www.ccib.ca/main/member/powerco-canada-inc/",
+      "career_evidence": "https://careers.powerco.de/go/View-all-Jobs/5401101/",
+      "career_status": "OFFICIAL_GLOBAL_JOB_SEARCH_ON_FILTER_REQUIRED",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "identity_evidence_status": "CHAMBER_LINK_CORPORATE_PAGE_UNRETRIEVED",
+      "name": "Axiom Plastics",
+      "project_reference": "C096",
+      "website": "https://www.axiomgroup.ca/",
+      "careers": null,
+      "evidence": "https://business.aurorachamber.on.ca/directory/Details/axiom-plastics-inc-1422053",
+      "career_status": "UNRESOLVED",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
     }
   ]
 }
