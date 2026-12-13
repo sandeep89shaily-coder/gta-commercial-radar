@@ -5,6 +5,8 @@ on:
     paths:
       - 'gta_lifecycle_organization_registry.py'
       - 'editorial/lifecycle-master-register.json'
+      - 'editorial/company-dossier-party-review.json'
+      - 'editorial/company-organization-endpoint-review.json'
       - 'editorial/project_archive/**'
       - 'website/**'
       - '.github/workflows/company-organization-review.yml'
@@ -24,6 +26,9 @@ jobs:
         run: |
           python gta_lifecycle_organization_registry.py --results "${RUNNER_TEMP}/company-review"
           python -c 'import json, os, pathlib; r=json.loads((pathlib.Path(os.environ["RUNNER_TEMP"])/"company-review"/"COMPANY_ORGANIZATION_REVIEW.json").read_text()); print(json.dumps(r["counts"], indent=2)); assert r["counts"]["documents"] > 0; assert r["counts"]["registered_projects"] > 0; assert r["status"] == "REVIEW_ONLY_NOT_APPROVED_FOR_FETCH"'
+      - name: Enumerate unresolved document identities
+        run: |
+          python -c 'import json, os, pathlib; r=json.loads((pathlib.Path(os.environ["RUNNER_TEMP"])/"company-review"/"COMPANY_ORGANIZATION_REVIEW.json").read_text()); print("\n".join(json.dumps({k:d.get(k) for k in ("id","title","project_id")},ensure_ascii=False) for d in r["documents"] if not d["organization_candidates"]))'
       - name: Retain review-only worklist
         uses: actions/upload-artifact@v4
         with:
