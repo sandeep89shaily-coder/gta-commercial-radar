@@ -75,6 +75,25 @@ def render_lines(lines):
     return ''.join(out)
 
 
+
+def load_existing_updates(root=ROOT, today=None):
+    """Curated public research updates for existing URLs only."""
+    path = root / "data/iaac-existing-profile-updates.json"
+    if not path.is_file():
+        return {}
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    if payload.get("schema") != 1 or not isinstance(payload.get("updates"), list):
+        raise ValueError("Invalid existing profile updates")
+    result = {}
+    for row in payload["updates"]:
+        target = row["target"]
+        if not re.fullmatch(r"(?:C[0-9]{3}|lifecycle:LC-[0-9]{3,6})", target) or target in result:
+            raise ValueError("Invalid or duplicate update target")
+        date = dt.date.fromisoformat(row["review_date"])
+        if today is None or date <= today:
+            result[target] = row
+    return result
+
 def load_dossiers(root=ROOT, *, linked_root=None, today=None):
     index = root / "original-50-projects.html"
     if not index.is_file():
@@ -125,6 +144,14 @@ def load_dossiers(root=ROOT, *, linked_root=None, today=None):
             if not re.fullmatch(r"C\d{3}", row["id"]) or row["path"] != "detailed-projects/" + row["id"].lower() + ".html" or not re.fullmatch(r"LC-\d{3}", row["lc_id"]):
                 raise ValueError("Invalid linked detailed research")
         result.extend(r for r in linked if today is None or dt.date.fromisoformat(r["published_on"]) <= today)
+    updates = load_existing_updates(linked_root if linked_root is not None else root, today)
+    existing = {r["id"] for r in result}
+    if any(key.startswith("C") and key not in existing for key in updates):
+        raise ValueError("IAAC update references an unknown detailed profile")
+    for row in result:
+        update = updates.get(row["id"])
+        if update:
+            row["markdown"] += "\n\n## IAAC research update — " + update["review_date"] + "\n\n" + update["source_basis"] + "\n\n" + update["markdown"]
     return result
 
 
