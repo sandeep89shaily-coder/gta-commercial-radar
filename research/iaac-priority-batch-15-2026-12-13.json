@@ -1,0 +1,119 @@
+{
+  "review_date": "2026-12-13",
+  "scope": "Five new primary IDs checked against uploaded CSV and official registry pages. Fort York estimate from secondary procurement listings. Cumulative reported 75 primary records, 66/209 in-progress, counts inherited and not independently re-audited.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "Full lifecycle reconciliation pending; no new IDs.",
+  "records": [
+    {
+      "iaac_id": "90735",
+      "name": "Fort York Armoury Roof and Rainwater Leader Replacement",
+      "owner": "Department of National Defence",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-08-31",
+      "priority": "HIGH_AWARD_TRACKING",
+      "milestones": [
+        {
+          "date": "2026-09-20",
+          "detail": "Public consultation closed; determination pending in accessible registry."
+        }
+      ],
+      "scope": "Roof renewal, sanitary piping, rainwater drainage, sprinkler works in related advance procurement notice, associated masonry and mechanical/electrical work.",
+      "reported_estimate_cad": 7600000,
+      "estimate_basis": "Secondary mirrors of DCC advance procurement notice, contract 86163; not confirmed final contract value.",
+      "procurement": "Advance notice identified; no final award or open tender verified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90735",
+        "https://tenqual.com/tenders/e2756c9d-9bdd-4023-bbc7-81fc3fca67ea/apn-replace-roof-sanitary-lines-at-fort-york-armoury-toronto-on",
+        "https://projects.constructconnect.com/details/7500660-replace-roof-sanitary-lines-at-fort-york-armoury%26find_loc%3D-M5V-1A9"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90732",
+      "name": "Product Transfer Area and Storage Tank System Upgrades",
+      "owner": "Department of National Defence",
+      "location": "North Bay, Ontario",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-08-31",
+      "priority": "HIGH_EQUIPMENT_TRACKING",
+      "milestones": [
+        {
+          "date": "2026-11-16",
+          "detail": "Favourable environmental determination."
+        }
+      ],
+      "scope": "Upgrades or replacement involving eleven petroleum storage systems, associated equipment and site restoration.",
+      "procurement": "No confirmed open package or award.",
+      "regulatory_contact": "P-NTB.CIAR@forces.gc.ca (environmental office, not purchasing authority)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90732?culture=en-CA"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90688",
+      "name": "Municipal Upgrades – Manston Crescent/Jaeger Way",
+      "owner": "Department of National Defence",
+      "location": "North Bay, Ontario",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-08-06",
+      "priority": "HIGH_CIVIL_TRACKING",
+      "milestones": [
+        {
+          "date": "2026-12-03",
+          "detail": "Favourable environmental determination."
+        }
+      ],
+      "scope": "Renewal of aging storm and sanitary sewers, watermain, roads, sidewalks and landscaping. Maintain existing hydraulic capacity.",
+      "procurement": "No award or current tender confirmed. Reconcile against older assessment 81156 before assigning new lifecycle ID.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90688"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90770",
+      "name": "2026 Septic System Replacements",
+      "owner": "Parks Canada",
+      "location": "Rouge National Urban Park",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-09-14",
+      "priority": "MEDIUM",
+      "milestones": [
+        {
+          "date": "2026-10-14",
+          "detail": "Consultation closed; determination pending."
+        }
+      ],
+      "scope": "Replace three failing residential wastewater systems; septic and pump tanks, leaching beds, underground piping and restoration. Expected minimum service life 25 years under stated conditions.",
+      "procurement": "No verified open tender or award.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90770?culture=en-CA"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90750",
+      "name": "Wetland Restoration Program 2026-2027",
+      "owner": "Parks Canada",
+      "location": "Toronto and Markham",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-09-09",
+      "priority": "MEDIUM",
+      "milestones": [
+        {
+          "date": "2026-10-09",
+          "detail": "Consultation closed; determination pending."
+        }
+      ],
+      "scope": "Three sites; wetland excavation, grading, berms, spillways, culvert crossing, stream restoration and native planting.",
+      "procurement": "No verified open tender or award.",
+      "regulatory_contact": "rouge@pc.gc.ca; 416-264-2020",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90750?culture=en-CA"
+      ],
+      "open_package_verified": false
+    }
+  ]
+}
