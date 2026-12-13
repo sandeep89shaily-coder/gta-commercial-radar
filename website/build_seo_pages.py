@@ -12,7 +12,7 @@ from xml.etree.ElementTree import Element, SubElement, ElementTree
 from validate_public_feed import validate_publication, select_live_rows
 from evergreen_guides import GUIDES
 from project_archive import project_rows
-from detailed_dossiers import load_dossiers, render_profile, render_card
+from detailed_dossiers import load_dossiers, render_profile, render_card, load_existing_updates, sections as dossier_sections, render_lines as dossier_render_lines
 
 ROOT = Path(__file__).resolve().parent
 BASE = "https://comintel.ca/"
@@ -587,6 +587,9 @@ def generate(out, today=None):
     (out / "lifecycle-publication-events.json").write_text(json.dumps(list(publication_events.values()), ensure_ascii=False), encoding="utf-8")
     # Curated linked dossiers are released independently of the live tender feed.
     dossiers = load_dossiers(linked_root=ROOT, today=today)
+    iaac_existing_updates = load_existing_updates(ROOT, today)
+    if any(key.startswith("lifecycle:") and key not in {r["id"] for r in lifecycle_items(lifecycle_rows)} for key in iaac_existing_updates):
+        raise ValueError("IAAC update references an unknown lifecycle brief")
     linked_dossiers = {r["record_id"]: r for r in dossiers if r.get("record_id")}
     published_records = {r["id"] for r in lifecycle_items(lifecycle_rows)}
     for record_id, dossier in linked_dossiers.items():
@@ -620,6 +623,9 @@ def generate(out, today=None):
         body=f'<p class="seo-eyebrow">PUBLIC RESEARCH BRIEF · {esc(r["source_date"])}</p><h1>{esc(title)}</h1>{supplier_summary(r, release_ids)}<p class="seo-notice">{esc(status_notice)} This is a dated research brief, not a confirmed open supplier package. Verify current status with the source before acting.</p><h2>Project information</h2><dl class="seo-facts">{dl}</dl><h2>Evidence and next steps</h2><p>{source}. Buyer authority and unawarded supplier scope are not confirmed unless explicitly supported by the source.</p><p>{link("opportunities.html","View current opportunities")} · {link("research.html","Browse industry and city research")} · {link("project-archive.html","Historical project archive")}</p>'
         if r["id"] in lifecycle_ids:
             body = lifecycle_profile(r, lifecycle_contact_ids)
+            update = iaac_existing_updates.get(r["id"])
+            if update:
+                body += ('<section class="seo-card"><h2>IAAC research update — ' + esc(update["review_date"]) + '</h2><p>' + esc(update["source_basis"]) + '</p>' + ''.join('<h3>' + esc(heading) + '</h3>' + dossier_render_lines(lines) for heading, lines in dossier_sections(update["markdown"])) + '</section>')
             event = publication_events.get(r["id"])
             if event:
                 body += (f'<section class="seo-card lc-change"><h2>What changed</h2><p>{esc(event["summary"])}</p>'

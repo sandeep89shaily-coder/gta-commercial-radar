@@ -1,0 +1,156 @@
+{
+  "review_date": "2026-12-13",
+  "source_baseline": "User-supplied IAAC snapshot with 1324 Ontario project IDs",
+  "scope": "Five targeted mining and energy assessments; not complete review of 209 in-progress records",
+  "registry_reconciliation": "Publicly accessible repository seed/expansion only, 179 entries; LC-051–100 and other private registers not verified. Null lifecycle ID means unmatched in available register, not a confirmed new project.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "records": [
+    {
+      "iaac_id": "85832",
+      "name": "Great Bear Gold Project",
+      "owner": "Kinross Gold Corporation",
+      "location": "Red Lake area",
+      "existing_lifecycle_candidate": "LC-189",
+      "priority": "HIGH",
+      "registry_status": "In progress",
+      "milestones": [
+        {
+          "date": "2026-09-02",
+          "detail": "Detailed federal permitting plan posted."
+        },
+        {
+          "date": "2026-10-28",
+          "detail": "Kinross reported combined exploration declines over 500 m, substantially completed advanced-exploration surface construction and main-project engineering over 55%."
+        }
+      ],
+      "confirmed_package_status": "Mill motors, transformers and power plant generators in manufacturing; camp and administration building contracts awarded as reported Oct 28. Do not advertise these as open packages.",
+      "potential_scope": [
+        "Remaining electrical and mechanical installation",
+        "Underground services",
+        "Process plant integration"
+      ],
+      "supplier_contact": "GreatBearProcurement@kinross.com",
+      "public_project_phone": "807-631-6769",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/85832",
+        "https://www.kinross.com/news-and-investors/news-releases/press-release-details/2026/Kinross-reports-2026-third-quarter-results/default.aspx",
+        "https://greatbear.kinross.com/suppliers",
+        "https://greatbear.kinross.com/contact"
+      ]
+    },
+    {
+      "iaac_id": "82960",
+      "name": "Upper Beaver Gold Project",
+      "owner": "Agnico Eagle Mines Limited",
+      "location": "Kirkland Lake area / Dobie",
+      "existing_lifecycle_candidate": null,
+      "priority": "HIGH",
+      "registry_status": "Impact statement phase; extended to 2027-03-27",
+      "milestones": [
+        {
+          "date": "2026-09-30",
+          "detail": "Owner subsequently reported ramp depth 210 m and shaft depth 732 m, with station excavation planned for Q4."
+        },
+        {
+          "date": "2026-11-29",
+          "detail": "Public submission filed on registry; not a regulatory decision."
+        }
+      ],
+      "confirmed_package_status": "No open package verified. Production permitting distinct from current advanced exploration; owner plans standalone 5,000 tpd mine/mill, preliminary 2030 ramp-up.",
+      "potential_scope": [
+        "Mine shaft and underground services",
+        "Ventilation and dewatering",
+        "Mill and materials handling",
+        "Electrical distribution"
+      ],
+      "public_project_phone": "1-833-281-3070",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/82960",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/82960/contributions/id/68156",
+        "https://www.agnicoeagle.com/English/news-and-media/news-releases/news-details/2026/AGNICO-EAGLE-REPORTS-THIRD-QUARTER-2026-RESULTS---STRONG-FREE-CASH-FLOW-GENERATION-DRIVEN-BY-SOLID-OPERATIONAL-PERFORMANCE-ON-TRACK-TO-ACHIEVE-2026-PRODUCTION-AND-COST-GUIDANCE/default.aspx",
+        "https://upperbeaver.agnicoeagle.com/opportunities/"
+      ]
+    },
+    {
+      "iaac_id": "89803",
+      "name": "Ontario Pumped Storage Hydropower Project",
+      "owner": "TC Energy",
+      "location": "Near Meaford, Ontario",
+      "existing_lifecycle_candidate": null,
+      "priority": "HIGH",
+      "registry_status": "Impact assessment commenced 2026-09-01",
+      "milestones": [
+        {
+          "date": "2026-08-18",
+          "detail": "Worley selected to lead EllisDon and AECOM team for engineering, estimating and readiness."
+        },
+        {
+          "date": "2026-09-01",
+          "detail": "Federal impact assessment commenced."
+        }
+      ],
+      "confirmed_package_status": "Development-phase team selected; not a construction authorization or confirmed equipment order.",
+      "potential_scope": [
+        "Pumped storage civil works",
+        "Pump-turbines and generators",
+        "Electrical systems",
+        "Water conveyance"
+      ],
+      "public_project_email": "energy_storage@tcenergy.com",
+      "public_project_phone": "1-844-551-0055",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89803",
+        "https://iaac-aeic.gc.ca/050/evaluations/document/167752",
+        "https://www.ontariopumpedstorage.com/whats-new/news-stories/2026/2026-08-18-canadian-expertise-to-support-next-stage-of-ontario-pumped-storage-project/",
+        "https://www.ontariopumpedstorage.com/community/business-opportunities/"
+      ]
+    },
+    {
+      "iaac_id": "89975",
+      "name": "Wahnapitae First Nation Aggregate Project",
+      "owner": "Wahnapitae First Nation",
+      "location": "Ontario",
+      "existing_lifecycle_candidate": null,
+      "priority": "MONITOR",
+      "registry_status": "In progress; project on federal lands",
+      "milestones": [
+        {
+          "date": "2025-10-31",
+          "detail": "Assessment start; applicant seeks aggregate permit for site already used for aggregate production."
+        }
+      ],
+      "confirmed_package_status": "No new facility, expansion, equipment purchase or tender confirmed.",
+      "potential_scope": [
+        "Check aggregate permit decision before assessing material handling demand"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89975"
+      ]
+    },
+    {
+      "iaac_id": "84597",
+      "name": "Marmora Clean Energy Hub Project",
+      "owner": "Northland Power and OPG as listed by IAAC; current ownership requires separate reconciliation",
+      "location": "Marmora and Lake",
+      "existing_lifecycle_candidate": null,
+      "priority": "SUSPENDED_MONITOR",
+      "registry_status": "Planning suspended",
+      "milestones": [
+        {
+          "date": "2023-07-14",
+          "detail": "Assessment time limit suspended at proponent request."
+        },
+        {
+          "date": "2024-10-31",
+          "detail": "Suspension reposted under transition provisions."
+        }
+      ],
+      "confirmed_package_status": "No construction authorization or active procurement verified.",
+      "potential_scope": [],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84597"
+      ]
+    }
+  ]
+}
