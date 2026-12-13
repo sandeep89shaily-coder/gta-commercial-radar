@@ -5,16 +5,16 @@
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 135,
-    "consolidated_register": 366,
+    "added_project_identities": 143,
+    "consolidated_register": 374,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 366,
+    "projects_with_linked_public_records": 374,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 405,
+    "unique_public_records": 413,
     "dispositions": {
       "linked_existing_project": 232,
       "procurement_record_not_counted": 35,
-      "new_project_identity": 135,
+      "new_project_identity": 143,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -3314,6 +3314,78 @@
       "public_record_ids": [
         "lifecycle:LC-366"
       ]
+    },
+    {
+      "id": "LC-367",
+      "name": "Pine View Golf Course Inc. — Pine View Golf Course clubhouse replacement",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-367"
+      ]
+    },
+    {
+      "id": "LC-368",
+      "name": "City of Toronto — Conlins Road stormwater outfall restoration",
+      "location": "Scarborough",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-368"
+      ]
+    },
+    {
+      "id": "LC-369",
+      "name": "Deer Lake First Nation — Deer Lake First Nation Small Business Centre",
+      "location": "Deer Lake First Nation",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-369"
+      ]
+    },
+    {
+      "id": "LC-370",
+      "name": "Mohawks of the Bay of Quinte / Indigenous Services Canada — MBQ flood-affected property rehabilitation",
+      "location": "Tyendinaga Mohawk Territory",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-370"
+      ]
+    },
+    {
+      "id": "LC-371",
+      "name": "Mitaanjigamiing First Nation — Mitaanjigamiing First Nation subdivision development",
+      "location": "Mitaanjigamiing First Nation",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-371"
+      ]
+    },
+    {
+      "id": "LC-372",
+      "name": "Eabametoong First Nation — Eabametoong First Nation ten-lot subdivision",
+      "location": "Eabametoong First Nation",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-372"
+      ]
+    },
+    {
+      "id": "LC-373",
+      "name": "Chippewas of Nawash Unceded First Nation — Chippewas of Nawash lot servicing",
+      "location": "Neyaashiinigmiing",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-373"
+      ]
+    },
+    {
+      "id": "LC-374",
+      "name": "Animakee Wa Zhing #37 First Nation — Windigo Island dock replacement",
+      "location": "Windigo Island",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-374"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -5304,6 +5376,46 @@
       "status": "new_project_identity",
       "project_id": "LC-366",
       "basis": "Public sources IAAC 90664; accessible master, lifecycle configuration, tracking index and current feed checked; separate private aliases unavailable."
+    },
+    "lifecycle:LC-367": {
+      "status": "new_project_identity",
+      "project_id": "LC-367",
+      "basis": "IAAC 90647; accessible register checked; separate private aliases unavailable."
+    },
+    "lifecycle:LC-368": {
+      "status": "new_project_identity",
+      "project_id": "LC-368",
+      "basis": "IAAC 84402; accessible register checked; separate private aliases unavailable."
+    },
+    "lifecycle:LC-369": {
+      "status": "new_project_identity",
+      "project_id": "LC-369",
+      "basis": "IAAC 84220; accessible register checked; separate private aliases unavailable."
+    },
+    "lifecycle:LC-370": {
+      "status": "new_project_identity",
+      "project_id": "LC-370",
+      "basis": "IAAC 90653; accessible register checked; separate private aliases unavailable."
+    },
+    "lifecycle:LC-371": {
+      "status": "new_project_identity",
+      "project_id": "LC-371",
+      "basis": "IAAC 89886; accessible register checked; separate private aliases unavailable."
+    },
+    "lifecycle:LC-372": {
+      "status": "new_project_identity",
+      "project_id": "LC-372",
+      "basis": "IAAC 88927; accessible register checked; separate private aliases unavailable."
+    },
+    "lifecycle:LC-373": {
+      "status": "new_project_identity",
+      "project_id": "LC-373",
+      "basis": "IAAC 89002; accessible register checked; separate private aliases unavailable."
+    },
+    "lifecycle:LC-374": {
+      "status": "new_project_identity",
+      "project_id": "LC-374",
+      "basis": "IAAC 88657; accessible register checked; separate private aliases unavailable."
     }
   }
 }
