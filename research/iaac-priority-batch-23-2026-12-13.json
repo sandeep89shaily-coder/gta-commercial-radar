@@ -1,0 +1,166 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 23,
+  "scope": "Five primary IDs checked against original user CSV and prior 110 primary IDs. All five belong to the frozen 209 in-progress baseline. Cumulative 115 primary IDs; 106/209 baseline assessed; 103 remaining.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "Pearson repaving is related to LIFT; Pine View demolition and replacement are distinct phases; no new IDs assigned. Accessible-register and private duplicate clearance incomplete.",
+  "records": [
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "90647",
+      "name": "Pine View Golf Course clubhouse demolition",
+      "owner": "Pine View Golf Course",
+      "location": "1471 Blair Road, Ottawa",
+      "baseline_updated_at": "2026-07-16",
+      "priority": "PRIORITY_COMMERCIAL_REVIEW",
+      "scope": "Demolition of obsolete one-storey clubhouse and foundation removal, followed by proposed replacement clubhouse as a distinct subsequent phase. Registry footprint unit is inconsistent; no area asserted. Potential building, kitchen, mechanical and electrical scope inferred for replacement, not confirmed specifications.",
+      "milestones": [
+        {
+          "date": "2026-07-16",
+          "detail": "NCC consultation notice."
+        },
+        {
+          "date": "2026-09-11",
+          "detail": "Favourable determination subject to mitigation; assessment completed."
+        },
+        {
+          "date": "2026-10-12",
+          "detail": "Operator announces clubhouse closure for construction of new building."
+        }
+      ],
+      "procurement": "No matching current open tender, awarded contractor or committed capital budget verified. Track demolition award and replacement design separately; do not assume demolition determination authorizes the replacement.",
+      "regulatory_contact": "Civil-Enviro@ncc-ccn.ca; 613-239-5000 (NCC regulatory inquiries)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90647?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90647/document/168413",
+        "https://pineview.com/en/events"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "90615",
+      "name": "Pearson employee parking lot repaving",
+      "owner": "Greater Toronto Airports Authority",
+      "location": "2498 Britannia Road East, Mississauga",
+      "baseline_updated_at": "2026-07-07",
+      "priority": "RELATED_SCOPE_REVIEW",
+      "scope": "Asphalt removal and replacement, storm drain resets as needed, pavement marking and associated lot rehabilitation. No verified area or cost.",
+      "milestones": [
+        {
+          "date": "2026-07-07",
+          "detail": "Public consultation opened."
+        },
+        {
+          "date": "2026-08-07",
+          "detail": "Consultation closed; retrieved registry remains in progress."
+        }
+      ],
+      "procurement": "Registry explicitly identifies this as part of LIFT. Do not count as separate capital investment or conflate with historical employee lot rehabilitation 83037. GTAA uses MERX; matching open notice and award unverified.",
+      "regulatory_contact": "environment@gtaa.com",
+      "supplier_route": "https://www.torontopearson.com/en/corporate/suppliers/active-opportunities",
+      "related_assessment_ids": [
+        "83037"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90615?culture=en-CA",
+        "https://www.torontopearson.com/en/corporate/suppliers/active-opportunities",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83037?culture=en-CA"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "90356",
+      "name": "Eccolands Park boat launch rehabilitation",
+      "owner": "City of Ottawa",
+      "location": "334 River Road, Gloucester, Ottawa",
+      "baseline_updated_at": "2026-04-09",
+      "priority": "PRIORITY_COMMERCIAL_REVIEW",
+      "scope": "Replace existing ramp with two-lane precast and cast-in-place concrete launch; additional riverbed footprint 87.2 m2. Marine construction, concrete and environmental mitigation are possible requirements.",
+      "milestones": [
+        {
+          "date": "2026-04-09",
+          "detail": "Public consultation opened."
+        },
+        {
+          "date": "2026-05-09",
+          "detail": "Comment period closed; retrieved registry remains in progress."
+        }
+      ],
+      "procurement": "Current construction award and tender not verified. Municipal procurement forecast and historical design contract search snippets identified, but underlying documents not inspected in this pass; further award verification required. No budget or actual schedule asserted.",
+      "regulatory_contact": "rideau@pc.gc.ca; 613-283-5170",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90356?culture=en-CA",
+        "https://ottawa.ca/en/recreation-and-parks/parks-facilities-and-rentals/outdoor-recreation/water-activities/docks-and-boat-launches"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "90596",
+      "name": "Pukaskwa National Park interior fuel storage",
+      "owner": "Parks Canada",
+      "location": "Pukaskwa National Park, Ontario",
+      "baseline_updated_at": "2026-07-02",
+      "priority": "LOW_VALUE_CONTEXT",
+      "scope": "Small proposed aviation fuel storage and secondary containment installation for park fire operations. Potential compliant containment equipment and environmental services; no separate contract established.",
+      "milestones": [
+        {
+          "date": "2026-07-02",
+          "detail": "Public consultation started."
+        },
+        {
+          "date": "2026-08-02",
+          "detail": "Comments closed; determination not located."
+        }
+      ],
+      "procurement": "No matching tender, award or budget verified. Possible small equipment purchase or internal delivery.",
+      "regulatory_contact": "ia-NOFU-ei@pc.gc.ca",
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90596",
+        "https://canadabuys.canada.ca/en/tender-opportunities"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "90645",
+      "name": "Federal radio research facility",
+      "owner": "Department of National Defence / Defence Research and Development Canada",
+      "location": "Ottawa region, Ontario",
+      "baseline_updated_at": "2026-08-25",
+      "priority": "REGULATORY_MONITOR",
+      "scope": "Proposed radio research installation on federal lands. Record public regulatory status only; specialized technical and site configuration not included in this commercial review.",
+      "milestones": [
+        {
+          "date": "2026-07-16",
+          "detail": "Consultation notice."
+        },
+        {
+          "date": "2026-09-09",
+          "detail": "Public comment period closed; federal assessment remains in progress."
+        }
+      ],
+      "procurement": "No verified open public procurement, award or budget. Refer only to authorized federal contracting channels.",
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90645",
+        "https://canadabuys.canada.ca/en/tender-opportunities"
+      ]
+    }
+  ]
+}
