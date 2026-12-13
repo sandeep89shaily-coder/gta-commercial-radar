@@ -127,6 +127,286 @@
       "dossier_id": "C112",
       "name": "Pharmaline",
       "role": "operator"
+    },
+    {
+      "dossier_id": "C113",
+      "name": "Ranovus",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C114",
+      "name": "Velan",
+      "role": "manufacturer"
+    },
+    {
+      "dossier_id": "C114",
+      "name": "GE Hitachi",
+      "role": "services agreement counterparty"
+    },
+    {
+      "dossier_id": "C115",
+      "name": "ABIC Manufacturing",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C115",
+      "name": "Caivan",
+      "role": "associated business"
+    },
+    {
+      "dossier_id": "C115",
+      "name": "Figurr",
+      "role": "historical designer"
+    },
+    {
+      "dossier_id": "C115",
+      "name": "BBS Construction",
+      "role": "historical construction"
+    },
+    {
+      "dossier_id": "C115",
+      "name": "Drycore",
+      "role": "historical electrical"
+    },
+    {
+      "dossier_id": "C116",
+      "name": "Acier Duval Steel",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C117",
+      "name": "Celebright",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C118",
+      "name": "Equispheres",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C119",
+      "name": "Evik Diagnostic Innovations",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C120",
+      "name": "Ottawa Valley Grain Products",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C120",
+      "name": "Fotenn",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C120",
+      "name": "WitzelDyce",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C121",
+      "name": "Growcer",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C121",
+      "name": "Modern Niagara",
+      "role": "strategic investor"
+    },
+    {
+      "dossier_id": "C121",
+      "name": "Freight Farms",
+      "role": "acquired business"
+    },
+    {
+      "dossier_id": "C121",
+      "name": "Artspan",
+      "role": "manufacturing partner"
+    },
+    {
+      "dossier_id": "C121",
+      "name": "Growlink",
+      "role": "existing control platform"
+    },
+    {
+      "dossier_id": "C121",
+      "name": "Agrowtek",
+      "role": "evaluated vendor"
+    },
+    {
+      "dossier_id": "C121",
+      "name": "AGEYE",
+      "role": "evaluated vendor"
+    },
+    {
+      "dossier_id": "C121",
+      "name": "GrowDirector",
+      "role": "evaluated vendor"
+    },
+    {
+      "dossier_id": "C122",
+      "name": "J-Squared Technologies",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C122",
+      "name": "BBS",
+      "role": "historically reported contractor"
+    },
+    {
+      "dossier_id": "C123",
+      "name": "Ottawa Rapid FC",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C123",
+      "name": "RA Centre",
+      "role": "facility partner"
+    },
+    {
+      "dossier_id": "C123",
+      "name": "Arcadia MapleLeaf Soccer",
+      "role": "investor"
+    },
+    {
+      "dossier_id": "C124",
+      "name": "Sciemetric Instruments",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C124",
+      "name": "TASI",
+      "role": "historical acquirer"
+    },
+    {
+      "dossier_id": "C125",
+      "name": "Twin Equipment",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C125",
+      "name": "Clearspring Capital Partners",
+      "role": "acquirer"
+    },
+    {
+      "dossier_id": "C125",
+      "name": "Roynat",
+      "role": "shareholder"
+    },
+    {
+      "dossier_id": "C125",
+      "name": "Alverna",
+      "role": "shareholder"
+    },
+    {
+      "dossier_id": "C126",
+      "name": "University of Ottawa",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C126",
+      "name": "PCL Constructors Canada",
+      "role": "certificate contractor"
+    },
+    {
+      "dossier_id": "C126",
+      "name": "Parkin Architects",
+      "role": "certificate architect"
+    },
+    {
+      "dossier_id": "C126",
+      "name": "WSP",
+      "role": "engineering"
+    },
+    {
+      "dossier_id": "C127",
+      "name": "Virica Biotech",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C128",
+      "name": "A’s Precision Machining",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C128",
+      "name": "Dieform Tool",
+      "role": "historically acquired company"
+    },
+    {
+      "dossier_id": "C128",
+      "name": "Dieform Automation",
+      "role": "reported rebrand"
+    },
+    {
+      "dossier_id": "C129",
+      "name": "Avion Technologies",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C130",
+      "name": "Benson Steel",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C131",
+      "name": "CUBE Building Systems",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C132",
+      "name": "Custom Contract Manufacturing Services",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C133",
+      "name": "Integran Technologies",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C134",
+      "name": "MTD Metro Tool & Die",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C135",
+      "name": "Piston Automotive",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C135",
+      "name": "Ford",
+      "role": "reported customer"
+    },
+    {
+      "dossier_id": "C136",
+      "name": "The Produce Counter",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C136",
+      "name": "Eagle Restoration",
+      "role": "historical contractor"
+    },
+    {
+      "dossier_id": "C136",
+      "name": "ABBARCH Architecture",
+      "role": "historical architect"
+    },
+    {
+      "dossier_id": "C136",
+      "name": "Sun Rich Fresh Foods",
+      "role": "historical certificate party"
+    },
+    {
+      "dossier_id": "C137",
+      "name": "Temspec",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C137",
+      "name": "Systemair",
+      "role": "acquirer"
     }
   ]
 }
