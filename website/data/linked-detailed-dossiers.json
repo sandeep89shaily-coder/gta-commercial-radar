@@ -911,5 +911,38 @@
     "path": "detailed-projects/c183.html",
     "markdown": "## Project overview\nKitchenuhmaykoosib Inninuwug First Nation, Ontario. IAAC 88716.\n\nNew mainland wastewater lagoon, expanded Post Island lagoon, lift station upgrades and new mainland sanitary collection including force main, gravity sewers and service connections. Potential mechanical, electrical, liner and control requirements depend on final design and procurement.\n\n## Dated milestones and status\nJuly 12, 2024: consultation notice; August 12: comment deadline. January 13, 2026: favourable environmental determination. Prior September prequalification and November materials listings need original issuer confirmation; no verified current deadline.\n\n## Procurement and commercial requirements\nVerify original prequalification and material procurement notices, addenda and buyer authorization before bidding.\n\nNo independently verified open bid or award. Prior industry listings and cost estimate are not evidence of committed capital cost.\n\n## Contact qualification\nMaryJane Moses, ISC environmental officer; maryjane.moses@sac-isc.gc.ca; 873-452-2426; regulatory only.\n\n## Original sources\n- https://iaac-aeic.gc.ca/050/evaluations/proj/88716\n",
     "published_on": "2026-12-13"
+  },
+  {
+    "id": "C184",
+    "lc_id": "LC-342",
+    "record_id": "lifecycle:LC-342",
+    "title": "Seine River First Nation — Water treatment plant replacement and servicing",
+    "sector": "Water and wastewater",
+    "summary": "Proposed replacement water treatment plant, 90 m raw-water intake, new low-lift pumping station, approximately 100 m3 reservoir and roughly 1.3 km each of water and sewer extensions. Additional booster and sewage pumping stations and existing watermain replacement are included in the proposal.",
+    "path": "detailed-projects/c184.html",
+    "markdown": "## Project overview\nSeine River First Nation, Ontario. IAAC 89406.\n\nProposed replacement water treatment plant, 90 m raw-water intake, new low-lift pumping station, approximately 100 m3 reservoir and roughly 1.3 km each of water and sewer extensions. Additional booster and sewage pumping stations and existing watermain replacement are included in the proposal.\n\n## Dated milestones and status\nApril 1, 2025: consultation notice; May 1, 2025: comment deadline. Registry page reviewed December 13, 2026 still lists assessment in progress. No later determination established.\n\n## Procurement and commercial requirements\nTrack treatment equipment, pumps, water/sewer pipe, civil works and electrical packages; confirm final design and community procurement authority.\n\nNo verified current tender, award, budget or construction date. Related standpipe assessment 84335 is a separate earlier scope; avoid double counting any shared components.\n\n## Contact qualification\nAmenda Hong, ISC environmental officer; amenda.hong@sac-isc.gc.ca; regulatory inquiries only.\n\n## Original sources\n- https://iaac-aeic.gc.ca/050/evaluations/proj/89406?culture=en-CA\n",
+    "published_on": "2026-12-13"
+  },
+  {
+    "id": "C185",
+    "lc_id": "LC-343",
+    "record_id": "lifecycle:LC-343",
+    "title": "Dokis First Nation — Water treatment plant replacement",
+    "sector": "Water and wastewater",
+    "summary": "Replacement potable-water system to address capacity and ageing equipment at the 1992 plant. Three new groundwater wells are identified, including two production wells and a backup. Groundwater monitoring and classification affect treatment design; the registry does not establish final equipment selection.",
+    "path": "detailed-projects/c185.html",
+    "markdown": "## Project overview\nDokis First Nation, Ontario. IAAC 87224.\n\nReplacement potable-water system to address capacity and ageing equipment at the 1992 plant. Three new groundwater wells are identified, including two production wells and a backup. Groundwater monitoring and classification affect treatment design; the registry does not establish final equipment selection.\n\n## Dated milestones and status\n2019: hydrogeological study assessed well yields. January 18, 2024: assessment consultation notice. Registry page remains in progress at review; later award not verified.\n\n## Procurement and commercial requirements\nMonitor treatment design, disinfection, well pumps, distribution and controls; qualify requirements with the community's procurement authority.\n\nNo verified open tender, final treatment technology, capital budget or construction award.\n\n## Contact qualification\nChristine Bolle, ISC environment officer; christine.bolle@sac-isc.gc.ca; 416-807-0489; regulatory inquiries only.\n\n## Original sources\n- https://iaac-aeic.gc.ca/050/evaluations/proj/87224\n",
+    "published_on": "2026-12-13"
+  },
+  {
+    "id": "C186",
+    "lc_id": "LC-344",
+    "record_id": "lifecycle:LC-344",
+    "title": "Hydro One Networks Inc. — D6 transmission line relocation",
+    "sector": "Electricity transmission",
+    "summary": "Relocation of ageing 115 kV single-circuit transmission infrastructure. The broader registry describes about 25 km; the OEB application describes approximately 21 km, including 18 km on federal land. These scope figures are not additive. The DND component received a favourable determination; AECL component consultation closed December 6.",
+    "path": "detailed-projects/c186.html",
+    "markdown": "## Project overview\nHydro One Networks Inc., Ontario. IAAC 90695 / 90878.\n\nRelocation of ageing 115 kV single-circuit transmission infrastructure. The broader registry describes about 25 km; the OEB application describes approximately 21 km, including 18 km on federal land. These scope figures are not additive. The DND component received a favourable determination; AECL component consultation closed December 6.\n\n## Dated milestones and status\nAugust 11, 2026: DND assessment consultation. October 15: favourable DND determination. November 6: AECL consultation notice. December 6: AECL consultation closed; determination pending on registry. OEB application EB-2026-0112 seeks leave to construct; final decision not established.\n\n## Procurement and commercial requirements\nTrack qualified transmission equipment, electrical installation, engineering and civil procurement via Hydro One's supplier channel; verify approved scope and award status.\n\nNo final OEB approval, complete environmental clearance, open supplier package or construction award independently established. Federal assessments 90695 and 90878 refer to related portions of one corridor project.\n\n## Contact qualification\nHydro One supplier registration: https://www.hydroone.com/about/suppliers ; no project-specific purchasing contact verified.\n\n## Original sources\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90878\n- https://www.oeb.ca/applications/applications-oeb/current-major-applications/eb-2026-0112\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90695\n- https://www.hydroone.com/about/suppliers\n",
+    "published_on": "2026-12-13"
   }
 ]
