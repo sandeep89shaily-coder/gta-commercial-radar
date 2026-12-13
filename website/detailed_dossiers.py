@@ -88,6 +88,29 @@ def load_dossiers(root=ROOT):
         result.append(dict(id=pid, title=html.unescape(title), sector=html.unescape(sector), path=path, markdown=markdown))
     if len(result) != 50 or len({r["id"] for r in result}) != 50:
         raise ValueError("Expected 50 distinct published dossier IDs")
+
+    # Explicitly approved second release, C051–C060 only.
+    research = root.parent / "editorial/lifecycle-expansion/deep-research"
+    sectors = ["Electricity transmission"] * 6 + ["Mining"] * 4
+    for number, sector in zip(range(51, 61), sectors):
+        pid = f"C{number:03d}"
+        paths = sorted(research.glob(pid + "-*.md"))
+        primary = [p for p in paths if not re.search(r'addendum|verification|supplement', p.name, re.I)]
+        if not primary:
+            raise ValueError("Missing approved dossier: " + pid)
+        main = primary[0]
+        raw = main.read_text(encoding="utf-8")
+        title = re.sub(r'^#\s*' + pid + r'\s*[-—:]*\s*', '', raw.splitlines()[0]).strip()
+        # Keep source evidence and commercial findings, omit editorial-only sections.
+        def public_text(path):
+            content = path.read_text(encoding="utf-8")
+            return "\n\n".join("## " + heading + "\n" + "\n".join(lines)
+                for heading, lines in sections(content)
+                if not re.search(r'internal|editorial|search log|research log', heading, re.I))
+        markdown = "\n\n".join(public_text(p) for p in [main] + [p for p in paths if p != main])
+        result.append(dict(id=pid, title=title, sector=sector, path="detailed-projects/" + pid.lower() + ".html", markdown=markdown))
+    if len(result) != 60 or len({r["id"] for r in result}) != 60:
+        raise ValueError("Expected 60 distinct approved dossiers")
     return result
 
 
