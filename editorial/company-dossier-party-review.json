@@ -1137,6 +1137,101 @@
       "dossier_id": "C189",
       "name": "WSP Canada Inc.",
       "role": "engineering awardee"
+    },
+    {
+      "dossier_id": "C190",
+      "name": "Evergreen Hospice",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C190",
+      "name": "Zgemi Inc.",
+      "role": "named builder"
+    },
+    {
+      "dossier_id": "C191",
+      "name": "Bearskin Lake First Nation",
+      "role": "community proponent"
+    },
+    {
+      "dossier_id": "C192",
+      "name": "Ojibways of Onigaming First Nation",
+      "role": "community proponent"
+    },
+    {
+      "dossier_id": "C193",
+      "name": "City of Ottawa",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C193",
+      "name": "National Capital Commission",
+      "role": "federal land party"
+    },
+    {
+      "dossier_id": "C194",
+      "name": "City of Ottawa",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C194",
+      "name": "National Capital Commission",
+      "role": "federal assessment party"
+    },
+    {
+      "dossier_id": "C195",
+      "name": "National Capital Commission",
+      "role": "project contributor"
+    },
+    {
+      "dossier_id": "C195",
+      "name": "City of Ottawa",
+      "role": "project lead"
+    },
+    {
+      "dossier_id": "C196",
+      "name": "THEIA Group",
+      "role": "project party"
+    },
+    {
+      "dossier_id": "C196",
+      "name": "Public Services and Procurement Canada",
+      "role": "infrastructure owner"
+    },
+    {
+      "dossier_id": "C196",
+      "name": "Dream",
+      "role": "development party"
+    },
+    {
+      "dossier_id": "C197",
+      "name": "Grassy Narrows First Nation",
+      "role": "community proponent"
+    },
+    {
+      "dossier_id": "C198",
+      "name": "Public Services and Procurement Canada",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C199",
+      "name": "Correctional Service Canada",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C200",
+      "name": "Department of National Defence",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C201",
+      "name": "Department of National Defence",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C202",
+      "name": "Canadian Nuclear Laboratories",
+      "role": "operator"
     }
   ]
 }
