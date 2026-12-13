@@ -1,0 +1,129 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 4,
+  "shortlist_size": 16,
+  "reviewed_this_batch": 1,
+  "cumulative_reviewed": 16,
+  "remaining": 0,
+  "verified_open_packages": 0,
+  "publication": false,
+  "records": [
+    {
+      "iaac_id": "89407",
+      "related_assessment_ids": [
+        "90590"
+      ],
+      "title": "Shoal Lake 40 wastewater infrastructure",
+      "owner": "Shoal Lake 40 First Nation",
+      "review_date": "2026-12-13",
+      "priority": "HIGH_PROCUREMENT_STATUS_RECHECK",
+      "identity_status": "PROVISIONAL_GROUPED_RELATED_ASSESSMENTS_ACCESSIBLE_REGISTER_SCREEN_ONLY",
+      "historical_funding_cad": {
+        "federal": 1547746,
+        "provincial": 378269,
+        "recipient": 137646,
+        "total": 2063661,
+        "announced": "2021-03-18",
+        "scope": "Named subsurface septic system rehabilitation"
+      },
+      "related_plant_value_range_cad": [
+        5000000,
+        10000000
+      ],
+      "value_basis": "Secondary ConstructConnect range; not owner confirmed, do not sum with historic funding",
+      "milestones": [
+        [
+          "2021-03-18",
+          "Joint funding announcement for septic rehabilitation"
+        ],
+        [
+          "2025-06-01",
+          "89407 consultation closed; registry start date 2025-08-01 inconsistent with comment date"
+        ],
+        [
+          "2026-06-30",
+          "90590 public notice"
+        ],
+        [
+          "2026-08-07",
+          "90590 favourable environmental determination; historical contractor prequalification scheduled closing"
+        ],
+        [
+          "2026-12-13",
+          "Direct official registry pages retrieved: 89407 remains in progress, 90590 completed regulatory assessment; no subsequent award verified"
+        ]
+      ],
+      "scope": "23 onsite treatment systems for rehabilitation, 15 submersible pumps, seven tank covers, five leaching beds, one full system replacement; related plant includes SAGR treatment, grinders, screens, clarification, UV disinfection, mechanical/electrical equipment and backup power. Assessed scope is not outstanding orders.",
+      "procurement": {
+        "historical_reference": "S-393.01",
+        "stage": "CLOSED_HISTORICAL_PREQUALIFICATION_AWARD_UNVERIFIED",
+        "issuer": "JR Cousin Consultants Ltd. (secondary historical tender listing)",
+        "contact": "David Kelly, P.Eng., named historical prequalification contact; current authority unverified",
+        "company_phone": "204-489-0474",
+        "company_contact_url": "https://jrcc.ca/contact/",
+        "limitation": "Original MERX notice not directly retrieved; secondary listing identifies invited bidders and disqualified lead status. No live bid or award established. Community-authorized supplier inquiries only."
+      },
+      "sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89407",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90590",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90590/document/167502?culture=en-CA",
+        "https://news.ontario.ca/en/backgrounder/60807/canada-and-ontario-invest-in-clean-water-wastewater-and-storm-water-projects-in-37-first-nation-communities-across-the-province",
+        "https://canada.constructconnect.com/dcn/canadian-construction-tenders/230224E3-8AC3-48A2-B16D-922F61833A24",
+        "https://projects.constructconnect.com/details/7631279-rfq-contractor-shoal-lake-40-wastewater-treatment-and-disposal-system%26find_loc%3D-P0X-1S0",
+        "https://www.tendersontime.com/tenders-details/pre-qualification-shoal-lake-40-wastewater-treatment-and-disposal-system-8aa8ce1/",
+        "https://jrcc.ca/contact/"
+      ],
+      "verified_open_package": false,
+      "new_lifecycle_id": null,
+      "publication_approved": false
+    }
+  ],
+  "publication_readiness": {
+    "groups": [
+      {
+        "disposition": "FIRST_EDITORIAL_REVIEW",
+        "ids": [
+          "81483",
+          "85898",
+          "80502",
+          "90664",
+          "90356",
+          "89407"
+        ],
+        "reason": "Strongest funding, municipal planning, dated procurement or equipment evidence; require current status, alias and release approval."
+      },
+      {
+        "disposition": "SECONDARY_MONITOR_RECHECK",
+        "ids": [
+          "90647",
+          "84402",
+          "84220",
+          "90653",
+          "89886",
+          "88927",
+          "89002",
+          "88657"
+        ],
+        "reason": "Scope verified historically; insufficient current award or budget evidence; community-led projects require appropriate owner confirmation."
+      },
+      {
+        "disposition": "HOLD",
+        "ids": [
+          "82816",
+          "84477"
+        ],
+        "reason": "Stalled funding or community authorization and scope issues."
+      }
+    ],
+    "unique_ids": 16,
+    "source_dossiers": [
+      "research/iaac-commercial-deep-batch-01-2026-12-13.json",
+      "research/iaac-commercial-deep-batch-02-2026-12-13.json",
+      "research/iaac-commercial-deep-batch-03-2026-12-13.json",
+      "research/iaac-commercial-deep-batch-04-2026-12-13.json"
+    ],
+    "private_register_clearance": false,
+    "live_deployment_verified": false,
+    "notes": "Editorial prioritization only; no new identities or publication. Related 90590 not counted as seventeenth shortlisted project. Full original 1324 inventory not deeply researched. All prior research status subject to independent source validation."
+  }
+}
