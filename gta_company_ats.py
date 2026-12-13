@@ -2,18 +2,21 @@
 from __future__ import annotations
 import json
 import re
-from urllib.parse import urlparse
+from urllib.parse import urlparse, parse_qs
 
 FORMATS = {"normalized", "greenhouse", "lever"}
 def valid_endpoint(url, fmt):
     if fmt == "normalized":
         return True
     p = urlparse(url)
+    if p.fragment or p.port not in (None, 443):
+        return False
     if fmt == "greenhouse":
-        return (p.hostname == "boards-api.greenhouse.io" and
+        return (p.hostname == "boards-api.greenhouse.io" and not p.query and
                 bool(re.fullmatch(r"/v1/boards/[A-Za-z0-9_-]+/jobs/?", p.path)))
     if fmt == "lever":
         return (p.hostname in {"api.lever.co", "api.eu.lever.co"} and
+                parse_qs(p.query, keep_blank_values=True) == {"mode":["json"]} and
                 bool(re.fullmatch(r"/v0/postings/[A-Za-z0-9_-]+/?", p.path)))
     return False
 
