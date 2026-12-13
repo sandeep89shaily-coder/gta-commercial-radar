@@ -1,6 +1,29 @@
 {
   "review_date": "2026-12-13",
-  "status": "PARTIAL_BUILD_DO_NOT_PUBLISH",
+  "status": "CONSOLIDATED_REVIEW_ONLY",
+  "source": "20 source dossiers, original uploaded CSV cross-check of primary IDs",
+  "counts": {
+    "dossiers": 99,
+    "primary_baseline_assessment_ids": 100,
+    "in_progress_primary_ids": 91,
+    "completed_primary_ids": 8,
+    "terminated_primary_ids": 1,
+    "remaining_in_progress_primary_ids": 118,
+    "existing_lc_candidates": 4,
+    "unmatched_dossiers": 95,
+    "accessible_lc_register": 179,
+    "queues": {
+      "EXISTING_PROJECT_UPDATE_REVIEW": 4,
+      "PRIORITY_COMMERCIAL_REVIEW": 44,
+      "MONITOR_OR_AWARD_TRACKING": 35,
+      "HOLD_OR_CONTEXT": 13,
+      "URGENT_STATUS_VERIFICATION": 3
+    }
+  },
+  "reconciliation_limit": "Only repository config/lifecycle_50.json and config/lifecycle_expansion.json checked (179 entries); LC-051–100, other private and C-series registers not reconciled. Unmatched does not mean new project. Related assessments are links, not automatically independent project IDs. Four LC matches are review candidates, not applied updates.",
+  "queue_rule": "Deterministic triage from author-assigned priority labels, not a fresh verification of procurement. HOLD_OR_CONTEXT wins before existing match, urgent, high and monitor. High priority includes award tracking. None is a verified open tender.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
   "records": [
     {
       "iaac_id": "85832",
@@ -35,7 +58,15 @@
         "https://greatbear.kinross.com/contact"
       ],
       "batch": 1,
-      "source_dossier": "research/iaac-priority-batch-1-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-1-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "85832"
+      ],
+      "reconciliation_status": "EXISTING_LC_CANDIDATE",
+      "queue": "EXISTING_PROJECT_UPDATE_REVIEW",
+      "publication": false,
+      "open_package_verified": false
     },
     {
       "iaac_id": "82960",
@@ -70,7 +101,15 @@
         "https://upperbeaver.agnicoeagle.com/opportunities/"
       ],
       "batch": 1,
-      "source_dossier": "research/iaac-priority-batch-1-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-1-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "82960"
+      ],
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false,
+      "open_package_verified": false
     },
     {
       "iaac_id": "89803",
@@ -106,7 +145,15 @@
         "https://www.ontariopumpedstorage.com/community/business-opportunities/"
       ],
       "batch": 1,
-      "source_dossier": "research/iaac-priority-batch-1-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-1-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "89803"
+      ],
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false,
+      "open_package_verified": false
     },
     {
       "iaac_id": "89975",
@@ -130,7 +177,15 @@
         "https://iaac-aeic.gc.ca/050/evaluations/proj/89975"
       ],
       "batch": 1,
-      "source_dossier": "research/iaac-priority-batch-1-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-1-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "89975"
+      ],
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false,
+      "open_package_verified": false
     },
     {
       "iaac_id": "84597",
@@ -156,7 +211,15 @@
         "https://iaac-aeic.gc.ca/050/evaluations/proj/84597"
       ],
       "batch": 1,
-      "source_dossier": "research/iaac-priority-batch-1-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-1-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "84597"
+      ],
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "HOLD_OR_CONTEXT",
+      "publication": false,
+      "open_package_verified": false
     },
     {
       "iaac_id": "90677",
@@ -192,7 +255,14 @@
         "https://www.hydroone.com/about/suppliers"
       ],
       "batch": 2,
-      "source_dossier": "research/iaac-priority-batch-2-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-2-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "90677"
+      ],
+      "reconciliation_status": "EXISTING_LC_CANDIDATE",
+      "queue": "EXISTING_PROJECT_UPDATE_REVIEW",
+      "publication": false
     },
     {
       "iaac_id": "88771",
@@ -229,7 +299,14 @@
         "https://www.brucepower.com/become-a-supplier/supply-chain-contacts/"
       ],
       "batch": 2,
-      "source_dossier": "research/iaac-priority-batch-2-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-2-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "88771"
+      ],
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
     },
     {
       "iaac_id": "89802",
@@ -270,7 +347,14 @@
         "https://kawarthanow.com/2026/12/12/residents-ask-how-port-hope-would-handle-growth-from-proposed-wesleyville-nuclear-plant/"
       ],
       "batch": 2,
-      "source_dossier": "research/iaac-priority-batch-2-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-2-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "89802"
+      ],
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
     },
     {
       "iaac_id": "90689",
@@ -303,7 +387,14 @@
         "https://canadabuys.canada.ca/en/tender-opportunities"
       ],
       "batch": 2,
-      "source_dossier": "research/iaac-priority-batch-2-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-2-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "90689"
+      ],
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
     },
     {
       "iaac_id": "88684",
@@ -334,7 +425,14 @@
         "https://iaac-aeic.gc.ca/050/evaluations/proj/88684?culture=en-CA"
       ],
       "batch": 2,
-      "source_dossier": "research/iaac-priority-batch-2-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-2-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "88684"
+      ],
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
     },
     {
       "iaac_id": "90521",
@@ -360,7 +458,15 @@
         "https://hydroottawa.com/en/about-us/policies-and-terms/supply-chain"
       ],
       "batch": 3,
-      "source_dossier": "research/iaac-priority-batch-3-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-3-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "90521"
+      ],
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false,
+      "open_package_verified": false
     },
     {
       "iaac_id": "90561",
@@ -396,7 +502,15 @@
         "https://www.bgis.merx.com/public/solicitations/3411907214/abstract"
       ],
       "batch": 3,
-      "source_dossier": "research/iaac-priority-batch-3-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-3-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "90561"
+      ],
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false,
+      "open_package_verified": false
     },
     {
       "iaac_id": "90337",
@@ -425,7 +539,15 @@
         "https://www.canada.ca/en/public-services-procurement/news/2026/06/government-of-canada-marks-launch-of-modernized-national-capital-region-district-energy-system.html"
       ],
       "batch": 3,
-      "source_dossier": "research/iaac-priority-batch-3-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-3-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "90337"
+      ],
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false,
+      "open_package_verified": false
     },
     {
       "iaac_id": "88838",
@@ -456,7 +578,15 @@
         "https://bidmaple.ca/contracts/eq754-270295-nassau-mills-dam-at-lock-22-replacement/01m3axs9fp0b0bk8cbjqtrss05"
       ],
       "batch": 3,
-      "source_dossier": "research/iaac-priority-batch-3-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-3-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "88838"
+      ],
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "URGENT_STATUS_VERIFICATION",
+      "publication": false,
+      "open_package_verified": false
     },
     {
       "iaac_id": "84331",
@@ -488,7 +618,15 @@
         "https://northernroadlink.ca/projectoverview/"
       ],
       "batch": 3,
-      "source_dossier": "research/iaac-priority-batch-3-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-3-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "84331"
+      ],
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false,
+      "open_package_verified": false
     },
     {
       "iaac_id": "90200",
@@ -526,7 +664,14 @@
       ],
       "open_package_verified": false,
       "batch": 4,
-      "source_dossier": "research/iaac-priority-batch-4-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-4-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "90200"
+      ],
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
     },
     {
       "iaac_id": "90629",
@@ -550,7 +695,14 @@
       ],
       "open_package_verified": false,
       "batch": 4,
-      "source_dossier": "research/iaac-priority-batch-4-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-4-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "90629"
+      ],
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
     },
     {
       "iaac_id": "90709",
@@ -584,7 +736,14 @@
       ],
       "open_package_verified": false,
       "batch": 4,
-      "source_dossier": "research/iaac-priority-batch-4-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-4-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "90709"
+      ],
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "URGENT_STATUS_VERIFICATION",
+      "publication": false
     },
     {
       "iaac_id": "89406",
@@ -612,7 +771,14 @@
       ],
       "open_package_verified": false,
       "batch": 4,
-      "source_dossier": "research/iaac-priority-batch-4-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-4-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "89406"
+      ],
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
     },
     {
       "iaac_id": "90722",
@@ -635,7 +801,14 @@
       ],
       "open_package_verified": false,
       "batch": 4,
-      "source_dossier": "research/iaac-priority-batch-4-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-4-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "90722"
+      ],
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
     },
     {
       "iaac_id": "89259",
@@ -674,7 +847,15 @@
         "https://govmarket.ca/tender/construction-of-new-wastewater-treatment-system-anishinaabeg-of-naongashiing"
       ],
       "batch": 5,
-      "source_dossier": "research/iaac-priority-batch-5-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-5-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "89259"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "URGENT_STATUS_VERIFICATION",
+      "publication": false
     },
     {
       "iaac_id": "87224",
@@ -701,7 +882,15 @@
         "https://projects.constructconnect.com/details/5914039-dokis-first-nation-wtp-replacement%26find_loc%3DON-P0M-2K0"
       ],
       "batch": 5,
-      "source_dossier": "research/iaac-priority-batch-5-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-5-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "87224"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
     },
     {
       "iaac_id": "89711",
@@ -726,7 +915,15 @@
         "https://www.canada.ca/en/public-services-procurement/services/infrastructure-buildings/bridges-docks-dams/frenchriver-dam/portage-channel-replacement.html"
       ],
       "batch": 5,
-      "source_dossier": "research/iaac-priority-batch-5-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-5-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "89711"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
     },
     {
       "iaac_id": "89245",
@@ -749,7 +946,15 @@
         "https://iaac-aeic.gc.ca/050/evaluations/proj/89245"
       ],
       "batch": 5,
-      "source_dossier": "research/iaac-priority-batch-5-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-5-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "89245"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
     },
     {
       "iaac_id": "90697",
@@ -780,7 +985,15 @@
         "https://www.yow.ca/business/procurement-opportunities"
       ],
       "batch": 5,
-      "source_dossier": "research/iaac-priority-batch-5-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-5-2026-12-13.json",
+      "baseline_status": "In progress",
+      "baseline_primary_ids": [
+        "90697"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
     },
     {
       "iaac_id": "84050",
@@ -823,7 +1036,15 @@
         "https://canada.constructconnect.com/dcn/canadian-construction-tenders/DD6948F4-D37D-4FF4-A152-A36B632257F8"
       ],
       "batch": 6,
-      "source_dossier": "research/iaac-priority-batch-6-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-6-2026-12-13.json",
+      "baseline_primary_ids": [
+        "84050",
+        "84554"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
     },
     {
       "iaac_id": "83338",
@@ -853,7 +1074,14 @@
         "https://shawanagafirstnation.ca/departments-services/infrastructure-community-services/"
       ],
       "batch": 6,
-      "source_dossier": "research/iaac-priority-batch-6-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-6-2026-12-13.json",
+      "baseline_primary_ids": [
+        "83338"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "HOLD_OR_CONTEXT",
+      "publication": false
     },
     {
       "iaac_id": "80853",
@@ -875,7 +1103,14 @@
         "https://iaac-aeic.gc.ca/050/evaluations/proj/80853"
       ],
       "batch": 6,
-      "source_dossier": "research/iaac-priority-batch-6-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-6-2026-12-13.json",
+      "baseline_primary_ids": [
+        "80853"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "HOLD_OR_CONTEXT",
+      "publication": false
     },
     {
       "iaac_id": "88716",
@@ -917,7 +1152,14 @@
         "https://login.onlineplanservice.com/canada/projects/preview/kitchenuhmaykoosib-inninuwug-wastewater-system-upgrades-expansion-project-material-procurement-big-trout-lake-1971062oacw"
       ],
       "batch": 6,
-      "source_dossier": "research/iaac-priority-batch-6-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-6-2026-12-13.json",
+      "baseline_primary_ids": [
+        "88716"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
     },
     {
       "iaac_id": "90695",
@@ -953,7 +1195,14 @@
       ],
       "open_package_verified": false,
       "batch": 7,
-      "source_dossier": "research/iaac-priority-batch-7-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-7-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90695"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
     },
     {
       "iaac_id": "90507",
@@ -989,7 +1238,14 @@
       ],
       "open_package_verified": false,
       "batch": 7,
-      "source_dossier": "research/iaac-priority-batch-7-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-7-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90507"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
     },
     {
       "iaac_id": "90501",
@@ -1020,7 +1276,14 @@
       ],
       "open_package_verified": false,
       "batch": 7,
-      "source_dossier": "research/iaac-priority-batch-7-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-7-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90501"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
     },
     {
       "iaac_id": "90450",
@@ -1050,7 +1313,14 @@
       ],
       "open_package_verified": false,
       "batch": 7,
-      "source_dossier": "research/iaac-priority-batch-7-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-7-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90450"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
     },
     {
       "iaac_id": "83002",
@@ -1074,7 +1344,14 @@
       ],
       "open_package_verified": false,
       "batch": 7,
-      "source_dossier": "research/iaac-priority-batch-7-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-7-2026-12-13.json",
+      "baseline_primary_ids": [
+        "83002"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "HOLD_OR_CONTEXT",
+      "publication": false
     },
     {
       "iaac_id": "89958",
@@ -1128,7 +1405,14 @@
       ],
       "open_package_verified": false,
       "batch": 8,
-      "source_dossier": "research/iaac-priority-batch-8-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-8-2026-12-13.json",
+      "baseline_primary_ids": [
+        "89958"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
     },
     {
       "iaac_id": "90451",
@@ -1153,7 +1437,14 @@
       ],
       "open_package_verified": false,
       "batch": 8,
-      "source_dossier": "research/iaac-priority-batch-8-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-8-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90451"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
     },
     {
       "iaac_id": "84007",
@@ -1195,7 +1486,14 @@
       ],
       "open_package_verified": false,
       "batch": 8,
-      "source_dossier": "research/iaac-priority-batch-8-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-8-2026-12-13.json",
+      "baseline_primary_ids": [
+        "84007"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
     },
     {
       "iaac_id": "90016",
@@ -1218,7 +1516,14 @@
       ],
       "open_package_verified": false,
       "batch": 8,
-      "source_dossier": "research/iaac-priority-batch-8-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-8-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90016"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
     },
     {
       "iaac_id": "90550",
@@ -1242,7 +1547,14 @@
       ],
       "open_package_verified": false,
       "batch": 8,
-      "source_dossier": "research/iaac-priority-batch-8-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-8-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90550"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
     },
     {
       "iaac_id": "90015",
@@ -1290,7 +1602,14 @@
       ],
       "open_package_verified": false,
       "batch": 9,
-      "source_dossier": "research/iaac-priority-batch-9-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-9-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90015"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
     },
     {
       "iaac_id": "83639",
@@ -1324,7 +1643,14 @@
       ],
       "open_package_verified": false,
       "batch": 9,
-      "source_dossier": "research/iaac-priority-batch-9-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-9-2026-12-13.json",
+      "baseline_primary_ids": [
+        "83639"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
     },
     {
       "iaac_id": "90568",
@@ -1346,7 +1672,14 @@
       ],
       "open_package_verified": false,
       "batch": 9,
-      "source_dossier": "research/iaac-priority-batch-9-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-9-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90568"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
     },
     {
       "iaac_id": "81378",
@@ -1368,7 +1701,14 @@
       ],
       "open_package_verified": false,
       "batch": 9,
-      "source_dossier": "research/iaac-priority-batch-9-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-9-2026-12-13.json",
+      "baseline_primary_ids": [
+        "81378"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "HOLD_OR_CONTEXT",
+      "publication": false
     },
     {
       "iaac_id": "80192",
@@ -1399,7 +1739,14 @@
       ],
       "open_package_verified": false,
       "batch": 9,
-      "source_dossier": "research/iaac-priority-batch-9-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-9-2026-12-13.json",
+      "baseline_primary_ids": [
+        "80192"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "HOLD_OR_CONTEXT",
+      "publication": false
     },
     {
       "baseline_status": "In progress",
@@ -1428,7 +1775,13 @@
         "https://www.torontopearson.com/en/corporate/media/press-releases/2026-07-21"
       ],
       "batch": 10,
-      "source_dossier": "research/iaac-priority-batch-10-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-10-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90761"
+      ],
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
     },
     {
       "baseline_status": "In progress",
@@ -1453,7 +1806,13 @@
         "https://www.beumergroup.com/press/beumer-pcl-awarded-gtaa-baggage-2025-master-agreement/"
       ],
       "batch": 10,
-      "source_dossier": "research/iaac-priority-batch-10-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-10-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90766"
+      ],
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
     },
     {
       "baseline_status": "In progress",
@@ -1477,7 +1836,13 @@
         "https://iaac-aeic.gc.ca/050/evaluations/proj/90724/document/168389"
       ],
       "batch": 10,
-      "source_dossier": "research/iaac-priority-batch-10-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-10-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90724"
+      ],
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
     },
     {
       "baseline_status": "In progress",
@@ -1501,7 +1866,13 @@
         "https://iaac-aeic.gc.ca/050/evaluations/proj/90380/document/166139"
       ],
       "batch": 10,
-      "source_dossier": "research/iaac-priority-batch-10-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-10-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90380"
+      ],
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
     },
     {
       "baseline_status": "In progress",
@@ -1524,7 +1895,1763 @@
         "https://iaac-aeic.gc.ca/050/evaluations/proj/90030?culture=en-CA"
       ],
       "batch": 10,
-      "source_dossier": "research/iaac-priority-batch-10-2026-12-13.json"
+      "source_dossier": "research/iaac-priority-batch-10-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90030"
+      ],
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
+    },
+    {
+      "iaac_id": "90481",
+      "name": "Area 15A temporary concrete batch plants and laydown site",
+      "owner": "GTAA",
+      "baseline_status": "In progress",
+      "priority": "HIGH",
+      "milestones": [
+        {
+          "date": "2026-10-15",
+          "detail": "GTAA favourable environmental determination."
+        }
+      ],
+      "scope": "Two concrete batching plants, silos, recycling/crushing and stockpile areas, washout, site utilities and electrical works. Part of LIFT, not a separate confirmed program budget.",
+      "procurement": "No verified award or open package.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90481",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90481/document/168193"
+      ],
+      "open_package_verified": false,
+      "batch": 11,
+      "source_dossier": "research/iaac-priority-batch-11-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90481"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
+    },
+    {
+      "iaac_id": "88774",
+      "name": "Deep Geological Repository for Canada's Used Nuclear Fuel",
+      "owner": "NWMO",
+      "existing_lifecycle_candidate": "LC-194",
+      "baseline_status": "In progress",
+      "priority": "VERY_HIGH_LONG_TERM",
+      "milestones": [
+        {
+          "date": "2025-05-12",
+          "detail": "Five design/planning vendors announced."
+        },
+        {
+          "date": "2026-06-24",
+          "detail": "Major Projects Office referral, not approval."
+        },
+        {
+          "date": "2026-06-26",
+          "detail": "Impact assessment commencement."
+        },
+        {
+          "date": "2026-10-16",
+          "detail": "Planning engagement report posted."
+        },
+        {
+          "date": "2026-11-25",
+          "detail": "NWMO reports continuing environmental baseline studies."
+        }
+      ],
+      "scope": "Long-term civil, engineering, environmental services and qualified industrial supply chain; subject to federal and Indigenous-led regulatory processes.",
+      "named_vendors": {
+        "WSP": "Architecture and engineering",
+        "Kiewit": "Above-ground construction planning",
+        "Hatch": "Mining design and nuclear facility engineering",
+        "Thyssen Mining": "Underground construction planning",
+        "Kinectrics": "Nuclear management and quality assurance advice"
+      },
+      "procurement_contact": "procurement@nwmo.ca",
+      "procurement": "Biddingo portal; no current package verified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88774",
+        "https://www.nwmo.ca/en/news/the-nwmo-chooses-vendors-to-design-and-plan-canadas-dgr",
+        "https://www.nwmo.ca/en/regulatory-process",
+        "https://www.nwmo.ca/News/The-NWMO-continues-studies-in-the-northwest-to-protect-the-environment",
+        "https://www.nwmo.ca/en/procurement"
+      ],
+      "open_package_verified": false,
+      "batch": 11,
+      "source_dossier": "research/iaac-priority-batch-11-2026-12-13.json",
+      "baseline_primary_ids": [
+        "88774"
+      ],
+      "reconciliation_status": "EXISTING_LC_CANDIDATE",
+      "queue": "EXISTING_PROJECT_UPDATE_REVIEW",
+      "publication": false
+    },
+    {
+      "iaac_id": "81552",
+      "name": "Peel East to West Wastewater Diversion",
+      "owner": "Peel Region",
+      "baseline_status": "In progress",
+      "priority": "HIGH_AWARD_TRACKING",
+      "milestones": [
+        {
+          "date": "2020-11",
+          "detail": "Contract 1 began."
+        },
+        {
+          "date": "2022-11",
+          "detail": "Contract 2 began."
+        },
+        {
+          "date": "2023-04-06",
+          "detail": "Airport-land assessment comment period closed; only connection shaft location assessed under this record."
+        }
+      ],
+      "scope": "Approximately 11 km, 2400 mm diameter trunk sewer; seven access shafts in IAAC full-project description, regional page describes four access points in its described corridor.",
+      "named_contractors": [
+        "McNally Construction — contract 1 (owner confirmed)",
+        "Technicore Underground — contract 2 (industry reporting)",
+        "Jacobs Canada — designer (industry reporting)"
+      ],
+      "procurement": "Main contracts already underway. Remaining scope and construction completion not verified. Historical 2023 industry estimate $350m, not current budget.",
+      "public_project_contact": "construction@peelregion.ca; 905-791-7800 ext. 4409",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/81552",
+        "https://peelregion.ca/construction/project-16-2291",
+        "https://canada.constructconnect.com/dcn/news/infrastructure/2023/04/digging-into-peels-350m-east-to-west-sewer-diversion-project"
+      ],
+      "open_package_verified": false,
+      "batch": 11,
+      "source_dossier": "research/iaac-priority-batch-11-2026-12-13.json",
+      "baseline_primary_ids": [
+        "81552"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
+    },
+    {
+      "iaac_id": "89564",
+      "name": "Oshawa West Wharf stormwater, surfacing and access gate",
+      "owner": "HOPA",
+      "baseline_status": "In progress",
+      "priority": "HIGH_STATUS_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2025-07-11",
+          "detail": "Comment period closed; no later determination located."
+        }
+      ],
+      "scope": "Storm sewers, catch basins, oil/grit separator, outfall, lighting and electrical upgrades, grading and pavement, gated entry.",
+      "procurement": "No matching open tender or award verified.",
+      "procurement_route": "https://www.hopaports.ca/tenders/",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89564",
+        "https://www.hopaports.ca/tenders/"
+      ],
+      "open_package_verified": false,
+      "batch": 11,
+      "source_dossier": "research/iaac-priority-batch-11-2026-12-13.json",
+      "baseline_primary_ids": [
+        "89564"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
+    },
+    {
+      "iaac_id": "83345",
+      "name": "Oshawa shore power and security upgrades",
+      "owner": "HOPA",
+      "baseline_status": "In progress",
+      "priority": "HISTORICAL_HOLD",
+      "milestones": [
+        {
+          "date": "2022-04-20",
+          "detail": "Favourable determination despite registry status label still in progress."
+        }
+      ],
+      "scope": "Shore power connections, lights, security cameras, underground electrical and communication services.",
+      "procurement": "No contemporary procurement or completion verified; hold from active queue.",
+      "regulatory_contact": "environment@hopaports.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83345",
+        "https://www.hopaports.ca/tenders/"
+      ],
+      "open_package_verified": false,
+      "batch": 11,
+      "source_dossier": "research/iaac-priority-batch-11-2026-12-13.json",
+      "baseline_primary_ids": [
+        "83345"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "HOLD_OR_CONTEXT",
+      "publication": false
+    },
+    {
+      "iaac_id": "90444",
+      "name": "Spring Creek Triple Box Culvert Relief Pipe",
+      "owner": "GTAA",
+      "baseline_status": "In progress",
+      "priority": "HIGH",
+      "milestones": [
+        {
+          "date": "2026-05-06",
+          "detail": "Assessment notice."
+        },
+        {
+          "date": "2026-10-15",
+          "detail": "Favourable determination; assessment completed."
+        }
+      ],
+      "scope": "590 m relief culvert, twin 3 m internal diameter concrete pipes installed by tunnel boring, shafts, overflow channel, cofferdams and connections. LIFT program package.",
+      "procurement": "No project-specific award or open tender verified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90444",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90444/document/168192",
+        "https://www.torontopearson.com/en/corporate/suppliers/active-opportunities"
+      ],
+      "open_package_verified": false,
+      "batch": 12,
+      "source_dossier": "research/iaac-priority-batch-12-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90444"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
+    },
+    {
+      "iaac_id": "80122",
+      "name": "Near Surface Disposal Facility",
+      "owner": "Canadian Nuclear Laboratories",
+      "baseline_status": "In progress",
+      "priority": "VERY_HIGH_REGULATORY_RISK",
+      "milestones": [
+        {
+          "date": "2024-01-09",
+          "detail": "CNSC announced construction authorization via licence amendment."
+        },
+        {
+          "date": "2026-06-01",
+          "detail": "CNL reported unsuccessful appeal concerning separate Species at Risk Act permit."
+        },
+        {
+          "date": "2026-10-16",
+          "detail": "Federal Court of Appeal allowed CNL appeal and dismissed Kebaowek cross-appeal concerning CNSC decision and UNDRIP; separate SARA issue not resolved by this judgment."
+        }
+      ],
+      "scope": "Engineered low-level radioactive waste disposal facility. Potential qualified civil, environmental and water management contractors.",
+      "procurement": "Current construction schedule, package awards and separate permit status not verified; do not imply unrestricted readiness.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80122",
+        "https://www.cnsc-ccsn.gc.ca/eng/reactors/research-reactors/chalk-river/near-surface-disposal-facility-regulatory-review/",
+        "https://www.fca-caf.ca/en/pages/decisions/plain-language-decision-summaries/2026-fca-174",
+        "https://www.cnl.ca/public_disclosures/update-on-cnl-appeal-related-to-nsdf-and-the-application-of-undrip/",
+        "https://www.cnl.ca/public_disclosures/update-on-cnl-appeal-concerning-sara-permit-for-nsdf/"
+      ],
+      "open_package_verified": false,
+      "batch": 12,
+      "source_dossier": "research/iaac-priority-batch-12-2026-12-13.json",
+      "baseline_primary_ids": [
+        "80122"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
+    },
+    {
+      "iaac_id": "80121",
+      "name": "Nuclear Power Demonstration Closure Project",
+      "owner": "Canadian Nuclear Laboratories",
+      "location": "Rolphton",
+      "baseline_status": "In progress",
+      "priority": "LONG_TERM_REGULATORY_MONITOR",
+      "milestones": [
+        {
+          "date": "2016-05-05",
+          "detail": "Environmental assessment and licence amendment application commenced."
+        },
+        {
+          "date": "2026-06-26",
+          "detail": "Registry last modified; assessment remains ongoing, not a verified new construction milestone."
+        }
+      ],
+      "scope": "Proposed decommissioning and remediation of former generating station; prospective qualified environmental and civil services.",
+      "procurement": "Final licensing decision and hearing date not verified; regulator timeline page dated 2022. No open package verified.",
+      "regulatory_contact": "npd@cnsc-ccsn.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80121",
+        "https://www.cnsc-ccsn.gc.ca/eng/nuclear-safety-security/environmental-protection/environmental-assessments/ea-80121/",
+        "https://www.cnsc-ccsn.gc.ca/eng/resources/environmental-protection/environmental-assessments/"
+      ],
+      "open_package_verified": false,
+      "batch": 12,
+      "source_dossier": "research/iaac-priority-batch-12-2026-12-13.json",
+      "baseline_primary_ids": [
+        "80121"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
+    },
+    {
+      "iaac_id": "89404",
+      "name": "Ottawa Hospital new campus Phase 2 Prince of Wales intersection enhancements",
+      "owner": "The Ottawa Hospital",
+      "baseline_status": "In progress",
+      "existing_lifecycle_candidate": "LC-146",
+      "priority": "EXISTING_PROJECT_UPDATE_CANDIDATE",
+      "milestones": [
+        {
+          "date": "2024-02-20",
+          "detail": "Broader hospital development agreement signed with Ottawa Hospital Build Partners, PCL/EllisDon JV."
+        },
+        {
+          "date": "2025-03-31",
+          "detail": "Public assessment notice for road connection package."
+        },
+        {
+          "date": "2026-03-30",
+          "detail": "Owner campus progress update reports civil works ongoing and parking garage nearing completion; not proof of specific intersection package completion."
+        }
+      ],
+      "scope": "Protected intersections, cycle tracks, sidewalk relocation, Preston Street watermain, hydrant connections and signals.",
+      "procurement": "Broader project partner confirmed, intersection-specific contractor and current tender not verified.",
+      "regulatory_contact": "IA-EI@ncc-ccn.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89404",
+        "https://www.infrastructureontario.ca/en/news-and-media/news/the-ottawa-hospital--civic-campus-redevelopment-project/development-phase-begins-for-the-ottawa-hospital-civic-campus-redevelopment-project/",
+        "https://www.ottawahospital.on.ca/en/who-we-are/new-campus-development/progress"
+      ],
+      "open_package_verified": false,
+      "batch": 12,
+      "source_dossier": "research/iaac-priority-batch-12-2026-12-13.json",
+      "baseline_primary_ids": [
+        "89404"
+      ],
+      "reconciliation_status": "EXISTING_LC_CANDIDATE",
+      "queue": "EXISTING_PROJECT_UPDATE_REVIEW",
+      "publication": false
+    },
+    {
+      "iaac_id": "80468",
+      "name": "Regional Assessment in Ring of Fire Area",
+      "owner": "IAAC and partner First Nations",
+      "baseline_status": "In progress",
+      "priority": "STRATEGIC_MINING_CONTEXT_NOT_CAPITAL_PROJECT",
+      "milestones": [
+        {
+          "date": "2026-02-23",
+          "detail": "Interim report submitted."
+        },
+        {
+          "date": "2026-08-11",
+          "detail": "Compilation of key information posted."
+        },
+        {
+          "date": "2026-10-23",
+          "detail": "Registry search last-modified date; assessment still ongoing."
+        }
+      ],
+      "scope": "Regional cumulative-effects information to support future assessments, not a mine development or construction approval.",
+      "procurement": "No specific mine or equipment procurement implied.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80468",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?culture=en-CA&search=regional+assessment"
+      ],
+      "open_package_verified": false,
+      "batch": 12,
+      "source_dossier": "research/iaac-priority-batch-12-2026-12-13.json",
+      "baseline_primary_ids": [
+        "80468"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "HOLD_OR_CONTEXT",
+      "publication": false
+    },
+    {
+      "iaac_id": "90413",
+      "name": "Pretty Channel Dams Stabilization",
+      "owner": "Parks Canada",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-04-28",
+      "priority": "HIGH_AWARD_TRACKING",
+      "milestones": [
+        {
+          "date": "2026-06-10",
+          "detail": "Stage 1 contractor qualification reported published; closing June 23."
+        },
+        {
+          "date": "2026-10-06",
+          "detail": "Registry latest update reports favourable determination; key document dated September 10, date discrepancy retained."
+        }
+      ],
+      "scope": "Post-tensioned spillway anchors, rockfill at dam abutments, replacement steel walkway and handrails.",
+      "procurement": "5P468-26-0047/A, two-stage qualification process per tender mirror. Stage 2 award not verified. Earlier assessment 84120 terminated due to budget constraints; stabilization is narrower work.",
+      "regulatory_contact": "trentsevern@pc.gc.ca; 705-750-4900",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90413",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84120/document/166468?culture=en-CA",
+        "https://bidsnear.com/canada/tenders/stage-1-pretty-channel-dams-stabilization-ontario-waterways-cb-158-25693496/"
+      ],
+      "open_package_verified": false,
+      "batch": 13,
+      "source_dossier": "research/iaac-priority-batch-13-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90413"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
+    },
+    {
+      "iaac_id": "90449",
+      "related_iaac_ids": [
+        "90450"
+      ],
+      "name": "Area X.O Building 441 redevelopment",
+      "owner": "Invest Ottawa",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-05-07",
+      "priority": "HIGH_SCHEDULE_TRACKING",
+      "milestones": [
+        {
+          "date": "2026-06-09",
+          "detail": "Consultation closed; NCC determination pending."
+        }
+      ],
+      "scope": "Demolition and replacement within existing footprint, machine/workshop facility with support spaces. Target readiness March 31 2027, not verified achieved.",
+      "procurement": "No package-specific contractor, award or tender verified. Related Building 430 investigated in batch 7; Building 441 now receives its own detailed assessment review. Do not double count broader investment.",
+      "regulatory_contact": "Civil-Enviro@ncc-ccn.ca; 613-239-5000",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90449?culture=en-CA",
+        "https://areaxo.com/about-us/"
+      ],
+      "open_package_verified": false,
+      "batch": 13,
+      "source_dossier": "research/iaac-priority-batch-13-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90449"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
+    },
+    {
+      "iaac_id": "90727",
+      "name": "Grassy Narrows First Nation Family Services Building",
+      "owner": "Grassy Narrows First Nation",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-08-26",
+      "priority": "HIGH",
+      "milestones": [
+        {
+          "date": "2026-09-28",
+          "detail": "ISC favourable environmental determination."
+        }
+      ],
+      "scope": "1487 m2 single-storey timber frame office, accessible meeting and cultural rooms, covered deck, parking, water/wastewater, electrical and telecom connections, road realignment.",
+      "procurement": "No matching award or open package verified. Potential building mechanical/electrical and site services, not confirmed orders.",
+      "regulatory_contact": "maryjane.moses@sac-isc.gc.ca; 873-452-2426",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90727",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90727/document/168059"
+      ],
+      "open_package_verified": false,
+      "batch": 13,
+      "source_dossier": "research/iaac-priority-batch-13-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90727"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
+    },
+    {
+      "iaac_id": "90344",
+      "name": "Mādahòkì Farm Lodge Expansion and Electrical Upgrades",
+      "owner": "NCC lands leased by Indigenous Experiences",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-04-02",
+      "priority": "MEDIUM_STATUS_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2026-10-14",
+          "detail": "NCC favourable environmental determination."
+        }
+      ],
+      "scope": "499 m2 lodge addition, overhead three-phase service replacing single phase, pad-mounted transformer, underground distribution supporting future EV chargers, hydrant, four underground fire suppression holding tanks and wastewater tank.",
+      "procurement": "Original December 2026 completion target not verified. No current award or tender confirmed.",
+      "regulatory_contact": "Civil-Enviro@ncc-ccn.ca; 613-239-5000",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90344?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90344/document/168180"
+      ],
+      "open_package_verified": false,
+      "batch": 13,
+      "source_dossier": "research/iaac-priority-batch-13-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90344"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
+    },
+    {
+      "iaac_id": "90579",
+      "name": "Linden Terrace Storm Sewer Upgrades",
+      "owner": "City of Ottawa",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-06-26",
+      "priority": "MEDIUM_ADVANCE_PROCUREMENT",
+      "milestones": [
+        {
+          "date": "2026-06-26",
+          "detail": "Notice of intent; no later determination verified."
+        }
+      ],
+      "scope": "Replace two existing 100 mm storm sewer outlets with new 250 mm storm sewer through Patterson Creek Park; hydrovac near trees, cementitious grout abandonment, outfall and landscape reinstatement.",
+      "schedule": "Registry targets fall 2027 construction, one to two months, landscaping spring 2028.",
+      "procurement": "No matching open tender or award verified.",
+      "regulatory_contact": "IA-EI@ncc-ccn.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90579"
+      ],
+      "open_package_verified": false,
+      "batch": 13,
+      "source_dossier": "research/iaac-priority-batch-13-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90579"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
+    },
+    {
+      "iaac_id": "90698",
+      "name": "Whitby Harbour shoreline protection",
+      "owner": "Fisheries and Oceans Canada",
+      "baseline_updated_at": "2026-08-12",
+      "baseline_status": "In progress",
+      "priority": "AWARD_TRACKING",
+      "milestones": [
+        {
+          "date": "2026-10-01",
+          "detail": "Favourable environmental determination."
+        },
+        {
+          "date": "2026-10-14",
+          "detail": "Tender closing, solicitation 30008470, CB-332-90506229."
+        },
+        {
+          "date": "2026-10",
+          "detail": "CanadaBuys data mirror reports Ratcliff Excavating & Grading Inc. award CAD 120652. Official award notice not independently accessible."
+        }
+      ],
+      "scope": "Approximately 100 m shoreline restoration, excavation, drainage, rock placement; riprap supplied by owner.",
+      "reported_award_cad": 120652,
+      "reported_contractor": "Ratcliff Excavating & Grading Inc.",
+      "procurement": "Closed tender; reported award, not independently verified in official award notice. Do not list as open.",
+      "regulatory_contact": "chris.mcdermid@dfo-mpo.gc.ca; 431-335-7530",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90698",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90698/document/168119",
+        "https://contracttrail.ca/tender/whitby-south-shore-protection-cb-332-90506229"
+      ],
+      "open_package_verified": false,
+      "batch": 14,
+      "source_dossier": "research/iaac-priority-batch-14-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90698"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
+    },
+    {
+      "iaac_id": "90372",
+      "name": "Conroy Road and Davidson Road intersection",
+      "owner": "City of Ottawa",
+      "baseline_updated_at": "2026-04-14",
+      "baseline_status": "In progress",
+      "priority": "CONSTRUCTION_PLANNING",
+      "milestones": [
+        {
+          "date": "2026-10-07",
+          "detail": "NCC favourable environmental determination."
+        }
+      ],
+      "scope": "Road realignment, roundabout and associated road infrastructure. Construction anticipated 2026/2027 subject to funding and coordination.",
+      "procurement": "No specific award or current tender verified.",
+      "regulatory_contact": "IA-EI@ncc-ccn.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90372",
+        "https://ottawa.ca/en/city-hall/public-engagement/public-engagement-project-search/conroy-road-and-davidson-road-traffic-control-device"
+      ],
+      "open_package_verified": false,
+      "batch": 14,
+      "source_dossier": "research/iaac-priority-batch-14-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90372"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
+    },
+    {
+      "iaac_id": "90493",
+      "name": "Caldwell First Nation Phase 2 subdivision expansion",
+      "owner": "Caldwell First Nation; ISC listed as proponent and authority",
+      "baseline_updated_at": "2026-05-25",
+      "baseline_status": "In progress",
+      "priority": "MEDIUM_INFRASTRUCTURE_TRACKING",
+      "milestones": [
+        {
+          "date": "2026-05-25",
+          "detail": "Assessment commenced; still in progress."
+        }
+      ],
+      "scope": "Roads and servicing for 27 future homes, six originally scheduled before December 2026 under CMHC Section 95. Subdivision expansion 25310 m2 and stormwater pond expansion 20944 m2.",
+      "procurement": "No matching tender, award or delivery confirmation located.",
+      "regulatory_contact": "Brian.Studer@sac-isc.gc.ca; 647-391-5686",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90493"
+      ],
+      "open_package_verified": false,
+      "batch": 14,
+      "source_dossier": "research/iaac-priority-batch-14-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90493"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
+    },
+    {
+      "iaac_id": "90767",
+      "name": "Pearson ancillary structures renewal",
+      "owner": "GTAA",
+      "baseline_updated_at": "2026-09-11",
+      "baseline_status": "In progress",
+      "priority": "MEDIUM_PACKAGE_TRACKING",
+      "milestones": [
+        {
+          "date": "2026-10-11",
+          "detail": "Consultation closed; determination pending."
+        }
+      ],
+      "scope": "Renewal and removal of aging small buildings and associated civil and electrical works within LIFT program.",
+      "procurement": "No project-specific tender or award verified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90767",
+        "https://www.torontopearson.com/en/corporate/suppliers/active-opportunities"
+      ],
+      "open_package_verified": false,
+      "batch": 14,
+      "source_dossier": "research/iaac-priority-batch-14-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90767"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
+    },
+    {
+      "iaac_id": "90522",
+      "name": "Gatineau Promenade Culvert Rehabilitation P8",
+      "owner": "National Capital Commission",
+      "baseline_updated_at": "2026-06-05",
+      "baseline_status": "In progress",
+      "priority": "GEOGRAPHIC_REVIEW_EXCLUDE_ONTARIO_QUEUE",
+      "milestones": [
+        {
+          "date": "2026-06-05",
+          "detail": "Public notice posted; 30-day comment window. Registry latest update states June 6 closure, inconsistent with notice; determination not located."
+        }
+      ],
+      "scope": "Culvert replacement, temporary cofferdams, road reconstruction and fish passage. Target 2026, completion unverified.",
+      "geography": "Registry labels Gatineau Park Ontario, but described Gatineau Park location is in Quebec. Preserve original row, flag geographic discrepancy.",
+      "procurement": "No exact matching P8 award verified. Other Gatineau Park culvert awards not treated as matching.",
+      "regulatory_contact": "Civil-Enviro@ncc-ccn.ca; 613-239-5000",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90522",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90522/document/166752",
+        "https://ncc-ccn.gc.ca/places/getting-around-in-gatineau-park-the-parkways"
+      ],
+      "open_package_verified": false,
+      "batch": 14,
+      "source_dossier": "research/iaac-priority-batch-14-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90522"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "HOLD_OR_CONTEXT",
+      "publication": false
+    },
+    {
+      "iaac_id": "90735",
+      "name": "Fort York Armoury Roof and Rainwater Leader Replacement",
+      "owner": "Department of National Defence",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-08-31",
+      "priority": "HIGH_AWARD_TRACKING",
+      "milestones": [
+        {
+          "date": "2026-09-20",
+          "detail": "Public consultation closed; determination pending in accessible registry."
+        }
+      ],
+      "scope": "Roof renewal, sanitary piping, rainwater drainage, sprinkler works in related advance procurement notice, associated masonry and mechanical/electrical work.",
+      "reported_estimate_cad": 7600000,
+      "estimate_basis": "Secondary mirrors of DCC advance procurement notice, contract 86163; not confirmed final contract value.",
+      "procurement": "Advance notice identified; no final award or open tender verified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90735",
+        "https://tenqual.com/tenders/e2756c9d-9bdd-4023-bbc7-81fc3fca67ea/apn-replace-roof-sanitary-lines-at-fort-york-armoury-toronto-on",
+        "https://projects.constructconnect.com/details/7500660-replace-roof-sanitary-lines-at-fort-york-armoury%26find_loc%3D-M5V-1A9"
+      ],
+      "open_package_verified": false,
+      "batch": 15,
+      "source_dossier": "research/iaac-priority-batch-15-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90735"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
+    },
+    {
+      "iaac_id": "90732",
+      "name": "Product Transfer Area and Storage Tank System Upgrades",
+      "owner": "Department of National Defence",
+      "location": "North Bay, Ontario",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-08-31",
+      "priority": "HIGH_EQUIPMENT_TRACKING",
+      "milestones": [
+        {
+          "date": "2026-11-16",
+          "detail": "Favourable environmental determination."
+        }
+      ],
+      "scope": "Upgrades or replacement involving eleven petroleum storage systems, associated equipment and site restoration.",
+      "procurement": "No confirmed open package or award.",
+      "regulatory_contact": "P-NTB.CIAR@forces.gc.ca (environmental office, not purchasing authority)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90732?culture=en-CA"
+      ],
+      "open_package_verified": false,
+      "batch": 15,
+      "source_dossier": "research/iaac-priority-batch-15-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90732"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
+    },
+    {
+      "iaac_id": "90688",
+      "name": "Municipal Upgrades – Manston Crescent/Jaeger Way",
+      "owner": "Department of National Defence",
+      "location": "North Bay, Ontario",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-08-06",
+      "priority": "HIGH_CIVIL_TRACKING",
+      "milestones": [
+        {
+          "date": "2026-12-03",
+          "detail": "Favourable environmental determination."
+        }
+      ],
+      "scope": "Renewal of aging storm and sanitary sewers, watermain, roads, sidewalks and landscaping. Maintain existing hydraulic capacity.",
+      "procurement": "No award or current tender confirmed. Reconcile against older assessment 81156 before assigning new lifecycle ID.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90688"
+      ],
+      "open_package_verified": false,
+      "batch": 15,
+      "source_dossier": "research/iaac-priority-batch-15-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90688"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
+    },
+    {
+      "iaac_id": "90770",
+      "name": "2026 Septic System Replacements",
+      "owner": "Parks Canada",
+      "location": "Rouge National Urban Park",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-09-14",
+      "priority": "MEDIUM",
+      "milestones": [
+        {
+          "date": "2026-10-14",
+          "detail": "Consultation closed; determination pending."
+        }
+      ],
+      "scope": "Replace three failing residential wastewater systems; septic and pump tanks, leaching beds, underground piping and restoration. Expected minimum service life 25 years under stated conditions.",
+      "procurement": "No verified open tender or award.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90770?culture=en-CA"
+      ],
+      "open_package_verified": false,
+      "batch": 15,
+      "source_dossier": "research/iaac-priority-batch-15-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90770"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
+    },
+    {
+      "iaac_id": "90750",
+      "name": "Wetland Restoration Program 2026-2027",
+      "owner": "Parks Canada",
+      "location": "Toronto and Markham",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-09-09",
+      "priority": "MEDIUM",
+      "milestones": [
+        {
+          "date": "2026-10-09",
+          "detail": "Consultation closed; determination pending."
+        }
+      ],
+      "scope": "Three sites; wetland excavation, grading, berms, spillways, culvert crossing, stream restoration and native planting.",
+      "procurement": "No verified open tender or award.",
+      "regulatory_contact": "rouge@pc.gc.ca; 416-264-2020",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90750?culture=en-CA"
+      ],
+      "open_package_verified": false,
+      "batch": 15,
+      "source_dossier": "research/iaac-priority-batch-15-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90750"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
+    },
+    {
+      "iaac_id": "90358",
+      "name": "98 Manitoba Street environmental remediation",
+      "owner": "PSPC",
+      "priority": "HIGH_PHASE_TRACKING",
+      "milestones": [
+        [
+          "2026-07-09",
+          "Phase one consultation closed."
+        ],
+        [
+          "2026-08-26",
+          "Reported demolition tender EQ754-270127 closing."
+        ],
+        [
+          "2026-11-05",
+          "Town confirmed lane closure to facilitate demolition."
+        ]
+      ],
+      "scope": "Building demolition, thermal soil and groundwater remediation using vacuum extraction, reinstatement and monitoring. Registry targets remediation spring/summer 2027 and monitoring spring 2029.",
+      "procurement": "Demolition tender reported closed; contractor and future remediation packages unverified.",
+      "regulatory_contact": "PWGSC.ONTECMP-LVEE.TPSGC@tpsgc-pwgsc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90358",
+        "https://www.bracebridge.ca/news/posts/long-term-parking-and-lane-closure-to-facilitate-building-demolition-at-98-manitoba-street/",
+        "https://tendering.ca/tenders/eq754-270127-building-demolition-98-manitoba-street-bracebridge-ontario-dc6e6aa8"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 16,
+      "source_dossier": "research/iaac-priority-batch-16-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90358"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
+    },
+    {
+      "iaac_id": "90191",
+      "name": "Carling Avenue Bridge rehabilitation",
+      "owner": "City of Ottawa",
+      "priority": "HIGH_PLANNING",
+      "milestones": [
+        [
+          "2026-01-30",
+          "Notice of intent for temporary staging on NCC land; comment deadline March 1."
+        ]
+      ],
+      "scope": "Deck and approach repairs, concrete repair, structural steel recoating, lighting and utility relocation. Registry targets winter 2026 start conditional on LRT completion and summer 2029 finish. Only staging areas are assessed here.",
+      "procurement": "No matching current award or open tender confirmed.",
+      "regulatory_contact": "IA-EI@ncc-ccn.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90191"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 16,
+      "source_dossier": "research/iaac-priority-batch-16-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90191"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
+    },
+    {
+      "iaac_id": "90280",
+      "name": "Ottawa Research Centre building",
+      "owner": "DND",
+      "priority": "HOLD",
+      "milestones": [
+        [
+          "2026-12-11",
+          "Registry confirms assessment placed on hold."
+        ]
+      ],
+      "scope": "Proposed research building development. No current procurement or construction authorization verified.",
+      "procurement": "Hold from active queue until documented resumption.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90280"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 16,
+      "source_dossier": "research/iaac-priority-batch-16-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90280"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "HOLD_OR_CONTEXT",
+      "publication": false
+    },
+    {
+      "iaac_id": "90416",
+      "name": "Stillwater Creek wetland restoration",
+      "owner": "National Capital Commission",
+      "priority": "MEDIUM_CONSTRUCTION_TRACKING",
+      "milestones": [
+        [
+          "2026-10-09",
+          "Favourable environmental determination."
+        ]
+      ],
+      "scope": "Two wetland cells totalling approximately 5000 m2 per registry description, connecting channels, erosion control, native plantings. Originally targeted fall 2026 construction with possible two-year phasing.",
+      "partners": [
+        "Ducks Unlimited Canada",
+        "Rideau Valley Conservation Authority",
+        "City of Ottawa Rural Clean Water Program"
+      ],
+      "procurement": "Award and actual construction start unverified.",
+      "regulatory_contact": "Civil-Enviro@ncc-ccn.ca; 613-239-5000",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90416",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90416/document/168157"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 16,
+      "source_dossier": "research/iaac-priority-batch-16-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90416"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
+    },
+    {
+      "iaac_id": "90611",
+      "name": "Bearskin Lake First Nation micro subdivision",
+      "owner": "Bearskin Lake First Nation",
+      "priority": "HIGH_PROCUREMENT_VERIFICATION",
+      "milestones": [
+        [
+          "2026-09-11",
+          "Favourable environmental determination."
+        ],
+        [
+          "2026-11-02",
+          "Reported amended bid date; WCA marks postponed."
+        ],
+        [
+          "2026-11-15",
+          "ConstructConnect listing updated; post-bid status."
+        ]
+      ],
+      "scope": "18 residential lots, access road, utility servicing, grading, ditches and culverts.",
+      "reported_estimate_cad": 1400000,
+      "estimate_basis": "ConstructConnect listing, not verified owner budget.",
+      "consultant": "KGS Group (named by tender listing)",
+      "solicitation": "26-0965-001",
+      "procurement": "WCA postponed and ConstructConnect post-bid status conflict; MERX official addendum and award not verified.",
+      "procurement_contacts": [
+        "rdobson@kgsgroup.com",
+        "jkeast@kgsgroup.com"
+      ],
+      "planroom_contact": "cis@winnipegconstruction.ca; 204-774-2431",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90611",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90611/document/167066",
+        "https://login.onlineplanservice.com/canada/projects/preview/bearskin-lake-first-nation-micro-subdivision-development-project-civil-works-bearskin-lake-3361062oacw",
+        "https://projects.constructconnect.com/details/7717972-micro-subdivision-development-project-civil-works%26find_loc%3D-P0V-1G0",
+        "https://starbridge.ai/rfp/26-0965-001-micro-subdivision-development-project"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 16,
+      "source_dossier": "research/iaac-priority-batch-16-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90611"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
+    },
+    {
+      "iaac_id": "90301",
+      "name": "Mikinaak Community Youth Recreation and Cultural Centre",
+      "owner": "Ojibways of Onigaming First Nation",
+      "location": "Nestor Falls",
+      "priority": "HIGH_PROCUREMENT_FOLLOWUP",
+      "milestones": [
+        {
+          "date": "2026-03-18",
+          "detail": "Assessment notice, comments due April 18."
+        },
+        {
+          "date": "2026-08-11",
+          "detail": "Reported GC bid date; WCA listing currently marked postponed."
+        }
+      ],
+      "scope": "13510 m2 development footprint, building, access road, parking, transformer, generator, firewater pump house and underground reservoir, septic tank, pump chamber and leaching bed.",
+      "reported_value_range_cad": [
+        5000000,
+        10000000
+      ],
+      "value_basis": "ConstructConnect industry listing, not owner-confirmed",
+      "procurement": "WCA postponed; ConstructConnect GC bidding listing with elapsed date. Latest addendum, consultant, award and current deadline unverified.",
+      "owner_phone": "807-484-2162",
+      "regulatory_contact": "amenda.hong@sac-isc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90301",
+        "https://login.onlineplanservice.com/canada/projects/preview/onigaming-first-nation-mikinaak-community-youth-recreation-cultural-centre-nestor-falls-2811062oacw",
+        "https://canada.constructconnect.com/joc/canadian-construction-tenders/E6961361-AA70-4667-8620-EBD3F7B52787"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 17,
+      "source_dossier": "research/iaac-priority-batch-17-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90301"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
+    },
+    {
+      "iaac_id": "90468",
+      "name": "Serpent River First Nation Micro Subdivision Development",
+      "owner": "Serpent River First Nation",
+      "priority": "MEDIUM_HIGH",
+      "milestones": [
+        {
+          "date": "2026-06-12",
+          "detail": "Assessment notice, public comments due July 13; no later determination located."
+        }
+      ],
+      "scope": "16250 m2 development, 18 residential lots, septic systems, stormwater infrastructure, extensions to existing water systems, roads and earthworks.",
+      "procurement": "No verified matching tender, award or construction schedule.",
+      "regulatory_contact": "amenda.hong@sac-isc.gc.ca; julieta.werner@sac-isc.gc.ca; 807-355-1196",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90468?culture=en-CA"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 17,
+      "source_dossier": "research/iaac-priority-batch-17-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90468"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
+    },
+    {
+      "iaac_id": "90295",
+      "name": "Mississaugas of Scugog Island First Nation Microsubdivision",
+      "owner": "Mississaugas of Scugog Island First Nation",
+      "priority": "MEDIUM_HIGH",
+      "milestones": [
+        {
+          "date": "2026-03-16",
+          "detail": "Assessment notice; comments due April 16; no later determination located."
+        }
+      ],
+      "scope": "20 homes of 65–100 m2, approximately 8600 m2 total construction area, extension of sanitary sewers and potable water networks, roadway construction.",
+      "procurement": "No matching open tender or award verified.",
+      "regulatory_contact": "shawn.green@sac-isc.gc.ca; amenda.hong@sac-isc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90295"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 17,
+      "source_dossier": "research/iaac-priority-batch-17-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90295"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
+    },
+    {
+      "iaac_id": "89426",
+      "name": "John G. Diefenbaker Site Podium Deck, Driveway and Sidewalk Rehabilitation",
+      "owner": "PSPC",
+      "location": "Ottawa",
+      "priority": "AWARD_TRACKING",
+      "milestones": [
+        {
+          "date": "2025-01-22",
+          "detail": "Question deadline in trade RFQ listing."
+        },
+        {
+          "date": "2025-02-28",
+          "detail": "ConstructConnect listing updated, post-bid."
+        },
+        {
+          "date": "2026-04-07",
+          "detail": "Favourable environmental determination despite registry still marked in progress."
+        }
+      ],
+      "scope": "Roof membrane and insulation replacement, heritage pavers, drainage and concrete curb repairs.",
+      "reported_value_cad": 500000,
+      "value_basis": "2025 trade RFQ listing; not verified award value",
+      "procurement": "BGIS MERX historical RFQ; final award and construction completion unverified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89426",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89426/document/165927?culture=en-CA",
+        "https://projects.constructconnect.com/details/6935090-rfq-contractor-replace-inverted-deck-podium-sussex-pavilion-ottawa%26find_loc%3D-K1N-1J1?_hsmi=null"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 17,
+      "source_dossier": "research/iaac-priority-batch-17-2026-12-13.json",
+      "baseline_primary_ids": [
+        "89426"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
+    },
+    {
+      "iaac_id": "90311",
+      "name": "Fish Habitat, Ojibway Shores",
+      "owner": "Windsor Port Authority",
+      "location": "Detroit River, Windsor",
+      "priority": "CONSTRUCTION_STATUS_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2026-04-21",
+          "detail": "Assessment notice."
+        },
+        {
+          "date": "2026-05-22",
+          "detail": "Comment period closed; no subsequent determination located."
+        }
+      ],
+      "scope": "Nearshore rock barrier islands for wave attenuation and fish habitat; registry reports Fisheries Act authorization. Planned mid-July to December 31 2026 construction; actual progress unverified.",
+      "procurement": "No exact matching award verified. Separate Peche Island habitat works not conflated.",
+      "public_project_contact": "Peter Berry, COO/Harbour Master, pberry@portwindsor.ca, 519-258-5741 (project contact, purchasing authority unverified)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90311?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90311/document/166180"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 17,
+      "source_dossier": "research/iaac-priority-batch-17-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90311"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
+    },
+    {
+      "iaac_id": "89692",
+      "related_iaac_ids": [
+        "90824"
+      ],
+      "name": "Evergreen Hospice development",
+      "owner": "Evergreen Hospice",
+      "priority": "HIGH_CONSTRUCTION_TRACKING",
+      "milestones": [
+        {
+          "date": "2026-10-06",
+          "detail": "Original assessment terminated due to scope change."
+        },
+        {
+          "date": "2026-10-07",
+          "detail": "Replacement assessment 90824 public notice."
+        },
+        {
+          "date": "2026-10",
+          "detail": "Owner confirms construction commenced; opening expected early summer 2027."
+        }
+      ],
+      "contractor": "Zgemi Inc. (owner-confirmed builder)",
+      "scope": "Three-bed hospice, nursing station, shared kitchen, multipurpose space, associated utility and site works. Longer term network of 12 beds is separate future objective.",
+      "procurement": "No open package verified; monitor appointed builder.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?culture=en-CA&projDocs=89692",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90824",
+        "https://www.evgcares.org/residence",
+        "https://www.evgcares.org/post/evergreen-hospice-celebrates-groundbreaking-of-the-region-s-first-residential-hospice"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 18,
+      "source_dossier": "research/iaac-priority-batch-18-2026-12-13.json",
+      "baseline_primary_ids": [
+        "89692"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
+    },
+    {
+      "iaac_id": "90209",
+      "name": "Kizell Municipal Drain Maintenance and Improvements",
+      "owner": "City of Ottawa",
+      "priority": "HIGH_STATUS_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2026-03-07",
+          "detail": "Consultation closed; NCC and ECCC determination pending in accessible registry."
+        }
+      ],
+      "scope": "Approximately 2.8 km drain rehabilitation, culverts, trenchless crossing, erosion protection, excavation, channel shaping and habitat restoration.",
+      "schedule": "Original target after July 15 2026 conditional on federal approvals; 3–6 months. Actual commencement unverified.",
+      "regulatory_contact": "IA-EI@ncc-ccn.ca",
+      "procurement": "No matching award or open package verified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90209",
+        "https://engage.ottawa.ca/kanata-lakes-golf-course-proposed-redevelopment/news_feed/independent-drainage-review-update"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 18,
+      "source_dossier": "research/iaac-priority-batch-18-2026-12-13.json",
+      "baseline_primary_ids": [
+        "90209"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
+    },
+    {
+      "iaac_id": "88691",
+      "related_iaac_ids": [
+        "87322"
+      ],
+      "name": "Sault Ste. Marie Canal downstream stop-log gains",
+      "owner": "Parks Canada",
+      "priority": "AWARD_TRACKING",
+      "milestones": [
+        {
+          "date": "2024-07-03",
+          "detail": "Indexed registry notice; consultation July 4–August 3."
+        },
+        {
+          "date": "2026-02-02",
+          "detail": "Related stop-log restoration solicitation 5P468-25-0167/A issued, official tender document indexed."
+        }
+      ],
+      "scope": "Canal lock asset rehabilitation; related stop-log restoration procurement identified, precise linkage to assessment not confirmed.",
+      "procurement": "Secondary award index reports $447843 to Soo Foundry & Machine (1980) Ltd for related stop-log restoration. Official contract detail and linkage not confirmed; no open package.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?projDocs=88691",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/87322",
+        "https://canadabuys.canada.ca/en/tender-opportunities?current_tab=c&words=Holiday+Inn+Express+Sault+Ste-Marie",
+        "https://wonable.io/awards/parks-canada-agency-pc-soo-foundry-machine-1980-ltd-fa2cb5c8"
+      ],
+      "limitation": "Original 88691 detail page inaccessible; indexed registry notice used.",
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 18,
+      "source_dossier": "research/iaac-priority-batch-18-2026-12-13.json",
+      "baseline_primary_ids": [
+        "88691"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
+    },
+    {
+      "iaac_id": "89831",
+      "name": "YMCA Camp Kitchikewana pumphouse replacement",
+      "owner": "YMCA Camp Kitchikewana",
+      "priority": "MEDIUM_STATUS_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2025-09-19",
+          "detail": "Consultation closed; no later determination located."
+        }
+      ],
+      "scope": "Replacement of deteriorated 8 by 16 foot water treatment building and stairs, reuse existing intake piping. No new treatment train or pump replacement specified.",
+      "regulatory_contact": "info.gbi-ibg@pc.gc.ca; 705-527-7200",
+      "procurement": "No tender or award verified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89831?culture=en-CA"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 18,
+      "source_dossier": "research/iaac-priority-batch-18-2026-12-13.json",
+      "baseline_primary_ids": [
+        "89831"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
+    },
+    {
+      "iaac_id": "80182",
+      "name": "Global First Power Micro Modular Reactor Project",
+      "owner": "Global First Power",
+      "priority": "HOLD",
+      "milestones": [
+        {
+          "date": "2024-08",
+          "detail": "CNSC paused assessment and licence review."
+        },
+        {
+          "date": "2024-10",
+          "detail": "Parent Ultra Safe Nuclear Corporation filed US Chapter 11."
+        },
+        {
+          "date": "2026-09-10",
+          "detail": "CNL announced closure of invitation program effective July 2026; initial Chalk River and Whiteshell proposals no longer active within CNL process."
+        }
+      ],
+      "scope": "Historical proposed demonstration project; no active construction or current procurement established.",
+      "procurement": "Exclude from active commercial opportunity queue; monitor documented regulatory resumption.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80182",
+        "https://www.cnsc-ccsn.gc.ca/eng/reactors/new-reactor-power-plant-projects/new-reactor-power-plant-facilities/global-first-micro-modular-reactor-project/",
+        "https://www.cnl.ca/canadian-nuclear-laboratories-transitions-clean-energy-program-to-support-growing-momentum-in-domestic-nuclear-power-industry/"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 18,
+      "source_dossier": "research/iaac-priority-batch-18-2026-12-13.json",
+      "baseline_primary_ids": [
+        "80182"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "HOLD_OR_CONTEXT",
+      "publication": false
+    },
+    {
+      "iaac_id": "83878",
+      "name": "Kingston Inner Harbour Sediment Management Project",
+      "owner": "Transport Canada and Parks Canada",
+      "priority": "HIGH_DESIGN_TRACKING",
+      "milestones": [
+        {
+          "date": "2022-08-18",
+          "detail": "Registry assessment commenced."
+        },
+        {
+          "date": "2023-12-18",
+          "detail": "WSP engineering contract commenced, duration to 2030-12-31."
+        }
+      ],
+      "contractor": "WSP Canada Group Limited",
+      "engineering_contract_cad": 2654400.28,
+      "contract_number": "CW2334315",
+      "scope": "Targeted dredging, isolation and thin-layer capping, enhanced natural recovery and nature-based shoreline remediation.",
+      "procurement": "Design awarded; current construction tender and timeline not verified. Contract amount includes amendments and is not whole project budget.",
+      "contracting_contact": "chinthaka.somaratna@tpsgc-pwgsc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83878",
+        "https://canadabuys.canada.ca/en/tender-opportunities/contract-history/cw2334315-000",
+        "https://kihproject-projetpik.ca/Home/ProjectEN"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 19,
+      "source_dossier": "research/iaac-priority-batch-19-2026-12-13.json",
+      "baseline_primary_ids": [
+        "83878"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
+    },
+    {
+      "iaac_id": "89139",
+      "name": "Clowes Weir Rehabilitation",
+      "owner": "Parks Canada",
+      "priority": "AWARD_TRACKING",
+      "milestones": [
+        {
+          "date": "2024-12-20",
+          "detail": "Assessment notice."
+        },
+        {
+          "date": "2026-09-08",
+          "detail": "Construction tender reported published."
+        },
+        {
+          "date": "2026-10-15",
+          "detail": "Reported latest closing date, now elapsed; other mirror reports Oct 8."
+        }
+      ],
+      "scope": "Masonry, concrete apron, cofferdams, dewatering, steel stop-log liners, winch refurbishment, deck and civil works.",
+      "solicitation": "5P468-26-0042/A; CB-946-61606010",
+      "procurement": "Secondary listing states closed; official tender detail unavailable. Award not verified. Contract completion target May 30 2028, not bid deadline.",
+      "contracting_contact": "sheldon.lalonde@pc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89139",
+        "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-946-61606010",
+        "https://contracttrail.ca/tender/clowes-weir-reconstruction-rideau-canal-national-historic-site-of-cana-cb-946-61606010",
+        "https://www.tendering.ca/tenders/clowes-weir-reconstruction-rideau-canal-national-historic-site-of-canada-c212197f",
+        "https://projects.constructconnect.com/details/7700784-clowes-weir-reconstruction-rideau-canal-national-historic-site-of-canada"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 19,
+      "source_dossier": "research/iaac-priority-batch-19-2026-12-13.json",
+      "baseline_primary_ids": [
+        "89139"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
+    },
+    {
+      "iaac_id": "89134",
+      "name": "Long Island Lock 14 Masonry Rehabilitation",
+      "owner": "Parks Canada",
+      "priority": "AWARDED_CONSTRUCTION_TRACKING",
+      "milestones": [
+        {
+          "date": "2024-12-20",
+          "detail": "Assessment notice."
+        },
+        {
+          "date": "2026-08-07",
+          "detail": "Parks Canada announced multi-year rehabilitation and confirmed Louis W. Bray Construction as contractor."
+        }
+      ],
+      "contractor": "Louis W. Bray Construction",
+      "scope": "Masonry measurements, replacement stone fabrication, masonry rehabilitation and site mobilization.",
+      "procurement": "Main contractor awarded; individual trade packages unverified. $36.2m November 2025 federal funding covers three Rideau Canal projects, not this project alone.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89134",
+        "https://www.parcs.canada.ca/lhn-nhs/on/rideau/visit/infrastructure/ottawa/2026-08-07-rehabilitation-long-island",
+        "https://www.canada.ca/en/parks-canada/news/2025/11/government-of-canada-takes-action-to-improve-infrastructure-and-conserve-the-rideau-canal-national-historic-site.html"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 19,
+      "source_dossier": "research/iaac-priority-batch-19-2026-12-13.json",
+      "baseline_primary_ids": [
+        "89134"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
+    },
+    {
+      "iaac_id": "81669",
+      "name": "Wasauksing First Nation Peatland Wastewater System",
+      "owner": "Wasauksing First Nation",
+      "priority": "AWARD_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2021-03-18",
+          "detail": "Funding announcement: federal 1645650, provincial 402197 and community 146353 CAD."
+        },
+        {
+          "date": "2025-07-24",
+          "detail": "Official FNESL tender 43044 closed."
+        }
+      ],
+      "scope": "Peat filters and wetland, 370 m 200mm PVC sewer, 60 m service connections, 105000 L septic tank, 60000 L equalization tank, packaged lift station and control panel, HDPE forcemain.",
+      "procurement": "Closed tender, award and actual completion not verified.",
+      "regulatory_contact": "christopher.kobylinski@infc.gc.ca; 343-548-6409",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/81669",
+        "https://fnesl.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/fbc68000-49c4-4347-b057-2d41f45e7b6b",
+        "https://news.ontario.ca/en/backgrounder/60807/canada-and-ontario-invest-in-clean-water-wastewater-and-storm-water-projects-in-37-first-nation-comm"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 19,
+      "source_dossier": "research/iaac-priority-batch-19-2026-12-13.json",
+      "baseline_primary_ids": [
+        "81669"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
+    },
+    {
+      "iaac_id": "84544",
+      "name": "Northwest Angle 33 Dog Paw Water Treatment Plant Upgrade",
+      "owner": "Northwest Angle 33 First Nation",
+      "priority": "OPERATIONS_MONITOR",
+      "milestones": [
+        {
+          "date": "2025-09-05",
+          "detail": "Certificate confirms substantial performance."
+        },
+        {
+          "date": "2025-09-15",
+          "detail": "Certificate signed by payment certifier JR Cousin Consultants."
+        }
+      ],
+      "contractor": "Penn-co Construction Canada (2003) Ltd.",
+      "consultant": "JR Cousin Consultants Ltd.",
+      "scope": "Treatment building expansion, reservoirs, intake/outfall piping, backwash settling tank, treatment and pump upgrades.",
+      "procurement": "Substantially performed; no current open package verified. Distinct from Angle Inlet plant opened in 2023.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84544?culture=en-CA",
+        "https://certificates.link2build.ca/Search/Detail/84ca567e-469c-4e8b-983a-b35c00da07d2"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 19,
+      "source_dossier": "research/iaac-priority-batch-19-2026-12-13.json",
+      "baseline_primary_ids": [
+        "84544"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "HOLD_OR_CONTEXT",
+      "publication": false
+    },
+    {
+      "iaac_id": "89849",
+      "name": "Cogeco AHSIP Lambton 28 fibre installation",
+      "owner": "Cogeco Communications",
+      "location": "Walpole Island First Nation",
+      "baseline_updated_at": "2025-08-26",
+      "priority": "CONSTRUCTION_MONITOR",
+      "milestones": [
+        {
+          "date": "2026-02-23",
+          "detail": "CIB favourable environmental determination despite in-progress registry label."
+        }
+      ],
+      "scope": "Last-mile EPON broadband network for approximately 789 households. Potential fibre cable, conduit, network equipment and installation.",
+      "procurement": "CIB lists broader Ontario AHSIP program under construction, $38m investment and ~11500 households; not a project-specific Walpole budget or verified local construction status. No open package confirmed.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89849",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?projDocs=89849",
+        "https://cib-bic.ca/en/projects/digital-infrastructure-and-ai/cogeco-ahsip/"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 20,
+      "source_dossier": "research/iaac-priority-batch-20-2026-12-13.json",
+      "baseline_primary_ids": [
+        "89849"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
+    },
+    {
+      "iaac_id": "80528",
+      "name": "Burleigh Falls Dam Replacement",
+      "owner": "Parks Canada",
+      "baseline_updated_at": "2020-10-09",
+      "priority": "DEFERRED_REPLACEMENT_MAINTENANCE_TRACKING",
+      "milestones": [
+        {
+          "date": "2020-09-12",
+          "detail": "Assessment consultation closed."
+        },
+        {
+          "date": "2021-07-23",
+          "detail": "Parks Canada deferred replacement until further notice."
+        },
+        {
+          "date": "2026-01-06",
+          "detail": "Mariposa Electric Ltd awarded electrical services contract 45484473, CAD 44974, delivery March 31."
+        }
+      ],
+      "scope": "Proposed complete dam replacement and demolition, cofferdams and access works. Subsequent emergency repair contract identifies Bronte Construction; distinct from full replacement.",
+      "procurement": "Replacement resumption not established. Historical repairs and electrical contract awarded.",
+      "regulatory_contact": "trentsevern@pc.gc.ca; 705-750-4900",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80528",
+        "https://parks.canada.ca/lhn-nhs/on/trentsevern/visit/infrastructure/comte-peterborough-county/burleigh-falls",
+        "https://canadabuys.canada.ca/en/tender-opportunities/contract-history/cw2312097-000",
+        "https://search.open.canada.ca/contracts/record/pc,C-2025-2026-Q4-00222"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 20,
+      "source_dossier": "research/iaac-priority-batch-20-2026-12-13.json",
+      "baseline_primary_ids": [
+        "80528"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "HOLD_OR_CONTEXT",
+      "publication": false
+    },
+    {
+      "iaac_id": "87150",
+      "name": "Cave Creek Collector Sewer relocation phase 1",
+      "owner": "City of Ottawa / NCC",
+      "baseline_updated_at": "2023-12-11",
+      "priority": "HIGH_AWARD_TRACKING",
+      "milestones": [
+        {
+          "date": "2024-01-09",
+          "detail": "Consultation closed."
+        },
+        {
+          "date": "2025-12-11",
+          "detail": "ConstructConnect qualification listing updated, post-bid; question deadline shown September 11 2024."
+        }
+      ],
+      "scope": "Approximately 450 m collector sewer relocation along Albert Street; related streetscaping, drainage, road and cycling improvements. Phase 2 originally targeted approximately 2026; actual commissioning not verified.",
+      "procurement": "CP000511 contractor qualification reported post-bid. Final award and construction stage not established; do not use trade listing $500k as whole project budget.",
+      "regulatory_contact": "IA-EI@ncc-ccn.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/87150",
+        "https://projects.constructconnect.com/details/6795858-rfq-contractor-iwsd-is-dcmb-cp000511-albert-street-streetscaping-and-cave-creek-collector-sewer%26find_loc%3D-K6A-3B9"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 20,
+      "source_dossier": "research/iaac-priority-batch-20-2026-12-13.json",
+      "baseline_primary_ids": [
+        "87150"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "PRIORITY_COMMERCIAL_REVIEW",
+      "publication": false
+    },
+    {
+      "iaac_id": "88883",
+      "name": "Joyceville Institution Fire Protection System Upgrade",
+      "owner": "Correctional Service Canada",
+      "baseline_updated_at": "2024-09-09",
+      "priority": "EQUIPMENT_STATUS_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2024-10-09",
+          "detail": "Public consultation closed; no later determination verified."
+        }
+      ],
+      "scope": "New pumphouse, reservoir and domestic water piping; fire pump and fire watermain upgrades; decommission drinking water wells.",
+      "procurement": "No exact matching current tender or award verified. Older Millhaven/Joyceville fire system procurement and separate low-level intake assessment not conflated.",
+      "regulatory_contact": "NHQ.Impact.Assessment.Act-Loi.sur.lEvaluation.dImpact.AC@csc-scc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88883"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 20,
+      "source_dossier": "research/iaac-priority-batch-20-2026-12-13.json",
+      "baseline_primary_ids": [
+        "88883"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
+    },
+    {
+      "iaac_id": "89504",
+      "name": "Squirrel Island Range Towers Replacement",
+      "owner": "Canadian Coast Guard",
+      "baseline_updated_at": "2025-05-01",
+      "priority": "AWARD_TRACKING",
+      "milestones": [
+        {
+          "date": "2025-08-27",
+          "detail": "CanadaBuys index shows elapsed closing date for tower replacement tender."
+        }
+      ],
+      "scope": "Replacement of two steel marine navigation towers, piled concrete foundations, erosion protection and environmental remediation.",
+      "procurement": "Official tender index confirms historical solicitation; award and actual construction unverified. Registry currently gives inconsistent assessment type and start date relative to Ontario location and baseline, retain discrepancy.",
+      "regulatory_contact": "Devin.Sybenga@dfo-mpo.gc.ca; 519-331-1659",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89504",
+        "https://canadabuys.canada.ca/en/tender-opportunities?current_tab=c&words=Squirrel+Inc",
+        "https://bidsnear.com/canada/tenders/squirrel-island-tower-replacement-cb-214-4180100/"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "batch": 20,
+      "source_dossier": "research/iaac-priority-batch-20-2026-12-13.json",
+      "baseline_primary_ids": [
+        "89504"
+      ],
+      "existing_lifecycle_candidate": null,
+      "reconciliation_status": "NO_MATCH_IN_ACCESSIBLE_LC_REGISTER_FULL_RECONCILIATION_REQUIRED",
+      "queue": "MONITOR_OR_AWARD_TRACKING",
+      "publication": false
     }
   ]
 }
