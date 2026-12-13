@@ -1,0 +1,138 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 43,
+  "scope": "Five distinct remaining IDs selected after comparing the frozen 209 in-progress assessments in original 1324-row CSV with prior research IDs. 202/209 screened; seven unscreened; three earlier limited-source follow-ups outstanding.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "public_rfeoi_identified": 1,
+  "reconciliation": "No new lifecycle identities. Private-register reconciliation outstanding. No site operational or security details retained. The matching RFEOI is verified at official index level only; the direct notice was not retrieved.",
+  "records": [
+    {
+      "iaac_id": "83229",
+      "name": "DND property infrastructure works, Ottawa",
+      "owner": "Department of National Defence",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2022-03-02",
+      "retrieved_registry_status": "In progress",
+      "research_status": "REVIEWED_REGULATORY_AND_PROCUREMENT",
+      "priority": "REGULATORY_MONITOR",
+      "publication": false,
+      "new_project_id": null,
+      "open_package_verified": false,
+      "open_rfeoi_identified": false,
+      "scope": "Public regulatory and ordinary construction classification only; no operational or security configurations retained.",
+      "milestones": [
+        {
+          "date": "2022-04-01",
+          "detail": "Public comment period closed according to retrieved IAAC page."
+        }
+      ],
+      "procurement": "Historical assessment; targeted public search did not establish a matching award or active solicitation.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83229"
+      ]
+    },
+    {
+      "iaac_id": "90673",
+      "name": "DND training infrastructure works",
+      "owner": "Department of National Defence",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-07-30",
+      "retrieved_registry_status": "In progress",
+      "research_status": "REVIEWED_REGULATORY_AND_PROCUREMENT",
+      "priority": "REGULATORY_MONITOR",
+      "publication": false,
+      "new_project_id": null,
+      "open_package_verified": false,
+      "open_rfeoi_identified": false,
+      "scope": "Public regulatory and ordinary construction classification only; no operational or security configurations retained.",
+      "milestones": [
+        {
+          "date": "2026-08-09",
+          "detail": "Public comment period closed according to retrieved IAAC page."
+        }
+      ],
+      "procurement": "No exact matching tender or award identified in targeted public search.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90673"
+      ]
+    },
+    {
+      "iaac_id": "90303",
+      "name": "DND facility renewal",
+      "owner": "Department of National Defence",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-03-19",
+      "retrieved_registry_status": "In progress",
+      "research_status": "REVIEWED_REGULATORY_AND_PROCUREMENT",
+      "priority": "REGULATORY_MONITOR",
+      "publication": false,
+      "new_project_id": null,
+      "open_package_verified": false,
+      "open_rfeoi_identified": false,
+      "scope": "Public regulatory and ordinary construction classification only; no operational or security configurations retained.",
+      "milestones": [
+        {
+          "date": "2026-04-08",
+          "detail": "Public comment period closed according to retrieved IAAC page."
+        }
+      ],
+      "procurement": "No exact matching tender or award identified in targeted public search.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90303"
+      ]
+    },
+    {
+      "iaac_id": "83540",
+      "name": "Airport infrastructure assessment",
+      "owner": "Greater Toronto Airports Authority",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2022-04-29",
+      "retrieved_registry_status": "In progress",
+      "research_status": "REVIEWED_REGULATORY_AND_PROCUREMENT",
+      "priority": "REGULATORY_MONITOR",
+      "publication": false,
+      "new_project_id": null,
+      "open_package_verified": false,
+      "open_rfeoi_identified": false,
+      "scope": "Public regulatory and ordinary construction classification only; no operational or security configurations retained.",
+      "milestones": [
+        {
+          "date": "2022-05-30",
+          "detail": "Public comment period closed according to retrieved IAAC page."
+        }
+      ],
+      "procurement": "No matching live project-specific solicitation or award verified; do not infer completion from general airport material.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83540"
+      ]
+    },
+    {
+      "iaac_id": "90327",
+      "name": "DND building construction and upgrades",
+      "owner": "Department of National Defence",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-04-02",
+      "retrieved_registry_status": "In progress",
+      "research_status": "REVIEWED_REGULATORY_AND_PROCUREMENT",
+      "priority": "PUBLIC_RFEOI_IDENTIFIED",
+      "publication": false,
+      "new_project_id": null,
+      "open_package_verified": false,
+      "open_rfeoi_identified": true,
+      "scope": "Public regulatory and ordinary construction classification only; no operational or security configurations retained.",
+      "milestones": [
+        {
+          "date": "2026-04-19",
+          "detail": "Public comment period closed according to retrieved IAAC page."
+        }
+      ],
+      "procurement": "Official CanadaBuys index shows matching construction RFEOI, amended December 7, closing December 15, 2026. This is first-stage contractor expression of interest, not a final tender or award. Direct notice and official award not retrieved; no standalone equipment package verified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90327",
+        "https://canadabuys.canada.ca/en/tender-opportunities?page=%2C14%2C13%2C30&wbdisable=false",
+        "https://copilotbid.com/opportunities/canada/rfeoi-new-accommodation-classroom-and-range-upgrades-wrta--c8645cc0-ed1f-4409-a367-d2ccd77052aa"
+      ]
+    }
+  ]
+}
