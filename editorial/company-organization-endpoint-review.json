@@ -1,7 +1,7 @@
 {
   "status": "IDENTITY_AND_ENDPOINT_REVIEW_ONLY",
   "checked_on": "2026-12-13",
-  "notes": "These URLs are manually located employer web and career destinations, not approval for automated access or commercial reuse. Ontario-only filtering, source-level permission and adapter tests are required. Embassy corporate site requires JavaScript and its history content was not validated by the text reader; King career page is an application/contact page, not necessarily a job feed. Project references are dossier mentions, not automatic alias joins. Six additional entries have official-page search evidence. Null career URLs are unresolved; no automated permission inferred. December 13 follow-up distinguishes actual job search, landing pages, placeholder pages and directory-only corporate URLs. No automated collection approved.",
+  "notes": "These URLs are manually located employer web and career destinations, not approval for automated access or commercial reuse. Ontario-only filtering, source-level permission and adapter tests are required. Embassy corporate site requires JavaScript and its history content was not validated by the text reader; King career page is an application/contact page, not necessarily a job feed. Project references are dossier mentions, not automatic alias joins. Six additional entries have official-page search evidence. Null career URLs are unresolved; no automated permission inferred. December 13 follow-up distinguishes actual job search, landing pages, placeholder pages and directory-only corporate URLs. No automated collection approved. Further official employer page matches are review evidence only; sector-specific and shared group job boards do not establish unique corporate identity or complete coverage.",
   "organizations": [
     {
       "name": "Ford Motor Company of Canada",
@@ -186,6 +186,114 @@
       "careers": null,
       "evidence": "https://business.aurorachamber.on.ca/directory/Details/axiom-plastics-inc-1422053",
       "career_status": "UNRESOLVED",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "Wajax",
+      "project_reference": "C104",
+      "website": "https://www.wajax.com/careers/",
+      "careers": "https://www.wajax.com/careers/",
+      "evidence": "https://www.wajax.com/careers/",
+      "career_status": "OFFICIAL_CAREERS_LANDING",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "Algoma Steel",
+      "project_reference": "C104",
+      "website": "https://www.algoma.com/",
+      "careers": "https://www.algoma.com/about/working-at-algoma/",
+      "evidence": "https://www.algoma.com/about/working-at-algoma/",
+      "career_status": "OFFICIAL_CAREERS_LANDING",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "Stantec",
+      "project_reference": "C105; C058; C151",
+      "website": "https://www.stantec.com/en",
+      "careers": "https://stantec.jobs/locations/can/jobs/",
+      "evidence": "https://www.stantec.com/en/careers",
+      "career_status": "CANADA_JOB_SEARCH_ON_FILTER_REQUIRED",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "SGS Canada",
+      "project_reference": "C107",
+      "website": "https://www.sgs.com/en-ca/our-company/careers-at-sgs/job-opportunities?Location=Canada",
+      "careers": "https://www.sgs.com/en-ca/our-company/careers-at-sgs/job-opportunities?Location=Canada",
+      "evidence": "https://www.sgs.com/en-ca/our-company/careers-at-sgs/job-opportunities?Location=Canada",
+      "career_status": "CANADA_JOB_SEARCH_ON_FILTER_REQUIRED",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "Menkes",
+      "project_reference": "C108",
+      "website": "https://www.menkes.com/contact-us",
+      "careers": "https://www.menkes.com/about/careers",
+      "evidence": "https://www.menkes.com/about/careers",
+      "career_status": "OFFICIAL_CAREERS_LANDING",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "Modern Niagara",
+      "project_reference": "C121",
+      "website": "https://modernniagara.com/careers/",
+      "careers": "https://modernniagara.com/careers/",
+      "evidence": "https://modernniagara.com/careers/",
+      "career_status": "OFFICIAL_CAREERS_LANDING",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "PCL Constructors Canada",
+      "project_reference": "C126",
+      "website": "https://www.pcl.com/ca/en/careers/recruitment-fraud-notice",
+      "careers": "https://careers.pcl.com/",
+      "evidence": "https://careers.pcl.com/job/Oakville-Sustainability-Specialist-ON/1452366200/",
+      "career_status": "OFFICIAL_GROUP_JOB_BOARD_SEPARATE_LEGAL_ENTITIES",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "GHD",
+      "project_reference": "C144; C151",
+      "website": "https://www.ghd.com/en-ca",
+      "careers": "https://www.ghd.com/en-ca/careers",
+      "evidence": "https://www.ghd.com/en-ca/careers",
+      "career_status": "OFFICIAL_CAREERS_LANDING",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "Hatch",
+      "project_reference": "C170; C009",
+      "website": "https://jobs.hatch.com/go/infrastructure-jobs/2564600",
+      "careers": "https://jobs.hatch.com/go/infrastructure-jobs/2564600",
+      "evidence": "https://jobs.hatch.com/go/infrastructure-jobs/2564600",
+      "career_status": "OFFICIAL_SECTOR_SPECIFIC_JOB_BOARD_NOT_FULL_COVERAGE",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
       "access_status": "PENDING_VERIFICATION",
       "automated_collection_approved": false,
       "checked_on": "2026-12-13"
