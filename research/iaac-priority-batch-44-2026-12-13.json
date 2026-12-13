@@ -1,0 +1,111 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 44,
+  "scope": "Five unique IDs from original frozen 209 in-progress records, compared against consolidated register and batches 21–43. 207/209 screened, two unscreened, three earlier limited-source follow-ups remain.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "procurement_review_scope": "Regulatory classification only for defence-related infrastructure; procurement was not independently checked, and no open packages are claimed.",
+  "reconciliation": "No lifecycle IDs assigned. Private-register reconciliation and consolidated validation pending.",
+  "records": [
+    {
+      "iaac_id": "90720",
+      "owner": "Department of National Defence",
+      "baseline_status": "In progress",
+      "retrieved_registry_status": "In progress",
+      "research_status": "REGULATORY_SCREENED_ONLY",
+      "priority": "HOLD_REGULATORY_ONLY",
+      "publication": false,
+      "new_project_id": null,
+      "open_package_verified": false,
+      "milestones": [
+        {
+          "date": "2026-09-03",
+          "detail": "Consultation closed; determination pending."
+        }
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90720"
+      ]
+    },
+    {
+      "iaac_id": "90739",
+      "owner": "Department of National Defence",
+      "baseline_status": "In progress",
+      "retrieved_registry_status": "In progress",
+      "research_status": "REGULATORY_SCREENED_ONLY",
+      "priority": "HOLD_REGULATORY_ONLY",
+      "publication": false,
+      "new_project_id": null,
+      "open_package_verified": false,
+      "milestones": [
+        {
+          "date": "2026-11-24",
+          "detail": "Consultation reopened; deadline 2026-12-24."
+        }
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90739"
+      ]
+    },
+    {
+      "iaac_id": "89981",
+      "owner": "Department of National Defence",
+      "baseline_status": "In progress",
+      "retrieved_registry_status": "Completed",
+      "research_status": "REGULATORY_SCREENED_ONLY",
+      "priority": "HOLD_REGULATORY_ONLY",
+      "publication": false,
+      "new_project_id": null,
+      "open_package_verified": false,
+      "milestones": [
+        {
+          "date": "2026-10-06",
+          "detail": "Favourable environmental determination issued."
+        }
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89981"
+      ]
+    },
+    {
+      "iaac_id": "90599",
+      "owner": "Department of National Defence",
+      "baseline_status": "In progress",
+      "retrieved_registry_status": "In progress",
+      "research_status": "REGULATORY_SCREENED_ONLY",
+      "priority": "HOLD_REGULATORY_ONLY",
+      "publication": false,
+      "new_project_id": null,
+      "open_package_verified": false,
+      "milestones": [
+        {
+          "date": "2026-08-22",
+          "detail": "Consultation closed; determination pending."
+        }
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90599"
+      ]
+    },
+    {
+      "iaac_id": "90388",
+      "owner": "Department of National Defence",
+      "baseline_status": "In progress",
+      "retrieved_registry_status": "In progress",
+      "research_status": "REGULATORY_SCREENED_ONLY",
+      "priority": "HOLD_REGULATORY_ONLY",
+      "publication": false,
+      "new_project_id": null,
+      "open_package_verified": false,
+      "milestones": [
+        {
+          "date": "2026-05-11",
+          "detail": "Consultation extended to 2026-05-24; registry still in progress."
+        }
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90388"
+      ]
+    }
+  ]
+}
