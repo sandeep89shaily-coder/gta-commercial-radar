@@ -49,7 +49,10 @@ def table_parties(body):
                 yield name, "table:" + role.casefold()
 
 
-def build(master, briefs, dossiers):
+def build(master, briefs, dossiers, reviewed_mentions=()):
+    manual = {}
+    for mention in reviewed_mentions:
+        manual.setdefault(mention['dossier_id'], []).append(mention)
     candidates, documents = {}, []
     crosswalk = master.get("public_record_crosswalk", {})
     def add(name, role, doc):
@@ -87,6 +90,8 @@ def build(master, briefs, dossiers):
                 add(match.group(2), match.group(1).casefold(), doc)
         for name, role in table_parties(body):
             add(name, role, doc)
+        for mention in manual.get(rid, []):
+            add(mention['name'], 'reviewed_narrative:' + mention['role'], doc)
         documents.append(doc)
     linked = {d["project_id"] for d in documents if d.get("project_id")}
     project_review = [{"id":p["id"],"label":p["name"],"location":p.get("location"),
@@ -124,7 +129,9 @@ def extract(root=ROOT, today=None):
     master = json.loads((root/"editorial/lifecycle-master-register.json").read_text(encoding="utf-8"))
     rows = lifecycle_items(project_rows(feed,today,root/"editorial/project_archive"))
     dossiers = load_dossiers(root/"website",linked_root=root/"website",today=today)
-    return build(master,rows,dossiers)
+    review_path = root/'editorial/company-dossier-party-review.json'
+    mentions = json.loads(review_path.read_text(encoding='utf-8'))['mentions'] if review_path.is_file() else []
+    return build(master,rows,dossiers,mentions)
 
 def main():
     p = argparse.ArgumentParser()
