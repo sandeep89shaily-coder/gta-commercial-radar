@@ -40,7 +40,7 @@ def partial_collection_usable(exit_code, diagnostics):
             and type(c.get("projects")) is int and c["projects"] > 0)
 
 
-def stages(workspace, results, *, industrial_limit=10, skip_collection=False, allow_paid=True):
+def stages(workspace, results, *, industrial_limit=10, skip_collection=False, allow_paid=True, official_inventories=False):
     ws, out = str(workspace), str(results)
     paid = allow_paid and not skip_collection
     # A source fetch is allowed only within a true operator-initiated
@@ -101,6 +101,9 @@ def stages(workspace, results, *, industrial_limit=10, skip_collection=False, al
          (["--paid", "--max-projects", "10"] if paid else []),
          False),
     ]
+    if official_inventories and not skip_collection:
+        base.insert(-1, ("official_lifecycle_inventories",
+            ["gta_official_lifecycle_inventories.py", "--results", str(results / "MONDAY_FULL_RADAR")], False))
     if skip_collection:
         # Historical-only review must never fetch live announcement feeds.
         base = [stage for stage in base[1:]
@@ -111,7 +114,7 @@ def stages(workspace, results, *, industrial_limit=10, skip_collection=False, al
 
 
 def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
-            runner=None, allow_paid=True, package_pilot=False, tavily_enabled=True):
+            runner=None, allow_paid=True, package_pilot=False, tavily_enabled=True, official_inventories=False):
     if not 0 <= int(industrial_limit) <= 10:
         raise ValueError("industrial_limit must be between 0 and 10")
     ws = Path(find_workspace(workspace))
@@ -317,7 +320,8 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
 
     for name, args, critical in stages(
             ws, results, industrial_limit=industrial_limit,
-            skip_collection=skip_collection, allow_paid=allow_paid):
+            skip_collection=skip_collection, allow_paid=allow_paid,
+            official_inventories=official_inventories):
         log = logs / (name + ".log")
         cmd = [sys.executable, str(ROOT / args[0]), *args[1:]]
         # The independent, zero-paid official announcement and FedDev lanes
@@ -1677,11 +1681,13 @@ def main():
     parser.add_argument("--no-tavily", action="store_true", help="Disable optional Tavily search")
     parser.add_argument("--package-pilot", action="store_true",
                         help="Build the private ten-project equipment and HVAC worklist")
+    parser.add_argument("--official-inventories", action="store_true",
+                        help="Opt-in five-source inventory research pilot; no publication")
     args = parser.parse_args()
     try:
         return execute(args.workspace, industrial_limit=args.industrial_limit,
                        skip_collection=args.skip_collection, allow_paid=args.paid_ai,
-                       package_pilot=args.package_pilot,
+                       package_pilot=args.package_pilot, official_inventories=args.official_inventories,
                        tavily_enabled=not (args.no_paid_ai or args.no_tavily))
     except (OSError, ValueError, FileNotFoundError) as exc:
         print("Cannot start Radar: " + type(exc).__name__ + ": " + str(exc))
