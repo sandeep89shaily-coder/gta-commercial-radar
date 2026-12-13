@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-13",
+  "method": "Original factual paraphrases from official IAAC assessment records and OEB application page reviewed December 13, 2026. No copied documents or graphics.",
+  "observations": [
+    {
+      "record_id": "lifecycle:LC-342",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/89406?culture=en-CA",
+      "source_date": "2025-04-01",
+      "reviewed_factual_summary": "Proposed replacement water treatment plant, 90 m raw-water intake, new low-lift pumping station, approximately 100 m3 reservoir and roughly 1.3 km each of water and sewer extensions. Additional booster and sewage pumping stations and existing watermain replacement are included in the proposal.",
+      "limitation": "No verified current tender, award, budget or construction date. Related standpipe assessment 84335 is a separate earlier scope; avoid double counting any shared components.",
+      "additional_source_url": null,
+      "timeline": "April 1, 2025: consultation notice; May 1, 2025: comment deadline. Registry page reviewed December 13, 2026 still lists assessment in progress. No later determination established."
+    },
+    {
+      "record_id": "lifecycle:LC-343",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/87224",
+      "source_date": "2024-01-18",
+      "reviewed_factual_summary": "Replacement potable-water system to address capacity and ageing equipment at the 1992 plant. Three new groundwater wells are identified, including two production wells and a backup. Groundwater monitoring and classification affect treatment design; the registry does not establish final equipment selection.",
+      "limitation": "No verified open tender, final treatment technology, capital budget or construction award.",
+      "additional_source_url": null,
+      "timeline": "2019: hydrogeological study assessed well yields. January 18, 2024: assessment consultation notice. Registry page remains in progress at review; later award not verified."
+    },
+    {
+      "record_id": "lifecycle:LC-344",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90878",
+      "source_date": "2026-12-06",
+      "reviewed_factual_summary": "Relocation of ageing 115 kV single-circuit transmission infrastructure. The broader registry describes about 25 km; the OEB application describes approximately 21 km, including 18 km on federal land. These scope figures are not additive. The DND component received a favourable determination; AECL component consultation closed December 6.",
+      "limitation": "No final OEB approval, complete environmental clearance, open supplier package or construction award independently established. Federal assessments 90695 and 90878 refer to related portions of one corridor project.",
+      "additional_source_url": "https://www.oeb.ca/applications/applications-oeb/current-major-applications/eb-2026-0112",
+      "timeline": "August 11, 2026: DND assessment consultation. October 15: favourable DND determination. November 6: AECL consultation notice. December 6: AECL consultation closed; determination pending on registry. OEB application EB-2026-0112 seeks leave to construct; final decision not established."
+    }
+  ]
+}
