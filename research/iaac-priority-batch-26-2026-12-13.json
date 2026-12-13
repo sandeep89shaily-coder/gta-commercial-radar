@@ -1,0 +1,196 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 26,
+  "scope": "Programmatically checked five distinct primary IDs against frozen CSV and prior 126 primary IDs; original in-progress 209, previous 117 reviewed, now 122 reviewed, 87 remaining. Total primary IDs 131.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "No new lifecycle IDs. Contractor award, funding contributions and parent project cancellation distinguished from active procurement. Private aliases and existing lifecycle matching pending.",
+  "records": [
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "87284",
+      "name": "Construction of Eight Apartment Buildings - CFB Borden",
+      "owner": "Canadian Forces Housing Agency / DND",
+      "location": "Borden, Ontario",
+      "baseline_updated_at": "2024-02-01",
+      "priority": "AWARD_TRACKING",
+      "scope": "Eight six-unit residential buildings, 48 units, associated parking, storage and utility connections; proposed housing area approximately 1.1 ha. Distinct from broader 120-unit housing announcement.",
+      "milestones": [
+        {
+          "date": "2024-02-01",
+          "detail": "Environmental consultation notice."
+        },
+        {
+          "date": "2025-12",
+          "detail": "DND confirms CAD 25.6 million construction contract awarded to Quad Pro Construction Inc."
+        },
+        {
+          "date": "2026-04-13",
+          "detail": "DND parliamentary briefing confirms award."
+        },
+        {
+          "date": "2026-10-05",
+          "detail": "DND favourable determination posted."
+        }
+      ],
+      "procurement": "Prime construction awarded; do not advertise as open. Verify remaining HVAC, plumbing, electrical, envelope, finishing and site servicing packages with contractor. No subcontract availability or current construction schedule verified.",
+      "award": {
+        "contractor": "Quad Pro Construction Inc.",
+        "value_cad": 25600000,
+        "award_date": "2025-12",
+        "basis": "DND parliamentary briefing; award value, not whole housing program budget"
+      },
+      "supplier_contact": "info@quad-pro.ca; 289-597-0173 (contractor general office, not project buyer)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/87284",
+        "https://www.canada.ca/en/department-national-defence/corporate/reports-publications/proactive-disclosure/2026/house-standing-committe-public-account-pacp.html",
+        "https://quad-pro.ca/contact-us/",
+        "https://www.canada.ca/en/department-national-defence/news/2025/01/minister-blair-announces-construction-of-668-new-residential-housing-units-for-canadian-armed-forces-members-and-tours-new-350-room-facility-at-cfb.html"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "82816",
+      "name": "Neskantaga Community Recreation Centre",
+      "owner": "Neskantaga First Nation",
+      "location": "Neskantaga First Nation, Ontario",
+      "baseline_updated_at": "2021-07-23",
+      "priority": "FUNDED_DEVELOPMENT_MONITOR",
+      "scope": "Renovate existing arena; accessible 2,400 sq ft addition, washrooms, water and sewer connections, insulation and change rooms, roof repairs and 34,400 sq ft exterior shell liner; recreational equipment.",
+      "milestones": [
+        {
+          "date": "2021-03-19",
+          "detail": "Joint federal/provincial announcement identifies renovation project among seven funded initiatives; individual allocation not verified in retrieved source."
+        },
+        {
+          "date": "2021-07-23",
+          "detail": "Assessment notice."
+        },
+        {
+          "date": "2021-08-22",
+          "detail": "Public comment period closed; retrieved registry remains in progress."
+        }
+      ],
+      "procurement": "No matching current construction tender, award or current schedule verified. Distinguish separate interim water system procurement and 2008 recreation project. Potential renovation trades and gym equipment subject to confirmation.",
+      "regulatory_contact": "Meng Koh, historical registry officer; meng.koh@infc.gc.ca; 343-551-0418; current role unverified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/82816",
+        "https://news.ontario.ca/en/release/60820/canada_and_ontario_invest_in_accessible_sport_recreation_and_cultural_facilities_in_northern_ontario",
+        "https://news.ontario.ca/en/backgrounder/60819/canada_and_ontario_invest_in_accessible_sport_recreation_and_cultural_facilities_in_northern_ontario"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "84477",
+      "name": "Big Grassy First Nation Cultural Space Building",
+      "owner": "Big Grassy First Nation",
+      "location": "Northwestern Ontario",
+      "baseline_updated_at": "2023-05-02",
+      "priority": "FUNDED_DEVELOPMENT_MONITOR",
+      "scope": "Proposed approximately 376.7 m2 wood-framed community cultural facility. Potential building, mechanical, electrical and finishing scope; specific specifications not established. No sensitive facility location or security configuration included.",
+      "milestones": [
+        {
+          "date": "2022-12-21",
+          "detail": "CIRNAC announces CAD 1.8 million contribution for cultural space building; not necessarily total capital cost."
+        },
+        {
+          "date": "2023-04-04",
+          "detail": "Federal assessment consultation notice."
+        },
+        {
+          "date": "2023-05-15",
+          "detail": "Comments closed; retrieved registry remains in progress."
+        }
+      ],
+      "procurement": "No current construction award or open tender verified. Separate named building assessment 88839 and subdivision 90177 must be reconciled with owner before counting; do not assume distinct or duplicate facilities.",
+      "regulatory_contact": "csicp-pecca@sac-isc.gc.ca; 1-800-567-9604 (program inquiries only)",
+      "related_assessment_ids": [
+        "88839",
+        "90177"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84477",
+        "https://www.canada.ca/en/crown-indigenous-relations-northern-affairs/news/2022/12/canada-and-the-big-grassy-first-nation-partner-to-launch-the-big-grassy-first-nation-cultural-space-and-shelter-building-project.html",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88839?culture=en-CA"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "84346",
+      "name": "Habitat Improvements on Lake Scugog - Fisheries Offset Plan",
+      "owner": "Kawartha Conservation / Township of Scugog",
+      "location": "Lake Scugog, Port Perry",
+      "baseline_updated_at": "2023-02-22",
+      "priority": "HOLD_PARENT_PROJECT_CANCELLED",
+      "scope": "Historical fisheries offset plan includes expanding three spawning shoals (756.5 m2 total) and approximately 14 brush bundles, supporting Lake Scugog Enhancement Project.",
+      "milestones": [
+        {
+          "date": "2023-02-22",
+          "detail": "Original baseline record."
+        },
+        {
+          "date": "2024-12-03",
+          "detail": "Council unanimously decides not to proceed with parent Lake Scugog Enhancement Project."
+        },
+        {
+          "date": "2024-12-05",
+          "detail": "Official township announcement states historical estimated cost grew from CAD 2m to CAD 8.21m and directs alternative stormwater investigation."
+        }
+      ],
+      "procurement": "Do not market historical parent project or offset works as available. Cancellation of parent verified; separate offset assessment disposition not established. Future Baagwating stormwater alternative requires independent research; no current open tender established.",
+      "public_contact": "mail@scugog.ca; 905-985-7346 (township general office)",
+      "related_assessment_ids": [
+        "84098"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84346",
+        "https://www.scugog.ca/news/posts/scugog-council-decides-not-to-proceed-with-the-lake-scugog-enhancement-project-due-to-ballooning-costs-and-risks/",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?projDocs=84098"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "84402",
+      "name": "Conlins Road Stormwater Management Facility Outfall Restoration",
+      "owner": "City of Toronto",
+      "location": "Rouge National Urban Park, Toronto",
+      "baseline_updated_at": "2023-03-10",
+      "priority": "CIVIL_INFRASTRUCTURE_MONITOR",
+      "scope": "Rehabilitate failing corrugated steel outlet culvert using structural spray lining; approximately 50 m downstream channel, energy-dissipating drop structure, armoured pool and habitat restoration.",
+      "milestones": [
+        {
+          "date": "2023-03-10",
+          "detail": "Parks Canada consultation notice."
+        },
+        {
+          "date": "2023-04-09",
+          "detail": "Comment period closed; retrieved registry remains in progress."
+        }
+      ],
+      "procurement": "No matching public award, open bid, budget or current completion verified. Monitor structural lining, erosion protection and stream restoration. Nearby Morningside Creek assessment 84403 not automatically same contract.",
+      "regulatory_contact": "rouge@pc.gc.ca; 416-264-2020 (Parks Canada environmental contact)",
+      "related_assessment_ids": [
+        "84403"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84402",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?projDocs=84402"
+      ]
+    }
+  ]
+}
