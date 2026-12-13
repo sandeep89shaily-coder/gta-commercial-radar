@@ -1,5 +1,5 @@
 import unittest
-from gta_lifecycle_organization_registry import build
+from gta_lifecycle_organization_registry import build, identity_review
 
 class RegistryTests(unittest.TestCase):
     def test_identity_and_document_links(self):
@@ -45,6 +45,21 @@ class RegistryTests(unittest.TestCase):
                          {"Builder Ltd / Engineer Inc", "Operator Ltd"})
         self.assertTrue(all(r["access_status"] == "PENDING_VERIFICATION"
                             for r in result["organizations"]))
+
+    def test_alias_review_preserves_identities_and_access_gate(self):
+        rows = [{"id":str(i), "company":name} for i, name in enumerate(
+            ["Example Inc.", "Example Ltd", "Example Canada Ltd", "Example / Partner JV"])]
+        report = identity_review(build({"projects":[]}, rows, []), [
+            {"name":"Example Ltd", "website":"https://example.com",
+             "automated_collection_approved":False},
+            {"name":"Example Group", "website":"https://example.com"}])
+        self.assertEqual(report["counts"]["candidate_labels"], 4)
+        self.assertEqual(report["counts"]["possible_alias_groups"], 1)
+        self.assertEqual(report["possible_alias_groups"][0]["labels"], ["Example Inc.", "Example Ltd"])
+        self.assertEqual(report["counts"]["exact_labels_with_manual_endpoint_review"], 1)
+        self.assertEqual(report["counts"]["unmatched_endpoint_reviews"], 1)
+        self.assertEqual(report["counts"]["automated_sources_approved"], 0)
+        self.assertTrue(all(x["official_website"] is None for x in report["organizations"]))
 
 if __name__=="__main__":
     unittest.main()
