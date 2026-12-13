@@ -7,8 +7,8 @@ from urllib.request import Request,build_opener,HTTPRedirectHandler
 ROOT=Path(__file__).resolve().parent
 BASE="https://maps-cartes.services.geo.ca/server_serveur/rest/services/IAAC/assessment_inventory_en/MapServer"
 LAYERS={0:"Completed",1:"In progress",2:"Terminated"}
-REQUIRED={"projectID","titleEN","provinceEN","statusEN"}
-OPTIONAL={"locNameEN","typeEN","postDate","RAsEN","descEN","proponentEN","URL_e"}
+REQUIRED={"project_id","project_name_en","province_codes","project_state_en"}
+OPTIONAL={"project_cat_en","proponent_en","location_en","responsible_authority_en","project_url_en","start_date","location_type_en","coordinates","latitude","longitude","updated_at","description_en"}
 CATALOGUE="https://open.canada.ca/data/en/dataset/f4c51eaa-a6ca-48b9-a1fc-b0651da20509"
 def allowed(url):
     p=urlsplit(url)
@@ -37,7 +37,7 @@ def collect_layer(layer,fetch):
     fields={x["name"]:x["type"] for x in meta["fields"]}
     if not REQUIRED<=fields.keys():raise ValueError("Unverified IAAC field schema; missing: "+", ".join(sorted(REQUIRED-fields.keys())))
     oid=[k for k,v in fields.items() if v=="esriFieldTypeOID"]
-    if len(oid)!=1 or meta.get("uniqueIdInfo",{}).get("OIDFieldContainsHashValue"):raise ValueError("Unsupported object identifier")
+    if len(oid)!=1 or (meta.get("uniqueIdInfo") or {}).get("OIDFieldContainsHashValue"):raise ValueError("Unsupported object identifier")
     oid=oid[0]
     selected=sorted((REQUIRED|OPTIONAL)&fields.keys()|{oid})
     q=url+"/query"
@@ -56,10 +56,15 @@ def collect_layer(layer,fetch):
         if len(attrs)!=len(subset) or {r.get(oid) for r in attrs}!=set(subset):raise ValueError("Incomplete feature batch")
         for r in attrs:
             if not REQUIRED<=r.keys():raise ValueError("Missing project attribute")
-            if not re.search(r"\b(?:Ontario|ON)\b",str(r.get("provinceEN") or ""),re.I):continue
-            pid=str(r["projectID"] or "").strip()
-            if not re.fullmatch(r"\d+",pid) or not str(r["titleEN"] or "").strip():raise ValueError("Invalid Ontario project identity")
-            rows.append(dict({k:r.get(k) for k in selected if k!=oid},layer=layer,layer_name=LAYERS[layer],registry_url="https://iaac-aeic.gc.ca/050/evaluations/proj/"+pid))
+            if not re.search(r"\b(?:Ontario|ON)\b",str(r.get("province_codes") or ""),re.I):continue
+            pid=str(r["project_id"] or "").strip()
+            if not pid or len(pid)>16 or not str(r["project_name_en"] or "").strip():raise ValueError("Invalid Ontario project identity")
+            # Preserve official URL verbatim; do not assume all registry IDs are numeric.
+            source_url=str(r.get("project_url_en") or "").strip()
+            parsed=urlsplit(source_url)
+            trusted=parsed.scheme=="https" and parsed.hostname in {"iaac-aeic.gc.ca","www.iaac-aeic.gc.ca","ceaa-acee.gc.ca","www.ceaa-acee.gc.ca"} and not parsed.username and not parsed.password and parsed.port in {None,443}
+            registry_url=source_url if trusted else ("https://iaac-aeic.gc.ca/050/evaluations/proj/"+pid if re.fullmatch(r"\d+",pid) else None)
+            rows.append(dict({k:r.get(k) for k in selected if k!=oid},project_id=pid,layer=layer,layer_name=LAYERS[layer],registry_url=registry_url))
     after=checked(fetch(q,{"where":"1=1","returnIdsOnly":"true"})).get("objectIds")
     if not isinstance(after,list) or len(after)!=len(ids) or set(after)!=set(ids):raise ValueError("Inventory changed during retrieval")
     return rows,{"status":"ALL_ENUMERATED_IDS_FETCHED","enumerated_records":len(ids),"ontario_records":len(rows),"fields":selected}
@@ -83,7 +88,7 @@ def run(results,*,fetch=request,day=None):
             rows,info=collect_layer(layer,observed_fetch)
             status["layers"][str(layer)]=info
             for r in rows:
-                grouped.setdefault(str(r["projectID"]),[]).append(r)
+                grouped.setdefault(str(r["project_id"]),[]).append(r)
         except Exception as exc:
             status["layers"][str(layer)]={"status":"HELD","error_type":type(exc).__name__,"error_message":str(exc)[:1000]}
     out=root/"GTA_RADAR_IAAC_LIVE_STATUS.json"
