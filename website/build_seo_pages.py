@@ -445,9 +445,10 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
         freshness = (f' data-publication-kind="{esc(event["kind"])}" data-publication-at="{esc(event["published_at"])}"' if event else "")
         change = (f'<p class="lc-change"><strong>What changed:</strong> {esc(event["summary"])} · Published <time datetime="{esc(event["published_at"])}">{esc(event["published_at"][:10])}</time></p>' if event else "")
         dossier = linked_dossiers.get(r["id"])
+        detailed_attr = ' data-detailed="true"' if dossier else ""
         detail_link = (f'<p class="lc-change"><strong>Detailed investigation {esc(dossier["id"])}:</strong> {esc(dossier["summary"])} <a href="/{esc(dossier["path"])}">Read detailed research</a></p>' if dossier else "")
         search = " ".join([pid] + [str(r.get(k,"")) for k in ("company","title","city","scope","equipment_quantity_summary","supplier_follow_up","address")] + ([dossier["id"], dossier["markdown"]] if dossier else []))
-        return (f'<article class="lc-card" data-kind="published" data-project-id="{esc(pid)}" data-industry="{esc(lifecycle_industry(r))}" data-location="{esc(r["city"])}" data-stage="{esc(lifecycle_stage(r))}"'
+        return (f'<article class="lc-card" data-kind="published"{detailed_attr} data-project-id="{esc(pid)}" data-industry="{esc(lifecycle_industry(r))}" data-location="{esc(r["city"])}" data-stage="{esc(lifecycle_stage(r))}"'
                 f' data-date="{esc(r["source_date"])}" data-name="{esc(r["company"])}" data-value="{v if v is not None else -1}" data-search="{esc(search)}" data-href="{esc(href)}"{coord}{freshness}>'
                 f'<div class="lc-card-top"><time datetime="{esc(r["source_date"])}">{esc(r["source_date"])}</time><span class="lc-chip">{esc(lifecycle_stage(r))}</span></div>'
                 f'<h3>{link(project_path(r),r["company"])}</h3><p class="lc-card-title">{esc(r["title"])}</p>'
@@ -581,7 +582,7 @@ def generate(out, today=None):
         tracking, lifecycle_rows, ROOT.parent / "editorial/lifecycle-master-register.json")
     publication_events = lifecycle_publication_events(ROOT / "data/lifecycle-publication-events.json", lifecycle_items(lifecycle_rows), public_ids)
     (out / "lifecycle-publication-events.json").write_text(json.dumps(list(publication_events.values()), ensure_ascii=False), encoding="utf-8")
-    dossiers = load_dossiers()
+    dossiers = load_dossiers(linked_root=ROOT, today=today)
     linked_dossiers = {r["record_id"]: r for r in dossiers if r.get("record_id")}
     published_records = {r["id"] for r in lifecycle_items(lifecycle_rows)}
     for record_id, dossier in linked_dossiers.items():

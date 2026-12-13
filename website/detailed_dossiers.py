@@ -1,4 +1,5 @@
 """Format the already-public C001-C050 dossiers and expose their directory metadata."""
+import datetime as dt
 import html
 import json
 import re
@@ -74,7 +75,7 @@ def render_lines(lines):
     return ''.join(out)
 
 
-def load_dossiers(root=ROOT):
+def load_dossiers(root=ROOT, *, linked_root=None, today=None):
     index = root / "original-50-projects.html"
     if not index.is_file():
         return []
@@ -113,7 +114,7 @@ def load_dossiers(root=ROOT):
     if len(result) != 100 or len({r["id"] for r in result}) != 100:
         raise ValueError("Expected 100 distinct approved dossiers")
     # Explicitly curated, identity-linked research; never render raw internal dossiers.
-    approved = root / "data/linked-detailed-dossiers.json"
+    approved = (linked_root if linked_root is not None else root) / "data/linked-detailed-dossiers.json"
     if approved.is_file():
         linked = json.loads(approved.read_text(encoding="utf-8"))
         ids = [r["id"] for r in linked]
@@ -123,7 +124,7 @@ def load_dossiers(root=ROOT):
         for row in linked:
             if not re.fullmatch(r"C\d{3}", row["id"]) or row["path"] != "detailed-projects/" + row["id"].lower() + ".html" or not re.fullmatch(r"LC-\d{3}", row["lc_id"]):
                 raise ValueError("Invalid linked detailed research")
-        result.extend(linked)
+        result.extend(r for r in linked if today is None or dt.date.fromisoformat(r["published_on"]) <= today)
     return result
 
 
