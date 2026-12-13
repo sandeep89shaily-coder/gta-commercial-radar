@@ -12,7 +12,7 @@ from xml.etree.ElementTree import Element, SubElement, ElementTree
 from validate_public_feed import validate_publication, select_live_rows
 from evergreen_guides import GUIDES
 from project_archive import project_rows
-from detailed_dossiers import load_dossiers, render_profile, render_card, load_existing_updates, sections, render_lines
+from detailed_dossiers import load_dossiers, render_profile, render_card, load_existing_updates, sections as dossier_sections, render_lines as dossier_render_lines
 
 ROOT = Path(__file__).resolve().parent
 BASE = "https://comintel.ca/"
@@ -625,7 +625,7 @@ def generate(out, today=None):
             body = lifecycle_profile(r, lifecycle_contact_ids)
             update = iaac_existing_updates.get(r["id"])
             if update:
-                body += ('<section class="seo-card"><h2>IAAC research update — ' + esc(update["review_date"]) + '</h2><p>' + esc(update["source_basis"]) + '</p>' + ''.join('<h3>' + esc(heading) + '</h3>' + render_lines(lines) for heading, lines in sections(update["markdown"])) + '</section>')
+                body += ('<section class="seo-card"><h2>IAAC research update — ' + esc(update["review_date"]) + '</h2><p>' + esc(update["source_basis"]) + '</p>' + ''.join('<h3>' + esc(heading) + '</h3>' + dossier_render_lines(lines) for heading, lines in dossier_sections(update["markdown"])) + '</section>')
             event = publication_events.get(r["id"])
             if event:
                 body += (f'<section class="seo-card lc-change"><h2>What changed</h2><p>{esc(event["summary"])}</p>'
