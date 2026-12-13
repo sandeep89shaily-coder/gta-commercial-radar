@@ -1,0 +1,180 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 21,
+  "scope": "Five primary IDs from user-uploaded Ontario 1324-record CSV; none in the previous 100 primary IDs. Baseline exactly 209 distinct in-progress assessments, 91 previously investigated, 96 after this batch, 113 remaining. Current status changes do not alter frozen baseline denominator.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "No new lifecycle IDs. Separate assessment identities do not establish separate purchasing packages. Accessible-register and private alias checks still required. Indexed source conflicts documented.",
+  "records": [
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "90759",
+      "name": "Parking Lot Repaving at LCD Ajax",
+      "owner": "Canada Post Corporation",
+      "location": "265 Harwood Avenue North, Ajax",
+      "baseline_updated_at": "2026-09-10",
+      "priority": "AWARD_TRACKING",
+      "scope": "Approx. 4,750 m² asphalt rehabilitation with base preparation, compaction, grading and pavement markings within existing footprint.",
+      "milestones": [
+        {
+          "date": "2026-09-10",
+          "detail": "Notice of intent."
+        },
+        {
+          "date": "2026-10-10",
+          "detail": "Public comments due; not a bid deadline."
+        },
+        {
+          "date": "2026-10-13",
+          "detail": "Newer official French registry index lists completed assessment; older English project page still in progress; exact determination not retrieved."
+        }
+      ],
+      "procurement": "Search of public postings did not verify a matching open tender or award. Canada Post uses its goods/services procurement portal and Ariba. Check bundled paving programs before assigning project identity.",
+      "regulatory_contact": "IAA_LEI@canadapost.postescanada.ca",
+      "supplier_route": "https://www.canadapost-postescanada.ca/cpc/en/our-company/contracts-for-your-business/goods-and-services-contracts.page",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90759",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?activeProjects=true&culture=fr-CA&document_type=project",
+        "https://www.canadapost-postescanada.ca/cpc/en/our-company/contracts-for-your-business/goods-and-services-contracts.page"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "90736",
+      "name": "Parking Lot Repaving at Postal Station Pickering",
+      "owner": "Canada Post Corporation",
+      "location": "1740 Kingston Road East, Pickering",
+      "baseline_updated_at": "2026-09-01",
+      "priority": "AWARD_TRACKING",
+      "scope": "Approx. 1,662 m² asphalt replacement, markings and related rehabilitation within existing paved area.",
+      "milestones": [
+        {
+          "date": "2026-09-01",
+          "detail": "Notice of intent."
+        },
+        {
+          "date": "2026-10-01",
+          "detail": "Comment deadline, not a tender deadline."
+        },
+        {
+          "date": "2026-09-30",
+          "detail": "Official index lists completed in one cached result and in progress in another; exact decision not retrieved."
+        }
+      ],
+      "procurement": "No verified open package or award; distinguish municipal Pickering paving tenders from Canada Post. Possible common multi-site purchasing, not confirmed.",
+      "regulatory_contact": "IAA_LEI@canadapost.postescanada.ca",
+      "supplier_route": "https://www.canadapost-postescanada.ca/cpc/en/our-company/contracts-for-your-business/goods-and-services-contracts.page",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90736",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90736/document/167733",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?culture=fr-CA&search=&showMap=true&wbdisable=false",
+        "https://www.canadapost-postescanada.ca/cpc/en/our-company/contracts-for-your-business/goods-and-services-contracts.page"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "90734",
+      "name": "Parking Lot Repaving at Delivery Depot Etobicoke",
+      "owner": "Canada Post Corporation",
+      "location": "145 The West Mall, Etobicoke",
+      "baseline_updated_at": "2026-09-01",
+      "priority": "AWARD_TRACKING",
+      "scope": "Approx. 6,400 m² existing depot parking area rehabilitation and repaving. Detailed pavement specifications not retrieved.",
+      "milestones": [
+        {
+          "date": "2026-09-30",
+          "detail": "Newer official index lists assessment completed; exact determination not retrieved."
+        }
+      ],
+      "procurement": "No verified matching open tender or award. Different assessment 90376 concerns a separately named Etobicoke mail facility; confirm precise site and purchasing scope before treating as separate contract. 90376 received favourable determination May 15, 2026.",
+      "regulatory_contact": "IAA_LEI@canadapost.postescanada.ca",
+      "supplier_route": "https://www.canadapost-postescanada.ca/cpc/en/our-company/contracts-for-your-business/goods-and-services-contracts.page",
+      "related_assessment_ids": [
+        "90376"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90734?culture=fr-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?culture=fr-CA&search=",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90376",
+        "https://www.canadapost-postescanada.ca/cpc/en/our-company/contracts-for-your-business/goods-and-services-contracts.page"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "90740",
+      "name": "Bruce Peninsula National Park Hydro Corridor Maintenance",
+      "owner": "Parks Canada",
+      "location": "Bruce Peninsula National Park",
+      "baseline_updated_at": "2026-09-02",
+      "priority": "MAINTENANCE_MONITOR",
+      "scope": "Approximately 3.5 km of utility corridor vegetation management and improved maintenance access. Multi-year work proposed beginning fall 2026 subject to habitat timing; this is maintenance, not new power infrastructure construction.",
+      "milestones": [
+        {
+          "date": "2026-09-02",
+          "detail": "Assessment consultation notice."
+        },
+        {
+          "date": "2026-10-02",
+          "detail": "Comment deadline. Retrieved project and newer index still in progress; no later decision verified."
+        }
+      ],
+      "procurement": "No matching tender or contractor verified. Monitor authorized vegetation management and arborist packages; in-house delivery remains possible.",
+      "regulatory_contact": "pc.bruce-fathomfive.pc@canada.ca",
+      "public_project_phone": "519-596-2233",
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90740?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/document/167770?culture=en-CA",
+        "https://canadabuys.canada.ca/en/tender-opportunities"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "90516",
+      "name": "Flowerpot Marl Bed Trail Restoration",
+      "owner": "Parks Canada",
+      "location": "Fathom Five National Marine Park",
+      "baseline_updated_at": "2026-09-02",
+      "priority": "LOW_VALUE_CONTEXT",
+      "scope": "Permanent trail closure and passive natural recovery; remove about 90 m of boardwalk, three trail signs and distance markers using manual methods and limited disturbance. Not new trail construction.",
+      "milestones": [
+        {
+          "date": "2026-06-03",
+          "detail": "Public consultation opened."
+        },
+        {
+          "date": "2026-07-03",
+          "detail": "Comments closed."
+        },
+        {
+          "date": "2026-11-13",
+          "detail": "Newer indexed official project page reports favourable determination; older cached page in progress; direct decision document inaccessible."
+        }
+      ],
+      "procurement": "No verified external contract, budget or open bid. Low commercial priority due to small scope and potential in-house delivery.",
+      "regulatory_contact": "pc.bruce-fathomfive.pc@canada.ca",
+      "public_project_phone": "519-596-2233",
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90516?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90516/document/168393",
+        "https://parks.canada.ca/pn-np/~/~/link.aspx?_id=5C289728A8984D268202E2651A771E78&_z=z"
+      ]
+    }
+  ]
+}
