@@ -1,0 +1,11 @@
+# C110 — National Dry Beverages Toronto expansion
+LC-242; cutoff Dec13 2026.
+## Timeline and capital
+April14 2026 first EDGE recipient, CAD18.1m construction investment, 62000 sqft addition to approximately113000 sqft, 20 new jobs nearly40% workforce increase. Aug27 city confirms site plan approved, permits obtained, servicing complete and foundations nearly complete. No later milestone verified. EDGE tax increment equivalent grant over five years, program enhanced from60 to100% municipal increment for eligible applications by Dec31 2027; project-specific grant amount unknown. Actual expenditure unknown. https://www.toronto.ca/news/city-of-toronto-announces-first-recipient-of-edge-incentive-funding-reinforcing-support-for-manufacturing-in-toronto/ https://www.toronto.ca/news/city-of-toronto-marks-construction-milestone-for-first-project-approved-under-edge-incentive-program/
+## Engineering
+24–30 Arrow Road, two-storey industrial and office addition, Tacoma Engineers reported designer, loading docks, mezzanines, freezer/cooler rooms, explosion-proof alcohol concentrate rooms, retail storefront. https://www.connectcre.ca/stories/national-dry-starts-18-1m-toronto-plant-expansion/
+Simultaneous 24/7 aluminum can and glass bottling lines. Existing flash pasteurizer, labeling and packaging, SQF certification, CFIA/FDA regulated. https://www.nationaldry.ca/ Existing equipment not new awards.
+## Contacts
+Alice Chan managing director; Dave Watson VP Operations, Dave@nationaldry.ca, 4167428760 ext312, fax4167422008, 30 Arrow Road Toronto M9M2L7. Owner contact verified, procurement authority not confirmed.
+## Commercial
+Prospective refrigeration, insulated rooms, hazardous-area electrical, ventilation, conveyors, fillers, packaging automation, sanitation, process piping, compressed air, commissioning and maintenance. No confirmed open RFQ, equipment quantities/models, contractor, award values or purchasing dates. Earlier municipal implementation report cites 45000 sqft expansion; latest official 62000 sqft takes precedence, scope discrepancy unresolved. https://www.toronto.ca/legdocs/mmis/2026/ec/bgrd/backgroundfile-286575.pdf#page=6. Targeted verification next. No outreach or deployment.
