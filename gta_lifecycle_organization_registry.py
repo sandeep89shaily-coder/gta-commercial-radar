@@ -197,7 +197,18 @@ def main():
     from gta_company_endpoint_discovery import write as write_discovery
     directory_path = args.results / "COMPANY_LICENSED_DIRECTORY_EVIDENCE.json"
     directory_rows = json.loads(directory_path.read_text(encoding="utf-8"))["organizations"] if directory_path.is_file() else []
-    from gta_company_wikidata import refresh, read
+    from gta_company_wikidata import refresh, read, save
+    # Reuse screened pilot cache on desktop; preserve newer local observations.
+    seed_path = args.root / 'editorial/company-wikidata-cache-seed.json'
+    cache_path = args.results / 'COMPANY_WIKIDATA_CACHE.json'
+    seed = read(seed_path, {})
+    local = read(cache_path, {})
+    merged = dict(local)
+    for name, entry in seed.items():
+        if name not in local or entry['checked'] > local[name].get('checked', ''):
+            merged[name] = entry
+    if merged != local:
+        save(cache_path, merged)
     approved_path = args.root / "editorial/company-public-directory-names.json"
     approved_names = read(approved_path, {}).get("names", [])
     if args.directory_live:
