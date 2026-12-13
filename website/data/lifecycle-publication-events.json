@@ -322,6 +322,62 @@
       "kind": "new",
       "published_at": "2026-12-13T14:51:39-05:00",
       "summary": "New source-reviewed project brief. Owner targets 2027 construction subject to permits and budget approval. Federal consultation closed August 23, 2026. No verified current bid or award."
+    },
+    {
+      "project_id": "LC-367",
+      "record_id": "lifecycle:LC-367",
+      "kind": "new",
+      "published_at": "2026-12-13T16:02:44-05:00",
+      "summary": "New source-reviewed project research. Replacement timeline, actual construction progress, budget and contractor not verified. Both sources are NCC registry material."
+    },
+    {
+      "project_id": "LC-368",
+      "record_id": "lifecycle:LC-368",
+      "kind": "new",
+      "published_at": "2026-12-13T16:02:44-05:00",
+      "summary": "New source-reviewed project research. Assessment remains listed in progress; last update is 2023. Current construction, funding and award not verified."
+    },
+    {
+      "project_id": "LC-369",
+      "record_id": "lifecycle:LC-369",
+      "kind": "new",
+      "published_at": "2026-12-13T16:02:44-05:00",
+      "summary": "New source-reviewed project research. Assessment listed in progress. Current construction, budget and community-authorized purchasing not established."
+    },
+    {
+      "project_id": "LC-370",
+      "record_id": "lifecycle:LC-370",
+      "kind": "new",
+      "published_at": "2026-12-13T16:02:44-05:00",
+      "summary": "New source-reviewed project research. Registry now explicitly reports completed assessment, superseding earlier conflicting status. Construction completion, award and community procurement not verified."
+    },
+    {
+      "project_id": "LC-371",
+      "record_id": "lifecycle:LC-371",
+      "kind": "new",
+      "published_at": "2026-12-13T16:02:44-05:00",
+      "summary": "New source-reviewed project research. Registry reports no new updates. Funding, current award and community procurement not verified."
+    },
+    {
+      "project_id": "LC-372",
+      "record_id": "lifecycle:LC-372",
+      "kind": "new",
+      "published_at": "2026-12-13T16:02:44-05:00",
+      "summary": "New source-reviewed project research. Assessment in progress. Separate East End subdivision 89982 is not evidence of this project's award or approval; no combined investment claimed."
+    },
+    {
+      "project_id": "LC-373",
+      "record_id": "lifecycle:LC-373",
+      "kind": "new",
+      "published_at": "2026-12-13T16:02:44-05:00",
+      "summary": "New source-reviewed project research. Assessment in progress; funding, award and community-authorized procurement not established."
+    },
+    {
+      "project_id": "LC-374",
+      "record_id": "lifecycle:LC-374",
+      "kind": "new",
+      "published_at": "2026-12-13T16:02:44-05:00",
+      "summary": "New source-reviewed project research. Assessment remains in progress. Separate accessibility project 80314 is not evidence of award for this project. Community procurement unverified."
     }
   ]
 }
