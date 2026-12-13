@@ -24,5 +24,27 @@ class RegistryTests(unittest.TestCase):
         self.assertEqual(report["counts"]["candidate_labels"],2601)
         self.assertEqual(report["counts"]["documents_without_candidate"],1)
 
+
+    def test_party_tables_keep_explicit_roles_and_ignore_unknown_or_equipment(self):
+        body = """## Contract ledger
+| Package | Award / participant | Financial basis |
+|---|---|---|
+| Design | Builder Ltd / Engineer Inc | Undisclosed |
+| Works | Contractor not verified | Unknown |
+## Equipment
+| Item | Quantity |
+|---|---|
+| Pump | 3 |
+## Named parties
+| Organization | Role |
+|---|---|
+| Operator Ltd | Owner |
+"""
+        result = build({"projects":[]}, [], [{"id":"C999","markdown":body}])
+        self.assertEqual({r["name"] for r in result["organizations"]},
+                         {"Builder Ltd / Engineer Inc", "Operator Ltd"})
+        self.assertTrue(all(r["access_status"] == "PENDING_VERIFICATION"
+                            for r in result["organizations"]))
+
 if __name__=="__main__":
     unittest.main()
