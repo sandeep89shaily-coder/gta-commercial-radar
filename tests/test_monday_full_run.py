@@ -22,7 +22,8 @@ class MondayIntegrationTests(unittest.TestCase):
                 "council_agenda_intelligence",
                 "industrial_investment_and_contacts", "official_industrial_announcements",
                 "industrial_fulltext_news", "feddev_all40_evidence",
-                "feddev_recipient_evidence_import", "equipment_commercial_index",
+                "feddev_recipient_evidence_import", "lifecycle_organization_review",
+                "company_hiring_and_website_changes", "equipment_commercial_index",
                 "ai_harness_adaptive"])
             self.assertEqual(sum("gta_total_intelligence_run.py" in s[1]
                                  for s in stages), 1)
@@ -60,7 +61,7 @@ class MondayIntegrationTests(unittest.TestCase):
             self.assertNotIn("--live-ckan", stages[3][1])
             self.assertNotIn("--fetch", stages[4][1])
 
-    def test_complete_run_writes_nine_stage_manifest_and_html(self):
+    def test_complete_run_writes_fifteen_stage_manifest_and_html(self):
         with tempfile.TemporaryDirectory() as td:
             ws = Path(td)
             calls = []
@@ -70,12 +71,12 @@ class MondayIntegrationTests(unittest.TestCase):
             with patch.object(monday, "find_workspace", return_value=ws):
                 result = monday.execute(ws, runner=fake_run)
             self.assertEqual(result, 0)
-            self.assertEqual(len(calls), 13)
+            self.assertEqual(len(calls), 15)
             report = json.loads((ws / "GTA_RADAR_RESULTS" /
                 "MONDAY_FULL_RADAR" / monday.REPORT).read_text(encoding="utf-8"))
             self.assertEqual(report["status"], "ALL_STAGES_RAN_REVIEW_ONLY")
             self.assertTrue(report["fresh_collection_verified"])
-            self.assertEqual(report["stage_successes"], 13)
+            self.assertEqual(report["stage_successes"], 15)
             self.assertEqual(report["ai_harness_mode"], "ADAPTIVE_RESEARCH_SHARED_BUDGET")
             self.assertFalse(report["deepseek_guard_diagnostic"]["provider_billing_verified"])
             self.assertEqual(report["archive_status"], "CREATED_REVIEW_ONLY")
@@ -99,7 +100,7 @@ class MondayIntegrationTests(unittest.TestCase):
             with patch.object(monday, "find_workspace", return_value=ws):
                 code = monday.execute(ws, runner=fail_first)
             self.assertEqual(code, 2)
-            self.assertEqual(len(calls), 12)
+            self.assertEqual(len(calls), 14)
             self.assertTrue(any("gta_industrial_fulltext_discovery.py" in str(c) for c in calls))
             self.assertTrue(any("gta_feddev_all40_audit.py" in str(c) for c in calls))
             self.assertTrue(any("gta_official_industrial_announcement_monitor.py" in str(c) for c in calls))
@@ -120,7 +121,7 @@ class MondayIntegrationTests(unittest.TestCase):
             with patch.object(monday,"find_workspace",return_value=ws), patch.object(monday,"partial_collection_usable",return_value=True):
                 code=monday.execute(ws,runner=partial)
             self.assertEqual(code,2)
-            self.assertEqual(len(calls),13)
+            self.assertEqual(len(calls),15)
             bridge=next(c for c in calls if "gta_investment_contact_daily_bridge.py" in str(c))
             self.assertNotIn("--paid",bridge)
             self.assertTrue(any("gta_feddev_all40_audit.py" in str(c) for c in calls))
@@ -152,7 +153,7 @@ class MondayIntegrationTests(unittest.TestCase):
             with patch.object(monday,"find_workspace",return_value=ws):
                 self.assertEqual(monday.execute(ws,runner=successful_with_optional_errors),0)
             manifest=json.loads((results/"MONDAY_FULL_RADAR"/monday.REPORT).read_text())
-            self.assertEqual(manifest["stage_successes"],13)
+            self.assertEqual(manifest["stage_successes"],15)
             self.assertEqual(manifest["failed_stages"],[])
             self.assertEqual(manifest["status"],
                              "ALL_STAGES_RAN_WITH_SOURCE_WARNINGS_REVIEW_ONLY")
@@ -181,6 +182,9 @@ class MondayIntegrationTests(unittest.TestCase):
             self.assertFalse(report["fresh_collection_verified"])
             self.assertEqual(report["ai_harness_mode"], "FREE_PREFLIGHT")
             self.assertEqual(len(report["stages"]), 9)
+            historical = {name for name, _, _ in monday.stages(ws, ws / "GTA_RADAR_RESULTS", skip_collection=True)}
+            self.assertNotIn("lifecycle_organization_review", historical)
+            self.assertNotIn("company_hiring_and_website_changes", historical)
 
     def test_fresh_collector_failure_skips_paid_investment_research(self):
         with tempfile.TemporaryDirectory() as td:
@@ -220,7 +224,7 @@ class MondayIntegrationTests(unittest.TestCase):
             state=json.loads((ws/"GTA_RADAR_RESULTS"/"MONDAY_FULL_RADAR"/
                               monday.REPORT).read_text())
             self.assertEqual(state["archive_status"],"FAILED_NOT_PACKAGED")
-            self.assertEqual(state["stage_successes"],13)
+            self.assertEqual(state["stage_successes"],15)
             self.assertEqual(state["status"],"ALL_STAGES_RAN_REVIEW_ONLY")
             self.assertIn("archive drive full",state["archive_error"])
 
