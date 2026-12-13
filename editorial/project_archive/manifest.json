@@ -672,6 +672,16 @@
         "lifecycle:LC-337": "1bf7ba19c8856afb9f513bcefbfd43d2361291f86f4c3b56ee729dcdb9b792c2",
         "lifecycle:LC-338": "bb64364c67f31a2484caa9d5a11dafe9f448cd3cbd9da8c06adb149723e1f929"
       }
+    },
+    {
+      "snapshot": "release-2026-12-13-iaac-water-three",
+      "archive_approved_on": "2026-12-13",
+      "archive_reviewer": "Operator authorized source-reviewed public project release",
+      "record_digests": {
+        "lifecycle:LC-339": "4d8551cd3d9e409be74581be3c202c17872dae945af4a18f8b7021674ee657c7",
+        "lifecycle:LC-340": "a0ff0ee0d195274b4f7211cd43970fea4fe7eb9502b41b618c9ea417a8f0efb5",
+        "lifecycle:LC-341": "8cdbd582507ed11bcac84bb8fb100799579cb5a60e025888903b3a531338d8b9"
+      }
     }
   ],
   "revoked_record_ids": []

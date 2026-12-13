@@ -5,16 +5,16 @@
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 107,
-    "consolidated_register": 338,
+    "added_project_identities": 110,
+    "consolidated_register": 341,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 338,
+    "projects_with_linked_public_records": 341,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 377,
+    "unique_public_records": 380,
     "dispositions": {
       "linked_existing_project": 232,
       "procurement_record_not_counted": 35,
-      "new_project_identity": 107,
+      "new_project_identity": 110,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -3062,6 +3062,33 @@
       "public_record_ids": [
         "lifecycle:LC-338"
       ]
+    },
+    {
+      "id": "LC-339",
+      "name": "Michipicoten First Nation — Water treatment plant upgrades",
+      "location": "Michipicoten",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-339"
+      ]
+    },
+    {
+      "id": "LC-340",
+      "name": "Pikangikum First Nation — Short-term water and wastewater upgrades",
+      "location": "Pikangikum",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-340"
+      ]
+    },
+    {
+      "id": "LC-341",
+      "name": "Kitchenuhmaykoosib Inninuwug First Nation — Wastewater system upgrades and expansion",
+      "location": "Kitchenuhmaykoosib Inninuwug",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-341"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -4912,6 +4939,21 @@
       "status": "new_project_identity",
       "project_id": "LC-338",
       "basis": "Official IAAC assessment 90015; accessible register and targeted existing project checks; private aliases not independently accessible."
+    },
+    "lifecycle:LC-339": {
+      "status": "new_project_identity",
+      "project_id": "LC-339",
+      "basis": "Official IAAC 90200 / 90882; accessible register candidate review; private aliases unavailable."
+    },
+    "lifecycle:LC-340": {
+      "status": "new_project_identity",
+      "project_id": "LC-340",
+      "basis": "Official IAAC 90629; accessible register candidate review; private aliases unavailable."
+    },
+    "lifecycle:LC-341": {
+      "status": "new_project_identity",
+      "project_id": "LC-341",
+      "basis": "Official IAAC 88716; accessible register candidate review; private aliases unavailable."
     }
   }
 }

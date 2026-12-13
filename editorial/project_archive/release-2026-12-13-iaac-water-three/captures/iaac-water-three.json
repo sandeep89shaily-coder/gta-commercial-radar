@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-13",
+  "method": "Original factual summaries from official registry records, related registry index and government funding record reviewed December 13, 2026. No documents or verbatim source text redistributed.",
+  "observations": [
+    {
+      "record_id": "lifecycle:LC-339",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90200",
+      "source_date": "2026-10-08",
+      "reviewed_factual_summary": "Planned 176 m2 addition with two 4 L/s conventional treatment trains, UV/chlorine disinfection, intake screen, reservoir expansion and distribution pumping for 32 L/s fire flow. Federal contribution agreement for CAD 10,834,746 runs October 30, 2025 to March 31, 2032; this is not total capital cost.",
+      "limitation": "No current tender, equipment award or construction start independently established. Assessments 90200 and 90882 concern the same project.",
+      "additional_source_url": "https://search.open.canada.ca/grants/record/infc,278-2025-2026-Q3-00036,current",
+      "timeline": "October 30, 2025: federal funding agreement starts. October 8, 2026: HICC favourable determination. November 6: related ISC consultation opened, comments due December 7. More recent registry index lists the related assessment completed December 7; detailed decision not independently retrieved. Reservoir figures in original assessment do not reconcile, so no final capacity asserted."
+    },
+    {
+      "record_id": "lifecycle:LC-340",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90629/document/167286?culture=en-CA",
+      "source_date": "2026-07-20",
+      "reviewed_factual_summary": "Two phases: replacement of existing mechanical and electrical components, followed by a 10 L/s packaged membrane water treatment system and moving-bed biofilm wastewater treatment system, new sewage lift station and rerouted forcemain. Longer-term replacement infrastructure is a separate future program.",
+      "limitation": "No verified open tender, awarded package, committed schedule or total budget.",
+      "additional_source_url": "https://iaac-aeic.gc.ca/050/evaluations/exploration?culture=en-CA&search=Pikangikum",
+      "timeline": "July 20, 2026: official consultation notice. August 21: consultation deadline. Registry search index lists assessment completed November 30; final decision text not independently inspected. Future infrastructure recommended five to seven years after short-term phases, not a committed date."
+    },
+    {
+      "record_id": "lifecycle:LC-341",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/88716",
+      "source_date": "2026-01-13",
+      "reviewed_factual_summary": "New mainland wastewater lagoon, expanded Post Island lagoon, lift station upgrades and new mainland sanitary collection including force main, gravity sewers and service connections. Potential mechanical, electrical, liner and control requirements depend on final design and procurement.",
+      "limitation": "No independently verified open bid or award. Prior industry listings and cost estimate are not evidence of committed capital cost.",
+      "additional_source_url": null,
+      "timeline": "July 12, 2024: consultation notice; August 12: comment deadline. January 13, 2026: favourable environmental determination. Prior September prequalification and November materials listings need original issuer confirmation; no verified current deadline."
+    }
+  ]
+}
