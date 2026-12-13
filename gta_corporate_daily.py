@@ -2,7 +2,7 @@
 from __future__ import annotations
 import csv, datetime as dt, json, os
 from pathlib import Path
-from zoneinfo import ZoneInfo
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 from gta_corporate_intelligence_collector import run as collect, save_json
 from gta_corporate_lifecycle_review import run as match
 ROOT=Path(__file__).resolve().parent
@@ -18,7 +18,11 @@ def run_daily(results, *, day=None):
         return dict(base,status="DISABLED_PENDING_LIVE_VALIDATION")
     if "@" not in agent or "YOUR_REAL_CONTACT_EMAIL" in agent:
         return dict(base,status="HELD_MISSING_SEC_CONTACT")
-    day=day or dt.datetime.now(ZoneInfo("America/Toronto")).date()
+    if day is None:
+        try: day=dt.datetime.now(ZoneInfo("America/Toronto")).date()
+        except ZoneInfoNotFoundError:
+            # Windows installations may lack IANA tzdata. Fail closed, not a UTC rotation.
+            return dict(base,status="HELD_MISSING_TORONTO_TZDATA")
     with (ROOT/"corporate_intelligence_watchlist.csv").open(encoding="utf-8-sig",newline="") as f:
         tickers=list(dict.fromkeys(row["ticker"].strip().upper() for row in csv.DictReader(f)))
     if not tickers: raise ValueError("Empty corporate watchlist")
