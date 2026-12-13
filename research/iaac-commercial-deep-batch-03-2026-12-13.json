@@ -1,0 +1,185 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 3,
+  "shortlist_size": 16,
+  "reviewed_this_batch": 5,
+  "cumulative_reviewed": 15,
+  "remaining": 1,
+  "verified_open_packages": 0,
+  "publication": false,
+  "limitations": "Public source and targeted procurement searches only; no exhaustive private register reconciliation, owner confirmation, or live deployment checks. Historical contributions do not establish current available funds. No verified matching contractor awards.",
+  "records": [
+    {
+      "iaac_id": "84220",
+      "title": "Deer Lake First Nation Small Business Centre",
+      "owner": "Deer Lake First Nation",
+      "priority": "COMMERCIAL_DEVELOPMENT_MONITOR",
+      "scope": "Proposed business centre exceeding 1000 m², site clearing, building and utility connections; specific trade needs inferred.",
+      "milestones": [
+        [
+          "2023-01-09",
+          "Assessment and public notice"
+        ],
+        [
+          "2023-02-09",
+          "Consultation deadline"
+        ],
+        [
+          "2026-12-13",
+          "Retrieved registry lists assessment in progress"
+        ]
+      ],
+      "procurement": "No matching current tender, award, funding or construction progress established. Historic 2011 multipurpose facility funding cannot be attributed to this assessment.",
+      "sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84220?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84220/document/146012",
+        "https://news.ontario.ca/en/backgrounder/19185/kenora-rainy-river-region-expands"
+      ],
+      "review_date": "2026-12-13",
+      "identity_status": "PROVISIONAL_ACCESSIBLE_REGISTER_SCREEN_ONLY",
+      "verified_open_package": false,
+      "new_lifecycle_id": null,
+      "publication_approved": false
+    },
+    {
+      "iaac_id": "82816",
+      "title": "Neskantaga Community Recreation Centre",
+      "owner": "Neskantaga First Nation",
+      "priority": "STALLED_FUNDING_RECONCILIATION",
+      "historic_funding_cad": {
+        "federal": 2242781,
+        "provincial": 548136,
+        "recipient": 199458,
+        "total": 2990375,
+        "announced": "2021-03-19"
+      },
+      "scope": "Arena renovations, insulation, change rooms, roof repairs and accessible gym addition.",
+      "milestones": [
+        [
+          "2021-03-19",
+          "Joint funding announcement"
+        ],
+        [
+          "2021-08-22",
+          "IAAC comments closed"
+        ],
+        [
+          "2025-09-16",
+          "Chief's statement during Ombudsman visit reports arena non-operational due to funding and power constraints; PDF page 1 visually inspected"
+        ]
+      ],
+      "procurement": "No current matching award or open tender verified. Historical funding is not remaining contract value. Community must confirm revised scope and funding; separate cultural/youth centre not merged into this project.",
+      "sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/82816",
+        "https://news.ontario.ca/en/backgrounder/60819/canada_and_ontario_invest_in_accessible_sport_recreation_and_cultural_facilities_in_northern_ontario",
+        "https://www.matawa.on.ca/wp-content/uploads/2025/09/Statement-of-Neskantaga-FN-Sept-16-17-2025.pdf"
+      ],
+      "review_date": "2026-12-13",
+      "identity_status": "PROVISIONAL_ACCESSIBLE_REGISTER_SCREEN_ONLY",
+      "verified_open_package": false,
+      "new_lifecycle_id": null,
+      "publication_approved": false
+    },
+    {
+      "iaac_id": "84477",
+      "title": "Big Grassy First Nation Cultural Space",
+      "owner": "Big Grassy First Nation",
+      "priority": "HOLD_COMMUNITY_AUTHORIZATION",
+      "historic_funding_cad": {
+        "federal": 1800000,
+        "announced": "2022-12-21"
+      },
+      "scope": "Community cultural facility; no sensitive facility details retained.",
+      "milestones": [
+        [
+          "2022-12-21",
+          "Federal funding contribution announced"
+        ],
+        [
+          "2023-04-04",
+          "Assessment consultation notice"
+        ],
+        [
+          "2024-10-23",
+          "Separate IAAC 88839 community office building determination favourable"
+        ],
+        [
+          "2026-03-27",
+          "Separate IAAC 90177 micro-subdivision determination favourable"
+        ]
+      ],
+      "procurement": "No matching current award or open tender verified. Do not combine different assessments or use sensitive facility details in commercial marketing. Hold from publication pending community authorization and current status.",
+      "sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?projDocs=84477",
+        "https://www.canada.ca/en/crown-indigenous-relations-northern-affairs/news/2022/12/canada-and-the-big-grassy-first-nation-partner-to-launch-the-big-grassy-first-nation-cultural-space-and-shelter-building-project.html",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88839?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90177"
+      ],
+      "review_date": "2026-12-13",
+      "identity_status": "PROVISIONAL_ACCESSIBLE_REGISTER_SCREEN_ONLY",
+      "verified_open_package": false,
+      "new_lifecycle_id": null,
+      "publication_approved": false
+    },
+    {
+      "iaac_id": "84402",
+      "title": "Conlins Road stormwater outfall restoration",
+      "owner": "City of Toronto",
+      "priority": "SPECIALIST_WATER_INFRASTRUCTURE_MONITOR",
+      "scope": "Structural spray liner for existing culvert and approximately 50 m downstream channel rehabilitation; erosion protection and habitat restoration.",
+      "milestones": [
+        [
+          "2023-03-10",
+          "Consultation notice"
+        ],
+        [
+          "2023-04-09",
+          "Comment deadline"
+        ]
+      ],
+      "procurement": "No matching current tender, award, budget or physical completion established. Conlins Road resurfacing and separate water/sewer service contracts are not evidence of this restoration award. Reconcile related 84403 before assigning new identity.",
+      "sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84402?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?projDocs=84402",
+        "https://secure.toronto.ca/council/agenda-item.do?item=2022.BA206.5"
+      ],
+      "review_date": "2026-12-13",
+      "identity_status": "PROVISIONAL_ACCESSIBLE_REGISTER_SCREEN_ONLY",
+      "verified_open_package": false,
+      "new_lifecycle_id": null,
+      "publication_approved": false
+    },
+    {
+      "iaac_id": "88657",
+      "title": "Windigo Island dock replacement",
+      "owner": "Animakee Wa Zhing #37 First Nation",
+      "priority": "COMMUNITY_AUTHORIZED_MARINE_MONITOR",
+      "scope": "Replacement of 19 crib docks with fixed and floating docks, shoreline protection and boardwalk replacement.",
+      "milestones": [
+        [
+          "2024-06-20",
+          "ISC notice of intent"
+        ],
+        [
+          "2024-07-20",
+          "Consultation deadline"
+        ],
+        [
+          "2026-12-13",
+          "Retrieved registry remains in progress"
+        ]
+      ],
+      "procurement": "No matching current award, tender or capital budget established. Separate docking accessibility assessment 80314 and completed water treatment project not evidence of this project award. Community authorization and scope reconciliation required.",
+      "sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88657?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80314?culture=en-CA",
+        "https://www.penn-co.com/projects/windigo-island-water-treatment-plant/"
+      ],
+      "review_date": "2026-12-13",
+      "identity_status": "PROVISIONAL_ACCESSIBLE_REGISTER_SCREEN_ONLY",
+      "verified_open_package": false,
+      "new_lifecycle_id": null,
+      "publication_approved": false
+    }
+  ]
+}
