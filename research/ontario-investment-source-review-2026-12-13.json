@@ -1,0 +1,99 @@
+{
+  "reviewed_on": "2026-12-13",
+  "qualification": "MANUAL_SOURCE_REVIEW_ONLY",
+  "publication": false,
+  "register_coverage": "50 public seed records plus 129 expansion records; private LC-051–100 baseline not inspected",
+  "source_audit": [
+    {
+      "name": "Invest Ontario press room",
+      "url": "https://www.investontario.ca/press-room",
+      "status": "CURRENT_MANUAL_REVIEW",
+      "automation": "No verified RSS or API; opt-in email subscription offered",
+      "subscription": "https://www.investontario.ca/subscribe"
+    },
+    {
+      "name": "Eastern Ontario Development Fund recipients",
+      "url": "https://data.ontario.ca/dataset/eastern-ontario-development-fund-grant-recipients",
+      "status": "HISTORICAL_ONLY",
+      "coverage_end": "2017-03-31",
+      "licence": "Open Government Licence – Ontario"
+    },
+    {
+      "name": "Southwestern Ontario Development Fund recipients",
+      "url": "https://data.ontario.ca/dataset/southwestern-ontario-development-fund-grant-recipients",
+      "status": "HISTORICAL_ONLY",
+      "coverage_end": "2017-03-31",
+      "licence": "Open Government Licence – Ontario"
+    },
+    {
+      "name": "Rural Ontario Development approved projects",
+      "url": "https://www.ontario.ca/document/rural-ontario-development-program-projects",
+      "status": "CURRENT_SOURCE_CANDIDATE",
+      "automation": "Source page could not be retrieved in full; schema and commercial reuse to verify"
+    },
+    {
+      "name": "Regional Development Program",
+      "url": "https://www.ontario.ca/page/regional-development-program",
+      "status": "PROGRAM_CONTEXT_ONLY",
+      "notes": "Existing Ontario Newsroom monitor already covers AMIC, EODF and SWODF announcements; do not duplicate."
+    }
+  ],
+  "records": [
+    {
+      "company": "Kiturami Environmental Technologies",
+      "location": "Vaughan",
+      "source_date": "2026-11-30",
+      "source_url": "https://www.investontario.ca/press-release/kiturami-environmental-technologies-opens-ontario-office-support-north-american-growth",
+      "facts": "Vaughan sales office and showroom opened. Company intends to source over 400 system components in Ontario for automated organic-waste collection installations.",
+      "stage_hint": "OFFICE_OPENED_LOCAL_SOURCING_PLANNED",
+      "lifecycle_candidate_id": null,
+      "next_check": "Check private baseline and published archives; identify sourcing categories, local purchasing channel, supplier qualification and current demand.",
+      "identity_confirmed": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "new_project_verified": false
+    },
+    {
+      "company": "Hitachi Energy",
+      "location": "London",
+      "source_date": "2026-10-16",
+      "source_url": "https://www.investontario.ca/press-release/hitachi-energy-investing-479m-first-london-ontario-facility-strengthen-Canada-electricity-supply-chain",
+      "facts": "Announced CAD 479 million transformer pressboard factory, approximately 21,000 square metres. Provincial support of up to CAD 20 million is conditional.",
+      "stage_hint": "ANNOUNCED",
+      "lifecycle_candidate_id": "LC-003",
+      "next_check": "Confirm current stage, site approvals and procurement against LC-003; verify whether announced amount changes existing record.",
+      "identity_confirmed": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "new_project_verified": false
+    },
+    {
+      "company": "Generation Mining",
+      "location": "Marathon",
+      "source_date": "2026-09-18",
+      "source_url": "https://www.investontario.ca/press-release/invest-ontario-supports-construction-generation-minings-marathon-copper-palladium-processing-facility",
+      "facts": "Up to CAD 11 million conditional provincial loan for copper-palladium processing facility.",
+      "stage_hint": "CONDITIONAL_FINANCING",
+      "lifecycle_candidate_id": "LC-007",
+      "next_check": "Reconcile with financing and construction status; do not conflate conditional grant/loan with funding received.",
+      "identity_confirmed": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "new_project_verified": false
+    },
+    {
+      "company": "SEKISUI Canada Modular Solutions",
+      "location": "Burlington",
+      "source_date": "2026-08-19",
+      "source_url": "https://www.investontario.ca/press-release/invest-ontario-welcomes-sekisui-canada-modular-solutions-expansion-burlington",
+      "facts": "Announced CAD 15 million investment in modular construction manufacturing.",
+      "stage_hint": "ANNOUNCED",
+      "lifecycle_candidate_id": "LC-011",
+      "next_check": "Verify current equipment, capacity, construction and commissioning status against LC-011.",
+      "identity_confirmed": false,
+      "open_supplier_package_verified": false,
+      "publication": false,
+      "new_project_verified": false
+    }
+  ]
+}
