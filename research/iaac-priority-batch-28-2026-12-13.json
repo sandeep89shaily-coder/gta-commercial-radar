@@ -1,13 +1,13 @@
 {
   "review_date": "2026-12-13",
   "batch": 28,
-  "scope": "Five distinct primary IDs selected from frozen user Ontario assessment CSV, excluding 136 prior primary IDs. Original 209 in progress, 127 previously investigated, now 132 reviewed, 77 remaining. Total primary IDs 141.",
+  "scope": "CORRECTION: Batch 28's five IDs are absent from the original 1324-record CSV. Do not count as researched baseline or verified dossiers. Prior actual frozen-baseline coverage 127/209, 82 remaining; 136 prior primary IDs reported, including 9 outside the in-progress baseline.",
   "publication": false,
   "verified_open_supplier_packages": 0,
-  "reconciliation": "No new lifecycle IDs. Multi-use facility and road extension flagged for potential shared program; historical sewage tender not active. Private alias and full procurement award reconciliation pending.",
+  "reconciliation": "All five dossiers quarantined pending independent identification and source verification. No publication or lifecycle assignment. Original claims retained only as unverified working notes.",
   "records": [
     {
-      "baseline_status": "In progress",
+      "baseline_status": "NOT_PRESENT_IN_ORIGINAL_CSV",
       "open_package_verified": false,
       "publication": false,
       "new_project_id": null,
@@ -16,7 +16,7 @@
       "owner": "Kashechewan First Nation",
       "location": "Kashechewan First Nation, Ontario",
       "baseline_updated_at": "2023-05-12",
-      "priority": "HISTORICAL_AWARD_TRACKING",
+      "priority": "HOLD_SOURCE_REVERIFICATION",
       "scope": "Replacement sewage pumping station and approximately 875 m associated underground piping. Potential pumping, electrical controls, instrumentation, civil and pipe installation requirements.",
       "milestones": [
         {
@@ -37,10 +37,11 @@
         "https://iaac-aeic.gc.ca/050/evaluations/proj/84348",
         "https://iaac-aeic.gc.ca/050/evaluations/exploration?projDocs=84348",
         "https://www.constructconnect.com/"
-      ]
+      ],
+      "source_verification_status": "UNVERIFIED_HOLD"
     },
     {
-      "baseline_status": "In progress",
+      "baseline_status": "NOT_PRESENT_IN_ORIGINAL_CSV",
       "open_package_verified": false,
       "publication": false,
       "new_project_id": null,
@@ -49,7 +50,7 @@
       "owner": "Eabametoong First Nation",
       "location": "Eabametoong First Nation, Ontario",
       "baseline_updated_at": "2023-07-28",
-      "priority": "INSTITUTIONAL_CONSTRUCTION_MONITOR",
+      "priority": "HOLD_SOURCE_REVERIFICATION",
       "scope": "Proposed community multiplex building of approximately 675 m2 with associated site work and services. Potential building envelope, mechanical, electrical, interior and civil work; equipment selection and design details unverified.",
       "milestones": [
         {
@@ -66,10 +67,11 @@
       "source_urls": [
         "https://iaac-aeic.gc.ca/050/evaluations/proj/85518",
         "https://iaac-aeic.gc.ca/050/evaluations/exploration?projDocs=85518"
-      ]
+      ],
+      "source_verification_status": "UNVERIFIED_HOLD"
     },
     {
-      "baseline_status": "In progress",
+      "baseline_status": "NOT_PRESENT_IN_ORIGINAL_CSV",
       "open_package_verified": false,
       "publication": false,
       "new_project_id": null,
@@ -78,7 +80,7 @@
       "owner": "Chippewas of the Thames First Nation",
       "location": "Chippewas of the Thames First Nation, Ontario",
       "baseline_updated_at": "2023-09-08",
-      "priority": "COMMUNITY_DEVELOPMENT_MONITOR",
+      "priority": "HOLD_SOURCE_REVERIFICATION",
       "scope": "Proposed single-storey multi-use building approximately 18,000 sq ft with associated parking, servicing and site development. Potential building trades, mechanical/electrical equipment and civil works; confirmed equipment schedule unavailable.",
       "milestones": [
         {
@@ -97,10 +99,11 @@
       "source_urls": [
         "https://iaac-aeic.gc.ca/050/evaluations/proj/85883",
         "https://www.cottfn.com/"
-      ]
+      ],
+      "source_verification_status": "UNVERIFIED_HOLD"
     },
     {
-      "baseline_status": "In progress",
+      "baseline_status": "NOT_PRESENT_IN_ORIGINAL_CSV",
       "open_package_verified": false,
       "publication": false,
       "new_project_id": null,
@@ -109,7 +112,7 @@
       "owner": "Chippewas of the Thames First Nation",
       "location": "Chippewas of the Thames First Nation, Ontario",
       "baseline_updated_at": "2023-11-20",
-      "priority": "RELATED_CIVIL_SCOPE_REVIEW",
+      "priority": "HOLD_SOURCE_REVERIFICATION",
       "scope": "Proposed approximately 215 m road extension and related access and servicing work. Potential excavation, aggregates, road construction and drainage requirements.",
       "milestones": [
         {
@@ -128,10 +131,11 @@
       "source_urls": [
         "https://iaac-aeic.gc.ca/050/evaluations/proj/86446",
         "https://www.cottfn.com/"
-      ]
+      ],
+      "source_verification_status": "UNVERIFIED_HOLD"
     },
     {
-      "baseline_status": "In progress",
+      "baseline_status": "NOT_PRESENT_IN_ORIGINAL_CSV",
       "open_package_verified": false,
       "publication": false,
       "new_project_id": null,
@@ -140,7 +144,7 @@
       "owner": "Cat Lake First Nation",
       "location": "Cat Lake First Nation, northwestern Ontario",
       "baseline_updated_at": "2023-10-02",
-      "priority": "INDUSTRIAL_INFRASTRUCTURE_MONITOR",
+      "priority": "HOLD_SOURCE_REVERIFICATION",
       "scope": "Proposed forestry access road construction to support local forestry operations. Potential clearing, grading, granular road materials, culverts and environmental mitigation. Exact current construction length, capacity and equipment requirements not verified.",
       "milestones": [
         {
@@ -156,7 +160,9 @@
       "source_urls": [
         "https://iaac-aeic.gc.ca/050/evaluations/proj/86029",
         "https://iaac-aeic.gc.ca/050/evaluations/exploration?projDocs=86029"
-      ]
+      ],
+      "source_verification_status": "UNVERIFIED_HOLD"
     }
-  ]
+  ],
+  "status": "HOLD_SOURCE_REVERIFICATION"
 }
