@@ -8,12 +8,12 @@ class InventoryTests(unittest.TestCase):
             layer=int(url.split("/")[-2] if url.endswith("/query") else url.split("/")[-1])
             if layer==fail_layer:raise OSError("offline")
             if not url.endswith("/query"):
-                return {"name":m.LAYERS[layer],"maxRecordCount":1,"fields":[{"name":"OBJECTID","type":"esriFieldTypeOID"}]+[{"name":n,"type":"esriFieldTypeString"} for n in sorted(m.REQUIRED|{"locNameEN"})]}
+                return {"name":m.LAYERS[layer],"maxRecordCount":1,"fields":[{"name":"OBJECTID","type":"esriFieldTypeOID"}]+[{"name":n,"type":"esriFieldTypeString"} for n in sorted(m.REQUIRED|{"location_en"})]}
             ids=[1,2,3] if layer==1 else []
             if params.get("returnIdsOnly"):return {"objectIds":ids}
             if params.get("returnCountOnly"):return {"count":len(ids)}
             i=int(params["objectIds"])
-            return {"features":[{"attributes":{"OBJECTID":i,"projectID":"123" if i<3 else "456","titleEN":"Sample plant","provinceEN":"Ontario" if i<3 else "Alberta","statusEN":"In progress","locNameEN":"Site "+str(i)}}]}
+            return {"features":[{"attributes":{"OBJECTID":i,"project_id":"123" if i<3 else "456","project_name_en":"Sample plant","province_codes":"ON" if i<3 else "AB","project_state_en":"In progress","location_en":"Site "+str(i)}}]}
         return fetch
     def test_complete_snapshot_and_locations(self):
         with tempfile.TemporaryDirectory() as folder:
