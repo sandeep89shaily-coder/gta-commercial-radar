@@ -847,6 +847,296 @@
       "dossier_id": "C167",
       "name": "Sensient Colors",
       "role": "operator"
+    },
+    {
+      "dossier_id": "C168",
+      "name": "Dow",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C169",
+      "name": "River Valley Developments",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C169",
+      "name": "City of Guelph",
+      "role": "municipal water planning"
+    },
+    {
+      "dossier_id": "C170",
+      "name": "Fox River Resources",
+      "role": "acquired proponent"
+    },
+    {
+      "dossier_id": "C170",
+      "name": "Avenir",
+      "role": "acquirer"
+    },
+    {
+      "dossier_id": "C170",
+      "name": "Agnico Eagle",
+      "role": "parent"
+    },
+    {
+      "dossier_id": "C170",
+      "name": "Hatch",
+      "role": "historical study consultant"
+    },
+    {
+      "dossier_id": "C170",
+      "name": "JESA",
+      "role": "historical study consultant"
+    },
+    {
+      "dossier_id": "C170",
+      "name": "DMT",
+      "role": "historical study consultant"
+    },
+    {
+      "dossier_id": "C170",
+      "name": "Ausenco",
+      "role": "historical study consultant"
+    },
+    {
+      "dossier_id": "C170",
+      "name": "Chemetics",
+      "role": "historical study consultant"
+    },
+    {
+      "dossier_id": "C171",
+      "name": "Gay Lea Foods",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C171",
+      "name": "GCL Builds",
+      "role": "historical construction"
+    },
+    {
+      "dossier_id": "C171",
+      "name": "Secant Engineers",
+      "role": "historical engineering"
+    },
+    {
+      "dossier_id": "C171",
+      "name": "TAES",
+      "role": "reported design"
+    },
+    {
+      "dossier_id": "C172",
+      "name": "Clean Soils Services",
+      "role": "site operator"
+    },
+    {
+      "dossier_id": "C172",
+      "name": "GFL",
+      "role": "separate same-address approval holder"
+    },
+    {
+      "dossier_id": "C173",
+      "name": "Business Point",
+      "role": "developer"
+    },
+    {
+      "dossier_id": "C173",
+      "name": "PrimePoint",
+      "role": "reported project participant"
+    },
+    {
+      "dossier_id": "C173",
+      "name": "TAES",
+      "role": "architect"
+    },
+    {
+      "dossier_id": "C173",
+      "name": "FormTek Construction",
+      "role": "certificate party"
+    },
+    {
+      "dossier_id": "C173",
+      "name": "1000558934 Ontario Inc.",
+      "role": "certificate party"
+    },
+    {
+      "dossier_id": "C174",
+      "name": "Westmont Hospitality Group",
+      "role": "reported development party"
+    },
+    {
+      "dossier_id": "C174",
+      "name": "King Street Enterprises Ltd.",
+      "role": "associated legal entity"
+    },
+    {
+      "dossier_id": "C174",
+      "name": "architecttura",
+      "role": "designer"
+    },
+    {
+      "dossier_id": "C174",
+      "name": "Hyatt",
+      "role": "hotel management"
+    },
+    {
+      "dossier_id": "C175",
+      "name": "City of Waterloo",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C175",
+      "name": "S.G. Cunningham (Kitchener) Ltd.",
+      "role": "reported awardee"
+    },
+    {
+      "dossier_id": "C175",
+      "name": "Zehr",
+      "role": "earlier phase awardee"
+    },
+    {
+      "dossier_id": "C175",
+      "name": "Ward99",
+      "role": "design consultant"
+    },
+    {
+      "dossier_id": "C176",
+      "name": "Municipality of West Perth",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C176",
+      "name": "iN4Structure Ltd.",
+      "role": "awardee"
+    },
+    {
+      "dossier_id": "C176",
+      "name": "B. M. Ross",
+      "role": "engineering"
+    },
+    {
+      "dossier_id": "C176",
+      "name": "FGC",
+      "role": "historical land purchaser"
+    },
+    {
+      "dossier_id": "C177",
+      "name": "Argo",
+      "role": "development party"
+    },
+    {
+      "dossier_id": "C177",
+      "name": "Caledon Community Partners",
+      "role": "front-ending negotiation party"
+    },
+    {
+      "dossier_id": "C177",
+      "name": "Torbear Contracting",
+      "role": "related contract awardee"
+    },
+    {
+      "dossier_id": "C177",
+      "name": "Region of Peel",
+      "role": "related contract issuer"
+    },
+    {
+      "dossier_id": "C177",
+      "name": "GSAI",
+      "role": "historical planning"
+    },
+    {
+      "dossier_id": "C177",
+      "name": "DS Consultants",
+      "role": "historical environmental"
+    },
+    {
+      "dossier_id": "C178",
+      "name": "Agnico Eagle Mines Limited",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C179",
+      "name": "Ontario Power Generation Inc.",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C180",
+      "name": "Public Services and Procurement Canada",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C180",
+      "name": "Bird Construction Group Ltd.",
+      "role": "construction management"
+    },
+    {
+      "dossier_id": "C180",
+      "name": "Architecture49",
+      "role": "design team"
+    },
+    {
+      "dossier_id": "C180",
+      "name": "B+H",
+      "role": "design team"
+    },
+    {
+      "dossier_id": "C181",
+      "name": "Michipicoten First Nation",
+      "role": "community proponent"
+    },
+    {
+      "dossier_id": "C182",
+      "name": "Pikangikum First Nation",
+      "role": "community proponent"
+    },
+    {
+      "dossier_id": "C183",
+      "name": "Kitchenuhmaykoosib Inninuwug First Nation",
+      "role": "community proponent"
+    },
+    {
+      "dossier_id": "C184",
+      "name": "Seine River First Nation",
+      "role": "community proponent"
+    },
+    {
+      "dossier_id": "C185",
+      "name": "Dokis First Nation",
+      "role": "community proponent"
+    },
+    {
+      "dossier_id": "C186",
+      "name": "Hydro One Networks Inc.",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C187",
+      "name": "Region of Peel",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C187",
+      "name": "McNally Construction Inc.",
+      "role": "named contractor"
+    },
+    {
+      "dossier_id": "C188",
+      "name": "Hamilton-Oshawa Port Authority",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C189",
+      "name": "Transport Canada",
+      "role": "project party"
+    },
+    {
+      "dossier_id": "C189",
+      "name": "Parks Canada",
+      "role": "project party"
+    },
+    {
+      "dossier_id": "C189",
+      "name": "WSP Canada Inc.",
+      "role": "engineering awardee"
     }
   ]
 }
