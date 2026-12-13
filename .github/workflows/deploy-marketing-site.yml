@@ -19,6 +19,7 @@ on:
       - 'website/premium.css'
       - 'website/analytics.js'
       - 'website/build_seo_pages.py'
+      - 'website/detailed_dossiers.py'
       - 'website/lifecycle-dashboard.js'
       - 'website/lifecycle_examples.html'
       - 'website/project_archive.py'
