@@ -1,0 +1,162 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 37,
+  "scope": "Original CSV pandas reconciliation: 176 prior unique primary IDs, none absent, 167/209 in-progress baseline covered. Five new IDs from the 42 remaining verified against official sources. 172/209 covered; 37 remaining; 181 total primary IDs, nine outside in-progress baseline. Quarantined IDs excluded.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "No new lifecycle IDs. Public civil works and historic procurement only; no facility access or operational configurations recorded. Private register and completion checks outstanding.",
+  "records": [
+    {
+      "owner": "Department of National Defence",
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "iaac_id": "80907",
+      "name": "Remediate Boxcar Road Culvert at 8 Wing Trenton",
+      "location": "Trenton, Ontario",
+      "baseline_updated_at": "2020-08-05",
+      "priority": "HISTORICAL_AWARD_TRACKING",
+      "scope": "Civil rehabilitation of culvert and roadway in two phases; no operational facility details retained.",
+      "milestones": [
+        {
+          "date": "2020-08-26",
+          "detail": "Environmental comments closed; retrieved registry still in progress."
+        },
+        {
+          "date": "2021-09-02",
+          "detail": "DCC official contract award report dated 2021-09-14, page 2, confirms Phase 2 awarded to joint venture Fidelity Inc. and Monument Geomatic."
+        }
+      ],
+      "award": {
+        "contractor": "JV b/w Fidelity Inc. & Monument Geomatic",
+        "date": "2021-09-02",
+        "value_cad": 2044000,
+        "project": "TRS18072",
+        "contract": "75429",
+        "merx": "0000203501"
+      },
+      "procurement": "Historical awarded phase 2 contract; do not market as open. Final completion and other packages not verified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80907",
+        "https://www.dcc-cdc.gc.ca/documents/reports/ContractAwards.pdf#page=2"
+      ]
+    },
+    {
+      "owner": "Department of National Defence",
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "iaac_id": "90390",
+      "name": "HMCS Prevost Marina Sediment Dredging, Port Stanley",
+      "location": "Port Stanley, Ontario",
+      "baseline_updated_at": "2026-04-22",
+      "priority": "DETERMINATION_ISSUED_AWARD_UNVERIFIED",
+      "scope": "Routine maintenance dredging and sediment management; no operational configuration retained.",
+      "milestones": [
+        {
+          "date": "2026-04-22",
+          "detail": "Baseline assessment update."
+        },
+        {
+          "date": "2026-09-25",
+          "detail": "Direct determination notice confirms favourable decision; French registry index lists completed."
+        }
+      ],
+      "procurement": "No matching contract award, budget or live bid verified. Do not infer remaining supplier demand from determination alone.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90390",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90390/document/168050"
+      ]
+    },
+    {
+      "owner": "Department of National Defence",
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "iaac_id": "86057",
+      "name": "Stormwater outfall repair at Catawampus Pond",
+      "location": "Borden, Ontario",
+      "baseline_updated_at": "2023-11-22",
+      "priority": "DETERMINATION_ISSUED_AWARD_UNVERIFIED",
+      "scope": "Drainage pipe rehabilitation, bank stabilization, geotextile and erosion protection.",
+      "milestones": [
+        {
+          "date": "2023-11-11",
+          "detail": "Public comment period closed in earlier registry page."
+        },
+        {
+          "date": "2026-10-05",
+          "detail": "Direct favourable determination issued. Newer registry index lists completed."
+        }
+      ],
+      "procurement": "No matching award or open tender verified. Physical completion unknown.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/86057",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/86057/document/168108"
+      ]
+    },
+    {
+      "owner": "Department of National Defence",
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "iaac_id": "88837",
+      "name": "Watermain pipe replacement",
+      "location": "Kingston, Ontario",
+      "baseline_updated_at": "2024-08-19",
+      "priority": "CIVIL_INFRASTRUCTURE_MONITOR",
+      "scope": "Water service replacement, excavation or trenchless installation and reinstatement; heritage archaeological considerations. No detailed network configuration retained.",
+      "milestones": [
+        {
+          "date": "2024-08-19",
+          "detail": "Registry notice."
+        },
+        {
+          "date": "2024-08-29",
+          "detail": "Comments closed; retrieved official record remains in progress."
+        }
+      ],
+      "procurement": "No matching current solicitation, budget, award or determination found. Use public procurement route; no verified buyer contact.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88837?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88837/document/158584"
+      ]
+    },
+    {
+      "owner": "Department of National Defence",
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "iaac_id": "90420",
+      "name": "Cornwall Armoury Asphalt Roadway Renewal",
+      "location": "Cornwall, Ontario",
+      "baseline_updated_at": "2026-04-29",
+      "priority": "CIVIL_INFRASTRUCTURE_MONITOR",
+      "scope": "Approx. 700 m2 asphalt rehabilitation, sidewalk, pavement marking and drainage/sub-base review. No access configuration retained.",
+      "milestones": [
+        {
+          "date": "2026-04-29",
+          "detail": "Notice of intent."
+        },
+        {
+          "date": "2026-04-30",
+          "detail": "Registry start date; latest update nil and assessment in progress."
+        }
+      ],
+      "procurement": "No matching current solicitation, award or budget verified. Consultant to define work; registry notice is not a tender. Use public procurement channel.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90420"
+      ]
+    }
+  ]
+}
