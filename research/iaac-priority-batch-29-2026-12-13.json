@@ -1,0 +1,171 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 29,
+  "scope": "Exact CSV membership audit: original 209 distinct in-progress IDs; 127 covered before this batch after excluding five absent Batch 28 IDs; five new distinct primary IDs present in CSV, 132/209 now covered, 77 remaining. 141 prior-plus-current primary IDs counted excluding quarantined five, of which 9 outside in-progress baseline.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "Batch 28 quarantined on its source branch; five IDs absent from CSV, not counted. No new lifecycle identities. Private alias clearance outstanding.",
+  "records": [
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "84403",
+      "name": "Stream Restoration of Morningside Creek Downstream of Casebridge Outfall",
+      "owner": "City of Toronto",
+      "location": "Rouge National Urban Park, Toronto",
+      "baseline_updated_at": "2023-03-10",
+      "priority": "AWARD_TRACKING",
+      "scope": "Stream stabilization downstream of earlier 2014 works; four proposed armourstone weirs, bank protection extending about 35 m, imported stone and revegetation.",
+      "milestones": [
+        {
+          "date": "2023-03-10",
+          "detail": "Parks Canada consultation opened; April 9 comment deadline. Retrieved registry still in progress."
+        },
+        {
+          "date": "2026-07-06",
+          "detail": "SolveTO, citing city awarded-contract data, reports award 5636101522 to 560789 Ontario Limited o/a R&M Construction, initial CAD 763439."
+        }
+      ],
+      "procurement": "Reported award, not an open prime tender. Original award link leads to general city portal, not individual award details; contractor and value require primary confirmation. TRCA RFP 10045559 for creek realignment near Steeles Avenue East is distinct and must be reconciled separately.",
+      "regulatory_contact": "rouge@pc.gc.ca; 416-264-2020",
+      "related_assessment_ids": [
+        "84402"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84403",
+        "https://solvecanada.ca/toronto/contractors/560789-ontario-limited-o-a-r-m-construction",
+        "https://www.toronto.ca/business-economy/doing-business-with-the-city/searching-bidding-on-city-contracts/toronto-bids-portal/",
+        "https://trca.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/1e96a93c-a8b1-4e96-9ac6-b02f9d63860d"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "85900",
+      "name": "Boblo Island Ferry Dock Demolition",
+      "owner": "Fisheries and Oceans Canada",
+      "location": "Amherstburg, Ontario",
+      "baseline_updated_at": "2024-06-14",
+      "priority": "SUBSTANTIALLY_COMPLETED",
+      "scope": "Demolition and removal of deteriorated 70 m by 4.6 m ferry dock and associated structures; replacement railing at retained concrete and environmental restoration.",
+      "milestones": [
+        {
+          "date": "2024-06-14",
+          "detail": "DFO favourable environmental determination."
+        },
+        {
+          "date": "2025-05-09",
+          "detail": "Indexed CanadaBuys contract record; ContractTrail reports CAD 355950 award to Kehoe Marine Construction Ltd."
+        },
+        {
+          "date": "2025-07-04",
+          "detail": "Substantial performance date independently confirmed by published certificate F9-119717, signed August 12 and published August 15."
+        }
+      ],
+      "procurement": "No open procurement. Prime demolition substantially performed. Direct CanadaBuys contract detail unavailable; reported award amount secondary. Listed administrative contract end date does not imply unfinished physical demolition.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/85900",
+        "https://canadabuys.canada.ca/en/tender-opportunities/contract-history/cw2402305-000",
+        "https://contracttrail.ca/vendor/kehoe-marine-construction-ltd",
+        "https://canada.constructconnect.com/dcn/certificates-and-notices/C092A176-D5B5-47D8-8AE7-5EAADE73265E"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "88505",
+      "name": "Culverts Replacement - Ottawa Laboratory (Fallowfield)",
+      "owner": "Canadian Food Inspection Agency",
+      "location": "Ottawa, Ontario",
+      "baseline_updated_at": "2024-04-25",
+      "priority": "DETERMINATION_ISSUED_AWARD_UNVERIFIED",
+      "scope": "Two end-of-life road culverts to be replaced with same-diameter units; erosion protection and revegetation.",
+      "milestones": [
+        {
+          "date": "2024-04-25",
+          "detail": "Notice of intent; May 26 comments closed."
+        },
+        {
+          "date": "2024-09-17",
+          "detail": "Direct CFIA determination confirms no likely significant adverse environmental effects subject to mitigation, despite older project page still in progress."
+        }
+      ],
+      "procurement": "No matching award or live tender verified. Separate central heating and cooling operations contract CW2345721 is not the culvert award. No remaining equipment demand established.",
+      "regulatory_contact": "Amélie Fortin, amelie.fortin@canada.ca; 343-574-6303 (registry officer, not purchasing authority)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88505",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88505/document/159053",
+        "https://canadabuys.canada.ca/en/tender-opportunities/contract-history/cw2345721-000"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "87184",
+      "name": "City of Kawartha Lakes Thurstonia boat-launch/pier stabilization",
+      "owner": "City of Kawartha Lakes",
+      "location": "Thurstonia, Sturgeon Lake, Ontario",
+      "baseline_updated_at": "2023-12-21",
+      "priority": "MAINTENANCE_MONITOR",
+      "scope": "Riprap stabilization adding approximately 60 m2 below ordinary high water; concrete refurbishment of pier approach and replacement of asphalt boat launch approach.",
+      "milestones": [
+        {
+          "date": "2023-12-21",
+          "detail": "Parks Canada consultation notice; January 20 2024 comment closure. Retrieved registry still in progress."
+        },
+        {
+          "date": "2025-03-19",
+          "detail": "City awarded RFQ 2025-012-CQ for 11 other launches. Thurstonia not listed; not evidence of matching award."
+        }
+      ],
+      "procurement": "No current matching tender, award or construction completion verified. Monitor municipal procurement, do not conflate with awarded multi-site program.",
+      "regulatory_contact": "trentsevern@pc.gc.ca; 705-750-4900",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/87184?culture=en-CA",
+        "https://kawarthalakes.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/750c3346-f0f0-45cb-8fb9-06ce4e08d7e4",
+        "https://www.kawarthalakes.ca/explore-play/waterfront/boat-launches/"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "80684",
+      "name": "City of Ottawa Stormwater Management Outfall Rehabilitations",
+      "owner": "City of Ottawa",
+      "location": "Ottawa, Ontario",
+      "baseline_updated_at": "2020-07-15",
+      "priority": "HISTORICAL_AWARD_RECONCILIATION",
+      "scope": "Historical rehabilitation of six deteriorated stormwater outfalls at five locations to improve resilience and erosion protection.",
+      "milestones": [
+        {
+          "date": "2020-06-09",
+          "detail": "Assessment start."
+        },
+        {
+          "date": "2020-08",
+          "detail": "Original registry anticipated August to December 2020 construction; actual completion not established."
+        },
+        {
+          "date": "2020-07-01",
+          "detail": "Secondary award index lists seven storm/combined sewer outfalls contract 45090337; not an exact match to six-outfall assessment."
+        }
+      ],
+      "procurement": "Do not market historic scope as a current tender. No matching award or actual completion verified. Separate 2026 St Joseph storm pumping station and outfall project and other outfall certificates not established as same package.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80684?culture=en-CA",
+        "https://www.biddetail.com/contract-awards/13648649%24946e6560-d15b-4107-8302-6cbbcb702f04",
+        "https://ottawa.ca/en/city-hall/public-engagement/public-engagement-project-search/st-joseph-storm-pumping-station-and-outfall"
+      ]
+    }
+  ]
+}
