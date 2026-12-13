@@ -186,6 +186,7 @@ def main():
     p.add_argument("--results",type=Path,required=True)
     p.add_argument("--root",type=Path,default=ROOT)
     p.add_argument("--directory-live", action="store_true", help="Opt in to free public directory lookup")
+    p.add_argument("--directory-batches", type=int, choices=range(1, 11), default=3, help="Bounded directory requests per run")
     args = p.parse_args()
     report = extract(args.root)
     args.results.mkdir(parents=True,exist_ok=True)
@@ -200,7 +201,7 @@ def main():
     approved_path = args.root / "editorial/company-public-directory-names.json"
     approved_names = read(approved_path, {}).get("names", [])
     if args.directory_live:
-        wikidata_rows, directory_summary = refresh(report, approved_names, args.results)
+        wikidata_rows, directory_summary = refresh(report, approved_names, args.results, max_batches=args.directory_batches)
     else:
         # Reuse fresh cached evidence without network access.
         wikidata_rows, directory_summary = refresh(report, approved_names, args.results, max_batches=0)
