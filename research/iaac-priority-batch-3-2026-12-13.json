@@ -1,0 +1,153 @@
+{
+  "review_date": "2026-12-13",
+  "scope": "Five primary IDs from uploaded IAAC baseline plus two related Carling IDs; do not double count related packages. Regulatory registry and owner web verification; third-party listings treated as leads.",
+  "reconciliation": "No confirmed new lifecycle IDs; full private register and C-series reconciliation outstanding.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "records": [
+    {
+      "iaac_id": "90521",
+      "name": "Greenbank Municipal Transformer Station",
+      "owner": "Hydro Ottawa; PSPC is lead federal authority",
+      "location": "CFIA campus, Ottawa",
+      "existing_lifecycle_candidate": null,
+      "priority": "HIGH",
+      "baseline_updated_at": "2026-06-08",
+      "milestones": [
+        {
+          "date": "2026-07-10",
+          "detail": "Registry reports public comment period closed; determination pending."
+        }
+      ],
+      "scope": "27.6 kV station adjacent to existing 230 kV corridor; two transformers, two high-voltage breakers and two disconnect switches; switchgear and control building, concrete foundations, firewalls, access road and approximately 4.8 km underground electrical infrastructure. Hydro Ottawa targets end-2028 in-service, conditional on approvals; baseline earlier spring 2028 completion estimate not equivalent to in-service.",
+      "procurement": "No current package confirmed.",
+      "supplier_route": "https://hydroottawa.com/en/about-us/policies-and-terms/supply-chain",
+      "regulatory_contact": "TPSGC.RCNLVEEListedeControle-NCRECMPChecklist.PWGSC@tpsgc-pwgsc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90521",
+        "https://hydroottawa.com/en/community/major-projects/greenbank-new-municipal-transformer-station",
+        "https://hydroottawa.com/en/about-us/policies-and-terms/supply-chain"
+      ]
+    },
+    {
+      "iaac_id": "90561",
+      "related_iaac_ids": [
+        "90560",
+        "90559"
+      ],
+      "name": "Carling Cooling Equipment Replacement",
+      "owner": "PSPC",
+      "location": "Carling Campus, Ottawa",
+      "existing_lifecycle_candidate": null,
+      "priority": "HIGH_PACKAGE_TRACKING",
+      "baseline_updated_at": "2026-06-23",
+      "milestones": [
+        {
+          "date": "2026-07-19",
+          "detail": "Registry public comment period closed for buildings 6/7."
+        },
+        {
+          "date": "2026-12-12",
+          "detail": "Public trade listing updated; mechanical prequalification shown post-bid, bid date September 1. Structural steel listing reports December 11 tender to construction manager."
+        }
+      ],
+      "scope": "Three chiller plants serving six buildings, with interbuilding chilled-water piping, pumps, cooling towers, air-cooled chillers, controls, rigging and staged installation preserving cooling service.",
+      "procurement": "BGIS procurement history and trade listing identify package activity; EllisDon named in trade listing scheduling instructions, role/award not independently confirmed. No open package verified. Treat three assessment IDs as related packages, not three unrelated investments.",
+      "supplier_route": "https://www.bgis.merx.com/public/solicitations/3411907214/abstract",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90561",
+        "https://aeic-iaac.gc.ca/050/evaluations/proj/90560",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90559",
+        "https://projects.constructconnect.com/details/7674342-carling-cooling-equipment-replacement%26find_loc%3D-K2H-8E9",
+        "https://www.construction.com/projects/carling-cooling-equipment-replacement-structural-steel-202600481100",
+        "https://www.bgis.merx.com/public/solicitations/3411907214/abstract"
+      ]
+    },
+    {
+      "iaac_id": "90337",
+      "name": "ESAP Distribution Piping, Odenak Connection Phase I/II",
+      "owner": "THEIA Group (proponent); PSPC owns extension infrastructure",
+      "location": "LeBreton Flats, Ottawa",
+      "existing_lifecycle_candidate": null,
+      "priority": "HIGH",
+      "baseline_updated_at": "2026-04-01",
+      "milestones": [
+        {
+          "date": "2026-05-01",
+          "detail": "Public comment period closed; assessment still in progress."
+        },
+        {
+          "date": "2026-06-23",
+          "detail": "Federal government marked launch of broader modernized district energy system; not confirmation of Odenak extension completion."
+        }
+      ],
+      "scope": "Four underground pipes (two heating and two cooling) from Commissioner Street across LRT corridor to 665 Albert Street; trench up to 2.5 m wide, soil management and restoration. Theia identifies LeBreton utility as four-pipe network.",
+      "procurement": "Broader Innovate Energy consortium includes PCL, Equans, Black & McDonald; extension-specific contractor or open package not confirmed.",
+      "supplier_route": "https://theiapartners.com/energy.html",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90337",
+        "https://theiapartners.com/energy.html",
+        "https://www.canada.ca/en/public-services-procurement/news/2026/06/government-of-canada-marks-launch-of-modernized-national-capital-region-district-energy-system.html"
+      ]
+    },
+    {
+      "iaac_id": "88838",
+      "name": "Nassau Mills Dam Replacement, Lock 22",
+      "owner": "Parks Canada; PSPC contracting",
+      "location": "Peterborough",
+      "existing_lifecycle_candidate": null,
+      "priority": "URGENT_TENDER_VERIFICATION",
+      "baseline_updated_at": "2026-05-19",
+      "milestones": [
+        {
+          "date": "2026-10-06",
+          "detail": "Registry reports completed assessment and favourable environmental determination."
+        },
+        {
+          "date": "2026-12-11",
+          "detail": "Third-party CanadaBuys data mirror reports amendment 013 on design/construction solicitation WS5881296127; current official bid deadline not independently accessible."
+        }
+      ],
+      "scope": "New sluiceway dam downstream of existing structure, cofferdams, sluices, stop logs, decks, safety boom, embankment, commissioning and old dam demolition; design life 80–100 years.",
+      "procurement": "Engineering design procurement EQ754-260604 appears in official CanadaBuys contract history; supplier/value not verified. Design/construction solicitation EQ754-270295, WS5881296127-Doc5881315907; mirrors show conflicting closing dates, including Dec 17 and Dec 18; do not advertise as open until official amendment checked.",
+      "regulatory_contact": "trentsevern@pc.gc.ca",
+      "regulatory_phone": "705-750-4900",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88838?culture=en-CA",
+        "https://canadabuys.canada.ca/en/tender-opportunities/contract-history/cw2424303-000",
+        "https://govbidalerts.org/procurements/4522121f-3890-4c5b-b0cd-e3348f4db218",
+        "https://bidmaple.ca/contracts/eq754-270295-nassau-mills-dam-at-lock-22-replacement/01m3axs9fp0b0bk8cbjqtrss05"
+      ]
+    },
+    {
+      "iaac_id": "84331",
+      "name": "Northern Road Link Project",
+      "owner": "Marten Falls First Nation and Webequie First Nation",
+      "location": "Northern Ontario, Ring of Fire corridor",
+      "existing_lifecycle_candidate": null,
+      "priority": "HIGH_LONG_TERM",
+      "baseline_updated_at": "2026-01-16",
+      "milestones": [
+        {
+          "date": "2024-10-17",
+          "detail": "Registry reposted commencement notice; impact statement phase ongoing."
+        },
+        {
+          "date": "2026-11",
+          "detail": "Ontario Fall Statement schedules spring 2028 construction start and November 2031 opening, conditional on approvals and consultation."
+        }
+      ],
+      "scope": "Proposed 117–164 km all-season multi-use road across Attawapiskat River linking proposed Marten Falls Community Access Road and Webequie Supply Road. Potential civil works, bridge structures, aggregates, heavy equipment, remote logistics; not verified procurement.",
+      "procurement": "September 2026 construction-manager award mentioned in Fall Statement applies to Webequie Supply Road, not this road. No Northern Road Link package verified.",
+      "regulatory_contact": "NorthernRoad-RouteDuNord@iaac-aeic.gc.ca",
+      "regulatory_phone": "416-952-1576",
+      "project_engagement": "https://northernroadlink.ca/engagement/",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84331",
+        "https://budget.ontario.ca/2026/fallstatement/chapter-1b-plan.html",
+        "https://www.ontario.ca/page/northern-road-link-project",
+        "https://northernroadlink.ca/projectoverview/"
+      ]
+    }
+  ]
+}
