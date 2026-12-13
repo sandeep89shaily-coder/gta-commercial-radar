@@ -35,7 +35,7 @@ def collect_layer(layer,fetch):
     meta=checked(fetch(url,{}))
     if meta.get("name")!=LAYERS[layer]:raise ValueError("Unexpected layer name")
     fields={x["name"]:x["type"] for x in meta["fields"]}
-    if not REQUIRED<=fields.keys():raise ValueError("Unverified IAAC field schema")
+    if not REQUIRED<=fields.keys():raise ValueError("Unverified IAAC field schema; missing: "+", ".join(sorted(REQUIRED-fields.keys())))
     oid=[k for k,v in fields.items() if v=="esriFieldTypeOID"]
     if len(oid)!=1 or meta.get("uniqueIdInfo",{}).get("OIDFieldContainsHashValue"):raise ValueError("Unsupported object identifier")
     oid=oid[0]
@@ -75,12 +75,17 @@ def run(results,*,fetch=request,day=None):
     grouped={}
     for layer in LAYERS:
         try:
-            rows,info=collect_layer(layer,fetch)
+            def observed_fetch(url,params):
+                obj=fetch(url,params)
+                if not params and url==BASE+"/"+str(layer):
+                    save(root/("IAAC_LAYER_"+str(layer)+"_METADATA.json"),obj)
+                return obj
+            rows,info=collect_layer(layer,observed_fetch)
             status["layers"][str(layer)]=info
             for r in rows:
                 grouped.setdefault(str(r["projectID"]),[]).append(r)
         except Exception as exc:
-            status["layers"][str(layer)]={"status":"HELD","error_type":type(exc).__name__}
+            status["layers"][str(layer)]={"status":"HELD","error_type":type(exc).__name__,"error_message":str(exc)[:1000]}
     out=root/"GTA_RADAR_IAAC_LIVE_STATUS.json"
     if any(v["status"]!="ALL_ENUMERATED_IDS_FETCHED" for v in status["layers"].values()) or not grouped:
         status.update(status="PARTIAL_OR_EMPTY_SNAPSHOT_HELD",baseline_replaced=False)
