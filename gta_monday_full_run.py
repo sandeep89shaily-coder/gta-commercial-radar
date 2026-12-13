@@ -1076,6 +1076,20 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
         report["project_lifecycle_50"] = {"status": "HISTORICAL_OR_STUB_RUN_NO_PAID_RESEARCH"}
     save()
 
+    # Corporate review is opt-in and does not gate municipal collection or publish leads.
+    if not skip_collection and runner is None:
+        try:
+            from gta_corporate_daily import run_daily as run_corporate_daily
+            report["corporate_intelligence"] = run_corporate_daily(results)
+        except (OSError, ValueError, TypeError, KeyError, ImportError, RuntimeError) as exc:
+            report["corporate_intelligence"] = {
+                "status": "CORPORATE_REVIEW_HELD", "error_type": type(exc).__name__,
+                "publication": False, "outreach_authorized": False}
+    else:
+        report["corporate_intelligence"] = {
+            "status": "NOT_RUN_HISTORICAL_OR_TEST_MODE", "publication": False}
+    save()
+
     # Read only the approved public release; identity candidates never become live leads.
     if not skip_collection and runner is None:
         try:
