@@ -1,3 +1,4 @@
+import csv
 import datetime as dt
 import os
 import tempfile
@@ -14,9 +15,12 @@ class CorporateDailyTests(unittest.TestCase):
     def test_missing_contact(self):
         with tempfile.TemporaryDirectory() as folder, patch.dict(os.environ,{"COMINTEL_CORPORATE_ENABLE":"1","SEC_USER_AGENT":""}):
             self.assertEqual(d.run_daily(folder)["status"],"HELD_MISSING_SEC_CONTACT")
-    def test_rotation_and_same_day_reuse(self):
+    def test_full_watchlist_every_day_and_same_day_reuse(self):
+        with (d.ROOT/"corporate_intelligence_watchlist.csv").open(encoding="utf-8-sig",newline="") as f:
+            expected=list(dict.fromkeys(row["ticker"].strip().upper() for row in csv.DictReader(f)))
+        self.assertGreater(len(expected),50)
         def fake_collect(root,agent,batch,days):
-            self.assertLessEqual(len(batch),50)
+            self.assertEqual(batch,expected)
             self.assertEqual(days,30)
             d.save_json(root/"GTA_RADAR_CORPORATE_STATUS.json",{"status":"PASSED","new_candidate_signals":1})
             return 0
@@ -28,7 +32,10 @@ class CorporateDailyTests(unittest.TestCase):
             self.assertEqual(a["status"],"REVIEW_READY")
             self.assertTrue(b["reused_same_day_status"])
             self.assertFalse(b["collection_performed_this_run"])
-            self.assertEqual(c["batch_index"],(a["batch_index"]+1)%a["batch_count"])
+            self.assertEqual(a["coverage_mode"],"FULL_WATCHLIST_DAILY")
+            self.assertEqual(a["requested_tickers"],len(expected))
+            self.assertEqual(c["requested_tickers"],len(expected))
+            self.assertTrue(c["full_scan_completed"])
             self.assertEqual(collect.call_count,2)
     def test_access_hold_no_match(self):
         def fake_collect(root,agent,batch,days):
