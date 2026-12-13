@@ -1,0 +1,156 @@
+{
+  "review_date": "2026-12-13",
+  "scope": "Five primary IDs verified in actual uploaded CSV, one in progress, three completed, one terminated; related 89444 and 80196 not counted as new primary investigations. Cumulative 45 primary records, 36/209 in-progress.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "Full private lifecycle and C-series register not reconciled; no new IDs.",
+  "records": [
+    {
+      "iaac_id": "90015",
+      "related_iaac_ids": [
+        "89444"
+      ],
+      "name": "Transportation Safety and Technology Science Hub",
+      "owner": "PSPC",
+      "location": "Ottawa",
+      "baseline_status": "Completed",
+      "priority": "VERY_HIGH_TRADE_PACKAGE_TRACKING",
+      "project_value_cad": 500000000,
+      "milestones": [
+        {
+          "date": "2022-06",
+          "detail": "Architecture49 and B+H joint venture appointed."
+        },
+        {
+          "date": "2025-03",
+          "detail": "Bird construction management award $12.3m including tax."
+        },
+        {
+          "date": "2026-05-18",
+          "detail": "Site services RFQ bid date, now post-bid per ConstructConnect."
+        },
+        {
+          "date": "2026-10-30",
+          "detail": "PSPC announced exercising full construction management option approximately $404.9m; main construction began fall 2026, expected substantial completion 2031."
+        }
+      ],
+      "contractor": "Bird Construction Group Ltd.",
+      "consultant": "Architecture49 / B+H Architects",
+      "scope": "Laboratories and research workspaces for approximately 260 employees. Prospective categories: laboratory HVAC, electrical distribution, scientific equipment, controls and building trades. Specific remaining packages not confirmed.",
+      "procurement": "Main construction management awarded; $404.9m option not additional to total $500m project value. No verified open trade package.",
+      "contractor_general_phone": "613-912-7738",
+      "public_project_email": "tpsgc.laboratoirescanada-laboratoriescanada.pwgsc@tpsgc-pwgsc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90015",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89444",
+        "https://www.canada.ca/en/public-services-procurement/services/infrastructure-buildings/construction/transportation-safety-technology-science.html",
+        "https://www.newswire.ca/news-releases/government-of-canada-advances-major-infrastructure-project-to-strengthen-transportation-safety-science-and-security-859212071.html",
+        "https://canadabuys.canada.ca/en/tender-opportunities/contract-history/cw2402063-001",
+        "https://canada.constructconnect.com/dcn/canadian-construction-tenders/B470ED9A-4A91-455E-AD99-2B68EB953326",
+        "https://www.bird.ca/contact-us/"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "83639",
+      "name": "Revitalization of Advanced Electronics and Photonics fabrication facility",
+      "owner": "NRC",
+      "location": "Ottawa",
+      "baseline_status": "Completed",
+      "priority": "HIGH_EXPANSION_MONITOR",
+      "milestones": [
+        {
+          "date": "2023-11-14",
+          "detail": "NRC/NCC favourable environmental determination per registry search."
+        },
+        {
+          "date": "2023-09",
+          "detail": "CPFC expansion construction started."
+        },
+        {
+          "date": "2026-05-04",
+          "detail": "Government announced work toward CPFC commercial spin-off with CDEV to attract private capital."
+        }
+      ],
+      "scope": "CPFC modernization funding $90m plus $25m, not entire AEP project valuation. New 8,000 sq ft building expands cleanroom capacity and accommodates up to two commercial-scale MOCVD reactors. NRC 2025–26 results report confirms semiconductor equipment and automation upgrades. Potential cleanroom HVAC, process utilities and specialized equipment; future purchases unverified.",
+      "procurement": "No verified open package. Track commercial spin-off and procurement separately from historical construction. Registry detail page inaccessible; indexed registry results and NRC sources used.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?search=83639",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?culture=en-CA&projDocs=83639",
+        "https://www.nrc.canada.ca/en/research-development/canadian-photonics-fabrication-centre-facility-expansion",
+        "https://www.canada.ca/en/national-research-council/news/2026/05/future-spin-off-of-the-nrcs-canadian-photonics-fabrication-centre.html",
+        "https://nrc.canada.ca/en/corporate/planning-reporting/national-research-council-canadas-2025-26-departmental-results-report"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90568",
+      "name": "Summer Beaver nursing station fuel system upgrades",
+      "owner": "Nibinamik First Nation",
+      "baseline_status": "In progress",
+      "priority": "MEDIUM",
+      "milestones": [
+        {
+          "date": "2026-07-23",
+          "detail": "Public comment period closed; ISC determination pending in accessible registry."
+        }
+      ],
+      "scope": "50,000 L bulk fuel tank, concrete pad, three day tank replacements, piping, two noncombustible fuel kiosks, new controls, fencing and removal of existing tank.",
+      "regulatory_contact": "hannah.silvaggio@sac-isc.gc.ca; 807-624-5921",
+      "procurement": "No verified open tender or contractor award.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90568"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "81378",
+      "name": "NRC building cooling system replacement",
+      "owner": "NRC",
+      "location": "Ottawa",
+      "baseline_status": "Terminated",
+      "priority": "HISTORICAL_HOLD",
+      "milestones": [
+        {
+          "date": "2021-07-06",
+          "detail": "Assessment terminated; reason not verified."
+        }
+      ],
+      "scope": "Historical cooling system equipment replacement. Terminated assessment does not establish project cancellation.",
+      "procurement": "No recent procurement verified; exclude from active queue.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/81378?culture=en-CA"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "80192",
+      "related_iaac_ids": [
+        "80196"
+      ],
+      "name": "Sachigo Lake water and wastewater upgrades",
+      "owner": "Sachigo Lake First Nation",
+      "baseline_status": "Completed",
+      "priority": "OPERATIONS_ONLY",
+      "milestones": [
+        {
+          "date": "2019-10-08",
+          "detail": "Baseline completed assessment."
+        },
+        {
+          "date": "2022-11-30",
+          "detail": "ISC announced completion of water infrastructure upgrades including wastewater lagoon expansion; combined investment approximately $29m over five years."
+        }
+      ],
+      "scope": "Historical water plant, distribution extensions and lagoon upgrade. Penn-co identifies $5.7m water treatment contract, JR Cousin Consultants and SUEZ ultrafiltration skids, UV/chlorination and SCADA. Do not add contract value to combined investment.",
+      "procurement": "Completed; operations monitoring only. Direct wastewater registry page inaccessible; search index and government completion release used.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80192",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80196",
+        "https://www.canada.ca/en/indigenous-services-canada/news/2022/11/sachigo-lake-first-nation-completes-water-system-upgrades-lifts-long-term-drinking-water-advisory.html",
+        "https://www.penn-co.com/projects/sachigo-first-nation-water-treatment-plant/"
+      ],
+      "open_package_verified": false
+    }
+  ]
+}
