@@ -1,0 +1,242 @@
+{
+  "review_date": "2026-12-13",
+  "legacy_reconciliation": {
+    "previous_exact_archive_matches": 21,
+    "new_archive_identity_matches": 4,
+    "total": 25,
+    "records": [
+      {
+        "iaac_id": "90695",
+        "existing_id": "LC-344",
+        "disposition": "EXISTING_ARCHIVED_IDENTITY_NO_REPUBLICATION",
+        "proof": "editorial/project_archive/release-2026-12-13-iaac-third-three/publication-proof.json"
+      },
+      {
+        "iaac_id": "81552",
+        "existing_id": "LC-345",
+        "disposition": "EXISTING_ARCHIVED_IDENTITY_NO_REPUBLICATION",
+        "proof": "editorial/project_archive/release-2026-12-13-iaac-fourth-three/publication-proof.json"
+      },
+      {
+        "iaac_id": "89692",
+        "existing_id": "LC-348",
+        "disposition": "EXISTING_ARCHIVED_IDENTITY_NO_REPUBLICATION",
+        "proof": "editorial/project_archive/release-2026-12-13-iaac-fifth-three/publication-proof.json"
+      },
+      {
+        "iaac_id": "80122",
+        "existing_id": "LC-360",
+        "disposition": "EXISTING_ARCHIVED_IDENTITY_NO_REPUBLICATION",
+        "proof": "editorial/project_archive/release-2026-12-13-iaac-final-four/publication-proof.json"
+      }
+    ]
+  },
+  "screen_scope": "Read batches 21–27 and 29–45; batch 28 quarantined. Civilian commercial shortlist only; exclude historical/private small works and regulated sensitive infrastructure from new candidate queue. Distinctive name search against accessible 360-identity master is preliminary; alternate names and private register not cleared.",
+  "shortlist": [
+    {
+      "iaac_id": "81483",
+      "batch": 25,
+      "title": "Campbellford second Trent River crossing",
+      "disposition": "PRIORITY_MONITOR",
+      "evidence": "County annual-report page describes advancement to shovel-ready status conditional on further funding; earlier indicative tender schedule is not proof of live procurement.",
+      "source_urls": [
+        "https://northumberland.ca/annual-report/what-were-working-on/",
+        "https://joinin.northumberland.ca/trentrivercrossing"
+      ],
+      "prior_dossier": "research/iaac-priority-batch-25-2026-12-13.json",
+      "publication_approved": false,
+      "verified_open_package": false,
+      "new_lifecycle_id": null
+    },
+    {
+      "iaac_id": "85898",
+      "batch": 24,
+      "title": "Blair Road transit priority",
+      "disposition": "PRIORITY_MONITOR",
+      "evidence": "City project page confirms planning/consultation; current construction funding and package award remain unverified.",
+      "source_urls": [
+        "https://ottawa.ca/en/city-hall/public-engagement/public-engagement-project-search/blair-road-transit-priority-and-high-occupancy-vehicle-lanes"
+      ],
+      "prior_dossier": "research/iaac-priority-batch-24-2026-12-13.json",
+      "publication_approved": false,
+      "verified_open_package": false,
+      "new_lifecycle_id": null
+    },
+    {
+      "iaac_id": "90664",
+      "batch": 22,
+      "title": "Cecil and Wilma Graham Park improvements",
+      "disposition": "SCHEDULE_RECONCILIATION",
+      "evidence": "Owner engagement pages conflict between 2026 and 2027; verify revised schedule and funding before publication.",
+      "source_urls": [
+        "https://getinvolved.cityofkingston.ca/cecil-and-wilma-graham-park-improvements",
+        "https://getinvolved.cityofkingston.ca/cecil-and-wilma-graham-park-improvements?tool=survey_tool"
+      ],
+      "prior_dossier": "research/iaac-priority-batch-22-2026-12-13.json",
+      "publication_approved": false,
+      "verified_open_package": false,
+      "new_lifecycle_id": null
+    },
+    {
+      "iaac_id": "80502",
+      "batch": 25,
+      "title": "Baseline Transitway",
+      "disposition": "PRIORITY_MONITOR",
+      "evidence": "Full corridor funding and tender unverified; distinguish interim works.",
+      "source_urls": [],
+      "prior_dossier": "research/iaac-priority-batch-25-2026-12-13.json",
+      "publication_approved": false,
+      "verified_open_package": false,
+      "new_lifecycle_id": null
+    },
+    {
+      "iaac_id": "90653",
+      "batch": 22,
+      "title": "MBQ flood impacted property rehabilitation",
+      "disposition": "RECHECK_OWNER",
+      "evidence": null,
+      "source_urls": [],
+      "prior_dossier": "research/iaac-priority-batch-22-2026-12-13.json",
+      "publication_approved": false,
+      "verified_open_package": false,
+      "new_lifecycle_id": null
+    },
+    {
+      "iaac_id": "90647",
+      "batch": 23,
+      "title": "Pine View clubhouse demolition",
+      "disposition": "RECHECK_OWNER",
+      "evidence": null,
+      "source_urls": [],
+      "prior_dossier": "research/iaac-priority-batch-23-2026-12-13.json",
+      "publication_approved": false,
+      "verified_open_package": false,
+      "new_lifecycle_id": null
+    },
+    {
+      "iaac_id": "90356",
+      "batch": 23,
+      "title": "Eccolands Park boat launch rehabilitation",
+      "disposition": "RECHECK_OWNER",
+      "evidence": null,
+      "source_urls": [],
+      "prior_dossier": "research/iaac-priority-batch-23-2026-12-13.json",
+      "publication_approved": false,
+      "verified_open_package": false,
+      "new_lifecycle_id": null
+    },
+    {
+      "iaac_id": "89886",
+      "batch": 24,
+      "title": "Mitaanjigamiing subdivision",
+      "disposition": "RECHECK_OWNER",
+      "evidence": null,
+      "source_urls": [],
+      "prior_dossier": "research/iaac-priority-batch-24-2026-12-13.json",
+      "publication_approved": false,
+      "verified_open_package": false,
+      "new_lifecycle_id": null
+    },
+    {
+      "iaac_id": "88927",
+      "batch": 24,
+      "title": "Eabametoong subdivision",
+      "disposition": "RECHECK_OWNER",
+      "evidence": null,
+      "source_urls": [],
+      "prior_dossier": "research/iaac-priority-batch-24-2026-12-13.json",
+      "publication_approved": false,
+      "verified_open_package": false,
+      "new_lifecycle_id": null
+    },
+    {
+      "iaac_id": "89002",
+      "batch": 24,
+      "title": "Chippewas of Nawash lot servicing",
+      "disposition": "RECHECK_OWNER",
+      "evidence": null,
+      "source_urls": [],
+      "prior_dossier": "research/iaac-priority-batch-24-2026-12-13.json",
+      "publication_approved": false,
+      "verified_open_package": false,
+      "new_lifecycle_id": null
+    },
+    {
+      "iaac_id": "84220",
+      "batch": 25,
+      "title": "Deer Lake small business centre",
+      "disposition": "RECHECK_OWNER",
+      "evidence": null,
+      "source_urls": [],
+      "prior_dossier": "research/iaac-priority-batch-25-2026-12-13.json",
+      "publication_approved": false,
+      "verified_open_package": false,
+      "new_lifecycle_id": null
+    },
+    {
+      "iaac_id": "82816",
+      "batch": 26,
+      "title": "Neskantaga recreation centre",
+      "disposition": "RECHECK_OWNER",
+      "evidence": null,
+      "source_urls": [],
+      "prior_dossier": "research/iaac-priority-batch-26-2026-12-13.json",
+      "publication_approved": false,
+      "verified_open_package": false,
+      "new_lifecycle_id": null
+    },
+    {
+      "iaac_id": "84477",
+      "batch": 26,
+      "title": "Big Grassy cultural space",
+      "disposition": "RELATED_SCOPE_RECHECK",
+      "evidence": null,
+      "source_urls": [],
+      "prior_dossier": "research/iaac-priority-batch-26-2026-12-13.json",
+      "publication_approved": false,
+      "verified_open_package": false,
+      "new_lifecycle_id": null
+    },
+    {
+      "iaac_id": "84402",
+      "batch": 26,
+      "title": "Conlins Road stormwater outfall restoration",
+      "disposition": "RECHECK_OWNER",
+      "evidence": null,
+      "source_urls": [],
+      "prior_dossier": "research/iaac-priority-batch-26-2026-12-13.json",
+      "publication_approved": false,
+      "verified_open_package": false,
+      "new_lifecycle_id": null
+    },
+    {
+      "iaac_id": "88657",
+      "batch": 27,
+      "title": "Windigo Island dock replacement",
+      "disposition": "RECHECK_OWNER",
+      "evidence": null,
+      "source_urls": [],
+      "prior_dossier": "research/iaac-priority-batch-27-2026-12-13.json",
+      "publication_approved": false,
+      "verified_open_package": false,
+      "new_lifecycle_id": null
+    },
+    {
+      "iaac_id": "89407",
+      "batch": 31,
+      "title": "Shoal Lake 40 septic system rehabilitation",
+      "disposition": "RELATED_SCOPE_RECHECK",
+      "evidence": null,
+      "source_urls": [],
+      "prior_dossier": "research/iaac-priority-batch-31-2026-12-13.json",
+      "publication_approved": false,
+      "verified_open_package": false,
+      "new_lifecycle_id": null
+    }
+  ],
+  "owner_web_rechecks": 3,
+  "publication": false,
+  "new_lifecycle_ids": 0,
+  "verified_open_packages": 0,
+  "limitations": "Not a full source re-investigation of all shortlisted projects; no website deployment validation or private register clearance."
+}
