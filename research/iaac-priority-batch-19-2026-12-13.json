@@ -1,0 +1,148 @@
+{
+  "review_date": "2026-12-13",
+  "scope": "Five primary IDs selected from actual uploaded CSV. Recounted 90 previous unique primary IDs, 81 in progress; now 95 primary, 86/209 in-progress. Related IDs excluded. No website publication, no new lifecycle IDs.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "records": [
+    {
+      "iaac_id": "83878",
+      "name": "Kingston Inner Harbour Sediment Management Project",
+      "owner": "Transport Canada and Parks Canada",
+      "priority": "HIGH_DESIGN_TRACKING",
+      "milestones": [
+        {
+          "date": "2022-08-18",
+          "detail": "Registry assessment commenced."
+        },
+        {
+          "date": "2023-12-18",
+          "detail": "WSP engineering contract commenced, duration to 2030-12-31."
+        }
+      ],
+      "contractor": "WSP Canada Group Limited",
+      "engineering_contract_cad": 2654400.28,
+      "contract_number": "CW2334315",
+      "scope": "Targeted dredging, isolation and thin-layer capping, enhanced natural recovery and nature-based shoreline remediation.",
+      "procurement": "Design awarded; current construction tender and timeline not verified. Contract amount includes amendments and is not whole project budget.",
+      "contracting_contact": "chinthaka.somaratna@tpsgc-pwgsc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83878",
+        "https://canadabuys.canada.ca/en/tender-opportunities/contract-history/cw2334315-000",
+        "https://kihproject-projetpik.ca/Home/ProjectEN"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "89139",
+      "name": "Clowes Weir Rehabilitation",
+      "owner": "Parks Canada",
+      "priority": "AWARD_TRACKING",
+      "milestones": [
+        {
+          "date": "2024-12-20",
+          "detail": "Assessment notice."
+        },
+        {
+          "date": "2026-09-08",
+          "detail": "Construction tender reported published."
+        },
+        {
+          "date": "2026-10-15",
+          "detail": "Reported latest closing date, now elapsed; other mirror reports Oct 8."
+        }
+      ],
+      "scope": "Masonry, concrete apron, cofferdams, dewatering, steel stop-log liners, winch refurbishment, deck and civil works.",
+      "solicitation": "5P468-26-0042/A; CB-946-61606010",
+      "procurement": "Secondary listing states closed; official tender detail unavailable. Award not verified. Contract completion target May 30 2028, not bid deadline.",
+      "contracting_contact": "sheldon.lalonde@pc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89139",
+        "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-946-61606010",
+        "https://contracttrail.ca/tender/clowes-weir-reconstruction-rideau-canal-national-historic-site-of-cana-cb-946-61606010",
+        "https://www.tendering.ca/tenders/clowes-weir-reconstruction-rideau-canal-national-historic-site-of-canada-c212197f",
+        "https://projects.constructconnect.com/details/7700784-clowes-weir-reconstruction-rideau-canal-national-historic-site-of-canada"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "89134",
+      "name": "Long Island Lock 14 Masonry Rehabilitation",
+      "owner": "Parks Canada",
+      "priority": "AWARDED_CONSTRUCTION_TRACKING",
+      "milestones": [
+        {
+          "date": "2024-12-20",
+          "detail": "Assessment notice."
+        },
+        {
+          "date": "2026-08-07",
+          "detail": "Parks Canada announced multi-year rehabilitation and confirmed Louis W. Bray Construction as contractor."
+        }
+      ],
+      "contractor": "Louis W. Bray Construction",
+      "scope": "Masonry measurements, replacement stone fabrication, masonry rehabilitation and site mobilization.",
+      "procurement": "Main contractor awarded; individual trade packages unverified. $36.2m November 2025 federal funding covers three Rideau Canal projects, not this project alone.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89134",
+        "https://www.parcs.canada.ca/lhn-nhs/on/rideau/visit/infrastructure/ottawa/2026-08-07-rehabilitation-long-island",
+        "https://www.canada.ca/en/parks-canada/news/2025/11/government-of-canada-takes-action-to-improve-infrastructure-and-conserve-the-rideau-canal-national-historic-site.html"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "81669",
+      "name": "Wasauksing First Nation Peatland Wastewater System",
+      "owner": "Wasauksing First Nation",
+      "priority": "AWARD_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2021-03-18",
+          "detail": "Funding announcement: federal 1645650, provincial 402197 and community 146353 CAD."
+        },
+        {
+          "date": "2025-07-24",
+          "detail": "Official FNESL tender 43044 closed."
+        }
+      ],
+      "scope": "Peat filters and wetland, 370 m 200mm PVC sewer, 60 m service connections, 105000 L septic tank, 60000 L equalization tank, packaged lift station and control panel, HDPE forcemain.",
+      "procurement": "Closed tender, award and actual completion not verified.",
+      "regulatory_contact": "christopher.kobylinski@infc.gc.ca; 343-548-6409",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/81669",
+        "https://fnesl.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/fbc68000-49c4-4347-b057-2d41f45e7b6b",
+        "https://news.ontario.ca/en/backgrounder/60807/canada-and-ontario-invest-in-clean-water-wastewater-and-storm-water-projects-in-37-first-nation-comm"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "84544",
+      "name": "Northwest Angle 33 Dog Paw Water Treatment Plant Upgrade",
+      "owner": "Northwest Angle 33 First Nation",
+      "priority": "OPERATIONS_MONITOR",
+      "milestones": [
+        {
+          "date": "2025-09-05",
+          "detail": "Certificate confirms substantial performance."
+        },
+        {
+          "date": "2025-09-15",
+          "detail": "Certificate signed by payment certifier JR Cousin Consultants."
+        }
+      ],
+      "contractor": "Penn-co Construction Canada (2003) Ltd.",
+      "consultant": "JR Cousin Consultants Ltd.",
+      "scope": "Treatment building expansion, reservoirs, intake/outfall piping, backwash settling tank, treatment and pump upgrades.",
+      "procurement": "Substantially performed; no current open package verified. Distinct from Angle Inlet plant opened in 2023.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84544?culture=en-CA",
+        "https://certificates.link2build.ca/Search/Detail/84ca567e-469c-4e8b-983a-b35c00da07d2"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    }
+  ]
+}
