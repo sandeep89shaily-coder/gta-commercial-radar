@@ -1,0 +1,39 @@
+{
+  "observed_on": "2026-12-13",
+  "publication": false,
+  "registry_coverage": "50 public seed plus 129 expansion records inspected; private baseline unavailable; no new lifecycle IDs assigned",
+  "records": [
+    {
+      "reference": "90889",
+      "project": "Burlington Lift Bridge transformer replacement",
+      "location": "Burlington",
+      "proponent": "Public Services and Procurement Canada",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90889",
+      "document_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90889/document/168388",
+      "notice_date": "2026-11-12",
+      "registry_last_modified": "2026-12-11",
+      "status": "ASSESSMENT_IN_PROGRESS",
+      "scope": "Replace 1 MVA transformer; underground duct bank, concrete vault, utility pole and electrical connections.",
+      "comment_deadline_note": "Registry project page says December 11; notice says December 12. Both dates have passed; not a tender deadline.",
+      "next_check": "Check current determination and CanadaBuys tender or award records; reconcile existing project ID.",
+      "open_supplier_package_verified": false,
+      "new_project_verified": false,
+      "publication": false
+    },
+    {
+      "reference": "90724",
+      "project": "Pearson T1Clean Heat geoexchange test boreholes",
+      "location": "Toronto Pearson International Airport",
+      "proponent": "Greater Toronto Airports Authority",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90724",
+      "document_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90724/document/168389",
+      "determination_date": "2026-11-13",
+      "status": "ENVIRONMENTAL_DETERMINATION_FOR_TEST_BOREHOLES",
+      "scope": "Investigate geoexchange feasibility for future central utility plant heating and cooling decarbonization. Determination applies to test boreholes, not full future borefield construction.",
+      "next_check": "Track LIFT program packages and GTAA procurement; verify existing lifecycle identity.",
+      "open_supplier_package_verified": false,
+      "new_project_verified": false,
+      "publication": false
+    }
+  ]
+}
