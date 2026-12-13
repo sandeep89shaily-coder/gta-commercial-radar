@@ -1,0 +1,161 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 40,
+  "scope": "Actual pandas comparison of original CSV: 191 previously counted distinct IDs, all present; 182/209 baseline covered. Five genuine remaining IDs screened. Two substantive investigations, three limited-source preliminary reviews; 187/209 screened, 22 not screened, three additional follow-up records. Total primary IDs screened 196 including nine outside baseline. Do not represent limited reviews as completed deep investigations.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "No new lifecycle identities. Direct registry retrieval failed for four records; official indexed identity confirmed. Detailed private-register and contract award verification outstanding.",
+  "records": [
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "85828",
+      "name": "LSFN Burial Site Mapping",
+      "owner": "Lac Seul First Nation",
+      "location": "Ontario",
+      "baseline_updated_at": "2023-08-04",
+      "priority": "COMMUNITY_AUTHORIZED_HERITAGE_PROTECTION",
+      "scope": "Shoreline stabilization and erosion protection, rockfill, geotextiles and vegetation restoration. Sensitive burial locations and site-specific access or design omitted.",
+      "milestones": [
+        {
+          "date": "2023-08-04",
+          "detail": "Assessment start; retrieved registry remains in progress."
+        },
+        {
+          "date": "2023-08-21",
+          "detail": "CE Strategies project page confirms supporting community-led burial mapping and protection initiative."
+        }
+      ],
+      "procurement": "No matching live tender, construction award or project budget verified. Consultant involvement is not an award confirmation; respect community authorization. Separate residential-school investigation funding and archaeological contracts not attributed to this assessment.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/85828",
+        "https://www.cestrategies.ca/project/community-burial-site-mapping-protection/",
+        "https://www.lacseulfn.org/lands-resources"
+      ],
+      "research_status": "REVIEWED"
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "81237",
+      "name": "Canadian Coast Guard - Otter Islands Helipad Installations Project",
+      "owner": "Canadian Coast Guard",
+      "location": "Ontario",
+      "baseline_updated_at": "2020-12-22",
+      "priority": "HISTORICAL_AWARD_TRACKING",
+      "scope": "Historical public infrastructure renewal and demolition; no detailed operational configurations recorded.",
+      "milestones": [
+        {
+          "date": "2020-12-22",
+          "detail": "Indexed assessment notice dated December 22, 2020."
+        },
+        {
+          "date": "2023-09-13",
+          "detail": "CanadaBuys index lists historical replacement solicitation closing."
+        },
+        {
+          "date": "2024-03-01",
+          "detail": "CanadaBuys index lists demolition solicitation closing."
+        },
+        {
+          "date": "2024-10-02",
+          "detail": "Bruce Peninsula Press reports demolition and names East Elgin Concrete Forming marine division as contractor."
+        },
+        {
+          "date": "2025-08-13",
+          "detail": "CanadaBuys index reports subsequent construction solicitation amended closing date. Award index displays December 31, 2025; direct award and contractor not verified."
+        }
+      ],
+      "procurement": "No verified open package. Historical demolition contractor reported by local press, not independently confirmed by original award. Subsequent construction award value and contractor unavailable.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/81237?culture=en-CA",
+        "https://brucepeninsulapress.com/2024/10/02/helipad-removed-from-north-otter-island/",
+        "https://canadabuys.canada.ca/en/tender-opportunities?current_tab=t&items_per_page=50&order=field_award_contract_number&sort=asc&words=72141000"
+      ],
+      "limitations": "Direct registry and individual award unavailable; official indexed records and independent reporting used.",
+      "research_status": "REVIEWED"
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "85759",
+      "name": "Modernized Combined Electrolysis and Catalytic Exchange",
+      "owner": "Atomic Energy of Canada Limited; Canadian Nuclear Laboratories",
+      "location": "Ontario",
+      "baseline_updated_at": "2023-12-22",
+      "priority": "REGULATORY_MONITOR",
+      "scope": "Proposed regulated nuclear laboratory modernization; technical process specifications excluded.",
+      "milestones": [
+        {
+          "date": "2024-01-28",
+          "detail": "Official indexed registry last modification; status in progress."
+        }
+      ],
+      "procurement": "No matching award, current solicitation or budget verified. General authorized supplier registration and opportunities available through CNL vendor portal.",
+      "supplier_route": "https://www.cnl.ca/home/vendor-portal/",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/85759",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?search=Canadian+Nuclear+Laboratories&showMap=true",
+        "https://www.cnl.ca/home/vendor-portal/procurement-opportunities-awards/"
+      ],
+      "research_status": "LIMITED_SOURCE_REVIEW",
+      "limitations": "Direct registry page inaccessible; indexed status and general supplier route verified, current project-specific procurement not established."
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "90457",
+      "name": "Toronto - Build Boat Shed – HMCS Star",
+      "owner": "Department of National Defence",
+      "location": "Toronto, Ontario",
+      "baseline_updated_at": "2026-05-15",
+      "priority": "PRELIMINARY_REGULATORY_REVIEW",
+      "scope": "Proposed boat storage building; no detailed site or operational information recorded.",
+      "milestones": [
+        {
+          "date": "2026-05-15",
+          "detail": "Original CSV update. Indexed official text says authority considering comments."
+        }
+      ],
+      "procurement": "No current award, budget or matching solicitation verified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90457"
+      ],
+      "research_status": "LIMITED_SOURCE_REVIEW",
+      "limitations": "Direct registry unavailable, indexed title and consultation status only."
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "82983",
+      "name": "Nav Canada Pearson Localizer 23 Remote Unit",
+      "owner": "NAV Canada; GTAA assessment authority",
+      "location": "Ontario",
+      "baseline_updated_at": "2021-09-14",
+      "priority": "HISTORICAL_REGULATORY_REVIEW",
+      "scope": "Historical aviation infrastructure assessment; operational and technical details omitted.",
+      "milestones": [
+        {
+          "date": "2021-09-14",
+          "detail": "Original CSV update; indexed official text says GTAA considering comments."
+        }
+      ],
+      "procurement": "No verified live tender, award, budget or construction status.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/82983"
+      ],
+      "research_status": "LIMITED_SOURCE_REVIEW",
+      "limitations": "Direct registry unavailable; indexed title and consultation status only."
+    }
+  ]
+}
