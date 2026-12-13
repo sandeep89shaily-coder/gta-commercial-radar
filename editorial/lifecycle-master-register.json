@@ -5,16 +5,16 @@
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 125,
-    "consolidated_register": 356,
+    "added_project_identities": 129,
+    "consolidated_register": 360,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 356,
+    "projects_with_linked_public_records": 360,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 395,
+    "unique_public_records": 399,
     "dispositions": {
       "linked_existing_project": 232,
       "procurement_record_not_counted": 35,
-      "new_project_identity": 125,
+      "new_project_identity": 129,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -3224,6 +3224,42 @@
       "public_record_ids": [
         "lifecycle:LC-356"
       ]
+    },
+    {
+      "id": "LC-357",
+      "name": "Correctional Service Canada — Collins Bay Institution fuel storage tank replacements",
+      "location": "Kingston",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-357"
+      ]
+    },
+    {
+      "id": "LC-358",
+      "name": "Department of National Defence — Fort York Armoury roof and drainage rehabilitation",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-358"
+      ]
+    },
+    {
+      "id": "LC-359",
+      "name": "Department of National Defence — Petroleum storage tank system upgrades",
+      "location": "North Bay",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-359"
+      ]
+    },
+    {
+      "id": "LC-360",
+      "name": "Canadian Nuclear Laboratories — Chalk River Near Surface Disposal Facility",
+      "location": "Deep River",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-360"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -5164,6 +5200,26 @@
       "status": "new_project_identity",
       "project_id": "LC-356",
       "basis": "Official IAAC 90358; accessible register review; private aliases unavailable."
+    },
+    "lifecycle:LC-357": {
+      "status": "new_project_identity",
+      "project_id": "LC-357",
+      "basis": "Official IAAC 90451 and supporting regulator records; accessible register review; private aliases unavailable."
+    },
+    "lifecycle:LC-358": {
+      "status": "new_project_identity",
+      "project_id": "LC-358",
+      "basis": "Official IAAC 90735 and supporting regulator records; accessible register review; private aliases unavailable."
+    },
+    "lifecycle:LC-359": {
+      "status": "new_project_identity",
+      "project_id": "LC-359",
+      "basis": "Official IAAC 90732 and supporting regulator records; accessible register review; private aliases unavailable."
+    },
+    "lifecycle:LC-360": {
+      "status": "new_project_identity",
+      "project_id": "LC-360",
+      "basis": "Official IAAC 80122 and supporting regulator records; accessible register review; private aliases unavailable."
     }
   }
 }
