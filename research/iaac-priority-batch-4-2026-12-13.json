@@ -1,0 +1,145 @@
+{
+  "review_date": "2026-12-13",
+  "scope": "Five primary baseline project IDs plus related Michipicoten assessment. No lifecycle IDs assigned; full register reconciliation pending.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "records": [
+    {
+      "iaac_id": "90200",
+      "related_iaac_ids": [
+        "90882"
+      ],
+      "name": "Michipicoten First Nation Water Treatment Plant Upgrades",
+      "owner": "Michipicoten First Nation",
+      "baseline_updated_at": "2026-02-03",
+      "priority": "VERY_HIGH",
+      "existing_lifecycle_candidate": null,
+      "milestones": [
+        {
+          "date": "2025-10-30",
+          "detail": "Federal contribution agreement CAD 10,834,746 through March 31 2032; not total capex."
+        },
+        {
+          "date": "2026-10-08",
+          "detail": "Favourable environmental determination under HICC."
+        },
+        {
+          "date": "2026-12-07",
+          "detail": "Favourable determination under ISC, additional funding requested based on Class A estimate; same development."
+        }
+      ],
+      "scope": "176 m2 extension; two 4 L/s conventional treatment trains, UV and chlorination, chemical feed, 32 L/s fire flow, intake screen, reservoir, electrical service/panels, HVAC, generator and pumps. Reservoir figures in registry inconsistent: 179 to 327 m3 versus at least 173 m3 additional; verify design before specifying.",
+      "procurement": "Trade listing Sept 1 reports main construction tender May 2027 at earliest, approximate 20 month duration; not owner-confirmed. Treatment equipment RFP mirror Sept 8; no current open bid or award verified.",
+      "regulatory_contact": "maryjane.moses@sac-isc.gc.ca",
+      "regulatory_phone": "873-452-2426",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90200",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90882",
+        "https://search.open.canada.ca/grants/record/infc,278-2025-2026-Q3-00036,current",
+        "https://projects.constructconnect.com/details/7322939-rfp-engineering-michipicoten-first-nation-wtp-upgrades%26find_loc%3D-P0S-1K0"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90629",
+      "name": "Pikangikum First Nation Short Term Water and Wastewater Upgrades",
+      "owner": "Pikangikum First Nation",
+      "baseline_updated_at": "2026-07-20",
+      "priority": "VERY_HIGH",
+      "existing_lifecycle_candidate": null,
+      "milestones": [
+        {
+          "date": "2026-11-30",
+          "detail": "ISC issued favourable environmental determination, assessment completed."
+        }
+      ],
+      "scope": "Phase 1 mechanical and electrical component replacement; phase 2 containerized 10 L/s membrane filtration, containerized MBBR, new sewage pumping station and rerouted forcemain, automation and redundancy. Longer-term infrastructure recommended 5–7 years after phases 1 and 2.",
+      "regulatory_contact": "maryjane.moses@sac-isc.gc.ca",
+      "regulatory_phone": "873-452-2426",
+      "procurement": "No verified open package, purchasing contact or construction award.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90629"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90709",
+      "name": "Eastern Bridge Project",
+      "owner": "Housing, Infrastructure and Communities Canada (formerly PSPC)",
+      "location": "Ottawa ON / Gatineau QC",
+      "baseline_updated_at": "2026-09-02",
+      "priority": "URGENT_SURVEY_TENDER_CHECK",
+      "existing_lifecycle_candidate": null,
+      "milestones": [
+        {
+          "date": "2026-10-30",
+          "detail": "Registry reports responsibility transferred to HICC; government project page gives November 2 effective transfer. Preserve source distinction."
+        },
+        {
+          "date": "2026-12-03",
+          "detail": "IAAC determined impact assessment required; still planning, not construction approval."
+        }
+      ],
+      "scope": "Proposed ~2 km bridge and ~9 km road/intersection modifications between A50 and Hwy 417. Future construction packages unverified.",
+      "procurement": "CanadaBuys list amended Nov 27 shows High-Precision Control Network Eastern Bridge closing Dec 14. Notice mirror gives WS5883748790-Doc5895701632, amended deadline Dec 14 2026 14:00 EST and contact Nicolas Thomas Marcil. Direct solicitation amendment not independently opened; verify before bidding.",
+      "reported_deadline": "2026-12-14T14:00:00-05:00",
+      "solicitation": "WS5883748790",
+      "regulatory_contact": "eastbridge-pontest@iaac-aeic.gc.ca",
+      "regulatory_phone": "902-426-0564",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90709",
+        "https://www.canada.ca/en/public-services-procurement/services/infrastructure-buildings/bridges-docks-dams/eastern-bridge-national-capital-region.html",
+        "https://canadabuys.canada.ca/en/tender-opportunities?current_tab=t&items_per_page=50&order=field_sortable_contract_amount&sort=desc&words=81151604",
+        "https://tenderbell.ca/tender/632-high-precision-control-network-eastern-bridge"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "89406",
+      "name": "Seine River First Nation Water Treatment Plant Construction",
+      "owner": "Seine River First Nation",
+      "baseline_updated_at": "2025-04-01",
+      "priority": "HIGH_DESIGN_RECONCILIATION",
+      "existing_lifecycle_candidate": null,
+      "milestones": [
+        {
+          "date": "2025-05-01",
+          "detail": "Comment period closed; registry remains in progress."
+        },
+        {
+          "date": "2026-05-07",
+          "detail": "ISC tracker reports funded design of plant upgrades and expansion, operational improvements and standpipe project. Reconcile replacement vs expansion wording; current detailed scope not independently confirmed."
+        }
+      ],
+      "scope": "Registry proposes replacement WTP, 90 m 200 mm intake, low lift station with 400 m 200 mm pipe, ~100 m3 reservoir, ~1300 m each water/sewer extensions, booster and sewage pumping stations and existing watermain replacement.",
+      "regulatory_contact": "amenda.hong@sac-isc.gc.ca",
+      "procurement": "No open tender or award verified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89406",
+        "https://www.sac.gc.ca/eng/1770650447418/1770650669369"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90722",
+      "name": "Confederation Park Storm Sewer Renewal",
+      "owner": "City of Ottawa",
+      "authority": "National Capital Commission",
+      "baseline_updated_at": "2026-08-24",
+      "priority": "MONITOR",
+      "existing_lifecycle_candidate": null,
+      "milestones": [
+        {
+          "date": "2026-11-10",
+          "detail": "NCC favourable environmental determination."
+        }
+      ],
+      "scope": "Replacement of three 250 mm storm drainage leads, total ~25 m; excavation, sediment control and landscape restoration. Planned fall 2026, two weeks; actual completion not confirmed.",
+      "procurement": "No verified tender or award. Small scope; check completion before outreach.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90722"
+      ],
+      "open_package_verified": false
+    }
+  ]
+}
