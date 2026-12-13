@@ -37,7 +37,7 @@ jobs:
           python -m unittest discover -s tests -p test_company_ats.py
       - name: Extract complete lifecycle review queue
         run: |
-          python gta_lifecycle_organization_registry.py --results "${RUNNER_TEMP}/company-review"
+          python gta_lifecycle_organization_registry.py --results "${RUNNER_TEMP}/company-review" --directory-live --directory-batches 7
           python -c 'import json, os, pathlib; r=json.loads((pathlib.Path(os.environ["RUNNER_TEMP"])/"company-review"/"COMPANY_ORGANIZATION_REVIEW.json").read_text()); print(json.dumps(r["counts"], indent=2)); assert r["counts"]["documents"] > 0; assert r["counts"]["registered_projects"] > 0; assert r["status"] == "REVIEW_ONLY_NOT_APPROVED_FOR_FETCH"'
       - name: Enumerate unresolved document identities
         run: |
@@ -45,6 +45,9 @@ jobs:
       - name: Audit alias-group sizes without exposing document content
         run: |
           python -c 'import json, os, pathlib; r=json.loads((pathlib.Path(os.environ["RUNNER_TEMP"])/"company-review"/"COMPANY_ORGANIZATION_REVIEW.json").read_text()); g=r.get("possible_alias_groups", []); sizes=sorted((len(x["labels"]) for x in g),reverse=True); print(json.dumps({"group_sizes":sizes,"group_label_total":sum(sizes),"groups_over_ten":sum(n>10 for n in sizes),"manual_endpoint_matches":r["counts"].get("exact_labels_with_manual_endpoint_review"),"unmatched_endpoint_reviews":r["counts"].get("unmatched_endpoint_reviews")},indent=2)); assert sum(sizes)==r["counts"].get("labels_in_possible_alias_groups",0); assert all(n>=2 for n in sizes)'
+      - name: Export public directory cache for seed review
+        run: |
+          python -c 'import os,pathlib,json; p=pathlib.Path(os.environ["RUNNER_TEMP"])/"company-review"/"COMPANY_WIKIDATA_CACHE.json"; print("PUBLIC_DIRECTORY_CACHE "+json.dumps(json.loads(p.read_text()) if p.is_file() else {},ensure_ascii=True,separators=(",",":")))'
       - name: Retain review-only worklist
         uses: actions/upload-artifact@v4
         with:
@@ -53,5 +56,6 @@ jobs:
             ${{ runner.temp }}/company-review/COMPANY_ORGANIZATION_REVIEW.json
             ${{ runner.temp }}/company-review/COMPANY_ENDPOINT_DISCOVERY.json
             ${{ runner.temp }}/company-review/COMPANY_WIKIDATA_EVIDENCE.json
+            ${{ runner.temp }}/company-review/COMPANY_WIKIDATA_CACHE.json
           retention-days: 14
           if-no-files-found: error
