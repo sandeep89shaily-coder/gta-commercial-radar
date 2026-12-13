@@ -1,0 +1,127 @@
+{
+  "review_date": "2026-12-13",
+  "scope": "Five primary IDs from uploaded classified register, all in-progress baseline. Building 441 previously noted as related ID, now independently investigated. Cumulative reported primary reviews 65, 56/209 in-progress; counts inherited from earlier batches and not independently re-audited.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "No new lifecycle IDs assigned; full register reconciliation pending.",
+  "records": [
+    {
+      "iaac_id": "90413",
+      "name": "Pretty Channel Dams Stabilization",
+      "owner": "Parks Canada",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-04-28",
+      "priority": "HIGH_AWARD_TRACKING",
+      "milestones": [
+        {
+          "date": "2026-06-10",
+          "detail": "Stage 1 contractor qualification reported published; closing June 23."
+        },
+        {
+          "date": "2026-10-06",
+          "detail": "Registry latest update reports favourable determination; key document dated September 10, date discrepancy retained."
+        }
+      ],
+      "scope": "Post-tensioned spillway anchors, rockfill at dam abutments, replacement steel walkway and handrails.",
+      "procurement": "5P468-26-0047/A, two-stage qualification process per tender mirror. Stage 2 award not verified. Earlier assessment 84120 terminated due to budget constraints; stabilization is narrower work.",
+      "regulatory_contact": "trentsevern@pc.gc.ca; 705-750-4900",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90413",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84120/document/166468?culture=en-CA",
+        "https://bidsnear.com/canada/tenders/stage-1-pretty-channel-dams-stabilization-ontario-waterways-cb-158-25693496/"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90449",
+      "related_iaac_ids": [
+        "90450"
+      ],
+      "name": "Area X.O Building 441 redevelopment",
+      "owner": "Invest Ottawa",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-05-07",
+      "priority": "HIGH_SCHEDULE_TRACKING",
+      "milestones": [
+        {
+          "date": "2026-06-09",
+          "detail": "Consultation closed; NCC determination pending."
+        }
+      ],
+      "scope": "Demolition and replacement within existing footprint, machine/workshop facility with support spaces. Target readiness March 31 2027, not verified achieved.",
+      "procurement": "No package-specific contractor, award or tender verified. Related Building 430 investigated in batch 7; Building 441 now receives its own detailed assessment review. Do not double count broader investment.",
+      "regulatory_contact": "Civil-Enviro@ncc-ccn.ca; 613-239-5000",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90449?culture=en-CA",
+        "https://areaxo.com/about-us/"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90727",
+      "name": "Grassy Narrows First Nation Family Services Building",
+      "owner": "Grassy Narrows First Nation",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-08-26",
+      "priority": "HIGH",
+      "milestones": [
+        {
+          "date": "2026-09-28",
+          "detail": "ISC favourable environmental determination."
+        }
+      ],
+      "scope": "1487 m2 single-storey timber frame office, accessible meeting and cultural rooms, covered deck, parking, water/wastewater, electrical and telecom connections, road realignment.",
+      "procurement": "No matching award or open package verified. Potential building mechanical/electrical and site services, not confirmed orders.",
+      "regulatory_contact": "maryjane.moses@sac-isc.gc.ca; 873-452-2426",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90727",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90727/document/168059"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90344",
+      "name": "Mādahòkì Farm Lodge Expansion and Electrical Upgrades",
+      "owner": "NCC lands leased by Indigenous Experiences",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-04-02",
+      "priority": "MEDIUM_STATUS_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2026-10-14",
+          "detail": "NCC favourable environmental determination."
+        }
+      ],
+      "scope": "499 m2 lodge addition, overhead three-phase service replacing single phase, pad-mounted transformer, underground distribution supporting future EV chargers, hydrant, four underground fire suppression holding tanks and wastewater tank.",
+      "procurement": "Original December 2026 completion target not verified. No current award or tender confirmed.",
+      "regulatory_contact": "Civil-Enviro@ncc-ccn.ca; 613-239-5000",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90344?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90344/document/168180"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90579",
+      "name": "Linden Terrace Storm Sewer Upgrades",
+      "owner": "City of Ottawa",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-06-26",
+      "priority": "MEDIUM_ADVANCE_PROCUREMENT",
+      "milestones": [
+        {
+          "date": "2026-06-26",
+          "detail": "Notice of intent; no later determination verified."
+        }
+      ],
+      "scope": "Replace two existing 100 mm storm sewer outlets with new 250 mm storm sewer through Patterson Creek Park; hydrovac near trees, cementitious grout abandonment, outfall and landscape reinstatement.",
+      "schedule": "Registry targets fall 2027 construction, one to two months, landscaping spring 2028.",
+      "procurement": "No matching open tender or award verified.",
+      "regulatory_contact": "IA-EI@ncc-ccn.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90579"
+      ],
+      "open_package_verified": false
+    }
+  ]
+}
