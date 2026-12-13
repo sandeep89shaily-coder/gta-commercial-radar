@@ -1,0 +1,160 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 41,
+  "scope": "Original CSV audit: 196 prior distinct primary IDs, all present; 187/209 original baseline screened. Five confirmed unreviewed IDs reviewed using official project pages, including alternate URL for 80892. Now 192/209 screened, 17 unscreened, three prior limited-source follow-ups. Total primary IDs screened 201. 189 baseline reviewed beyond preliminary classification; not evidence all procurement or current construction status is verified.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "No new lifecycle identities. Meaford relocation is a separate assessment but conditional on pumped storage; candidate link to C013. Public regulatory and ordinary commercial construction information only. Private alias and award checks outstanding.",
+  "records": [
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "research_status": "REVIEWED_REGULATORY_AND_PROCUREMENT",
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "owner": "Department of National Defence",
+      "iaac_id": "80891",
+      "name": "Petawawa fleet support facility",
+      "location": "Petawawa, Ontario",
+      "baseline_updated_at": "2020-07-29",
+      "priority": "HISTORICAL_CONSTRUCTION_MONITOR",
+      "scope": "Proposed building construction for fleet maintenance and storage. General commercial building scope only.",
+      "milestones": [
+        {
+          "date": "2020-07-29",
+          "detail": "Notice of intent."
+        },
+        {
+          "date": "2020-08-18",
+          "detail": "Public consultation closed; retrieved registry still in progress."
+        }
+      ],
+      "procurement": "No exact construction award, project budget or current tender verified. CanadaBuys heavy equipment rental CW2368991 and maintenance CW2235630 are different service contracts, not evidence of building construction award.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80891",
+        "https://canadabuys.canada.ca/en/tender-opportunities/contract-history/cw2368991-000",
+        "https://canadabuys.canada.ca/en/tender-opportunities/contract-history/cw2235630-001"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "research_status": "REVIEWED_REGULATORY_AND_PROCUREMENT",
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "owner": "Department of National Defence",
+      "iaac_id": "80892",
+      "name": "Petawawa training building",
+      "location": "Petawawa, Ontario",
+      "baseline_updated_at": "2020-07-29",
+      "priority": "HISTORICAL_CONSTRUCTION_MONITOR",
+      "scope": "Proposed new institutional building. Specialized training configurations excluded.",
+      "milestones": [
+        {
+          "date": "2020-07-29",
+          "detail": "Notice of intent."
+        },
+        {
+          "date": "2020-08-18",
+          "detail": "Comments closed; retrieved official registry remains in progress."
+        }
+      ],
+      "procurement": "No exact award, verified budget or current tender established. Do not infer joint procurement with 80891 or 90187.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80892?culture=en-CA"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "research_status": "REVIEWED_REGULATORY_AND_PROCUREMENT",
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "owner": "Department of National Defence",
+      "iaac_id": "90312",
+      "name": "Meaford infrastructure relocation associated with Ontario Pumped Storage",
+      "location": "Meaford, Ontario",
+      "baseline_updated_at": "2026-03-24",
+      "priority": "EXISTING_PROFILE_UPDATE_REVIEW",
+      "scope": "Separate federal assessment for infrastructure relocation contingent on the Ontario Pumped Storage project proceeding. General construction and environmental assessment dependency only.",
+      "milestones": [
+        {
+          "date": "2025-01-24",
+          "detail": "Ontario announced up to CAD 285 million to advance pumped-storage pre-development work; not relocation construction funding."
+        },
+        {
+          "date": "2026-03-24",
+          "detail": "Official registry index last modified, in progress. IAAC page states separate assessment, implementation conditional on approval and advancement of hydroelectric proposal."
+        }
+      ],
+      "procurement": "Existing C013 pumped-storage profile update candidate; retain separate regulatory reference without assigning duplicate investment value. No confirmed relocation construction award or open package. Funding applies to pumped storage feasibility and assessments, not available contract value.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90312",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?culture=en-CA&search=hydroelectric&showMap=true",
+        "https://www.tcenergy.com/announcements/2025/2025-02-14-tc-energy-reports-solid-fourth-quarter-2024-operating-and-financial-results/"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "research_status": "REVIEWED_REGULATORY_AND_PROCUREMENT",
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "owner": "Department of National Defence",
+      "iaac_id": "90187",
+      "name": "Petawawa institutional infrastructure expansion",
+      "location": "Petawawa, Ontario",
+      "baseline_updated_at": "2026-01-27",
+      "priority": "BUILDING_CONSTRUCTION_MONITOR",
+      "scope": "Proposed new institutional construction and renovation with conventional building services. No operational configuration or technical system particulars retained.",
+      "milestones": [
+        {
+          "date": "2026-01-27",
+          "detail": "Notice of intent."
+        },
+        {
+          "date": "2026-02-16",
+          "detail": "Comments closed; retrieved registry remains in progress."
+        }
+      ],
+      "procurement": "No exact current tender or award verified. Separate family resource centre construction reported by DCC is not evidence of this award.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90187",
+        "https://www.dcc-cdc.gc.ca/news/dcc-at-work/new-facility-for-families-coming-to-petawawa"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "research_status": "REVIEWED_REGULATORY_AND_PROCUREMENT",
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "owner": "ISED, DND, NCC",
+      "iaac_id": "90604",
+      "name": "Ottawa gravel paving works",
+      "location": "Ottawa, Ontario",
+      "baseline_updated_at": "2026-07-16",
+      "priority": "SMALL_CIVIL_WORKS_MONITOR",
+      "scope": "Routine excavation, granular material supply and compaction for proposed parking works.",
+      "milestones": [
+        {
+          "date": "2026-07-16",
+          "detail": "Notice of intent."
+        },
+        {
+          "date": "2026-08-17",
+          "detail": "Comments closed; retrieved assessment remains in progress."
+        }
+      ],
+      "procurement": "No matching open tender, award or budget verified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90604"
+      ]
+    }
+  ]
+}
