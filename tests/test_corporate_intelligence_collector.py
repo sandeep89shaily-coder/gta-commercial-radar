@@ -27,6 +27,14 @@ def response(url,agent,limit=25_000_000):
     raise AssertionError("Unexpected URL: "+url)
 
 class CorporateCollectorTests(unittest.TestCase):
+    def test_pinned_cik_fallback_and_conflict(self):
+        self.assertEqual(c.resolve_issuer("FFMGF",{})["cik_str"],1641229)
+        with self.assertRaises(ValueError):
+            c.resolve_issuer("MINE",{"MINE":{"cik_str":123}})
+        self.assertIsNone(c.resolve_issuer("UNRESOLVED",{}))
+    def test_prospectus_forms(self):
+        self.assertIn("424B5",c.FORMS)
+        self.assertIn("F-10",c.FORMS)
     def test_incremental_and_exhibit(self):
         with tempfile.TemporaryDirectory() as folder, patch.object(c,"download",side_effect=response) as fetch:
             root=Path(folder)
