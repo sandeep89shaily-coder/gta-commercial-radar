@@ -1,0 +1,143 @@
+{
+  "review_date": "2026-12-13",
+  "scope": "Five primary project groups confirmed in uploaded IAAC baseline, related 89897 and separate Portage 90210 noted. Complete lifecycle reconciliation pending, no IDs assigned.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "records": [
+    {
+      "iaac_id": "89259",
+      "related_iaac_ids": [
+        "89897"
+      ],
+      "name": "Anishinaabeg of Naongashiing wastewater treatment upgrades",
+      "owner": "Anishinaabeg of Naongashiing First Nation",
+      "location": "Morson area, Ontario",
+      "baseline_updated_at": "2025-02-07",
+      "priority": "URGENT_TENDER_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2025-02-07",
+          "detail": "ISC assessment began for two-cell aerated lagoon."
+        },
+        {
+          "date": "2025-09-18",
+          "detail": "Separate HICC assessment describes facultative lagoon; reconcile final design."
+        },
+        {
+          "date": "2026-11-14",
+          "detail": "Tender mirrors identify AECOM Canada solicitation, reported closing December 17."
+        }
+      ],
+      "scope": "Tender mirror describes aerated lagoon, two-cell SAGR, alum, UV, HDPE liner, blower/control building, lift stations, 935 m forcemain, standby power and electrical services.",
+      "procurement": "Winnipeg Construction Association currently marks tender postponed despite December 17 bid date. Verify original addendum; MERX blocked in research environment. Mirror reports Nexom preselected for treatment systems; do not market those equipment packages as open.",
+      "planroom_contact": "cis@winnipegconstruction.ca",
+      "planroom_phone": "204-774-2431",
+      "regulatory_contact": "Noah.Giles@infc.gc.ca",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89259",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89897",
+        "https://login.onlineplanservice.com/canada/projects/preview/anishinaabeg-of-naongashiing-wastewater-system-upgrades-morson-1291062oacw",
+        "https://govmarket.ca/tender/construction-of-new-wastewater-treatment-system-anishinaabeg-of-naongashiing"
+      ]
+    },
+    {
+      "iaac_id": "87224",
+      "name": "Dokis First Nation Water Treatment Plant",
+      "owner": "Dokis First Nation",
+      "location": "Dokis, Ontario",
+      "priority": "HIGH_DESIGN_RECONCILIATION",
+      "milestones": [
+        {
+          "date": "2024-01-18",
+          "detail": "Assessment initiated; registry still in progress."
+        },
+        {
+          "date": "2026-05-19",
+          "detail": "Trade listing updated, project in design, construction estimate $5,465,778; not owner-confirmed."
+        }
+      ],
+      "scope": "Replacement of 1992 treatment facility; three newer groundwater wells, two production and one backup; monitoring to establish GUDI classification and select treatment. Potential pumps, disinfection, treatment, controls, piping; exact specifications unverified.",
+      "regulatory_contact": "christine.bolle@sac-isc.gc.ca",
+      "regulatory_phone": "416-807-0489",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/87224",
+        "https://projects.constructconnect.com/details/5914039-dokis-first-nation-wtp-replacement%26find_loc%3DON-P0M-2K0"
+      ]
+    },
+    {
+      "iaac_id": "89711",
+      "name": "Dokis Chaudière Bridge Replacement",
+      "owner": "Dokis First Nation",
+      "location": "Keso Bay Road, Lower Chaudière Rapids",
+      "baseline_updated_at": "2025-07-09",
+      "priority": "MONITOR",
+      "milestones": [
+        {
+          "date": "2025-07-09",
+          "detail": "Public notice, comments closed August 9 2025; registry still in progress."
+        }
+      ],
+      "scope": "New bridge, abutments and embankments, approximately 1,229 m2 land footprint and 150 m2 over water; temporary detour, road realignment, removal and restoration.",
+      "procurement": "No open package verified. Distinct Portage Channel Bridge (90210) is a separate nearby project; PSPC owner page targets construction tender late 2026/early 2027 and spring 2027 construction. Do not assign Portage schedule to Chaudière.",
+      "regulatory_contact": "amenda.hong@sac-isc.gc.ca",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89711",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90210",
+        "https://www.canada.ca/en/public-services-procurement/services/infrastructure-buildings/bridges-docks-dams/frenchriver-dam/portage-channel-replacement.html"
+      ]
+    },
+    {
+      "iaac_id": "89245",
+      "name": "Bearskin Lake First Nation Wastewater Treatment System",
+      "owner": "Bearskin Lake First Nation",
+      "location": "Bearskin Lake, Ontario",
+      "baseline_updated_at": "2025-02-03",
+      "priority": "MEDIUM_STALE",
+      "milestones": [
+        {
+          "date": "2025-02-03",
+          "detail": "Assessment notice; March 5 2025 comment deadline. No later determination located."
+        }
+      ],
+      "scope": "New lagoon cell with 90,000 m2 footprint, collection pipes, access road, land clearing, earthworks and restoration.",
+      "procurement": "No verified tender or award for wastewater system; separate subdivision civil works not counted as this project.",
+      "regulatory_contact": "amenda.hong@sac-isc.gc.ca",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89245"
+      ]
+    },
+    {
+      "iaac_id": "90697",
+      "name": "Ottawa International Airport Stormline Replacement",
+      "owner": "Ottawa International Airport Authority",
+      "location": "Ottawa airport",
+      "baseline_updated_at": "2026-08-11",
+      "priority": "VERIFY_CONSTRUCTION_COMPLETION",
+      "milestones": [
+        {
+          "date": "2026-08-11",
+          "detail": "Public notice, comments closed September 10."
+        },
+        {
+          "date": "2026-09-21",
+          "detail": "Favourable environmental determination after GIS baseline."
+        }
+      ],
+      "scope": "Westward stormline replacement, valves, approximately 6,400 m2 infiltration basin; intended before 2026–27 de-icing season. Actual completion unverified.",
+      "regulatory_contact": "enviro@yow.ca",
+      "regulatory_phone": "343-997-2171",
+      "procurement_route": "https://www.yow.ca/business/procurement-opportunities",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90697",
+        "https://iaac-aeic.gc.ca/050/evaluations/document/167998",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90697/document/167551",
+        "https://www.yow.ca/business/procurement-opportunities"
+      ]
+    }
+  ]
+}
