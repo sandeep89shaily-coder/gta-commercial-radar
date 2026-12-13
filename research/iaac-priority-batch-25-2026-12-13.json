@@ -1,0 +1,185 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 25,
+  "scope": "Five primary IDs selected after programmatic reconciliation of 209 distinct in-progress baseline IDs against 121 prior primary IDs; 112 of baseline already reviewed, 97 remaining before batch. Cumulative 126 primary, 117/209 baseline reviewed, 92 remaining.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "Existing lifecycle identity clearance pending. Separate interim transit and existing bridge rehab not counted as unawarded main contracts. No new IDs assigned.",
+  "records": [
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "81483",
+      "name": "Campbellford Bridge/Trent River Crossing",
+      "owner": "Northumberland County; Parks Canada registry proponent",
+      "location": "Campbellford, Ontario",
+      "baseline_updated_at": "2021-03-30",
+      "priority": "PRIORITY_COMMERCIAL_REVIEW",
+      "scope": "Proposed 188 m second crossing with five spans and four piers, two traffic lanes, cycle and pedestrian facilities, roundabout and road network works.",
+      "milestones": [
+        {
+          "date": "2017",
+          "detail": "Provincial municipal class EA approval."
+        },
+        {
+          "date": "2021-05-12",
+          "detail": "Federal public consultation opened; June 11 close."
+        },
+        {
+          "date": "2025",
+          "detail": "County reports land acquisition and utility relocation began."
+        },
+        {
+          "date": "2026-12-13",
+          "detail": "County project page retrieved: design nearly complete, approximate CAD 55m project, CAD 10m county commitment; historic early-2026 tender target conditional on funding and permits."
+        }
+      ],
+      "procurement": "No verified open main construction tender or award. CAD 45m arithmetic difference is not a confirmed funding shortfall because other funding may exist. Distinguish separate County Road 30 bridge rehabilitation north of Campbellford in 2026. Monitor steel, concrete, bridge construction and roadworks via county bidding portal.",
+      "regulatory_contact": "trentsevern@pc.gc.ca; 705-750-4900 or 1-888-773-8888",
+      "supplier_route": "https://northumberlandcounty.bidsandtenders.ca/Module/Tenders/en/Home/BidsHomepage",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/81483",
+        "https://joinin.northumberland.ca/trentrivercrossing",
+        "https://northumberland.ca/annual-report/what-were-working-on/",
+        "https://northumberland.ca/news/northumberland-county-advances-major-infrastructure-projects-through-2026-construction-season/",
+        "https://northumberlandcounty.bidsandtenders.ca/Module/Tenders/en/Home/BidsHomepage"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "80502",
+      "name": "Baseline Transitway Project - Baseline Station to Heron Station",
+      "owner": "City of Ottawa",
+      "location": "Ottawa, Ontario",
+      "baseline_updated_at": "2022-06-06",
+      "priority": "PRIORITY_COMMERCIAL_REVIEW",
+      "scope": "Median bus rapid transit corridor and related modifications to seven federal properties, including pathways, cycling facilities, intersections, grading and drainage.",
+      "milestones": [
+        {
+          "date": "2019-08",
+          "detail": "Detailed design start reported in registry."
+        },
+        {
+          "date": "2020-02-26",
+          "detail": "Federal public notice; retrieved registry remains in progress."
+        },
+        {
+          "date": "2026-03",
+          "detail": "City reports related interim Baseline/Greenbank intersection construction began late March, CP000789. Distinct from full corridor implementation."
+        }
+      ],
+      "procurement": "Full corridor funding remains conditional per registry and city FAQ. Do not count Ottawa's general federal transit allocation as committed project funding. Monitor full corridor civil, transit and drainage packages; interim intersection contract is already under construction per city and not an unawarded lead. No verified full-corridor open tender or award.",
+      "regulatory_contact": "IA-EI@ncc-ccn.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80502?culture=en-CA",
+        "https://ottawa.ca/en/parking-roads-and-travel/transportation-planning/environmental-assessment-completed-projects/baseline-road-rapid-transit-corridor-bayshore-station-heron-station-planning-and-environmental-assessment-study/frequently-asked-questions",
+        "https://ottawa.ca/en/city-hall/public-engagement/public-engagement-project-search/baselinegreenbank-transit-priority-intersection-improvements"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "88681",
+      "name": "Redevelopment of the Rockcliffe Pavilion",
+      "owner": "National Capital Commission",
+      "location": "Rockcliffe Park, Ottawa",
+      "baseline_updated_at": "2024-06-28",
+      "priority": "COMPLETED_CONSTRUCTION_RESIDUAL_MONITOR",
+      "scope": "Heritage structural repairs, waterproofing, roofing, masonry, mechanical and electrical rehabilitation and service infrastructure. NCC confirms principal rehabilitation complete and pavilion open; remaining food and beverage fit-up and additional roofing listed for winter 2026–27.",
+      "milestones": [
+        {
+          "date": "2024-06-28",
+          "detail": "Federal notice; July 29 comment close. Retrieved registry still in progress."
+        },
+        {
+          "date": "2025-08",
+          "detail": "NCC reports mobilization."
+        },
+        {
+          "date": "2026-fall",
+          "detail": "NCC confirms rehabilitation completion and reopening."
+        },
+        {
+          "date": "2026-winter/2027",
+          "detail": "NCC lists food-service fit-up and additional roofing on its timeline; actual award and status unknown."
+        }
+      ],
+      "procurement": "Do not advertise completed principal works as open. Monitor only separately authorized residual fit-up or roofing notices; no matching live package or contractor verified. Design practice KWC Architects project page identifies involvement, not proof of construction award.",
+      "regulatory_contact": "IA-EI@ncc-ccn.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88681",
+        "https://ncc-ccn.gc.ca/projects/rehabilitation-of-the-rockcliffe-pavilion",
+        "https://www.kwc-arch.com/current/rockliffe-pavilion"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "83747",
+      "name": "FedEx Facility Parking Lot Expansion",
+      "owner": "FedEx",
+      "location": "2190 Derry Road East, Mississauga",
+      "baseline_updated_at": "2024-11-14",
+      "priority": "HISTORICAL_AWARD_TRACKING",
+      "scope": "Two-phase 6,945 m2 asphalt parking expansion, with 365 employee spaces and 60 additional van spaces proposed; catchbasins and stormwater controls.",
+      "milestones": [
+        {
+          "date": "2022-06-27",
+          "detail": "GTAA notice of intent."
+        },
+        {
+          "date": "2022-07-27",
+          "detail": "Registry reports comment period closed. Registry start date metadata August 1 is later than notice; discrepancy recorded."
+        },
+        {
+          "date": "2026-12-13",
+          "detail": "Retrieved registry still in progress; current physical completion and award unknown."
+        }
+      ],
+      "procurement": "No current matching tender, awarded contractor or budget confirmed. Separate FedEx asphalt pad at 6895 Bramalea Road is not this project. Verify current requirements directly through authorized owner channels before promotion.",
+      "regulatory_contact": "environment@gtaa.com",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83747",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83747/document/144216?culture=en-CA"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "84220",
+      "name": "Deer Lake First Nation Small Business Center Project",
+      "owner": "Deer Lake First Nation",
+      "location": "Duck Portage Road, Deer Lake First Nation, Ontario",
+      "baseline_updated_at": "2023-01-09",
+      "priority": "COMMERCIAL_CONSTRUCTION_MONITOR",
+      "scope": "Proposed business centre exceeding 1,000 m2, site clearing, building construction and utility connections. Exact systems and design requirements not available.",
+      "milestones": [
+        {
+          "date": "2023-01-09",
+          "detail": "ISC public notice and assessment start."
+        },
+        {
+          "date": "2026-12-13",
+          "detail": "Retrieved registry remains in progress; no newer decision or owner construction progress established."
+        }
+      ],
+      "procurement": "Potential building, mechanical, electrical and site works subject to confirmation. No verified current tender, award, construction budget or schedule. Distinct from nearby housing and water projects.",
+      "regulatory_contact": "Michael King, ISC Environment Officer; michael.king@canada.ca; 807-355-2454 (registry contact, not verified current purchaser)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84220?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84220/document/146012"
+      ]
+    }
+  ]
+}
