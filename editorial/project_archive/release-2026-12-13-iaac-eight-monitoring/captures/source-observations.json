@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-13",
+  "method": "Original factual summaries of official registry pages. Dated assessment milestones are not current procurement. Private aliases and independent award evidence unavailable.",
+  "observations": [
+    {
+      "record_id": "lifecycle:LC-367",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90647/document/168413",
+      "source_date": "2026-09-11",
+      "reviewed_factual_summary": "The NCC issued a favourable environmental determination for demolition of the existing clubhouse at 1471 Blair Road. The assessment identifies rebuilding as a future phase.",
+      "limitation": "Replacement timeline, actual construction progress, budget and contractor not verified. Both sources are NCC registry material.",
+      "additional_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90647",
+      "timeline": "NCC determination date. Reviewed 2026-12-13. Related URLs are supplementary registry context, not independent award confirmation."
+    },
+    {
+      "record_id": "lifecycle:LC-368",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/84402",
+      "source_date": "2023-04-09",
+      "reviewed_factual_summary": "Proposed structural spray lining of an outfall culvert and restoration of roughly 50 metres of downstream channel.",
+      "limitation": "Assessment remains listed in progress; last update is 2023. Current construction, funding and award not verified.",
+      "additional_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/84402?culture=en-CA",
+      "timeline": "Federal consultation closure. Reviewed 2026-12-13. Related URLs are supplementary registry context, not independent award confirmation."
+    },
+    {
+      "record_id": "lifecycle:LC-369",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/84220?culture=en-CA&wbdisable=true",
+      "source_date": "2023-01-09",
+      "reviewed_factual_summary": "Proposed community small business centre exceeding 1,000 square metres, including site preparation and utility connections.",
+      "limitation": "Assessment listed in progress. Current construction, budget and community-authorized purchasing not established.",
+      "additional_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/84220/document/146012",
+      "timeline": "Federal assessment start date. Reviewed 2026-12-13. Related URLs are supplementary registry context, not independent award confirmation."
+    },
+    {
+      "record_id": "lifecycle:LC-370",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90653",
+      "source_date": "2026-10-01",
+      "reviewed_factual_summary": "Rehabilitation of flood-affected residential areas along the Bay of Quinte, including shoreline and in-water work.",
+      "limitation": "Registry now explicitly reports completed assessment, superseding earlier conflicting status. Construction completion, award and community procurement not verified.",
+      "additional_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90653?culture=en-CA",
+      "timeline": "Assessment start date; completed status retrieved December 13. Reviewed 2026-12-13. Related URLs are supplementary registry context, not independent award confirmation."
+    },
+    {
+      "record_id": "lifecycle:LC-371",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/89886",
+      "source_date": "2025-09-15",
+      "reviewed_factual_summary": "Proposed 28 residential lots with septic fields, 708 metres of road, 1,200 metres of watermain, drainage culverts and electricity distribution.",
+      "limitation": "Registry reports no new updates. Funding, current award and community procurement not verified.",
+      "additional_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/89886?culture=en-CA",
+      "timeline": "Federal assessment start date. Reviewed 2026-12-13. Related URLs are supplementary registry context, not independent award confirmation."
+    },
+    {
+      "record_id": "lifecycle:LC-372",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/88927?culture=en-CA",
+      "source_date": "2024-10-20",
+      "reviewed_factual_summary": "Proposed ten residential lots with a 200-metre road, drainage, water, sanitary and electrical servicing.",
+      "limitation": "Assessment in progress. Separate East End subdivision 89982 is not evidence of this project's award or approval; no combined investment claimed.",
+      "additional_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/89982",
+      "timeline": "Federal consultation closure. Reviewed 2026-12-13. Related URLs are supplementary registry context, not independent award confirmation."
+    },
+    {
+      "record_id": "lifecycle:LC-373",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/89002",
+      "source_date": "2024-10-24",
+      "reviewed_factual_summary": "Proposed servicing of 15,000 square metres of residential lots near Farm Road, including clearing, grading and utilities.",
+      "limitation": "Assessment in progress; funding, award and community-authorized procurement not established.",
+      "additional_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/89002?culture=en-CA",
+      "timeline": "Federal assessment start date. Reviewed 2026-12-13. Related URLs are supplementary registry context, not independent award confirmation."
+    },
+    {
+      "record_id": "lifecycle:LC-374",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/88657?culture=en-CA",
+      "source_date": "2024-06-20",
+      "reviewed_factual_summary": "Proposed replacement of 19 existing docks and associated shoreline protection and boardwalk improvements on Windigo and Windfall islands.",
+      "limitation": "Assessment remains in progress. Separate accessibility project 80314 is not evidence of award for this project. Community procurement unverified.",
+      "additional_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/80314?culture=en-CA",
+      "timeline": "Federal notice date. Reviewed 2026-12-13. Related URLs are supplementary registry context, not independent award confirmation."
+    }
+  ]
+}
