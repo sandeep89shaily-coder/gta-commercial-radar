@@ -6,6 +6,9 @@ on:
       - 'gta_lifecycle_organization_registry.py'
       - 'gta_company_endpoint_discovery.py'
       - 'gta_company_wikidata.py'
+      - 'gta_company_ats.py'
+      - 'gta_company_change_daily.py'
+      - 'tests/test_company_ats.py'
       - 'tests/test_company_wikidata.py'
       - 'editorial/company-public-directory-names.json'
       - 'tests/test_company_endpoint_discovery.py'
@@ -31,6 +34,7 @@ jobs:
         run: |
           python -m unittest discover -s tests -p test_company_endpoint_discovery.py
           python -m unittest discover -s tests -p test_company_wikidata.py
+          python -m unittest discover -s tests -p test_company_ats.py
       - name: Extract complete lifecycle review queue
         run: |
           python gta_lifecycle_organization_registry.py --results "${RUNNER_TEMP}/company-review"
