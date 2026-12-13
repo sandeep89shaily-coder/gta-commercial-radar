@@ -5,16 +5,16 @@
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 122,
-    "consolidated_register": 353,
+    "added_project_identities": 125,
+    "consolidated_register": 356,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 353,
+    "projects_with_linked_public_records": 356,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 392,
+    "unique_public_records": 395,
     "dispositions": {
       "linked_existing_project": 232,
       "procurement_record_not_counted": 35,
-      "new_project_identity": 122,
+      "new_project_identity": 125,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -3197,6 +3197,33 @@
       "public_record_ids": [
         "lifecycle:LC-353"
       ]
+    },
+    {
+      "id": "LC-354",
+      "name": "THEIA Group / Public Services and Procurement Canada — Odenak district energy distribution connection",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-354"
+      ]
+    },
+    {
+      "id": "LC-355",
+      "name": "Grassy Narrows First Nation — Kitapinoojiminaanik Family Services building",
+      "location": "Grassy Narrows First Nation",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-355"
+      ]
+    },
+    {
+      "id": "LC-356",
+      "name": "Public Services and Procurement Canada — 98 Manitoba Street environmental remediation",
+      "location": "Bracebridge",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-356"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -5122,6 +5149,21 @@
       "status": "new_project_identity",
       "project_id": "LC-353",
       "basis": "Official IAAC 87150; accessible register review; private aliases unavailable."
+    },
+    "lifecycle:LC-354": {
+      "status": "new_project_identity",
+      "project_id": "LC-354",
+      "basis": "Official IAAC 90337; accessible register review; private aliases unavailable."
+    },
+    "lifecycle:LC-355": {
+      "status": "new_project_identity",
+      "project_id": "LC-355",
+      "basis": "Official IAAC 90727; accessible register review; private aliases unavailable."
+    },
+    "lifecycle:LC-356": {
+      "status": "new_project_identity",
+      "project_id": "LC-356",
+      "basis": "Official IAAC 90358; accessible register review; private aliases unavailable."
     }
   }
 }
