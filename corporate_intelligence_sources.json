@@ -1,0 +1,56 @@
+{
+  "reviewed": "2026-12-13",
+  "publication": "REVIEW_ONLY",
+  "sources": [
+    {
+      "id": "SEC_EDGAR",
+      "type": "api",
+      "status": "ELIGIBLE_PILOT",
+      "enabled": true,
+      "endpoint": "https://data.sec.gov/submissions/",
+      "reference": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+      "rights_reference": "https://www.sec.gov/about/webmaster-frequently-asked-questions",
+      "notes": "Use real organization/contact User-Agent; comply with fair access; no production test yet."
+    },
+    {
+      "id": "TMX_NEWSFILE",
+      "type": "rss",
+      "status": "PERMISSION_HOLD",
+      "enabled": false,
+      "endpoint": null,
+      "reference": "https://www.newsfilecorp.com/search",
+      "rights_reference": "https://www.newsfilecorp.com/termsofuse.php",
+      "notes": "Public RSS directory exists; commercial reuse and automated processing permission must be confirmed. No bypass of bot controls."
+    },
+    {
+      "id": "GLOBENEWSWIRE",
+      "type": "rss",
+      "status": "PERMISSION_HOLD",
+      "enabled": false,
+      "endpoint": null,
+      "reference": "https://www.globenewswire.com/Rss/List",
+      "rights_reference": "https://www.globenewswire.com/newswire-press-release-content",
+      "notes": "Public feeds and custom delivery; request terms for automated commercial intelligence and factual summaries. Contact media@globenewswire.com."
+    },
+    {
+      "id": "SEDAR_PLUS_DDS",
+      "type": "licensed_delivery",
+      "status": "LICENSE_HOLD",
+      "enabled": false,
+      "endpoint": null,
+      "reference": "https://www.securities-administrators.ca/about/contact-us/",
+      "rights_reference": "https://systems.securities-administrators.ca/terms-of-use/",
+      "notes": "Structured DDS access; ask about pricing and commercial rights. No public-site scraping; no purchase authorized."
+    },
+    {
+      "id": "ISSUER_IR",
+      "type": "rss_or_api",
+      "status": "PER_SOURCE_REVIEW",
+      "enabled": false,
+      "endpoint": null,
+      "reference": null,
+      "rights_reference": null,
+      "notes": "Approve individual issuer endpoints and document rights; prioritize Ontario non-SEC issuers and private facility owners."
+    }
+  ]
+}

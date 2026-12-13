@@ -1,0 +1,77 @@
+"""Offline corporate collector regression tests; no requests to SEC."""
+import csv
+import datetime as dt
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+import gta_corporate_intelligence_collector as c
+
+CIK="123"
+ACC="0000000123-26-000001"
+BASE="https://www.sec.gov/Archives/edgar/data/123/000000012326000001/"
+INDEX=BASE+ACC+"-index.htm"
+PRIMARY=BASE+"primary.htm"
+EXHIBIT=BASE+"release.htm"
+TABLE='<table summary="Document Format Files"><tr><td>2</td><td>Release</td><td><a href="release.htm">release.htm</a></td><td>EX-99.1</td><td>100</td></tr></table>'
+TODAY=dt.date.today().isoformat()
+def response(url,agent,limit=25_000_000):
+    if url.endswith("company_tickers.json"):
+        return json.dumps({"0":{"ticker":"TEST","cik_str":123,"title":"Test Issuer"}}).encode()
+    if url.endswith("CIK0000000123.json"):
+        return json.dumps({"name":"Test Issuer","filings":{"recent":{"form":["6-K"],"filingDate":[TODAY],"accessionNumber":[ACC],"primaryDocument":["primary.htm"]}}}).encode()
+    if url==INDEX: return TABLE.encode()
+    if url==PRIMARY: return b"<p>See attached press release.</p>"
+    if url==EXHIBIT: return b"<p>Procurement of equipment at Sudbury mine.</p>"
+    raise AssertionError("Unexpected URL: "+url)
+
+class CorporateCollectorTests(unittest.TestCase):
+    def test_incremental_and_exhibit(self):
+        with tempfile.TemporaryDirectory() as folder, patch.object(c,"download",side_effect=response) as fetch:
+            root=Path(folder)
+            self.assertEqual(c.run(root,"Test contact@example.com",["TEST"],14),0)
+            with (root/"GTA_RADAR_CORPORATE_REVIEW_QUEUE.csv").open(encoding="utf-8-sig") as f:
+                rows=list(csv.DictReader(f))
+            self.assertEqual(len(rows),1)
+            self.assertEqual(rows[0]["source_url"],EXHIBIT)
+            self.assertEqual(rows[0]["document_type"],"EX-99.1")
+            self.assertEqual(rows[0]["open_supplier_package_verified"],"False")
+            fetch.reset_mock()
+            self.assertEqual(c.run(root,"Test contact@example.com",["TEST"],14),0)
+            self.assertEqual(fetch.call_count,2)
+            self.assertEqual(json.loads((root/"GTA_RADAR_CORPORATE_STATUS.json").read_text())["new_candidate_signals"],0)
+    def test_partial_retry(self):
+        def fail(url,*args,**kwargs):
+            if url==EXHIBIT: raise OSError("Temporary failure")
+            return response(url,*args,**kwargs)
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder)
+            with patch.object(c,"download",side_effect=fail):
+                self.assertEqual(c.run(root,"Test contact@example.com",["TEST"],14),1)
+            ledger=json.loads((root/"GTA_RADAR_CORPORATE_LEDGER.json").read_text())
+            self.assertEqual(ledger["processed_v2"],[])
+            self.assertEqual(len(ledger["processed_documents"]),1)
+            with patch.object(c,"download",side_effect=response) as fetch:
+                self.assertEqual(c.run(root,"Test contact@example.com",["TEST"],14),0)
+                self.assertNotIn(PRIMARY,[call.args[0] for call in fetch.call_args_list])
+    def test_access_hold(self):
+        def fail(url,*args,**kwargs):
+            if url==EXHIBIT: raise c.AccessHold("SEC access restricted")
+            return response(url,*args,**kwargs)
+        with tempfile.TemporaryDirectory() as folder, patch.object(c,"download",side_effect=fail):
+            root=Path(folder)
+            self.assertEqual(c.run(root,"Test contact@example.com",["TEST"],14),1)
+            self.assertEqual(json.loads((root/"GTA_RADAR_CORPORATE_STATUS.json").read_text())["status"],"ACCESS_HOLD")
+    def test_index_unsafe_link(self):
+        html=TABLE.replace("release.htm","https://example.org/ex.htm")
+        docs,skipped=c.exhibit_documents(html,INDEX)
+        self.assertEqual(docs,[])
+        self.assertEqual(len(skipped),1)
+    def test_keyword_false_positive(self):
+        self.assertFalse(list(c.extract("<p>Ontario address</p><p>Expansion of factory in Texas.</p>")))
+    def test_unsupported_pdf(self):
+        docs,skipped=c.exhibit_documents(TABLE.replace("release.htm","release.pdf"),INDEX)
+        self.assertEqual(docs,[])
+        self.assertEqual(skipped[0]["reason"],"non-text or nonlocal exhibit")
+if __name__=="__main__": unittest.main()
