@@ -133,10 +133,9 @@ def run(results, registry, fetcher=fetch):
     state = read_json(state_path, {})
     config = read_json(registry, {"sources":[]})
     sources = config["sources"]
-    if len(sources) > 2500:
-        raise ValueError("SOURCE_LIMIT")
     report = {"observed_utc":dt.datetime.now(dt.timezone.utc).isoformat(),
-              "target_employers":500,"verified_employers":0,"sources":[],
+              "registered_employers":len({str(s.get("employer")) for s in sources if s.get("employer")}),
+              "registered_sources":len(sources),"verified_employers":0,"sources":[],
               "pending_providers":["Indeed","LinkedIn Jobs","Canada Job Bank"],
               "signals":[],"publication":"REVIEW_ONLY","paid_ai":False}
     employers = set()
@@ -189,7 +188,7 @@ def main():
     args = p.parse_args()
     registry = args.registry or args.results / "COMPANY_CHANGE_SOURCES.json"
     report = run(args.results,registry)
-    print(json.dumps({k:report[k] for k in ("status","verified_employers","target_employers")}))
+    print(json.dumps({k:report[k] for k in ("status","verified_employers","registered_employers")}))
     return 0 if report["status"] == "REVIEW_ONLY" else 2
 
 if __name__ == "__main__":
