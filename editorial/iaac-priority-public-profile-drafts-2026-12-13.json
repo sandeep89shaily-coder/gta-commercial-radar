@@ -8,7 +8,7 @@
     "original_c_count": 50,
     "linked_dossiers": "website/data/linked-detailed-dossiers.json",
     "linked_c_count": 77,
-    "remaining_limit": "Accessible lifecycle and C-series title/filename screen completed for 41 candidates; targeted published-opportunity and archive ID screen completed. Full archive bodies, private registers, aliases and program/package identity checks remain incomplete. No new project IDs approved.",
+    "remaining_limit": "All 37 archived opportunity release bodies keyword screened. Private registers and exhaustive alias/package checks remain outstanding. No new IDs authorized.",
     "second_release_directory": "editorial/lifecycle-expansion/deep-research/",
     "second_release_filename_count": 50,
     "second_release_method": "Screened C051–C100 primary filenames; read the C057 and C062 source dossiers to confirm exact identity and LC crosswalk. Other dossier bodies not exhaustively compared.",
@@ -54,6 +54,20 @@
         "decision": "DISTINCT_SCOPE_AND_OWNER",
         "evidence": "GTAA 590 m twin 3 m culvert relief pipe vs Peel Region trunk sewer rehabilitation project 23-2465 in Brampton. Do not combine or transfer the Peel tender closing date."
       }
+    },
+    "archive_body_screen": {
+      "as_of": "2026-12-13",
+      "release_count": 37,
+      "record_occurrences": 409,
+      "source": "editorial/project_archive/manifest.json and opportunities.json in each listed release",
+      "method": "Retrieved each release opportunities.json; searched full serialized record bodies for distinctive candidate-name tokens and aliases.",
+      "matches": [
+        {
+          "id": "peel-tender:2026-210t",
+          "decision": "DISTINCT_SCOPE_AND_OWNER"
+        }
+      ],
+      "limit": "Keyword screen of archived opportunity records only; does not prove all aliases, private registers or project packages reconciled."
     }
   },
   "counts": {
@@ -95,11 +109,26 @@
       "publication": false,
       "new_id": null,
       "verified_open_package": false,
-      "markdown": "# Upper Beaver Gold Project\n\n## Project overview\n\n- Owner/proponent: Agnico Eagle Mines Limited\n- Location: Kirkland Lake area / Dobie\n- IAAC reference: 82960\n- Research date: 2026-12-13\n\nSee dated milestones and the procurement qualification below.\n\n## Dated milestones\n\n- 2026-09-30 — Owner subsequently reported ramp depth 210 m and shaft depth 732 m, with station excavation planned for Q4.\n\n- 2026-11-29 — Public submission filed on registry; not a regulatory decision.\n\n## Procurement and commercial scope\n\nNo open package verified. Production permitting distinct from current advanced exploration; owner plans standalone 5,000 tpd mine/mill, preliminary 2030 ramp-up.\n\n- Potential requirement, not confirmed open package: Mine shaft and underground services\n\n- Potential requirement, not confirmed open package: Ventilation and dewatering\n\n- Potential requirement, not confirmed open package: Mill and materials handling\n\n- Potential requirement, not confirmed open package: Electrical distribution\n\nNo verified open supplier package is asserted by this profile. Confirm latest tender documents directly before bidding.\n\n## Organizations and published contact channels\n\n- public project phone: 1-833-281-3070\n\nRegulatory, community and general office contacts are not verified purchasing authorities.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/82960\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/82960/contributions/id/68156\n\n- https://www.agnicoeagle.com/English/news-and-media/news-releases/news-details/2026/AGNICO-EAGLE-REPORTS-THIRD-QUARTER-2026-RESULTS---STRONG-FREE-CASH-FLOW-GENERATION-DRIVEN-BY-SOLID-OPERATIONAL-PERFORMANCE-ON-TRACK-TO-ACHIEVE-2026-PRODUCTION-AND-COST-GUIDANCE/default.aspx\n\n- https://upperbeaver.agnicoeagle.com/opportunities/",
+      "markdown": "# Upper Beaver Gold Project\n\n## Project overview\n\n- Owner/proponent: Agnico Eagle Mines Limited\n- Location: Kirkland Lake area\n- IAAC assessment: 82960\n- Research date: 2026-12-13\n\n## Registry stage\n\nImpact statement phase; extended to 2027-03-27\n\n## Procurement status\n\nNo open package verified. Production permitting distinct from current advanced exploration; owner plans standalone 5,000 tpd mine/mill, preliminary 2030 ramp-up.\n\n## Potential supplier scope — not open orders\n\n- Mine shaft and underground services\n- Ventilation and dewatering\n- Mill and materials handling\n- Electrical distribution\n\n## Public project telephone\n\n1-833-281-3070\n\n## Dated evidence\n\n- 2026-09-30 — Owner subsequently reported ramp depth 210 m and shaft depth 732 m, with station excavation planned for Q4.\n- 2026-11-29 — Public submission filed on registry; not a regulatory decision.\n\n## Supplier qualification and follow-up\n\nTrack advanced exploration progress and future mine-development procurement separately.\n\nNo verified open supplier package. Public project and regulatory contacts are not confirmed buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/82960\n- https://iaac-aeic.gc.ca/050/evaluations/proj/82960/contributions/id/68156\n- https://www.agnicoeagle.com/English/news-and-media/news-releases/news-details/2026/AGNICO-EAGLE-REPORTS-THIRD-QUARTER-2026-RESULTS---STRONG-FREE-CASH-FLOW-GENERATION-DRIVEN-BY-SOLID-OPERATIONAL-PERFORMANCE-ON-TRACK-TO-ACHIEVE-2026-PRODUCTION-AND-COST-GUIDANCE/default.aspx\n- https://upperbeaver.agnicoeagle.com/opportunities/",
       "identity_screen": {
         "status": "SCREENED_NO_EXACT_IDENTITY_ESTABLISHED",
         "related_package_note": "Upper Beaver project distinct from LC-296 Agnico Eagle Sawbill Bay",
         "full_reconciliation_required": true
+      },
+      "preparation": {
+        "status": "PRIORITY_DRAFT_ENRICHED",
+        "sector": "Mining",
+        "location": "Kirkland Lake area",
+        "follow_up": "Track advanced exploration progress and future mine-development procurement separately.",
+        "source_count": 4,
+        "publication_approved": false,
+        "source_verification": "Based on existing consolidated research, not a fresh live tender check."
+      },
+      "seo_draft": {
+        "title": "Upper Beaver Gold Project | ComIntel",
+        "description": "Upper Beaver Gold Project in Kirkland Lake area: dated mining project research, supplier scope and procurement qualification.",
+        "canonical_policy": "Assign only after identity and editorial approval; no URL created.",
+        "publication_approved": false
       }
     },
     {
@@ -173,11 +202,26 @@
       "publication": false,
       "new_id": null,
       "verified_open_package": false,
-      "markdown": "# New Nuclear at Wesleyville\n\n## Project overview\n\n- Owner/proponent: Ontario Power Generation\n- Location: Port Hope\n- IAAC reference: 89802\n- Research date: 2026-12-13\n\nEarly assessment; 8–10 GW economic-study scenario, not finalized capacity or reactor selection.\n\n## Dated milestones\n\n- 2025-12 — Initial project description submitted.\n\n- 2026-07-10 — Integrated impact assessment commenced; guidelines issued.\n\n- 2026-12-07 — Virtual public information sessions; local reporting published December 12.\n\n## Procurement and commercial scope\n\nNo current procurement verified.\n\n- Potential requirement, not confirmed open package: Site and environmental studies\n\n- Potential requirement, not confirmed open package: Engineering\n\n- Potential requirement, not confirmed open package: Future civil and mechanical/electrical construction\n\nNo verified open supplier package is asserted by this profile. Confirm latest tender documents directly before bidding.\n\n## Organizations and published contact channels\n\n- supplier registration: https://www.opg.com/suppliers/\n\n- public project phone: 1-800-461-0034\n\n- contact type: General project/community inquiries\n\nRegulatory, community and general office contacts are not verified purchasing authorities.\n\n## Original sources\n\n- https://www.opg.com/projects-services/projects/new-generation-opportunities/wesleyville/\n\n- https://www.cnsc-ccsn.gc.ca/eng/reactors/new-reactor-power-plant-projects/new-reactor-power-plant-facilities/wesleyville/\n\n- https://www.hamiltontownship.ca/news/posts/opg-to-host-public-information-session-on-proposed-wesleyville-nuclear-project-in-hamilton-township/\n\n- https://kawarthanow.com/2026/12/12/residents-ask-how-port-hope-would-handle-growth-from-proposed-wesleyville-nuclear-plant/",
+      "markdown": "# New Nuclear at Wesleyville\n\n## Project overview\n\n- Owner/proponent: Ontario Power Generation\n- Location: Port Hope\n- IAAC assessment: 89802\n- Research date: 2026-12-13\n\n## Confirmed scope\n\nEarly assessment; 8–10 GW economic-study scenario, not finalized capacity or reactor selection.\n\n## Potential supplier scope — not open orders\n\n- Site and environmental studies\n- Engineering\n- Future civil and mechanical/electrical construction\n\n## Public project telephone\n\n1-800-461-0034\n\n## Contact qualification\n\nGeneral project/community inquiries\n\n## Supplier registration\n\nhttps://www.opg.com/suppliers/\n\n## Dated evidence\n\n- 2025-12 — Initial project description submitted.\n- 2026-07-10 — Integrated impact assessment commenced; guidelines issued.\n- 2026-12-07 — Virtual public information sessions; local reporting published December 12.\n\n## Supplier qualification and follow-up\n\nTrack regulatory milestones and supplier qualification; no construction award.\n\nNo verified open supplier package. Public project and regulatory contacts are not confirmed buyers.\n\n## Original sources\n\n- https://www.opg.com/projects-services/projects/new-generation-opportunities/wesleyville/\n- https://www.cnsc-ccsn.gc.ca/eng/reactors/new-reactor-power-plant-projects/new-reactor-power-plant-facilities/wesleyville/\n- https://www.hamiltontownship.ca/news/posts/opg-to-host-public-information-session-on-proposed-wesleyville-nuclear-project-in-hamilton-township/\n- https://kawarthanow.com/2026/12/12/residents-ask-how-port-hope-would-handle-growth-from-proposed-wesleyville-nuclear-plant/",
       "identity_screen": {
         "status": "SCREENED_NO_EXACT_IDENTITY_ESTABLISHED",
         "related_package_note": "Wesleyville proposal distinct from Darlington and Pickering",
         "full_reconciliation_required": true
+      },
+      "preparation": {
+        "status": "PRIORITY_DRAFT_ENRICHED",
+        "sector": "Nuclear energy",
+        "location": "Port Hope",
+        "follow_up": "Track regulatory milestones and supplier qualification; no construction award.",
+        "source_count": 4,
+        "publication_approved": false,
+        "source_verification": "Based on existing consolidated research, not a fresh live tender check."
+      },
+      "seo_draft": {
+        "title": "New Nuclear at Wesleyville | ComIntel",
+        "description": "New Nuclear at Wesleyville in Port Hope: dated nuclear energy project research, supplier scope and procurement qualification.",
+        "canonical_policy": "Assign only after identity and editorial approval; no URL created.",
+        "publication_approved": false
       }
     },
     {
@@ -300,11 +344,26 @@
       "publication": false,
       "new_id": null,
       "verified_open_package": false,
-      "markdown": "# Michipicoten First Nation Water Treatment Plant Upgrades\n\n## Project overview\n\n- Owner/proponent: Michipicoten First Nation\n- IAAC reference: 90200\n- Research date: 2026-12-13\n\n176 m2 extension; two 4 L/s conventional treatment trains, UV and chlorination, chemical feed, 32 L/s fire flow, intake screen, reservoir, electrical service/panels, HVAC, generator and pumps. Reservoir figures in registry inconsistent: 179 to 327 m3 versus at least 173 m3 additional; verify design before specifying.\n\n## Dated milestones\n\n- 2025-10-30 — Federal contribution agreement CAD 10,834,746 through March 31 2032; not total capex.\n\n- 2026-10-08 — Favourable environmental determination under HICC.\n\n- 2026-12-07 — Favourable determination under ISC, additional funding requested based on Class A estimate; same development.\n\n## Procurement and commercial scope\n\nTrade listing Sept 1 reports main construction tender May 2027 at earliest, approximate 20 month duration; not owner-confirmed. Treatment equipment RFP mirror Sept 8; no current open bid or award verified.\n\nNo verified open supplier package is asserted by this profile. Confirm latest tender documents directly before bidding.\n\n## Organizations and published contact channels\n\n- regulatory contact: maryjane.moses@sac-isc.gc.ca\n\n- regulatory phone: 873-452-2426\n\nRegulatory, community and general office contacts are not verified purchasing authorities.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90200\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90882\n\n- https://search.open.canada.ca/grants/record/infc,278-2025-2026-Q3-00036,current\n\n- https://projects.constructconnect.com/details/7322939-rfp-engineering-michipicoten-first-nation-wtp-upgrades%26find_loc%3D-P0S-1K0",
+      "markdown": "# Michipicoten First Nation Water Treatment Plant Upgrades\n\n## Project overview\n\n- Owner/proponent: Michipicoten First Nation\n- Location: Michipicoten First Nation\n- IAAC assessment: 90200\n- Research date: 2026-12-13\n\n## Project scope\n\n176 m2 extension; two 4 L/s conventional treatment trains, UV and chlorination, chemical feed, 32 L/s fire flow, intake screen, reservoir, electrical service/panels, HVAC, generator and pumps. Reservoir figures in registry inconsistent: 179 to 327 m3 versus at least 173 m3 additional; verify design before specifying.\n\n## Procurement status\n\nTrade listing Sept 1 reports main construction tender May 2027 at earliest, approximate 20 month duration; not owner-confirmed. Treatment equipment RFP mirror Sept 8; no current open bid or award verified.\n\n## Regulatory contact\n\nmaryjane.moses@sac-isc.gc.ca\n\n## Regulatory telephone\n\n873-452-2426\n\n## Dated evidence\n\n- 2025-10-30 — Federal contribution agreement CAD 10,834,746 through March 31 2032; not total capex.\n- 2026-10-08 — Favourable environmental determination under HICC.\n- 2026-12-07 — Favourable determination under ISC, additional funding requested based on Class A estimate; same development.\n\n## Supplier qualification and follow-up\n\nVerify owner tender schedule and treatment equipment status; trade listing is not a confirmed open tender.\n\nNo verified open supplier package. Public project and regulatory contacts are not confirmed buyers.\n\n## Related assessments\n\n90882. Do not assume independent project identity or add program values.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90200\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90882\n- https://search.open.canada.ca/grants/record/infc,278-2025-2026-Q3-00036,current\n- https://projects.constructconnect.com/details/7322939-rfp-engineering-michipicoten-first-nation-wtp-upgrades%26find_loc%3D-P0S-1K0",
       "identity_screen": {
         "status": "SCREENED_NO_EXACT_IDENTITY_ESTABLISHED",
         "related_package_note": null,
         "full_reconciliation_required": true
+      },
+      "preparation": {
+        "status": "PRIORITY_DRAFT_ENRICHED",
+        "sector": "Water treatment",
+        "location": "Michipicoten First Nation",
+        "follow_up": "Verify owner tender schedule and treatment equipment status; trade listing is not a confirmed open tender.",
+        "source_count": 4,
+        "publication_approved": false,
+        "source_verification": "Based on existing consolidated research, not a fresh live tender check."
+      },
+      "seo_draft": {
+        "title": "Michipicoten First Nation Water Treatment Plant Upgrades | ComIntel",
+        "description": "Michipicoten First Nation Water Treatment Plant Upgrades in Michipicoten First Nation: dated water treatment project research, supplier scope and procurement qualification.",
+        "canonical_policy": "Assign only after identity and editorial approval; no URL created.",
+        "publication_approved": false
       }
     },
     {
@@ -317,11 +376,26 @@
       "publication": false,
       "new_id": null,
       "verified_open_package": false,
-      "markdown": "# Pikangikum First Nation Short Term Water and Wastewater Upgrades\n\n## Project overview\n\n- Owner/proponent: Pikangikum First Nation\n- IAAC reference: 90629\n- Research date: 2026-12-13\n\nPhase 1 mechanical and electrical component replacement; phase 2 containerized 10 L/s membrane filtration, containerized MBBR, new sewage pumping station and rerouted forcemain, automation and redundancy. Longer-term infrastructure recommended 5–7 years after phases 1 and 2.\n\n## Dated milestones\n\n- 2026-11-30 — ISC issued favourable environmental determination, assessment completed.\n\n## Procurement and commercial scope\n\nNo verified open package, purchasing contact or construction award.\n\nNo verified open supplier package is asserted by this profile. Confirm latest tender documents directly before bidding.\n\n## Organizations and published contact channels\n\n- regulatory contact: maryjane.moses@sac-isc.gc.ca\n\n- regulatory phone: 873-452-2426\n\nRegulatory, community and general office contacts are not verified purchasing authorities.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90629",
+      "markdown": "# Pikangikum First Nation Short Term Water and Wastewater Upgrades\n\n## Project overview\n\n- Owner/proponent: Pikangikum First Nation\n- Location: Pikangikum First Nation\n- IAAC assessment: 90629\n- Research date: 2026-12-13\n\n## Project scope\n\nPhase 1 mechanical and electrical component replacement; phase 2 containerized 10 L/s membrane filtration, containerized MBBR, new sewage pumping station and rerouted forcemain, automation and redundancy. Longer-term infrastructure recommended 5–7 years after phases 1 and 2.\n\n## Procurement status\n\nNo verified open package, purchasing contact or construction award.\n\n## Regulatory contact\n\nmaryjane.moses@sac-isc.gc.ca\n\n## Regulatory telephone\n\n873-452-2426\n\n## Dated evidence\n\n- 2026-11-30 — ISC issued favourable environmental determination, assessment completed.\n\n## Supplier qualification and follow-up\n\nVerify funding, procurement authority and package status before advertising opportunities.\n\nNo verified open supplier package. Public project and regulatory contacts are not confirmed buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90629",
       "identity_screen": {
         "status": "SCREENED_NO_EXACT_IDENTITY_ESTABLISHED",
         "related_package_note": null,
         "full_reconciliation_required": true
+      },
+      "preparation": {
+        "status": "PRIORITY_DRAFT_ENRICHED",
+        "sector": "Water and wastewater",
+        "location": "Pikangikum First Nation",
+        "follow_up": "Verify funding, procurement authority and package status before advertising opportunities.",
+        "source_count": 1,
+        "publication_approved": false,
+        "source_verification": "Based on existing consolidated research, not a fresh live tender check."
+      },
+      "seo_draft": {
+        "title": "Pikangikum First Nation Short Term Water and Wastewater Upgrades | ComIntel",
+        "description": "Pikangikum First Nation Short Term Water and Wastewater Upgrades in Pikangikum First Nation: dated water and wastewater project research, supplier scope and procurement qualification.",
+        "canonical_policy": "Assign only after identity and editorial approval; no URL created.",
+        "publication_approved": false
       }
     },
     {
@@ -427,11 +501,26 @@
       "publication": false,
       "new_id": null,
       "verified_open_package": false,
-      "markdown": "# Hydro One D6 transmission line relocation\n\n## Project overview\n\n- Owner/proponent: Hydro One Networks Inc.\n- Location: Petawawa / Chalk River, Ontario\n- IAAC reference: 90695\n- Research date: 2026-12-13\n\n115 kV single circuit wood or composite poles; line relocation, transmission structures, civil works, conductor and installation. Hydro One/IAAC broader scope approximately 25 km; OEB EB-2026-0112 application approximately 21 km including 18 km federal lands; reconcile before quoting quantities.\n\n## Dated milestones\n\n- 2026-10-15 — DND favourable environmental determination for Garrison Petawawa component.\n\n- 2026-12-06 — Related AECL assessment 90878 public comment period closed; determination pending.\n\n## Procurement and commercial scope\n\nNo open package verified.\n\nSchedule qualification: Hydro One targets late 2026 or early 2027 construction start and 2028 in-service, conditional. OEB leave-to-construct application located, final order not verified.\n\nNo verified open supplier package is asserted by this profile. Confirm latest tender documents directly before bidding.\n\n## Organizations and published contact channels\n\n- supplier route: https://www.hydroone.com/about/suppliers\n\n- public project contact: Community.Relations@HydroOne.com; 1-877-345-6799 (community contact)\n\nRegulatory, community and general office contacts are not verified purchasing authorities.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90695/document/168187\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90878\n\n- https://oeb.ca/applications/applications-oeb/current-major-applications/eb-2026-0112\n\n- https://www.hydroone.com/about/corporate-information/major-projects/d6relocation",
+      "markdown": "# Hydro One D6 transmission line relocation\n\n## Project overview\n\n- Owner/proponent: Hydro One Networks Inc.\n- Location: Petawawa / Chalk River\n- IAAC assessment: 90695\n- Research date: 2026-12-13\n\n## Project scope\n\n115 kV single circuit wood or composite poles; line relocation, transmission structures, civil works, conductor and installation. Hydro One/IAAC broader scope approximately 25 km; OEB EB-2026-0112 application approximately 21 km including 18 km federal lands; reconcile before quoting quantities.\n\n## Schedule and conditions\n\nHydro One targets late 2026 or early 2027 construction start and 2028 in-service, conditional. OEB leave-to-construct application located, final order not verified.\n\n## Procurement status\n\nNo open package verified.\n\n## Public project contact\n\nCommunity.Relations@HydroOne.com; 1-877-345-6799 (community contact)\n\n## Supplier route\n\nhttps://www.hydroone.com/about/suppliers\n\n## Dated evidence\n\n- 2026-10-15 — DND favourable environmental determination for Garrison Petawawa component.\n- 2026-12-06 — Related AECL assessment 90878 public comment period closed; determination pending.\n\n## Supplier qualification and follow-up\n\nCheck OEB order and related federal assessment 90878 before interpreting construction readiness.\n\nNo verified open supplier package. Public project and regulatory contacts are not confirmed buyers.\n\n## Related assessments\n\n90878. Do not assume independent project identity or add program values.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90695/document/168187\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90878\n- https://oeb.ca/applications/applications-oeb/current-major-applications/eb-2026-0112\n- https://www.hydroone.com/about/corporate-information/major-projects/d6relocation",
       "identity_screen": {
         "status": "SCREENED_NO_EXACT_IDENTITY_ESTABLISHED",
         "related_package_note": "D6 line relocation, related IAAC 90878",
         "full_reconciliation_required": true
+      },
+      "preparation": {
+        "status": "PRIORITY_DRAFT_ENRICHED",
+        "sector": "Electricity transmission",
+        "location": "Petawawa / Chalk River",
+        "follow_up": "Check OEB order and related federal assessment 90878 before interpreting construction readiness.",
+        "source_count": 4,
+        "publication_approved": false,
+        "source_verification": "Based on existing consolidated research, not a fresh live tender check."
+      },
+      "seo_draft": {
+        "title": "Hydro One D6 transmission line relocation | ComIntel",
+        "description": "Hydro One D6 transmission line relocation in Petawawa / Chalk River: dated electricity transmission project research, supplier scope and procurement qualification.",
+        "canonical_policy": "Assign only after identity and editorial approval; no URL created.",
+        "publication_approved": false
       }
     },
     {
@@ -546,11 +635,26 @@
       "publication": false,
       "new_id": null,
       "verified_open_package": false,
-      "markdown": "# Terminal 1 East renovation\n\n## Project overview\n\n- Owner/proponent: GTAA\n- IAAC reference: 90761\n- Research date: 2026-12-13\n\nTerminal renovations, exterior civil works, structural steel and foundations, baggage equipment modifications, mechanical and electrical services, controls and drainage.\n\n## Dated milestones\n\n- 2026-07-21 — GTAA announced $1.5bn broader T1/T3 revitalization investment with NORR–DIALOG and PCL.\n\n- 2026-12-10 — Favourable environmental determination; assessment completed.\n\n## Procurement and commercial scope\n\nBroader program design and construction partners appointed; exact T1 East trade awards unverified. Do not attribute $1.5bn to this package alone.\n\nNo verified open supplier package is asserted by this profile. Confirm latest tender documents directly before bidding.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90761\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90761/document/168691\n\n- https://www.torontopearson.com/en/corporate/media/press-releases/2026-07-21",
+      "markdown": "# Terminal 1 East renovation\n\n## Project overview\n\n- Owner/proponent: GTAA\n- Location: Toronto Pearson Airport\n- IAAC assessment: 90761\n- Research date: 2026-12-13\n\n## Project scope\n\nTerminal renovations, exterior civil works, structural steel and foundations, baggage equipment modifications, mechanical and electrical services, controls and drainage.\n\n## Procurement status\n\nBroader program design and construction partners appointed; exact T1 East trade awards unverified. Do not attribute $1.5bn to this package alone.\n\n## Dated evidence\n\n- 2026-07-21 — GTAA announced $1.5bn broader T1/T3 revitalization investment with NORR–DIALOG and PCL.\n- 2026-12-10 — Favourable environmental determination; assessment completed.\n\n## Supplier qualification and follow-up\n\nTrack trade awards within terminal revitalization, not the entire program value.\n\nNo verified open supplier package. Public project and regulatory contacts are not confirmed buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90761\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90761/document/168691\n- https://www.torontopearson.com/en/corporate/media/press-releases/2026-07-21",
       "identity_screen": {
         "status": "SCREENED_NO_EXACT_IDENTITY_ESTABLISHED",
         "related_package_note": "GTAA LIFT / terminal revitalization",
         "full_reconciliation_required": true
+      },
+      "preparation": {
+        "status": "PRIORITY_DRAFT_ENRICHED",
+        "sector": "Airport infrastructure",
+        "location": "Toronto Pearson Airport",
+        "follow_up": "Track trade awards within terminal revitalization, not the entire program value.",
+        "source_count": 3,
+        "publication_approved": false,
+        "source_verification": "Based on existing consolidated research, not a fresh live tender check."
+      },
+      "seo_draft": {
+        "title": "Terminal 1 East renovation | ComIntel",
+        "description": "Terminal 1 East renovation in Toronto Pearson Airport: dated airport infrastructure project research, supplier scope and procurement qualification.",
+        "canonical_policy": "Assign only after identity and editorial approval; no URL created.",
+        "publication_approved": false
       }
     },
     {
@@ -563,11 +667,26 @@
       "publication": false,
       "new_id": null,
       "verified_open_package": false,
-      "markdown": "# Baggage Handling Systems Building\n\n## Project overview\n\n- Owner/proponent: GTAA\n- IAAC reference: 90766\n- Research date: 2026-12-13\n\nApproximately 4000 m2 building footprint, sorting and screening buildings, baggage carousels, enclosed elevated conveyors; potential controls, motors, electrical and mechanical systems.\n\n## Dated milestones\n\n- 2026-11-13 — Favourable environmental determination; assessment completed.\n\n## Procurement and commercial scope\n\nHistorical PCL–BEUMER Baggage 2025 master agreement is not evidence of an award for this new facility. New package contractor unverified.\n\nNo verified open supplier package is asserted by this profile. Confirm latest tender documents directly before bidding.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90766?culture=en-CA\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90766/document/168392\n\n- https://www.beumergroup.com/press/beumer-pcl-awarded-gtaa-baggage-2025-master-agreement/",
+      "markdown": "# Baggage Handling Systems Building\n\n## Project overview\n\n- Owner/proponent: GTAA\n- Location: Toronto Pearson Airport\n- IAAC assessment: 90766\n- Research date: 2026-12-13\n\n## Project scope\n\nApproximately 4000 m2 building footprint, sorting and screening buildings, baggage carousels, enclosed elevated conveyors; potential controls, motors, electrical and mechanical systems.\n\n## Procurement status\n\nHistorical PCL–BEUMER Baggage 2025 master agreement is not evidence of an award for this new facility. New package contractor unverified.\n\n## Dated evidence\n\n- 2026-11-13 — Favourable environmental determination; assessment completed.\n\n## Supplier qualification and follow-up\n\nTrack baggage handling equipment, systems integration and package-specific contractor selection.\n\nNo verified open supplier package. Public project and regulatory contacts are not confirmed buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90766?culture=en-CA\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90766/document/168392\n- https://www.beumergroup.com/press/beumer-pcl-awarded-gtaa-baggage-2025-master-agreement/",
       "identity_screen": {
         "status": "SCREENED_NO_EXACT_IDENTITY_ESTABLISHED",
         "related_package_note": "GTAA baggage handling; check interface with terminal renovations",
         "full_reconciliation_required": true
+      },
+      "preparation": {
+        "status": "PRIORITY_DRAFT_ENRICHED",
+        "sector": "Airport systems",
+        "location": "Toronto Pearson Airport",
+        "follow_up": "Track baggage handling equipment, systems integration and package-specific contractor selection.",
+        "source_count": 3,
+        "publication_approved": false,
+        "source_verification": "Based on existing consolidated research, not a fresh live tender check."
+      },
+      "seo_draft": {
+        "title": "Baggage Handling Systems Building | ComIntel",
+        "description": "Baggage Handling Systems Building in Toronto Pearson Airport: dated airport systems project research, supplier scope and procurement qualification.",
+        "canonical_policy": "Assign only after identity and editorial approval; no URL created.",
+        "publication_approved": false
       }
     },
     {
@@ -580,11 +699,26 @@
       "publication": false,
       "new_id": null,
       "verified_open_package": false,
-      "markdown": "# T1Clean Heat Central Utility Plant Decarbonization – Geoexchange Test Boreholes\n\n## Project overview\n\n- Owner/proponent: GTAA\n- IAAC reference: 90724\n- Research date: 2026-12-13\n\nThree test boreholes, polyethylene U-loops, thermally enhanced grout, pressure and flow testing, 48-hour thermal conductivity tests. Future borefield conditional on test results; not approved by this determination.\n\n## Dated milestones\n\n- 2026-11-13 — Favourable environmental determination; assessment completed.\n\n## Procurement and commercial scope\n\nTest-drilling contractor and full-system equipment awards unverified; prospective heat pumps and heat exchangers are not confirmed specifications.\n\nNo verified open supplier package is asserted by this profile. Confirm latest tender documents directly before bidding.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90724?culture=en-CA\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90724/document/168389",
+      "markdown": "# T1Clean Heat Central Utility Plant Decarbonization – Geoexchange Test Boreholes\n\n## Project overview\n\n- Owner/proponent: GTAA\n- Location: Toronto Pearson Airport\n- IAAC assessment: 90724\n- Research date: 2026-12-13\n\n## Project scope\n\nThree test boreholes, polyethylene U-loops, thermally enhanced grout, pressure and flow testing, 48-hour thermal conductivity tests. Future borefield conditional on test results; not approved by this determination.\n\n## Procurement status\n\nTest-drilling contractor and full-system equipment awards unverified; prospective heat pumps and heat exchangers are not confirmed specifications.\n\n## Dated evidence\n\n- 2026-11-13 — Favourable environmental determination; assessment completed.\n\n## Supplier qualification and follow-up\n\nTrack borehole testing and separate subsequent full-system approvals.\n\nNo verified open supplier package. Public project and regulatory contacts are not confirmed buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90724?culture=en-CA\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90724/document/168389",
       "identity_screen": {
         "status": "SCREENED_NO_EXACT_IDENTITY_ESTABLISHED",
         "related_package_note": "GTAA utility decarbonization; test boreholes only",
         "full_reconciliation_required": true
+      },
+      "preparation": {
+        "status": "PRIORITY_DRAFT_ENRICHED",
+        "sector": "Airport energy systems",
+        "location": "Toronto Pearson Airport",
+        "follow_up": "Track borehole testing and separate subsequent full-system approvals.",
+        "source_count": 2,
+        "publication_approved": false,
+        "source_verification": "Based on existing consolidated research, not a fresh live tender check."
+      },
+      "seo_draft": {
+        "title": "T1Clean Heat Central Utility Plant Decarbonization – Geoexchange Test Boreholes | ComIntel",
+        "description": "T1Clean Heat Central Utility Plant Decarbonization – Geoexchange Test Boreholes in Toronto Pearson Airport: dated airport energy systems project research, supplier scope and procurement qualification.",
+        "canonical_policy": "Assign only after identity and editorial approval; no URL created.",
+        "publication_approved": false
       }
     },
     {
@@ -597,11 +731,26 @@
       "publication": false,
       "new_id": null,
       "verified_open_package": false,
-      "markdown": "# CDF Glycol Storage Structural Rehabilitation\n\n## Project overview\n\n- Owner/proponent: GTAA\n- IAAC reference: 90380\n- Research date: 2026-12-13\n\nPumping and control system renewal, piping, valves, ventilation, insulation, structural rehabilitation, electrical services.\n\n## Dated milestones\n\n- 2026-05-16 — Comment period closed; assessment in progress, no later determination verified.\n\n## Procurement and commercial scope\n\nNo current tender or award verified. Monitor GTAA procurement.\n\nNo verified open supplier package is asserted by this profile. Confirm latest tender documents directly before bidding.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90380\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90380/document/166139",
+      "markdown": "# CDF Glycol Storage Structural Rehabilitation\n\n## Project overview\n\n- Owner/proponent: GTAA\n- Location: Toronto Pearson Airport\n- IAAC assessment: 90380\n- Research date: 2026-12-13\n\n## Project scope\n\nPumping and control system renewal, piping, valves, ventilation, insulation, structural rehabilitation, electrical services.\n\n## Procurement status\n\nNo current tender or award verified. Monitor GTAA procurement.\n\n## Dated evidence\n\n- 2026-05-16 — Comment period closed; assessment in progress, no later determination verified.\n\n## Supplier qualification and follow-up\n\nTrack glycol facility pumping, controls and mechanical rehabilitation.\n\nNo verified open supplier package. Public project and regulatory contacts are not confirmed buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90380\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90380/document/166139",
       "identity_screen": {
         "status": "SCREENED_NO_EXACT_IDENTITY_ESTABLISHED",
         "related_package_note": "GTAA glycol facility; distinct asset, program relationship unverified",
         "full_reconciliation_required": true
+      },
+      "preparation": {
+        "status": "PRIORITY_DRAFT_ENRICHED",
+        "sector": "Airport equipment",
+        "location": "Toronto Pearson Airport",
+        "follow_up": "Track glycol facility pumping, controls and mechanical rehabilitation.",
+        "source_count": 2,
+        "publication_approved": false,
+        "source_verification": "Based on existing consolidated research, not a fresh live tender check."
+      },
+      "seo_draft": {
+        "title": "CDF Glycol Storage Structural Rehabilitation | ComIntel",
+        "description": "CDF Glycol Storage Structural Rehabilitation in Toronto Pearson Airport: dated airport equipment project research, supplier scope and procurement qualification.",
+        "canonical_policy": "Assign only after identity and editorial approval; no URL created.",
+        "publication_approved": false
       }
     },
     {
@@ -653,11 +802,26 @@
       "publication": false,
       "new_id": null,
       "verified_open_package": false,
-      "markdown": "# Peel East to West Wastewater Diversion\n\n## Project overview\n\n- Owner/proponent: Peel Region\n- IAAC reference: 81552\n- Research date: 2026-12-13\n\nApproximately 11 km, 2400 mm diameter trunk sewer; seven access shafts in IAAC full-project description, regional page describes four access points in its described corridor.\n\n## Dated milestones\n\n- 2020-11 — Contract 1 began.\n\n- 2022-11 — Contract 2 began.\n\n- 2023-04-06 — Airport-land assessment comment period closed; only connection shaft location assessed under this record.\n\n## Procurement and commercial scope\n\nMain contracts already underway. Remaining scope and construction completion not verified. Historical 2023 industry estimate $350m, not current budget.\n\nNo verified open supplier package is asserted by this profile. Confirm latest tender documents directly before bidding.\n\n## Organizations and published contact channels\n\n- named contractors: McNally Construction — contract 1 (owner confirmed); Technicore Underground — contract 2 (industry reporting); Jacobs Canada — designer (industry reporting)\n\n- public project contact: construction@peelregion.ca; 905-791-7800 ext. 4409\n\nRegulatory, community and general office contacts are not verified purchasing authorities.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/81552\n\n- https://peelregion.ca/construction/project-16-2291\n\n- https://canada.constructconnect.com/dcn/news/infrastructure/2023/04/digging-into-peels-350m-east-to-west-sewer-diversion-project",
+      "markdown": "# Peel East to West Wastewater Diversion\n\n## Project overview\n\n- Owner/proponent: Peel Region\n- Location: Peel Region\n- IAAC assessment: 81552\n- Research date: 2026-12-13\n\n## Project scope\n\nApproximately 11 km, 2400 mm diameter trunk sewer; seven access shafts in IAAC full-project description, regional page describes four access points in its described corridor.\n\n## Procurement status\n\nMain contracts already underway. Remaining scope and construction completion not verified. Historical 2023 industry estimate $350m, not current budget.\n\n## Named contractors\n\n- McNally Construction — contract 1 (owner confirmed)\n- Technicore Underground — contract 2 (industry reporting)\n- Jacobs Canada — designer (industry reporting)\n\n## Public project contact\n\nconstruction@peelregion.ca; 905-791-7800 ext. 4409\n\n## Dated evidence\n\n- 2020-11 — Contract 1 began.\n- 2022-11 — Contract 2 began.\n- 2023-04-06 — Airport-land assessment comment period closed; only connection shaft location assessed under this record.\n\n## Supplier qualification and follow-up\n\nAward tracking and residual specialist scope, not an unawarded prime contract.\n\nNo verified open supplier package. Public project and regulatory contacts are not confirmed buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/81552\n- https://peelregion.ca/construction/project-16-2291\n- https://canada.constructconnect.com/dcn/news/infrastructure/2023/04/digging-into-peels-350m-east-to-west-sewer-diversion-project",
       "identity_screen": {
         "status": "SCREENED_NO_EXACT_IDENTITY_ESTABLISHED",
         "related_package_note": "Peel wastewater diversion, existing network program; not automatically same as another Peel sewer",
         "full_reconciliation_required": true
+      },
+      "preparation": {
+        "status": "PRIORITY_DRAFT_ENRICHED",
+        "sector": "Wastewater infrastructure",
+        "location": "Peel Region",
+        "follow_up": "Award tracking and residual specialist scope, not an unawarded prime contract.",
+        "source_count": 3,
+        "publication_approved": false,
+        "source_verification": "Based on existing consolidated research, not a fresh live tender check."
+      },
+      "seo_draft": {
+        "title": "Peel East to West Wastewater Diversion | ComIntel",
+        "description": "Peel East to West Wastewater Diversion in Peel Region: dated wastewater infrastructure project research, supplier scope and procurement qualification.",
+        "canonical_policy": "Assign only after identity and editorial approval; no URL created.",
+        "publication_approved": false
       }
     },
     {
@@ -687,11 +851,26 @@
       "publication": false,
       "new_id": null,
       "verified_open_package": false,
-      "markdown": "# Spring Creek Triple Box Culvert Relief Pipe\n\n## Project overview\n\n- Owner/proponent: GTAA\n- IAAC reference: 90444\n- Research date: 2026-12-13\n\n590 m relief culvert, twin 3 m internal diameter concrete pipes installed by tunnel boring, shafts, overflow channel, cofferdams and connections. LIFT program package.\n\n## Dated milestones\n\n- 2026-05-06 — Assessment notice.\n\n- 2026-10-15 — Favourable determination; assessment completed.\n\n## Procurement and commercial scope\n\nNo project-specific award or open tender verified.\n\nNo verified open supplier package is asserted by this profile. Confirm latest tender documents directly before bidding.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90444\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90444/document/168192\n\n- https://www.torontopearson.com/en/corporate/suppliers/active-opportunities",
+      "markdown": "# Spring Creek Triple Box Culvert Relief Pipe\n\n## Project overview\n\n- Owner/proponent: GTAA\n- Location: Toronto Pearson Airport\n- IAAC assessment: 90444\n- Research date: 2026-12-13\n\n## Project scope\n\n590 m relief culvert, twin 3 m internal diameter concrete pipes installed by tunnel boring, shafts, overflow channel, cofferdams and connections. LIFT program package.\n\n## Procurement status\n\nNo project-specific award or open tender verified.\n\n## Dated evidence\n\n- 2026-05-06 — Assessment notice.\n- 2026-10-15 — Favourable determination; assessment completed.\n\n## Supplier qualification and follow-up\n\nTrack culvert civil package; distinct from Peel 2026-210T sewer tender.\n\nNo verified open supplier package. Public project and regulatory contacts are not confirmed buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90444\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90444/document/168192\n- https://www.torontopearson.com/en/corporate/suppliers/active-opportunities",
       "identity_screen": {
         "status": "SCREENED_NO_EXACT_IDENTITY_ESTABLISHED",
         "related_package_note": "GTAA LIFT drainage package",
         "full_reconciliation_required": true
+      },
+      "preparation": {
+        "status": "PRIORITY_DRAFT_ENRICHED",
+        "sector": "Airport civil infrastructure",
+        "location": "Toronto Pearson Airport",
+        "follow_up": "Track culvert civil package; distinct from Peel 2026-210T sewer tender.",
+        "source_count": 3,
+        "publication_approved": false,
+        "source_verification": "Based on existing consolidated research, not a fresh live tender check."
+      },
+      "seo_draft": {
+        "title": "Spring Creek Triple Box Culvert Relief Pipe | ComIntel",
+        "description": "Spring Creek Triple Box Culvert Relief Pipe in Toronto Pearson Airport: dated airport civil infrastructure project research, supplier scope and procurement qualification.",
+        "canonical_policy": "Assign only after identity and editorial approval; no URL created.",
+        "publication_approved": false
       }
     },
     {
@@ -704,11 +883,26 @@
       "publication": false,
       "new_id": null,
       "verified_open_package": false,
-      "markdown": "# Near Surface Disposal Facility\n\n## Project overview\n\n- Owner/proponent: Canadian Nuclear Laboratories\n- IAAC reference: 80122\n- Research date: 2026-12-13\n\nEngineered low-level radioactive waste disposal facility. Potential qualified civil, environmental and water management contractors.\n\n## Dated milestones\n\n- 2024-01-09 — CNSC announced construction authorization via licence amendment.\n\n- 2026-06-01 — CNL reported unsuccessful appeal concerning separate Species at Risk Act permit.\n\n- 2026-10-16 — Federal Court of Appeal allowed CNL appeal and dismissed Kebaowek cross-appeal concerning CNSC decision and UNDRIP; separate SARA issue not resolved by this judgment.\n\n## Procurement and commercial scope\n\nCurrent construction schedule, package awards and separate permit status not verified; do not imply unrestricted readiness.\n\nNo verified open supplier package is asserted by this profile. Confirm latest tender documents directly before bidding.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/80122\n\n- https://www.cnsc-ccsn.gc.ca/eng/reactors/research-reactors/chalk-river/near-surface-disposal-facility-regulatory-review/\n\n- https://www.fca-caf.ca/en/pages/decisions/plain-language-decision-summaries/2026-fca-174\n\n- https://www.cnl.ca/public_disclosures/update-on-cnl-appeal-related-to-nsdf-and-the-application-of-undrip/\n\n- https://www.cnl.ca/public_disclosures/update-on-cnl-appeal-concerning-sara-permit-for-nsdf/",
+      "markdown": "# Near Surface Disposal Facility\n\n## Project overview\n\n- Owner/proponent: Canadian Nuclear Laboratories\n- Location: Chalk River\n- IAAC assessment: 80122\n- Research date: 2026-12-13\n\n## Project scope\n\nEngineered low-level radioactive waste disposal facility. Potential qualified civil, environmental and water management contractors.\n\n## Procurement status\n\nCurrent construction schedule, package awards and separate permit status not verified; do not imply unrestricted readiness.\n\n## Dated evidence\n\n- 2024-01-09 — CNSC announced construction authorization via licence amendment.\n- 2026-06-01 — CNL reported unsuccessful appeal concerning separate Species at Risk Act permit.\n- 2026-10-16 — Federal Court of Appeal allowed CNL appeal and dismissed Kebaowek cross-appeal concerning CNSC decision and UNDRIP; separate SARA issue not resolved by this judgment.\n\n## Supplier qualification and follow-up\n\nTrack separate regulatory and legal conditions before classifying construction readiness.\n\nNo verified open supplier package. Public project and regulatory contacts are not confirmed buyers.\n\n## Original sources\n\n- https://iaac-aeic.gc.ca/050/evaluations/proj/80122\n- https://www.cnsc-ccsn.gc.ca/eng/reactors/research-reactors/chalk-river/near-surface-disposal-facility-regulatory-review/\n- https://www.fca-caf.ca/en/pages/decisions/plain-language-decision-summaries/2026-fca-174\n- https://www.cnl.ca/public_disclosures/update-on-cnl-appeal-related-to-nsdf-and-the-application-of-undrip/\n- https://www.cnl.ca/public_disclosures/update-on-cnl-appeal-concerning-sara-permit-for-nsdf/",
       "identity_screen": {
         "status": "SCREENED_NO_EXACT_IDENTITY_ESTABLISHED",
         "related_package_note": "Chalk River low-level waste facility, distinct from NWMO used-fuel repository",
         "full_reconciliation_required": true
+      },
+      "preparation": {
+        "status": "PRIORITY_DRAFT_ENRICHED",
+        "sector": "Nuclear infrastructure",
+        "location": "Chalk River",
+        "follow_up": "Track separate regulatory and legal conditions before classifying construction readiness.",
+        "source_count": 5,
+        "publication_approved": false,
+        "source_verification": "Based on existing consolidated research, not a fresh live tender check."
+      },
+      "seo_draft": {
+        "title": "Near Surface Disposal Facility | ComIntel",
+        "description": "Near Surface Disposal Facility in Chalk River: dated nuclear infrastructure project research, supplier scope and procurement qualification.",
+        "canonical_policy": "Assign only after identity and editorial approval; no URL created.",
+        "publication_approved": false
       }
     },
     {
@@ -969,5 +1163,12 @@
         "full_reconciliation_required": true
       }
     }
-  ]
+  ],
+  "preparation_summary": {
+    "priority_drafts_enriched": 12,
+    "existing_update_seo_drafts": 7,
+    "remaining_candidate_drafts": 29,
+    "urgent_review": 3,
+    "publication": false
+  }
 }
