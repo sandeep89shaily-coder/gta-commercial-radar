@@ -1,0 +1,165 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 39,
+  "scope": "Programmatic original CSV audit: 186 prior distinct IDs, none missing, 177/209 in-progress baseline covered. Five selected from actual 32 remaining records, giving 182/209 reviewed, 27 remaining, 191 total primary IDs (nine outside baseline).",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "Related 90688 completion index noted; no new IDs. Direct access failed for 90417; substantive official indexed text available. No matching procurement awards verified. Private register checks outstanding. Sensitive facility configurations excluded.",
+  "records": [
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "iaac_id": "90394",
+      "name": "Gabion Wall Repair or Replacement at the Former Rifle Range",
+      "owner": "Department of National Defence",
+      "location": "Niagara-on-the-Lake, Ontario",
+      "baseline_updated_at": "2026-04-24",
+      "priority": "CIVIL_INFRASTRUCTURE_MONITOR",
+      "scope": "Repair or replace deteriorated gabion walls, associated environmental restoration and specialist site safety services. No detailed site configuration retained.",
+      "milestones": [
+        {
+          "date": "2026-04-22",
+          "detail": "Notice of intent."
+        },
+        {
+          "date": "2026-05-12",
+          "detail": "Comments closed; retrieved official assessment in progress."
+        }
+      ],
+      "procurement": "Search of indexed DCC and public tender sources did not verify matching current solicitation or award. Municipal bids are unrelated. No budget, quantity or contractor established.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90394",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?projDocs=90394"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "iaac_id": "88857",
+      "name": "Collins Bay Institution - Demolition of Building FF27",
+      "owner": "Correctional Service Canada",
+      "location": "Kingston, Ontario",
+      "baseline_updated_at": "2025-09-17",
+      "priority": "HISTORICAL_PROCUREMENT_MONITOR",
+      "scope": "Proposed demolition by CORCAN; no facility layouts or security details retained.",
+      "milestones": [
+        {
+          "date": "2024-08-29",
+          "detail": "Notice of intent."
+        },
+        {
+          "date": "2024-09-29",
+          "detail": "Comments closed; retrieved record in progress."
+        }
+      ],
+      "procurement": "CORCAN identified as intended delivery organization, not external contract award. No matching current tender, budget or completion verified. Roof replacement contract CW2378067 is distinct scope.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88857",
+        "https://canadabuys.canada.ca/en/tender-opportunities/contract-history/cw2378067-000"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "iaac_id": "90543",
+      "name": "Collins Bay Institution – Demolition and renovation",
+      "owner": "Correctional Service Canada",
+      "location": "Kingston, Ontario",
+      "baseline_updated_at": "2026-06-15",
+      "priority": "BUILDING_REDEVELOPMENT_MONITOR",
+      "scope": "Partial building fit-up, demolition and site restoration as part of a broader redevelopment plan. Potential commercial trades include demolition, waste management, civil restoration and interior finishing. Security arrangements and facility-specific layouts omitted.",
+      "milestones": [
+        {
+          "date": "2026-06-11",
+          "detail": "Notice of intent."
+        },
+        {
+          "date": "2026-07-11",
+          "detail": "Scheduled consultation deadline. Later French-language index describes comments under consideration; no determination retrieved."
+        }
+      ],
+      "procurement": "No matching current solicitation, contractor award, capital value or construction schedule verified. Historical roof replacement procurement is separate.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90543",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90543?culture=en-CA"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "iaac_id": "81156",
+      "name": "Manston Crescent Municipal Upgrades",
+      "owner": "Department of National Defence",
+      "location": "North Bay, Ontario",
+      "baseline_updated_at": "2020-11-18",
+      "priority": "RELATED_PROJECT_RECONCILIATION",
+      "scope": "Municipal utility renewal, water and wastewater pipes, drainage, paving and environmental remediation. No detailed infrastructure configurations retained.",
+      "milestones": [
+        {
+          "date": "2020-11-18",
+          "detail": "Assessment start."
+        },
+        {
+          "date": "2020-12-09",
+          "detail": "Comments closed; retrieved older record in progress."
+        },
+        {
+          "date": "2026-12-03",
+          "detail": "Newer related assessment 90688 listed completed in official registry index; this date is last modification, not verified decision date."
+        }
+      ],
+      "procurement": "Secondary industry directory lists Manston Crescent Municipal Upgrades 4880580; no exact contract award or current open tender verified. Reconcile older 81156 with already researched 90688 before assigning separate identities or capital values.",
+      "related_assessment_ids": [
+        "90688"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/81156",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90688",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?activeProjects=true&culture=en-CA&selection%255bdocument_type%255d=project&showMap=false&wbdisable=true",
+        "https://projects.constructconnect.com/companies/1701277-defence-construction-canada-ontario-regional-office-north-bay%26find_loc%3DON-P0H-1P0"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "iaac_id": "90417",
+      "name": "2026 Pavement Program Repair/Recap – CFB Kingston",
+      "owner": "Department of National Defence",
+      "location": "Kingston, Ontario",
+      "baseline_updated_at": "2026-04-29",
+      "priority": "CIVIL_MAINTENANCE_MONITOR",
+      "scope": "Rehabilitation and resurfacing of paved surfaces. Potential asphalt, aggregate and civil construction services.",
+      "milestones": [
+        {
+          "date": "2026-04-28",
+          "detail": "Notice date in indexed registry document table."
+        },
+        {
+          "date": "2026-04-29",
+          "detail": "Public notice in indexed registry."
+        }
+      ],
+      "procurement": "No matching direct award or live solicitation found. Direct project URL failed; official indexed project text and notice identity support scope. No current determination, completion, budget or quantities established.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90417?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90417/document/166328?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?culture=en-CA&projDocs=90417"
+      ]
+    }
+  ]
+}
