@@ -71,6 +71,29 @@ def collect_layer(layer,fetch):
 def save(path,data):
     tmp=path.with_suffix(".tmp")
     tmp.write_text(json.dumps(data,indent=2,ensure_ascii=False),encoding="utf-8");tmp.replace(path)
+def freshness(grouped,day):
+    # Record timestamps describe source records, not feed publication or
+    # actual project milestones. Threshold is an operational review warning.
+    observed=dt.date.fromisoformat(str(day))
+    valid=[];missing=0;invalid=0;future=0
+    for rows in grouped.values():
+        for row in rows:
+            value=row.get("updated_at")
+            if not value:
+                missing+=1;continue
+            try:stamp=dt.date.fromisoformat(str(value))
+            except ValueError:
+                invalid+=1;continue
+            if stamp>observed:
+                future+=1;continue
+            valid.append(stamp)
+    newest=max(valid,default=None)
+    age=(observed-newest).days if newest else None
+    return {"newest_source_record_update":str(newest) if newest else None,
+            "newest_record_age_days":age,"staleness_warning_days":30,
+            "dated_records":len(valid),"missing_dates":missing,"invalid_dates":invalid,"future_dates":future,
+            "freshness_warning":"NO_VALID_SOURCE_DATES" if age is None else ("SOURCE_RECORD_DATES_OLDER_THAN_30_DAYS" if age>30 else "RECENT_RECORD_DATE_PRESENT_NOT_FEED_FRESHNESS_PROOF"),
+            "source_freshness_verified":False}
 def run(results,*,fetch=request,day=None):
     root=Path(results).resolve()
     if root.is_relative_to(ROOT/"website"):raise ValueError("Private review only")
@@ -104,7 +127,7 @@ def run(results,*,fetch=request,day=None):
     changes=[{"project_id":k,"observation":"FIRST_OBSERVED" if k not in old else "SOURCE_RECORDS_CHANGED","records":[json.loads(v) for v in values],"project_event_date_verified":False,"publication":False} for k,values in records.items() if old.get(k)!=values]
     save(root/"GTA_RADAR_IAAC_LIVE_CHANGES.json",{"observed":day,"changes":changes,"missing_ids_review_only":sorted(set(old)-set(records)),"publication":False})
     save(ledger,{"observed":day,"records":dict(old,**records)})
-    status.update(status="ALL_LAYERS_REVIEW_READY",baseline_replaced=True,unique_ontario_project_ids=len(records),changed_project_ids=len(changes),source_freshness_verified=False)
+    status.update(status="ALL_LAYERS_REVIEW_READY",baseline_replaced=True,unique_ontario_project_ids=len(records),changed_project_ids=len(changes),first_observed_project_ids=sum(c["observation"]=="FIRST_OBSERVED" for c in changes),previously_observed_changed_ids=sum(c["observation"]=="SOURCE_RECORDS_CHANGED" for c in changes),**freshness(grouped,day))
     save(out,status);return status
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
