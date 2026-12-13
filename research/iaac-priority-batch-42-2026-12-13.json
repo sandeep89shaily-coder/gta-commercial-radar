@@ -1,0 +1,166 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 42,
+  "scope": "Actual pandas audit of original 1324-row CSV against 201 prior unique IDs: no missing IDs, 192/209 frozen baseline screened. Five new distinct IDs selected from 17 remaining. Now 197/209 screened, 194 reviewed beyond preliminary classification, three earlier limited-source reviews, 12 unscreened. Total primary IDs screened 206 including nine outside baseline.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "No new lifecycle IDs. Two favourable determinations (one supported by official index only), one direct termination, two in-progress assessments. Public procurement searches did not establish matching awards; private register checks outstanding. No operational configurations recorded.",
+  "records": [
+    {
+      "owner": "Department of National Defence",
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "research_status": "REVIEWED_REGULATORY_AND_PROCUREMENT",
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "iaac_id": "89793",
+      "name": "Shared Services Canada Upgrades - North Bay",
+      "location": "North Bay, Ontario",
+      "baseline_updated_at": "2025-08-07",
+      "priority": "DETERMINATION_ISSUED_AWARD_UNVERIFIED",
+      "retrieved_registry_status": "Completed",
+      "scope": "General telecommunications infrastructure modernization and associated civil works; technical configurations omitted.",
+      "milestones": [
+        {
+          "date": "2025-08-07",
+          "detail": "Consultation notice."
+        },
+        {
+          "date": "2026-10-06",
+          "detail": "Original favourable determination retrieved; registry completed."
+        }
+      ],
+      "procurement": "Targeted public search did not verify matching tender, award or budget. General DND network modernization program does not establish project-specific award.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89793",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89793/document/168118"
+      ]
+    },
+    {
+      "owner": "Department of National Defence",
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "research_status": "REVIEWED_REGULATORY_AND_PROCUREMENT",
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "iaac_id": "83859",
+      "name": "Borden training infrastructure improvements",
+      "location": "Borden, Ontario",
+      "baseline_updated_at": "2022-07-28",
+      "priority": "DETERMINATION_ISSUED_AWARD_UNVERIFIED",
+      "retrieved_registry_status": "Completed (official index)",
+      "scope": "Historical training infrastructure improvement assessment; operational details omitted.",
+      "milestones": [
+        {
+          "date": "2022-07-28",
+          "detail": "Original indexed consultation notice."
+        },
+        {
+          "date": "2026-10-05",
+          "detail": "Official index lists completed and last modified October 5; indexed determination confirms favourable outcome. Exact document date not independently retrieved."
+        }
+      ],
+      "procurement": "No exact tender, award or value verified. Direct project and determination retrieval failed; substantive official indexed evidence supports status.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83859?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83859/document/168107",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?search=Canadian&showMap=true",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?projDocs=83859"
+      ]
+    },
+    {
+      "owner": "Department of National Defence",
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "research_status": "REVIEWED_REGULATORY_AND_PROCUREMENT",
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "iaac_id": "86098",
+      "name": "Borden road construction",
+      "location": "Borden, Ontario",
+      "baseline_updated_at": "2023-11-19",
+      "priority": "HOLD_TERMINATED",
+      "retrieved_registry_status": "Terminated",
+      "scope": "Historical road construction and drainage assessment; no site-specific layout retained.",
+      "milestones": [
+        {
+          "date": "2023-12-09",
+          "detail": "Comments closed in older cached page."
+        },
+        {
+          "date": "2026-10-01",
+          "detail": "Newer direct official page explicitly states project terminated."
+        }
+      ],
+      "procurement": "Exclude from active opportunities. No replacement project or award verified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/86098?culture=en-CA"
+      ]
+    },
+    {
+      "owner": "Department of National Defence",
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "research_status": "REVIEWED_REGULATORY_AND_PROCUREMENT",
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "iaac_id": "90135",
+      "name": "Kingston training facility improvements",
+      "location": "Kingston, Ontario",
+      "baseline_updated_at": "2026-01-07",
+      "priority": "REGULATORY_MONITOR",
+      "retrieved_registry_status": "In progress",
+      "scope": "General construction and temporary building works; operational configurations omitted.",
+      "milestones": [
+        {
+          "date": "2026-01-07",
+          "detail": "Consultation notice."
+        },
+        {
+          "date": "2026-01-27",
+          "detail": "Comments closed; retrieved assessment remains in progress."
+        }
+      ],
+      "procurement": "No matching live tender or award verified. Search result for Gagetown project in New Brunswick is unrelated.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90135",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90135/document/164471?culture=en-CA"
+      ]
+    },
+    {
+      "owner": "Department of National Defence",
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "research_status": "REVIEWED_REGULATORY_AND_PROCUREMENT",
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "iaac_id": "88895",
+      "name": "Petawawa road construction",
+      "location": "Petawawa, Ontario",
+      "baseline_updated_at": "2024-09-11",
+      "priority": "REGULATORY_MONITOR",
+      "retrieved_registry_status": "In progress",
+      "scope": "Proposed ordinary road construction; route and access configurations omitted.",
+      "milestones": [
+        {
+          "date": "2024-09-11",
+          "detail": "Consultation notice."
+        },
+        {
+          "date": "2024-10-01",
+          "detail": "Comments closed; retrieved assessment remains in progress."
+        }
+      ],
+      "procurement": "No matching open solicitation, contract award, budget or physical completion verified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88895",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88895/document/158986?culture=en-CA"
+      ]
+    }
+  ]
+}
