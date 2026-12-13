@@ -35,6 +35,7 @@ FOLDERS={
     "FRESH_AI_INVESTIGATIONS",
     "PROJECT_LIFECYCLE_REVIEW",
     "CORPORATE_INTELLIGENCE_REVIEW",
+    "FREE_CORPORATE_SOURCE_REVIEW",
 }
 MAX_FILE_BYTES=55_000_000
 MAX_TOTAL_BYTES=250_000_000
@@ -147,6 +148,7 @@ def create(results, *, output=None, now=None):
             "ontario_expansion":status.get("ontario_expansion",{}),
             "local_qwen":status.get("local_qwen",{}),
             "corporate_intelligence":status.get("corporate_intelligence",{}),
+            "free_corporate_sources":status.get("free_corporate_sources",{}),
             "freshness_first_daily_selection":status.get("freshness_first_daily_selection",{}),
             "fresh_customer_release_gate":status.get("fresh_customer_release_gate",{}),
         },

@@ -1090,6 +1090,20 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
             "status": "NOT_RUN_HISTORICAL_OR_TEST_MODE", "publication": False}
     save()
 
+    # Independent free-source review; never gates municipal collection.
+    if not skip_collection and runner is None:
+        try:
+            from gta_free_source_daily import run_daily as run_free_sources
+            report["free_corporate_sources"] = run_free_sources(results)
+        except (OSError, ValueError, TypeError, KeyError, ImportError, RuntimeError) as exc:
+            report["free_corporate_sources"] = {
+                "status": "FREE_SOURCE_REVIEW_HELD", "error_type": type(exc).__name__,
+                "publication": False}
+    else:
+        report["free_corporate_sources"] = {
+            "status": "NOT_RUN_HISTORICAL_OR_TEST_MODE", "publication": False}
+    save()
+
     # Read only the approved public release; identity candidates never become live leads.
     if not skip_collection and runner is None:
         try:
