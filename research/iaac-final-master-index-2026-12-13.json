@@ -1,0 +1,537 @@
+{
+  "review_date": "2026-12-13",
+  "source_commit": "d6423730932fac3b0a487c2c7320640c6105fe2c",
+  "scope": "Master reference index; original dossiers retained unchanged at pinned source commit. This indexes recorded research, not independent verification of every claim.",
+  "inventory": {
+    "source": "ComIntel_IAAC_Ontario_1324_Review.csv",
+    "total": 1324,
+    "in_progress": 209,
+    "completed": 1036,
+    "terminated": 79,
+    "baseline_covered": 209,
+    "missing_baseline": 0,
+    "quarantined_batch_28": 5,
+    "unique_indexed_including_quarantine": 223,
+    "unique_indexed_excluding_quarantine": 218,
+    "duplicate_primary_ids_excluding_quarantine": 0
+  },
+  "sources": [
+    {
+      "batches": "1–20",
+      "path": "research/iaac-consolidated-review-2026-12-13.json",
+      "primary_ids": [
+        "85832",
+        "82960",
+        "89803",
+        "89975",
+        "84597",
+        "90677",
+        "88771",
+        "89802",
+        "90689",
+        "88684",
+        "90521",
+        "90561",
+        "90337",
+        "88838",
+        "84331",
+        "90200",
+        "90629",
+        "90709",
+        "89406",
+        "90722",
+        "89259",
+        "87224",
+        "89711",
+        "89245",
+        "90697",
+        "84050",
+        "84554",
+        "83338",
+        "80853",
+        "88716",
+        "90695",
+        "90507",
+        "90501",
+        "90450",
+        "83002",
+        "89958",
+        "90451",
+        "84007",
+        "90016",
+        "90550",
+        "90015",
+        "83639",
+        "90568",
+        "81378",
+        "80192",
+        "90761",
+        "90766",
+        "90724",
+        "90380",
+        "90030",
+        "90481",
+        "88774",
+        "81552",
+        "89564",
+        "83345",
+        "90444",
+        "80122",
+        "80121",
+        "89404",
+        "80468",
+        "90413",
+        "90449",
+        "90727",
+        "90344",
+        "90579",
+        "90698",
+        "90372",
+        "90493",
+        "90767",
+        "90522",
+        "90735",
+        "90732",
+        "90688",
+        "90770",
+        "90750",
+        "90358",
+        "90191",
+        "90280",
+        "90416",
+        "90611",
+        "90301",
+        "90468",
+        "90295",
+        "89426",
+        "90311",
+        "89692",
+        "90209",
+        "88691",
+        "89831",
+        "80182",
+        "83878",
+        "89139",
+        "89134",
+        "81669",
+        "84544",
+        "89849",
+        "80528",
+        "87150",
+        "88883",
+        "89504"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 21,
+      "path": "research/iaac-priority-batch-21-2026-12-13.json",
+      "primary_ids": [
+        "90759",
+        "90736",
+        "90734",
+        "90740",
+        "90516"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 22,
+      "path": "research/iaac-priority-batch-22-2026-12-13.json",
+      "primary_ids": [
+        "90664",
+        "90653",
+        "83034",
+        "82846",
+        "83524"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 23,
+      "path": "research/iaac-priority-batch-23-2026-12-13.json",
+      "primary_ids": [
+        "90647",
+        "90615",
+        "90356",
+        "90596",
+        "90645"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 24,
+      "path": "research/iaac-priority-batch-24-2026-12-13.json",
+      "primary_ids": [
+        "85898",
+        "89886",
+        "88927",
+        "89002",
+        "90188",
+        "85993"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 25,
+      "path": "research/iaac-priority-batch-25-2026-12-13.json",
+      "primary_ids": [
+        "81483",
+        "80502",
+        "88681",
+        "83747",
+        "84220"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 26,
+      "path": "research/iaac-priority-batch-26-2026-12-13.json",
+      "primary_ids": [
+        "87284",
+        "82816",
+        "84477",
+        "84346",
+        "84402"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 27,
+      "path": "research/iaac-priority-batch-27-2026-12-13.json",
+      "primary_ids": [
+        "90560",
+        "90559",
+        "88714",
+        "84059",
+        "88657"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 28,
+      "path": "research/iaac-priority-batch-28-2026-12-13.json",
+      "primary_ids": [
+        "84348",
+        "85518",
+        "85883",
+        "86446",
+        "86029"
+      ],
+      "status": "QUARANTINED_NOT_IN_ORIGINAL_CSV"
+    },
+    {
+      "batch": 29,
+      "path": "research/iaac-priority-batch-29-2026-12-13.json",
+      "primary_ids": [
+        "84403",
+        "85900",
+        "88505",
+        "87184",
+        "80684"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 30,
+      "path": "research/iaac-priority-batch-30-2026-12-13.json",
+      "primary_ids": [
+        "88491",
+        "89897",
+        "90118",
+        "89928",
+        "89914"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 31,
+      "path": "research/iaac-priority-batch-31-2026-12-13.json",
+      "primary_ids": [
+        "89407",
+        "90341",
+        "89326",
+        "89414",
+        "89882"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 32,
+      "path": "research/iaac-priority-batch-32-2026-12-13.json",
+      "primary_ids": [
+        "85830",
+        "83297",
+        "81664",
+        "81716",
+        "81040"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 33,
+      "path": "research/iaac-priority-batch-33-2026-12-13.json",
+      "primary_ids": [
+        "90305",
+        "90262",
+        "90525",
+        "83058",
+        "81333"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 34,
+      "path": "research/iaac-priority-batch-34-2026-12-13.json",
+      "primary_ids": [
+        "81623",
+        "81567",
+        "81751",
+        "81075",
+        "84459"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 35,
+      "path": "research/iaac-priority-batch-35-2026-12-13.json",
+      "primary_ids": [
+        "84018",
+        "84020",
+        "84019",
+        "81447",
+        "80385"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 36,
+      "path": "research/iaac-priority-batch-36-2026-12-13.json",
+      "primary_ids": [
+        "80948",
+        "80781",
+        "80612",
+        "90168",
+        "90175"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 37,
+      "path": "research/iaac-priority-batch-37-2026-12-13.json",
+      "primary_ids": [
+        "80907",
+        "90390",
+        "86057",
+        "88837",
+        "90420"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 38,
+      "path": "research/iaac-priority-batch-38-2026-12-13.json",
+      "primary_ids": [
+        "83322",
+        "88693",
+        "83313",
+        "89020",
+        "88566"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 39,
+      "path": "research/iaac-priority-batch-39-2026-12-13.json",
+      "primary_ids": [
+        "90394",
+        "88857",
+        "90543",
+        "81156",
+        "90417"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 40,
+      "path": "research/iaac-priority-batch-40-2026-12-13.json",
+      "primary_ids": [
+        "85828",
+        "81237",
+        "85759",
+        "90457",
+        "82983"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 41,
+      "path": "research/iaac-priority-batch-41-2026-12-13.json",
+      "primary_ids": [
+        "80891",
+        "80892",
+        "90312",
+        "90187",
+        "90604"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 42,
+      "path": "research/iaac-priority-batch-42-2026-12-13.json",
+      "primary_ids": [
+        "89793",
+        "83859",
+        "86098",
+        "90135",
+        "88895"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 43,
+      "path": "research/iaac-priority-batch-43-2026-12-13.json",
+      "primary_ids": [
+        "83229",
+        "90673",
+        "90303",
+        "83540",
+        "90327"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 44,
+      "path": "research/iaac-priority-batch-44-2026-12-13.json",
+      "primary_ids": [
+        "90720",
+        "90739",
+        "89981",
+        "90599",
+        "90388"
+      ],
+      "status": "indexed"
+    },
+    {
+      "batch": 45,
+      "path": "research/iaac-priority-batch-45-2026-12-13.json",
+      "primary_ids": [
+        "83790",
+        "90600"
+      ],
+      "status": "indexed"
+    }
+  ],
+  "followups": {
+    "path": "research/iaac-limited-source-followups-2026-12-13.json",
+    "attempted": 3,
+    "direct_retrieval_pending": 3
+  },
+  "reconciliation": {
+    "master_path": "editorial/lifecycle-master-register.json",
+    "master_identities": 360,
+    "master_public_record_count": 399,
+    "candidate_file": "editorial/iaac-publication-candidates-2026-12-13.json",
+    "legacy_candidate_count": 25,
+    "archived_release_profiles": 25,
+    "archive_groups": [
+      {
+        "path": "editorial/project_archive/release-2026-12-13-iaac-first-three/publication-proof.json",
+        "explicit_iaac_source_ids": [
+          "82960",
+          "89802",
+          "90015"
+        ]
+      },
+      {
+        "path": "editorial/project_archive/release-2026-12-13-iaac-water-three/publication-proof.json",
+        "explicit_iaac_source_ids": [
+          "90200",
+          "90629",
+          "88716"
+        ]
+      },
+      {
+        "path": "editorial/project_archive/release-2026-12-13-iaac-third-three/publication-proof.json",
+        "explicit_iaac_source_ids": [
+          "89406",
+          "87224",
+          "90878"
+        ]
+      },
+      {
+        "path": "editorial/project_archive/release-2026-12-13-iaac-fourth-three/publication-proof.json",
+        "explicit_iaac_source_ids": [
+          "89564",
+          "83878"
+        ]
+      },
+      {
+        "path": "editorial/project_archive/release-2026-12-13-iaac-fifth-three/publication-proof.json",
+        "explicit_iaac_source_ids": [
+          "90611",
+          "90301"
+        ]
+      },
+      {
+        "path": "editorial/project_archive/release-2026-12-13-iaac-sixth-three/publication-proof.json",
+        "explicit_iaac_source_ids": [
+          "90191",
+          "90209",
+          "87150"
+        ]
+      },
+      {
+        "path": "editorial/project_archive/release-2026-12-13-iaac-seventh-three/publication-proof.json",
+        "explicit_iaac_source_ids": [
+          "90337",
+          "90727",
+          "90358"
+        ]
+      },
+      {
+        "path": "editorial/project_archive/release-2026-12-13-iaac-final-four/publication-proof.json",
+        "explicit_iaac_source_ids": [
+          "90451",
+          "90735",
+          "90732"
+        ]
+      }
+    ],
+    "exact_source_overlap_count": 21,
+    "legacy_candidates_with_exact_archive_source_overlap": [
+      "82960",
+      "89802",
+      "90337",
+      "90200",
+      "90629",
+      "89406",
+      "87224",
+      "88716",
+      "90451",
+      "90015",
+      "89564",
+      "90727",
+      "90735",
+      "90732",
+      "90358",
+      "90191",
+      "90611",
+      "90301",
+      "90209",
+      "83878",
+      "87150"
+    ],
+    "other_legacy_candidates": [
+      "90695",
+      "81552",
+      "80122",
+      "89692"
+    ],
+    "disposition": "Exact archive overlap is a duplicate-publication hold. Remaining legacy candidates are NOT cleared: linked, grouped, replacement and historical references may occur in prose; private register and live deployment verification still required.",
+    "private_register_clearance": false
+  },
+  "publication": false,
+  "new_lifecycle_ids": 0,
+  "notes": "Batch 28 was already quarantined in the original committed file. The grouped assessment 84554 is included via baseline_primary_ids in batch 6 consolidated dossier. Regulatory-only reviews are not full commercial investigations. Source archive proofs establish repository release records, not live page availability."
+}
