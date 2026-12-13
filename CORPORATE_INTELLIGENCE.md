@@ -67,3 +67,15 @@ python -m unittest discover -s tests -p "test_corporate*.py" -v
 ```
 
 The review module reuses `gta_lifecycle_public_review.load_projects`, which loads the private 100-project baseline if installed, or the 50-seed fallback, plus the existing expansion register. The output `GTA_RADAR_CORPORATE_LIFECYCLE_REVIEW.json` reports actual loaded registry count and baseline coverage. Exact source URLs or specific location plus distinctive name evidence produce candidate matches only; unmatched signals require research, not automatic creation. Existing-project candidates appear first, and no lifecycle ID is assigned without verification. No change to the existing registry or public site. The five new lifecycle tests are written, not yet executed.
+
+## Optional integrated daily lane
+
+The standard runner now calls `gta_corporate_daily.run_daily` after the lifecycle review. The corporate lane is disabled by default until testing and live validation. On the Toronto-time Windows machine, ensure Python IANA timezone data is installed (if missing, `python -m pip install tzdata`). After validation, set the following in the PowerShell session before launching the existing runner:
+
+```powershell
+$env:SEC_USER_AGENT = "ComIntel YOUR_REAL_CONTACT_EMAIL"
+$env:COMINTEL_CORPORATE_ENABLE = "1"
+.\RUN_GTA_RADAR_TODAY.bat --no-paid-ai
+```
+
+One batch of 50 ticker candidates per Toronto calendar day, a 30-day lookback, and ten-day rotation with the current register. Sequential repeated runs reuse that day's status; do not run concurrent collectors. Failed or interrupted same-day runs are held rather than automatically retried. The daily lane writes inside `GTA_RADAR_RESULTS/CORPORATE_INTELLIGENCE_REVIEW` and adds review artifacts and status to the existing internal ZIP archive. Source access holds, missing timezone data and missing contact are explicit statuses. No auto-publication or paid requests; corporate failure does not gate the municipal run. Four additional mocked daily tests are included. No live run is claimed.
