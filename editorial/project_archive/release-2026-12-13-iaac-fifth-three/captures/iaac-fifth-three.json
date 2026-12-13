@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-13",
+  "method": "Original factual summaries from government search-index evidence, earlier regulatory dossiers and available owner pages. Direct notice retrieval gaps explicitly disclosed; no copied source documents.",
+  "observations": [
+    {
+      "record_id": "lifecycle:LC-348",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/exploration?projDocs=90824",
+      "source_date": "2026-10-07",
+      "reviewed_factual_summary": "Three-bed residential hospice with private rooms, shared kitchen, nursing station and multipurpose space. Owner identifies Zgemi Inc. as builder and reports demolition began October 2026. Fundraising goal CAD 2.5 million is not an awarded construction budget. Provincial operational funding is approximately CAD 150,000 annually per bed.",
+      "limitation": "No open construction, furnishing or equipment tender verified. Earlier assessment 89692 and replacement assessment 90824 are treated as one development; cached registry entries disagree on completion, and final determination text was not retrieved.",
+      "additional_source_url": "https://www.evgcares.org/residence",
+      "timeline": "October 7–November 6, 2026: Parks Canada consultation under replacement assessment. October 2026: owner confirms demolition and construction start. Registry search index with November 23 modification lists assessment completed; older cached records list in progress. Summer 2027 is owner target, not a guaranteed completion date."
+    },
+    {
+      "record_id": "lifecycle:LC-349",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90611/document/168255",
+      "source_date": "2026-09-11",
+      "reviewed_factual_summary": "Proposed micro subdivision and associated site servicing. Prior project dossier identifies 18 residential lots, access roads, utilities, grading, ditches and culverts. Indigenous Services Canada issued a favourable environmental determination September 11, 2026.",
+      "limitation": "Direct decision page unavailable in this review; official indexed decision text confirms the determination. Lot count and detailed scope rely on earlier registry research. Industry listings conflict on solicitation status; no open tender or construction award verified.",
+      "additional_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90611?culture=en-CA",
+      "timeline": "August 11, 2026: federal public notice. September 11, 2026: favourable environmental determination. Prior solicitation 26-0965-001 was listed by industry sources with inconsistent status; current original issuer notice and award not established."
+    },
+    {
+      "record_id": "lifecycle:LC-350",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90301?culture=en-CA",
+      "source_date": "2026-03-18",
+      "reviewed_factual_summary": "Community youth cultural and recreation centre. Prior registry research describes building construction, access, parking, transformer, backup power, fire-water storage and pumping, wastewater treatment and site utilities. Exact construction specifications and contract scope remain conditional.",
+      "limitation": "Official indexed record confirms project identity. Direct detailed notice could not be retrieved in this review; scope derives from earlier registry dossier. Industry tender listings conflict on postponement and bidding status; no verified current deadline, contractor or award.",
+      "additional_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90301/document/165499?culture=en-CA",
+      "timeline": "March 18, 2026: prior research identifies consultation notice; comments due April 18. Industry listing reported August 11 GC bid date, while WCA listing indicated postponement. Current construction status and award not established."
+    }
+  ]
+}
