@@ -4,11 +4,16 @@ import argparse, csv, datetime as dt, hashlib, json, os, re, time
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.request import Request, urlopen
-from urllib.parse import quote, urlsplit
+from urllib.parse import quote, urlsplit, urljoin, parse_qs
+from urllib.error import HTTPError
 
 # Starter candidates, not verified Ontario projects. Resolve to SEC CIK at runtime.
 TICKERS = "GM F STLA TM HMC MGA LEA APTV BWA ALV LIN APD NUE STLD CLF X DOW DD BASF B TECK AEM AGI KGC IAG NEM WPM FNV PAAS ERO LAC MP UUUU CCJ NXE CCO CNQ SU IMO ENB TRP FTS BEP BIP CNI CP WCN RSG WM EQIX DLR AMZN MSFT GOOGL META IBM ORCL SHOP ABT JNJ PFE".split()
 FORMS = {"8-K","6-K","10-K","10-Q","20-F","40-F","F-1","F-3","S-1","S-3"}
+FORMS |= {form+"/A" for form in FORMS}
+EXHIBIT_TYPE = re.compile(r"^EX-(?:99|10|96)(?:\.[\w.]+)?$", re.I)
+MAX_EXHIBITS = 35
+class AccessHold(RuntimeError): pass
 GEO = re.compile(r"\b(?:Ontario|Toronto|Brampton|Mississauga|Hamilton|Windsor|Oshawa|Oakville|Sarnia|Sudbury|Timmins|Thunder Bay|Kingston|Kitchener|Waterloo|Guelph|Ottawa|Pickering|Darlington|Chatham|St\. Catharines|North Bay|Sault Ste\. Marie|Woodstock|Ingersoll|Alliston|Cambridge|Barrie|Peterborough|Brantford|Port Colborne|Niagara|Red Lake|Marathon|Dryden)\b",re.I)
 ACTION = re.compile(r"\b(?:capital expenditure|capital investment|capital spending|expansion|expand(?:ing|ed)?|construct(?:ion|ing)?|moderniz\w+|retool\w+|procurement|long.lead|feasibility study|commission\w+|financial close|final investment decision|engineering contract|equipment order|contract award|project financ\w+|project suspens\w+)\b",re.I)
 ASSET = re.compile(r"\b(?:plant|facilit(?:y|ies)|factory|mine|mining|mill|refiner\w+|smelter|warehouse|distribution cent\w+|data cent\w+|power station|substation|transmission|pipeline|reactor|battery|production line|equipment|infrastructure|processing|manufacturing|construction|project)\b",re.I)
@@ -20,6 +25,7 @@ STAGES = [
  ("financing",r"\b(?:financial close|project financ\w+|final investment decision)\b"),
  ("planning",r"\b(?:feasibility|engineering|expansion|moderniz\w*|retool\w*)\b")]
 FIELDS = ["signal_id","source","company","ticker","cik","form","filing_date","source_url","location_mentioned","stage_hint","signal_terms","evidence_excerpt","first_seen_utc","classification","existing_project_id","open_supplier_package_verified","buyer_verified","next_verification_action"]
+FIELDS += ["document_type","accession","filing_index_url"]
 class FilingText(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -47,14 +53,76 @@ def extract(text):
             terms=sorted({m.group(0).lower() for m in ACTION.finditer(excerpt)})
             stage=next((name for name,pattern in STAGES if re.search(pattern,excerpt,re.I)),"investment")
             yield location.group(0), stage, "; ".join(terms), excerpt
+class DocumentTable(HTMLParser):
+    """Read the SEC filing index Document Format Files table, not link labels alone."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.in_table=False; self.in_row=False; self.in_cell=False
+        self.found=False; self.rows=[]; self.cells=[]; self.links=[]; self.buf=[]
+    def handle_starttag(self,tag,attrs):
+        attrs=dict(attrs)
+        if tag=="table" and attrs.get("summary","").lower()=="document format files":
+            self.in_table=True; self.found=True
+        elif self.in_table and tag=="tr":
+            self.in_row=True; self.cells=[]; self.links=[]
+        elif self.in_row and tag in {"td","th"}:
+            self.in_cell=True; self.buf=[]
+        elif self.in_cell and tag=="a" and len(self.cells)==2 and attrs.get("href"):
+            self.links.append(attrs["href"])
+    def handle_data(self,data):
+        if self.in_cell: self.buf.append(data)
+    def handle_endtag(self,tag):
+        if tag in {"td","th"} and self.in_cell:
+            self.cells.append(" ".join("".join(self.buf).split())); self.in_cell=False
+        elif tag=="tr" and self.in_row:
+            if len(self.cells)>=4: self.rows.append((self.cells[:],self.links[:]))
+            self.in_row=False
+        elif tag=="table" and self.in_table:
+            self.in_table=False
+def exhibit_documents(html,index_url):
+    parser=DocumentTable(); parser.feed(html)
+    if not parser.found or not parser.rows: raise ValueError("SEC document table missing or empty")
+    parent=urlsplit(index_url).path.rsplit("/",1)[0]+"/"
+    docs=[]; unsupported=[]; seen=set()
+    for cells,links in parser.rows:
+        kind=cells[3].upper()
+        if not EXHIBIT_TYPE.fullmatch(kind): continue
+        if len(links)!=1:
+            unsupported.append({"type":kind,"name":cells[2],"reason":"missing or ambiguous link"}); continue
+        href=urljoin(index_url,links[0]); parsed=urlsplit(href)
+        if parsed.path in {"/ix","/ixviewer/doc/action"} and parsed.hostname=="www.sec.gov":
+            direct=parse_qs(parsed.query).get("doc",[])
+            if len(direct)==1 and direct[0].startswith("/Archives/"):
+                href=urljoin(index_url,direct[0]); parsed=urlsplit(href)
+        name=parsed.path.removeprefix(parent)
+        if parsed.scheme!="https" or parsed.hostname!="www.sec.gov" or parsed.query or parsed.fragment or not parsed.path.startswith(parent) or not re.fullmatch(r"[A-Za-z0-9_.-]+\.(?:htm|html|txt)",name,re.I):
+            unsupported.append({"type":kind,"name":cells[2],"reason":"non-text or nonlocal exhibit"}); continue
+        if href in seen: continue
+        seen.add(href)
+        if len(docs)>=MAX_EXHIBITS:
+            unsupported.append({"type":kind,"name":cells[2],"reason":"exhibit cap"}); continue
+        docs.append((kind,href))
+    return docs,unsupported
+def get_index(base,accession,agent):
+    for suffix in ("htm","html"):
+        url=base+accession+"-index."+suffix
+        try: return url,download(url,agent,limit=5_000_000).decode("utf-8",errors="replace")
+        except HTTPError as exc:
+            if exc.code!=404: raise
+    raise ValueError("filing index not found")
 def download(url,agent,limit=25_000_000):
     if urlsplit(url).hostname not in {"www.sec.gov","data.sec.gov"}: raise ValueError("unapproved source")
     time.sleep(0.25) # sequential, at most four requests per second
-    with urlopen(Request(url,headers={"User-Agent":agent,"Accept-Encoding":"identity"}),timeout=35) as response:
-        if urlsplit(response.geturl()).hostname not in {"www.sec.gov","data.sec.gov"}: raise ValueError("unexpected redirect")
-        data=response.read(limit+1)
-        if len(data)>limit: raise ValueError("filing exceeds configured size limit")
-        return data
+    try:
+        with urlopen(Request(url,headers={"User-Agent":agent,"Accept-Encoding":"identity"}),timeout=35) as response:
+            if urlsplit(response.geturl()).hostname not in {"www.sec.gov","data.sec.gov"}: raise ValueError("unexpected redirect")
+            data=response.read(limit+1)
+            if len(data)>limit: raise ValueError("filing exceeds configured size limit")
+            if b"Your Request Originates from an Undeclared Automated Tool" in data: raise AccessHold("SEC access rejected")
+            return data
+    except HTTPError as exc:
+        if exc.code in {403,429}: raise AccessHold("SEC HTTP "+str(exc.code)+"; collection stopped") from exc
+        raise
 def save_json(path,value):
     tmp=path.with_suffix(path.suffix+".tmp")
     tmp.write_text(json.dumps(value,indent=2,ensure_ascii=False),encoding="utf-8")
@@ -65,11 +133,17 @@ def run(root,agent,tickers,days):
     root.mkdir(parents=True,exist_ok=True)
     ledger=root/"GTA_RADAR_CORPORATE_LEDGER.json"
     state=json.loads(ledger.read_text(encoding="utf-8")) if ledger.exists() else {"processed":[],"signals":{}}
-    processed=set(state["processed"]); signals=state["signals"]
+    processed=set(state.get("processed_v2",[])); signals=state["signals"]
+    # Revisit v1 primary-only accessions inside the requested lookback.
+    processed_docs=set(state.get("processed_documents",[]))
     cutoff=dt.date.today()-dt.timedelta(days=days-1)
     now=dt.datetime.now(dt.timezone.utc).isoformat()
-    errors=[]; unresolved=[]; fresh=[]; issuers=set(); checked=0
-    index=json.loads(download("https://www.sec.gov/files/company_tickers.json",agent))
+    errors=[]; unresolved=[]; fresh=[]; issuers=set(); checked=0; documents_checked=0; exhibits_checked=0; unsupported=[]; hold=False
+    try:
+        index=json.loads(download("https://www.sec.gov/files/company_tickers.json",agent))
+    except Exception as exc:
+        save_json(root/"GTA_RADAR_CORPORATE_STATUS.json",{"run_utc":now,"status":"FAILED","error":str(exc),"publication":"REVIEW_ONLY"})
+        return 1
     by_ticker={v["ticker"].upper():v for v in index.values()}
     for ticker in dict.fromkeys(tickers):
         issuer=by_ticker.get(ticker)
@@ -86,28 +160,46 @@ def run(root,agent,tickers,days):
                 if form not in FORMS: continue
                 date=recent["filingDate"][i]
                 if dt.date.fromisoformat(date)<cutoff: continue
-                acc=recent["accessionNumber"][i].replace("-","")
+                accession=recent["accessionNumber"][i]
+                if not re.fullmatch(r"\d{10}-\d{2}-\d{6}",accession):
+                    errors.append({"ticker":ticker,"error":"invalid accession"}); continue
+                acc=accession.replace("-","")
                 doc=recent["primaryDocument"][i]
                 key=cik+":"+acc
                 if key in processed: continue
                 if not doc or not re.fullmatch(r"[A-Za-z0-9_.-]+",doc):
                     errors.append({"ticker":ticker,"accession":acc,"error":"missing or unsupported primary document"}); continue
-                url=f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc}/{quote(doc)}"
+                base=f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc}/"
+                url=base+quote(doc)
                 try:
-                    body=download(url,agent).decode("utf-8",errors="replace")
-                    if "Your Request Originates from an Undeclared Automated Tool" in body: raise ValueError("SEC access rejected")
-                    for location,stage,terms,excerpt in extract(body):
-                        sid=hashlib.sha256((key+"|"+excerpt).encode()).hexdigest()[:24]
-                        if sid in signals: continue
-                        row=dict(zip(FIELDS,[sid,"SEC_EDGAR",sub.get("name",issuer["title"]),ticker,cik,form,date,url,location,stage,terms,excerpt,now,"UNVERIFIED_CORPORATE_SIGNAL","","False","False","Confirm Ontario location, project name, current status and evidence; match existing lifecycle ID first; check exhibits and procurement separately."]))
-                        signals[sid]=row; fresh.append(row)
-                    processed.add(key); checked+=1
+                    index_url, index_html=get_index(base,accession,agent)
+                    exhibits, skipped=exhibit_documents(index_html,index_url)
+                    unsupported.extend(dict(item,ticker=ticker,accession=acc) for item in skipped)
+                    for doc_type, doc_url in [(form,url)]+exhibits:
+                        dkey=key+":"+doc_url
+                        if dkey in processed_docs: continue
+                        body=download(doc_url,agent).decode("utf-8",errors="replace")
+                        for location,stage,terms,excerpt in extract(body):
+                            sid=hashlib.sha256((key+"|"+excerpt).encode()).hexdigest()[:24]
+                            if sid in signals: continue
+                            row=dict(zip(FIELDS,[sid,"SEC_EDGAR",sub.get("name",issuer["title"]),ticker,cik,form,date,doc_url,location,stage,terms,excerpt,now,"UNVERIFIED_CORPORATE_SIGNAL","","False","False","Confirm Ontario location, project name, current status and evidence; match existing lifecycle ID first; check procurement separately."]))
+                            row.update({"document_type":doc_type,"accession":accession,"filing_index_url":index_url})
+                            signals[sid]=row; fresh.append(row)
+                        processed_docs.add(dkey); documents_checked+=1
+                        if doc_type!=form: exhibits_checked+=1
+                    # Unsupported exhibits are explicit coverage gaps, not silent success.
+                    if not skipped: processed.add(key); checked+=1
+                except AccessHold: raise
                 except Exception as exc:
                     errors.append({"ticker":ticker,"accession":acc,"error":str(exc)})
+        except AccessHold as exc:
+            errors.append({"ticker":ticker,"error":str(exc)}); hold=True
         except Exception as exc:
             errors.append({"ticker":ticker,"error":str(exc)})
-        state["processed"]=sorted(processed)
+        state["processed_v2"]=sorted(processed)
+        state["processed_documents"]=sorted(processed_docs)
         save_json(ledger,state)
+        if hold: break
     def write(name,rows):
         path=root/name; tmp=path.with_suffix(".tmp")
         with tmp.open("w",encoding="utf-8-sig",newline="") as f:
@@ -116,17 +208,25 @@ def run(root,agent,tickers,days):
         tmp.replace(path)
     write("GTA_RADAR_CORPORATE_REVIEW_QUEUE.csv",signals.values())
     write("GTA_RADAR_CORPORATE_NEW_SIGNALS.csv",fresh)
-    status={"run_utc":now,"cutoff":str(cutoff),"resolved_issuers":len(issuers),"requested_tickers":len(set(tickers)),"unresolved_tickers":unresolved,"new_primary_filings_checked":checked,"new_candidate_signals":len(fresh),"cumulative_candidate_signals":len(signals),"errors":errors,"status":"PARTIAL" if errors or unresolved else "PASSED","publication":"REVIEW_ONLY","coverage":"Primary documents only; no exhibit or historical archive coverage; keyword signals are not verified projects."}
+    status={"run_utc":now,"cutoff":str(cutoff),"resolved_issuers":len(issuers),"requested_tickers":len(set(tickers)),"unresolved_tickers":unresolved,"completed_accessions":checked,"new_documents_checked":documents_checked,"new_exhibits_checked":exhibits_checked,"unsupported_exhibits":unsupported,"new_candidate_signals":len(fresh),"cumulative_candidate_signals":len(signals),"errors":errors,"status":"ACCESS_HOLD" if hold else ("PARTIAL" if errors or unresolved or unsupported else "PASSED"),"publication":"REVIEW_ONLY","coverage":"Primary documents and local text EX-99/10/96 exhibits; no PDF/image or historical archive coverage; keyword signals are not verified projects."}
     save_json(root/"GTA_RADAR_CORPORATE_STATUS.json",status)
     print(json.dumps(status,indent=2))
-    return 1 if errors or unresolved else 0
+    return 1 if errors or unresolved or unsupported else 0
 def self_test():
     assert list(extract("<p>We plan expansion of our Ontario battery plant.</p>"))
     assert not list(extract("<p>Ontario registered office</p><p>Expansion of factory in Texas</p>"))
     assert not list(extract("<p>Ontario revenue increased.</p>"))
     assert list(extract("<p>Procurement of equipment at Sudbury mine.</p>"))[0][1]=="procurement"
     assert csv_safe("=1+1")=="'=1+1"
-    print("Five offline smoke checks passed.")
+    idx="https://www.sec.gov/Archives/edgar/data/123/000000012326000001/0000000123-26-000001-index.htm"
+    fixture='<table summary="Document Format Files"><tr><td>2</td><td>Press release</td><td><a href="ex99.htm">ex99.htm</a></td><td>EX-99.1</td><td>100</td></tr><tr><td>3</td><td>Technical report</td><td><a href="report.pdf">report.pdf</a></td><td>EX-96.1</td><td>100</td></tr><tr><td>4</td><td>Graphic</td><td><a href="chart.png">chart.png</a></td><td>GRAPHIC</td><td>100</td></tr></table>'
+    docs,skipped=exhibit_documents(fixture,idx)
+    assert docs==[("EX-99.1",urljoin(idx,"ex99.htm"))]
+    assert len(skipped)==1 and skipped[0]["type"]=="EX-96.1"
+    try: exhibit_documents("<html>error</html>",idx)
+    except ValueError: pass
+    else: raise AssertionError("missing table must fail")
+    print("Eight offline smoke checks passed.")
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--results",type=Path)
