@@ -117,6 +117,51 @@ def build(master, briefs, dossiers, reviewed_mentions=()):
                 "Evidence URLs may belong to regulators, press or other third parties; never auto-approve.",
                 "No automated scraping permissions inferred. No unrelated employer expansion."]}
 
+def alias_review_key(name):
+    # Similar names are review candidates only: never collapse subsidiaries or JVs.
+    value = key(name)
+    if re.search(r"[/;]|\\b(?:joint venture|jv|consortium)\\b", value):
+        return None
+    value = re.sub(r"[^\\w\\s]", " ", value)
+    words = value.split()
+    while words and words[-1] in {"inc", "incorporated", "ltd", "limited", "corp", "corporation", "llc", "llp", "lp"}:
+        words.pop()
+    return " ".join(words) if words else None
+
+
+def identity_review(report, endpoint_rows):
+    # Only exact normalized label matches are attached. Shared domains are not legal identity proof.
+    endpoints = {}
+    for row in endpoint_rows:
+        endpoints.setdefault(key(row["name"]), []).append(row)
+    groups = {}
+    for row in report["organizations"]:
+        alias = alias_review_key(row["name"])
+        if alias:
+            groups.setdefault(alias, []).append(row["name"])
+        matches = endpoints.get(key(row["name"]), [])
+        row["manual_endpoint_review"] = matches
+        row["identity_status"] = "ENDPOINT_REVIEW_PRESENT" if matches else "REVIEW_REQUIRED"
+    report["possible_alias_groups"] = [
+        {"review_key": k, "labels": sorted(v), "status": "UNCONFIRMED_DO_NOT_MERGE"}
+        for k, v in sorted(groups.items()) if len(v) > 1
+    ]
+    report["unmatched_endpoint_reviews"] = [
+        row for row in endpoint_rows if key(row["name"]) not in
+        {key(item["name"]) for item in report["organizations"]}
+    ]
+    report["counts"].update({
+        "possible_alias_groups": len(report["possible_alias_groups"]),
+        "labels_in_possible_alias_groups": sum(len(g["labels"]) for g in report["possible_alias_groups"]),
+        "exact_labels_with_manual_endpoint_review": sum(bool(r["manual_endpoint_review"]) for r in report["organizations"]),
+        "manual_endpoint_reviews": len(endpoint_rows),
+        "unmatched_endpoint_reviews": len(report["unmatched_endpoint_reviews"]),
+        "automatically_merged_legal_identities": 0,
+        "automated_sources_approved": 0,
+    })
+    return report
+
+
 def extract(root=ROOT, today=None):
     # Reuse the same publication/archive rules as the lifecycle website.
     root = Path(root)
@@ -131,7 +176,10 @@ def extract(root=ROOT, today=None):
     dossiers = load_dossiers(root/"website",linked_root=root/"website",today=today)
     review_path = root/'editorial/company-dossier-party-review.json'
     mentions = json.loads(review_path.read_text(encoding='utf-8'))['mentions'] if review_path.is_file() else []
-    return build(master,rows,dossiers,mentions)
+    report = build(master,rows,dossiers,mentions)
+    endpoint_path = root/'editorial/company-organization-endpoint-review.json'
+    endpoint_rows = json.loads(endpoint_path.read_text(encoding='utf-8'))['organizations'] if endpoint_path.is_file() else []
+    return identity_review(report, endpoint_rows)
 
 def main():
     p = argparse.ArgumentParser()
