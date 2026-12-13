@@ -407,6 +407,446 @@
       "dossier_id": "C137",
       "name": "Systemair",
       "role": "acquirer"
+    },
+    {
+      "dossier_id": "C138",
+      "name": "TRUELY Foods",
+      "role": "recipient"
+    },
+    {
+      "dossier_id": "C139",
+      "name": "Tsubaki of Canada",
+      "role": "manufacturer"
+    },
+    {
+      "dossier_id": "C140",
+      "name": "Van der Graaf",
+      "role": "manufacturer"
+    },
+    {
+      "dossier_id": "C141",
+      "name": "Vive Crop Protection",
+      "role": "recipient"
+    },
+    {
+      "dossier_id": "C141",
+      "name": "Stonehenge Commercial Interiors",
+      "role": "historical contractor"
+    },
+    {
+      "dossier_id": "C142",
+      "name": "ACCIONA Infrastructure Canada",
+      "role": "named team member"
+    },
+    {
+      "dossier_id": "C142",
+      "name": "Amico Major Projects",
+      "role": "named team member"
+    },
+    {
+      "dossier_id": "C142",
+      "name": "WSP Canada",
+      "role": "named team member"
+    },
+    {
+      "dossier_id": "C143",
+      "name": "LCP Quarry",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C143",
+      "name": "MHBC",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C143",
+      "name": "Azimuth",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C143",
+      "name": "AMICK",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C143",
+      "name": "HGC",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C143",
+      "name": "TYLin",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C144",
+      "name": "Con-Cast Pipe",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C144",
+      "name": "GHD",
+      "role": "drainage consultant"
+    },
+    {
+      "dossier_id": "C144",
+      "name": "Stormcon",
+      "role": "amalgamated party"
+    },
+    {
+      "dossier_id": "C145",
+      "name": "G. Williams Paving",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C145",
+      "name": "Fotenn",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C145",
+      "name": "ASC Environmental",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C145",
+      "name": "Groundwork",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C145",
+      "name": "Forefront",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C145",
+      "name": "Lombard",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C146",
+      "name": "Bluewater Environmental",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C147",
+      "name": "King Paving",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C147",
+      "name": "Halton Region",
+      "role": "lease party"
+    },
+    {
+      "dossier_id": "C147",
+      "name": "DeLoyde",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C147",
+      "name": "S. Llewellyn",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C147",
+      "name": "HGC",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C147",
+      "name": "GeoProcess",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C147",
+      "name": "Landtek",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C147",
+      "name": "Paradigm",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C147",
+      "name": "WSP",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C148",
+      "name": "AAROC Aggregates",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C148",
+      "name": "J-AAR",
+      "role": "associated group"
+    },
+    {
+      "dossier_id": "C149",
+      "name": "CHAR Bioveld",
+      "role": "project company"
+    },
+    {
+      "dossier_id": "C149",
+      "name": "BMI",
+      "role": "joint venture investor"
+    },
+    {
+      "dossier_id": "C149",
+      "name": "CHAR",
+      "role": "joint venture party"
+    },
+    {
+      "dossier_id": "C149",
+      "name": "TWD",
+      "role": "engineering partner"
+    },
+    {
+      "dossier_id": "C150",
+      "name": "Schneider Electric",
+      "role": "property party"
+    },
+    {
+      "dossier_id": "C151",
+      "name": "Kiewit Canada Group",
+      "role": "advance works contractor"
+    },
+    {
+      "dossier_id": "C151",
+      "name": "Graham Brothers",
+      "role": "separate advance works"
+    },
+    {
+      "dossier_id": "C151",
+      "name": "Stantec",
+      "role": "separate advance works"
+    },
+    {
+      "dossier_id": "C151",
+      "name": "GHD",
+      "role": "separate advance works"
+    },
+    {
+      "dossier_id": "C152",
+      "name": "Winshear Metals",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C152",
+      "name": "Winshear Gold",
+      "role": "former name"
+    },
+    {
+      "dossier_id": "C152",
+      "name": "Fladgate Exploration Consulting",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C152",
+      "name": "Actlabs",
+      "role": "historical assay lab"
+    },
+    {
+      "dossier_id": "C153",
+      "name": "STLLR Gold",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C153",
+      "name": "ALS",
+      "role": "separate project laboratory"
+    },
+    {
+      "dossier_id": "C154",
+      "name": "Indwell",
+      "role": "developer"
+    },
+    {
+      "dossier_id": "C154",
+      "name": "Invizij Architects",
+      "role": "architect"
+    },
+    {
+      "dossier_id": "C154",
+      "name": "Intrinsik",
+      "role": "environmental consultant"
+    },
+    {
+      "dossier_id": "C154",
+      "name": "G2S",
+      "role": "environmental consultant"
+    },
+    {
+      "dossier_id": "C154",
+      "name": "Comcor",
+      "role": "environmental consultant"
+    },
+    {
+      "dossier_id": "C154",
+      "name": "Chandos",
+      "role": "reported team member"
+    },
+    {
+      "dossier_id": "C155",
+      "name": "McCann Redi-Mix",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C156",
+      "name": "Habitat GTA",
+      "role": "applicant representative"
+    },
+    {
+      "dossier_id": "C156",
+      "name": "Rinomato",
+      "role": "reported party"
+    },
+    {
+      "dossier_id": "C156",
+      "name": "Architecture Unfolded",
+      "role": "reported party"
+    },
+    {
+      "dossier_id": "C156",
+      "name": "MHBC",
+      "role": "reported consultant"
+    },
+    {
+      "dossier_id": "C156",
+      "name": "Gradient Wind",
+      "role": "reported consultant"
+    },
+    {
+      "dossier_id": "C157",
+      "name": "Asurexe",
+      "role": "representative"
+    },
+    {
+      "dossier_id": "C157",
+      "name": "200 Skyway Corp",
+      "role": "landowner party"
+    },
+    {
+      "dossier_id": "C157",
+      "name": "Assyrian Church of the East",
+      "role": "landowner party"
+    },
+    {
+      "dossier_id": "C158",
+      "name": "Oxford County",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C158",
+      "name": "Jackson Electric",
+      "role": "installation participant"
+    },
+    {
+      "dossier_id": "C158",
+      "name": "Ruks Engineering",
+      "role": "equipment supplier"
+    },
+    {
+      "dossier_id": "C158",
+      "name": "AECOM",
+      "role": "design consultant"
+    },
+    {
+      "dossier_id": "C158",
+      "name": "Rangar Constructors",
+      "role": "civil participant"
+    },
+    {
+      "dossier_id": "C159",
+      "name": "IAMGOLD",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C159",
+      "name": "Sumitomo Metal Mining",
+      "role": "joint venture partner"
+    },
+    {
+      "dossier_id": "C159",
+      "name": "Caron Equipment",
+      "role": "historical contractor"
+    },
+    {
+      "dossier_id": "C160",
+      "name": "Can Art Aluminum",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C160",
+      "name": "RWDI",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C160",
+      "name": "BRT",
+      "role": "acquired company"
+    },
+    {
+      "dossier_id": "C161",
+      "name": "Can Art Aluminum",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C162",
+      "name": "Dan Patrie Exploration",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C162",
+      "name": "Bear Creek Gold",
+      "role": "prior permit holder"
+    },
+    {
+      "dossier_id": "C163",
+      "name": "Amrize Canada",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C163",
+      "name": "Lafarge Canada",
+      "role": "former name"
+    },
+    {
+      "dossier_id": "C164",
+      "name": "Agnico Eagle",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C165",
+      "name": "CRH",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C165",
+      "name": "MHBC",
+      "role": "planning consultant"
+    },
+    {
+      "dossier_id": "C165",
+      "name": "Dufferin Aggregates",
+      "role": "operating business"
+    },
+    {
+      "dossier_id": "C166",
+      "name": "Ontario Redimix",
+      "role": "operating division"
+    },
+    {
+      "dossier_id": "C166",
+      "name": "CRH Canada",
+      "role": "corporate party"
+    },
+    {
+      "dossier_id": "C167",
+      "name": "Sensient Colors",
+      "role": "operator"
     }
   ]
 }
