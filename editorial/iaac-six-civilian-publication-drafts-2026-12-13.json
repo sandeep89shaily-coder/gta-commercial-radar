@@ -1,0 +1,189 @@
+{
+  "review_date": "2026-12-13",
+  "status": "EDITORIAL_DRAFTS_AWAITING_PRIVATE_IDENTITY_CLEARANCE",
+  "operator_release_intent": true,
+  "records": [
+    {
+      "iaac_id": "81483",
+      "title": "Campbellford second Trent River crossing",
+      "owner": "Northumberland County",
+      "city": "Campbellford",
+      "stage": "Funding-dependent development",
+      "scope": "Proposed new Trent River crossing and related road network, with design, property acquisition and utility relocation underway. Main bridge construction remains dependent on funding and permits.",
+      "supplier_scope": "Structural steel, concrete, bridge bearings, drainage and roadworks; potential scope only.",
+      "funding_and_procurement": "Approximate $55 million owner estimate; $10 million county commitment previously reported. County capital summary states existing carryover funds preparatory activities; construction direction and funding remain outstanding.",
+      "timeline": "2017: municipal EA approved; 2025: land acquisition and utility relocation initiated; 2026 capital summary: preparatory works funded from carryover.",
+      "source_url": "https://joinin.northumberland.ca/trentrivercrossing",
+      "additional_sources": [
+        "https://northumberland.ca/annual-report/what-were-working-on/",
+        "https://pub-northumberland.escribemeetings.com/filestream.ashx?DocumentId=14656",
+        "https://northumberlandcounty.bidsandtenders.ca/"
+      ],
+      "review_date": "2026-12-13",
+      "seo": {
+        "title": "Campbellford second Trent River crossing | ComIntel",
+        "description": "Campbellford, Ontario: Funding-dependent development. Project scope, dated milestones and qualified supplier research. No verified open tender.",
+        "proposed_slug": "campbellford-trent-river-crossing",
+        "canonical_status": "Not assigned until release",
+        "indexing_status": "Not deployed"
+      },
+      "markdown": "# Campbellford second Trent River crossing\n\n**Owner:** Northumberland County\n\n**Location:** Campbellford, Ontario\n\n**Stage:** Funding-dependent development\n\n## Scope\nProposed new Trent River crossing and related road network, with design, property acquisition and utility relocation underway. Main bridge construction remains dependent on funding and permits.\n\n## Timeline\n2017: municipal EA approved; 2025: land acquisition and utility relocation initiated; 2026 capital summary: preparatory works funded from carryover.\n\n## Funding and procurement\nApproximate $55 million owner estimate; $10 million county commitment previously reported. County capital summary states existing carryover funds preparatory activities; construction direction and funding remain outstanding.\n\n## Potential supplier scope\nStructural steel, concrete, bridge bearings, drainage and roadworks; potential scope only.\n\n## Sources\n- https://joinin.northumberland.ca/trentrivercrossing\n- https://northumberland.ca/annual-report/what-were-working-on/\n- https://pub-northumberland.escribemeetings.com/filestream.ashx?DocumentId=14656\n- https://northumberlandcounty.bidsandtenders.ca/\n\nResearch reviewed December 13, 2026. No verified open tender or confirmed outstanding purchase order.",
+      "identity_status": "NO_EXACT_MATCH_ACCESSIBLE_360_IDENTITY_REGISTER",
+      "new_lifecycle_id": null,
+      "approved_for_publication": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "iaac_id": "85898",
+      "title": "Blair Road transit priority and HOV lanes",
+      "owner": "City of Ottawa",
+      "city": "Ottawa",
+      "stage": "Preconstruction planning",
+      "scope": "Proposed transit priority and high-occupancy vehicle lanes between Blair LRT station and Innes Road, including walking, cycling and drainage improvements. Design consultant Parsons Inc. identified in city material.",
+      "supplier_scope": "Roadworks, drainage, asphalt, concrete, traffic systems and cycling infrastructure.",
+      "funding_and_procurement": "July 31, 2026 funding memo identifies $60 million estimated cost and $21.6 million proposed contribution. No matching funding award or main construction tender verified.",
+      "timeline": "2021: environmental study completed; April 30, 2024: public meeting; July 31, 2026: funding memorandum.",
+      "source_url": "https://ottawa.ca/en/city-hall/public-engagement/public-engagement-project-search/blair-road-transit-priority-and-high-occupancy-vehicle-lanes",
+      "additional_sources": [
+        "https://ottawa.ca/en/city-hall/open-transparent-and-accountable-government/public-disclosure/memoranda-issued-members-council/memoranda-issued-infrastructure-and-water-services/memo-build-communities-strong-fund-bcsf-july-31-2026"
+      ],
+      "review_date": "2026-12-13",
+      "seo": {
+        "title": "Blair Road transit priority and HOV lanes | ComIntel",
+        "description": "Ottawa, Ontario: Preconstruction planning. Project scope, dated milestones and qualified supplier research. No verified open tender.",
+        "proposed_slug": "ottawa-blair-road-transit-priority",
+        "canonical_status": "Not assigned until release",
+        "indexing_status": "Not deployed"
+      },
+      "markdown": "# Blair Road transit priority and HOV lanes\n\n**Owner:** City of Ottawa\n\n**Location:** Ottawa, Ontario\n\n**Stage:** Preconstruction planning\n\n## Scope\nProposed transit priority and high-occupancy vehicle lanes between Blair LRT station and Innes Road, including walking, cycling and drainage improvements. Design consultant Parsons Inc. identified in city material.\n\n## Timeline\n2021: environmental study completed; April 30, 2024: public meeting; July 31, 2026: funding memorandum.\n\n## Funding and procurement\nJuly 31, 2026 funding memo identifies $60 million estimated cost and $21.6 million proposed contribution. No matching funding award or main construction tender verified.\n\n## Potential supplier scope\nRoadworks, drainage, asphalt, concrete, traffic systems and cycling infrastructure.\n\n## Sources\n- https://ottawa.ca/en/city-hall/public-engagement/public-engagement-project-search/blair-road-transit-priority-and-high-occupancy-vehicle-lanes\n- https://ottawa.ca/en/city-hall/open-transparent-and-accountable-government/public-disclosure/memoranda-issued-members-council/memoranda-issued-infrastructure-and-water-services/memo-build-communities-strong-fund-bcsf-july-31-2026\n\nResearch reviewed December 13, 2026. No verified open tender or confirmed outstanding purchase order.",
+      "identity_status": "NO_EXACT_MATCH_ACCESSIBLE_360_IDENTITY_REGISTER",
+      "new_lifecycle_id": null,
+      "approved_for_publication": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "iaac_id": "80502",
+      "title": "Baseline–Heron Transitway, Algonquin College to Billings Bridge",
+      "owner": "City of Ottawa",
+      "city": "Ottawa",
+      "stage": "Adopted capital authority; procurement unverified",
+      "scope": "Median bus rapid transit corridor with related intersection and active transportation improvements. Separate Baseline–Greenbank works are already underway and are not the wider corridor contract.",
+      "supplier_scope": "Civil works, drainage, transit stops, road construction and traffic systems.",
+      "funding_and_procurement": "Adopted 2026 budget identifies $295.8 million capital authority under project 907436 for Algonquin College–Billings Bridge. Confirm funding agreement and implementation schedule; no main corridor award or live tender verified.",
+      "timeline": "2017: transit environmental assessment process; 2026: adopted capital authority; March 2026: separate Greenbank intersection work.",
+      "source_url": "https://documents.ottawa.ca/sites/default/files/2026%20Adopted%20Budget%20Book%20English%20Condensed.pdf",
+      "additional_sources": [
+        "https://ottawa.ca/en/city-hall/public-engagement/public-engagement-project-search/baselinegreenbank-transit-priority-intersection-improvements",
+        "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274818"
+      ],
+      "review_date": "2026-12-13",
+      "seo": {
+        "title": "Baseline–Heron Transitway, Algonquin College to Billings Bridge | ComIntel",
+        "description": "Ottawa, Ontario: Adopted capital authority; procurement unverified. Project scope, dated milestones and qualified supplier research. No verified open tender.",
+        "proposed_slug": "ottawa-baseline-heron-transitway",
+        "canonical_status": "Not assigned until release",
+        "indexing_status": "Not deployed"
+      },
+      "markdown": "# Baseline–Heron Transitway, Algonquin College to Billings Bridge\n\n**Owner:** City of Ottawa\n\n**Location:** Ottawa, Ontario\n\n**Stage:** Adopted capital authority; procurement unverified\n\n## Scope\nMedian bus rapid transit corridor with related intersection and active transportation improvements. Separate Baseline–Greenbank works are already underway and are not the wider corridor contract.\n\n## Timeline\n2017: transit environmental assessment process; 2026: adopted capital authority; March 2026: separate Greenbank intersection work.\n\n## Funding and procurement\nAdopted 2026 budget identifies $295.8 million capital authority under project 907436 for Algonquin College–Billings Bridge. Confirm funding agreement and implementation schedule; no main corridor award or live tender verified.\n\n## Potential supplier scope\nCivil works, drainage, transit stops, road construction and traffic systems.\n\n## Sources\n- https://documents.ottawa.ca/sites/default/files/2026%20Adopted%20Budget%20Book%20English%20Condensed.pdf\n- https://ottawa.ca/en/city-hall/public-engagement/public-engagement-project-search/baselinegreenbank-transit-priority-intersection-improvements\n- https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274818\n\nResearch reviewed December 13, 2026. No verified open tender or confirmed outstanding purchase order.",
+      "identity_status": "NO_EXACT_MATCH_ACCESSIBLE_360_IDENTITY_REGISTER",
+      "new_lifecycle_id": null,
+      "approved_for_publication": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "iaac_id": "89407 / 90590",
+      "title": "Shoal Lake 40 wastewater infrastructure",
+      "owner": "Shoal Lake 40 First Nation",
+      "city": "Shoal Lake 40",
+      "stage": "Environmental milestone and historical prequalification",
+      "scope": "Septic rehabilitation and related wastewater treatment infrastructure. Treat related assessments as one editorial group, not two independent investments.",
+      "supplier_scope": "Potential qualified pump, treatment process, controls, mechanical and civil suppliers; assessed quantities do not constitute outstanding orders.",
+      "funding_and_procurement": "$2,063,661 historical 2021 septic rehabilitation funding. Related plant value not owner-confirmed; do not aggregate. August 7, 2026 prequalification closed; award unverified.",
+      "timeline": "March 18, 2021: funding announcement; August 7, 2026: related plant favourable determination and historical RFQ deadline.",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90590/document/167502?culture=en-CA",
+      "additional_sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89407?culture=en-CA",
+        "https://canada.constructconnect.com/dcn/canadian-construction-tenders/230224E3-8AC3-48A2-B16D-922F61833A24"
+      ],
+      "review_date": "2026-12-13",
+      "seo": {
+        "title": "Shoal Lake 40 wastewater infrastructure | ComIntel",
+        "description": "Shoal Lake 40, Ontario: Environmental milestone and historical prequalification. Project scope, dated milestones and qualified supplier research. No verified open tender.",
+        "proposed_slug": "shoal-lake-40-wastewater-infrastructure",
+        "canonical_status": "Not assigned until release",
+        "indexing_status": "Not deployed"
+      },
+      "markdown": "# Shoal Lake 40 wastewater infrastructure\n\n**Owner:** Shoal Lake 40 First Nation\n\n**Location:** Shoal Lake 40, Ontario\n\n**Stage:** Environmental milestone and historical prequalification\n\n## Scope\nSeptic rehabilitation and related wastewater treatment infrastructure. Treat related assessments as one editorial group, not two independent investments.\n\n## Timeline\nMarch 18, 2021: funding announcement; August 7, 2026: related plant favourable determination and historical RFQ deadline.\n\n## Funding and procurement\n$2,063,661 historical 2021 septic rehabilitation funding. Related plant value not owner-confirmed; do not aggregate. August 7, 2026 prequalification closed; award unverified.\n\n## Potential supplier scope\nPotential qualified pump, treatment process, controls, mechanical and civil suppliers; assessed quantities do not constitute outstanding orders.\n\n## Sources\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90590/document/167502?culture=en-CA\n- https://iaac-aeic.gc.ca/050/evaluations/proj/89407?culture=en-CA\n- https://canada.constructconnect.com/dcn/canadian-construction-tenders/230224E3-8AC3-48A2-B16D-922F61833A24\n\nResearch reviewed December 13, 2026. No verified open tender or confirmed outstanding purchase order.",
+      "identity_status": "NO_EXACT_MATCH_ACCESSIBLE_360_IDENTITY_REGISTER",
+      "new_lifecycle_id": null,
+      "approved_for_publication": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "iaac_id": "90356",
+      "title": "Eccolands Park boat launch rehabilitation",
+      "owner": "City of Ottawa",
+      "city": "Ottawa",
+      "stage": "Historical tender forecast; award unverified",
+      "scope": "Replacement of existing public boat launch, concrete and marine civil works. Municipal project code CF000385.",
+      "supplier_scope": "Precast and cast-in-place concrete, marine construction and environmental mitigation.",
+      "funding_and_procurement": "No verified current budget or award. June 2026 forecast is historical and not a live tender.",
+      "timeline": "January 22, 2026: municipal tender forecast; April 9: consultation opened; May 9: consultation closed.",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90356?culture=en-CA",
+      "additional_sources": [
+        "https://oca.ca/app/uploads/2026/01/Forecasted-Tender-Listing-January-22-2026.pdf",
+        "https://gloucestersouthgate.ca/eccolands-boat-launch-replacement/"
+      ],
+      "review_date": "2026-12-13",
+      "seo": {
+        "title": "Eccolands Park boat launch rehabilitation | ComIntel",
+        "description": "Ottawa, Ontario: Historical tender forecast; award unverified. Project scope, dated milestones and qualified supplier research. No verified open tender.",
+        "proposed_slug": "ottawa-eccolands-boat-launch",
+        "canonical_status": "Not assigned until release",
+        "indexing_status": "Not deployed"
+      },
+      "markdown": "# Eccolands Park boat launch rehabilitation\n\n**Owner:** City of Ottawa\n\n**Location:** Ottawa, Ontario\n\n**Stage:** Historical tender forecast; award unverified\n\n## Scope\nReplacement of existing public boat launch, concrete and marine civil works. Municipal project code CF000385.\n\n## Timeline\nJanuary 22, 2026: municipal tender forecast; April 9: consultation opened; May 9: consultation closed.\n\n## Funding and procurement\nNo verified current budget or award. June 2026 forecast is historical and not a live tender.\n\n## Potential supplier scope\nPrecast and cast-in-place concrete, marine construction and environmental mitigation.\n\n## Sources\n- https://iaac-aeic.gc.ca/050/evaluations/proj/90356?culture=en-CA\n- https://oca.ca/app/uploads/2026/01/Forecasted-Tender-Listing-January-22-2026.pdf\n- https://gloucestersouthgate.ca/eccolands-boat-launch-replacement/\n\nResearch reviewed December 13, 2026. No verified open tender or confirmed outstanding purchase order.",
+      "identity_status": "NO_EXACT_MATCH_ACCESSIBLE_360_IDENTITY_REGISTER",
+      "new_lifecycle_id": null,
+      "approved_for_publication": false,
+      "open_supplier_package_verified": false
+    },
+    {
+      "iaac_id": "90664",
+      "title": "Cecil and Wilma Graham Park improvements",
+      "owner": "City of Kingston",
+      "city": "Kingston",
+      "stage": "Conditional 2027 construction",
+      "scope": "Proposed boat launch, floating dock, parking, trails and park improvements.",
+      "supplier_scope": "Marine construction, precast concrete, dock fabrication, excavation and landscaping.",
+      "funding_and_procurement": "2026 proposed budget documents deferral due to budget pressures; owner engagement page plans ramp construction in 2027. Budget and permit approval remain conditional; no verified open bid or award.",
+      "timeline": "2026 budget proposal: deferral; 2026 owner engagement page: revised 2027 target.",
+      "source_url": "https://getinvolved.cityofkingston.ca/cecil-and-wilma-graham-park-improvements?tool=news_feed",
+      "additional_sources": [
+        "https://www.cityofkingston.ca/media/o0pauvqb/finance_budgets_proposed-2026-operating-and-capital-budgets.pdf",
+        "https://getinvolved.cityofkingston.ca/parks-and-outdoor-recreation-projects"
+      ],
+      "review_date": "2026-12-13",
+      "seo": {
+        "title": "Cecil and Wilma Graham Park improvements | ComIntel",
+        "description": "Kingston, Ontario: Conditional 2027 construction. Project scope, dated milestones and qualified supplier research. No verified open tender.",
+        "proposed_slug": "kingston-cecil-wilma-graham-park",
+        "canonical_status": "Not assigned until release",
+        "indexing_status": "Not deployed"
+      },
+      "markdown": "# Cecil and Wilma Graham Park improvements\n\n**Owner:** City of Kingston\n\n**Location:** Kingston, Ontario\n\n**Stage:** Conditional 2027 construction\n\n## Scope\nProposed boat launch, floating dock, parking, trails and park improvements.\n\n## Timeline\n2026 budget proposal: deferral; 2026 owner engagement page: revised 2027 target.\n\n## Funding and procurement\n2026 proposed budget documents deferral due to budget pressures; owner engagement page plans ramp construction in 2027. Budget and permit approval remain conditional; no verified open bid or award.\n\n## Potential supplier scope\nMarine construction, precast concrete, dock fabrication, excavation and landscaping.\n\n## Sources\n- https://getinvolved.cityofkingston.ca/cecil-and-wilma-graham-park-improvements?tool=news_feed\n- https://www.cityofkingston.ca/media/o0pauvqb/finance_budgets_proposed-2026-operating-and-capital-budgets.pdf\n- https://getinvolved.cityofkingston.ca/parks-and-outdoor-recreation-projects\n\nResearch reviewed December 13, 2026. No verified open tender or confirmed outstanding purchase order.",
+      "identity_status": "NO_EXACT_MATCH_ACCESSIBLE_360_IDENTITY_REGISTER",
+      "new_lifecycle_id": null,
+      "approved_for_publication": false,
+      "open_supplier_package_verified": false
+    }
+  ],
+  "counts": {
+    "drafts": 6,
+    "existing_master_identities": 360,
+    "exact_name_matches": 0,
+    "verified_open_tenders": 0,
+    "published": 0
+  },
+  "limitations": "Latest accessible main-branch master checked. Separate private register could not be located in accessible repositories or Library; no assertion of full identity clearance. Live archive retrieval failed. PDF screenshot attempts for adopted Ottawa budget, Northumberland capital summary and Kingston proposed budget failed; official extracted document text used. Drafts are not approved release snapshots and will not trigger Pages deployment."
+}
