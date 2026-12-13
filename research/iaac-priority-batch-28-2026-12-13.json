@@ -1,0 +1,168 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 28,
+  "scope": "CORRECTION: Batch 28's five IDs are absent from the original 1324-record CSV. Do not count as researched baseline or verified dossiers. Prior actual frozen-baseline coverage 127/209, 82 remaining; 136 prior primary IDs reported, including 9 outside the in-progress baseline.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "All five dossiers quarantined pending independent identification and source verification. No publication or lifecycle assignment. Original claims retained only as unverified working notes.",
+  "records": [
+    {
+      "baseline_status": "NOT_PRESENT_IN_ORIGINAL_CSV",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "84348",
+      "name": "Sewage Pumping Station and Sewage Forcemain for Kashechewan First Nation",
+      "owner": "Kashechewan First Nation",
+      "location": "Kashechewan First Nation, Ontario",
+      "baseline_updated_at": "2023-05-12",
+      "priority": "HOLD_SOURCE_REVERIFICATION",
+      "scope": "Replacement sewage pumping station and approximately 875 m associated underground piping. Potential pumping, electrical controls, instrumentation, civil and pipe installation requirements.",
+      "milestones": [
+        {
+          "date": "2023-05-12",
+          "detail": "Frozen CSV baseline update."
+        },
+        {
+          "date": "2023-08-02",
+          "detail": "Historical industry listing identifies invitation to tender date; original tender and award unavailable."
+        },
+        {
+          "date": "2026-12-13",
+          "detail": "Retrieved IAAC assessment remains in progress; current physical construction status unverified."
+        }
+      ],
+      "procurement": "No verified matching live bid, prime contractor or award. Historical solicitation date not current opportunity. Separate long-term community relocation infrastructure should not be treated as the same contract.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84348",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?projDocs=84348",
+        "https://www.constructconnect.com/"
+      ],
+      "source_verification_status": "UNVERIFIED_HOLD"
+    },
+    {
+      "baseline_status": "NOT_PRESENT_IN_ORIGINAL_CSV",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "85518",
+      "name": "Eabametoong First Nation Multiplex Building",
+      "owner": "Eabametoong First Nation",
+      "location": "Eabametoong First Nation, Ontario",
+      "baseline_updated_at": "2023-07-28",
+      "priority": "HOLD_SOURCE_REVERIFICATION",
+      "scope": "Proposed community multiplex building of approximately 675 m2 with associated site work and services. Potential building envelope, mechanical, electrical, interior and civil work; equipment selection and design details unverified.",
+      "milestones": [
+        {
+          "date": "2023-07-28",
+          "detail": "Federal assessment notice."
+        },
+        {
+          "date": "2026-12-13",
+          "detail": "Retrieved registry remains in progress. No newer determination, construction award or current progress verified."
+        }
+      ],
+      "procurement": "No matching current open tender, contractor, capital budget or actual schedule verified. Distinct from Eabametoong 88927 subdivision, school and recreation complex; do not attribute separate projects' funding.",
+      "regulatory_contact": "Hannah Silvaggio, ISC: hannah.silvaggio@sac-isc.gc.ca; 807-624-5921 (registry environmental inquiry only; current role unverified)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/85518",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?projDocs=85518"
+      ],
+      "source_verification_status": "UNVERIFIED_HOLD"
+    },
+    {
+      "baseline_status": "NOT_PRESENT_IN_ORIGINAL_CSV",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "85883",
+      "name": "Chippewas of the Thames First Nation Multi-use Facility",
+      "owner": "Chippewas of the Thames First Nation",
+      "location": "Chippewas of the Thames First Nation, Ontario",
+      "baseline_updated_at": "2023-09-08",
+      "priority": "HOLD_SOURCE_REVERIFICATION",
+      "scope": "Proposed single-storey multi-use building approximately 18,000 sq ft with associated parking, servicing and site development. Potential building trades, mechanical/electrical equipment and civil works; confirmed equipment schedule unavailable.",
+      "milestones": [
+        {
+          "date": "2023-09-08",
+          "detail": "Original registry consultation notice."
+        },
+        {
+          "date": "2026-12-13",
+          "detail": "Retrieved registry still in progress; no matching decision, current construction award or physical completion verified."
+        }
+      ],
+      "procurement": "No verified open tender or budget. Community web listings identify other facilities and developments but not a matching construction award. Related road extension 86446 may support development but package relationship unverified.",
+      "related_assessment_ids": [
+        "86446"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/85883",
+        "https://www.cottfn.com/"
+      ],
+      "source_verification_status": "UNVERIFIED_HOLD"
+    },
+    {
+      "baseline_status": "NOT_PRESENT_IN_ORIGINAL_CSV",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "86446",
+      "name": "Chippewas of the Thames First Nation Road Extension",
+      "owner": "Chippewas of the Thames First Nation",
+      "location": "Chippewas of the Thames First Nation, Ontario",
+      "baseline_updated_at": "2023-11-20",
+      "priority": "HOLD_SOURCE_REVERIFICATION",
+      "scope": "Proposed approximately 215 m road extension and related access and servicing work. Potential excavation, aggregates, road construction and drainage requirements.",
+      "milestones": [
+        {
+          "date": "2023-11-20",
+          "detail": "Original federal consultation notice."
+        },
+        {
+          "date": "2026-12-13",
+          "detail": "Retrieved registry remains in progress; no later determination or construction confirmation established."
+        }
+      ],
+      "procurement": "No matching live solicitation, award or capital budget verified. Check whether 85883 multi-use facility and road extension share procurement or enabling works before assigning separate lifecycle identity or investment total.",
+      "related_assessment_ids": [
+        "85883"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/86446",
+        "https://www.cottfn.com/"
+      ],
+      "source_verification_status": "UNVERIFIED_HOLD"
+    },
+    {
+      "baseline_status": "NOT_PRESENT_IN_ORIGINAL_CSV",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "86029",
+      "name": "Cat Lake First Nation Forestry Road Construction Project",
+      "owner": "Cat Lake First Nation",
+      "location": "Cat Lake First Nation, northwestern Ontario",
+      "baseline_updated_at": "2023-10-02",
+      "priority": "HOLD_SOURCE_REVERIFICATION",
+      "scope": "Proposed forestry access road construction to support local forestry operations. Potential clearing, grading, granular road materials, culverts and environmental mitigation. Exact current construction length, capacity and equipment requirements not verified.",
+      "milestones": [
+        {
+          "date": "2023-10-02",
+          "detail": "Federal assessment notice."
+        },
+        {
+          "date": "2026-12-13",
+          "detail": "Retrieved assessment still in progress. No subsequent environmental determination or confirmed construction status."
+        }
+      ],
+      "procurement": "No verified live tender, award, budget or construction schedule. Distinguish forestry access scope from regional all-season road proposals and mining developments; monitor community-authorized civil contracts.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/86029",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?projDocs=86029"
+      ],
+      "source_verification_status": "UNVERIFIED_HOLD"
+    }
+  ],
+  "status": "HOLD_SOURCE_REVERIFICATION"
+}
