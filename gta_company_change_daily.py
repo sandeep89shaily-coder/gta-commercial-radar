@@ -12,6 +12,7 @@ from urllib.parse import urlparse
 
 import requests
 from robots_policy import evaluate
+from gta_company_ats import normalize as normalize_ats, valid_endpoint
 
 AGENT = "ComIntelResearch"
 MAX_BYTES = 2_000_000
@@ -67,7 +68,9 @@ def approved(source):
     return (source.get("province") == "ON" and source.get("permission") == "approved"
             and bool(source.get("permission_evidence")) and url.scheme == "https"
             and bool(url.hostname) and not url.username and not url.password
-            and source.get("kind") in {"website","hiring_json"})
+            and source.get("kind") in {"website","hiring_json"}
+            and (source.get("kind") != "hiring_json" or
+                 valid_endpoint(source.get("url", ""), source.get("feed_format", "normalized"))))
 
 def fetch(session, source):
     url = source["url"]
@@ -152,6 +155,8 @@ def run(results, registry, fetcher=fetch):
                 identity = digest(json.dumps([sid,source["employer"],source["kind"],source["url"]]))
                 try:
                     body = fetcher(session, source)
+                    if source["kind"] == "hiring_json":
+                        body = normalize_ats(body, source.get("feed_format", "normalized"))
                     delta = website_delta if source["kind"] == "website" else hiring_delta
                     current, signals, label = delta(state.get(identity), body)
                     state[identity] = current
