@@ -185,6 +185,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--results",type=Path,required=True)
     p.add_argument("--root",type=Path,default=ROOT)
+    p.add_argument("--directory-live", action="store_true", help="Opt in to free public directory lookup")
     args = p.parse_args()
     report = extract(args.root)
     args.results.mkdir(parents=True,exist_ok=True)
@@ -195,7 +196,16 @@ def main():
     from gta_company_endpoint_discovery import write as write_discovery
     directory_path = args.results / "COMPANY_LICENSED_DIRECTORY_EVIDENCE.json"
     directory_rows = json.loads(directory_path.read_text(encoding="utf-8"))["organizations"] if directory_path.is_file() else []
-    discovery = write_discovery(report, args.results, directory_rows)
+    from gta_company_wikidata import refresh, read
+    approved_path = args.root / "editorial/company-public-directory-names.json"
+    approved_names = read(approved_path, {}).get("names", [])
+    if args.directory_live:
+        wikidata_rows, directory_summary = refresh(report, approved_names, args.results)
+    else:
+        # Reuse fresh cached evidence without network access.
+        wikidata_rows, directory_summary = refresh(report, approved_names, args.results, max_batches=0)
+    discovery = write_discovery(report, args.results, directory_rows + wikidata_rows)
+    print(json.dumps({"directory_lookup": directory_summary}))
     print(json.dumps(report["counts"]))
     print(json.dumps({"endpoint_discovery": discovery["counts"]}))
     return 0
