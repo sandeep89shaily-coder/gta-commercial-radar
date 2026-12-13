@@ -40,3 +40,17 @@ RSS sources (TMX Newsfile, GlobeNewswire, issuer investor relations): endpoint a
 5. Review facts and publish via existing approval workflow. No automatic public deployment from this pilot.
 
 Offline smoke and mocked regression tests are included; no executed test or live run is asserted by this commit.
+
+## Expanded candidate register and batch operation
+
+`corporate_intelligence_watchlist.csv` contains 454 distinct ticker candidates across eight sectors. These are neither 454 verified issuers nor 454 Ontario facilities. Some symbols can be stale, acquired, foreign-only, or unrelated to Ontario. Resolve against the SEC ticker map, confirm legal entity/CIK, and verify Ontario operations using issuer evidence. Do not count aliases as unique issuers. No automatic publication.
+
+Run one 50-symbol batch at a time, retaining the same ledger:
+
+```powershell
+python gta_corporate_intelligence_collector.py --results ".\corporate-review" --days 14 --watchlist corporate_intelligence_watchlist.csv --batch-index 0 --batch-size 50
+```
+
+Full candidate coverage requires ten batches (indices 0 through 9 at batch size 50). Use `--sector industrial_manufacturing` for a sector-only batch; indices are relative to that selection. The per-run status and new-signals CSV describe only the selected batch; the review queue and ledger accumulate across batches. Do not run batches concurrently. Unresolved tickers require identity review. The 700 verified-company goal remains outstanding.
+
+`corporate_intelligence_sources.json` is a rights/status register, not an active RSS adapter. TMX Newsfile, GlobeNewswire, SEDAR+ DDS and issuer feeds are disabled pending documented source permissions; no RSS connections were made or subscriptions purchased. Contact providers to establish pricing and terms for automated commercial intelligence, derived facts, retention and public summaries.
