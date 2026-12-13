@@ -1,0 +1,138 @@
+{
+  "review_date": "2026-12-13",
+  "scope": "Five primary assessment IDs, four project groups, all from completed layer of user-supplied baseline. Previous five batches covered 25 primary IDs from in-progress layer. Do not count these five against 209.",
+  "reconciliation": "No new lifecycle IDs; complete private register not available.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "records": [
+    {
+      "iaac_id": "84050",
+      "related_iaac_ids": [
+        "84554"
+      ],
+      "name": "Magnetawan First Nation Water and Wastewater System Upgrades",
+      "owner": "Magnetawan First Nation",
+      "location": "Byng Inlet",
+      "baseline_status": "Completed",
+      "baseline_updated_at": "2023-11-14",
+      "priority": "AWARDED_PACKAGE_TRACKING",
+      "milestones": [
+        {
+          "date": "2023-11-14",
+          "detail": "Favourable determinations for both assessments."
+        },
+        {
+          "date": "2024-04-03",
+          "detail": "General contractor tender question deadline reported in trade listing."
+        }
+      ],
+      "contractor": "ASCO Construction",
+      "consultant": "Neegan Burnside Ltd",
+      "reported_combined_value_cad": 40000000,
+      "value_basis": "Contractor project page, combined project not separate values",
+      "scope": "550 m2 water treatment building, 450,000 L/day capacity, intake and standpipe, 300 m watermain; wastewater membrane bioreactor and sewage pumping station.",
+      "named_suppliers": [
+        "Veolia — ultrafiltration/nanofiltration",
+        "Trojan — UV disinfection",
+        "Newterra — packaged membrane bioreactor",
+        "Xylem — prefabricated sewage pumping station"
+      ],
+      "procurement": "ASCO identifies selected contractor and named equipment suppliers; do not present as unawarded. Actual completion and remaining packages unverified.",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84050",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84554",
+        "https://ascoconstruction.com/project/magnetawan-first-nation-water-wastewater-system-upgrades/",
+        "https://canada.constructconnect.com/dcn/canadian-construction-tenders/DD6948F4-D37D-4FF4-A152-A36B632257F8"
+      ]
+    },
+    {
+      "iaac_id": "83338",
+      "name": "Shawanaga First Nation Water Treatment Plant Upgrades",
+      "owner": "Shawanaga First Nation",
+      "baseline_status": "Completed",
+      "baseline_updated_at": "2022-07-22",
+      "priority": "OPERATIONS_MONITOR",
+      "milestones": [
+        {
+          "date": "2022-07-22",
+          "detail": "Favourable environmental determination."
+        },
+        {
+          "date": "2026-07-23",
+          "detail": "ISC announced new plant grand opening; distribution expansion completion not established by this release."
+        }
+      ],
+      "reported_investment_cad": 31000000,
+      "scope": "Groundwater treatment, iron/manganese removal, UV and chlorination, distribution serving 101 homes and 10 community buildings.",
+      "procurement": "Plant completed; no open construction package verified. Operations and maintenance only as potential follow-up.",
+      "public_works_contact": "Chris Forth, Public Works/Water Treatment Supervisor, 705-366-2526 ext. 257 (operations contact, not verified purchasing authority)",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83338",
+        "https://www.canada.ca/en/indigenous-services-canada/news/2026/07/shawanaga-first-nation-marks-grand-opening-of-new-water-treatment-plant.html",
+        "https://shawanagafirstnation.ca/departments-services/infrastructure-community-services/"
+      ]
+    },
+    {
+      "iaac_id": "80853",
+      "name": "Underground Complex Substation Replacement, North Bay",
+      "owner": "Department of National Defence",
+      "baseline_status": "Completed",
+      "baseline_updated_at": "2020-10-15",
+      "priority": "HISTORICAL_HOLD",
+      "milestones": [
+        {
+          "date": "2020-10-15",
+          "detail": "Favourable environmental determination."
+        }
+      ],
+      "scope": "Historical electrical equipment replacement project.",
+      "procurement": "No current contract or new procurement verified. Hold from commercial queue.",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80853"
+      ]
+    },
+    {
+      "iaac_id": "88716",
+      "name": "Kitchenuhmaykoosib Inninuwug Wastewater System Upgrades and Expansion",
+      "owner": "Kitchenuhmaykoosib Inninuwug First Nation",
+      "location": "Big Trout Lake",
+      "baseline_status": "Completed",
+      "baseline_updated_at": "2026-01-13",
+      "priority": "HIGH_PROCUREMENT_FOLLOWUP",
+      "milestones": [
+        {
+          "date": "2026-01-13",
+          "detail": "Favourable environmental determination."
+        },
+        {
+          "date": "2026-09",
+          "detail": "General contractor prequalification listed post-bid; design reported 99% by KI 209 Engineering LP."
+        },
+        {
+          "date": "2026-11",
+          "detail": "Material procurement notice; conflicting November 5/10 deadlines; Winnipeg Construction Association marks postponed."
+        }
+      ],
+      "trade_estimate_cad": 80000000,
+      "value_basis": "ConstructConnect listing, not owner-approved budget",
+      "scope": "New mainland lagoon, expansion of Post Island lagoon, liner systems, pumping stations, sewers/forcemains, mechanical and electrical systems, instrumentation and heat tracing.",
+      "consultant": "KI 209 Engineering LP",
+      "published_procurement_contacts": [
+        "Scott Bezak: scott.bezak@stantec.com",
+        "Danielle Leslie: danielle.leslie@stantec.com",
+        "204-488-5711"
+      ],
+      "procurement": "MERX notice IDs reported by mirrors 0000331453 and 0000334923; verify original amendments, shortlist and awards. No open package or award verified.",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88716",
+        "https://projects.constructconnect.com/details/7697407-rfq-contractor-wastewater-system-upgrades-and-expansion-project%26find_loc%3D-P0V-1G0",
+        "https://projects.constructconnect.com/details/7747245-kitchenuhmaykoosib-inninuwug-wastewater-system-upgrades-expansion-material-procurement%26find_loc%3D-P0V-1G0",
+        "https://login.onlineplanservice.com/canada/projects/preview/kitchenuhmaykoosib-inninuwug-wastewater-system-upgrades-expansion-project-material-procurement-big-trout-lake-1971062oacw"
+      ]
+    }
+  ]
+}
