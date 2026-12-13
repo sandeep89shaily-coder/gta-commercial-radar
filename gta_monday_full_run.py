@@ -92,6 +92,8 @@ def stages(workspace, results, *, industrial_limit=10, skip_collection=False, al
          ["gta_feddev_recipient_import.py", "--results", out], False),
         # Consolidate official ERO equipment notices with independently
         # cited industrial investment announcements: offline, zero extra spend.
+        ("lifecycle_organization_review",
+         ["gta_lifecycle_organization_registry.py", "--results", out], False),
         ("company_hiring_and_website_changes",
          ["gta_company_change_daily.py", "--results", out], False),
         ("equipment_commercial_index",
@@ -109,6 +111,7 @@ def stages(workspace, results, *, industrial_limit=10, skip_collection=False, al
                 if stage[0] not in ("official_industrial_announcements",
                                     "industrial_fulltext_news",
                                     "feddev_all40_evidence",
+                                    "lifecycle_organization_review",
                                     "company_hiring_and_website_changes")]
     return base
 
