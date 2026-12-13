@@ -1,7 +1,7 @@
 {
   "status": "IDENTITY_AND_ENDPOINT_REVIEW_ONLY",
   "checked_on": "2026-12-13",
-  "notes": "These URLs are manually located employer web and career destinations, not approval for automated access or commercial reuse. Ontario-only filtering, source-level permission and adapter tests are required. Embassy corporate site requires JavaScript and its history content was not validated by the text reader; King career page is an application/contact page, not necessarily a job feed. Project references are dossier mentions, not automatic alias joins. Six additional entries have official-page search evidence. Null career URLs are unresolved; no automated permission inferred. December 13 follow-up distinguishes actual job search, landing pages, placeholder pages and directory-only corporate URLs. No automated collection approved. Further official employer page matches are review evidence only; sector-specific and shared group job boards do not establish unique corporate identity or complete coverage. Third batch includes employer-linked ATS destinations; inaccessible boards and general application pages are explicitly distinguished from retrievable job feeds.",
+  "notes": "These URLs are manually located employer web and career destinations, not approval for automated access or commercial reuse. Ontario-only filtering, source-level permission and adapter tests are required. Embassy corporate site requires JavaScript and its history content was not validated by the text reader; King career page is an application/contact page, not necessarily a job feed. Project references are dossier mentions, not automatic alias joins. Six additional entries have official-page search evidence. Null career URLs are unresolved; no automated permission inferred. December 13 follow-up distinguishes actual job search, landing pages, placeholder pages and directory-only corporate URLs. No automated collection approved. Further official employer page matches are review evidence only; sector-specific and shared group job boards do not establish unique corporate identity or complete coverage. Third batch includes employer-linked ATS destinations; inaccessible boards and general application pages are explicitly distinguished from retrievable job feeds. Live-pilot follow-up includes official page search matches; career landing pages do not guarantee a usable feed.",
   "organizations": [
     {
       "name": "Ford Motor Company of Canada",
@@ -414,6 +414,78 @@
       "evidence": "https://www.arcadis.com/en-ca",
       "career_status": "OFFICIAL_CANADA_JOB_SEARCH_ON_FILTER_REQUIRED",
       "identity_evidence_status": "OFFICIAL_PAGE_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "Ranovus",
+      "project_reference": "C113",
+      "website": "https://ranovus.com/careers/",
+      "careers": "https://ranovus.com/careers/",
+      "evidence": "https://ranovus.com/careers/",
+      "career_status": "OFFICIAL_CAREER_PAGE_SEARCH_MATCH",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "Celebright",
+      "project_reference": "C117",
+      "website": "https://celebright.com/careers",
+      "careers": "https://celebright.com/careers",
+      "evidence": "https://celebright.com/careers",
+      "career_status": "OFFICIAL_CAREER_PAGE_SEARCH_MATCH",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "Equispheres",
+      "project_reference": "C118",
+      "website": "https://equispheres.com/careers/",
+      "careers": "https://equispheres.com/careers/",
+      "evidence": "https://equispheres.com/careers/",
+      "career_status": "OFFICIAL_CAREER_PAGE_SEARCH_MATCH",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "Growcer",
+      "project_reference": "C121",
+      "website": "https://www.thegrowcer.ca/careers",
+      "careers": "https://www.thegrowcer.ca/careers",
+      "evidence": "https://www.thegrowcer.ca/careers",
+      "career_status": "OFFICIAL_CAREER_PAGE_SEARCH_MATCH",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "Tacoma Engineers",
+      "project_reference": "C110",
+      "website": "https://tacomaengineers.com/careers/",
+      "careers": "https://tacomaengineers.com/careers/",
+      "evidence": "https://tacomaengineers.com/careers/",
+      "career_status": "OFFICIAL_CAREER_PAGE_SEARCH_MATCH",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "National Dry Beverages",
+      "project_reference": "C110",
+      "website": "https://www.nationaldry.ca/",
+      "careers": null,
+      "evidence": "https://www.nationaldry.ca/",
+      "career_status": "UNRESOLVED",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
       "access_status": "PENDING_VERIFICATION",
       "automated_collection_approved": false,
       "checked_on": "2026-12-13"
