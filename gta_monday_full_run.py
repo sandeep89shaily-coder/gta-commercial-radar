@@ -1104,6 +1104,21 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
             "status": "NOT_RUN_HISTORICAL_OR_TEST_MODE", "publication": False}
     save()
 
+    # Consolidated evidence review uses only successful source lanes from this run.
+    if not skip_collection and runner is None:
+        try:
+            from gta_cross_source_lifecycle_review import run as cross_source
+            report["cross_source_lifecycle_review"] = cross_source(
+                results, report["corporate_intelligence"], report["free_corporate_sources"])
+        except (OSError, ValueError, TypeError, KeyError, ImportError, RuntimeError) as exc:
+            report["cross_source_lifecycle_review"] = {
+                "status": "CROSS_SOURCE_REVIEW_HELD", "error_type": type(exc).__name__,
+                "publication": False}
+    else:
+        report["cross_source_lifecycle_review"] = {
+            "status": "NOT_RUN_HISTORICAL_OR_TEST_MODE", "publication": False}
+    save()
+
     # Read only the approved public release; identity candidates never become live leads.
     if not skip_collection and runner is None:
         try:

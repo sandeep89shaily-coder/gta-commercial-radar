@@ -149,6 +149,7 @@ def create(results, *, output=None, now=None):
             "local_qwen":status.get("local_qwen",{}),
             "corporate_intelligence":status.get("corporate_intelligence",{}),
             "free_corporate_sources":status.get("free_corporate_sources",{}),
+            "cross_source_lifecycle_review":status.get("cross_source_lifecycle_review",{}),
             "freshness_first_daily_selection":status.get("freshness_first_daily_selection",{}),
             "fresh_customer_release_gate":status.get("fresh_customer_release_gate",{}),
         },
