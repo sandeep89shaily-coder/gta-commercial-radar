@@ -582,6 +582,7 @@ def generate(out, today=None):
         tracking, lifecycle_rows, ROOT.parent / "editorial/lifecycle-master-register.json")
     publication_events = lifecycle_publication_events(ROOT / "data/lifecycle-publication-events.json", lifecycle_items(lifecycle_rows), public_ids)
     (out / "lifecycle-publication-events.json").write_text(json.dumps(list(publication_events.values()), ensure_ascii=False), encoding="utf-8")
+    # Curated linked dossiers are released independently of the live tender feed.
     dossiers = load_dossiers(linked_root=ROOT, today=today)
     linked_dossiers = {r["record_id"]: r for r in dossiers if r.get("record_id")}
     published_records = {r["id"] for r in lifecycle_items(lifecycle_rows)}

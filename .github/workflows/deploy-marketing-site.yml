@@ -20,6 +20,7 @@ on:
       - 'website/analytics.js'
       - 'website/build_seo_pages.py'
       - 'website/detailed_dossiers.py'
+      - 'website/data/linked-detailed-dossiers.json'
       - 'website/lifecycle-dashboard.js'
       - 'website/lifecycle_examples.html'
       - 'website/project_archive.py'
