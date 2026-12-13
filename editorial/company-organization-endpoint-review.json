@@ -597,6 +597,90 @@
       "access_status": "PENDING_VERIFICATION",
       "automated_collection_approved": false,
       "checked_on": "2026-12-13"
+    },
+    {
+      "name": "Evik Diagnostic Innovations",
+      "project_reference": "C119",
+      "website": "https://www.evikdiagnostics.com/careers",
+      "careers": "https://www.evikdiagnostics.com/careers",
+      "evidence": "https://www.evikdiagnostics.com/careers",
+      "career_status": "OFFICIAL_CAREERS_PAGE_NO_LISTINGS_RETRIEVED",
+      "identity_evidence_status": "OFFICIAL_PAGE_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "Temspec",
+      "project_reference": "C137",
+      "website": "https://temspec.com/",
+      "careers": "https://temspec.com/an-inside-look/careers/",
+      "evidence": "https://temspec.com/an-inside-look/careers/",
+      "career_status": "OFFICIAL_APPLICATION_PAGE",
+      "identity_evidence_status": "OFFICIAL_PAGE_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "Integran Technologies",
+      "project_reference": "C133",
+      "website": "https://www.integran.com/",
+      "careers": "https://www.integran.com/careers-at-integran",
+      "evidence": "https://www.integran.com/careers-at-integran",
+      "career_status": "OFFICIAL_CAREER_PAGE",
+      "identity_evidence_status": "OFFICIAL_PAGE_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "BBS Construction",
+      "project_reference": "C115",
+      "website": "https://bbsconstruction.ca/",
+      "careers": null,
+      "evidence": "https://bbsconstruction.ca/about-us/",
+      "career_status": "UNRESOLVED",
+      "identity_evidence_status": "OFFICIAL_PAGE_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "MTD Metro Tool & Die",
+      "project_reference": "C134",
+      "website": "https://www.mtdmetro.com/",
+      "careers": null,
+      "evidence": "https://www.mtdmetro.com/about",
+      "career_status": "UNRESOLVED",
+      "identity_evidence_status": "OFFICIAL_PAGE_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "CUBE Building Systems",
+      "project_reference": "C131",
+      "website": "https://cubebuildingsystems.ca/",
+      "careers": null,
+      "evidence": "https://cubebuildingsystems.ca/",
+      "career_status": "UNRESOLVED_NEW_SITE",
+      "identity_evidence_status": "OFFICIAL_PAGE_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
+    },
+    {
+      "name": "Ottawa Valley Grain Products",
+      "project_reference": "C120",
+      "website": "https://www.ottawavalleygrain.ca/",
+      "careers": null,
+      "evidence": "https://www.ottawavalleygrain.ca/pages/about-us",
+      "career_status": "UNRESOLVED",
+      "identity_evidence_status": "OFFICIAL_PAGE_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-13"
     }
   ]
 }
