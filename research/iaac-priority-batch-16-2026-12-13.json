@@ -1,0 +1,144 @@
+{
+  "review_date": "2026-12-13",
+  "scope": "Five primary IDs checked against uploaded CSV and current registry. Previous reported counts plus five: 80 primary, 71/209 in-progress; cumulative counts not independently re-audited.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "Full register reconciliation outstanding; no new lifecycle IDs.",
+  "records": [
+    {
+      "iaac_id": "90358",
+      "name": "98 Manitoba Street environmental remediation",
+      "owner": "PSPC",
+      "priority": "HIGH_PHASE_TRACKING",
+      "milestones": [
+        [
+          "2026-07-09",
+          "Phase one consultation closed."
+        ],
+        [
+          "2026-08-26",
+          "Reported demolition tender EQ754-270127 closing."
+        ],
+        [
+          "2026-11-05",
+          "Town confirmed lane closure to facilitate demolition."
+        ]
+      ],
+      "scope": "Building demolition, thermal soil and groundwater remediation using vacuum extraction, reinstatement and monitoring. Registry targets remediation spring/summer 2027 and monitoring spring 2029.",
+      "procurement": "Demolition tender reported closed; contractor and future remediation packages unverified.",
+      "regulatory_contact": "PWGSC.ONTECMP-LVEE.TPSGC@tpsgc-pwgsc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90358",
+        "https://www.bracebridge.ca/news/posts/long-term-parking-and-lane-closure-to-facilitate-building-demolition-at-98-manitoba-street/",
+        "https://tendering.ca/tenders/eq754-270127-building-demolition-98-manitoba-street-bracebridge-ontario-dc6e6aa8"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90191",
+      "name": "Carling Avenue Bridge rehabilitation",
+      "owner": "City of Ottawa",
+      "priority": "HIGH_PLANNING",
+      "milestones": [
+        [
+          "2026-01-30",
+          "Notice of intent for temporary staging on NCC land; comment deadline March 1."
+        ]
+      ],
+      "scope": "Deck and approach repairs, concrete repair, structural steel recoating, lighting and utility relocation. Registry targets winter 2026 start conditional on LRT completion and summer 2029 finish. Only staging areas are assessed here.",
+      "procurement": "No matching current award or open tender confirmed.",
+      "regulatory_contact": "IA-EI@ncc-ccn.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90191"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90280",
+      "name": "Ottawa Research Centre building",
+      "owner": "DND",
+      "priority": "HOLD",
+      "milestones": [
+        [
+          "2026-12-11",
+          "Registry confirms assessment placed on hold."
+        ]
+      ],
+      "scope": "Proposed research building development. No current procurement or construction authorization verified.",
+      "procurement": "Hold from active queue until documented resumption.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90280"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90416",
+      "name": "Stillwater Creek wetland restoration",
+      "owner": "National Capital Commission",
+      "priority": "MEDIUM_CONSTRUCTION_TRACKING",
+      "milestones": [
+        [
+          "2026-10-09",
+          "Favourable environmental determination."
+        ]
+      ],
+      "scope": "Two wetland cells totalling approximately 5000 m2 per registry description, connecting channels, erosion control, native plantings. Originally targeted fall 2026 construction with possible two-year phasing.",
+      "partners": [
+        "Ducks Unlimited Canada",
+        "Rideau Valley Conservation Authority",
+        "City of Ottawa Rural Clean Water Program"
+      ],
+      "procurement": "Award and actual construction start unverified.",
+      "regulatory_contact": "Civil-Enviro@ncc-ccn.ca; 613-239-5000",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90416",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90416/document/168157"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90611",
+      "name": "Bearskin Lake First Nation micro subdivision",
+      "owner": "Bearskin Lake First Nation",
+      "priority": "HIGH_PROCUREMENT_VERIFICATION",
+      "milestones": [
+        [
+          "2026-09-11",
+          "Favourable environmental determination."
+        ],
+        [
+          "2026-11-02",
+          "Reported amended bid date; WCA marks postponed."
+        ],
+        [
+          "2026-11-15",
+          "ConstructConnect listing updated; post-bid status."
+        ]
+      ],
+      "scope": "18 residential lots, access road, utility servicing, grading, ditches and culverts.",
+      "reported_estimate_cad": 1400000,
+      "estimate_basis": "ConstructConnect listing, not verified owner budget.",
+      "consultant": "KGS Group (named by tender listing)",
+      "solicitation": "26-0965-001",
+      "procurement": "WCA postponed and ConstructConnect post-bid status conflict; MERX official addendum and award not verified.",
+      "procurement_contacts": [
+        "rdobson@kgsgroup.com",
+        "jkeast@kgsgroup.com"
+      ],
+      "planroom_contact": "cis@winnipegconstruction.ca; 204-774-2431",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90611",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90611/document/167066",
+        "https://login.onlineplanservice.com/canada/projects/preview/bearskin-lake-first-nation-micro-subdivision-development-project-civil-works-bearskin-lake-3361062oacw",
+        "https://projects.constructconnect.com/details/7717972-micro-subdivision-development-project-civil-works%26find_loc%3D-P0V-1G0",
+        "https://starbridge.ai/rfp/26-0965-001-micro-subdivision-development-project"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    }
+  ]
+}
