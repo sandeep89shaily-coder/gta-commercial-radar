@@ -231,11 +231,28 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--results",type=Path)
     p.add_argument("--days",type=int,default=14)
-    p.add_argument("--tickers",nargs="+",default=TICKERS)
+    selection=p.add_mutually_exclusive_group()
+    selection.add_argument("--tickers",nargs="+")
+    selection.add_argument("--watchlist",type=Path,help="CSV candidate register with ticker and sector columns")
+    p.add_argument("--sector",help="Only collect this sector from --watchlist")
+    p.add_argument("--batch-size",type=int,default=50)
+    p.add_argument("--batch-index",type=int,default=0,help="Zero-based deterministic watchlist batch")
     p.add_argument("--self-test",action="store_true")
     a=p.parse_args()
     if a.self_test: self_test(); raise SystemExit(0)
     agent=os.environ.get("SEC_USER_AGENT","").strip()
     if not a.results or not 1<=a.days<=365 or "@" not in agent:
         p.error("Set SEC_USER_AGENT to real organization/contact email; provide --results and --days 1-365.")
-    raise SystemExit(run(a.results,agent,[s.upper() for s in a.tickers],a.days))
+    if a.sector and not a.watchlist: p.error("--sector requires --watchlist")
+    if not 1<=a.batch_size<=700 or a.batch_index<0: p.error("Invalid batch arguments")
+    tickers=a.tickers or TICKERS
+    if a.watchlist:
+        with a.watchlist.open(encoding="utf-8-sig",newline="") as handle:
+            rows=list(csv.DictReader(handle))
+        tickers=list(dict.fromkeys(row["ticker"].strip().upper() for row in rows if not a.sector or row["sector"]==a.sector))
+        if not tickers or any(not re.fullmatch(r"[A-Z0-9.-]{1,15}",t) for t in tickers): p.error("Empty or invalid watchlist selection")
+        start=a.batch_index*a.batch_size
+        if start>=len(tickers): p.error("Batch exceeds selected watchlist")
+        print(f"Candidate batch {a.batch_index}: {start+1}-{min(start+a.batch_size,len(tickers))} of {len(tickers)}")
+        tickers=tickers[start:start+a.batch_size]
+    raise SystemExit(run(a.results,agent,[s.upper() for s in tickers],a.days))
