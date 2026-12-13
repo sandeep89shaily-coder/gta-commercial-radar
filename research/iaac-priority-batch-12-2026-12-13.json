@@ -1,0 +1,163 @@
+{
+  "review_date": "2026-12-13",
+  "scope": "Five primary in-progress baseline records checked against uploaded CSV and official registry/owner/court sources. Cumulative reported primary reviews 60 and in-progress 51/209; related IDs not counted.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "LC-146 existing candidate; no new lifecycle IDs. Full register reconciliation outstanding.",
+  "additional_source": {
+    "name": "CNL procurement outlook",
+    "url": "https://www.cnl.ca/home/vendor-portal/procurement-opportunities-awards/",
+    "registration": "https://www.cnl.ca/home/vendor-portal/register-as-a-potential-supplier/",
+    "qualification": "Forward procurement schedule, not open bids; not necessarily associated with either nuclear assessment.",
+    "examples": [
+      "External laboratory services MSA Q4 FY26/27",
+      "Potable water reroute design Q2 FY27/28",
+      "Fire water relining 2027",
+      "Ventilation renewal design support Q4 FY27/28"
+    ]
+  },
+  "records": [
+    {
+      "iaac_id": "90444",
+      "name": "Spring Creek Triple Box Culvert Relief Pipe",
+      "owner": "GTAA",
+      "baseline_status": "In progress",
+      "priority": "HIGH",
+      "milestones": [
+        {
+          "date": "2026-05-06",
+          "detail": "Assessment notice."
+        },
+        {
+          "date": "2026-10-15",
+          "detail": "Favourable determination; assessment completed."
+        }
+      ],
+      "scope": "590 m relief culvert, twin 3 m internal diameter concrete pipes installed by tunnel boring, shafts, overflow channel, cofferdams and connections. LIFT program package.",
+      "procurement": "No project-specific award or open tender verified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90444",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90444/document/168192",
+        "https://www.torontopearson.com/en/corporate/suppliers/active-opportunities"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "80122",
+      "name": "Near Surface Disposal Facility",
+      "owner": "Canadian Nuclear Laboratories",
+      "baseline_status": "In progress",
+      "priority": "VERY_HIGH_REGULATORY_RISK",
+      "milestones": [
+        {
+          "date": "2024-01-09",
+          "detail": "CNSC announced construction authorization via licence amendment."
+        },
+        {
+          "date": "2026-06-01",
+          "detail": "CNL reported unsuccessful appeal concerning separate Species at Risk Act permit."
+        },
+        {
+          "date": "2026-10-16",
+          "detail": "Federal Court of Appeal allowed CNL appeal and dismissed Kebaowek cross-appeal concerning CNSC decision and UNDRIP; separate SARA issue not resolved by this judgment."
+        }
+      ],
+      "scope": "Engineered low-level radioactive waste disposal facility. Potential qualified civil, environmental and water management contractors.",
+      "procurement": "Current construction schedule, package awards and separate permit status not verified; do not imply unrestricted readiness.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80122",
+        "https://www.cnsc-ccsn.gc.ca/eng/reactors/research-reactors/chalk-river/near-surface-disposal-facility-regulatory-review/",
+        "https://www.fca-caf.ca/en/pages/decisions/plain-language-decision-summaries/2026-fca-174",
+        "https://www.cnl.ca/public_disclosures/update-on-cnl-appeal-related-to-nsdf-and-the-application-of-undrip/",
+        "https://www.cnl.ca/public_disclosures/update-on-cnl-appeal-concerning-sara-permit-for-nsdf/"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "80121",
+      "name": "Nuclear Power Demonstration Closure Project",
+      "owner": "Canadian Nuclear Laboratories",
+      "location": "Rolphton",
+      "baseline_status": "In progress",
+      "priority": "LONG_TERM_REGULATORY_MONITOR",
+      "milestones": [
+        {
+          "date": "2016-05-05",
+          "detail": "Environmental assessment and licence amendment application commenced."
+        },
+        {
+          "date": "2026-06-26",
+          "detail": "Registry last modified; assessment remains ongoing, not a verified new construction milestone."
+        }
+      ],
+      "scope": "Proposed decommissioning and remediation of former generating station; prospective qualified environmental and civil services.",
+      "procurement": "Final licensing decision and hearing date not verified; regulator timeline page dated 2022. No open package verified.",
+      "regulatory_contact": "npd@cnsc-ccsn.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80121",
+        "https://www.cnsc-ccsn.gc.ca/eng/nuclear-safety-security/environmental-protection/environmental-assessments/ea-80121/",
+        "https://www.cnsc-ccsn.gc.ca/eng/resources/environmental-protection/environmental-assessments/"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "89404",
+      "name": "Ottawa Hospital new campus Phase 2 Prince of Wales intersection enhancements",
+      "owner": "The Ottawa Hospital",
+      "baseline_status": "In progress",
+      "existing_lifecycle_candidate": "LC-146",
+      "priority": "EXISTING_PROJECT_UPDATE_CANDIDATE",
+      "milestones": [
+        {
+          "date": "2024-02-20",
+          "detail": "Broader hospital development agreement signed with Ottawa Hospital Build Partners, PCL/EllisDon JV."
+        },
+        {
+          "date": "2025-03-31",
+          "detail": "Public assessment notice for road connection package."
+        },
+        {
+          "date": "2026-03-30",
+          "detail": "Owner campus progress update reports civil works ongoing and parking garage nearing completion; not proof of specific intersection package completion."
+        }
+      ],
+      "scope": "Protected intersections, cycle tracks, sidewalk relocation, Preston Street watermain, hydrant connections and signals.",
+      "procurement": "Broader project partner confirmed, intersection-specific contractor and current tender not verified.",
+      "regulatory_contact": "IA-EI@ncc-ccn.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89404",
+        "https://www.infrastructureontario.ca/en/news-and-media/news/the-ottawa-hospital--civic-campus-redevelopment-project/development-phase-begins-for-the-ottawa-hospital-civic-campus-redevelopment-project/",
+        "https://www.ottawahospital.on.ca/en/who-we-are/new-campus-development/progress"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "80468",
+      "name": "Regional Assessment in Ring of Fire Area",
+      "owner": "IAAC and partner First Nations",
+      "baseline_status": "In progress",
+      "priority": "STRATEGIC_MINING_CONTEXT_NOT_CAPITAL_PROJECT",
+      "milestones": [
+        {
+          "date": "2026-02-23",
+          "detail": "Interim report submitted."
+        },
+        {
+          "date": "2026-08-11",
+          "detail": "Compilation of key information posted."
+        },
+        {
+          "date": "2026-10-23",
+          "detail": "Registry search last-modified date; assessment still ongoing."
+        }
+      ],
+      "scope": "Regional cumulative-effects information to support future assessments, not a mine development or construction approval.",
+      "procurement": "No specific mine or equipment procurement implied.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80468",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?culture=en-CA&search=regional+assessment"
+      ],
+      "open_package_verified": false
+    }
+  ]
+}
