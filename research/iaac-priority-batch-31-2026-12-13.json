@@ -1,0 +1,175 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 31,
+  "scope": "Programmatic CSV membership audit using original 1324-row file and prior 146 counted primary IDs. 137/209 before this batch; five confirmed remaining distinct IDs; 142/209 covered, 67 remaining. Total primary IDs 151 (9 outside baseline). Batch 28 quarantine excluded.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "90590 related to 89407; no new lifecycle IDs. Private alias and original procurement award verification pending.",
+  "records": [
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "89407",
+      "name": "Subsurface Septic System Rehabilitation",
+      "owner": "Shoal Lake 40 First Nation",
+      "location": "Shoal Lake 40, Ontario",
+      "baseline_updated_at": "2025-05-01",
+      "priority": "PRIORITY_COMMERCIAL_REVIEW",
+      "scope": "Rehabilitate 23 onsite systems; 15 submersible pumps, seven tank covers, five leaching beds, one complete treatment system, controls, floats and access clearing at 13 beds.",
+      "milestones": [
+        {
+          "date": "2021-03-18",
+          "detail": "Ontario funding backgrounder lists federal CAD 1547746, provincial CAD 378269 and First Nation CAD 137646 for this named project; total CAD 2063661."
+        },
+        {
+          "date": "2025-06-01",
+          "detail": "Public comments closed; registry start metadata August 1, 2025 conflicts with comment date; preserve discrepancy."
+        },
+        {
+          "date": "2026-08-07",
+          "detail": "Related assessment 90590 favourable determination. Secondary contractor RFQ listing 1008156805 dated August 7, stage Disqualified Lead, invited bidders."
+        }
+      ],
+      "procurement": "90590 explicitly associated with 89407; related treatment plant includes SAGR, screening, clarification, UV and 380 m2 building. Do not sum program funding with secondary CAD 5–10m range or treat as available contract value. No matching live bid or award verified.",
+      "regulatory_contact": "Noah Giles, noah.giles@infc.gc.ca; Calvin Kemm, calvin.kemm@infc.gc.ca, 613-292-8120 (regulatory). Related 90590 MaryJane Moses, maryjane.moses@sac-isc.gc.ca; 873-452-2426.",
+      "owner_contact": "807-733-2315 (secondary listing general office)",
+      "related_assessment_ids": [
+        "90590"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89407",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90590",
+        "https://news.ontario.ca/en/backgrounder/60807/canada-and-ontario-invest-in-clean-water-wastewater-and-storm-water-projects-in-37-first-nation-comm",
+        "https://canada.constructconnect.com/dcn/canadian-construction-tenders/230224E3-8AC3-48A2-B16D-922F61833A24"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "90341",
+      "name": "Dredge of Rideau Canal Sediment at Pirate Cove Marina",
+      "owner": "External proponent; Pirate Cove Marina project site",
+      "location": "4340 Rideau River Road, Kemptville, Ontario",
+      "baseline_updated_at": "2026-04-01",
+      "priority": "MARINE_CONSTRUCTION_MONITOR",
+      "scope": "Dredging proposed to restore navigable marina access to target depth 6 ft below navigational level, sediment isolation, controlled stockpiling and disposal. No dredge quantity or budget established.",
+      "milestones": [
+        {
+          "date": "2026-04-01",
+          "detail": "Parks Canada assessment start."
+        },
+        {
+          "date": "2026-05-01",
+          "detail": "Comment deadline; retrieved page in progress."
+        }
+      ],
+      "procurement": "No matching tender, contractor award or completion verified. Monitor authorized marina procurement for dredging, sediment handling and disposal; owner legal identity unverified.",
+      "regulatory_contact": "rideau@pc.gc.ca; 613-283-5170",
+      "supplier_route": "https://www.piratecovemarina.com/contact-us",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90341",
+        "https://www.piratecovemarina.com/contact-us"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "89326",
+      "name": "Horse Farm Enhancement",
+      "owner": "Therapeutic Riding Association of Ottawa-Carleton (TROtt) / NCC",
+      "location": "3540 Ramsayville Road, Ottawa",
+      "baseline_updated_at": "2025-05-16",
+      "priority": "CONSTRUCTION_COMPLETION_MONITOR",
+      "scope": "Four-season therapeutic riding facility on leased NCC lands: 24 x 60 m indoor arena, 20 x 60 m sand ring, 4700 L septic system, 18 x 12 m manure pad, demolition and building adaptation, utility and minor crossing replacement.",
+      "milestones": [
+        {
+          "date": "2025-05-16",
+          "detail": "NCC notice; June 16 comments closed."
+        },
+        {
+          "date": "2025-2026",
+          "detail": "Registry anticipated most works in 2025, arena and ring in 2026; actual completion unverified."
+        },
+        {
+          "date": "2026-06-06",
+          "detail": "Indexed city Doors Open page describes an existing heated indoor arena; direct page unavailable and identity of new versus existing arena unclear."
+        }
+      ],
+      "procurement": "No matching open construction tender, contractor or budget verified. Do not assume new arena remains unbuilt; verify with operator.",
+      "regulatory_contact": "IA-EI@ncc-ccn.ca",
+      "operator_contact": "exec_dir@ottawatherapeuticriding.ca (general executive office, not buyer)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89326",
+        "https://www.ottawatherapeuticriding.ca/staff",
+        "https://ottawa.ca/en/arts-heritage-and-events/doors-open-ottawa/2026-buildings/therapeutic-riding-association-ottawa-carleton-trott"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "89414",
+      "name": "2025 Tile Drainage",
+      "owner": "External agricultural proponent; Parks Canada authority",
+      "location": "Rouge National Urban Park, Ontario",
+      "baseline_updated_at": "2025-04-02",
+      "priority": "AGRICULTURAL_INFRASTRUCTURE_MONITOR",
+      "scope": "Install agricultural subsurface drainage lines and outlets, excavation and ongoing maintenance in active fields; no area or linear pipe quantity confirmed.",
+      "milestones": [
+        {
+          "date": "2025-04-02",
+          "detail": "Consultation notice."
+        },
+        {
+          "date": "2025-05-02",
+          "detail": "Comments closed; retrieved page in progress."
+        }
+      ],
+      "procurement": "No matching current tender, award or project value verified. Separate 84603 tile drainage determination August 17 2023 is not this assessment. Agricultural tenant may purchase directly.",
+      "regulatory_contact": "rouge@pc.gc.ca; 416-264-2020",
+      "related_assessment_ids": [
+        "84603"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89414",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84603"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "89882",
+      "name": "7933 14th Ave Building Decommissioning",
+      "owner": "Parks Canada",
+      "location": "Rouge National Urban Park, Ontario",
+      "baseline_updated_at": "2025-09-23",
+      "priority": "DEMOLITION_MONITOR",
+      "scope": "Decommission collapsed deteriorated structure, hazardous-material abatement as required and foundation conversion for wildlife overwintering habitat.",
+      "milestones": [
+        {
+          "date": "2025-09-11",
+          "detail": "Consultation opened."
+        },
+        {
+          "date": "2025-10-11",
+          "detail": "Comments closed; retrieved registry in progress."
+        }
+      ],
+      "procurement": "No exact tender, award, budget or current completion verified. Other park decommissioning and visitor centre contracts are not evidence of this award.",
+      "regulatory_contact": "rouge@pc.gc.ca; 416-264-2020",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89882",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88668?culture=en-CA"
+      ]
+    }
+  ]
+}
