@@ -22,6 +22,33 @@ def clean(value):
 def links(value):
     return sorted({x.rstrip(".,;") for x in URL.findall(value or "") if urlparse(x).hostname})
 
+
+# Only explicit participant columns, not arbitrary project/equipment names.
+PARTY_COLUMN = re.compile(r"^(?:organization|organisation|company|entity|party|participant|owner|proponent|operator|contractor|consultant|supplier|award / participant|owner/participant|awardee|awarded to|named organization|organization / company|organization / role|company / organization|organization/party)$", re.I)
+UNCERTAIN_PARTY = re.compile(r"\b(?:not (?:verified|confirmed|identified|disclosed|known|retrieved|established)|unknown|unverified|no winner|no award|to be determined|not applicable|not available)\b", re.I)
+
+def table_parties(body):
+    lines = body.splitlines()
+    columns = []
+    for i, line in enumerate(lines):
+        if not line.lstrip().startswith("|"):
+            columns = []
+            continue
+        cells = [clean(c) for c in line.strip().strip("|").split("|")]
+        if i+1 < len(lines) and re.fullmatch(r"[\s|:\-]+", lines[i+1]) and "|" in lines[i+1]:
+            columns = [(j, c) for j, c in enumerate(cells) if PARTY_COLUMN.fullmatch(c)]
+            continue
+        if re.fullmatch(r"[\s|:\-]+", line):
+            continue
+        for j, role in columns:
+            if j >= len(cells):
+                continue
+            name = cells[j]
+            # Preserve joint-venture labels and ambiguous compound names verbatim.
+            if name and len(name) <= 180 and not UNCERTAIN_PARTY.search(name) and not URL.search(name):
+                yield name, "table:" + role.casefold()
+
+
 def build(master, briefs, dossiers):
     candidates, documents = {}, []
     crosswalk = master.get("public_record_crosswalk", {})
@@ -58,6 +85,8 @@ def build(master, briefs, dossiers):
             if match:
                 # Keep exact role text for human resolution, not speculative split/merges.
                 add(match.group(2), match.group(1).casefold(), doc)
+        for name, role in table_parties(body):
+            add(name, role, doc)
         documents.append(doc)
     linked = {d["project_id"] for d in documents if d.get("project_id")}
     project_review = [{"id":p["id"],"label":p["name"],"location":p.get("location"),
@@ -79,7 +108,7 @@ def build(master, briefs, dossiers):
             "organizations":sorted(candidates.values(),key=lambda r:key(r["name"])),
             "documents":documents,"project_review":project_review,
             "limitations":["Exact normalized labels are not verified corporate identities.",
-                "Role prose and tables still require review; project titles are not presumed company names.",
+                "Explicit participant table cells are included as candidates; prose and ambiguous cells still require review. Project titles are not presumed company names.",
                 "Evidence URLs may belong to regulators, press or other third parties; never auto-approve.",
                 "No automated scraping permissions inferred. No unrelated employer expansion."]}
 
