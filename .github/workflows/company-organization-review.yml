@@ -1,0 +1,33 @@
+name: Company organization review
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'gta_lifecycle_organization_registry.py'
+      - 'editorial/lifecycle-master-register.json'
+      - 'editorial/project_archive/**'
+      - 'website/**'
+      - '.github/workflows/company-organization-review.yml'
+permissions:
+  contents: read
+jobs:
+  extract:
+    if: github.head_ref == 'feature/ontario-company-change-collectors'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Extract complete lifecycle review queue
+        run: |
+          python gta_lifecycle_organization_registry.py --results "${RUNNER_TEMP}/company-review"
+          python -c 'import json, os, pathlib; r=json.loads((pathlib.Path(os.environ["RUNNER_TEMP"])/"company-review"/"COMPANY_ORGANIZATION_REVIEW.json").read_text()); print(json.dumps(r["counts"], indent=2)); assert r["counts"]["documents"] > 0; assert r["counts"]["registered_projects"] > 0; assert r["status"] == "REVIEW_ONLY_NOT_APPROVED_FOR_FETCH"'
+      - name: Retain review-only worklist
+        uses: actions/upload-artifact@v4
+        with:
+          name: company-organization-review
+          path: ${{ runner.temp }}/company-review/COMPANY_ORGANIZATION_REVIEW.json
+          retention-days: 14
+          if-no-files-found: error
