@@ -1,0 +1,169 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 38,
+  "scope": "Actual CSV comparison: 181 distinct previous IDs all present; 172/209 baseline covered; five additional IDs selected from 37 remaining. Now 177/209 reviewed, 32 remaining, 186 primary IDs total including 9 outside baseline. Prior quarantined records excluded.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "Four private residential works excluded, one small marina maintenance assessment held for verification. No new lifecycle identities. Direct registry access failed for three but substantive indexed official records available. Public procurement search did not establish matching tenders; private contracts may not be publicly disclosed.",
+  "records": [
+    {
+      "owner": "External proponent",
+      "authority": "Parks Canada",
+      "baseline_status": "In progress",
+      "retrieved_registry_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "regulatory_contact": "trentsevern@pc.gc.ca; 705-750-4900 (regulatory inquiries only)",
+      "procurement": "No matching current tender, award, budget or physical completion established. Not a verified open opportunity.",
+      "iaac_id": "83322",
+      "name": "Trent-Severn shoreline works for four residential properties",
+      "location": "Trent-Severn Waterway, Ontario",
+      "priority": "LOW_VALUE_PRIVATE_WORKS",
+      "baseline_updated_at": "2022-01-28",
+      "scope": "Shoreline erosion protection and dredging for recreational boat access at four properties. No total quantity disclosed.",
+      "milestones": [
+        {
+          "date": "2022-01-28",
+          "detail": "Consultation opened."
+        },
+        {
+          "date": "2022-02-27",
+          "detail": "Comments closed. Original anticipated completion in 2022, not confirmed."
+        }
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83322"
+      ],
+      "disposition": "Exclude from commercial publication."
+    },
+    {
+      "owner": "External proponent",
+      "authority": "Parks Canada",
+      "baseline_status": "In progress",
+      "retrieved_registry_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "regulatory_contact": "trentsevern@pc.gc.ca; 705-750-4900 (regulatory inquiries only)",
+      "procurement": "No matching current tender, award, budget or physical completion established. Not a verified open opportunity.",
+      "iaac_id": "88693",
+      "name": "Buckhorn Lake marina dredging and aquatic vegetation removal",
+      "location": "Buckhorn Lake, Ontario",
+      "priority": "SMALL_MARINE_MAINTENANCE_MONITOR",
+      "baseline_updated_at": "2024-07-05",
+      "scope": "Approximately 130 m2 dredging and vegetation removal at existing marina dock. Land-based excavation, offsite sediment disposal and turbidity mitigation.",
+      "milestones": [
+        {
+          "date": "2024-07-05",
+          "detail": "Consultation opened."
+        },
+        {
+          "date": "2024-08-04",
+          "detail": "Comments closed."
+        }
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88693?culture=en-CA",
+        "https://iaac.gc.ca/050/evaluations/exploration?projDocs=88693&wbdisable=true"
+      ],
+      "limitations": "Direct URL failed; substantive official indexed project and document list retrieved. Search did not establish matching award or current status beyond cached registry.",
+      "disposition": "Monitor only; owner identity and current procurement not established."
+    },
+    {
+      "owner": "External proponent",
+      "authority": "Parks Canada",
+      "baseline_status": "In progress",
+      "retrieved_registry_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "regulatory_contact": "trentsevern@pc.gc.ca; 705-750-4900 (regulatory inquiries only)",
+      "procurement": "No matching current tender, award, budget or physical completion established. Not a verified open opportunity.",
+      "iaac_id": "83313",
+      "name": "Chemong Lake private shoreline and launch rehabilitation",
+      "location": "Chemong Lake, Ontario",
+      "priority": "LOW_VALUE_PRIVATE_WORKS",
+      "baseline_updated_at": "2022-01-25",
+      "scope": "Replacement shoreline protection about 268.28 m, launch rehabilitation, dredging 116.13 m2, about 139 m3 sediment removed for offsite disposal.",
+      "milestones": [
+        {
+          "date": "2022-01-25",
+          "detail": "Consultation opened."
+        },
+        {
+          "date": "2022-02-24",
+          "detail": "Comments closed."
+        }
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83313"
+      ],
+      "disposition": "Exclude from commercial publication."
+    },
+    {
+      "owner": "External proponent",
+      "authority": "Parks Canada",
+      "baseline_status": "In progress",
+      "retrieved_registry_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "regulatory_contact": "trentsevern@pc.gc.ca; 705-750-4900 (regulatory inquiries only)",
+      "procurement": "No matching current tender, award, budget or physical completion established. Not a verified open opportunity.",
+      "iaac_id": "89020",
+      "name": "Private shoreline stabilization",
+      "location": "Trent-Severn Waterway, Ontario",
+      "priority": "LOW_VALUE_PRIVATE_WORKS",
+      "baseline_updated_at": "2024-10-31",
+      "scope": "Approximately 115 m or more of shoreline stabilization with river rock and boulders.",
+      "milestones": [
+        {
+          "date": "2024-10-31",
+          "detail": "Consultation opened."
+        },
+        {
+          "date": "2024-11-30",
+          "detail": "Comments closed."
+        }
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89020?culture=en-CA"
+      ],
+      "limitations": "Direct URL failed; substantive official indexed record retrieved.",
+      "disposition": "Exclude from commercial publication."
+    },
+    {
+      "owner": "External proponent",
+      "authority": "Parks Canada",
+      "baseline_status": "In progress",
+      "retrieved_registry_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "regulatory_contact": "trentsevern@pc.gc.ca; 705-750-4900 (regulatory inquiries only)",
+      "procurement": "No matching current tender, award, budget or physical completion established. Not a verified open opportunity.",
+      "iaac_id": "88566",
+      "name": "Katchewanooka Lake private dredging and launch ramp",
+      "location": "Katchewanooka Lake, Ontario",
+      "priority": "LOW_VALUE_PRIVATE_WORKS",
+      "baseline_updated_at": "2024-05-21",
+      "scope": "Dredge 28.1 m2, install 39.1 m2 launch ramp, aggregate, excavation, offsite material disposal.",
+      "milestones": [
+        {
+          "date": "2024-05-21",
+          "detail": "Consultation opened."
+        },
+        {
+          "date": "2024-06-20",
+          "detail": "Comments closed."
+        }
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88566?culture=en-CA"
+      ],
+      "limitations": "Direct URL failed; substantive official indexed record retrieved.",
+      "disposition": "Exclude from commercial publication."
+    }
+  ]
+}
