@@ -722,6 +722,16 @@
         "lifecycle:LC-352": "e13a40abaeb55c282fd1c17d08b31cbbd330e685df46f4218ffe35583b930d75",
         "lifecycle:LC-353": "99614ba8bc92999af90768a3a30b28d48e1cbf9e22f5337221da6f0ac7042798"
       }
+    },
+    {
+      "snapshot": "release-2026-12-13-iaac-seventh-three",
+      "archive_approved_on": "2026-12-13",
+      "archive_reviewer": "Operator authorized source-reviewed public project release",
+      "record_digests": {
+        "lifecycle:LC-354": "407a713cc2fa831d2f2dcbc806fc99f0202d2d969ca2794a069cd8774df86cef",
+        "lifecycle:LC-355": "883db29317012dae48a9f39714e0faf7a4d0b94531ec2ccbce94eec09f4bf461",
+        "lifecycle:LC-356": "5817acac6a14ce3b43cd980978f1bfaba29c288e600709adbdadf47db8b6cef4"
+      }
     }
   ],
   "revoked_record_ids": []
