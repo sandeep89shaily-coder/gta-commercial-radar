@@ -33,7 +33,7 @@ jobs:
           python -m unittest discover -s tests -p test_company_wikidata.py
       - name: Extract complete lifecycle review queue
         run: |
-          python gta_lifecycle_organization_registry.py --results "${RUNNER_TEMP}/company-review"
+          python gta_lifecycle_organization_registry.py --results "${RUNNER_TEMP}/company-review" --directory-live
           python -c 'import json, os, pathlib; r=json.loads((pathlib.Path(os.environ["RUNNER_TEMP"])/"company-review"/"COMPANY_ORGANIZATION_REVIEW.json").read_text()); print(json.dumps(r["counts"], indent=2)); assert r["counts"]["documents"] > 0; assert r["counts"]["registered_projects"] > 0; assert r["status"] == "REVIEW_ONLY_NOT_APPROVED_FOR_FETCH"'
       - name: Enumerate unresolved document identities
         run: |
