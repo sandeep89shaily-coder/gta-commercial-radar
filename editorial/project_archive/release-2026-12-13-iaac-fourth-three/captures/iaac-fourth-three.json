@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-13",
+  "method": "Original factual paraphrases from publicly accessible owner and federal records; no reproduced documents or graphics.",
+  "observations": [
+    {
+      "record_id": "lifecycle:LC-345",
+      "source_url": "https://peelregion.ca/construction/project-16-2291-november-1-2022-update",
+      "source_date": "2022-11-01",
+      "reviewed_factual_summary": "Tunneled sanitary trunk sewer to improve wastewater conveyance. Peel identifies two construction contracts, a 2,400 mm pipe and four access points in its described corridor. McNally Construction Inc. is named for contract 1; contract 2 commenced in November 2022.",
+      "limitation": "Owner page does not establish present completion or open residual packages. IAAC reference 81552 was identified in prior research; direct registry retrieval failed during this review. No current project budget asserted.",
+      "additional_source_url": "https://peelregion.ca/construction/project-16-2291",
+      "timeline": "November 2020: contract 1 commenced; McNally named by owner. November 2022: contract 2 commenced. Prior research linked IAAC 81552 to an airport-land connection shaft; direct registry unavailable today. Completion status must be checked with Peel."
+    },
+    {
+      "record_id": "lifecycle:LC-346",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/89564",
+      "source_date": "2025-07-11",
+      "reviewed_factual_summary": "Proposed West Wharf regrading and paving, replacement drainage network and harbour outfall, oil/grit separation, lighting and communications upgrades, plus relocated gated vehicle access. Registry consultation closed July 11, 2025; assessment remains in progress on the retrieved page.",
+      "limitation": "No current matching tender, award, construction date or capital budget established. General HOPA procurement portal is not evidence that this project has an open bid.",
+      "additional_source_url": "https://www.hopaports.ca/tenders/",
+      "timeline": "June 12, 2025: consultation notice. July 11: comments closed. Retrieved registry page continues to list assessment in progress; subsequent decision not established."
+    },
+    {
+      "record_id": "lifecycle:LC-347",
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/contract-history/cw2334315-000",
+      "source_date": "2023-12-18",
+      "reviewed_factual_summary": "Proposed sediment risk management across roughly 177 ha of harbour, including selective dredging, caps, monitored natural recovery and shoreline rehabilitation. CanadaBuys confirms engineering design contract CW2334315 to WSP Canada Inc. (standardized name WSP Canada Group Limited), total CAD 2,654,400.28 including amendments, expiry December 31, 2030.",
+      "limitation": "Engineering contract value is not total project capital cost or an available order. Registry remains in progress; current construction tender or schedule unverified.",
+      "additional_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/83878",
+      "timeline": "Registry identifies planning and consultation; historical implementation target of 2025 is not a verified start. December 18, 2023: WSP engineering contract award. Current contract history shows CAD 2,654,400.28 including amendments, of which CAD 2,257,231.50 is shown as amendment value. December 31, 2030: contract expiry. Assessment remains in progress."
+    }
+  ]
+}
