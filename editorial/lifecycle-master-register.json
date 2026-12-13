@@ -5,16 +5,16 @@
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 116,
-    "consolidated_register": 347,
+    "added_project_identities": 119,
+    "consolidated_register": 350,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 347,
+    "projects_with_linked_public_records": 350,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 386,
+    "unique_public_records": 389,
     "dispositions": {
       "linked_existing_project": 232,
       "procurement_record_not_counted": 35,
-      "new_project_identity": 116,
+      "new_project_identity": 119,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -3143,6 +3143,33 @@
       "public_record_ids": [
         "lifecycle:LC-347"
       ]
+    },
+    {
+      "id": "LC-348",
+      "name": "Evergreen Hospice — Evergreen residential hospice",
+      "location": "Markham",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-348"
+      ]
+    },
+    {
+      "id": "LC-349",
+      "name": "Bearskin Lake First Nation — Micro subdivision development",
+      "location": "Bearskin Lake First Nation",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-349"
+      ]
+    },
+    {
+      "id": "LC-350",
+      "name": "Ojibways of Onigaming First Nation — Mikinaak Community Youth Cultural Centre",
+      "location": "Nestor Falls",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-350"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -5038,6 +5065,21 @@
       "status": "new_project_identity",
       "project_id": "LC-347",
       "basis": "Official source 83878 / CW2334315; accessible-register review; private aliases unavailable."
+    },
+    "lifecycle:LC-348": {
+      "status": "new_project_identity",
+      "project_id": "LC-348",
+      "basis": "Official IAAC 89692 / 90824; accessible register review; private aliases unavailable."
+    },
+    "lifecycle:LC-349": {
+      "status": "new_project_identity",
+      "project_id": "LC-349",
+      "basis": "Official IAAC 90611; accessible register review; private aliases unavailable."
+    },
+    "lifecycle:LC-350": {
+      "status": "new_project_identity",
+      "project_id": "LC-350",
+      "basis": "Official IAAC 90301; accessible register review; private aliases unavailable."
     }
   }
 }
