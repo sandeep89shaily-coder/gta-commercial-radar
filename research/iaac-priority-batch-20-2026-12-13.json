@@ -1,0 +1,134 @@
+{
+  "review_date": "2026-12-13",
+  "scope": "Five additional primary IDs selected from actual uploaded CSV excluding prior primary and related IDs. Cumulative reported 100 primary and 91/209 in-progress (previous audited counts plus five).",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "No new lifecycle IDs; full register reconciliation pending.",
+  "records": [
+    {
+      "iaac_id": "89849",
+      "name": "Cogeco AHSIP Lambton 28 fibre installation",
+      "owner": "Cogeco Communications",
+      "location": "Walpole Island First Nation",
+      "baseline_updated_at": "2025-08-26",
+      "priority": "CONSTRUCTION_MONITOR",
+      "milestones": [
+        {
+          "date": "2026-02-23",
+          "detail": "CIB favourable environmental determination despite in-progress registry label."
+        }
+      ],
+      "scope": "Last-mile EPON broadband network for approximately 789 households. Potential fibre cable, conduit, network equipment and installation.",
+      "procurement": "CIB lists broader Ontario AHSIP program under construction, $38m investment and ~11500 households; not a project-specific Walpole budget or verified local construction status. No open package confirmed.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89849",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?projDocs=89849",
+        "https://cib-bic.ca/en/projects/digital-infrastructure-and-ai/cogeco-ahsip/"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "80528",
+      "name": "Burleigh Falls Dam Replacement",
+      "owner": "Parks Canada",
+      "baseline_updated_at": "2020-10-09",
+      "priority": "DEFERRED_REPLACEMENT_MAINTENANCE_TRACKING",
+      "milestones": [
+        {
+          "date": "2020-09-12",
+          "detail": "Assessment consultation closed."
+        },
+        {
+          "date": "2021-07-23",
+          "detail": "Parks Canada deferred replacement until further notice."
+        },
+        {
+          "date": "2026-01-06",
+          "detail": "Mariposa Electric Ltd awarded electrical services contract 45484473, CAD 44974, delivery March 31."
+        }
+      ],
+      "scope": "Proposed complete dam replacement and demolition, cofferdams and access works. Subsequent emergency repair contract identifies Bronte Construction; distinct from full replacement.",
+      "procurement": "Replacement resumption not established. Historical repairs and electrical contract awarded.",
+      "regulatory_contact": "trentsevern@pc.gc.ca; 705-750-4900",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80528",
+        "https://parks.canada.ca/lhn-nhs/on/trentsevern/visit/infrastructure/comte-peterborough-county/burleigh-falls",
+        "https://canadabuys.canada.ca/en/tender-opportunities/contract-history/cw2312097-000",
+        "https://search.open.canada.ca/contracts/record/pc,C-2025-2026-Q4-00222"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "87150",
+      "name": "Cave Creek Collector Sewer relocation phase 1",
+      "owner": "City of Ottawa / NCC",
+      "baseline_updated_at": "2023-12-11",
+      "priority": "HIGH_AWARD_TRACKING",
+      "milestones": [
+        {
+          "date": "2024-01-09",
+          "detail": "Consultation closed."
+        },
+        {
+          "date": "2025-12-11",
+          "detail": "ConstructConnect qualification listing updated, post-bid; question deadline shown September 11 2024."
+        }
+      ],
+      "scope": "Approximately 450 m collector sewer relocation along Albert Street; related streetscaping, drainage, road and cycling improvements. Phase 2 originally targeted approximately 2026; actual commissioning not verified.",
+      "procurement": "CP000511 contractor qualification reported post-bid. Final award and construction stage not established; do not use trade listing $500k as whole project budget.",
+      "regulatory_contact": "IA-EI@ncc-ccn.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/87150",
+        "https://projects.constructconnect.com/details/6795858-rfq-contractor-iwsd-is-dcmb-cp000511-albert-street-streetscaping-and-cave-creek-collector-sewer%26find_loc%3D-K6A-3B9"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "88883",
+      "name": "Joyceville Institution Fire Protection System Upgrade",
+      "owner": "Correctional Service Canada",
+      "baseline_updated_at": "2024-09-09",
+      "priority": "EQUIPMENT_STATUS_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2024-10-09",
+          "detail": "Public consultation closed; no later determination verified."
+        }
+      ],
+      "scope": "New pumphouse, reservoir and domestic water piping; fire pump and fire watermain upgrades; decommission drinking water wells.",
+      "procurement": "No exact matching current tender or award verified. Older Millhaven/Joyceville fire system procurement and separate low-level intake assessment not conflated.",
+      "regulatory_contact": "NHQ.Impact.Assessment.Act-Loi.sur.lEvaluation.dImpact.AC@csc-scc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88883"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "89504",
+      "name": "Squirrel Island Range Towers Replacement",
+      "owner": "Canadian Coast Guard",
+      "baseline_updated_at": "2025-05-01",
+      "priority": "AWARD_TRACKING",
+      "milestones": [
+        {
+          "date": "2025-08-27",
+          "detail": "CanadaBuys index shows elapsed closing date for tower replacement tender."
+        }
+      ],
+      "scope": "Replacement of two steel marine navigation towers, piled concrete foundations, erosion protection and environmental remediation.",
+      "procurement": "Official tender index confirms historical solicitation; award and actual construction unverified. Registry currently gives inconsistent assessment type and start date relative to Ontario location and baseline, retain discrepancy.",
+      "regulatory_contact": "Devin.Sybenga@dfo-mpo.gc.ca; 519-331-1659",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89504",
+        "https://canadabuys.canada.ca/en/tender-opportunities?current_tab=c&words=Squirrel+Inc",
+        "https://bidsnear.com/canada/tenders/squirrel-island-tower-replacement-cb-214-4180100/"
+      ],
+      "baseline_status": "In progress",
+      "open_package_verified": false
+    }
+  ]
+}
