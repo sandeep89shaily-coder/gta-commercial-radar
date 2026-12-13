@@ -1,0 +1,115 @@
+"""Build an uncapped, review-only organization worklist from the lifecycle corpus."""
+from __future__ import annotations
+import argparse
+import datetime as dt
+import json
+import re
+import sys
+from pathlib import Path
+from urllib.parse import urlparse
+
+ROOT = Path(__file__).resolve().parent
+PLACEHOLDERS = {"unknown", "not confirmed", "tenant/operator not confirmed", "not identified", "not disclosed", "n/a", "none"}
+ROLE = re.compile(r"^\s*[-*]?\s*(?:\*\*)?(owner(?:/proponent)?|proponent|operator|(?:prime |general )?contractor|consultant|supplier|equipment supplier|project owner|engineering consultant)\s*(?:\*\*)?\s*:\s*(?:\*\*)?\s*(.+)$", re.I)
+URL = re.compile(r"https?://[^\s<>\"')\]]+")
+
+def key(name):
+    return " ".join(str(name).casefold().split())
+
+def clean(value):
+    return " ".join(str(value or "").strip(" *").split())
+
+def links(value):
+    return sorted({x.rstrip(".,;") for x in URL.findall(value or "") if urlparse(x).hostname})
+
+def build(master, briefs, dossiers):
+    candidates, documents = {}, []
+    crosswalk = master.get("public_record_crosswalk", {})
+    def add(name, role, doc):
+        name = clean(name)
+        k = key(name)
+        if not k or k in PLACEHOLDERS:
+            return
+        item = candidates.setdefault(k, {"name":name,"identity_status":"REVIEW_REQUIRED",
+            "official_website":None,"career_endpoint":None,"access_status":"PENDING_VERIFICATION",
+            "project_ids":set(),"document_ids":set(),"reported_roles":set()})
+        item["document_ids"].add(doc["id"])
+        if doc.get("project_id"):
+            item["project_ids"].add(doc["project_id"])
+        item["reported_roles"].add(role)
+        doc["organization_candidates"].append(name)
+    for row in briefs:
+        rid = row["id"]
+        doc = {"id":"brief:"+rid,"project_id":crosswalk.get(rid,{}).get("project_id"),
+               "title":row.get("title"),"location":row.get("city"),
+               "organization_candidates":[],
+               "evidence_urls":links(" ".join(str(row.get(k) or "") for k in ("source_url","contact_source_url"))),
+               "review_status":"PARTY_AND_SOURCE_REVIEW_REQUIRED"}
+        add(row.get("company"), "reported_company_field", doc)
+        documents.append(doc)
+    for row in dossiers:
+        rid = row["id"]
+        body = row.get("markdown","")
+        doc = {"id":"dossier:"+rid,"project_id":row.get("lc_id") or crosswalk.get(row.get("record_id"),{}).get("project_id"),
+               "title":row.get("title"),"organization_candidates":[],"evidence_urls":links(body),
+               "review_status":"FULL_DOSSIER_PARTY_REVIEW_REQUIRED"}
+        for line in body.splitlines():
+            match = ROLE.match(line)
+            if match:
+                # Keep exact role text for human resolution, not speculative split/merges.
+                add(match.group(2), match.group(1).casefold(), doc)
+        documents.append(doc)
+    linked = {d["project_id"] for d in documents if d.get("project_id")}
+    project_review = [{"id":p["id"],"label":p["name"],"location":p.get("location"),
+                       "public_record_ids":p.get("public_record_ids",[]),
+                       "has_extracted_document_link":p["id"] in linked,
+                       "status":"REVIEW_REQUIRED"} for p in master["projects"]]
+    for item in candidates.values():
+        for field in ("project_ids","document_ids","reported_roles"):
+            item[field] = sorted(item[field])
+    for doc in documents:
+        doc["organization_candidates"] = sorted(set(doc["organization_candidates"]))
+    return {"status":"REVIEW_ONLY_NOT_APPROVED_FOR_FETCH",
+            "counts":{"registered_projects":len(project_review),"briefs":len(briefs),
+                      "dossiers":len(dossiers),"documents":len(documents),
+                      "candidate_labels":len(candidates),
+                      "documents_without_candidate":sum(not d["organization_candidates"] for d in documents),
+                      "projects_without_extracted_document_link":len(project_review)-len({p["id"] for p in project_review}&linked),
+                      "verified_official_domains":0,"verified_career_endpoints":0},
+            "organizations":sorted(candidates.values(),key=lambda r:key(r["name"])),
+            "documents":documents,"project_review":project_review,
+            "limitations":["Exact normalized labels are not verified corporate identities.",
+                "Role prose and tables still require review; project titles are not presumed company names.",
+                "Evidence URLs may belong to regulators, press or other third parties; never auto-approve.",
+                "No automated scraping permissions inferred. No unrelated employer expansion."]}
+
+def extract(root=ROOT, today=None):
+    # Reuse the same publication/archive rules as the lifecycle website.
+    root = Path(root)
+    sys.path.insert(0,str(root/"website"))
+    from project_archive import project_rows
+    from detailed_dossiers import load_dossiers
+    from build_seo_pages import lifecycle_items
+    today = today or dt.date.today()
+    feed = json.loads((root/"website/data/opportunities.json").read_text(encoding="utf-8"))
+    master = json.loads((root/"editorial/lifecycle-master-register.json").read_text(encoding="utf-8"))
+    rows = lifecycle_items(project_rows(feed,today,root/"editorial/project_archive"))
+    dossiers = load_dossiers(root/"website",linked_root=root/"website",today=today)
+    return build(master,rows,dossiers)
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--results",type=Path,required=True)
+    p.add_argument("--root",type=Path,default=ROOT)
+    args = p.parse_args()
+    report = extract(args.root)
+    args.results.mkdir(parents=True,exist_ok=True)
+    path = args.results/"COMPANY_ORGANIZATION_REVIEW.json"
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(report,indent=2,ensure_ascii=False),encoding="utf-8")
+    tmp.replace(path)
+    print(json.dumps(report["counts"]))
+    return 0
+
+if __name__ == "__main__":
+    raise SystemExit(main())
