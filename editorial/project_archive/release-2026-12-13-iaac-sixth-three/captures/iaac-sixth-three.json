@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-13",
+  "method": "Original factual paraphrases of the three official registry pages retrieved December 13, 2026. No source documents or graphics reproduced.",
+  "observations": [
+    {
+      "record_id": "lifecycle:LC-351",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90191",
+      "source_date": "2026-01-30",
+      "reviewed_factual_summary": "Proposed deck and approach repairs, concrete rehabilitation, steel recoating, lighting changes and utility relocations. Federal assessment concerns approximately 3,300 m2 of temporary staging on NCC lands, not the entire municipal bridge contract.",
+      "limitation": "No construction award, budget or currently open bid verified. Registry remains in progress; planned winter 2026 start depends on Stage 2 LRT completion, and summer 2029 finish is a target.",
+      "timeline": "January 30, 2026: NCC environmental notice; March 1: comment deadline. Design was expected to finish fall 2026. Construction timing remains conditional. Registry still lists assessment in progress."
+    },
+    {
+      "record_id": "lifecycle:LC-352",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90209",
+      "source_date": "2026-03-07",
+      "reviewed_factual_summary": "Approximately 2.8 km of drainage rehabilitation, new culverts at Legget Drive, NCC pathway and rail corridor, trenchless installation at the railway, channel reshaping, erosion protection, tile outlet restoration and habitat improvements.",
+      "limitation": "No final federal determination, SARA permit, current construction start, capital budget or open bid verified. Proposed start after July 15, 2026 was conditional.",
+      "timeline": "December 2, 2025: species-at-risk permit application submitted. February 5, 2026: consultation document. March 7: public comments closed. Proposed works anticipated three to six months after conditional start; actual progress not established."
+    },
+    {
+      "record_id": "lifecycle:LC-353",
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/87150",
+      "source_date": "2024-01-09",
+      "reviewed_factual_summary": "Approximately 450 m of collector sewer reconstruction along Albert Street coordinated with municipal streetscaping. NCC contributes to the City-led project. Phase 1 is the assessed scope; separate phase 2 west of City Centre Avenue was anticipated around 2026.",
+      "limitation": "Registry still lists phase 1 assessment in progress. Historic 2024 and 2026 targets do not prove actual construction or commissioning. No current open tender, award or budget established.",
+      "timeline": "December 11, 2023: federal consultation notice. January 9, 2024: comments closed. Historic plan anticipated phase 1 in 2024, streetscaping in 2025 and phase 2 commissioning around 2026. Actual dates unverified."
+    }
+  ]
+}
