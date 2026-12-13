@@ -939,5 +939,315 @@
   "zuccarini": {
     "checked": "2026-12-13",
     "rows": []
+  },
+  "abic manufacturing": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "acciona infrastructure canada": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "actlabs": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "agnico eagle": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "als": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "amick": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "amico major projects": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "architecture49": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "atkinsréalis": {
+    "checked": "2026-12-13",
+    "rows": [
+      {
+        "name": "AtkinsRéalis",
+        "website": "https://www.atkinsrealis.com/",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q944608",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      }
+    ]
+  },
+  "ausenco engineering canada": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "avion technologies": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "b braun": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "b+h": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "baldassarra": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "bdc capital": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "bear creek gold": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "bioora": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "bluewater environmental": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "canada nickel company": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "chemetics": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "crh canada": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "dan patrie exploration": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "deloyde": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "dmt": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "dow": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "dra americas": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "ds consultants": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "ecometrix": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "evergreen hospice": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "fcc canada": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "first majestic": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "fladgate exploration consulting": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "fox river resources": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "freight farms": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "g2s": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "gfl": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "graham brothers": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "habitat gta": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "herrenknecht": {
+    "checked": "2026-12-13",
+    "rows": [
+      {
+        "name": "Herrenknecht",
+        "website": "https://www.herrenknecht.com/de/",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q552697",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      },
+      {
+        "name": "Herrenknecht",
+        "website": "https://www.herrenknecht.com/en/",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q552697",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      }
+    ]
+  },
+  "iamgold": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "ibi group": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "jackson electric": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "jesa": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "jubilant draximage": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "king paving": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "lafarge canada": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "lcp quarry": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "lonza": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "macaulay shiomi howson": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "macquarie": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "mcw custom energy solutions": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "mgac": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "norcat": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "noventa": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "quasar": {
+    "checked": "2026-12-13",
+    "rows": [
+      {
+        "name": "Quasar",
+        "website": "https://quasar4.com/en",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q60835226",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      }
+    ]
+  },
+  "s. llewellyn": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "schneider electric": {
+    "checked": "2026-12-13",
+    "rows": [
+      {
+        "name": "Schneider Electric",
+        "website": "https://www.se.com",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q49053",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      },
+      {
+        "name": "Schneider Electric",
+        "website": "https://www.se.com/es/es/",
+        "careers": null,
+        "evidence": "https://www.wikidata.org/wiki/Q29124002",
+        "status": "DIRECTORY_ASSERTION_NOT_IDENTITY_PROOF"
+      }
+    ]
+  },
+  "stormcon": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "strabag": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "sumitomo metal mining": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "times group": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "tlg inc o/a trenchline & roads": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "vive crop protection": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "wsp canada": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "zehr": {
+    "checked": "2026-12-13",
+    "rows": []
+  },
+  "zgemi inc.": {
+    "checked": "2026-12-13",
+    "rows": []
   }
 }
