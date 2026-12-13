@@ -1,0 +1,83 @@
+{
+  "reviewed_on": "2026-12-13",
+  "publication": false,
+  "source_audit": [
+    {
+      "id": "MPO_REFERRALS",
+      "catalogue": "https://open.canada.ca/data/en/dataset/8f387c74-a5d9-46ec-9aff-32bc8e0ff3b1",
+      "csv": "https://ftp.maps.canada.ca/pub/nrcan_rncan/Economic-development_Developpement-economique/Projects_Referred_to_MPO-Projets_Referes_au_BGP/projects_referred_to_mpo_en.csv",
+      "official_current_list": "https://www.canada.ca/en/privy-council/major-projects-office/projects/national.html",
+      "status": "MANUAL_OFFICIAL_LIST_VALIDATED_CSV_UNRETRIEVED",
+      "notes": "Referral is not construction authorization, funding or supplier contract."
+    },
+    {
+      "id": "NRCan_MPI",
+      "catalogue": "https://open.canada.ca/data/en/dataset/f5f2db55-31e4-42fb-8c73-23e1c44de9b2",
+      "xlsx": "https://ftp.maps.canada.ca/pub/nrcan_rncan/Natural-resources_Ressources-naturelles/major_projects_inventory/MPI_2025_Active_Projects_en.xlsx",
+      "catalogue_updated": "2026-04-17",
+      "status": "ANNUAL_BASELINE_RECONCILIATION_NOT_DAILY_NEWS"
+    },
+    {
+      "id": "NRCAN_RD_AND_D",
+      "url": "https://natural-resources.canada.ca/funding-partnerships/current-investments",
+      "status": "MANUAL_SOURCE_CANDIDATE_ACCESS_CHALLENGE",
+      "notes": "Publisher table lists lead, location, funding, value, status and announced dates. No access challenge bypass."
+    },
+    {
+      "id": "AGNICO_IR",
+      "directory": "https://agnicoeagle.com/English/news-and-media/media-resources/rss-feeds/default.aspx",
+      "rss": "https://agnicoeagle.com/rss/pressrelease.aspx",
+      "rights": "https://www.agnicoeagle.com/English/contact-us/terms-of-use/default.aspx",
+      "enabled": false,
+      "status": "PERMISSION_HOLD",
+      "notes": "Publisher offers RSS for reader subscriptions but website terms restrict copying/redistribution; XML not fetched. Continue SEC EDGAR lane."
+    },
+    {
+      "id": "INVEST_ONTARIO_ROUNDUP",
+      "url": "https://www.investontario.ca/ontario-investment-roundup",
+      "subscription": "https://www.investontario.ca/subscribe",
+      "contact": "info@InvestOntario.ca",
+      "status": "MANUAL_REVIEW_OR_OPT_IN_EMAIL",
+      "notes": "No signup performed; no verified automated feed."
+    }
+  ],
+  "records": [
+    {
+      "project_id": "LC-190",
+      "name": "Crawford Project",
+      "proponent": "Canada Nickel Company",
+      "location": "Timmins, Ontario",
+      "registry_location": "42 km north of Timmins",
+      "source_url": "https://www.canada.ca/en/privy-council/major-projects-office/projects/national.html",
+      "observation_date": "2026-12-13",
+      "observation": "MPO_REFERRED_PROJECT_LIST",
+      "new_event_date_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "project_id": "LC-165",
+      "name": "Darlington New Nuclear Project",
+      "proponent": "Ontario Power Generation",
+      "location": "Bowmanville, Ontario",
+      "source_url": "https://www.canada.ca/en/privy-council/major-projects-office/projects/national.html",
+      "observation_date": "2026-12-13",
+      "observation": "MPO_REFERRED_PROJECT_LIST",
+      "new_event_date_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    },
+    {
+      "project_id": "LC-194",
+      "name": "Deep Geological Repository",
+      "proponent": "Nuclear Waste Management Organization",
+      "location": "Wabigoon Lake Ojibway Nation and Township of Ignace, Ontario",
+      "source_url": "https://www.canada.ca/en/privy-council/major-projects-office/projects/national.html",
+      "observation_date": "2026-12-13",
+      "observation": "MPO_REFERRED_PROJECT_LIST",
+      "new_event_date_verified": false,
+      "open_supplier_package_verified": false,
+      "publication": false
+    }
+  ]
+}
