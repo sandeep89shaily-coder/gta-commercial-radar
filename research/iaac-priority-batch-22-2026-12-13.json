@@ -1,0 +1,185 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 22,
+  "scope": "Five additional IDs selected from original Ontario CSV, excluding prior primary IDs including batch 21. 110 primary IDs total, 101 of 209 original in-progress IDs reviewed; 108 remaining. Baseline denominator frozen.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "Toronto 83034 and 82846 share site; separate assessments not necessarily separate contracts. No lifecycle identity assigned. Private alias checks pending.",
+  "records": [
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "90664",
+      "name": "Cecil and Wilma Graham Park public boat launch",
+      "owner": "City of Kingston",
+      "location": "201 Aragon Road, Kingston",
+      "baseline_updated_at": "2026-07-24",
+      "priority": "PRIORITY_COMMERCIAL_REVIEW",
+      "scope": "Proposed 8 x 23 m precast concrete launch, total in-water footprint about 416 m2; floating dock 3 x 22 m; headwall, driveway, gravel parking, paths and picnic area.",
+      "milestones": [
+        {
+          "date": "2024",
+          "detail": "Earlier public engagement planned 2026 construction."
+        },
+        {
+          "date": "2026-02-06",
+          "detail": "City refined design page identifies conditional 2027 construction."
+        },
+        {
+          "date": "2026-08-23",
+          "detail": "Parks Canada public comment period closed; determination not verified."
+        },
+        {
+          "date": "2026-11-20",
+          "detail": "City park portfolio lists basic impact assessment stage, anticipated 2027 completion."
+        }
+      ],
+      "procurement": "City uses Biddingo; no exact live notice or award verified. Monitor precast, dock, marine construction, earthwork and landscaping packages; budget and permit approval outstanding.",
+      "regulatory_contact": "rideau@pc.gc.ca; 613-283-5170",
+      "supplier_contact": "procurement@cityofkingston.ca (general municipal procurement)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90664",
+        "https://getinvolved.cityofkingston.ca/cecil-and-wilma-graham-park-improvements?tool=survey_tool",
+        "https://getinvolved.cityofkingston.ca/parks-and-outdoor-recreation-projects",
+        "https://www.cityofkingston.ca/council-and-city-administration/procurement/"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "90653",
+      "name": "MBQ Flood Impacted Property Rehabilitation",
+      "owner": "Mohawks of the Bay of Quinte; ISC registry proponent",
+      "location": "Tyendinaga Mohawk Territory",
+      "baseline_updated_at": "2026-07-20",
+      "priority": "PRIORITY_COMMERCIAL_REVIEW",
+      "scope": "Rehabilitation of flood-affected residential properties with shoreline and in-water work, potentially subject to species-at-risk constraints. Quantities and engineering specifications not available.",
+      "milestones": [
+        {
+          "date": "2026-10-01",
+          "detail": "Retrieved project page gives assessment start date, later than frozen baseline updated date; preserve discrepancy."
+        },
+        {
+          "date": "2026-12-07",
+          "detail": "Newer official registry index lists assessment completed; older project page says under assessment. Exact decision and conditions not retrieved."
+        }
+      ],
+      "procurement": "No matching open bid, award or budget verified. Community infrastructure portal has other water and shoreline programs; do not conflate with this assessment. Potential civil, shoreline and residential restoration work.",
+      "regulatory_contact": "Brian Studer, ISC: Brian.Studer@sac-isc.gc.ca; 647-391-5686",
+      "supplier_contact": "reception@mbq-tmt.org (general office, not purchasing authority)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90653",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?showMap=trueandsearch%3Dhydroelectric",
+        "https://mbq-tmt.org/community-infrastructure/current-projects/",
+        "https://mbq-tmt.org/"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "83034",
+      "name": "Asphalt removal and replacement, 4905 Dufferin Street",
+      "owner": "Public Services and Procurement Canada",
+      "location": "Toronto",
+      "baseline_updated_at": "2026-07-17",
+      "priority": "HISTORICAL_AWARD_TRACKING",
+      "scope": "Approximately 19,481 m2 full-depth asphalt rehabilitation, grading, compaction, curb and island replacement and widened paved entrance.",
+      "milestones": [
+        {
+          "date": "2021-09-22",
+          "detail": "Original assessment start. Retrieved registry still in progress; no decision or construction completion established."
+        }
+      ],
+      "procurement": "C. Valley lists a CAD 280,000 paving job at same address in 2008; it predates assessment and is NOT its award or budget. Separate structural concrete works listed in 2024, not matching asphalt. No current matching open notice or award verified. Same site as 82846; possible overlap, not proven.",
+      "regulatory_contact": "PWGSC.ONTECMP-LVEE.TPSGC@tpsgc-pwgsc.gc.ca",
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "related_assessment_ids": [
+        "82846"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83034",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83034/document/141403?culture=en-CA",
+        "https://cvalley.ca/projects/",
+        "https://projects.constructconnect.com/details/6729815-structural-concrete-repairs%26find_loc%3D-M3H-5T4"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "82846",
+      "name": "Re-leveling of Interlock Stone Pavers",
+      "owner": "Public Services and Procurement Canada",
+      "location": "4905 Dufferin Street, Toronto",
+      "baseline_updated_at": "2026-07-17",
+      "priority": "MAINTENANCE_MONITOR",
+      "scope": "Inspect and re-level at least 100 m2 of paving and adjacent curbing; fill low areas, correct grades and drainage. Scope distinct from asphalt but site shared.",
+      "milestones": [
+        {
+          "date": "2021-07-28",
+          "detail": "Public notice. Retrieved registry still lists in progress; present physical condition and completion unknown."
+        }
+      ],
+      "procurement": "No matching current solicitation or award identified. Do not add to asphalt area or assume separate contracts; check property-level work orders and maintenance procurement.",
+      "regulatory_contact": "PWGSC.ONTECMP-LVEE.TPSGC@tpsgc-pwgsc.gc.ca",
+      "supplier_route": "https://canadabuys.canada.ca/en/tender-opportunities",
+      "related_assessment_ids": [
+        "83034"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/82846",
+        "https://canadabuys.canada.ca/en/tender-opportunities"
+      ]
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "publication": false,
+      "new_project_id": null,
+      "iaac_id": "83524",
+      "name": "Foundation Rehabilitation",
+      "owner": "Public Services and Procurement Canada",
+      "location": "19 Lisgar Street, Sudbury",
+      "baseline_updated_at": "2026-07-17",
+      "priority": "HISTORICAL_AWARD_TRACKING",
+      "scope": "Foundation water ingress repair, interior and exterior concrete remediation, excavation and impacted soil/groundwater mitigation. BGIS advisory describes localized concrete repair and crack injection, reinstatement of interior finishes.",
+      "milestones": [
+        {
+          "date": "2022-04-08",
+          "detail": "IAAC notice."
+        },
+        {
+          "date": "2022-05-09",
+          "detail": "Public comments closed; current retrieved registry in progress."
+        },
+        {
+          "date": "2022-09-28",
+          "detail": "BGIS formal advance procurement notice GOC2208006-NPP-2, ref 0000233106."
+        },
+        {
+          "date": "2022-10-26",
+          "detail": "Advance notice closed, not a tender submission deadline."
+        },
+        {
+          "date": "2022-11-01",
+          "detail": "Industry listing for subsequent foundation solicitation gives question deadline; award not verified."
+        }
+      ],
+      "procurement": "Original indexed BGIS/MERX advisory is closed, explicitly not a call for tenders. Direct page retrieval failed but indexed notice supplies details. No award or open package verified. Separate cooling and cladding works not part of this foundation contract.",
+      "regulatory_contact": "PWGSC.ONTECMP-LVEE.TPSGC@tpsgc-pwgsc.gc.ca",
+      "historical_procurement_contact": "Thilothamy Mohanakanthan, 647-232-5912, Thilothamy.Mohanakanthan@bgis.com; 2022 notice only, current role unverified",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83524",
+        "https://www.bgis.merx.com/public/solicitations/2307944203/abstract?origin=0",
+        "https://projects.constructconnect.com/details/6014551-foundation-rehabilitation%26find_loc%3DON-P3E-3L3"
+      ]
+    }
+  ]
+}
