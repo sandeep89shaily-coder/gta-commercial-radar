@@ -453,3 +453,8 @@ EXAS,healthcare_pharma,CANDIDATE,UNVERIFIED,Resolve SEC ticker/CIK and confirm O
 HCA,healthcare_pharma,CANDIDATE,UNVERIFIED,Resolve SEC ticker/CIK and confirm Ontario facility or project before verification
 UHS,healthcare_pharma,CANDIDATE,UNVERIFIED,Resolve SEC ticker/CIK and confirm Ontario facility or project before verification
 THC,healthcare_pharma,CANDIDATE,UNVERIFIED,Resolve SEC ticker/CIK and confirm Ontario facility or project before verification
+FFMGF,mining_metals,SEC_CIK_VERIFIED,UNVERIFIED,Confirm Ontario asset or project and current disclosure before publication
+MINE,mining_metals,SEC_CIK_VERIFIED,UNVERIFIED,Confirm Ontario asset or project and current disclosure before publication
+ELBM,mining_metals,SEC_CIK_VERIFIED,UNVERIFIED,Confirm Ontario asset or project and current disclosure before publication
+DNN,mining_metals,SEC_CIK_VERIFIED,UNVERIFIED,Confirm Ontario asset or project and current disclosure before publication
+MUX,mining_metals,SEC_CIK_VERIFIED,UNVERIFIED,Confirm Ontario asset or project and current disclosure before publication

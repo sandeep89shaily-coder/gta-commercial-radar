@@ -29,7 +29,7 @@ def match_signal(row,projects):
             continue
         candidates.append({"project_id":p["project_id"],"project_name":p["name"],"location":p.get("location"),"same_source_url":source,"specific_location_match":specific,"shared_distinctive_terms":sorted(overlap),"issuer_name_overlap":sorted(issuer_overlap),"qualification":"CANDIDATE_ONLY"})
     candidates.sort(key=lambda m:(-int(m["same_source_url"]),-int(m["specific_location_match"]),-len(m["issuer_name_overlap"]),-len(m["shared_distinctive_terms"]),m["project_id"]))
-    return {"signal_id":row["signal_id"],"company":row.get("company"),"location_mentioned":city,"filing_date":row.get("filing_date"),"source_url":row.get("source_url"),"stage_hint":row.get("stage_hint"),"evidence_excerpt":row.get("evidence_excerpt"),"candidates":candidates,"status":"EXISTING_PROJECT_REVIEW" if candidates else "UNMATCHED_REVIEW_REQUIRED","confirmed_project_id":None,"publication":False,"open_supplier_package_verified":False,"buyer_verified":False}
+    return {"signal_id":row["signal_id"],"company":row.get("company"),"location_mentioned":city,"filing_date":row.get("filing_date"),"source_url":row.get("source_url"),"stage_hint":row.get("stage_hint"),"evidence_excerpt":row.get("evidence_excerpt"),"pdf_page_number":row.get("pdf_page_number"),"candidates":candidates,"status":"EXISTING_PROJECT_REVIEW" if candidates else "UNMATCHED_REVIEW_REQUIRED","confirmed_project_id":None,"publication":False,"open_supplier_package_verified":False,"buyer_verified":False}
 def run(results,projects=None,coverage=None):
     root=Path(results).resolve()
     if root.is_relative_to((ROOT/"website").resolve()):
