@@ -1,0 +1,1530 @@
+{
+  "review_date": "2026-12-13",
+  "status": "PARTIAL_BUILD_DO_NOT_PUBLISH",
+  "records": [
+    {
+      "iaac_id": "85832",
+      "name": "Great Bear Gold Project",
+      "owner": "Kinross Gold Corporation",
+      "location": "Red Lake area",
+      "existing_lifecycle_candidate": "LC-189",
+      "priority": "HIGH",
+      "registry_status": "In progress",
+      "milestones": [
+        {
+          "date": "2026-09-02",
+          "detail": "Detailed federal permitting plan posted."
+        },
+        {
+          "date": "2026-10-28",
+          "detail": "Kinross reported combined exploration declines over 500 m, substantially completed advanced-exploration surface construction and main-project engineering over 55%."
+        }
+      ],
+      "confirmed_package_status": "Mill motors, transformers and power plant generators in manufacturing; camp and administration building contracts awarded as reported Oct 28. Do not advertise these as open packages.",
+      "potential_scope": [
+        "Remaining electrical and mechanical installation",
+        "Underground services",
+        "Process plant integration"
+      ],
+      "supplier_contact": "GreatBearProcurement@kinross.com",
+      "public_project_phone": "807-631-6769",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/85832",
+        "https://www.kinross.com/news-and-investors/news-releases/press-release-details/2026/Kinross-reports-2026-third-quarter-results/default.aspx",
+        "https://greatbear.kinross.com/suppliers",
+        "https://greatbear.kinross.com/contact"
+      ],
+      "batch": 1,
+      "source_dossier": "research/iaac-priority-batch-1-2026-12-13.json"
+    },
+    {
+      "iaac_id": "82960",
+      "name": "Upper Beaver Gold Project",
+      "owner": "Agnico Eagle Mines Limited",
+      "location": "Kirkland Lake area / Dobie",
+      "existing_lifecycle_candidate": null,
+      "priority": "HIGH",
+      "registry_status": "Impact statement phase; extended to 2027-03-27",
+      "milestones": [
+        {
+          "date": "2026-09-30",
+          "detail": "Owner subsequently reported ramp depth 210 m and shaft depth 732 m, with station excavation planned for Q4."
+        },
+        {
+          "date": "2026-11-29",
+          "detail": "Public submission filed on registry; not a regulatory decision."
+        }
+      ],
+      "confirmed_package_status": "No open package verified. Production permitting distinct from current advanced exploration; owner plans standalone 5,000 tpd mine/mill, preliminary 2030 ramp-up.",
+      "potential_scope": [
+        "Mine shaft and underground services",
+        "Ventilation and dewatering",
+        "Mill and materials handling",
+        "Electrical distribution"
+      ],
+      "public_project_phone": "1-833-281-3070",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/82960",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/82960/contributions/id/68156",
+        "https://www.agnicoeagle.com/English/news-and-media/news-releases/news-details/2026/AGNICO-EAGLE-REPORTS-THIRD-QUARTER-2026-RESULTS---STRONG-FREE-CASH-FLOW-GENERATION-DRIVEN-BY-SOLID-OPERATIONAL-PERFORMANCE-ON-TRACK-TO-ACHIEVE-2026-PRODUCTION-AND-COST-GUIDANCE/default.aspx",
+        "https://upperbeaver.agnicoeagle.com/opportunities/"
+      ],
+      "batch": 1,
+      "source_dossier": "research/iaac-priority-batch-1-2026-12-13.json"
+    },
+    {
+      "iaac_id": "89803",
+      "name": "Ontario Pumped Storage Hydropower Project",
+      "owner": "TC Energy",
+      "location": "Near Meaford, Ontario",
+      "existing_lifecycle_candidate": null,
+      "priority": "HIGH",
+      "registry_status": "Impact assessment commenced 2026-09-01",
+      "milestones": [
+        {
+          "date": "2026-08-18",
+          "detail": "Worley selected to lead EllisDon and AECOM team for engineering, estimating and readiness."
+        },
+        {
+          "date": "2026-09-01",
+          "detail": "Federal impact assessment commenced."
+        }
+      ],
+      "confirmed_package_status": "Development-phase team selected; not a construction authorization or confirmed equipment order.",
+      "potential_scope": [
+        "Pumped storage civil works",
+        "Pump-turbines and generators",
+        "Electrical systems",
+        "Water conveyance"
+      ],
+      "public_project_email": "energy_storage@tcenergy.com",
+      "public_project_phone": "1-844-551-0055",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89803",
+        "https://iaac-aeic.gc.ca/050/evaluations/document/167752",
+        "https://www.ontariopumpedstorage.com/whats-new/news-stories/2026/2026-08-18-canadian-expertise-to-support-next-stage-of-ontario-pumped-storage-project/",
+        "https://www.ontariopumpedstorage.com/community/business-opportunities/"
+      ],
+      "batch": 1,
+      "source_dossier": "research/iaac-priority-batch-1-2026-12-13.json"
+    },
+    {
+      "iaac_id": "89975",
+      "name": "Wahnapitae First Nation Aggregate Project",
+      "owner": "Wahnapitae First Nation",
+      "location": "Ontario",
+      "existing_lifecycle_candidate": null,
+      "priority": "MONITOR",
+      "registry_status": "In progress; project on federal lands",
+      "milestones": [
+        {
+          "date": "2025-10-31",
+          "detail": "Assessment start; applicant seeks aggregate permit for site already used for aggregate production."
+        }
+      ],
+      "confirmed_package_status": "No new facility, expansion, equipment purchase or tender confirmed.",
+      "potential_scope": [
+        "Check aggregate permit decision before assessing material handling demand"
+      ],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89975"
+      ],
+      "batch": 1,
+      "source_dossier": "research/iaac-priority-batch-1-2026-12-13.json"
+    },
+    {
+      "iaac_id": "84597",
+      "name": "Marmora Clean Energy Hub Project",
+      "owner": "Northland Power and OPG as listed by IAAC; current ownership requires separate reconciliation",
+      "location": "Marmora and Lake",
+      "existing_lifecycle_candidate": null,
+      "priority": "SUSPENDED_MONITOR",
+      "registry_status": "Planning suspended",
+      "milestones": [
+        {
+          "date": "2023-07-14",
+          "detail": "Assessment time limit suspended at proponent request."
+        },
+        {
+          "date": "2024-10-31",
+          "detail": "Suspension reposted under transition provisions."
+        }
+      ],
+      "confirmed_package_status": "No construction authorization or active procurement verified.",
+      "potential_scope": [],
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84597"
+      ],
+      "batch": 1,
+      "source_dossier": "research/iaac-priority-batch-1-2026-12-13.json"
+    },
+    {
+      "iaac_id": "90677",
+      "name": "Hydro One Orléans Area Reinforcement",
+      "owner": "Hydro One Networks Inc.",
+      "location": "Ottawa, Hawthorne to Orléans corridor",
+      "existing_lifecycle_candidate": "LC-180",
+      "priority": "VERY_HIGH_NEAR_TERM",
+      "baseline_updated_at": "2026-07-31",
+      "milestones": [
+        {
+          "date": "2026-10-07",
+          "detail": "NCC found no likely significant adverse environmental effects on federal lands."
+        },
+        {
+          "date": "2026-11-26",
+          "detail": "OEB decision EB-2026-0018 granted leave to construct approximately 10 km of new 115 kV line and associated facilities."
+        }
+      ],
+      "confirmed_scope": "New 115 kV circuit, conversion of existing circuit to 230 kV, poles and steel structures, access and work pads, culvert and watercourse crossing. Registry construction plan early 2027 to end 2029; use final OEB decision for approved line length.",
+      "potential_supplier_scope": [
+        "Transmission structures",
+        "Foundations and civil works",
+        "Line installation",
+        "Heavy equipment"
+      ],
+      "supplier_contact": "SupplierContact@HydroOne.com",
+      "contact_type": "General procurement support, not confirmed package buyer",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90677",
+        "https://www.oeb.ca/node/5791",
+        "https://www.hydroone.com/about/suppliers"
+      ],
+      "batch": 2,
+      "source_dossier": "research/iaac-priority-batch-2-2026-12-13.json"
+    },
+    {
+      "iaac_id": "88771",
+      "name": "Bruce C Nuclear Project",
+      "owner": "Bruce Power",
+      "location": "Kincardine",
+      "existing_lifecycle_candidate": null,
+      "priority": "VERY_HIGH_LONG_TERM",
+      "baseline_updated_at": "2026-06-16",
+      "milestones": [
+        {
+          "date": "2026-11-27",
+          "detail": "Impact statement and licence to prepare site application submitted."
+        },
+        {
+          "date": "2026-12-09",
+          "detail": "IAAC reported review of submitted impact statement; public comment period to be announced."
+        }
+      ],
+      "confirmed_scope": "Proposed up to 4,800 MW; reactor technology under consideration. No construction approval verified.",
+      "potential_supplier_scope": [
+        "Engineering",
+        "Civil construction",
+        "Nuclear-qualified mechanical and electrical systems",
+        "Balance of plant"
+      ],
+      "supplier_registration": "https://www.brucepower.com/become-a-supplier/prequalification-portal/",
+      "contact_type": "General vendor qualification",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88771",
+        "https://www.brucepower.com/2026/11/27/bruce-c-project-meets-key-milestone-with-submission-of-impact-statement-and-licence-to-prepare-site-application-as-bruce-power-advances-plan-to-power-ontario-and-its-economy/",
+        "https://www.brucepower.com/become-a-supplier/procurement-calendar-outlook/procurement-calendar/",
+        "https://www.brucepower.com/become-a-supplier/supply-chain-contacts/"
+      ],
+      "batch": 2,
+      "source_dossier": "research/iaac-priority-batch-2-2026-12-13.json"
+    },
+    {
+      "iaac_id": "89802",
+      "name": "New Nuclear at Wesleyville",
+      "owner": "Ontario Power Generation",
+      "location": "Port Hope",
+      "existing_lifecycle_candidate": null,
+      "priority": "VERY_HIGH_LONG_TERM",
+      "baseline_updated_at": "2026-07-10",
+      "milestones": [
+        {
+          "date": "2025-12",
+          "detail": "Initial project description submitted."
+        },
+        {
+          "date": "2026-07-10",
+          "detail": "Integrated impact assessment commenced; guidelines issued."
+        },
+        {
+          "date": "2026-12-07",
+          "detail": "Virtual public information sessions; local reporting published December 12."
+        }
+      ],
+      "confirmed_scope": "Early assessment; 8–10 GW economic-study scenario, not finalized capacity or reactor selection.",
+      "potential_supplier_scope": [
+        "Site and environmental studies",
+        "Engineering",
+        "Future civil and mechanical/electrical construction"
+      ],
+      "public_project_phone": "1-800-461-0034",
+      "contact_type": "General project/community inquiries",
+      "supplier_registration": "https://www.opg.com/suppliers/",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://www.opg.com/projects-services/projects/new-generation-opportunities/wesleyville/",
+        "https://www.cnsc-ccsn.gc.ca/eng/reactors/new-reactor-power-plant-projects/new-reactor-power-plant-facilities/wesleyville/",
+        "https://www.hamiltontownship.ca/news/posts/opg-to-host-public-information-session-on-proposed-wesleyville-nuclear-project-in-hamilton-township/",
+        "https://kawarthanow.com/2026/12/12/residents-ask-how-port-hope-would-handle-growth-from-proposed-wesleyville-nuclear-plant/"
+      ],
+      "batch": 2,
+      "source_dossier": "research/iaac-priority-batch-2-2026-12-13.json"
+    },
+    {
+      "iaac_id": "90689",
+      "name": "Transformer Replacement - Fallowfield Road",
+      "owner": "Canadian Food Inspection Agency",
+      "authority": "CFIA; PSPC handles public notice",
+      "location": "Ottawa Fallowfield campus",
+      "existing_lifecycle_candidate": null,
+      "priority": "HIGH",
+      "baseline_updated_at": "2026-08-06",
+      "milestones": [
+        {
+          "date": "2026-10-05",
+          "detail": "Public notice issued; comment deadline November 5, 2026. No later determination verified."
+        }
+      ],
+      "confirmed_scope": "Replacement of end-of-life 1972 transformer T1; removal, installation, testing and electrical maintenance to maintain operations.",
+      "potential_supplier_scope": [
+        "Transformer supply",
+        "Electrical installation",
+        "Testing and commissioning",
+        "Equipment removal"
+      ],
+      "public_regulatory_contact": "TPSGC.RCNLVEEListedeControle-NCRECMPChecklist.PWGSC@tpsgc-pwgsc.gc.ca",
+      "contact_type": "Environmental assessment only, not purchasing contact",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90689?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90689/document/168102",
+        "https://canadabuys.canada.ca/en/tender-opportunities"
+      ],
+      "batch": 2,
+      "source_dossier": "research/iaac-priority-batch-2-2026-12-13.json"
+    },
+    {
+      "iaac_id": "88684",
+      "name": "Penstock #4 Replacement, Jones Falls Generating Station",
+      "owner": "EO Generation LP (Portage Power)",
+      "authority": "Parks Canada",
+      "location": "Rideau Canal",
+      "existing_lifecycle_candidate": null,
+      "priority": "MONITOR_STALE",
+      "baseline_updated_at": "2024-07-03",
+      "milestones": [
+        {
+          "date": "2024-08-02",
+          "detail": "Public comment period closed; no later determination verified."
+        }
+      ],
+      "confirmed_scope": "Proposed replacement of approximately 115 m by 2.2 m diameter penstock; likely HDPE with wood covering, drainage and access road works, contaminated soil handling.",
+      "potential_supplier_scope": [
+        "Large diameter pipe",
+        "Civil and mechanical installation",
+        "Soil remediation"
+      ],
+      "public_regulatory_contact": "rideau@pc.gc.ca",
+      "public_regulatory_phone": "613-283-5170",
+      "contact_type": "Parks Canada regulatory/site contact, not purchasing contact",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88684?culture=en-CA"
+      ],
+      "batch": 2,
+      "source_dossier": "research/iaac-priority-batch-2-2026-12-13.json"
+    },
+    {
+      "iaac_id": "90521",
+      "name": "Greenbank Municipal Transformer Station",
+      "owner": "Hydro Ottawa; PSPC is lead federal authority",
+      "location": "CFIA campus, Ottawa",
+      "existing_lifecycle_candidate": null,
+      "priority": "HIGH",
+      "baseline_updated_at": "2026-06-08",
+      "milestones": [
+        {
+          "date": "2026-07-10",
+          "detail": "Registry reports public comment period closed; determination pending."
+        }
+      ],
+      "scope": "27.6 kV station adjacent to existing 230 kV corridor; two transformers, two high-voltage breakers and two disconnect switches; switchgear and control building, concrete foundations, firewalls, access road and approximately 4.8 km underground electrical infrastructure. Hydro Ottawa targets end-2028 in-service, conditional on approvals; baseline earlier spring 2028 completion estimate not equivalent to in-service.",
+      "procurement": "No current package confirmed.",
+      "supplier_route": "https://hydroottawa.com/en/about-us/policies-and-terms/supply-chain",
+      "regulatory_contact": "TPSGC.RCNLVEEListedeControle-NCRECMPChecklist.PWGSC@tpsgc-pwgsc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90521",
+        "https://hydroottawa.com/en/community/major-projects/greenbank-new-municipal-transformer-station",
+        "https://hydroottawa.com/en/about-us/policies-and-terms/supply-chain"
+      ],
+      "batch": 3,
+      "source_dossier": "research/iaac-priority-batch-3-2026-12-13.json"
+    },
+    {
+      "iaac_id": "90561",
+      "related_iaac_ids": [
+        "90560",
+        "90559"
+      ],
+      "name": "Carling Cooling Equipment Replacement",
+      "owner": "PSPC",
+      "location": "Carling Campus, Ottawa",
+      "existing_lifecycle_candidate": null,
+      "priority": "HIGH_PACKAGE_TRACKING",
+      "baseline_updated_at": "2026-06-23",
+      "milestones": [
+        {
+          "date": "2026-07-19",
+          "detail": "Registry public comment period closed for buildings 6/7."
+        },
+        {
+          "date": "2026-12-12",
+          "detail": "Public trade listing updated; mechanical prequalification shown post-bid, bid date September 1. Structural steel listing reports December 11 tender to construction manager."
+        }
+      ],
+      "scope": "Three chiller plants serving six buildings, with interbuilding chilled-water piping, pumps, cooling towers, air-cooled chillers, controls, rigging and staged installation preserving cooling service.",
+      "procurement": "BGIS procurement history and trade listing identify package activity; EllisDon named in trade listing scheduling instructions, role/award not independently confirmed. No open package verified. Treat three assessment IDs as related packages, not three unrelated investments.",
+      "supplier_route": "https://www.bgis.merx.com/public/solicitations/3411907214/abstract",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90561",
+        "https://aeic-iaac.gc.ca/050/evaluations/proj/90560",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90559",
+        "https://projects.constructconnect.com/details/7674342-carling-cooling-equipment-replacement%26find_loc%3D-K2H-8E9",
+        "https://www.construction.com/projects/carling-cooling-equipment-replacement-structural-steel-202600481100",
+        "https://www.bgis.merx.com/public/solicitations/3411907214/abstract"
+      ],
+      "batch": 3,
+      "source_dossier": "research/iaac-priority-batch-3-2026-12-13.json"
+    },
+    {
+      "iaac_id": "90337",
+      "name": "ESAP Distribution Piping, Odenak Connection Phase I/II",
+      "owner": "THEIA Group (proponent); PSPC owns extension infrastructure",
+      "location": "LeBreton Flats, Ottawa",
+      "existing_lifecycle_candidate": null,
+      "priority": "HIGH",
+      "baseline_updated_at": "2026-04-01",
+      "milestones": [
+        {
+          "date": "2026-05-01",
+          "detail": "Public comment period closed; assessment still in progress."
+        },
+        {
+          "date": "2026-06-23",
+          "detail": "Federal government marked launch of broader modernized district energy system; not confirmation of Odenak extension completion."
+        }
+      ],
+      "scope": "Four underground pipes (two heating and two cooling) from Commissioner Street across LRT corridor to 665 Albert Street; trench up to 2.5 m wide, soil management and restoration. Theia identifies LeBreton utility as four-pipe network.",
+      "procurement": "Broader Innovate Energy consortium includes PCL, Equans, Black & McDonald; extension-specific contractor or open package not confirmed.",
+      "supplier_route": "https://theiapartners.com/energy.html",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90337",
+        "https://theiapartners.com/energy.html",
+        "https://www.canada.ca/en/public-services-procurement/news/2026/06/government-of-canada-marks-launch-of-modernized-national-capital-region-district-energy-system.html"
+      ],
+      "batch": 3,
+      "source_dossier": "research/iaac-priority-batch-3-2026-12-13.json"
+    },
+    {
+      "iaac_id": "88838",
+      "name": "Nassau Mills Dam Replacement, Lock 22",
+      "owner": "Parks Canada; PSPC contracting",
+      "location": "Peterborough",
+      "existing_lifecycle_candidate": null,
+      "priority": "URGENT_TENDER_VERIFICATION",
+      "baseline_updated_at": "2026-05-19",
+      "milestones": [
+        {
+          "date": "2026-10-06",
+          "detail": "Registry reports completed assessment and favourable environmental determination."
+        },
+        {
+          "date": "2026-12-11",
+          "detail": "Third-party CanadaBuys data mirror reports amendment 013 on design/construction solicitation WS5881296127; current official bid deadline not independently accessible."
+        }
+      ],
+      "scope": "New sluiceway dam downstream of existing structure, cofferdams, sluices, stop logs, decks, safety boom, embankment, commissioning and old dam demolition; design life 80–100 years.",
+      "procurement": "Engineering design procurement EQ754-260604 appears in official CanadaBuys contract history; supplier/value not verified. Design/construction solicitation EQ754-270295, WS5881296127-Doc5881315907; mirrors show conflicting closing dates, including Dec 17 and Dec 18; do not advertise as open until official amendment checked.",
+      "regulatory_contact": "trentsevern@pc.gc.ca",
+      "regulatory_phone": "705-750-4900",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88838?culture=en-CA",
+        "https://canadabuys.canada.ca/en/tender-opportunities/contract-history/cw2424303-000",
+        "https://govbidalerts.org/procurements/4522121f-3890-4c5b-b0cd-e3348f4db218",
+        "https://bidmaple.ca/contracts/eq754-270295-nassau-mills-dam-at-lock-22-replacement/01m3axs9fp0b0bk8cbjqtrss05"
+      ],
+      "batch": 3,
+      "source_dossier": "research/iaac-priority-batch-3-2026-12-13.json"
+    },
+    {
+      "iaac_id": "84331",
+      "name": "Northern Road Link Project",
+      "owner": "Marten Falls First Nation and Webequie First Nation",
+      "location": "Northern Ontario, Ring of Fire corridor",
+      "existing_lifecycle_candidate": null,
+      "priority": "HIGH_LONG_TERM",
+      "baseline_updated_at": "2026-01-16",
+      "milestones": [
+        {
+          "date": "2024-10-17",
+          "detail": "Registry reposted commencement notice; impact statement phase ongoing."
+        },
+        {
+          "date": "2026-11",
+          "detail": "Ontario Fall Statement schedules spring 2028 construction start and November 2031 opening, conditional on approvals and consultation."
+        }
+      ],
+      "scope": "Proposed 117–164 km all-season multi-use road across Attawapiskat River linking proposed Marten Falls Community Access Road and Webequie Supply Road. Potential civil works, bridge structures, aggregates, heavy equipment, remote logistics; not verified procurement.",
+      "procurement": "September 2026 construction-manager award mentioned in Fall Statement applies to Webequie Supply Road, not this road. No Northern Road Link package verified.",
+      "regulatory_contact": "NorthernRoad-RouteDuNord@iaac-aeic.gc.ca",
+      "regulatory_phone": "416-952-1576",
+      "project_engagement": "https://northernroadlink.ca/engagement/",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84331",
+        "https://budget.ontario.ca/2026/fallstatement/chapter-1b-plan.html",
+        "https://www.ontario.ca/page/northern-road-link-project",
+        "https://northernroadlink.ca/projectoverview/"
+      ],
+      "batch": 3,
+      "source_dossier": "research/iaac-priority-batch-3-2026-12-13.json"
+    },
+    {
+      "iaac_id": "90200",
+      "related_iaac_ids": [
+        "90882"
+      ],
+      "name": "Michipicoten First Nation Water Treatment Plant Upgrades",
+      "owner": "Michipicoten First Nation",
+      "baseline_updated_at": "2026-02-03",
+      "priority": "VERY_HIGH",
+      "existing_lifecycle_candidate": null,
+      "milestones": [
+        {
+          "date": "2025-10-30",
+          "detail": "Federal contribution agreement CAD 10,834,746 through March 31 2032; not total capex."
+        },
+        {
+          "date": "2026-10-08",
+          "detail": "Favourable environmental determination under HICC."
+        },
+        {
+          "date": "2026-12-07",
+          "detail": "Favourable determination under ISC, additional funding requested based on Class A estimate; same development."
+        }
+      ],
+      "scope": "176 m2 extension; two 4 L/s conventional treatment trains, UV and chlorination, chemical feed, 32 L/s fire flow, intake screen, reservoir, electrical service/panels, HVAC, generator and pumps. Reservoir figures in registry inconsistent: 179 to 327 m3 versus at least 173 m3 additional; verify design before specifying.",
+      "procurement": "Trade listing Sept 1 reports main construction tender May 2027 at earliest, approximate 20 month duration; not owner-confirmed. Treatment equipment RFP mirror Sept 8; no current open bid or award verified.",
+      "regulatory_contact": "maryjane.moses@sac-isc.gc.ca",
+      "regulatory_phone": "873-452-2426",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90200",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90882",
+        "https://search.open.canada.ca/grants/record/infc,278-2025-2026-Q3-00036,current",
+        "https://projects.constructconnect.com/details/7322939-rfp-engineering-michipicoten-first-nation-wtp-upgrades%26find_loc%3D-P0S-1K0"
+      ],
+      "open_package_verified": false,
+      "batch": 4,
+      "source_dossier": "research/iaac-priority-batch-4-2026-12-13.json"
+    },
+    {
+      "iaac_id": "90629",
+      "name": "Pikangikum First Nation Short Term Water and Wastewater Upgrades",
+      "owner": "Pikangikum First Nation",
+      "baseline_updated_at": "2026-07-20",
+      "priority": "VERY_HIGH",
+      "existing_lifecycle_candidate": null,
+      "milestones": [
+        {
+          "date": "2026-11-30",
+          "detail": "ISC issued favourable environmental determination, assessment completed."
+        }
+      ],
+      "scope": "Phase 1 mechanical and electrical component replacement; phase 2 containerized 10 L/s membrane filtration, containerized MBBR, new sewage pumping station and rerouted forcemain, automation and redundancy. Longer-term infrastructure recommended 5–7 years after phases 1 and 2.",
+      "regulatory_contact": "maryjane.moses@sac-isc.gc.ca",
+      "regulatory_phone": "873-452-2426",
+      "procurement": "No verified open package, purchasing contact or construction award.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90629"
+      ],
+      "open_package_verified": false,
+      "batch": 4,
+      "source_dossier": "research/iaac-priority-batch-4-2026-12-13.json"
+    },
+    {
+      "iaac_id": "90709",
+      "name": "Eastern Bridge Project",
+      "owner": "Housing, Infrastructure and Communities Canada (formerly PSPC)",
+      "location": "Ottawa ON / Gatineau QC",
+      "baseline_updated_at": "2026-09-02",
+      "priority": "URGENT_SURVEY_TENDER_CHECK",
+      "existing_lifecycle_candidate": null,
+      "milestones": [
+        {
+          "date": "2026-10-30",
+          "detail": "Registry reports responsibility transferred to HICC; government project page gives November 2 effective transfer. Preserve source distinction."
+        },
+        {
+          "date": "2026-12-03",
+          "detail": "IAAC determined impact assessment required; still planning, not construction approval."
+        }
+      ],
+      "scope": "Proposed ~2 km bridge and ~9 km road/intersection modifications between A50 and Hwy 417. Future construction packages unverified.",
+      "procurement": "CanadaBuys list amended Nov 27 shows High-Precision Control Network Eastern Bridge closing Dec 14. Notice mirror gives WS5883748790-Doc5895701632, amended deadline Dec 14 2026 14:00 EST and contact Nicolas Thomas Marcil. Direct solicitation amendment not independently opened; verify before bidding.",
+      "reported_deadline": "2026-12-14T14:00:00-05:00",
+      "solicitation": "WS5883748790",
+      "regulatory_contact": "eastbridge-pontest@iaac-aeic.gc.ca",
+      "regulatory_phone": "902-426-0564",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90709",
+        "https://www.canada.ca/en/public-services-procurement/services/infrastructure-buildings/bridges-docks-dams/eastern-bridge-national-capital-region.html",
+        "https://canadabuys.canada.ca/en/tender-opportunities?current_tab=t&items_per_page=50&order=field_sortable_contract_amount&sort=desc&words=81151604",
+        "https://tenderbell.ca/tender/632-high-precision-control-network-eastern-bridge"
+      ],
+      "open_package_verified": false,
+      "batch": 4,
+      "source_dossier": "research/iaac-priority-batch-4-2026-12-13.json"
+    },
+    {
+      "iaac_id": "89406",
+      "name": "Seine River First Nation Water Treatment Plant Construction",
+      "owner": "Seine River First Nation",
+      "baseline_updated_at": "2025-04-01",
+      "priority": "HIGH_DESIGN_RECONCILIATION",
+      "existing_lifecycle_candidate": null,
+      "milestones": [
+        {
+          "date": "2025-05-01",
+          "detail": "Comment period closed; registry remains in progress."
+        },
+        {
+          "date": "2026-05-07",
+          "detail": "ISC tracker reports funded design of plant upgrades and expansion, operational improvements and standpipe project. Reconcile replacement vs expansion wording; current detailed scope not independently confirmed."
+        }
+      ],
+      "scope": "Registry proposes replacement WTP, 90 m 200 mm intake, low lift station with 400 m 200 mm pipe, ~100 m3 reservoir, ~1300 m each water/sewer extensions, booster and sewage pumping stations and existing watermain replacement.",
+      "regulatory_contact": "amenda.hong@sac-isc.gc.ca",
+      "procurement": "No open tender or award verified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89406",
+        "https://www.sac.gc.ca/eng/1770650447418/1770650669369"
+      ],
+      "open_package_verified": false,
+      "batch": 4,
+      "source_dossier": "research/iaac-priority-batch-4-2026-12-13.json"
+    },
+    {
+      "iaac_id": "90722",
+      "name": "Confederation Park Storm Sewer Renewal",
+      "owner": "City of Ottawa",
+      "authority": "National Capital Commission",
+      "baseline_updated_at": "2026-08-24",
+      "priority": "MONITOR",
+      "existing_lifecycle_candidate": null,
+      "milestones": [
+        {
+          "date": "2026-11-10",
+          "detail": "NCC favourable environmental determination."
+        }
+      ],
+      "scope": "Replacement of three 250 mm storm drainage leads, total ~25 m; excavation, sediment control and landscape restoration. Planned fall 2026, two weeks; actual completion not confirmed.",
+      "procurement": "No verified tender or award. Small scope; check completion before outreach.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90722"
+      ],
+      "open_package_verified": false,
+      "batch": 4,
+      "source_dossier": "research/iaac-priority-batch-4-2026-12-13.json"
+    },
+    {
+      "iaac_id": "89259",
+      "related_iaac_ids": [
+        "89897"
+      ],
+      "name": "Anishinaabeg of Naongashiing wastewater treatment upgrades",
+      "owner": "Anishinaabeg of Naongashiing First Nation",
+      "location": "Morson area, Ontario",
+      "baseline_updated_at": "2025-02-07",
+      "priority": "URGENT_TENDER_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2025-02-07",
+          "detail": "ISC assessment began for two-cell aerated lagoon."
+        },
+        {
+          "date": "2025-09-18",
+          "detail": "Separate HICC assessment describes facultative lagoon; reconcile final design."
+        },
+        {
+          "date": "2026-11-14",
+          "detail": "Tender mirrors identify AECOM Canada solicitation, reported closing December 17."
+        }
+      ],
+      "scope": "Tender mirror describes aerated lagoon, two-cell SAGR, alum, UV, HDPE liner, blower/control building, lift stations, 935 m forcemain, standby power and electrical services.",
+      "procurement": "Winnipeg Construction Association currently marks tender postponed despite December 17 bid date. Verify original addendum; MERX blocked in research environment. Mirror reports Nexom preselected for treatment systems; do not market those equipment packages as open.",
+      "planroom_contact": "cis@winnipegconstruction.ca",
+      "planroom_phone": "204-774-2431",
+      "regulatory_contact": "Noah.Giles@infc.gc.ca",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89259",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89897",
+        "https://login.onlineplanservice.com/canada/projects/preview/anishinaabeg-of-naongashiing-wastewater-system-upgrades-morson-1291062oacw",
+        "https://govmarket.ca/tender/construction-of-new-wastewater-treatment-system-anishinaabeg-of-naongashiing"
+      ],
+      "batch": 5,
+      "source_dossier": "research/iaac-priority-batch-5-2026-12-13.json"
+    },
+    {
+      "iaac_id": "87224",
+      "name": "Dokis First Nation Water Treatment Plant",
+      "owner": "Dokis First Nation",
+      "location": "Dokis, Ontario",
+      "priority": "HIGH_DESIGN_RECONCILIATION",
+      "milestones": [
+        {
+          "date": "2024-01-18",
+          "detail": "Assessment initiated; registry still in progress."
+        },
+        {
+          "date": "2026-05-19",
+          "detail": "Trade listing updated, project in design, construction estimate $5,465,778; not owner-confirmed."
+        }
+      ],
+      "scope": "Replacement of 1992 treatment facility; three newer groundwater wells, two production and one backup; monitoring to establish GUDI classification and select treatment. Potential pumps, disinfection, treatment, controls, piping; exact specifications unverified.",
+      "regulatory_contact": "christine.bolle@sac-isc.gc.ca",
+      "regulatory_phone": "416-807-0489",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/87224",
+        "https://projects.constructconnect.com/details/5914039-dokis-first-nation-wtp-replacement%26find_loc%3DON-P0M-2K0"
+      ],
+      "batch": 5,
+      "source_dossier": "research/iaac-priority-batch-5-2026-12-13.json"
+    },
+    {
+      "iaac_id": "89711",
+      "name": "Dokis Chaudière Bridge Replacement",
+      "owner": "Dokis First Nation",
+      "location": "Keso Bay Road, Lower Chaudière Rapids",
+      "baseline_updated_at": "2025-07-09",
+      "priority": "MONITOR",
+      "milestones": [
+        {
+          "date": "2025-07-09",
+          "detail": "Public notice, comments closed August 9 2025; registry still in progress."
+        }
+      ],
+      "scope": "New bridge, abutments and embankments, approximately 1,229 m2 land footprint and 150 m2 over water; temporary detour, road realignment, removal and restoration.",
+      "procurement": "No open package verified. Distinct Portage Channel Bridge (90210) is a separate nearby project; PSPC owner page targets construction tender late 2026/early 2027 and spring 2027 construction. Do not assign Portage schedule to Chaudière.",
+      "regulatory_contact": "amenda.hong@sac-isc.gc.ca",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89711",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90210",
+        "https://www.canada.ca/en/public-services-procurement/services/infrastructure-buildings/bridges-docks-dams/frenchriver-dam/portage-channel-replacement.html"
+      ],
+      "batch": 5,
+      "source_dossier": "research/iaac-priority-batch-5-2026-12-13.json"
+    },
+    {
+      "iaac_id": "89245",
+      "name": "Bearskin Lake First Nation Wastewater Treatment System",
+      "owner": "Bearskin Lake First Nation",
+      "location": "Bearskin Lake, Ontario",
+      "baseline_updated_at": "2025-02-03",
+      "priority": "MEDIUM_STALE",
+      "milestones": [
+        {
+          "date": "2025-02-03",
+          "detail": "Assessment notice; March 5 2025 comment deadline. No later determination located."
+        }
+      ],
+      "scope": "New lagoon cell with 90,000 m2 footprint, collection pipes, access road, land clearing, earthworks and restoration.",
+      "procurement": "No verified tender or award for wastewater system; separate subdivision civil works not counted as this project.",
+      "regulatory_contact": "amenda.hong@sac-isc.gc.ca",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89245"
+      ],
+      "batch": 5,
+      "source_dossier": "research/iaac-priority-batch-5-2026-12-13.json"
+    },
+    {
+      "iaac_id": "90697",
+      "name": "Ottawa International Airport Stormline Replacement",
+      "owner": "Ottawa International Airport Authority",
+      "location": "Ottawa airport",
+      "baseline_updated_at": "2026-08-11",
+      "priority": "VERIFY_CONSTRUCTION_COMPLETION",
+      "milestones": [
+        {
+          "date": "2026-08-11",
+          "detail": "Public notice, comments closed September 10."
+        },
+        {
+          "date": "2026-09-21",
+          "detail": "Favourable environmental determination after GIS baseline."
+        }
+      ],
+      "scope": "Westward stormline replacement, valves, approximately 6,400 m2 infiltration basin; intended before 2026–27 de-icing season. Actual completion unverified.",
+      "regulatory_contact": "enviro@yow.ca",
+      "regulatory_phone": "343-997-2171",
+      "procurement_route": "https://www.yow.ca/business/procurement-opportunities",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90697",
+        "https://iaac-aeic.gc.ca/050/evaluations/document/167998",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90697/document/167551",
+        "https://www.yow.ca/business/procurement-opportunities"
+      ],
+      "batch": 5,
+      "source_dossier": "research/iaac-priority-batch-5-2026-12-13.json"
+    },
+    {
+      "iaac_id": "84050",
+      "related_iaac_ids": [
+        "84554"
+      ],
+      "name": "Magnetawan First Nation Water and Wastewater System Upgrades",
+      "owner": "Magnetawan First Nation",
+      "location": "Byng Inlet",
+      "baseline_status": "Completed",
+      "baseline_updated_at": "2023-11-14",
+      "priority": "AWARDED_PACKAGE_TRACKING",
+      "milestones": [
+        {
+          "date": "2023-11-14",
+          "detail": "Favourable determinations for both assessments."
+        },
+        {
+          "date": "2024-04-03",
+          "detail": "General contractor tender question deadline reported in trade listing."
+        }
+      ],
+      "contractor": "ASCO Construction",
+      "consultant": "Neegan Burnside Ltd",
+      "reported_combined_value_cad": 40000000,
+      "value_basis": "Contractor project page, combined project not separate values",
+      "scope": "550 m2 water treatment building, 450,000 L/day capacity, intake and standpipe, 300 m watermain; wastewater membrane bioreactor and sewage pumping station.",
+      "named_suppliers": [
+        "Veolia — ultrafiltration/nanofiltration",
+        "Trojan — UV disinfection",
+        "Newterra — packaged membrane bioreactor",
+        "Xylem — prefabricated sewage pumping station"
+      ],
+      "procurement": "ASCO identifies selected contractor and named equipment suppliers; do not present as unawarded. Actual completion and remaining packages unverified.",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84050",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84554",
+        "https://ascoconstruction.com/project/magnetawan-first-nation-water-wastewater-system-upgrades/",
+        "https://canada.constructconnect.com/dcn/canadian-construction-tenders/DD6948F4-D37D-4FF4-A152-A36B632257F8"
+      ],
+      "batch": 6,
+      "source_dossier": "research/iaac-priority-batch-6-2026-12-13.json"
+    },
+    {
+      "iaac_id": "83338",
+      "name": "Shawanaga First Nation Water Treatment Plant Upgrades",
+      "owner": "Shawanaga First Nation",
+      "baseline_status": "Completed",
+      "baseline_updated_at": "2022-07-22",
+      "priority": "OPERATIONS_MONITOR",
+      "milestones": [
+        {
+          "date": "2022-07-22",
+          "detail": "Favourable environmental determination."
+        },
+        {
+          "date": "2026-07-23",
+          "detail": "ISC announced new plant grand opening; distribution expansion completion not established by this release."
+        }
+      ],
+      "reported_investment_cad": 31000000,
+      "scope": "Groundwater treatment, iron/manganese removal, UV and chlorination, distribution serving 101 homes and 10 community buildings.",
+      "procurement": "Plant completed; no open construction package verified. Operations and maintenance only as potential follow-up.",
+      "public_works_contact": "Chris Forth, Public Works/Water Treatment Supervisor, 705-366-2526 ext. 257 (operations contact, not verified purchasing authority)",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83338",
+        "https://www.canada.ca/en/indigenous-services-canada/news/2026/07/shawanaga-first-nation-marks-grand-opening-of-new-water-treatment-plant.html",
+        "https://shawanagafirstnation.ca/departments-services/infrastructure-community-services/"
+      ],
+      "batch": 6,
+      "source_dossier": "research/iaac-priority-batch-6-2026-12-13.json"
+    },
+    {
+      "iaac_id": "80853",
+      "name": "Underground Complex Substation Replacement, North Bay",
+      "owner": "Department of National Defence",
+      "baseline_status": "Completed",
+      "baseline_updated_at": "2020-10-15",
+      "priority": "HISTORICAL_HOLD",
+      "milestones": [
+        {
+          "date": "2020-10-15",
+          "detail": "Favourable environmental determination."
+        }
+      ],
+      "scope": "Historical electrical equipment replacement project.",
+      "procurement": "No current contract or new procurement verified. Hold from commercial queue.",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80853"
+      ],
+      "batch": 6,
+      "source_dossier": "research/iaac-priority-batch-6-2026-12-13.json"
+    },
+    {
+      "iaac_id": "88716",
+      "name": "Kitchenuhmaykoosib Inninuwug Wastewater System Upgrades and Expansion",
+      "owner": "Kitchenuhmaykoosib Inninuwug First Nation",
+      "location": "Big Trout Lake",
+      "baseline_status": "Completed",
+      "baseline_updated_at": "2026-01-13",
+      "priority": "HIGH_PROCUREMENT_FOLLOWUP",
+      "milestones": [
+        {
+          "date": "2026-01-13",
+          "detail": "Favourable environmental determination."
+        },
+        {
+          "date": "2026-09",
+          "detail": "General contractor prequalification listed post-bid; design reported 99% by KI 209 Engineering LP."
+        },
+        {
+          "date": "2026-11",
+          "detail": "Material procurement notice; conflicting November 5/10 deadlines; Winnipeg Construction Association marks postponed."
+        }
+      ],
+      "trade_estimate_cad": 80000000,
+      "value_basis": "ConstructConnect listing, not owner-approved budget",
+      "scope": "New mainland lagoon, expansion of Post Island lagoon, liner systems, pumping stations, sewers/forcemains, mechanical and electrical systems, instrumentation and heat tracing.",
+      "consultant": "KI 209 Engineering LP",
+      "published_procurement_contacts": [
+        "Scott Bezak: scott.bezak@stantec.com",
+        "Danielle Leslie: danielle.leslie@stantec.com",
+        "204-488-5711"
+      ],
+      "procurement": "MERX notice IDs reported by mirrors 0000331453 and 0000334923; verify original amendments, shortlist and awards. No open package or award verified.",
+      "open_package_verified": false,
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88716",
+        "https://projects.constructconnect.com/details/7697407-rfq-contractor-wastewater-system-upgrades-and-expansion-project%26find_loc%3D-P0V-1G0",
+        "https://projects.constructconnect.com/details/7747245-kitchenuhmaykoosib-inninuwug-wastewater-system-upgrades-expansion-material-procurement%26find_loc%3D-P0V-1G0",
+        "https://login.onlineplanservice.com/canada/projects/preview/kitchenuhmaykoosib-inninuwug-wastewater-system-upgrades-expansion-project-material-procurement-big-trout-lake-1971062oacw"
+      ],
+      "batch": 6,
+      "source_dossier": "research/iaac-priority-batch-6-2026-12-13.json"
+    },
+    {
+      "iaac_id": "90695",
+      "related_iaac_ids": [
+        "90878"
+      ],
+      "name": "Hydro One D6 transmission line relocation",
+      "owner": "Hydro One Networks Inc.",
+      "location": "Petawawa / Chalk River, Ontario",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-08-11",
+      "priority": "HIGH_REGULATORY_AND_PACKAGE_TRACKING",
+      "milestones": [
+        {
+          "date": "2026-10-15",
+          "detail": "DND favourable environmental determination for Garrison Petawawa component."
+        },
+        {
+          "date": "2026-12-06",
+          "detail": "Related AECL assessment 90878 public comment period closed; determination pending."
+        }
+      ],
+      "scope": "115 kV single circuit wood or composite poles; line relocation, transmission structures, civil works, conductor and installation. Hydro One/IAAC broader scope approximately 25 km; OEB EB-2026-0112 application approximately 21 km including 18 km federal lands; reconcile before quoting quantities.",
+      "schedule": "Hydro One targets late 2026 or early 2027 construction start and 2028 in-service, conditional. OEB leave-to-construct application located, final order not verified.",
+      "procurement": "No open package verified.",
+      "public_project_contact": "Community.Relations@HydroOne.com; 1-877-345-6799 (community contact)",
+      "supplier_route": "https://www.hydroone.com/about/suppliers",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90695/document/168187",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90878",
+        "https://oeb.ca/applications/applications-oeb/current-major-applications/eb-2026-0112",
+        "https://www.hydroone.com/about/corporate-information/major-projects/d6relocation"
+      ],
+      "open_package_verified": false,
+      "batch": 7,
+      "source_dossier": "research/iaac-priority-batch-7-2026-12-13.json"
+    },
+    {
+      "iaac_id": "90507",
+      "name": "NRC M54 parking lot, watermain and storm rehabilitation",
+      "owner": "National Research Council Canada",
+      "location": "1200 Montreal Road, Ottawa",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-06-01",
+      "priority": "HIGH_AWARD_TRACKING",
+      "milestones": [
+        {
+          "date": "2026-06-01",
+          "detail": "IAAC public notice, comment deadline July 1; no later determination verified."
+        },
+        {
+          "date": "2026-10-27",
+          "detail": "Tender notice posting reported by mirror."
+        },
+        {
+          "date": "2026-12-10",
+          "detail": "Reported amended tender closing date, now past."
+        }
+      ],
+      "scope": "Watermain and storm drainage replacement, parking lot reconstruction, accessible sidewalks; potential pipe, fittings, civil and paving supplies.",
+      "solicitation": "CB-654-30369994 / 26-58200",
+      "procurement": "Multiple CanadaBuys mirrors identify matching solicitation. Official detail inaccessible; no award or current extension verified. Track award, not open tender.",
+      "procurement_route": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-654-30369994",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90507",
+        "https://tenderbell.ca/tender/641-m-54-parking-lot-watermain-and-storm-rehabilitation-project",
+        "https://tenderscan.ca/tenders/t/m-54-parking-lot-watermain-and-storm-rehabilitation-project-94511",
+        "https://tendarix.ca/tenders/m-54-parking-lot-watermain-and-storm-rehabilitation-project-532407?hl=en"
+      ],
+      "open_package_verified": false,
+      "batch": 7,
+      "source_dossier": "research/iaac-priority-batch-7-2026-12-13.json"
+    },
+    {
+      "iaac_id": "90501",
+      "name": "NRC Montreal Road campus sewer separation",
+      "owner": "National Research Council Canada",
+      "location": "Ottawa",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-05-28",
+      "priority": "MEDIUM_AWARD_TRACKING",
+      "milestones": [
+        {
+          "date": "2026-05-28",
+          "detail": "IAAC public notice for separation between buildings M16 and M9, comment deadline June 28."
+        },
+        {
+          "date": "2026-12-08",
+          "detail": "Related Phase 4 campus sewer separation tender reported closing; exact linkage to IAAC scope unverified."
+        }
+      ],
+      "scope": "Separate sanitary and storm drains, excavation, pipe installation and reinstatement.",
+      "solicitation": "CB-800-29484688 (related candidate)",
+      "procurement": "CanadaBuys mirrors locate Phase 4 at same campus; original notice unavailable, cannot establish exact project linkage or award. Reported closing passed.",
+      "procurement_route": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-800-29484688",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90501",
+        "https://ottawasted.ca/contracts/opportunities/cb-800-29484688",
+        "https://tenderbell.ca/tender/622-sanitary-and-storm-sewer-separation-phase-4"
+      ],
+      "open_package_verified": false,
+      "batch": 7,
+      "source_dossier": "research/iaac-priority-batch-7-2026-12-13.json"
+    },
+    {
+      "iaac_id": "90450",
+      "related_iaac_ids": [
+        "90449"
+      ],
+      "name": "Area X.O Building 430 redevelopment",
+      "owner": "Invest Ottawa, in partnership with NCC",
+      "location": "1740 Woodroffe Avenue, Ottawa",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-05-07",
+      "priority": "HIGH_SCHEDULE_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2026-06-09",
+          "detail": "Public comment period closed; registry still reports assessment in progress."
+        }
+      ],
+      "scope": "Demolition and replacement within footprint, laboratory and test space, offices, collaboration rooms, garages, storage and approximately 84 parking spaces. Potential HVAC, electrical, laboratory fit-out, controls, construction.",
+      "schedule": "Target readiness March 31 2027, original demolition target mid/late 2026. Actual construction and awards not verified.",
+      "procurement": "No matching award/tender verified. Building 441 is related but separately assessed; no combined cost assumed.",
+      "regulatory_contact": "Civil-Enviro@ncc-ccn.ca; 613-239-5000",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90450",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90449",
+        "https://areaxo.com/about-us/"
+      ],
+      "open_package_verified": false,
+      "batch": 7,
+      "source_dossier": "research/iaac-priority-batch-7-2026-12-13.json"
+    },
+    {
+      "iaac_id": "83002",
+      "name": "Chiller and cooling tower replacement",
+      "owner": "PSPC",
+      "location": "4905 Dufferin Street, Toronto",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-07-17",
+      "priority": "HISTORICAL_STATUS_HOLD",
+      "milestones": [
+        {
+          "date": "2021-09-16",
+          "detail": "Original public notice; registry still lists assessment in progress. GIS timestamp is not a verified new milestone."
+        }
+      ],
+      "scope": "Two chillers and rooftop cooling tower, pumps, piping, controls, filtration and treatment systems, new concrete base.",
+      "procurement": "No current matching tender or award verified. Do not promote until actual status confirmed.",
+      "regulatory_contact": "PWGSC.ONTECMP-LVEE.TPSGC@tpsgc-pwgsc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83002"
+      ],
+      "open_package_verified": false,
+      "batch": 7,
+      "source_dossier": "research/iaac-priority-batch-7-2026-12-13.json"
+    },
+    {
+      "iaac_id": "89958",
+      "name": "TerraCanada National Capital Area Phase 2",
+      "owner": "PSPC",
+      "location": "1200 Montreal Road, Ottawa",
+      "baseline_status": "In progress",
+      "priority": "VERY_HIGH_TRADE_PACKAGE_TRACKING",
+      "project_value_cad": 1050000000,
+      "value_basis": "Official PSPC project overview, updated November 19 2026",
+      "milestones": [
+        {
+          "date": "2023-12",
+          "detail": "AECOM Canada ULC awarded prime design consultant contract."
+        },
+        {
+          "date": "2024-05",
+          "detail": "EBC awarded construction management contract; July 26 announcement states base contract $78.8 million."
+        },
+        {
+          "date": "2026-04-01",
+          "detail": "Phase 2 regulatory comment period closed."
+        },
+        {
+          "date": "2026-07",
+          "detail": "Groundbreaking and major construction began, per PSPC."
+        },
+        {
+          "date": "2026-12-08",
+          "detail": "Trade listing published with reported subcontract bid date December 15 2026 at 2 PM EST; exact package and official amendment not verified."
+        }
+      ],
+      "scope": "33,564 m2 Component 1 facility with structural steel and mass timber, labs, geoscience/mineral processing facilities, mechanical/electrical systems, geothermal loop and site infrastructure. Target completion 2031.",
+      "contractor": "EBC Inc.",
+      "consultant": "AECOM Canada ULC",
+      "procurement": "Published trade listings for plumbing, electrical, geothermal, concrete reinforcement, concrete supply, embeds. Dodge reports December 15 sub-bid deadline, but listing's $1.5bn value differs from official $1.05bn and no exact package or original tender confirmed. Verify with EBC before advertising.",
+      "general_contractor_contact": "ebc-ottawa@ebcinc.com (general office, not verified package buyer)",
+      "public_project_email": "tpsgc.laboratoirescanada-laboratoriescanada.pwgsc@tpsgc-pwgsc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89958?culture=en-CA",
+        "https://www.canada.ca/en/public-services-procurement/services/infrastructure-buildings/construction/terracanada-science-innovation-hub.html",
+        "https://www.canada.ca/en/public-services-procurement/news/2024/07/government-of-canada-announces-milestones-for-new-science-facilities-in-national-capital-area.html",
+        "https://ebcinc.com/en/realisation/terracanada-nca-2/",
+        "https://www.ebcinc.com/en/contact-us/",
+        "https://www.construction.com/projects/nrcc-new-terra-canada-national-capital-area-202600190585",
+        "https://projects.constructconnect.com/details/7728982-rfq-contractor-terra-canada-nca-plumbing-pre-qualification%26find_loc%3D-K1A-0R6",
+        "https://projects.constructconnect.com/details/7728980-rfq-contractor-terra-canada-nca-electrical-pre-qualification%26find_loc%3D-K1A-0R6",
+        "https://projects.constructconnect.com/details/7728984-rfq-contractor-terra-canada-nca%26find_loc%3D-K1A-0R6",
+        "https://projects.constructconnect.com/details/7537100-12447-terra-canada-nca%26find_loc%3D-K1A-0R6",
+        "https://projects.constructconnect.com/details/7743835-rfq-contractor-12447-terra-canada-nca%26find_loc%3D-K1A-0R6"
+      ],
+      "open_package_verified": false,
+      "batch": 8,
+      "source_dossier": "research/iaac-priority-batch-8-2026-12-13.json"
+    },
+    {
+      "iaac_id": "90451",
+      "name": "Collins Bay Institution fuel storage tank replacements",
+      "owner": "Correctional Service Canada",
+      "location": "Kingston, Ontario",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-05-07",
+      "priority": "HIGH_REGULATORY_UPDATE",
+      "milestones": [
+        {
+          "date": "2026-12-02",
+          "detail": "CSC favourable environmental determination; registry last modified Dec 8."
+        }
+      ],
+      "scope": "Decommission and replace four deteriorating concrete-encased petroleum tanks more than 20 years old; tank and transfer-area design and installation.",
+      "procurement": "No matching current tender or award verified; search CanadaBuys for exact project and follow awarded contractor.",
+      "regulatory_contact": "NHQ.Impact.Assessment.Act-Loi.sur.lEvaluation.dImpact.AC@csc-scc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90451?culture=en-CA",
+        "https://canadabuys.canada.ca/en/tender-opportunities"
+      ],
+      "open_package_verified": false,
+      "batch": 8,
+      "source_dossier": "research/iaac-priority-batch-8-2026-12-13.json"
+    },
+    {
+      "iaac_id": "84007",
+      "name": "Curve Lake First Nation water treatment and distribution system",
+      "owner": "Curve Lake First Nation",
+      "location": "Curve Lake, Ontario",
+      "baseline_status": "In progress",
+      "priority": "CONSTRUCTION_AND_COMMISSIONING_TRACKING",
+      "milestones": [
+        {
+          "date": "2022-10-30",
+          "detail": "Registry comment period closed; still listed in progress."
+        },
+        {
+          "date": "2025-01",
+          "detail": "Peak Construction Group reports construction began; historical target November 2026 completion, not verified achieved."
+        },
+        {
+          "date": "2025-01-31",
+          "detail": "Distribution system RFPQ 40071C3 closed."
+        },
+        {
+          "date": "2026-09-08",
+          "detail": "Miranda Water Technologies announced sale of three Miracell 100 Ultra biological systems for separate community wastewater project; not drinking water plant award."
+        }
+      ],
+      "scope": "620 m 400 mm raw water intake, low lift station, DAF/membrane treatment, UV and chlorination, at least 50 m elevated reservoir, ~21 km proposed distribution network. Distribution RFPQ item quantities are package-specific, not entire network.",
+      "reported_value_cad": 120000000,
+      "value_basis": "Water Canada industry profile, not owner-confirmed budget",
+      "contractor": "Peak Construction Group Ltd. (self-reported construction involvement; precise contract terms not verified)",
+      "procurement": "RFPQ closed; confirm current completion and remaining commissioning/maintenance packages. Do not conflate wastewater project or imply awarded equipment open.",
+      "regulatory_contact": "shawn.green@sac-isc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84007?culture=en-CA",
+        "https://www.watercanada.net/top50-project/curve-lake-first-nation-water-project/",
+        "https://www.linkedin.com/posts/peak-construction-group-ltd_take-a-look-at-our-progress-at-the-curve-activity-7365511963143041024-ymt0",
+        "https://fnesl.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/9b5db483-5099-45c4-a7a5-2e71e16a39fb",
+        "https://mirandawater.com/curve-lake-first-nation-wastewater/"
+      ],
+      "open_package_verified": false,
+      "batch": 8,
+      "source_dossier": "research/iaac-priority-batch-8-2026-12-13.json"
+    },
+    {
+      "iaac_id": "90016",
+      "name": "Wapekeka First Nation bulk fuel storage upgrades",
+      "owner": "Wapekeka First Nation",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2025-11-21",
+      "priority": "MEDIUM_STATUS_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2025-12-21",
+          "detail": "Public comment period closed; no later determination found."
+        }
+      ],
+      "scope": "Replace nursing station and residence fuel systems with 25,000 L double-walled main tank and two 4,500 L day tanks, piping, valves, fittings, sumps and controls.",
+      "procurement": "No matching current tender or award verified.",
+      "regulatory_contact": "Robyn Bolton, robyn.bolton@sac-isc.gc.ca, 807-358-1698 (environment officer)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90016?culture=en-CA"
+      ],
+      "open_package_verified": false,
+      "batch": 8,
+      "source_dossier": "research/iaac-priority-batch-8-2026-12-13.json"
+    },
+    {
+      "iaac_id": "90550",
+      "name": "Carma Farms barn expansion",
+      "owner": "External proponent (registry); Carma Farms storefront",
+      "location": "11471 Ninth Line, Rouge National Urban Park",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-06-12",
+      "priority": "LOW_STATUS_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2026-07-12",
+          "detail": "Public comment period closed; Parks Canada considering determination."
+        }
+      ],
+      "scope": "Barn storefront addition with storage, kitchen, indoor space and covered patio; intended mid-to-late 2026 completion, not verified. Potential small commercial fit-out, not confirmed buying scope.",
+      "procurement": "No current tender, award or completion verified.",
+      "regulatory_contact": "rouge@pc.gc.ca, 416-264-2020",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90550?culture=en-CA"
+      ],
+      "open_package_verified": false,
+      "batch": 8,
+      "source_dossier": "research/iaac-priority-batch-8-2026-12-13.json"
+    },
+    {
+      "iaac_id": "90015",
+      "related_iaac_ids": [
+        "89444"
+      ],
+      "name": "Transportation Safety and Technology Science Hub",
+      "owner": "PSPC",
+      "location": "Ottawa",
+      "baseline_status": "Completed",
+      "priority": "VERY_HIGH_TRADE_PACKAGE_TRACKING",
+      "project_value_cad": 500000000,
+      "milestones": [
+        {
+          "date": "2022-06",
+          "detail": "Architecture49 and B+H joint venture appointed."
+        },
+        {
+          "date": "2025-03",
+          "detail": "Bird construction management award $12.3m including tax."
+        },
+        {
+          "date": "2026-05-18",
+          "detail": "Site services RFQ bid date, now post-bid per ConstructConnect."
+        },
+        {
+          "date": "2026-10-30",
+          "detail": "PSPC announced exercising full construction management option approximately $404.9m; main construction began fall 2026, expected substantial completion 2031."
+        }
+      ],
+      "contractor": "Bird Construction Group Ltd.",
+      "consultant": "Architecture49 / B+H Architects",
+      "scope": "Laboratories and research workspaces for approximately 260 employees. Prospective categories: laboratory HVAC, electrical distribution, scientific equipment, controls and building trades. Specific remaining packages not confirmed.",
+      "procurement": "Main construction management awarded; $404.9m option not additional to total $500m project value. No verified open trade package.",
+      "contractor_general_phone": "613-912-7738",
+      "public_project_email": "tpsgc.laboratoirescanada-laboratoriescanada.pwgsc@tpsgc-pwgsc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90015",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89444",
+        "https://www.canada.ca/en/public-services-procurement/services/infrastructure-buildings/construction/transportation-safety-technology-science.html",
+        "https://www.newswire.ca/news-releases/government-of-canada-advances-major-infrastructure-project-to-strengthen-transportation-safety-science-and-security-859212071.html",
+        "https://canadabuys.canada.ca/en/tender-opportunities/contract-history/cw2402063-001",
+        "https://canada.constructconnect.com/dcn/canadian-construction-tenders/B470ED9A-4A91-455E-AD99-2B68EB953326",
+        "https://www.bird.ca/contact-us/"
+      ],
+      "open_package_verified": false,
+      "batch": 9,
+      "source_dossier": "research/iaac-priority-batch-9-2026-12-13.json"
+    },
+    {
+      "iaac_id": "83639",
+      "name": "Revitalization of Advanced Electronics and Photonics fabrication facility",
+      "owner": "NRC",
+      "location": "Ottawa",
+      "baseline_status": "Completed",
+      "priority": "HIGH_EXPANSION_MONITOR",
+      "milestones": [
+        {
+          "date": "2023-11-14",
+          "detail": "NRC/NCC favourable environmental determination per registry search."
+        },
+        {
+          "date": "2023-09",
+          "detail": "CPFC expansion construction started."
+        },
+        {
+          "date": "2026-05-04",
+          "detail": "Government announced work toward CPFC commercial spin-off with CDEV to attract private capital."
+        }
+      ],
+      "scope": "CPFC modernization funding $90m plus $25m, not entire AEP project valuation. New 8,000 sq ft building expands cleanroom capacity and accommodates up to two commercial-scale MOCVD reactors. NRC 2025–26 results report confirms semiconductor equipment and automation upgrades. Potential cleanroom HVAC, process utilities and specialized equipment; future purchases unverified.",
+      "procurement": "No verified open package. Track commercial spin-off and procurement separately from historical construction. Registry detail page inaccessible; indexed registry results and NRC sources used.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?search=83639",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?culture=en-CA&projDocs=83639",
+        "https://www.nrc.canada.ca/en/research-development/canadian-photonics-fabrication-centre-facility-expansion",
+        "https://www.canada.ca/en/national-research-council/news/2026/05/future-spin-off-of-the-nrcs-canadian-photonics-fabrication-centre.html",
+        "https://nrc.canada.ca/en/corporate/planning-reporting/national-research-council-canadas-2025-26-departmental-results-report"
+      ],
+      "open_package_verified": false,
+      "batch": 9,
+      "source_dossier": "research/iaac-priority-batch-9-2026-12-13.json"
+    },
+    {
+      "iaac_id": "90568",
+      "name": "Summer Beaver nursing station fuel system upgrades",
+      "owner": "Nibinamik First Nation",
+      "baseline_status": "In progress",
+      "priority": "MEDIUM",
+      "milestones": [
+        {
+          "date": "2026-07-23",
+          "detail": "Public comment period closed; ISC determination pending in accessible registry."
+        }
+      ],
+      "scope": "50,000 L bulk fuel tank, concrete pad, three day tank replacements, piping, two noncombustible fuel kiosks, new controls, fencing and removal of existing tank.",
+      "regulatory_contact": "hannah.silvaggio@sac-isc.gc.ca; 807-624-5921",
+      "procurement": "No verified open tender or contractor award.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90568"
+      ],
+      "open_package_verified": false,
+      "batch": 9,
+      "source_dossier": "research/iaac-priority-batch-9-2026-12-13.json"
+    },
+    {
+      "iaac_id": "81378",
+      "name": "NRC building cooling system replacement",
+      "owner": "NRC",
+      "location": "Ottawa",
+      "baseline_status": "Terminated",
+      "priority": "HISTORICAL_HOLD",
+      "milestones": [
+        {
+          "date": "2021-07-06",
+          "detail": "Assessment terminated; reason not verified."
+        }
+      ],
+      "scope": "Historical cooling system equipment replacement. Terminated assessment does not establish project cancellation.",
+      "procurement": "No recent procurement verified; exclude from active queue.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/81378?culture=en-CA"
+      ],
+      "open_package_verified": false,
+      "batch": 9,
+      "source_dossier": "research/iaac-priority-batch-9-2026-12-13.json"
+    },
+    {
+      "iaac_id": "80192",
+      "related_iaac_ids": [
+        "80196"
+      ],
+      "name": "Sachigo Lake water and wastewater upgrades",
+      "owner": "Sachigo Lake First Nation",
+      "baseline_status": "Completed",
+      "priority": "OPERATIONS_ONLY",
+      "milestones": [
+        {
+          "date": "2019-10-08",
+          "detail": "Baseline completed assessment."
+        },
+        {
+          "date": "2022-11-30",
+          "detail": "ISC announced completion of water infrastructure upgrades including wastewater lagoon expansion; combined investment approximately $29m over five years."
+        }
+      ],
+      "scope": "Historical water plant, distribution extensions and lagoon upgrade. Penn-co identifies $5.7m water treatment contract, JR Cousin Consultants and SUEZ ultrafiltration skids, UV/chlorination and SCADA. Do not add contract value to combined investment.",
+      "procurement": "Completed; operations monitoring only. Direct wastewater registry page inaccessible; search index and government completion release used.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80192",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80196",
+        "https://www.canada.ca/en/indigenous-services-canada/news/2022/11/sachigo-lake-first-nation-completes-water-system-upgrades-lifts-long-term-drinking-water-advisory.html",
+        "https://www.penn-co.com/projects/sachigo-first-nation-water-treatment-plant/"
+      ],
+      "open_package_verified": false,
+      "batch": 9,
+      "source_dossier": "research/iaac-priority-batch-9-2026-12-13.json"
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "existing_lifecycle_candidate": null,
+      "iaac_id": "90761",
+      "name": "Terminal 1 East renovation",
+      "owner": "GTAA",
+      "baseline_updated_at": "2026-09-11",
+      "priority": "VERY_HIGH_TRADE_PACKAGE_TRACKING",
+      "milestones": [
+        {
+          "date": "2026-07-21",
+          "detail": "GTAA announced $1.5bn broader T1/T3 revitalization investment with NORR–DIALOG and PCL."
+        },
+        {
+          "date": "2026-12-10",
+          "detail": "Favourable environmental determination; assessment completed."
+        }
+      ],
+      "scope": "Terminal renovations, exterior civil works, structural steel and foundations, baggage equipment modifications, mechanical and electrical services, controls and drainage.",
+      "procurement": "Broader program design and construction partners appointed; exact T1 East trade awards unverified. Do not attribute $1.5bn to this package alone.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90761",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90761/document/168691",
+        "https://www.torontopearson.com/en/corporate/media/press-releases/2026-07-21"
+      ],
+      "batch": 10,
+      "source_dossier": "research/iaac-priority-batch-10-2026-12-13.json"
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "existing_lifecycle_candidate": null,
+      "iaac_id": "90766",
+      "name": "Baggage Handling Systems Building",
+      "owner": "GTAA",
+      "baseline_updated_at": "2026-09-11",
+      "priority": "VERY_HIGH",
+      "milestones": [
+        {
+          "date": "2026-11-13",
+          "detail": "Favourable environmental determination; assessment completed."
+        }
+      ],
+      "scope": "Approximately 4000 m2 building footprint, sorting and screening buildings, baggage carousels, enclosed elevated conveyors; potential controls, motors, electrical and mechanical systems.",
+      "procurement": "Historical PCL–BEUMER Baggage 2025 master agreement is not evidence of an award for this new facility. New package contractor unverified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90766?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90766/document/168392",
+        "https://www.beumergroup.com/press/beumer-pcl-awarded-gtaa-baggage-2025-master-agreement/"
+      ],
+      "batch": 10,
+      "source_dossier": "research/iaac-priority-batch-10-2026-12-13.json"
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "existing_lifecycle_candidate": null,
+      "iaac_id": "90724",
+      "name": "T1Clean Heat Central Utility Plant Decarbonization – Geoexchange Test Boreholes",
+      "owner": "GTAA",
+      "baseline_updated_at": "2026-08-25",
+      "priority": "HIGH_EARLY_STAGE",
+      "milestones": [
+        {
+          "date": "2026-11-13",
+          "detail": "Favourable environmental determination; assessment completed."
+        }
+      ],
+      "scope": "Three test boreholes, polyethylene U-loops, thermally enhanced grout, pressure and flow testing, 48-hour thermal conductivity tests. Future borefield conditional on test results; not approved by this determination.",
+      "procurement": "Test-drilling contractor and full-system equipment awards unverified; prospective heat pumps and heat exchangers are not confirmed specifications.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90724?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90724/document/168389"
+      ],
+      "batch": 10,
+      "source_dossier": "research/iaac-priority-batch-10-2026-12-13.json"
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "existing_lifecycle_candidate": null,
+      "iaac_id": "90380",
+      "name": "CDF Glycol Storage Structural Rehabilitation",
+      "owner": "GTAA",
+      "baseline_updated_at": "2026-04-16",
+      "priority": "HIGH_EQUIPMENT_REPLACEMENT",
+      "milestones": [
+        {
+          "date": "2026-05-16",
+          "detail": "Comment period closed; assessment in progress, no later determination verified."
+        }
+      ],
+      "scope": "Pumping and control system renewal, piping, valves, ventilation, insulation, structural rehabilitation, electrical services.",
+      "procurement": "No current tender or award verified. Monitor GTAA procurement.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90380",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90380/document/166139"
+      ],
+      "batch": 10,
+      "source_dossier": "research/iaac-priority-batch-10-2026-12-13.json"
+    },
+    {
+      "baseline_status": "In progress",
+      "open_package_verified": false,
+      "existing_lifecycle_candidate": null,
+      "iaac_id": "90030",
+      "name": "PIFFC aviation fuel infrastructure connection",
+      "owner": "PIFFC",
+      "baseline_updated_at": "2025-11-25",
+      "priority": "MEDIUM_STATUS_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2025-12-25",
+          "detail": "Public comment period closed; no subsequent determination located."
+        }
+      ],
+      "scope": "Industrial fuel transfer piping, associated equipment and monitoring systems.",
+      "procurement": "Current status, package purchaser and contractor unverified.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90030?culture=en-CA"
+      ],
+      "batch": 10,
+      "source_dossier": "research/iaac-priority-batch-10-2026-12-13.json"
+    }
+  ]
+}
