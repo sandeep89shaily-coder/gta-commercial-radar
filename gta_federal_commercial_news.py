@@ -29,12 +29,21 @@ def fetch_article(url):
         data=resp.read(MAX_ARTICLE_BYTES+1)
         if len(data)>MAX_ARTICLE_BYTES:raise ValueError("Article exceeds size bound")
         return data
+def parse_feed(data):
+    """Repair only the observed malformed HTML nonbreaking-space entity.
+    Unknown entities and other invalid XML still fail closed.
+    """
+    try:return ET.fromstring(data),0
+    except ET.ParseError:
+        repaired,count=re.subn(rb"&nbsp;",b"&#160;",data)
+        if not count:raise
+        return ET.fromstring(repaired),count
 def recover_entries(data,article_fetcher):
     """Parse all returned items, resolving undated links from original articles."""
-    root=ET.fromstring(data)
+    root,repairs=parse_feed(data)
     if root.tag.rsplit("}",1)[-1] not in {"feed","rss","RDF"}:
         raise ValueError("Not a recognized feed")
-    entries=[];stats={"feed_items":0,"undated_items":0,"article_dates_recovered":0,"article_date_failures":0,"rejected_links":0,"duplicate_links":0}
+    entries=[];stats={"feed_items":0,"undated_items":0,"article_dates_recovered":0,"article_date_failures":0,"rejected_links":0,"duplicate_links":0,"nbsp_entity_repairs":repairs}
     seen=set()
     for node in root.iter():
         if node.tag.rsplit("}",1)[-1] not in {"entry","item"}:continue
