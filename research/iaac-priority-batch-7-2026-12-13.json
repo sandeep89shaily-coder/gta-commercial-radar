@@ -1,0 +1,156 @@
+{
+  "review_date": "2026-12-13",
+  "scope": "Five primary in-progress assessment IDs from uploaded master register. Two related assessment IDs noted without counting as separate primary investigations.",
+  "reconciliation": "No new IDs assigned; full lifecycle reconciliation outstanding.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "records": [
+    {
+      "iaac_id": "90695",
+      "related_iaac_ids": [
+        "90878"
+      ],
+      "name": "Hydro One D6 transmission line relocation",
+      "owner": "Hydro One Networks Inc.",
+      "location": "Petawawa / Chalk River, Ontario",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-08-11",
+      "priority": "HIGH_REGULATORY_AND_PACKAGE_TRACKING",
+      "milestones": [
+        {
+          "date": "2026-10-15",
+          "detail": "DND favourable environmental determination for Garrison Petawawa component."
+        },
+        {
+          "date": "2026-12-06",
+          "detail": "Related AECL assessment 90878 public comment period closed; determination pending."
+        }
+      ],
+      "scope": "115 kV single circuit wood or composite poles; line relocation, transmission structures, civil works, conductor and installation. Hydro One/IAAC broader scope approximately 25 km; OEB EB-2026-0112 application approximately 21 km including 18 km federal lands; reconcile before quoting quantities.",
+      "schedule": "Hydro One targets late 2026 or early 2027 construction start and 2028 in-service, conditional. OEB leave-to-construct application located, final order not verified.",
+      "procurement": "No open package verified.",
+      "public_project_contact": "Community.Relations@HydroOne.com; 1-877-345-6799 (community contact)",
+      "supplier_route": "https://www.hydroone.com/about/suppliers",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90695/document/168187",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90878",
+        "https://oeb.ca/applications/applications-oeb/current-major-applications/eb-2026-0112",
+        "https://www.hydroone.com/about/corporate-information/major-projects/d6relocation"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90507",
+      "name": "NRC M54 parking lot, watermain and storm rehabilitation",
+      "owner": "National Research Council Canada",
+      "location": "1200 Montreal Road, Ottawa",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-06-01",
+      "priority": "HIGH_AWARD_TRACKING",
+      "milestones": [
+        {
+          "date": "2026-06-01",
+          "detail": "IAAC public notice, comment deadline July 1; no later determination verified."
+        },
+        {
+          "date": "2026-10-27",
+          "detail": "Tender notice posting reported by mirror."
+        },
+        {
+          "date": "2026-12-10",
+          "detail": "Reported amended tender closing date, now past."
+        }
+      ],
+      "scope": "Watermain and storm drainage replacement, parking lot reconstruction, accessible sidewalks; potential pipe, fittings, civil and paving supplies.",
+      "solicitation": "CB-654-30369994 / 26-58200",
+      "procurement": "Multiple CanadaBuys mirrors identify matching solicitation. Official detail inaccessible; no award or current extension verified. Track award, not open tender.",
+      "procurement_route": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-654-30369994",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90507",
+        "https://tenderbell.ca/tender/641-m-54-parking-lot-watermain-and-storm-rehabilitation-project",
+        "https://tenderscan.ca/tenders/t/m-54-parking-lot-watermain-and-storm-rehabilitation-project-94511",
+        "https://tendarix.ca/tenders/m-54-parking-lot-watermain-and-storm-rehabilitation-project-532407?hl=en"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90501",
+      "name": "NRC Montreal Road campus sewer separation",
+      "owner": "National Research Council Canada",
+      "location": "Ottawa",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-05-28",
+      "priority": "MEDIUM_AWARD_TRACKING",
+      "milestones": [
+        {
+          "date": "2026-05-28",
+          "detail": "IAAC public notice for separation between buildings M16 and M9, comment deadline June 28."
+        },
+        {
+          "date": "2026-12-08",
+          "detail": "Related Phase 4 campus sewer separation tender reported closing; exact linkage to IAAC scope unverified."
+        }
+      ],
+      "scope": "Separate sanitary and storm drains, excavation, pipe installation and reinstatement.",
+      "solicitation": "CB-800-29484688 (related candidate)",
+      "procurement": "CanadaBuys mirrors locate Phase 4 at same campus; original notice unavailable, cannot establish exact project linkage or award. Reported closing passed.",
+      "procurement_route": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-800-29484688",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90501",
+        "https://ottawasted.ca/contracts/opportunities/cb-800-29484688",
+        "https://tenderbell.ca/tender/622-sanitary-and-storm-sewer-separation-phase-4"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90450",
+      "related_iaac_ids": [
+        "90449"
+      ],
+      "name": "Area X.O Building 430 redevelopment",
+      "owner": "Invest Ottawa, in partnership with NCC",
+      "location": "1740 Woodroffe Avenue, Ottawa",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-05-07",
+      "priority": "HIGH_SCHEDULE_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2026-06-09",
+          "detail": "Public comment period closed; registry still reports assessment in progress."
+        }
+      ],
+      "scope": "Demolition and replacement within footprint, laboratory and test space, offices, collaboration rooms, garages, storage and approximately 84 parking spaces. Potential HVAC, electrical, laboratory fit-out, controls, construction.",
+      "schedule": "Target readiness March 31 2027, original demolition target mid/late 2026. Actual construction and awards not verified.",
+      "procurement": "No matching award/tender verified. Building 441 is related but separately assessed; no combined cost assumed.",
+      "regulatory_contact": "Civil-Enviro@ncc-ccn.ca; 613-239-5000",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90450",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90449",
+        "https://areaxo.com/about-us/"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "83002",
+      "name": "Chiller and cooling tower replacement",
+      "owner": "PSPC",
+      "location": "4905 Dufferin Street, Toronto",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-07-17",
+      "priority": "HISTORICAL_STATUS_HOLD",
+      "milestones": [
+        {
+          "date": "2021-09-16",
+          "detail": "Original public notice; registry still lists assessment in progress. GIS timestamp is not a verified new milestone."
+        }
+      ],
+      "scope": "Two chillers and rooftop cooling tower, pumps, piping, controls, filtration and treatment systems, new concrete base.",
+      "procurement": "No current matching tender or award verified. Do not promote until actual status confirmed.",
+      "regulatory_contact": "PWGSC.ONTECMP-LVEE.TPSGC@tpsgc-pwgsc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/83002"
+      ],
+      "open_package_verified": false
+    }
+  ]
+}
