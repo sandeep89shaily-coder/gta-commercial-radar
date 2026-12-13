@@ -1,15 +1,77 @@
 """Free federal news Atom review collector. No paid AI or publication."""
 from __future__ import annotations
 import argparse,datetime as dt,hashlib,json,re
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import urlsplit
-from gta_official_industrial_announcement_monitor import _http,_entries
+from urllib.request import Request,build_opener,HTTPRedirectHandler
+from gta_official_industrial_announcement_monitor import _http,_entries,_clean,_when
+from gta_industrial_fulltext_discovery import _page,_date_from_article
 ROOT=Path(__file__).resolve().parent
 CONFIG=ROOT/"config/federal_commercial_news_feeds.json"
 GEO=re.compile(r"\b(?:Ontario|Sudbury|Timmins|Thunder Bay|North Bay|Sault Ste\.? Marie|Kenora|Dryden|Red Lake|Toronto|Brampton|Mississauga|Hamilton|Windsor|Oshawa|Kingston|Ottawa|London|Sarnia|Kitchener|Waterloo|Guelph|Barrie|Brantford|Pickering|Darlington|Port Hope|Chalk River|Bruce County|Niagara)\b",re.I)
 ASSET=re.compile(r"\b(?:manufactur\w*|plant|facilit\w*|mine|mining|mill|industrial|equipment|infrastructure|transmission|substation|nuclear|reactor|pipeline|railway|water treatment|wastewater|battery|processing|warehouse|port|data cent\w*)\b",re.I)
 ACTION=re.compile(r"\b(?:invest\w*|fund\w*|expan\w*|construct\w*|approv\w*|licen[cs]\w*|moderniz\w*|upgrad\w*|commission\w*|procure\w*|contract|financ\w*|feasibility|capacity|refurbish\w*)\b",re.I)
 HOSTS={"www.canada.ca","canada.ca","fednor.canada.ca","housing-infrastructure.canada.ca","infrastructure.gc.ca","www.infrastructure.gc.ca","www.cer-rec.gc.ca","cer-rec.gc.ca","www.cnsc-ccsn.gc.ca","cnsc-ccsn.gc.ca","www.nuclearsafety.gc.ca","nuclearsafety.gc.ca","cib-bic.ca","www.cib-bic.ca","ised-isde.canada.ca","natural-resources.canada.ca","www.nrcan.gc.ca","nrcan.gc.ca"}
+MAX_ARTICLE_BYTES=1_500_000
+def article_allowed(url):
+    p=urlsplit(url)
+    return p.scheme=="https" and p.hostname in HOSTS and p.port in {None,443} and not p.username and not p.password and bool(p.path.strip("/"))
+class ArticleRedirect(HTTPRedirectHandler):
+    def redirect_request(self,req,fp,code,msg,headers,newurl):
+        if not article_allowed(newurl):raise ValueError("Unapproved article redirect")
+        return super().redirect_request(req,fp,code,msg,headers,newurl)
+def fetch_article(url):
+    if not article_allowed(url):raise ValueError("Unapproved article URL")
+    req=Request(url,headers={"User-Agent":"ComIntel-Official-News-Review/1.0","Accept":"text/html","Accept-Encoding":"identity"})
+    with build_opener(ArticleRedirect()).open(req,timeout=16) as resp:
+        if not article_allowed(resp.geturl()):raise ValueError("Unapproved article destination")
+        data=resp.read(MAX_ARTICLE_BYTES+1)
+        if len(data)>MAX_ARTICLE_BYTES:raise ValueError("Article exceeds size bound")
+        return data
+def recover_entries(data,article_fetcher):
+    """Parse all returned items, resolving undated links from original articles."""
+    root=ET.fromstring(data)
+    if root.tag.rsplit("}",1)[-1] not in {"feed","rss","RDF"}:
+        raise ValueError("Not a recognized feed")
+    entries=[];stats={"feed_items":0,"undated_items":0,"article_dates_recovered":0,"article_date_failures":0,"rejected_links":0,"duplicate_links":0}
+    seen=set()
+    for node in root.iter():
+        if node.tag.rsplit("}",1)[-1] not in {"entry","item"}:continue
+        stats["feed_items"]+=1
+        fields={};link=""
+        for child in node:
+            name=child.tag.rsplit("}",1)[-1]
+            if name=="link":
+                if child.attrib.get("rel","alternate")=="alternate":
+                    link=child.attrib.get("href") or (child.text or "").strip()
+            else:fields.setdefault(name," ".join(child.itertext()).strip())
+        if not link:link=fields.get("id","")
+        if not article_allowed(link):
+            stats["rejected_links"]+=1;continue
+        if link in seen:
+            stats["duplicate_links"]+=1;continue
+        seen.add(link)
+        title=_clean(fields.get("title",""))
+        body=_clean(fields.get("summary") or fields.get("description") or fields.get("content") or "")
+        day=_when(fields.get("published") or fields.get("pubDate") or fields.get("issued") or "")
+        basis="FEED_PUBLISHER_REPORTED"
+        if day is None:
+            stats["undated_items"]+=1
+            try:
+                p=_page(article_fetcher(link))
+                # Do not accept generic time_datetime: it may be modified time.
+                for key in ("time_datetime","date"):
+                    p.meta.pop(key,None)
+                day,basis=_date_from_article(p)
+                if day is None:raise ValueError("No original article date")
+                body=p.article_text
+                title=p.heading.strip() or title
+                stats["article_dates_recovered"]+=1
+            except Exception:
+                stats["article_date_failures"]+=1;continue
+        if title:entries.append({"url":link,"title":title,"body":body,"publisher_date":day.isoformat(),"date_basis":basis})
+    return entries,stats
 def signal(e,source,today,days):
     link=urlsplit(e["url"])
     if link.scheme!="https" or link.hostname not in HOSTS or not link.path.strip("/"):return None
@@ -21,12 +83,12 @@ def signal(e,source,today,days):
     if not geo and source not in {"FEDNOR","FEDERAL_ONTARIO"}:return None
     if not (ASSET.search(text) and ACTION.search(text)):return None
     url=link._replace(fragment="",query="").geturl().rstrip("/")
-    return {"signal_id":hashlib.sha256(url.encode()).hexdigest()[:24],"source_url":url,"title":e["title"],"publisher_reported_date":str(day),"location_mentioned":geo.group(0) if geo else "Ontario source filter only","source_ids":[source],"classification":"FEDERAL_NEWS_RESEARCH_ONLY","project_location_verified":False,"buyer_verified":False,"open_supplier_package_verified":False,"publication":False}
+    return {"signal_id":hashlib.sha256(url.encode()).hexdigest()[:24],"source_url":url,"title":e["title"],"publisher_reported_date":str(day),"publisher_date_basis":e.get("date_basis","FEED_PUBLISHER_REPORTED"),"location_mentioned":geo.group(0) if geo else "Ontario source filter only","source_ids":[source],"classification":"FEDERAL_NEWS_RESEARCH_ONLY","project_location_verified":False,"buyer_verified":False,"open_supplier_package_verified":False,"publication":False}
 def save(path,payload):
     tmp=path.with_suffix(".tmp")
     tmp.write_text(json.dumps(payload,indent=2,ensure_ascii=False),encoding="utf-8")
     tmp.replace(path)
-def run(results,*,today=None,days=30,fetcher=None,config=CONFIG):
+def run(results,*,today=None,days=30,fetcher=None,article_fetcher=None,config=CONFIG):
     today=today or dt.date.today()
     if not 1<=days<=365:raise ValueError("Invalid lookback")
     root=Path(results).resolve()
@@ -38,10 +100,10 @@ def run(results,*,today=None,days=30,fetcher=None,config=CONFIG):
     for f in sources:
         sid=f["id"]
         try:
-            entries=_entries((fetcher or _http)(f["endpoint"]))
+            entries,stats=recover_entries((fetcher or _http)(f["endpoint"]),article_fetcher or fetch_article)
             if not entries:
-                health[sid]={"status":"NO_DATED_ENTRIES","items":0};continue
-            health[sid]={"status":"PARSED_DATED_ENTRIES","items":len(entries)}
+                health[sid]={"status":"NO_DATED_ENTRIES","items":0,**stats};continue
+            health[sid]={"status":"PARSED_DATED_ENTRIES","items":len(entries),**stats}
             for entry in entries:
                 row=signal(entry,sid,today,days)
                 if row is None:continue
