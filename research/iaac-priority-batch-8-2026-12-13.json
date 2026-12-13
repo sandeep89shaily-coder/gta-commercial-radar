@@ -1,0 +1,166 @@
+{
+  "review_date": "2026-12-13",
+  "scope": "Five primary in-progress baseline assessment IDs verified against uploaded IAAC baseline and public sources. No lifecycle IDs assigned; full private and C-series reconciliation outstanding.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "records": [
+    {
+      "iaac_id": "89958",
+      "name": "TerraCanada National Capital Area Phase 2",
+      "owner": "PSPC",
+      "location": "1200 Montreal Road, Ottawa",
+      "baseline_status": "In progress",
+      "priority": "VERY_HIGH_TRADE_PACKAGE_TRACKING",
+      "project_value_cad": 1050000000,
+      "value_basis": "Official PSPC project overview, updated November 19 2026",
+      "milestones": [
+        {
+          "date": "2023-12",
+          "detail": "AECOM Canada ULC awarded prime design consultant contract."
+        },
+        {
+          "date": "2024-05",
+          "detail": "EBC awarded construction management contract; July 26 announcement states base contract $78.8 million."
+        },
+        {
+          "date": "2026-04-01",
+          "detail": "Phase 2 regulatory comment period closed."
+        },
+        {
+          "date": "2026-07",
+          "detail": "Groundbreaking and major construction began, per PSPC."
+        },
+        {
+          "date": "2026-12-08",
+          "detail": "Trade listing published with reported subcontract bid date December 15 2026 at 2 PM EST; exact package and official amendment not verified."
+        }
+      ],
+      "scope": "33,564 m2 Component 1 facility with structural steel and mass timber, labs, geoscience/mineral processing facilities, mechanical/electrical systems, geothermal loop and site infrastructure. Target completion 2031.",
+      "contractor": "EBC Inc.",
+      "consultant": "AECOM Canada ULC",
+      "procurement": "Published trade listings for plumbing, electrical, geothermal, concrete reinforcement, concrete supply, embeds. Dodge reports December 15 sub-bid deadline, but listing's $1.5bn value differs from official $1.05bn and no exact package or original tender confirmed. Verify with EBC before advertising.",
+      "general_contractor_contact": "ebc-ottawa@ebcinc.com (general office, not verified package buyer)",
+      "public_project_email": "tpsgc.laboratoirescanada-laboratoriescanada.pwgsc@tpsgc-pwgsc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89958?culture=en-CA",
+        "https://www.canada.ca/en/public-services-procurement/services/infrastructure-buildings/construction/terracanada-science-innovation-hub.html",
+        "https://www.canada.ca/en/public-services-procurement/news/2024/07/government-of-canada-announces-milestones-for-new-science-facilities-in-national-capital-area.html",
+        "https://ebcinc.com/en/realisation/terracanada-nca-2/",
+        "https://www.ebcinc.com/en/contact-us/",
+        "https://www.construction.com/projects/nrcc-new-terra-canada-national-capital-area-202600190585",
+        "https://projects.constructconnect.com/details/7728982-rfq-contractor-terra-canada-nca-plumbing-pre-qualification%26find_loc%3D-K1A-0R6",
+        "https://projects.constructconnect.com/details/7728980-rfq-contractor-terra-canada-nca-electrical-pre-qualification%26find_loc%3D-K1A-0R6",
+        "https://projects.constructconnect.com/details/7728984-rfq-contractor-terra-canada-nca%26find_loc%3D-K1A-0R6",
+        "https://projects.constructconnect.com/details/7537100-12447-terra-canada-nca%26find_loc%3D-K1A-0R6",
+        "https://projects.constructconnect.com/details/7743835-rfq-contractor-12447-terra-canada-nca%26find_loc%3D-K1A-0R6"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90451",
+      "name": "Collins Bay Institution fuel storage tank replacements",
+      "owner": "Correctional Service Canada",
+      "location": "Kingston, Ontario",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-05-07",
+      "priority": "HIGH_REGULATORY_UPDATE",
+      "milestones": [
+        {
+          "date": "2026-12-02",
+          "detail": "CSC favourable environmental determination; registry last modified Dec 8."
+        }
+      ],
+      "scope": "Decommission and replace four deteriorating concrete-encased petroleum tanks more than 20 years old; tank and transfer-area design and installation.",
+      "procurement": "No matching current tender or award verified; search CanadaBuys for exact project and follow awarded contractor.",
+      "regulatory_contact": "NHQ.Impact.Assessment.Act-Loi.sur.lEvaluation.dImpact.AC@csc-scc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90451?culture=en-CA",
+        "https://canadabuys.canada.ca/en/tender-opportunities"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "84007",
+      "name": "Curve Lake First Nation water treatment and distribution system",
+      "owner": "Curve Lake First Nation",
+      "location": "Curve Lake, Ontario",
+      "baseline_status": "In progress",
+      "priority": "CONSTRUCTION_AND_COMMISSIONING_TRACKING",
+      "milestones": [
+        {
+          "date": "2022-10-30",
+          "detail": "Registry comment period closed; still listed in progress."
+        },
+        {
+          "date": "2025-01",
+          "detail": "Peak Construction Group reports construction began; historical target November 2026 completion, not verified achieved."
+        },
+        {
+          "date": "2025-01-31",
+          "detail": "Distribution system RFPQ 40071C3 closed."
+        },
+        {
+          "date": "2026-09-08",
+          "detail": "Miranda Water Technologies announced sale of three Miracell 100 Ultra biological systems for separate community wastewater project; not drinking water plant award."
+        }
+      ],
+      "scope": "620 m 400 mm raw water intake, low lift station, DAF/membrane treatment, UV and chlorination, at least 50 m elevated reservoir, ~21 km proposed distribution network. Distribution RFPQ item quantities are package-specific, not entire network.",
+      "reported_value_cad": 120000000,
+      "value_basis": "Water Canada industry profile, not owner-confirmed budget",
+      "contractor": "Peak Construction Group Ltd. (self-reported construction involvement; precise contract terms not verified)",
+      "procurement": "RFPQ closed; confirm current completion and remaining commissioning/maintenance packages. Do not conflate wastewater project or imply awarded equipment open.",
+      "regulatory_contact": "shawn.green@sac-isc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84007?culture=en-CA",
+        "https://www.watercanada.net/top50-project/curve-lake-first-nation-water-project/",
+        "https://www.linkedin.com/posts/peak-construction-group-ltd_take-a-look-at-our-progress-at-the-curve-activity-7365511963143041024-ymt0",
+        "https://fnesl.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/9b5db483-5099-45c4-a7a5-2e71e16a39fb",
+        "https://mirandawater.com/curve-lake-first-nation-wastewater/"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90016",
+      "name": "Wapekeka First Nation bulk fuel storage upgrades",
+      "owner": "Wapekeka First Nation",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2025-11-21",
+      "priority": "MEDIUM_STATUS_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2025-12-21",
+          "detail": "Public comment period closed; no later determination found."
+        }
+      ],
+      "scope": "Replace nursing station and residence fuel systems with 25,000 L double-walled main tank and two 4,500 L day tanks, piping, valves, fittings, sumps and controls.",
+      "procurement": "No matching current tender or award verified.",
+      "regulatory_contact": "Robyn Bolton, robyn.bolton@sac-isc.gc.ca, 807-358-1698 (environment officer)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90016?culture=en-CA"
+      ],
+      "open_package_verified": false
+    },
+    {
+      "iaac_id": "90550",
+      "name": "Carma Farms barn expansion",
+      "owner": "External proponent (registry); Carma Farms storefront",
+      "location": "11471 Ninth Line, Rouge National Urban Park",
+      "baseline_status": "In progress",
+      "baseline_updated_at": "2026-06-12",
+      "priority": "LOW_STATUS_VERIFICATION",
+      "milestones": [
+        {
+          "date": "2026-07-12",
+          "detail": "Public comment period closed; Parks Canada considering determination."
+        }
+      ],
+      "scope": "Barn storefront addition with storage, kitchen, indoor space and covered patio; intended mid-to-late 2026 completion, not verified. Potential small commercial fit-out, not confirmed buying scope.",
+      "procurement": "No current tender, award or completion verified.",
+      "regulatory_contact": "rouge@pc.gc.ca, 416-264-2020",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90550?culture=en-CA"
+      ],
+      "open_package_verified": false
+    }
+  ]
+}
