@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-13",
   "scope": "Internal consolidated lifecycle identity register. No new editorial publication approvals, current procurement claims or verified website indexing. Original IDs preserved. New entries are named approved non-tender project identities; distinct-site and project-package identities are retained, not unique organizations. Procurement records without independently reconciled identity are excluded from project totals.",
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 104,
-    "consolidated_register": 335,
+    "added_project_identities": 107,
+    "consolidated_register": 338,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 335,
+    "projects_with_linked_public_records": 338,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 374,
+    "unique_public_records": 377,
     "dispositions": {
       "linked_existing_project": 232,
       "procurement_record_not_counted": 35,
-      "new_project_identity": 104,
+      "new_project_identity": 107,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -3035,6 +3035,33 @@
       "public_record_ids": [
         "lifecycle:LC-335"
       ]
+    },
+    {
+      "id": "LC-336",
+      "name": "Agnico Eagle Mines Limited - Upper Beaver Gold Project",
+      "location": "Kirkland Lake",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-336"
+      ]
+    },
+    {
+      "id": "LC-337",
+      "name": "Ontario Power Generation Inc. - New Nuclear at Wesleyville",
+      "location": "Port Hope",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-337"
+      ]
+    },
+    {
+      "id": "LC-338",
+      "name": "Public Services and Procurement Canada - Transportation Safety and Technology Science Hub",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-338"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -4870,6 +4897,21 @@
       "status": "new_project_identity",
       "project_id": "LC-335",
       "basis": "Distinct named municipal capital project, screened by project name, location and identifier."
+    },
+    "lifecycle:LC-336": {
+      "status": "new_project_identity",
+      "project_id": "LC-336",
+      "basis": "Official IAAC assessment 82960; accessible register and targeted existing project checks; private aliases not independently accessible."
+    },
+    "lifecycle:LC-337": {
+      "status": "new_project_identity",
+      "project_id": "LC-337",
+      "basis": "Official IAAC assessment 89802; accessible register and targeted existing project checks; private aliases not independently accessible."
+    },
+    "lifecycle:LC-338": {
+      "status": "new_project_identity",
+      "project_id": "LC-338",
+      "basis": "Official IAAC assessment 90015; accessible register and targeted existing project checks; private aliases not independently accessible."
     }
   }
 }
