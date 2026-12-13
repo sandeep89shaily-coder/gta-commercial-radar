@@ -1,0 +1,163 @@
+{
+  "review_date": "2026-12-13",
+  "batch": 35,
+  "scope": "Programmatic comparison of original 1324-row CSV to 166 prior counted unique IDs: 157 of 209 in-progress baseline covered; five new IDs verified present in the remaining 52. Now 162/209 covered, 47 remaining, 171 total primary IDs. Coverage means investigated, not current status independently verified.",
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "reconciliation": "No lifecycle identities assigned. Five Parks Canada records; direct registry retrieval failed for two but indexed official identity and substantive evidence available. Private register and original procurement awards remain outstanding.",
+  "records": [
+    {
+      "owner": "Parks Canada",
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "84018",
+      "name": "Davis Cabin Relocation",
+      "location": "Bruce Peninsula National Park / St Edmunds Bruce Peninsula Museum, Ontario",
+      "baseline_updated_at": "2022-10-05",
+      "priority": "COMPLETED_CONSTRUCTION",
+      "scope": "Relocation of historic cabin, new foundation and flooring, timber restoration, roof, electrical, deck and landscaping.",
+      "milestones": [
+        {
+          "date": "2022-10-05",
+          "detail": "Original CSV assessment start; official indexed registry confirms title and reference, direct retrieval failed."
+        },
+        {
+          "date": "2022",
+          "detail": "Municipal museum history confirms acquisition; local reporting describes Trillium grant approval."
+        },
+        {
+          "date": "2025-06-21",
+          "detail": "Formal opening of restored cabin reported by Bruce Peninsula Press."
+        }
+      ],
+      "procurement": "No live package verified. Local reporting identifies C&T Structural Movers for relocation, McAfee Construction for cedar roof, and several local trades and volunteers; not independently verified contract awards. Replica doors reported in progress at June 2025 opening; current status unverified. Grant amount and contract values not established.",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84018",
+        "https://www.northbrucepeninsula.ca/discover/museum/our-story/",
+        "https://brucepeninsulapress.com/2025/06/24/davis-cabin-opens-at-st-edmunds-bruce-peninsula-museum/"
+      ],
+      "limitations": "Registry direct access unavailable, official indexed identity and independent completion reporting available."
+    },
+    {
+      "owner": "Parks Canada",
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "84020",
+      "name": "Shaw Farm Decommission",
+      "location": "Bruce Peninsula National Park, Ontario",
+      "baseline_updated_at": "2022-10-05",
+      "priority": "LOW_VALUE_HISTORICAL_DECOMMISSIONING",
+      "scope": "Decommission deteriorated abandoned farm buildings, remove debris, restore footprint with native vegetation.",
+      "milestones": [
+        {
+          "date": "2022-10-05",
+          "detail": "Assessment start."
+        },
+        {
+          "date": "2022-11-04",
+          "detail": "Comments closed; indexed official text still in progress."
+        }
+      ],
+      "procurement": "Registry describes collaborative public and community delivery. No matching external award, budget, completion or open tender found.",
+      "regulatory_contact": "pc.bruce-fathomfive.pc@canada.ca; 519-596-2233 (park general office; not a buyer)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84020?culture=en-CA"
+      ],
+      "limitations": "Direct page inaccessible; substantive official indexed text available."
+    },
+    {
+      "owner": "Parks Canada",
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "84019",
+      "name": "Kimball Cottage Decommission",
+      "location": "Bruce Peninsula National Park, Ontario",
+      "baseline_updated_at": "2022-10-05",
+      "priority": "LOW_VALUE_HISTORICAL_DECOMMISSIONING",
+      "scope": "Decommission abandoned cottage, remove debris and restore footprint with native plantings.",
+      "milestones": [
+        {
+          "date": "2022-10-05",
+          "detail": "Assessment start."
+        },
+        {
+          "date": "2022-11-04",
+          "detail": "Comments closed; retrieved registry still in progress."
+        }
+      ],
+      "procurement": "Public/community collaborative delivery proposed. No external award, value, completion or open tender found.",
+      "regulatory_contact": "pc.bruce-fathomfive.pc@canada.ca; 519-596-2233 (park general office; not a buyer)",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/84019"
+      ]
+    },
+    {
+      "owner": "Parks Canada",
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "81447",
+      "name": "Vegetation Maintenance at Point Pelee National Park",
+      "location": "Leamington, Ontario",
+      "baseline_updated_at": "2021-07-15",
+      "priority": "RECURRING_MAINTENANCE_MONITOR",
+      "scope": "Routine annual vegetation management for road, trail, visitor safety and conservation. Potential arboriculture and landscape maintenance services; no outsourced scope confirmed.",
+      "milestones": [
+        {
+          "date": "2021-03-15",
+          "detail": "Basic impact assessment started."
+        },
+        {
+          "date": "2021-04-14",
+          "detail": "Comments closed; retrieved assessment in progress."
+        }
+      ],
+      "procurement": "No matching live maintenance solicitation or award found. Separate marsh viewing tower design procurement not same scope. No project budget or equipment quantities disclosed.",
+      "regulatory_contact": "pelee.info@pc.gc.ca; 519-322-2365",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/81447",
+        "https://parks.canada.ca/pn-np/on/pelee/info/contact"
+      ]
+    },
+    {
+      "owner": "Parks Canada",
+      "baseline_status": "In progress",
+      "publication": false,
+      "open_package_verified": false,
+      "new_project_id": null,
+      "iaac_id": "80385",
+      "name": "Construction of Gazebo - Sault Ste. Marie Canal National Historic Site",
+      "location": "Sault Ste. Marie, Ontario",
+      "baseline_updated_at": "2020-02-17",
+      "priority": "HISTORICAL_CONSTRUCTION_TRACKING",
+      "scope": "Proposed visitor gazebo adjacent to Superintendent's residence, originally scheduled June-August 2020.",
+      "milestones": [
+        {
+          "date": "2019-12-18",
+          "detail": "Assessment start."
+        },
+        {
+          "date": "2020-01-18",
+          "detail": "Registry states public comments closed."
+        },
+        {
+          "date": "2020-06",
+          "detail": "Historical planned start, not evidence of actual construction."
+        }
+      ],
+      "procurement": "No matching award, completion or open tender found. Separate stop-log restoration and bridge repair contracts excluded. No quantities, budget or supplier names confirmed.",
+      "regulatory_contact": "ia-NOFU-ei@pc.gc.ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80385",
+        "https://www.iaac-aeic.gc.ca/050/evaluations/exploration?projDocs=80385"
+      ]
+    }
+  ]
+}
