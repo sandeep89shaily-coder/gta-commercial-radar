@@ -1,0 +1,45 @@
+{
+  "review_date": "2026-12-13",
+  "scope": "Revisit three limited-source cases in batch 40; official indexed project content recovered for all three. Direct live project-page requests failed; no claim of live direct verification.",
+  "baseline_screening_reported": "209/209",
+  "followups_attempted": 3,
+  "official_index_status_recovered": 3,
+  "direct_live_pages_retrieved": 0,
+  "publication": false,
+  "verified_open_supplier_packages": 0,
+  "procurement_review_scope": "Regulatory status only; no independent procurement verification in this follow-up.",
+  "reconciliation": "Private-register reconciliation and final cumulative validation remain pending. No new lifecycle IDs. No operational configurations retained.",
+  "records": [
+    {
+      "iaac_id": "85759",
+      "reported_status": "In progress",
+      "consultation": "Closed; deadline January 29, 2024",
+      "source_quality": "Official indexed project content; direct retrieval failed",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/85759",
+        "https://iaac-aeic.gc.ca/050/evaluations/exploration?search=nuclear"
+      ],
+      "priority": "HOLD_REGULATORY_ONLY"
+    },
+    {
+      "iaac_id": "90457",
+      "reported_status": "In progress",
+      "consultation": "Closed May 28, 2026",
+      "source_quality": "Official indexed project content; direct retrieval failed",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90457"
+      ],
+      "priority": "HOLD_REGULATORY_ONLY"
+    },
+    {
+      "iaac_id": "82983",
+      "reported_status": "In progress",
+      "consultation": "Closed October 13, 2021",
+      "source_quality": "Official indexed project content; direct retrieval failed",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/82983"
+      ],
+      "priority": "HOLD_REGULATORY_ONLY"
+    }
+  ]
+}
