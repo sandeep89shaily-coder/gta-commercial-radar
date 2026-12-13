@@ -1,0 +1,11 @@
+# C109 — Milhaus SRG Ninth Line rental development
+LC-241; cutoff Dec13 2026.
+## Scope and financing
+Primary developer announcement Nov30 published Dec1 confirms CAD100m total project value, 200+ units wood-frame midrise, RBC financing (loan amount undisclosed), early December land closing expected, Q2 2027 construction, Q3 2028 leasing, late2028 completion. Ontario trade sourcing explicitly intended. https://milhaus.com/news/milhaus-srg-brings-purpose-built-rental-to-mississauga/
+Municipal-data mirror checked Dec6 identifies SP/26/42 received Oct30 2026, active under review, 221 units six storeys, RA2 zoning, Ward10 west of Ninth Line north of Eglinton. https://mississaugaiq.ca/development/applications/5180-ninth-line/ . Second mirror https://nhest.ca/pipeline/peel-region/mississauga/5180-ninth-line-mississauga gives Oct29 receipt, discrepancy one day. Calculated project value per proposed unit CAD452489, not hard construction cost.
+## Historical development
+Earlier Branthaven High Line sale brochure describes prior site-plan approval, 208 units, 208 resident and21 visitor parking spaces, 208 lockers; do not attribute to current 221-unit application. Pro forma CAD113.25m hypothetical acquisition and CAD84.9375m hypothetical debt not actual Milhaus acquisition or RBC loan. https://images1.showcase.com/d2/qzHhC_RG0Q7JG93MFSRpHZMeoz39Uz4TEQ5UKQ97YIg/document.pdf#page=4 and #page=20.
+## Contacts
+Mike LaPlante SVP Development local project lead; Tadd Miller CEO; Brad Vogelsmeier SVP Development confirmed Ontario trades intention. Sue McFadden Ward10 councillor not procurement. Corporate https://milhaus.com/ . Direct buyer phone/email unverified.
+## Procurement
+Prospective wood framing, engineered lumber, trusses, foundations, HVAC, plumbing, electrical, sprinklers, windows, elevators, envelope, finishes, appliances, commissioning and maintenance. No verified RFQ, contractor, design consultant, quantities, equipment models, award values, actual spend or closing confirmation. Targeted verification next. No outreach or deployment.
