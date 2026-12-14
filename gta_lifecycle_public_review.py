@@ -79,7 +79,7 @@ def extend_with_master(rows, coverage, master):
     combined = list(rows)
     for row in identities:
         pid = row.get("id")
-        if (not isinstance(pid, str) or not re.fullmatch(r"LC-\\d{3,}", pid)
+        if (not isinstance(pid, str) or not re.fullmatch(r"LC-[0-9]{3,}", pid)
                 or pid in seen or not isinstance(row.get("name"), str)
                 or not row["name"].strip() or not isinstance(row.get("location"), str)):
             raise ValueError("INVALID_OR_DUPLICATE_MASTER_IDENTITY")
