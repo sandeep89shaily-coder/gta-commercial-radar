@@ -6,79 +6,120 @@
       "acquirer": "Royal Gold",
       "successor_ticker": "RGLD",
       "closed_on": "2025-10-20",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/85535/000008553525000149/rgld-20251020.htm"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/85535/000008553525000149/rgld-20251020.htm",
+      "event_type": "COMPLETED_ACQUISITION"
     },
     "SILV": {
       "acquirer": "Coeur Mining",
       "successor_ticker": "CDE",
       "closed_on": "2025-02-14",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/215466/000021546626000004/cde-20251231.htm"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/215466/000021546626000004/cde-20251231.htm",
+      "event_type": "COMPLETED_ACQUISITION"
     },
     "MAG": {
       "acquirer": "Pan American Silver",
       "successor_ticker": "PAAS",
       "closed_on": "2025-09-04",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/771992/000077199225000071/magcompletionnr.htm"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/771992/000077199225000071/magcompletionnr.htm",
+      "event_type": "COMPLETED_ACQUISITION"
     },
     "GATO": {
       "acquirer": "First Majestic Silver",
       "successor_ticker": "AG",
       "closed_on": "2025-01-16",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1308648/000119312525217125/d873062dex47.htm"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1308648/000119312525217125/d873062dex47.htm",
+      "event_type": "COMPLETED_ACQUISITION"
     },
     "MRC": {
       "acquirer": "DNOW",
       "successor_ticker": "DNOW",
       "closed_on": "2025-11-06",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1599617/000119312526072828/R31.htm"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1599617/000119312526072828/R31.htm",
+      "event_type": "COMPLETED_ACQUISITION"
     },
     "ATKR": {
       "acquirer": "Prysmian",
       "successor_ticker": null,
       "closed_on": "2026-10-19",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1666138/000166613826000041/atkr-20261019.htm"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1666138/000166613826000041/atkr-20261019.htm",
+      "event_type": "COMPLETED_ACQUISITION"
     },
     "K": {
       "acquirer": "Mars",
       "successor_ticker": null,
       "closed_on": "2025-12-11",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/55067/000119312525315130/d90636dex991.htm"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/55067/000119312525315130/d90636dex991.htm",
+      "event_type": "COMPLETED_ACQUISITION"
     },
     "THS": {
       "acquirer": "Investindustrial",
       "successor_ticker": null,
       "closed_on": "2026-02-11",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1320695/000132069526000014/projecttaste-closingpressr.htm"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320695/000132069526000014/projecttaste-closingpressr.htm",
+      "event_type": "COMPLETED_ACQUISITION"
     },
     "BERY": {
       "acquirer": "Amcor",
       "successor_ticker": "AMCR",
       "closed_on": "2025-04-30",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1748790/000174879026000022/amcr-20260630.htm"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1748790/000174879026000022/amcr-20260630.htm",
+      "event_type": "COMPLETED_ACQUISITION"
     },
     "BECN": {
       "acquirer": "QXO",
       "successor_ticker": "QXO",
       "closed_on": "2025-04-29",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1236275/000162828026012601/qxo-20251231.htm"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1236275/000162828026012601/qxo-20251231.htm",
+      "event_type": "COMPLETED_ACQUISITION"
     },
     "GMS": {
       "acquirer": "Home Depot",
       "successor_ticker": "HD",
       "closed_on": "2025-09-04",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm",
+      "event_type": "COMPLETED_ACQUISITION"
     },
     "SGEN": {
       "acquirer": "Pfizer",
       "successor_ticker": "PFE",
       "closed_on": "2023-12-14",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/78003/000119312523294930/d553734dex991.htm"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/78003/000119312523294930/d553734dex991.htm",
+      "event_type": "COMPLETED_ACQUISITION"
     },
     "EXAS": {
       "acquirer": "Abbott",
       "successor_ticker": "ABT",
       "closed_on": "2026-03-23",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1800/000110465926033079/tm268709d2_8k.htm"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1800/000110465926033079/tm268709d2_8k.htm",
+      "event_type": "COMPLETED_ACQUISITION"
+    },
+    "BLD": {
+      "acquirer": "QXO",
+      "successor_ticker": "QXO",
+      "closed_on": "2026-07-01",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1633931/000110465926079876/tm2618991d10_8k.htm",
+      "event_type": "COMPLETED_ACQUISITION"
+    },
+    "SAFM": {
+      "acquirer": "Cargill and Continental Grain joint venture",
+      "successor_ticker": null,
+      "closed_on": "2022-07-22",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/812128/000119312522200042/d382821d8k.htm",
+      "event_type": "COMPLETED_ACQUISITION"
+    },
+    "SEE": {
+      "acquirer": "CD&R-affiliated acquisition vehicle Sword Purchaser",
+      "successor_ticker": null,
+      "closed_on": "2026-04-09",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1012100/000119312526148959/d86788d8k.htm",
+      "event_type": "COMPLETED_ACQUISITION"
+    },
+    "WIRE": {
+      "acquirer": "Prysmian",
+      "successor_ticker": null,
+      "closed_on": "2024-07-02",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/850460/000085046024000070/wire-20240628.htm",
+      "event_type": "COMPLETED_ACQUISITION"
     }
   },
   "same_issuer_symbol_changes": {
@@ -87,6 +128,26 @@
       "cik": 1062231,
       "effective_on": "2026-02-05",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1062231/000110465926006480/tm264021d1_8k.htm"
+    }
+  },
+  "historical_non_acquisitions": {
+    "REV": {
+      "event_type": "CHAPTER_11_REORGANIZATION_OLD_SHARES_CANCELLED",
+      "successor_ticker": null,
+      "closed_on": "2023-05-02",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/887921/000095014223001305/eh230351581_1512g.htm"
+    },
+    "GPL": {
+      "event_type": "BANKRUPTCY_ASSIGNMENT",
+      "successor_ticker": null,
+      "closed_on": "2022-12-16",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1300050/000127956922002051/ex991.htm"
+    }
+  },
+  "unresolved_active_identity": {
+    "WSP": {
+      "reason": "Canadian-listed issuer; do not pin an unrelated SEC CIK. Review WSP Global issuer disclosures and licensed Canadian channels.",
+      "source_url": "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=7748388&p="
     }
   }
 }
