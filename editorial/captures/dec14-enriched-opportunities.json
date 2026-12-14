@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-14",
+  "method": "Original factual paraphrases. Burlington municipal pages checked December 14. Tender facts from user-uploaded GTA_RADAR_RESULTS_2026-12-14_085843.zip, GTA_RADAR_PUBLIC_PROCUREMENT.csv; secondary listings checked where available. Original portals could not independently be retrieved; snapshot status is not guaranteed live.",
+  "observations": [
+    {
+      "record_id": "lifecycle:LC-386",
+      "source_url": "https://www.burlington.ca/news-and-notices/posts/current-development-projects/3110-south-service-rd/",
+      "source_date": "2026-10-19",
+      "scope": "Proposed two-storey colocation facility of approximately 5,163 m² with 20 MW electrical demand and air cooling. The City reports conditional site plan approval on October 19; its older under-review label remains visible. The applicant has been working with Burlington Hydro on servicing. The property owner, construction contractor and purchasing authority are unverified.",
+      "contact": "Applicant representatives Aimee Powell, aimee@powellplanning.ca, 647-828-2467; Carly Murphy, carly@powellplanning.ca, 819-743-6274. Planning contacts, not confirmed buyers.",
+      "contact_source_url": "https://www.burlington.ca/news-and-notices/posts/current-development-projects/3110-south-service-rd/",
+      "bid_deadline": null,
+      "limitation": "Planning-stage research only; owner, general contractor, construction budget and unawarded supplier scope not established."
+    },
+    {
+      "record_id": "lifecycle:LC-387",
+      "source_url": "https://www.burlington.ca/news-and-notices/posts/current-development-projects/4495-north-service-rd-dream-summit-industrial/",
+      "source_date": "2026-09-28",
+      "scope": "Proposal for two one-storey industrial buildings with accessory office space and access from North Service Road. Municipal page lists architectural, servicing, stormwater, environmental and geotechnical submissions. No construction award or building area confirmed.",
+      "contact": "Katherine Rauscher, MHBC Planning, krauscher@mhbcplan.com, 905-639-8686 ext. 234 (applicant representative). Municipal planner: Jaclyn Schneider, jaclyn.schneider@burlington.ca, 905-335-7777 ext. 7824 (planning inquiries only). Neither is a confirmed purchaser.",
+      "contact_source_url": "https://www.burlington.ca/news-and-notices/posts/current-development-projects/4495-north-service-rd-dream-summit-industrial/",
+      "bid_deadline": null,
+      "limitation": "Proposed development only; construction cost, contractor and outstanding supplier packages unverified."
+    },
+    {
+      "record_id": "toronto-bid:6026667195",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=f676f46c-de76-4e94-bba7-0a3951aa0603&filters=%7B%22Document+Number%22%3A+%226026667195%22%7D&limit=20",
+      "source_date": "2026-12-11",
+      "scope": "Contract 2 seeks mobile generators. A secondary tender listing describes prior experience with 250–1,000 kW mobile diesel generators, three qualifying projects exceeding CAD 1M each, authorized distribution experience, OHSMS and manufacturer ISO 9001 documentation. These are reported qualification criteria, not confirmed equipment ratings or contract value. Verify official tender documents before bidding.",
+      "contact": "Sahil Chishti, Sahil.Chishti@toronto.ca, 416-338-3107, listed as City purchasing representative in secondary tender listing; confirm via City portal.",
+      "contact_source_url": "https://tenderfabric.com/tenders/9006",
+      "bid_deadline": "2027-01-19 (confirm closing time in City procurement system)",
+      "limitation": "Advertised supply tender in official snapshot; current portal status, quantity and contract value not independently confirmed."
+    },
+    {
+      "record_id": "canadabuys:WS5984222761-Doc5984376422",
+      "source_url": "https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv",
+      "source_date": "2026-12-11",
+      "scope": "Building HVAC, ventilation, fire separation, life-safety and code-compliance improvements. Notice gives a December 17 site visit, 10 a.m.–1 p.m.; interested bidders must register beforehand. The amendment specifies January 15 at 2 p.m. Eastern for submission.",
+      "contact": "Delores Sui, PSPC contracting authority, delores.sui@tpsgc-pwgsc.gc.ca; register or ask formal questions using SAP Ariba Event Messages as directed in the notice.",
+      "contact_source_url": "https://tenderbell.ca/tender/233416-eq754-261594-henry-traill-centre-life-safety-and-hvac-upgrades",
+      "bid_deadline": "2027-01-15 14:00 EST",
+      "limitation": "Advertised construction RFP; award, budget and downstream subcontract packages unverified."
+    },
+    {
+      "record_id": "canadabuys:cb-175-54732496",
+      "source_url": "https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv",
+      "source_date": "2026-11-17",
+      "scope": "Supply two Haas TL-2 CNC toolroom lathes meeting solicitation technical requirements, with delivery by March 31, 2027. Collected notice does not establish contract price or confirm acceptance of alternatives. Verify exact specifications and current amendments.",
+      "contact": "Contracting authority not named in collected snapshot. Use the official CanadaBuys notice and its solicitation documents for contact and bid instructions.",
+      "contact_source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-175-54732496",
+      "bid_deadline": "2026-12-17 12:00 EST",
+      "limitation": "Open snapshot only; live portal status and value not independently verified."
+    }
+  ]
+}
