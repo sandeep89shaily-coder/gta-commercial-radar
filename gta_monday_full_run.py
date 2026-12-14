@@ -1127,6 +1127,10 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
         except (OSError, ValueError, TypeError, KeyError, ImportError, RuntimeError) as exc:
             report["public_lifecycle_review"] = {
                 "status": "REVIEW_QUEUE_HELD", "error_type": type(exc).__name__,
+                "validation_code": (str(exc).split(":", 1)[0]
+                    if isinstance(exc, ValueError) and
+                    __import__("re").fullmatch(r"[A-Z0-9_]{3,100}", str(exc).split(":", 1)[0])
+                    else "UNCLASSIFIED"),
                 "publication": False, "outreach_authorized": False}
     else:
         report["public_lifecycle_review"] = {"status": "NOT_RUN_HISTORICAL_OR_TEST_MODE",
