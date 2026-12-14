@@ -70,6 +70,54 @@ def _source_files(results):
         yield path,rel
 
 
+# Export finite diagnostic codes rather than raw logs (which can contain secrets).
+# Only current-run log files at exact known collector paths are considered.
+_DIAGNOSTIC_LOGS = (
+    "V6_LOGS/municipal_collector.log", "V6_LOGS/business_collector.log",
+    "MONDAY_FULL_RADAR/LOGS/daily_radar.log",
+    "MONDAY_FULL_RADAR/LOGS/council_agenda_intelligence.log",
+    "MONDAY_FULL_RADAR/LOGS/industrial_fulltext_news.log",
+    "MONDAY_FULL_RADAR/LOGS/official_industrial_announcements.log",
+)
+_DIAGNOSTIC_PATTERNS = {
+    "SOURCE_IDENTITY_MISMATCH": "URL failed identity check",
+    "REQUESTS_DEPENDENCY_WARNING": "RequestsDependencyWarning",
+    "TORONTO_SCHEDULE_ALLOWLIST_HOLD": "SOURCE_CSV_OUTSIDE_OFFICIAL_ALLOWLIST",
+    "GIS_ROBOTS_DENIED": "ARCGIS_ROBOTS_ROBOTS_ACCESS_DENIED",
+    "MISSISSAUGA_AGENDA_ADAPTER_GAP": "NO_DIRECT_PDC_URLS_SOURCE_ADAPTER_GAP",
+    "INDUSTRIAL_INDEX_FAILED": "INDEX_FAILED",
+    "PYTHON_TRACEBACK": "Traceback (most recent call last)",
+    "SOURCE_FETCH_FAILED": "!! FAILED:",
+}
+
+def desktop_log_diagnostics(results, started):
+    root = Path(results).resolve()
+    out = {}
+    for name in _DIAGNOSTIC_LOGS:
+        path = root / name
+        if started is None or path.is_symlink() or not path.is_file():
+            continue
+        try:
+            resolved = path.resolve()
+            if not resolved.is_relative_to(root):
+                continue
+            info = resolved.stat()
+            modified = dt.datetime.fromtimestamp(info.st_mtime, dt.timezone.utc)
+            if modified < started:
+                continue
+            if info.st_size > 2_000_000:
+                out[name] = {"status": "LOG_TOO_LARGE_HELD"}
+                continue
+            data = resolved.read_text(encoding="utf-8", errors="replace")
+            out[name] = {"status": "CODE_SCAN_ONLY",
+                         "modified_utc": modified.isoformat(),
+                         "diagnostic_counts": {code: data.count(pattern) for code, pattern
+                                               in _DIAGNOSTIC_PATTERNS.items() if pattern in data}}
+        except OSError:
+            out[name] = {"status": "LOG_UNREADABLE_HELD"}
+    return out
+
+
 def create(results, *, output=None, now=None):
     results=Path(results)
     if not results.is_dir():
@@ -143,6 +191,7 @@ def create(results, *, output=None, now=None):
         "excluded_due_to_size":skipped,
         "file_inventory":[],
         "file_provenance_counts":{k:sum(file_age(x[3])==k for x in collected) for k in ("WRITTEN_SINCE_RUN_START","RETAINED_PRE_RUN","RUN_START_UNKNOWN")},
+        "desktop_log_diagnostics": desktop_log_diagnostics(results, started),
         "desktop_run_summary":{
             "installed_commit":status.get("installed_commit",{}),
             "ontario_expansion":status.get("ontario_expansion",{}),
@@ -150,6 +199,7 @@ def create(results, *, output=None, now=None):
             "corporate_intelligence":status.get("corporate_intelligence",{}),
             "free_corporate_sources":status.get("free_corporate_sources",{}),
             "cross_source_lifecycle_review":status.get("cross_source_lifecycle_review",{}),
+            "public_lifecycle_review":status.get("public_lifecycle_review",{}),
             "freshness_first_daily_selection":status.get("freshness_first_daily_selection",{}),
             "fresh_customer_release_gate":status.get("fresh_customer_release_gate",{}),
         },
