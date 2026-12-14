@@ -849,6 +849,20 @@
         "ajax-tender:nrfp26132": "5836b213eb771f044f25bdf8fdf18a18e48dc14d69a7d968d7a016a4c753bf4b",
         "tdsb-tender:pj27-099p": "bdfb5746f9a1c62004a7c901f6c8ff981e4389af582efd39cb1d562f1ec302f8"
       }
+    },
+    {
+      "snapshot": "release-2026-12-14-utilities-mechanical-followup",
+      "archive_approved_on": "2026-12-14",
+      "archive_reviewer": "Operator authorized source-reviewed public tender release",
+      "record_digests": {
+        "northbay-tender:2026-120": "1ab3fbb6c4f4381c53b52f7c5eb1518506613272f0e3b10124fbc28d5a04fdfa",
+        "halton-tender:s-3277a2-26": "fdf1cb26cf5b333c85aecfa7241f2a189d78746be2fc535823458ed60e41ce00",
+        "halton-tender:p-1354-26": "e6f70d06d72dd14fe6565e5f84975fd1970b46a9115e48e02b26c234c7d57c98",
+        "ucdsb-tender:26-101": "6fbd8b97793c8ef228a368fa5b2eb14f738351fd664fb938b57800998523b743",
+        "waterloo-tender:rfpq26-06": "1403b583a5712a4c912cea0d86f44e7b2c8972780719451a93671b05ea7cbd33",
+        "regionofwaterloo-tender:t2026-233": "ce755233bd8672b51d4134d2acc4a1d4921ffb5b06b5cbca9b89a095351012e9",
+        "regionofwaterloo-tender:t2026-230": "f864658f0cf86a13d9f7de61cfde7189c203557b3b7a2f89e09a4379dfd12ad5"
+      }
     }
   ],
   "revoked_record_ids": []
