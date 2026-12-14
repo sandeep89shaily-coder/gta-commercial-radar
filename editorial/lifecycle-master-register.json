@@ -10,10 +10,10 @@
     "original_projects_linked": 231,
     "projects_with_linked_public_records": 387,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 429,
+    "unique_public_records": 435,
     "dispositions": {
       "linked_existing_project": 232,
-      "procurement_record_not_counted": 38,
+      "procurement_record_not_counted": 44,
       "new_project_identity": 156,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
@@ -5613,6 +5613,36 @@
       "status": "procurement_record_not_counted",
       "project_id": null,
       "basis": "Distinct public procurement notice, not a capital-project identity."
+    },
+    "peel-tender:2026-652t": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Distinct public solicitation, not a capital project identity."
+    },
+    "haliburton-tender:cty-ems-2026-5": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Distinct public solicitation, not a capital project identity."
+    },
+    "brantford-tender:2026-83": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Distinct public solicitation, not a capital project identity."
+    },
+    "oakville-tender:rfp-55-2026": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Distinct public solicitation, not a capital project identity."
+    },
+    "dpcdsb-tender:t-2026-78": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Distinct public solicitation, not a capital project identity."
+    },
+    "hdsb-tender:27-020": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Distinct public solicitation, not a capital project identity."
     }
   }
 }

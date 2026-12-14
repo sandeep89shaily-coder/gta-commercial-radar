@@ -810,6 +810,20 @@
         "canadabuys:WS5984222761-Doc5984376422": "4ed6c65bb100fbd106e5d74368bfd2ffec599d1d512bfa41b8aa8b5e6e9c207f",
         "canadabuys:cb-175-54732496": "d52d1f9b94c3185ea63a46ace5f92017e1ba23dc7c548217951df32225b695f0"
       }
+    },
+    {
+      "snapshot": "release-2026-12-14-email-tender-replenishment",
+      "archive_approved_on": "2026-12-14",
+      "archive_reviewer": "Operator authorized source-reviewed public tender release",
+      "record_digests": {
+        "peel-tender:2026-652t": "1c6fc0b286b227f1e0456268481ce17065155dedbe35d5b7c8d0eacb3a318919",
+        "haliburton-tender:cty-ems-2026-5": "739e2ac89aa4006d292c92bdce68ddb13aaaa7e03ffcdbdec95d9519689f0077",
+        "brantford-tender:2026-83": "8e048003d515e19fe8f2789c798999b391851020bbf0bb16ab51a7ba2c80fbb3",
+        "oakville-tender:rfp-55-2026": "e74d310ee1a9bee297710e1cf97e0161510f3ef38b12cd87552969fbb2fa87f3",
+        "dpcdsb-tender:t-2026-78": "768d994ea88d2c2a6de942ac1d8c228a4adcd61fea5e96f4675ba03c2e49b929",
+        "hdsb-tender:27-020": "84be7c2465bdc8e1c2e8c6c74dc78f5274fb0f4fe5311b45d7ea6b7965f2abe5",
+        "peel-tender:2026-275t": "03f78fc6372a5549a2dd9d0d40aa6a18846e0fd05499374fc6c91d1799c6e63b"
+      }
     }
   ],
   "revoked_record_ids": []
