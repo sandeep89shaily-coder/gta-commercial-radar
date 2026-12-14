@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "published_on": "2026-12-14",
-  "window_days": 7,
+  "window_days": 5,
   "minimum_records": 50,
   "records": [
     {
