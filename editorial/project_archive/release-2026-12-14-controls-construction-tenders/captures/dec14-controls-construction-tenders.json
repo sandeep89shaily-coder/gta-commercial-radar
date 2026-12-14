@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-14",
+  "method": "Original factual summaries of public issuer procurement pages reviewed December 14. Cochrane publication date checked in official bids&tenders publisher index. Named contact included only where publicly identified. Existing notices and closed bids excluded.",
+  "observations": [
+    {
+      "record_id": "hwdsb-tender:2027-115ef",
+      "source_url": "https://hwdsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/87d5a797-55f1-4bb2-b5d8-549a878b93c3",
+      "source_date": "2026-11-20",
+      "scope": "Qualification for future mechanical HVAC subcontract work on school capital projects. Appendix A contains detailed qualification and work requirements. Questions closed December 4; online submissions only.",
+      "stage": "Open public subcontractor qualification",
+      "bid_deadline": "2026-12-15 14:00 EST",
+      "public_contact": "Board procurement through issuer portal; named contact not publicly verified.",
+      "limitations": "Advertised solicitation or qualification; award, contract value and separate downstream supplier packages unverified."
+    },
+    {
+      "record_id": "oxford-tender:loi-www-2026-759",
+      "source_url": "https://oxfordcounty.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/23b67a1d-2ab4-4733-be45-45ae32b0e3cb",
+      "source_date": "2026-11-23",
+      "scope": "Vendor qualification for SCADA integration upgrades at county water and wastewater facilities during 2027–2029 under the SCADA Master Plan. Questions close December 15 at noon; online submission. Specific PLC, telemetry and instrumentation quantities not disclosed.",
+      "stage": "Open public system integrator qualification",
+      "bid_deadline": "2026-12-18 14:00:01 EST",
+      "public_contact": "County procurement via issuer portal; named individual not publicly verified.",
+      "limitations": "Advertised solicitation or qualification; award, contract value and separate downstream supplier packages unverified."
+    },
+    {
+      "record_id": "dsb1-tender:33381-043-7331",
+      "source_url": "https://dsb1.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/504fff53-5056-44ca-bd28-ebe3acfcb599",
+      "source_date": "2026-12-11",
+      "scope": "Building automation and HVAC upgrade tender; advertised duration 18 months. Bid bond required. Optional December 17 site meeting at 3:30 PM Eastern; questions due January 12 at 11:59 PM. Specific equipment quantities and controls architecture require tender documents.",
+      "stage": "Open public construction tender",
+      "bid_deadline": "2027-01-21 15:00 EST",
+      "public_contact": "Board procurement via issuer portal; JLR project reference 33381-043-7331; named contracting contact not publicly verified.",
+      "limitations": "Advertised solicitation or qualification; award, contract value and separate downstream supplier packages unverified.",
+      "publisher_index": "https://opportunities.bidsandtenders.com/?dir=DESC&page=3&pageSize=10&sort=UtcPublishDate&status=Open"
+    },
+    {
+      "record_id": "leamington-tender:rec-92-2026",
+      "source_url": "https://leamington.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/775b5d9f-e144-43d3-b6ec-0db518000e31",
+      "source_date": "2026-12-11",
+      "scope": "Demolition and renovation of existing council chambers, including accessibility ramps and railings. Construction schedule anticipated at two to three months. Questions close December 30 at noon. Plan-taker list not public.",
+      "stage": "Open public construction tender",
+      "bid_deadline": "2027-01-06 11:30 EST",
+      "public_contact": "Municipal procurement via issuer portal; named representative not verified.",
+      "limitations": "Advertised solicitation or qualification; award, contract value and separate downstream supplier packages unverified."
+    },
+    {
+      "record_id": "ajax-tender:nrfp26132",
+      "source_url": "https://ajax.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/5c9f4907-a364-4666-841e-67f81cb41282",
+      "source_date": "2026-12-10",
+      "scope": "Corporate waste management procurement with advertised 60-month term. Portal categories include waste disposal, recycling and containers; detailed scope is in Part 2. Questions due January 8 at 11:30 AM. Specific collection volumes and container requirements not disclosed.",
+      "stage": "Open public service RFP",
+      "bid_deadline": "2027-01-19 11:30:59 EST",
+      "public_contact": "Town procurement via issuer portal; named representative not publicly verified.",
+      "limitations": "Advertised solicitation or qualification; award, contract value and separate downstream supplier packages unverified."
+    },
+    {
+      "record_id": "tdsb-tender:pj27-099p",
+      "source_url": "https://tdsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/615f2d96-e4b0-4074-88c6-80c5212eff8a",
+      "source_date": "2026-12-07",
+      "scope": "Professional services for east retaining wall restoration (TR-24-1155). Tender design documents due February 26, 2027; evaluation based entirely on price. Work affecting school operations is to occur outside school hours. Questions deadline December 14 at noon.",
+      "stage": "Open public professional services RFP",
+      "bid_deadline": "2026-12-17 14:00 EST",
+      "public_contact": "Priyanga Jeyarasalingam, contract specialist named in the issuer notice; use the portal for communications. Direct email not verified.",
+      "limitations": "Advertised solicitation or qualification; award, contract value and separate downstream supplier packages unverified."
+    }
+  ]
+}
