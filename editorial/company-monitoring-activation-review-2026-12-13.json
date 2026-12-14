@@ -57,16 +57,41 @@
       "lane": "hiring",
       "url": "https://jobs.lever.co/flynncompanies",
       "provider_documentation": "https://github.com/lever/postings-api",
-      "status": "HOLD_LIFECYCLE_MEMBERSHIP_AND_API_VALIDATION",
-      "reason": "Lever documents third-party collection of published jobs; direct API test was not retrievable through the research browser. Verify membership in lifecycle register, board linkage and applicable terms before activation."
+      "status": "HOLD_NO_EXACT_LIFECYCLE_MATCH",
+      "reason": "GitHub Actions review found no exact match among the five tested Flynn organization aliases in the extracted lifecycle worklist. This does not rule out other aliases. Do not activate until membership and API rights are confirmed."
     },
     {
       "provider": "PressStream",
       "lane": "corporate",
       "url": "https://pressstream.ca/api/functions/releasesJsonApi?per_page=5",
       "documentation": "https://pressstream.ca/Syndication",
-      "status": "HOLD_LIVE_METADATA_VALIDATION",
-      "reason": "Documented aggregator endpoints; research-browser retrieval failed. No commercial agreement or reproduction rights assumed."
+      "status": "HOLD_COMMERCIAL_PERMISSION_UNCONFIRMED",
+      "reason": "Public aggregator metadata endpoint returned 5/5 valid records in GitHub Actions; publisher documentation offers syndication and editorial selection, but the terms do not expressly confirm this commercial intelligence use, retention or downstream reuse. Obtain confirmation before recurring collection.",
+      "technical_validation": {
+        "run_url": "https://github.com/sandeep89shaily-coder/gta-commercial-radar/actions/runs/49192530000",
+        "status": "SCHEMA_OK",
+        "rows": 5,
+        "valid_metadata_rows": 5,
+        "publication": false
+      },
+      "rights": "https://pressstream.ca/Terms",
+      "publisher_documentation": "https://pressstream.ca/Publishers",
+      "partner_api_documentation": "https://pressstream.ca/SyndicationAPI",
+      "permission_contact": "press@pressstream.ca",
+      "permission_requested": false
     }
-  ]
+  ],
+  "extraction_checkpoint": {
+    "run_url": "https://github.com/sandeep89shaily-coder/gta-commercial-radar/actions/runs/49192530000",
+    "registered_projects": 374,
+    "documents": 610,
+    "organization_candidate_labels": 954,
+    "labels_with_endpoint_evidence": 226,
+    "labels_with_career_evidence": 62,
+    "unresolved_labels": 728,
+    "possible_alias_groups": 57,
+    "verified_official_domains": 0,
+    "verified_career_endpoints": 0,
+    "automated_sources_approved": 0
+  }
 }
