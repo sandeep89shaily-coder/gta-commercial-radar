@@ -771,6 +771,22 @@
         "lifecycle:LC-373": "6938cc424b816e8499e1067b8731b629d9f7ad940692459f031480de98909099",
         "lifecycle:LC-374": "f44a06b74e287e029da5af54517e39ee31c958b8975c3219665adbe2547b7219"
       }
+    },
+    {
+      "snapshot": "release-2026-12-14-clean-fuels-springpole",
+      "archive_approved_on": "2026-12-14",
+      "archive_reviewer": "Operator authorized source-reviewed public project release",
+      "record_digests": {
+        "lifecycle:LC-375": "65a70871240315633d23affa1d3c3a489607b2434c49e7565ef080e77479b041",
+        "lifecycle:LC-376": "3e8c7835c12007d4158e51dc0d30ef9ac6ecc3e63fe81132d03d617c02de4789",
+        "lifecycle:LC-377": "8d417d588894e82ffff194ff280df539719ac7ae56940af7a50ca1884b79d3f9",
+        "lifecycle:LC-378": "23ad52e2e608595fcd7355af293c38627b84e743156a33454094dae9c1869c2a",
+        "lifecycle:LC-379": "2ee1ada4fc5a62aaeb3ae5234235cf9b1d9170b9e94d839e7c8ddce008815056",
+        "lifecycle:LC-380": "0a40f6162f8d21d0620115c017b6ef38d72bb40cf882cb8f60add26cd80dd009",
+        "lifecycle:LC-381": "2a67ed598bb923c77e45819dbc81da8f4debc1606f9bf1ead4289f7ce760a962",
+        "lifecycle:LC-167": "f8cca89159833442eafeeeeef1ced92f13f256502d9b88acb7a743b43a3a812b",
+        "lifecycle:LC-193": "7b0dc69f4f46bafd2f696b0dab4d60cda0b5ab0fdfcb178cb680e79013c81b5a"
+      }
     }
   ],
   "revoked_record_ids": []
