@@ -10,10 +10,10 @@
     "original_projects_linked": 231,
     "projects_with_linked_public_records": 388,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 446,
+    "unique_public_records": 453,
     "dispositions": {
       "linked_existing_project": 232,
-      "procurement_record_not_counted": 54,
+      "procurement_record_not_counted": 61,
       "new_project_identity": 157,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
@@ -5707,6 +5707,41 @@
       "status": "procurement_record_not_counted",
       "project_id": null,
       "basis": "Distinct public solicitation, not a capital-project identity."
+    },
+    "northbay-tender:2026-120": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Distinct procurement notice, not a capital project identity."
+    },
+    "halton-tender:s-3277a2-26": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Distinct procurement notice, not a capital project identity."
+    },
+    "halton-tender:p-1354-26": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Distinct procurement notice, not a capital project identity."
+    },
+    "ucdsb-tender:26-101": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Distinct procurement notice, not a capital project identity."
+    },
+    "waterloo-tender:rfpq26-06": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Distinct procurement notice, not a capital project identity."
+    },
+    "regionofwaterloo-tender:t2026-233": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Distinct procurement notice, not a capital project identity."
+    },
+    "regionofwaterloo-tender:t2026-230": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Distinct procurement notice, not a capital project identity."
     }
   }
 }
