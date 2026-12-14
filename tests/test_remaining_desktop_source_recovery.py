@@ -12,6 +12,10 @@ from http.client import IncompleteRead
 import gta_corporate_intelligence_collector as sec
 import gta_free_dataset_cache as grants
 import gta_lifecycle_public_review as lifecycle
+import gta_free_source_daily as daily
+import gta_industrial_fulltext_discovery as industrial
+import os
+from urllib.error import HTTPError, URLError
 
 ROOT = Path(__file__).resolve().parents[1]
 NOW = dt.datetime(2026, 12, 14, tzinfo=dt.timezone.utc)
@@ -83,6 +87,23 @@ class RemainingRecoveryTests(unittest.TestCase):
             result = grants.refresh(td, now=NOW, opener=lambda _: Interrupted(DATA), max_bytes=10000)
             self.assertEqual(result["error_reason"], "INCOMPLETE_RESPONSE")
             self.assertFalse((Path(td) / "grants.csv").exists())
+
+    def test_hicc_diagnostic_is_bounded_and_does_not_require_manual_log_hunt(self):
+        env = {"COMINTEL_FREE_SOURCES_ENABLE": "1", "COMINTEL_IAAC_LIVE_ENABLE": "1"}
+        with tempfile.TemporaryDirectory() as td, patch.dict(os.environ, env, clear=True), patch.object(daily, "iaac_live", return_value={"status": "ALL_LAYERS_REVIEW_READY"}), patch.object(daily, "diagnose_official", return_value={"sources": {}, "publication": False}) as diagnostic:
+            result = daily.run_daily(td, day=NOW.date())
+            self.assertIn("hicc_schema_diagnostic", result["sources"])
+            self.assertEqual(diagnostic.call_args.kwargs["source_names"], ("HICC_CSV", "HICC_FORECAST_CSV", "HICC_DICTIONARY"))
+            self.assertFalse(result["lifecycle_updates_applied"])
+
+    def test_industrial_timeout_retry_and_access_denial(self):
+        with patch.object(industrial, "_fetch_once", side_effect=[URLError(TimeoutError()), b"ok"]) as fetch, patch.object(industrial.time, "sleep"):
+            self.assertEqual(industrial._fetch("https://www.investontario.ca/press-room"), b"ok")
+            self.assertEqual(fetch.call_count, 2)
+        with patch.object(industrial, "_fetch_once", side_effect=HTTPError("https://www.investontario.ca/press-room", 403, "Forbidden", {}, None)) as fetch:
+            with self.assertRaises(HTTPError):
+                industrial._fetch("https://www.investontario.ca/press-room")
+            self.assertEqual(fetch.call_count, 1)
 
     def test_actual_publication_review_without_private_baseline(self):
         # The CI checkout includes the actual released feed and evidence.
