@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-14",
+  "method": "Original factual summaries from buyer-published procurement notices and publisher indexes, no redistribution of documents. Procurement portal contacts used where named individual unavailable.",
+  "observations": [
+    {
+      "record_id": "peel-tender:2026-652t",
+      "source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/90cb8d75-1c53-4ea9-9484-5f6724b26bc4",
+      "source_date": "2026-11-23",
+      "scope": "Qualified contractor sought for parking garage repairs (project 26206). Advertised duration 24 months; questions due December 14 at noon. Structural repair methods, quantities and detailed trade packages require the tender documents.",
+      "stage": "Open public construction tender",
+      "bid_deadline": "2026-12-18 12:00 EST",
+      "contact": "Peel Procurement general office: procurement@peelregion.ca; 905-791-7800. Bid-specific representative not identified.",
+      "limitations": "Public solicitation or qualification; contract value, award and separate downstream packages not established."
+    },
+    {
+      "record_id": "haliburton-tender:cty-ems-2026-5",
+      "source_url": "https://haliburtoncounty.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/1a211177-8ad7-4c85-904c-3d9396375673",
+      "source_date": "2026-11-20",
+      "scope": "Design, provide, install and maintain a backup generator system compliant with ESA requirements. The portal's public search version describes two November 26–27 site visits as mandatory but flags the individual meetings as nonmandatory. Both dates have passed. December 11 addendum listed; exact generator rating and addendum terms not verified.",
+      "stage": "Open public RFP; site visit eligibility must be confirmed",
+      "bid_deadline": "2027-01-04 13:00:01 EST",
+      "contact": "County procurement through original solicitation portal; named representative not confirmed.",
+      "limitations": "Public solicitation or qualification; contract value, award and separate downstream packages not established."
+    },
+    {
+      "record_id": "brantford-tender:2026-83",
+      "source_url": "https://brantford.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/dd25ed6d-f640-4720-9747-f499c1ff935f",
+      "source_date": "2026-11-19",
+      "scope": "RFSQ to assess general contractors' qualifications, experience and capacity for future pumping station upgrades. Questions deadline December 14 at 3 p.m.; document access fee $43.73 as listed. Pump specifications, electrical and civil quantities not established in public summary.",
+      "stage": "Open public general contractor prequalification",
+      "bid_deadline": "2027-01-07 15:00 EST",
+      "contact": "City procurement via original portal; named representative not verified.",
+      "limitations": "Public solicitation or qualification; contract value, award and separate downstream packages not established."
+    },
+    {
+      "record_id": "oakville-tender:rfp-55-2026",
+      "source_url": "https://oakville.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/376c8b3f-ff27-43e4-902b-39714c35bc9b",
+      "source_date": "2026-12-09",
+      "scope": "Industrial hardware, associated supplies and related services for multiple municipal departments. Advertised term 12 months. Questions due January 6 at 2 p.m. Individual product schedule and quantities not verified.",
+      "stage": "Open public supply RFP",
+      "bid_deadline": "2027-01-11 14:00:59 EST",
+      "contact": "Town procurement via original portal; named purchasing representative not verified.",
+      "limitations": "Public solicitation or qualification; contract value, award and separate downstream packages not established."
+    },
+    {
+      "record_id": "dpcdsb-tender:t-2026-78",
+      "source_url": "https://dpcdsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/87474ea6-e0a1-4d05-a1b9-bec202e28d9c",
+      "source_date": "2026-12-08",
+      "scope": "Replacement lighting products, luminaires, wiring, accessories, electrical devices, specialty lenses and ballasts. Questions due January 6 at noon. Product specifications and quantities require tender schedules.",
+      "stage": "Open public goods tender",
+      "bid_deadline": "2027-01-13 14:00 EST",
+      "contact": "Board purchasing via original portal; named representative not verified.",
+      "limitations": "Public solicitation or qualification; contract value, award and separate downstream packages not established."
+    },
+    {
+      "record_id": "hdsb-tender:27-020",
+      "source_url": "https://hdsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/faa075e0-fdba-4f67-bfad-5997a6ceea8a",
+      "source_date": "2026-12-01",
+      "scope": "RFSQ for future electrical work including service entrances, distribution, lighting and controls, emergency lighting, fire alarms, electric heating, HVAC and motor wiring, and switchboards. Addendum 1 dated December 10; questions due December 15 at 2 p.m. Portal directs bidders to email submission instructions in section 7, not portal upload.",
+      "stage": "Open public electrical contractor prequalification",
+      "bid_deadline": "2027-01-13 14:00 EST",
+      "contact": "Board purchasing representative via section 7 of original RFSQ; name and email not verified.",
+      "limitations": "Public solicitation or qualification; contract value, award and separate downstream packages not established."
+    },
+    {
+      "record_id": "peel-tender:2026-275t",
+      "source_url": "https://peelregion.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/ede7a570-df40-40b7-9027-a2aa02eb1cc5",
+      "source_date": "2026-11-23",
+      "scope": "Upgrade pumping stations at the Heart Lake Community Recycling Centre and Peel Curing Facility while maintaining continuous operations. Advertised nine-month duration. Closing extended from December 18 to January 15 at noon Eastern; questions deadline remains December 14 at noon. Verify pump, controls and construction specifications in bid documents.",
+      "stage": "Open public tender",
+      "bid_deadline": "2027-01-15 12:00 EST",
+      "contact": "Peel Procurement general line 905-791-7800; procurement@peelregion.ca. Use the portal for solicitation questions.",
+      "limitations": "Public solicitation advertised; contract value, award and separate downstream packages not verified."
+    }
+  ]
+}
