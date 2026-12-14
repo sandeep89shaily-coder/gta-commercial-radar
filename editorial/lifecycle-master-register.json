@@ -10,10 +10,10 @@
     "original_projects_linked": 231,
     "projects_with_linked_public_records": 388,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 440,
+    "unique_public_records": 446,
     "dispositions": {
       "linked_existing_project": 232,
-      "procurement_record_not_counted": 48,
+      "procurement_record_not_counted": 54,
       "new_project_identity": 157,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
@@ -5677,6 +5677,36 @@
       "status": "new_project_identity",
       "project_id": "LC-388",
       "basis": "Official city boiler-specific meeting notice and earlier HVAC capital report; accessible register checked."
+    },
+    "hwdsb-tender:2027-115ef": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Distinct public solicitation, not a capital-project identity."
+    },
+    "oxford-tender:loi-www-2026-759": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Distinct public solicitation, not a capital-project identity."
+    },
+    "dsb1-tender:33381-043-7331": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Distinct public solicitation, not a capital-project identity."
+    },
+    "leamington-tender:rec-92-2026": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Distinct public solicitation, not a capital-project identity."
+    },
+    "ajax-tender:nrfp26132": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Distinct public solicitation, not a capital-project identity."
+    },
+    "tdsb-tender:pj27-099p": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Distinct public solicitation, not a capital-project identity."
     }
   }
 }
