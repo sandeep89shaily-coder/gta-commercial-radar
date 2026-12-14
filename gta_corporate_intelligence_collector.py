@@ -36,7 +36,8 @@ PINNED_ISSUERS = {
 }
 def historical_issuer_review():
     path = Path(__file__).resolve().parent / "config/sec_historical_issuer_review.json"
-    return json.loads(path.read_text(encoding="utf-8"))["historical_acquisitions"]
+    review = json.loads(path.read_text(encoding="utf-8"))
+    return {**review["historical_acquisitions"], **review.get("historical_non_acquisitions", {})}
 
 def resolve_issuer(ticker, index):
     pinned=PINNED_ISSUERS.get(ticker)
