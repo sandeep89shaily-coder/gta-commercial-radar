@@ -469,6 +469,20 @@
       "published_at": "2026-12-14T16:10:10Z",
       "kind": "new",
       "summary": "Expansion funding announced; separate maintenance contract awarded"
+    },
+    {
+      "project_id": "LC-386",
+      "record_id": "lifecycle:LC-386",
+      "kind": "new",
+      "published_at": "2026-12-14T12:07:05-05:00",
+      "summary": "Conditional site plan approval; conditions and building permits outstanding or unverified"
+    },
+    {
+      "project_id": "LC-387",
+      "record_id": "lifecycle:LC-387",
+      "kind": "new",
+      "published_at": "2026-12-14T12:07:05-05:00",
+      "summary": "Zoning amendment under review"
     }
   ]
 }
