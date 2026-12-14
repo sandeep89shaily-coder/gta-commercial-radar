@@ -5,16 +5,16 @@
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 150,
-    "consolidated_register": 381,
+    "added_project_identities": 154,
+    "consolidated_register": 385,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 381,
+    "projects_with_linked_public_records": 385,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 420,
+    "unique_public_records": 424,
     "dispositions": {
       "linked_existing_project": 232,
       "procurement_record_not_counted": 35,
-      "new_project_identity": 150,
+      "new_project_identity": 154,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -3449,6 +3449,42 @@
       "public_record_ids": [
         "lifecycle:LC-381"
       ]
+    },
+    {
+      "id": "LC-382",
+      "name": "Alamos Gold - Island Gold District shaft and Magino mill expansion",
+      "location": "Dubreuilville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-382"
+      ]
+    },
+    {
+      "id": "LC-383",
+      "name": "Public Services and Procurement Canada - LaSalle Causeway bridge replacement and renewal",
+      "location": "Kingston",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-383"
+      ]
+    },
+    {
+      "id": "LC-384",
+      "name": "Hydro One Networks Inc. - Virtual power plant deployment and grid flexibility",
+      "location": "Ontario-wide",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-384"
+      ]
+    },
+    {
+      "id": "LC-385",
+      "name": "Shwe Miikaan Limited Partnership - Highway maintenance fleet and operating capacity expansion",
+      "location": "Britt / Parry Sound",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-385"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -5514,6 +5550,26 @@
       "status": "new_project_identity",
       "project_id": "LC-381",
       "basis": "Dec 14 NRCan recipient and project scope checked against accessible master register. Private aliases unavailable."
+    },
+    "lifecycle:LC-382": {
+      "status": "new_project_identity",
+      "project_id": "LC-382",
+      "basis": "Checked accessible register and published feed; private aliases unavailable."
+    },
+    "lifecycle:LC-383": {
+      "status": "new_project_identity",
+      "project_id": "LC-383",
+      "basis": "Checked accessible register and published feed; private aliases unavailable."
+    },
+    "lifecycle:LC-384": {
+      "status": "new_project_identity",
+      "project_id": "LC-384",
+      "basis": "Checked accessible register and published feed; private aliases unavailable."
+    },
+    "lifecycle:LC-385": {
+      "status": "new_project_identity",
+      "project_id": "LC-385",
+      "basis": "Checked accessible register and published feed; private aliases unavailable."
     }
   }
 }

@@ -441,6 +441,34 @@
       "kind": "updated",
       "published_at": "2026-12-14T10:57:00-05:00",
       "summary": "Owner targets are forward-looking, not confirmed award or construction sanction. Prior profile records CAD 957.7 million capital estimate from IAAC June 2026 decision; no change to estimate verified."
+    },
+    {
+      "project_id": "LC-382",
+      "record_id": "lifecycle:LC-382",
+      "published_at": "2026-12-14T16:10:10Z",
+      "kind": "new",
+      "summary": "Expansion under construction; exploration upside"
+    },
+    {
+      "project_id": "LC-383",
+      "record_id": "lifecycle:LC-383",
+      "published_at": "2026-12-14T16:10:10Z",
+      "kind": "new",
+      "summary": "Planning and pre-procurement; RFQ anticipated in 2027"
+    },
+    {
+      "project_id": "LC-384",
+      "record_id": "lifecycle:LC-384",
+      "published_at": "2026-12-14T16:10:10Z",
+      "kind": "new",
+      "summary": "Federal funding announced; vendor selection unconfirmed"
+    },
+    {
+      "project_id": "LC-385",
+      "record_id": "lifecycle:LC-385",
+      "published_at": "2026-12-14T16:10:10Z",
+      "kind": "new",
+      "summary": "Expansion funding announced; separate maintenance contract awarded"
     }
   ]
 }
