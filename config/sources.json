@@ -344,7 +344,7 @@
     "resource_id": "d16de265-35e9-4277-9381-0c311e802e39",
     "expected_resource_name": "Private school contact information",
     "resource_url_contains": [
-      "private_school_contact_information_eng.csv"
+      "private_school_contact_information_eng97.csv"
     ],
     "resource_url_excludes": [
       "international_private_schools"

@@ -184,6 +184,11 @@ class WebCollectorTests(unittest.TestCase):
             actual = dict(current[s['id']])
             if s['id'] == 'toronto_business_licences':
                 self.assertTrue(actual.pop('json_fallback_resource_id'))
+            if s['id'] == 'ontario_private_schools':
+                # Publisher revised the filename, not the pinned resource identity.
+                self.assertEqual(s['resource_url_contains'], ['private_school_contact_information_eng.csv'])
+                self.assertEqual(actual['resource_url_contains'], ['private_school_contact_information_eng97.csv'])
+                s = {**s, 'resource_url_contains': actual['resource_url_contains']}
             self.assertEqual(s,actual)
             self.assertEqual(source_universe_hash(s),source_universe_hash(current[s['id']]))
 

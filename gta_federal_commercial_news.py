@@ -38,6 +38,21 @@ def parse_feed(data):
         repaired,count=re.subn(rb"&nbsp;",b"&#160;",data)
         if not count:raise
         return ET.fromstring(repaired),count
+CER_DIRECT_RSS = "https://www.cer-rec.gc.ca/rss/rssfd.aspx?l=e&c=catNR"
+
+def fetch_cer_feed(url):
+    if url != CER_DIRECT_RSS:
+        raise ValueError("Unexpected CER feed URL")
+    request = Request(url, headers={"User-Agent": "ComIntel-Official-News-Review/1.0",
+                                   "Accept": "application/rss+xml,application/xml,text/xml"})
+    with build_opener(ArticleRedirect()).open(request, timeout=16) as response:
+        if response.geturl() != CER_DIRECT_RSS:
+            raise ValueError("Unexpected CER feed destination")
+        data = response.read(MAX_ARTICLE_BYTES + 1)
+    if len(data) > MAX_ARTICLE_BYTES:
+        raise ValueError("CER feed exceeds size bound")
+    return data
+
 def recover_entries(data,article_fetcher):
     """Parse all returned items, resolving undated links from original articles."""
     root,repairs=parse_feed(data)
@@ -110,6 +125,16 @@ def run(results,*,today=None,days=30,fetcher=None,article_fetcher=None,config=CO
         sid=f["id"]
         try:
             entries,stats=recover_entries((fetcher or _http)(f["endpoint"]),article_fetcher or fetch_article)
+            if not entries and sid == "CER" and fetcher is None:
+                # Official CER-published RSS is a separate fallback, not a date guess.
+                # Keep original Atom health available even if the fallback fails.
+                atom_stats = stats
+                try:
+                    entries, stats = recover_entries(fetch_cer_feed(CER_DIRECT_RSS), article_fetcher or fetch_article)
+                    stats["fallback_source"] = "CER_OFFICIAL_RSS"
+                    stats["original_atom_health"] = atom_stats
+                except (OSError, ValueError, ET.ParseError) as exc:
+                    stats = dict(atom_stats, fallback_status="HELD", fallback_error_type=type(exc).__name__)
             if not entries:
                 health[sid]={"status":"NO_DATED_ENTRIES","items":0,**stats};continue
             health[sid]={"status":"PARSED_DATED_ENTRIES","items":len(entries),**stats}
