@@ -5,16 +5,16 @@
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 154,
-    "consolidated_register": 385,
+    "added_project_identities": 156,
+    "consolidated_register": 387,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 385,
+    "projects_with_linked_public_records": 387,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 424,
+    "unique_public_records": 429,
     "dispositions": {
       "linked_existing_project": 232,
-      "procurement_record_not_counted": 35,
-      "new_project_identity": 154,
+      "procurement_record_not_counted": 38,
+      "new_project_identity": 156,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -3485,6 +3485,24 @@
       "public_record_ids": [
         "lifecycle:LC-385"
       ]
+    },
+    {
+      "id": "LC-386",
+      "name": "Burlington 20 MW data centre development",
+      "location": "Burlington",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-386"
+      ]
+    },
+    {
+      "id": "LC-387",
+      "name": "Dream Summit Industrial two-building development",
+      "location": "Burlington",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-387"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -5570,6 +5588,31 @@
       "status": "new_project_identity",
       "project_id": "LC-385",
       "basis": "Checked accessible register and published feed; private aliases unavailable."
+    },
+    "lifecycle:LC-386": {
+      "status": "new_project_identity",
+      "project_id": "LC-386",
+      "basis": "Exact municipal file and address checked against accessible public register."
+    },
+    "lifecycle:LC-387": {
+      "status": "new_project_identity",
+      "project_id": "LC-387",
+      "basis": "Exact municipal file and address checked against accessible public register."
+    },
+    "toronto-bid:6026667195": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Distinct public procurement notice, not a capital-project identity."
+    },
+    "canadabuys:WS5984222761-Doc5984376422": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Distinct public procurement notice, not a capital-project identity."
+    },
+    "canadabuys:cb-175-54732496": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Distinct public procurement notice, not a capital-project identity."
     }
   }
 }

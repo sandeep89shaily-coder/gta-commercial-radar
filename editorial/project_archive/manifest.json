@@ -798,6 +798,18 @@
         "lifecycle:LC-384": "8eab55ca8afcff1b41bbacc3f0f5b57d5ef4c204e53c419d8c1af993b128def7",
         "lifecycle:LC-385": "97b2f7498bf5dcc99dc8b9f1c73e46e19708bca43dc7817a4a1584c0a212031d"
       }
+    },
+    {
+      "snapshot": "release-2026-12-14-enriched-opportunities",
+      "archive_approved_on": "2026-12-14",
+      "archive_reviewer": "Operator authorized source-reviewed public opportunity research",
+      "record_digests": {
+        "lifecycle:LC-386": "ed0ba88725b0f7890c9620a0c210d2dc61516fe48002aa669dd9cf20f3f789bb",
+        "lifecycle:LC-387": "0e0e3f6fad1f82cdbe457bd12a2f503120458e60d478b890a0a47bcf06f94911",
+        "toronto-bid:6026667195": "1b7278a90bb215fbfd84bcdbb7da33c64461973dd6dfb7149e3852f5901d71e6",
+        "canadabuys:WS5984222761-Doc5984376422": "4ed6c65bb100fbd106e5d74368bfd2ffec599d1d512bfa41b8aa8b5e6e9c207f",
+        "canadabuys:cb-175-54732496": "d52d1f9b94c3185ea63a46ace5f92017e1ba23dc7c548217951df32225b695f0"
+      }
     }
   ],
   "revoked_record_ids": []
