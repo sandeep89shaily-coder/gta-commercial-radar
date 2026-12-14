@@ -824,6 +824,18 @@
         "hdsb-tender:27-020": "84be7c2465bdc8e1c2e8c6c74dc78f5274fb0f4fe5311b45d7ea6b7965f2abe5",
         "peel-tender:2026-275t": "03f78fc6372a5549a2dd9d0d40aa6a18846e0fd05499374fc6c91d1799c6e63b"
       }
+    },
+    {
+      "snapshot": "release-2026-12-14-federal-orillia-followup",
+      "archive_approved_on": "2026-12-14",
+      "archive_reviewer": "Operator authorized source-reviewed public release",
+      "record_digests": {
+        "canadabuys:cb-800-29484688": "85f76d694aae36c26b7c86d846b471d4c97f438366827c1b5e16b33da685ad39",
+        "canadabuys:WS5881296127-Doc5881315907": "e69e4f75f29990dfb08e68dee99f178f0d74a8e55e2ab38678df7086a25eea45",
+        "canadabuys:WS6025504032-Doc6027013137": "934a2cf435219aea24785108a4c5ef84080bf372add8a44ef22fd4ed904905be",
+        "canadabuys:cb-458-96232671": "7656417680687fe70227352db01442eec67da04f5d3b54f0f3c7bc8005efcb1d",
+        "lifecycle:LC-388": "29e7a3ef3753cfb4dd2b14512abf03cef42e6306052ded02ab32380eabe1fc18"
+      }
     }
   ],
   "revoked_record_ids": []
