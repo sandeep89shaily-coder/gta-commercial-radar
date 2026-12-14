@@ -92,7 +92,22 @@ def refresh(cache,*,now=None,opener=None,max_bytes=MAX_BYTES):
             save(meta,updated)
             return result("DOWNLOADED_SCHEMA_HEADER_VALIDATED",cache_available=True,bytes=count,sha256=updated["sha256"])
     except (OSError,ValueError,UnicodeError,csv.Error) as exc:
-        return result("DOWNLOAD_HELD",error_type=type(exc).__name__)
+        # Report a finite diagnostic code; never export raw exceptions or URLs with secrets.
+        known = {
+            "Unapproved redirect destination": "UNAPPROVED_REDIRECT",
+            "Unapproved download destination": "UNAPPROVED_DESTINATION",
+            "Unexpected HTTP status": "UNEXPECTED_HTTP_STATUS",
+            "Content-Length required for snapshot completeness": "MISSING_CONTENT_LENGTH",
+            "Download exceeds allowed size": "SIZE_LIMIT",
+            "Unexpected content encoding": "CONTENT_ENCODING",
+            "Download bounds exceeded": "TRANSFER_LIMIT",
+            "Incomplete response": "INCOMPLETE_RESPONSE",
+            "Official CSV schema mismatch": "SCHEMA_MISMATCH",
+            "Empty CSV": "EMPTY_CSV",
+        }
+        reason = known.get(str(exc), "HTTP_ERROR" if isinstance(exc, HTTPError) else "UNCLASSIFIED")
+        return result("DOWNLOAD_HELD",error_type=type(exc).__name__,error_reason=reason,
+                      **({"http_status": exc.code} if isinstance(exc, HTTPError) else {}))
     finally:
         part.unlink(missing_ok=True)
 if __name__=="__main__":
