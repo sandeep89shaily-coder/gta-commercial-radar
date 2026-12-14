@@ -378,6 +378,69 @@
       "kind": "new",
       "published_at": "2026-12-13T16:02:44-05:00",
       "summary": "New source-reviewed project research. Assessment remains in progress. Separate accessibility project 80314 is not evidence of award for this project. Community procurement unverified."
+    },
+    {
+      "project_id": "LC-375",
+      "record_id": "lifecycle:LC-375",
+      "kind": "new",
+      "published_at": "2026-12-14T10:57:00-05:00",
+      "summary": "Federal contribution of CAD 45 million is not total project cost. Air approval 8158-DUPHHB is reported in Ontario registry search; construction awards and remaining packages unverified."
+    },
+    {
+      "project_id": "LC-376",
+      "record_id": "lifecycle:LC-376",
+      "kind": "new",
+      "published_at": "2026-12-14T10:57:00-05:00",
+      "summary": "Combined federal funding of CAD 6,879,878 across two awards to one recipient; not a single construction contract, combined project cost or confirmed open procurement."
+    },
+    {
+      "project_id": "LC-377",
+      "record_id": "lifecycle:LC-377",
+      "kind": "new",
+      "published_at": "2026-12-14T10:57:00-05:00",
+      "summary": "CAD 3,315,225 is announced public funding, not total capital or available orders. Funding may predate today's announcement."
+    },
+    {
+      "project_id": "LC-378",
+      "record_id": "lifecycle:LC-378",
+      "kind": "new",
+      "published_at": "2026-12-14T10:57:00-05:00",
+      "summary": "CAD 1,982,416 is announced feasibility funding, not construction investment or equipment procurement."
+    },
+    {
+      "project_id": "LC-379",
+      "record_id": "lifecycle:LC-379",
+      "kind": "new",
+      "published_at": "2026-12-14T10:57:00-05:00",
+      "summary": "CAD 1,963,538 is announced study funding only; no confirmed equipment order."
+    },
+    {
+      "project_id": "LC-380",
+      "record_id": "lifecycle:LC-380",
+      "kind": "new",
+      "published_at": "2026-12-14T10:57:00-05:00",
+      "summary": "CAD 1,402,353 is announced study funding, not total investment or purchasing budget."
+    },
+    {
+      "project_id": "LC-381",
+      "record_id": "lifecycle:LC-381",
+      "kind": "new",
+      "published_at": "2026-12-14T10:57:00-05:00",
+      "summary": "CAD 1,275,000 is announced federal R&D funding; equipment vendor selection and orders unverified."
+    },
+    {
+      "project_id": "LC-167",
+      "record_id": "lifecycle:LC-167",
+      "kind": "updated",
+      "published_at": "2026-12-14T10:57:00-05:00",
+      "summary": "CAD 28,070,460 is federal funding, not a new construction contract. Existing LC-167 retained; no outstanding package verified."
+    },
+    {
+      "project_id": "LC-193",
+      "record_id": "lifecycle:LC-193",
+      "kind": "updated",
+      "published_at": "2026-12-14T10:57:00-05:00",
+      "summary": "Owner targets are forward-looking, not confirmed award or construction sanction. Prior profile records CAD 957.7 million capital estimate from IAAC June 2026 decision; no change to estimate verified."
     }
   ]
 }

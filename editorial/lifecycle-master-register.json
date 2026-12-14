@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "scope": "Internal consolidated lifecycle identity register. No new editorial publication approvals, current procurement claims or verified website indexing. Original IDs preserved. New entries are named approved non-tender project identities; distinct-site and project-package identities are retained, not unique organizations. Procurement records without independently reconciled identity are excluded from project totals.",
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 143,
-    "consolidated_register": 374,
+    "added_project_identities": 150,
+    "consolidated_register": 381,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 374,
+    "projects_with_linked_public_records": 381,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 413,
+    "unique_public_records": 420,
     "dispositions": {
       "linked_existing_project": 232,
       "procurement_record_not_counted": 35,
-      "new_project_identity": 143,
+      "new_project_identity": 150,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -3386,6 +3386,69 @@
       "public_record_ids": [
         "lifecycle:LC-374"
       ]
+    },
+    {
+      "id": "LC-375",
+      "name": "Greenfield Global Inc. - Chatham renewable natural gas and municipal organics project",
+      "location": "Chatham",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-375"
+      ]
+    },
+    {
+      "id": "LC-376",
+      "name": "Walker RNG Inc. - Aylmer RNG and feedstock preparation developments",
+      "location": "Aylmer",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-376"
+      ]
+    },
+    {
+      "id": "LC-377",
+      "name": "Eusi Farms Ltd. - Forest on-farm anaerobic digestion and RNG upgrading",
+      "location": "Forest",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-377"
+      ]
+    },
+    {
+      "id": "LC-378",
+      "name": "Radius RNG LP - Nanticoke renewable natural gas feasibility study",
+      "location": "Nanticoke",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-378"
+      ]
+    },
+    {
+      "id": "LC-379",
+      "name": "Lake Nipigon Forest Management Inc. - Lake Nipigon RNG and biocarbon feasibility and FEED",
+      "location": "Kaministiquia",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-379"
+      ]
+    },
+    {
+      "id": "LC-380",
+      "name": "Walker Environmental Group - Niagara Falls waste conversion and biocarbon feasibility",
+      "location": "Niagara Falls",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-380"
+      ]
+    },
+    {
+      "id": "LC-381",
+      "name": "DCL International Inc. - Concord hydrogen electrolyzer prototype development",
+      "location": "Concord",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-381"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -5416,6 +5479,41 @@
       "status": "new_project_identity",
       "project_id": "LC-374",
       "basis": "IAAC 88657; accessible register checked; separate private aliases unavailable."
+    },
+    "lifecycle:LC-375": {
+      "status": "new_project_identity",
+      "project_id": "LC-375",
+      "basis": "Dec 14 NRCan recipient and project scope checked against accessible master register. Private aliases unavailable."
+    },
+    "lifecycle:LC-376": {
+      "status": "new_project_identity",
+      "project_id": "LC-376",
+      "basis": "Dec 14 NRCan recipient and project scope checked against accessible master register. Private aliases unavailable."
+    },
+    "lifecycle:LC-377": {
+      "status": "new_project_identity",
+      "project_id": "LC-377",
+      "basis": "Dec 14 NRCan recipient and project scope checked against accessible master register. Private aliases unavailable."
+    },
+    "lifecycle:LC-378": {
+      "status": "new_project_identity",
+      "project_id": "LC-378",
+      "basis": "Dec 14 NRCan recipient and project scope checked against accessible master register. Private aliases unavailable."
+    },
+    "lifecycle:LC-379": {
+      "status": "new_project_identity",
+      "project_id": "LC-379",
+      "basis": "Dec 14 NRCan recipient and project scope checked against accessible master register. Private aliases unavailable."
+    },
+    "lifecycle:LC-380": {
+      "status": "new_project_identity",
+      "project_id": "LC-380",
+      "basis": "Dec 14 NRCan recipient and project scope checked against accessible master register. Private aliases unavailable."
+    },
+    "lifecycle:LC-381": {
+      "status": "new_project_identity",
+      "project_id": "LC-381",
+      "basis": "Dec 14 NRCan recipient and project scope checked against accessible master register. Private aliases unavailable."
     }
   }
 }
