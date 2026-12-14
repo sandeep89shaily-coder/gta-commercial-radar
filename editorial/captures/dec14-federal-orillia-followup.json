@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-14",
+  "method": "Original factual summaries. Four tenders appeared in December 12 official CanadaBuys email alert. Direct live detail pages inaccessible. NRC and Bath original government PDFs, dam contract history and federal authorization, Aroland government directory, and secondary notice mirrors provide corroboration. No claim of present unrestricted bid eligibility. Orillia official meeting notice and November council information report distinguish prior award from future discussion.",
+  "observations": [
+    {
+      "record_id": "canadabuys:cb-800-29484688",
+      "primary_url": "https://canadabuys.canada.ca/sites/default/files/webform/tender_notice/108559/26-58165_npp-apm.pdf",
+      "additional_source_url": "https://radarpublic.ca/en/notice/28967-separation-of-sanitary-and-storm-sewers-phase-4",
+      "original_notice": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-800-29484688",
+      "additional_sources": [],
+      "scope": "Contractor required for separation of sanitary and storm sewer systems at the NRC Montreal Road campus. The original public notice advertised an opportunity amount range of CAD 2,000,001–10,000,000 and lowest compliant price selection. Attendance at one of the October 15 or 16 mandatory visits was required. Secondary index reports amendment 6 extended closing to December 15.",
+      "stage": "Restricted bid eligibility — mandatory site visits passed; reported open notice",
+      "source_date": "2026-10-01",
+      "bid_deadline": "2026-12-15 14:00 EST (reported amendment; verify in CanadaBuys)",
+      "public_contact": "Jonathan Bullard, NRC procuring office, Jonathan.bullard@nrc-cnrc.gc.ca (original notice).",
+      "limitations": "Original advertised amount range is not contract award or remaining package value. Current portal status not independently retrieved."
+    },
+    {
+      "record_id": "canadabuys:WS5881296127-Doc5881315907",
+      "primary_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws5881296127-doc5881315907",
+      "additional_source_url": "https://tenderbell.ca/tender/935-eq754-270295-nassau-mills-dam-at-lock-22-replacement",
+      "original_notice": "https://canadabuys.canada.ca/en/tender-opportunities/contract-history/cw2424303-000",
+      "additional_sources": [
+        "https://osdp-psdo.canada.ca/dp/en/search/metadata/DFO-IA-1-FileId-375160-ActionLogId-2129769",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/88838?culture=en-CA"
+      ],
+      "scope": "Replacement of the dam at Lock 22. Fisheries and Oceans Canada authorization describes concrete replacement downstream and removal of the existing structure. CanadaBuys contract history records CIMA Canada Inc. engineering award on January 20, 2026 (separate contract). Later design/construction solicitation had an October 15 mandatory visit; secondary notice reports December 18 at 2 PM deadline.",
+      "stage": "Restricted bid eligibility — mandatory site visit passed; reported open RFP",
+      "source_date": "2026-09-24",
+      "bid_deadline": "2026-12-18 14:00 EST (reported amendment; verify in Ariba)",
+      "public_contact": "Lauren Woodhall, PSPC tender representative, lauren.woodhall@tpsgc-pwgsc.gc.ca, as listed in secondary notice; confirm through the official solicitation.",
+      "limitations": "Construction solicitation value and award unknown. Prior CIMA engineering award is not the new construction contract. Official tender detail page inaccessible during review."
+    },
+    {
+      "record_id": "canadabuys:WS6025504032-Doc6027013137",
+      "primary_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6025504032-doc6027013137",
+      "additional_source_url": "https://tenderbell.ca/tender/225708-soil-remediation-at-aroland-first-nation",
+      "original_notice": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6025504032-doc6027013137",
+      "additional_sources": [],
+      "scope": "Excavation of non-hazardous soil affected by petroleum hydrocarbons at three sites. The reported requirement is completion within two weeks after contract award. Secondary tender records classify the procurement as selective rather than unrestricted open competition.",
+      "stage": "Restricted/selective tendering — reported open notice; eligibility unconfirmed",
+      "source_date": "2026-12-08",
+      "bid_deadline": "2027-01-07 14:00 EST (reported; verify in CanadaBuys)",
+      "public_contact": "Ambreen Dhillon, PSPC, Ambreen.Dhillon@tpsgc-pwgsc.gc.ca (government directory corroborates email; tender representative reported by secondary notice).",
+      "limitations": "No contract price or award verified; original tender page inaccessible. Selective eligibility must be confirmed."
+    },
+    {
+      "record_id": "canadabuys:cb-458-96232671",
+      "primary_url": "https://canadabuys.canada.ca/sites/default/files/webform/tender_notice/115492/5506046--npp.pdf",
+      "additional_source_url": "https://tenderbell.ca/tender/180270-detention-door-replacement-x-3-rtc-upgrades-unit-5-bath-institution",
+      "original_notice": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-458-96232671",
+      "additional_sources": [],
+      "scope": "Supply and install three specialized replacement doors and frames, including removal, disposal and associated wall repairs. Original procurement notice requires Canadian suppliers and lowest compliant price; completion by March 31, 2027. Secondary sources disagree on closing time and notice classification; confirm the official solicitation before bidding.",
+      "stage": "Restricted public procurement — Canadian suppliers only; notice classification and closing time require confirmation",
+      "source_date": "2026-12-02",
+      "bid_deadline": "2027-01-05 (closing time to be confirmed)",
+      "public_contact": "Elizabeth Lake, contracting authority, Elizabeth.lake@csc-scc.gc.ca, 613-328-9647 (original procurement notice).",
+      "limitations": "No award or price confirmed; secondary sources show January 5 but disagree on time. Live tender page not independently retrieved."
+    },
+    {
+      "record_id": "lifecycle:LC-388",
+      "primary_url": "https://www.orillia.ca/news-and-notices/posts/public-notice-special-council-meeting-re-water-filtration-plant-boiler-replacement/",
+      "additional_source_url": "https://orillia.civicweb.net/document/391393/",
+      "original_notice": "https://www.orillia.ca/news-and-notices/posts/public-notice-special-council-meeting-re-water-filtration-plant-boiler-replacement/",
+      "additional_sources": [
+        "https://orillia.bidsandtenders.ca/"
+      ],
+      "scope": "November council information package reports the 2025–26 HVAC capital program total budget of CAD 731,028 across multiple facilities. The tender ITT-2026-078 closed October 5 with bids over budget; staff prioritized and awarded selected works including the filtration plant boiler. December 11 notice schedules a special council meeting for December 16 at 4 PM to discuss boiler replacement; outcome, contractor and any new purchasing scope not yet verified.",
+      "stage": "Previously awarded HVAC work; special council review scheduled",
+      "source_date": "2026-12-11",
+      "bid_deadline": null,
+      "public_contact": "Council Services Division, councilservices@orillia.ca, 705-325-1311 (meeting information only; purchasing authority not established).",
+      "limitations": "CAD 731,028 is the multi-facility HVAC program budget, not an individual boiler price. Existing award reported; contractor and remaining work unverified."
+    }
+  ]
+}
