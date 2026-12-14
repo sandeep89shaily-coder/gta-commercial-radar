@@ -836,6 +836,19 @@
         "canadabuys:cb-458-96232671": "7656417680687fe70227352db01442eec67da04f5d3b54f0f3c7bc8005efcb1d",
         "lifecycle:LC-388": "29e7a3ef3753cfb4dd2b14512abf03cef42e6306052ded02ab32380eabe1fc18"
       }
+    },
+    {
+      "snapshot": "release-2026-12-14-controls-construction-tenders",
+      "archive_approved_on": "2026-12-14",
+      "archive_reviewer": "Operator authorized source-reviewed public tender release",
+      "record_digests": {
+        "hwdsb-tender:2027-115ef": "e87b1232068631d14206f6aa262e7b0fba4fa3d1c7422a25cb88d5395c18a7ab",
+        "oxford-tender:loi-www-2026-759": "dfb71f71e8ff09385e08a5b41c155dd5cfd946f5d025655a338f2d4e1f6da461",
+        "dsb1-tender:33381-043-7331": "b4c2f59a62c66f9d577fb8f122b9e55a38281bfd2b5c57c573d73ec7233f1f0d",
+        "leamington-tender:rec-92-2026": "39779dfd684bfbe4f8df8e9989fa68f2acb975c9d00e3b6f219093acad69067e",
+        "ajax-tender:nrfp26132": "5836b213eb771f044f25bdf8fdf18a18e48dc14d69a7d968d7a016a4c753bf4b",
+        "tdsb-tender:pj27-099p": "bdfb5746f9a1c62004a7c901f6c8ff981e4389af582efd39cb1d562f1ec302f8"
+      }
     }
   ],
   "revoked_record_ids": []
