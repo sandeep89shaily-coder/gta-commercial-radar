@@ -1,0 +1,72 @@
+{
+  "reviewed_on": "2026-12-13",
+  "status": "INTERNAL_REVIEW_ONLY",
+  "publication": false,
+  "automated_collection_approved": 0,
+  "notes": "Manually reviewed public source facts, not a change from a prior baseline or confirmation of open procurement. No copied job descriptions, personal details, or automated site approvals.",
+  "observations": [
+    {
+      "employer": "MTE Consultants",
+      "kind": "hiring",
+      "observed_on": "2026-12-13",
+      "source": "https://mte85.com/careers/",
+      "facts": "Current career page lists building engineering project coordination, structural engineering, survey coordination and technical roles in Ontario.",
+      "interpretation": "Technical recruitment is a workload signal only; no named new project or equipment purchase inferred."
+    },
+    {
+      "employer": "Can Art Aluminum",
+      "kind": "corporate",
+      "event_date": "2026-09-14",
+      "source": "https://www.canart.com/public/news",
+      "facts": "Company announced completion of its acquisition of BRT Extrusions.",
+      "interpretation": "Historical acquisition and integration signal, not new procurement."
+    }
+  ],
+  "source_review": [
+    {
+      "employer": "Can Art Aluminum",
+      "lane": "corporate",
+      "url": "https://www.canart.com/public/news",
+      "rights": "https://www.canart.com/terms-use",
+      "status": "HOLD_NONCOMMERCIAL_TERMS",
+      "reason": "Website terms restrict the granted website usage rights to personal, educational and noncommercial purposes."
+    },
+    {
+      "employer": "MTE Consultants",
+      "lane": "hiring",
+      "url": "https://mte85.com/careers/",
+      "status": "HOLD_COLLECTION_PERMISSION_UNCONFIRMED",
+      "reason": "Public human-readable postings are not a confirmed commercial automated feed."
+    },
+    {
+      "employer": "Baylis Medical Technologies",
+      "lane": "hiring",
+      "url": "https://baylismedtech.com/careers/",
+      "status": "HOLD_ATS_PERMISSION_AND_ADAPTER",
+      "reason": "Employer links an UKG/UltiPro portal; Greenhouse and Lever adapters do not apply."
+    },
+    {
+      "employer": "Temspec",
+      "lane": "hiring",
+      "url": "https://temspec.com/an-inside-look/careers/",
+      "status": "HOLD_APPLICATION_PAGE",
+      "reason": "General application destination, no usable machine-readable listings confirmed."
+    },
+    {
+      "employer": "Flynn Group of Companies",
+      "lane": "hiring",
+      "url": "https://jobs.lever.co/flynncompanies",
+      "provider_documentation": "https://github.com/lever/postings-api",
+      "status": "HOLD_LIFECYCLE_MEMBERSHIP_AND_API_VALIDATION",
+      "reason": "Lever documents third-party collection of published jobs; direct API test was not retrievable through the research browser. Verify membership in lifecycle register, board linkage and applicable terms before activation."
+    },
+    {
+      "provider": "PressStream",
+      "lane": "corporate",
+      "url": "https://pressstream.ca/api/functions/releasesJsonApi?per_page=5",
+      "documentation": "https://pressstream.ca/Syndication",
+      "status": "HOLD_LIVE_METADATA_VALIDATION",
+      "reason": "Documented aggregator endpoints; research-browser retrieval failed. No commercial agreement or reproduction rights assumed."
+    }
+  ]
+}
