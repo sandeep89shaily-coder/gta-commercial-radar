@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-14",
+  "source_observations": [
+    {
+      "record_id": "lifecycle:LC-382",
+      "primary_url": "https://www.alamosgold.com/news-and-events/news/news-details/2026/Alamos-Gold-Extends-High-Grade-Mineralization-Across-Island-Gold-Deposit-Including-Wide-Step-Out-Holes-to-the-West-East-and-at-Depth-Demonstrating-the-Significant-Potential-for-Near-and-Long-Term-Growth/default.aspx",
+      "secondary_url": "https://www.alamosgold.com/news-and-events/news/news-details/2026/Alamos-Gold-Reports-Third-Quarter-2026-Results/default.aspx",
+      "publisher": "Alamos Gold",
+      "published_on": "2026-12-01",
+      "original_factual_summary": "December 1 drilling results indicate potential growth beyond existing reserves and resources, not sanction of another expansion. October 28 results target shaft commissioning in mid-2027 after an ore and waste handling delay, and Magino mill expansion completion in 2028.",
+      "verification_limitation": "No verified open package or incremental budget."
+    },
+    {
+      "record_id": "lifecycle:LC-383",
+      "primary_url": "https://www.canada.ca/en/public-services-procurement/news/2026/11/government-of-canada-moves-forward-with-permanent-bridge-replacement-and-renewal-of-the-lasalle-causeway.html",
+      "secondary_url": "https://www.canada.ca/en/public-services-procurement/services/infrastructure-buildings/bridges-docks-dams/lasalle-causeway/replacement-renewal.html",
+      "publisher": "Public Services and Procurement Canada",
+      "published_on": "2026-11-16",
+      "original_factual_summary": "Budget 2026 commitment uses $261.8 million in existing funding to replace the temporary bridge with a movable crossing and renew the east and west bridges. PSPC anticipates procurement activities including an RFQ in 2027.",
+      "verification_limitation": "Existing project funding, not a new appropriation or open supplier budget."
+    },
+    {
+      "record_id": "lifecycle:LC-384",
+      "primary_url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-invests-in-ontarios-electricity-grid-to-enhance-reliability-and-efficiency.html",
+      "secondary_url": "https://www.hydroone.com/saving-money-and-energy/myenergy-rewards/faqs",
+      "publisher": "Natural Resources Canada",
+      "published_on": "2026-12-04",
+      "original_factual_summary": "NRCan announced $8,692,005 for Hydro One to deploy a virtual power plant with demand forecasting and coordination of enrolled smart devices including thermostats, EVs, chargers and batteries. Existing demand response program provides context only.",
+      "verification_limitation": "Federal contribution, not verified total project cost or open procurement."
+    },
+    {
+      "record_id": "lifecycle:LC-385",
+      "primary_url": "https://www.canada.ca/en/fednor/news/2026/12/government-of-canada-investing-over-47-million-to-support-jobs-growth-and-a-strong-economy-in-parry-sound-muskoka.html",
+      "secondary_url": "https://www.nohfc.ca/ontario-investing-more-than-1-3-million-to-support-safe-northern-highways/",
+      "publisher": "FedNor",
+      "published_on": "2026-12-09",
+      "original_factual_summary": "FedNor announced $1,497,107 non-repayable funding for fleet and operational expansion including plows, loaders and heavy vehicles. Ontario's August 20 announcement identified additional equipment and a separate Britt maintenance contract awarded to Shwe Miikaan Miller 2020 LP for September 2026 to August 2033. Some equipment may already be purchased; grants are not added because overlap is unknown.",
+      "verification_limitation": "Federal contribution; no verified outstanding purchase order."
+    }
+  ]
+}
