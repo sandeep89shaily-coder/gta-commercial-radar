@@ -56,7 +56,9 @@ def _official_csv_url(value):
     p = urlsplit(value)
     if (p.scheme != "https" or p.hostname not in ALLOWED_HOSTS or
             p.username or p.password or p.port not in (None, 443) or
-            p.fragment or not p.path.lower().endswith(".csv")):
+            p.fragment or not (p.path.lower().endswith(".csv") or
+                (p.hostname == METADATA_HOST and
+                 p.path == "/datastore/dump/" + RESOURCE_ID and not p.query))):
         raise ValueError("SOURCE_CSV_OUTSIDE_OFFICIAL_ALLOWLIST")
     return value
 
