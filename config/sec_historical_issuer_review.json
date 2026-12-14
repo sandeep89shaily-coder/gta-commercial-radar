@@ -147,7 +147,9 @@
   "unresolved_active_identity": {
     "WSP": {
       "reason": "Canadian-listed issuer; do not pin an unrelated SEC CIK. Review WSP Global issuer disclosures and licensed Canadian channels.",
-      "source_url": "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=7748388&p="
+      "source_url": "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=7748388&p=",
+      "issuer_disclosures": "https://www.wsp.com/en-gl/investors/reports-and-filings",
+      "automated_collection_authorized": false
     }
   }
 }
