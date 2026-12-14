@@ -1,0 +1,92 @@
+{
+  "reviewed_on": "2026-12-14",
+  "scope": "Historical watchlist identities from Dec 14 owner archive, not project or Ontario nexus verification",
+  "historical_acquisitions": {
+    "SAND": {
+      "acquirer": "Royal Gold",
+      "successor_ticker": "RGLD",
+      "closed_on": "2025-10-20",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/85535/000008553525000149/rgld-20251020.htm"
+    },
+    "SILV": {
+      "acquirer": "Coeur Mining",
+      "successor_ticker": "CDE",
+      "closed_on": "2025-02-14",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/215466/000021546626000004/cde-20251231.htm"
+    },
+    "MAG": {
+      "acquirer": "Pan American Silver",
+      "successor_ticker": "PAAS",
+      "closed_on": "2025-09-04",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/771992/000077199225000071/magcompletionnr.htm"
+    },
+    "GATO": {
+      "acquirer": "First Majestic Silver",
+      "successor_ticker": "AG",
+      "closed_on": "2025-01-16",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1308648/000119312525217125/d873062dex47.htm"
+    },
+    "MRC": {
+      "acquirer": "DNOW",
+      "successor_ticker": "DNOW",
+      "closed_on": "2025-11-06",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1599617/000119312526072828/R31.htm"
+    },
+    "ATKR": {
+      "acquirer": "Prysmian",
+      "successor_ticker": null,
+      "closed_on": "2026-10-19",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1666138/000166613826000041/atkr-20261019.htm"
+    },
+    "K": {
+      "acquirer": "Mars",
+      "successor_ticker": null,
+      "closed_on": "2025-12-11",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/55067/000119312525315130/d90636dex991.htm"
+    },
+    "THS": {
+      "acquirer": "Investindustrial",
+      "successor_ticker": null,
+      "closed_on": "2026-02-11",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320695/000132069526000014/projecttaste-closingpressr.htm"
+    },
+    "BERY": {
+      "acquirer": "Amcor",
+      "successor_ticker": "AMCR",
+      "closed_on": "2025-04-30",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1748790/000174879026000022/amcr-20260630.htm"
+    },
+    "BECN": {
+      "acquirer": "QXO",
+      "successor_ticker": "QXO",
+      "closed_on": "2025-04-29",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1236275/000162828026012601/qxo-20251231.htm"
+    },
+    "GMS": {
+      "acquirer": "Home Depot",
+      "successor_ticker": "HD",
+      "closed_on": "2025-09-04",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm"
+    },
+    "SGEN": {
+      "acquirer": "Pfizer",
+      "successor_ticker": "PFE",
+      "closed_on": "2023-12-14",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/78003/000119312523294930/d553734dex991.htm"
+    },
+    "EXAS": {
+      "acquirer": "Abbott",
+      "successor_ticker": "ABT",
+      "closed_on": "2026-03-23",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1800/000110465926033079/tm268709d2_8k.htm"
+    }
+  },
+  "same_issuer_symbol_changes": {
+    "AXL": {
+      "current_ticker": "DCH",
+      "cik": 1062231,
+      "effective_on": "2026-02-05",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1062231/000110465926006480/tm264021d1_8k.htm"
+    }
+  }
+}
