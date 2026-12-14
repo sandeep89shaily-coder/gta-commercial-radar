@@ -61,7 +61,34 @@ def load_projects(baseline=BASELINE_FILE):
     rows = base + expansion["projects"]
     if len({p["project_id"] for p in rows}) != len(rows):
         raise ValueError("Duplicate lifecycle identifier")
+    # The consolidated master is an identity crosswalk, not a replacement
+    # for the private historical dossiers. Keep original evidence unchanged.
+    master = ROOT / "editorial/lifecycle-master-register.json"
+    if master.is_file():
+        rows, coverage = extend_with_master(rows, coverage, master)
     return rows, coverage
+
+
+def extend_with_master(rows, coverage, master):
+    payload = json.loads(Path(master).read_text(encoding="utf-8-sig"))
+    identities = payload.get("projects")
+    if not isinstance(identities, list) or not identities:
+        raise ValueError("INVALID_MASTER_IDENTITY_REGISTER")
+    seen = set()
+    indexed = {p["project_id"]: p for p in rows}
+    combined = list(rows)
+    for row in identities:
+        pid = row.get("id")
+        if (not isinstance(pid, str) or not re.fullmatch(r"LC-\\d{3,}", pid)
+                or pid in seen or not isinstance(row.get("name"), str)
+                or not row["name"].strip() or not isinstance(row.get("location"), str)):
+            raise ValueError("INVALID_OR_DUPLICATE_MASTER_IDENTITY")
+        seen.add(pid)
+        if pid not in indexed:
+            combined.append({"project_id": pid, "name": row["name"],
+                             "location": row["location"], "source_urls": [],
+                             "identity_only": True})
+    return combined, coverage + "_PLUS_CONSOLIDATED_IDENTITY_CROSSWALK"
 
 
 def build_payload():
