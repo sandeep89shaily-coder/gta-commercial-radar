@@ -20,6 +20,43 @@
       "source": "https://www.canart.com/public/news",
       "facts": "Company announced completion of its acquisition of BRT Extrusions.",
       "interpretation": "Historical acquisition and integration signal, not new procurement."
+    },
+    {
+      "employer": "IAMGOLD",
+      "kind": "corporate",
+      "event_date": "2026-12-10",
+      "observed_on": "2026-12-13",
+      "project_reference": "C159",
+      "source": "https://www.iamgold.com/English/investors/news-releases/news-releases-details/2026/IAMGOLD-Announces-Results-of-Ct-Gold-Technical-Report-Mineral-Reserves-up-93-to-13-6-Moz-Mine-Life-Extended-to-35-Years/default.aspx",
+      "facts": "Updated Côté Gold plan extends mine life to 2061, raises reserves to 13.6 Moz and targets 40,000 tonnes/day from nominal 36,000. Planned upgrades include third Vertimill in 2027, ball mill optimization, leaching and fines stockpile capacity.",
+      "interpretation": "High-priority existing-project update candidate. Investigate package award and procurement status; no open bid verified. Do not assign new lifecycle ID without reconciliation."
+    },
+    {
+      "employer": "TWD",
+      "kind": "hiring",
+      "observed_on": "2026-12-13",
+      "project_reference": "C149",
+      "source": "https://twd.applytojob.com/apply",
+      "facts": "Employer board lists Ontario instrumentation, electrical, process, mechanical, cost estimation, contracting and refinery shutdown planning vacancies in Burlington/Sarnia.",
+      "interpretation": "Technical capacity and turnaround workload signals only. No evidence that the jobs relate to C149."
+    },
+    {
+      "employer": "Sciemetric Instruments",
+      "kind": "hiring",
+      "observed_on": "2026-12-13",
+      "project_reference": "C124",
+      "source": "https://www.sciemetric.com/company/careers",
+      "facts": "Employer page lists Ottawa-based embedded software and electronics engineering vacancies.",
+      "interpretation": "Industrial product development workload signal, not confirmed equipment procurement."
+    },
+    {
+      "employer": "Sciemetric Instruments",
+      "kind": "corporate",
+      "event_date": "2026-09",
+      "observed_on": "2026-12-13",
+      "source": "https://www.sciemetric.com/news/qualityworx-4",
+      "facts": "Announced QualityWorX 4.0 manufacturing analytics product in September 2026.",
+      "interpretation": "Historical product development context, not a new December announcement."
     }
   ],
   "source_review": [
@@ -79,6 +116,48 @@
       "partner_api_documentation": "https://pressstream.ca/SyndicationAPI",
       "permission_contact": "press@pressstream.ca",
       "permission_requested": false
+    },
+    {
+      "employer": "IAMGOLD",
+      "lane": "hiring",
+      "url": "https://iamgold-iacezv.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
+      "status": "HOLD_ORACLE_HCM_ADAPTER_AND_PERMISSION",
+      "reason": "Manual public source review only; no automated commercial permission established."
+    },
+    {
+      "employer": "Agnico Eagle",
+      "lane": "hiring",
+      "url": "https://jobs.agnicoeagle.com/ca/en/",
+      "status": "HOLD_DYNAMIC_BOARD_AND_PERMISSION",
+      "reason": "Manual public source review only; no automated commercial permission established."
+    },
+    {
+      "employer": "TWD",
+      "lane": "hiring",
+      "url": "https://twd.applytojob.com/apply",
+      "status": "HOLD_JAZZHR_ADAPTER_AND_PERMISSION",
+      "reason": "Manual public source review only; no automated commercial permission established."
+    },
+    {
+      "employer": "Sciemetric Instruments",
+      "lane": "hiring",
+      "url": "https://www.sciemetric.com/company/careers",
+      "status": "HOLD_COLLECTION_PERMISSION_UNCONFIRMED",
+      "reason": "Manual public source review only; no automated commercial permission established."
+    },
+    {
+      "employer": "Vive Crop Protection",
+      "lane": "hiring",
+      "url": "https://www.vivecrop.com/careers",
+      "status": "HOLD_LISTINGS_AND_PERMISSION",
+      "reason": "Manual public source review only; no automated commercial permission established."
+    },
+    {
+      "employer": "Avion Technologies",
+      "lane": "hiring",
+      "url": "https://avion-tech.com/careers/",
+      "status": "HOLD_GENERAL_APPLICATION_PAGE",
+      "reason": "Manual public source review only; no automated commercial permission established."
     }
   ],
   "extraction_checkpoint": {
