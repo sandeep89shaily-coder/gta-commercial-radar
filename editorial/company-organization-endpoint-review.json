@@ -1,7 +1,7 @@
 {
   "status": "IDENTITY_AND_ENDPOINT_REVIEW_ONLY",
-  "checked_on": "2026-12-13",
-  "notes": "These URLs are manually located employer web and career destinations, not approval for automated access or commercial reuse. Ontario-only filtering, source-level permission and adapter tests are required. Embassy corporate site requires JavaScript and its history content was not validated by the text reader; King career page is an application/contact page, not necessarily a job feed. Project references are dossier mentions, not automatic alias joins. Six additional entries have official-page search evidence. Null career URLs are unresolved; no automated permission inferred. December 13 follow-up distinguishes actual job search, landing pages, placeholder pages and directory-only corporate URLs. No automated collection approved. Further official employer page matches are review evidence only; sector-specific and shared group job boards do not establish unique corporate identity or complete coverage. Third batch includes employer-linked ATS destinations; inaccessible boards and general application pages are explicitly distinguished from retrievable job feeds. Live-pilot follow-up includes official page search matches; career landing pages do not guarantee a usable feed.",
+  "checked_on": "2026-12-15",
+  "notes": "These URLs are manually located employer web and career destinations, not approval for automated access or commercial reuse. Ontario-only filtering, source-level permission and adapter tests are required. Embassy corporate site requires JavaScript and its history content was not validated by the text reader; King career page is an application/contact page, not necessarily a job feed. Project references are dossier mentions, not automatic alias joins. Six additional entries have official-page search evidence. Null career URLs are unresolved; no automated permission inferred. December 13 follow-up distinguishes actual job search, landing pages, placeholder pages and directory-only corporate URLs. No automated collection approved. Further official employer page matches are review evidence only; sector-specific and shared group job boards do not establish unique corporate identity or complete coverage. Third batch includes employer-linked ATS destinations; inaccessible boards and general application pages are explicitly distinguished from retrievable job feeds. Live-pilot follow-up includes official page search matches; career landing pages do not guarantee a usable feed. December 15: nine exact production-feed labels matched to public official-site evidence; career landing pages are not validated APIs or approved collection sources. Kenorland LC-397 also relates to LC-398; exact-label grouping preserves both document links. Algoma legal-name variation is retained pending formal entity resolution.",
   "organizations": [
     {
       "name": "Ford Motor Company of Canada",
@@ -976,6 +976,115 @@
       "access_status": "PENDING_VERIFICATION",
       "automated_collection_approved": false,
       "checked_on": "2026-12-13"
+    },
+    {
+      "name": "Algoma Steel Group Inc.",
+      "project_reference": "LC-389",
+      "website": "https://www.algoma.com/",
+      "careers": "https://www.algoma.com/about/working-at-algoma/",
+      "evidence": "https://www.algoma.com/about/working-at-algoma/",
+      "career_status": "OFFICIAL_CAREERS_LANDING",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-15"
+    },
+    {
+      "name": "BluWave-ai Inc.",
+      "project_reference": "LC-391",
+      "website": "https://www.bluwave-ai.com/",
+      "careers": "https://www.bluwave-ai.com/careers",
+      "evidence": "https://www.bluwave-ai.com/careers",
+      "career_status": "OFFICIAL_CAREERS_LANDING_JAZZHR_CANDIDATE",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-15"
+    },
+    {
+      "name": "Athos Metals Corp.",
+      "project_reference": "LC-393",
+      "website": "https://athosmetals.com/",
+      "careers": null,
+      "evidence": "https://athosmetals.com/empire-district/",
+      "career_status": "UNRESOLVED",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-15"
+    },
+    {
+      "name": "GFG Resources Inc.",
+      "project_reference": "LC-394",
+      "website": "https://www.gfgresources.com/Home/",
+      "careers": null,
+      "evidence": "https://www.gfgresources.com/about-us/company-profile/default.aspx",
+      "career_status": "UNRESOLVED",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-15"
+    },
+    {
+      "name": "Thunder Gold Corp.",
+      "project_reference": "LC-395",
+      "website": "https://thundergoldcorp.com/",
+      "careers": null,
+      "evidence": "https://thundergoldcorp.com/tower-mountain-au/",
+      "career_status": "UNRESOLVED",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-15",
+      "corporate_news": "https://thundergoldcorp.com/news/"
+    },
+    {
+      "name": "Centre for Excellence in Mining Innovation Inc.",
+      "project_reference": "LC-396",
+      "website": "https://www.cemi.ca/",
+      "careers": "https://cemi.ca/careers-at-cemi",
+      "evidence": "https://cemi.ca/careers-at-cemi",
+      "career_status": "OFFICIAL_CAREERS_LANDING",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-15"
+    },
+    {
+      "name": "Kenorland Minerals Ltd.",
+      "project_reference": "LC-397",
+      "website": "https://www.kenorlandminerals.com/",
+      "careers": null,
+      "evidence": "https://www.kenorlandminerals.com/contact/",
+      "career_status": "UNRESOLVED",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-15"
+    },
+    {
+      "name": "Dryden Gold Corp.",
+      "project_reference": "LC-401",
+      "website": "https://drydengold.com/",
+      "careers": null,
+      "evidence": "https://drydengold.com/corporate/about-us/",
+      "career_status": "UNRESOLVED",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-15"
+    },
+    {
+      "name": "Total Metals Corp.",
+      "project_reference": "LC-406",
+      "website": "https://totalmetalscorp.com/",
+      "careers": null,
+      "evidence": "https://totalmetalscorp.com/contact",
+      "career_status": "UNRESOLVED",
+      "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-15"
     }
   ]
 }
