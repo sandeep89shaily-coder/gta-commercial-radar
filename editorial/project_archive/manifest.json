@@ -866,6 +866,18 @@
         "canadabuys:WS5940349738-Doc5940371210": "9258b3c5aeb47be5f9d7dadc871e01530303146c88b4d224d633f95d0e4026a4",
         "canadabuys:cb-387-2651855": "3ce6481e6230ca5dfa752c1e4338f0b16d142b6bd2bae564ff364e5360230e94"
       }
+    },
+    {
+      "snapshot": "release-2026-12-15-current-day-industrial-infrastructure",
+      "archive_approved_on": "2026-12-15",
+      "archive_reviewer": "Operator-authorized December 15 source-dated lifecycle release",
+      "record_digests": {
+        "lifecycle:LC-389": "39279360c0317fd76fad3c4dd80807a1eb641bd0255d9b9d20224262a5a0f5f7",
+        "lifecycle:LC-390": "b001c0c1fa2887c9a9f602be202b265b09c45ebae96386e45ac5540669785038",
+        "lifecycle:LC-391": "f5e3ec71dc09be557256d3394e603a4353fabeddb4389f0a36ce23badf86c492",
+        "lifecycle:LC-392": "ab86939ad9b9d30784ee3b375164f65f3b3a4b33acaf9a2634123a4e2a619770",
+        "lifecycle:LC-393": "bda227fa45d5339df164ad7d51a9e18c476101f87fb1b5dbf2b63bb664db8980"
+      }
     }
   ],
   "revoked_record_ids": []

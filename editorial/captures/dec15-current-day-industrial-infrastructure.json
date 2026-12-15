@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-15",
+  "method": "Independent summaries of dated official government announcements, an SEC issuer exhibit, and a publicly distributed issuer announcement, cross-checked against operator's production feed and accessible lifecycle register. Dates represent the December 15 milestone; no first-publication or live tender claim.",
+  "observations": [
+    {
+      "record_id": "lifecycle:LC-389",
+      "source_url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-invests-in-algoma-steel-to-advance-major-domestic-expansion.html",
+      "corroboration": [
+        "https://www.sec.gov/Archives/edgar/data/1860805/000119312526496936/d204024dex991.htm"
+      ],
+      "contact_source_url": "https://www.algoma.com/doing-business/",
+      "source_date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "stage": "Front-end engineering design funded; construction sanction pending",
+      "scope": "Federal contribution up to CAD 31.5M advances engineering of an existing plate mill upgrade to expand heat-treated plate capacity and a proposed new structural beam mill. Both would use the electric arc furnace platform. Combined investment could reach CAD 1.7B if approved. Potential trades: mill systems, process controls, electrical distribution, mechanical installation and civil engineering; packages not advertised in the announcement.",
+      "public_contact": "Algoma supplier registration and procurement portal; no named project purchasing officer verified.",
+      "limitations": "Up to CAD 31.5M federal FEED support announced; no open supplier package verified."
+    },
+    {
+      "record_id": "lifecycle:LC-390",
+      "source_url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/building-canada-strong-by-investing-in-water-and-wastewater-infrastructure-in-oro-medonte.html",
+      "corroboration": [
+        "https://www.oro-medonte.ca/working-here/township-departments/environmental-services/wastewater-services"
+      ],
+      "contact_source_url": "https://www.oro-medonte.ca/our-government/procurement-services/",
+      "source_date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "stage": "Federal funding announced; procurement schedule unverified",
+      "scope": "Federal support up to CAD 30.85M for infrastructure serving approximately 700 homes. Announced works include sanitary and storm sewers, a wastewater pumping station and treatment facility, potable water transmission mains and a stormwater pond. Potential suppliers include pumps, controls, treatment equipment and civil contractors. No new tender or package award verified.",
+      "public_contact": "Township procurement: procurement@oro-medonte.ca; 705-487-2171. General office, not a verified project buyer.",
+      "limitations": "Federal contribution up to CAD 30,848,956.80; total capital cost and procurement budget not verified."
+    },
+    {
+      "record_id": "lifecycle:LC-391",
+      "source_url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-invests-in-smart-grid-technology-for-more-reliable-and-affordable-electricity.html",
+      "corroboration": [],
+      "contact_source_url": "https://www.bluwave-ai.com/contact",
+      "source_date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "stage": "Federal demonstration funding announced; procurement unverified",
+      "scope": "More than CAD 2M in federal Energy Innovation Program support for demonstrating AI-driven energy management that shifts EV charging demand to reduce grid peaks across Ontario. Potential partner categories include charging networks, fleet operators, utilities, software integration and telemetry. Hardware purchases and deployment sites have not been established.",
+      "public_contact": "BluWave-ai corporate enquiry form; no named project buying officer verified.",
+      "limitations": "More than CAD 2M in federal support; no tender, award to downstream suppliers or equipment budget verified."
+    },
+    {
+      "record_id": "lifecycle:LC-392",
+      "source_url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-invests-in-smart-grid-technology-for-more-reliable-and-affordable-electricity.html",
+      "corroboration": [],
+      "contact_source_url": "https://taykwatagamou.com/departments/economicdevelopment/",
+      "source_date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "stage": "Energy planning funded; no construction or equipment tender verified",
+      "scope": "Federal funding of CAD 750,000 for longer-term community-led energy planning and development of regulatory knowledge and participation in the power sector. Relevant to energy planning, utility engineering and community partnership advisory services. This is planning support, not a funded physical construction scope.",
+      "public_contact": "Candice Tourville, Business Development Officer, candice@taykwatagamou.com; general economic development partnership route.",
+      "limitations": "CAD 750,000 announced for planning; no open consultant or equipment procurement verified."
+    },
+    {
+      "record_id": "lifecycle:LC-393",
+      "source_url": "https://www.tmxnewsfile.com/release/328767/Athos-Metals-Outlines-Two-Distinct-Exploration-Targets-at-the-Mack-Property-Empire-District-Project",
+      "corroboration": [
+        "https://athosmetals.com/empire-district/"
+      ],
+      "contact_source_url": "https://athosmetals.com/empire-district/",
+      "source_date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "stage": "Exploration update; drilling contractor already appointed, additional permit pending",
+      "scope": "Issuer reports a fully funded district-scale Phase 1 drilling program of at least 2,000 metres, planned to start January 2027 and contracted to Rodren Drilling Ltd. New targets at Mack North and Mack Central are being advanced; an additional exploration permit application was submitted in early December. Existing drilling award is not open procurement; no ancillary packages verified.",
+      "public_contact": "Athos Metals official project information; no named purchasing contact independently verified.",
+      "limitations": "Phase 1 described by issuer as funded and already contracted; contract amount and further procurement not disclosed."
+    }
+  ]
+}
