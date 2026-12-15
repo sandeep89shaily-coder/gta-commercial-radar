@@ -11,6 +11,7 @@ from gta_corporate_source_readiness import run as readiness
 from gta_free_dataset_cache import refresh as refresh_grants
 from gta_iaac_live_inventory import run as iaac_live
 from gta_federal_news_commercial_review import run as news_review
+from gta_official_source_diagnostic import run as diagnose_official
 ROOT=Path(__file__).resolve().parent
 def save(path,data):
     temp=path.with_suffix(".tmp")
@@ -54,6 +55,10 @@ def run_daily(results,*,day=None):
             lane("federal_news_commercial_review",lambda:news_review(root/"federal_news"))
     else:summary["sources"]["federal_news"]={"status":"DISABLED_PENDING_LIVE_VALIDATION"}
     cache=os.environ.get("COMINTEL_GRANTS_CACHE","").strip()
+    # Desktop launcher explicitly opts in; cache belongs to the actual workspace,
+    # never the exported results or the repository website.
+    if not cache and os.environ.get("COMINTEL_DESKTOP_DEFAULTS")=="1":
+        cache=str(Path(results).resolve().parent/"FEDERAL_GRANTS_CACHE")
     if os.environ.get("COMINTEL_GRANTS_AUTO_DOWNLOAD")=="1" and cache:
         cache_path=Path(cache).expanduser().resolve()
         if cache_path.is_relative_to(Path(results).resolve()):
@@ -72,6 +77,12 @@ def run_daily(results,*,day=None):
     for name,prefix in (("HICC_PROJECTS","COMINTEL_HICC"),("IAAC_ASSESSMENTS","COMINTEL_IAAC")):
         local(name,[prefix+"_CSV",prefix+"_MAPPING"],lambda p,m:snapshot(name,p,m,root/"snapshots",observed=str(day)))
     if os.environ.get("COMINTEL_IAAC_LIVE_ENABLE")=="1":
+        # The operator enabled live federal sources. Capture only HICC headers
+        # and dictionary when configuration is missing, not unreviewed project data.
+        if summary["sources"]["HICC_PROJECTS"].get("status") in {"LOCAL_INPUT_NOT_CONFIGURED", "LOCAL_INPUT_MISSING"}:
+            lane("hicc_schema_diagnostic",lambda: diagnose_official(
+                root/"GTA_RADAR_HICC_SCHEMA_DIAGNOSTIC.json",
+                source_names=("HICC_CSV", "HICC_FORECAST_CSV", "HICC_DICTIONARY")))
         lane("iaac_live",lambda:iaac_live(root/"iaac_live",day=str(day)))
     else:summary["sources"]["iaac_live"]={"status":"DISABLED_NOT_OPTED_IN"}
     lane("licensed_feed_readiness",lambda:dict(readiness(),status="CONFIGURATION_AUDITED_NO_LIVE_ACCESS"))

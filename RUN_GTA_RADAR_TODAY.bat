@@ -32,6 +32,15 @@ rem %%~dp0 ends with a backslash: a trailing slash before a closing quote
 rem can escape that quote when Python parses the Windows command line.
 rem After cd /d, %%CD%% is the resolved code directory without a trailing slash.
 set "CODE_DIR=%CD%"
+rem Owner-approved free review lanes; preserve explicit operator overrides.
+if not defined COMINTEL_CORPORATE_ENABLE set "COMINTEL_CORPORATE_ENABLE=1"
+if not defined COMINTEL_FREE_SOURCES_ENABLE set "COMINTEL_FREE_SOURCES_ENABLE=1"
+if not defined COMINTEL_FEDERAL_NEWS_ENABLE set "COMINTEL_FEDERAL_NEWS_ENABLE=1"
+if not defined COMINTEL_IAAC_LIVE_ENABLE set "COMINTEL_IAAC_LIVE_ENABLE=1"
+if not defined COMINTEL_GRANTS_AUTO_DOWNLOAD set "COMINTEL_GRANTS_AUTO_DOWNLOAD=1"
+if not defined SEC_USER_AGENT set "SEC_USER_AGENT=ComIntel info@comintel.ca"
+set "COMINTEL_DESKTOP_DEFAULTS=1"
+
 echo Checking local code and GitHub main without touching your database...
 rem Parse this whole block before the updater can replace the running batch file.
 rem Exit from inside the block so cmd never resumes reading the new file mid-run.
