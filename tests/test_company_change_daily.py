@@ -71,6 +71,29 @@ class CompanyChanges(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             p = Path(folder)
             self.assertEqual(run(p,p/"missing.json")["status"],"NO_VERIFIED_SOURCES")
+            status = json.loads((p / "GTA_RADAR_COMPANY_CHANGE_STATUS.json").read_text())
+            self.assertEqual(status["status"], "NO_VERIFIED_SOURCES")
+            self.assertEqual(status["registered_sources"], 0)
+            self.assertEqual(status["verified_employers"], 0)
+            self.assertEqual(status["signal_count"], 0)
+
+    def test_archive_summary_excludes_registry_and_raw_source_details(self):
+        from gta_daily_result_archive import _source_files
+        with tempfile.TemporaryDirectory() as folder:
+            p = Path(folder)
+            registry = p / "COMPANY_CHANGE_SOURCES.json"
+            registry.write_text(json.dumps({"sources":[{
+                "id":"one","employer":"Example","province":"ON","kind":"website",
+                "permission":"approved","permission_evidence":"local evidence marker",
+                "url":"https://example.com/news?token=example"}]}))
+            run(p, registry, lambda *_: "<p>Factory</p>")
+            run(p, registry, lambda *_: "<p>Factory</p><p>New factory expansion</p>")
+            status = (p / "GTA_RADAR_COMPANY_CHANGE_STATUS.json").read_text()
+            self.assertEqual(json.loads(status)["signal_count"], 1)
+            for private in ("example.com", "local evidence marker", "New factory expansion", "token"):
+                self.assertNotIn(private, status)
+            self.assertEqual([str(rel) for _, rel in _source_files(p)],
+                             ["GTA_RADAR_COMPANY_CHANGE_STATUS.json"])
 
 if __name__ == "__main__":
     unittest.main()
