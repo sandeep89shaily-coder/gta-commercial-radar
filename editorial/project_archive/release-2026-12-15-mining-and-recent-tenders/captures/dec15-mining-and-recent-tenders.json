@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-15",
+  "method": "Independent factual summaries of two issuer mining announcements and three public issuer tender listings; original dates retained. Two mining programs are not open tenders; bidder restrictions and design-only scope retained.",
+  "observations": [
+    {
+      "record_id": "lifecycle:LC-394",
+      "source_url": "https://www.globenewswire.com/news-release/2026/12/15/3421435/0/en/gfg-commences-drilling-at-aljo-and-outlines-aggressive-fully-funded-10-000-metre-exploration-program-for-2027.html",
+      "source_date": "2026-12-15",
+      "scope": "Issuer outlines a CAD 6.5M 2027 program: about 10,000 m of diamond drilling plus overburden sampling and geophysics. Aljo's 4,500 m campaign has started, with about 4,000 m at Nahanni and 1,500 m at Hawker planned. Pen is a distinct Barrick-operated program, not included as a separate opportunity here.",
+      "stage": "Exploration funded; Aljo drilling underway",
+      "bid_deadline": null,
+      "public_contact": "Marc Lepage, VP Business Development; info@gfgresources.com; 306-931-0930. Corporate enquiry, not verified purchasing authority.",
+      "limitations": "Issuer reports funding for exploration; no open package verified."
+    },
+    {
+      "record_id": "lifecycle:LC-395",
+      "source_url": "https://www.newsfilecorp.com/release/328704/Thunder-Gold-Intersects-223.5-Metres-Averaging-0.687-gt-Au-Including-18.0-Metres-Averaging-3.224-gt-Au-at-Tower-Mountain-Ontario",
+      "source_date": "2026-12-15",
+      "scope": "The issuer reports two drills operating until December 22, with work planned to resume in early January 2027 on a funded 20,000 m exploration program. A mineral resource update is expected in January. Potential field services and future drilling needs remain monitoring leads, not advertised procurement.",
+      "stage": "Funded exploration program; drilling planned to resume January",
+      "bid_deadline": null,
+      "public_contact": "Wes Hanson, President and CEO, through issuer corporate channels; purchasing officer not verified.",
+      "limitations": "Program described as funded; contract values and new supplier packages not disclosed."
+    },
+    {
+      "record_id": "dpcdsb-tender:t-2026-86",
+      "source_url": "https://dpcdsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/1b3a0b6a-8ad9-4ff3-a820-79d4520a3e02",
+      "source_date": "2026-12-14",
+      "scope": "Supply and installation work to replace school boiler and fire alarm systems. Issuer limits submissions to Category A prequalified general contractors; subcontractors must deal with those invited firms. Specifications are in the tender package; duration eight months.",
+      "stage": "Restricted tender — Category A prequalified general contractors only",
+      "bid_deadline": "2027-01-18 14:00 EST",
+      "public_contact": "Board procurement through official portal; named purchasing officer not publicly verified.",
+      "limitations": "Publicly listed solicitation; contract value, award and separate downstream supplier packages not verified."
+    },
+    {
+      "record_id": "tdsb-tender:pj27-106p",
+      "source_url": "https://tdsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/aa2b0e6b-4bc7-47c0-ae8a-1bc34cc11faf",
+      "source_date": "2026-12-14",
+      "scope": "Professional services for kitchen renovation design. Design tender documents due March 31, 2027; school operations must be accommodated. Evaluation is based on price. Construction budget is not published. This RFP is for design services rather than construction or equipment installation.",
+      "stage": "Open professional services RFP; construction not yet tendered",
+      "bid_deadline": "2027-01-12 14:00 EST",
+      "public_contact": "Priyanga Jeyarasalingam, contract specialist, via issuer portal; direct email not verified.",
+      "limitations": "Publicly listed solicitation; contract value, award and separate downstream supplier packages not verified."
+    },
+    {
+      "record_id": "entegrus-tender:2026-12-24f1",
+      "source_url": "https://entegrus.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/856847c0-61f7-4d9a-b79c-5d87ef845289",
+      "source_date": "2026-12-11",
+      "scope": "Conversion of an older distribution feeder to 27.6 kV, including directional boring, trenching, cable installation, equipment foundations and restoration. Two sequential construction stages; seven-month stated duration. Specific quantities and site locations require tender drawings.",
+      "stage": "Open civil-electrical installation tender",
+      "bid_deadline": "2026-12-17 14:00 EST",
+      "public_contact": "Entegrus procurement via issuer portal; named officer not verified.",
+      "limitations": "Publicly listed solicitation; contract value, award and separate downstream supplier packages not verified."
+    }
+  ]
+}
