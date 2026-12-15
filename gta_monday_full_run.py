@@ -1090,6 +1090,22 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
             "status": "NOT_RUN_HISTORICAL_OR_TEST_MODE", "publication": False}
     save()
 
+    # Refresh the existing lifecycle organization worklist locally. This is
+    # independent of SEC and municipal collection and grants no fetch permission.
+    if not skip_collection and runner is None:
+        try:
+            from gta_lifecycle_organization_registry import run_review as review_organizations
+            report["company_organization_review"] = review_organizations(
+                results, directory_live=False)
+        except (OSError, ValueError, TypeError, KeyError, ImportError, RuntimeError) as exc:
+            report["company_organization_review"] = {
+                "status": "ORGANIZATION_REVIEW_HELD", "error_type": type(exc).__name__,
+                "publication": False, "outreach_authorized": False}
+    else:
+        report["company_organization_review"] = {
+            "status": "NOT_RUN_HISTORICAL_OR_TEST_MODE", "publication": False}
+    save()
+
     # Independent free-source review; never gates municipal collection.
     if not skip_collection and runner is None:
         try:
