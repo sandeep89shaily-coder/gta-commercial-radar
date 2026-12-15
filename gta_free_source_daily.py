@@ -54,6 +54,10 @@ def run_daily(results,*,day=None):
             lane("federal_news_commercial_review",lambda:news_review(root/"federal_news"))
     else:summary["sources"]["federal_news"]={"status":"DISABLED_PENDING_LIVE_VALIDATION"}
     cache=os.environ.get("COMINTEL_GRANTS_CACHE","").strip()
+    # Desktop launcher explicitly opts in; cache belongs to the actual workspace,
+    # never the exported results or the repository website.
+    if not cache and os.environ.get("COMINTEL_DESKTOP_DEFAULTS")=="1":
+        cache=str(Path(results).resolve().parent/"FEDERAL_GRANTS_CACHE")
     if os.environ.get("COMINTEL_GRANTS_AUTO_DOWNLOAD")=="1" and cache:
         cache_path=Path(cache).expanduser().resolve()
         if cache_path.is_relative_to(Path(results).resolve()):
