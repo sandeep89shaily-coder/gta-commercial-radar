@@ -32,7 +32,7 @@ class DesktopSourceDefaultsTests(unittest.TestCase):
                  patch.object(daily, "refresh_grants", return_value={"cache_available": False}) as refresh, \
                  patch.object(daily, "readiness", return_value={}):
                 daily.run_daily(results, day=dt.date(2026, 12, 15))
-            refresh.assert_called_once_with(workspace / "FEDERAL_GRANTS_CACHE")
+            refresh.assert_called_once_with((workspace / "FEDERAL_GRANTS_CACHE").resolve())
 
     def test_explicit_cache_overrides_workspace_default(self):
         with tempfile.TemporaryDirectory() as folder:
@@ -48,7 +48,7 @@ class DesktopSourceDefaultsTests(unittest.TestCase):
                  patch.object(daily, "refresh_grants", return_value={"cache_available": False}) as refresh, \
                  patch.object(daily, "readiness", return_value={}):
                 daily.run_daily(results, day=dt.date(2026, 12, 15))
-            refresh.assert_called_once_with(cache)
+            refresh.assert_called_once_with(cache.resolve())
 
 if __name__ == "__main__":
     unittest.main()
