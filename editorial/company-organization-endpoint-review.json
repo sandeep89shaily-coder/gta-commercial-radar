@@ -1,7 +1,7 @@
 {
   "status": "IDENTITY_AND_ENDPOINT_REVIEW_ONLY",
   "checked_on": "2026-12-15",
-  "notes": "These URLs are manually located employer web and career destinations, not approval for automated access or commercial reuse. Ontario-only filtering, source-level permission and adapter tests are required. Embassy corporate site requires JavaScript and its history content was not validated by the text reader; King career page is an application/contact page, not necessarily a job feed. Project references are dossier mentions, not automatic alias joins. Six additional entries have official-page search evidence. Null career URLs are unresolved; no automated permission inferred. December 13 follow-up distinguishes actual job search, landing pages, placeholder pages and directory-only corporate URLs. No automated collection approved. Further official employer page matches are review evidence only; sector-specific and shared group job boards do not establish unique corporate identity or complete coverage. Third batch includes employer-linked ATS destinations; inaccessible boards and general application pages are explicitly distinguished from retrievable job feeds. Live-pilot follow-up includes official page search matches; career landing pages do not guarantee a usable feed. December 15: nine exact production-feed labels matched to public official-site evidence; career landing pages are not validated APIs or approved collection sources. Kenorland LC-397 also relates to LC-398; exact-label grouping preserves both document links. Algoma legal-name variation is retained pending formal entity resolution. December 15 follow-up: six industrial and utility employer labels reviewed. Shared group career systems (Miller/Colas and Aspire) require separate employer identity and Ontario posting verification; no automation permission inferred. Porter JazzHR board is a named employer endpoint, not an approved API. December 15 follow-up: seven endpoint reviews cover six exact register labels. The OPG variants remain alias candidates; the two BWXT/Westinghouse participant endpoints are kept separate under the existing compound project label, not merged as one legal employer. Danford's site is under construction; no careers endpoint is inferred. No source activated. December 15 manufacturing follow-up: ten exact public feed labels with official corporate or location evidence. Eight recruitment references include one individual Muskoka Rock posting rather than complete job board; no recruitment listing date, live status or source permission inferred from page presence. Kropf and AOC career endpoints unresolved. Shared group boards require Ontario location and entity checks. No automated collection approved. December 15 expansion follow-up: ten exact production labels reviewed; eight recruitment references, including a recruiter-branded Celebright page displaying no vacancies, not proof of all hiring. Hitachi Construction Truck and Hitachi Energy are separate operating companies and no shared hiring feed is assumed. Con-Cast legal-name variation remains for review. No live collection permission established. December 15 industrial/energy follow-up: six exact production-feed labels, six recruitment references. Generation Mining and GrandBridge general application pages are not confirmed complete job feeds. A.O. Smith and Dow group portals require subsidiary identity and Canadian Ontario filtering; Ontario, California must be excluded. Indexed Amrize and Schneider postings are evidence of recruitment pages, not confirmed current vacancies. No automated collection approved.",
+  "notes": "These URLs are manually located employer web and career destinations, not approval for automated access or commercial reuse. Ontario-only filtering, source-level permission and adapter tests are required. Embassy corporate site requires JavaScript and its history content was not validated by the text reader; King career page is an application/contact page, not necessarily a job feed. Project references are dossier mentions, not automatic alias joins. Six additional entries have official-page search evidence. Null career URLs are unresolved; no automated permission inferred. December 13 follow-up distinguishes actual job search, landing pages, placeholder pages and directory-only corporate URLs. No automated collection approved. Further official employer page matches are review evidence only; sector-specific and shared group job boards do not establish unique corporate identity or complete coverage. Third batch includes employer-linked ATS destinations; inaccessible boards and general application pages are explicitly distinguished from retrievable job feeds. Live-pilot follow-up includes official page search matches; career landing pages do not guarantee a usable feed. December 15: nine exact production-feed labels matched to public official-site evidence; career landing pages are not validated APIs or approved collection sources. Kenorland LC-397 also relates to LC-398; exact-label grouping preserves both document links. Algoma legal-name variation is retained pending formal entity resolution. December 15 follow-up: six industrial and utility employer labels reviewed. Shared group career systems (Miller/Colas and Aspire) require separate employer identity and Ontario posting verification; no automation permission inferred. Porter JazzHR board is a named employer endpoint, not an approved API. December 15 follow-up: seven endpoint reviews cover six exact register labels. The OPG variants remain alias candidates; the two BWXT/Westinghouse participant endpoints are kept separate under the existing compound project label, not merged as one legal employer. Danford's site is under construction; no careers endpoint is inferred. No source activated. December 15 manufacturing follow-up: ten exact public feed labels with official corporate or location evidence. Eight recruitment references include one individual Muskoka Rock posting rather than complete job board; no recruitment listing date, live status or source permission inferred from page presence. Kropf and AOC career endpoints unresolved. Shared group boards require Ontario location and entity checks. No automated collection approved. December 15 expansion follow-up: ten exact production labels reviewed; eight recruitment references, including a recruiter-branded Celebright page displaying no vacancies, not proof of all hiring. Hitachi Construction Truck and Hitachi Energy are separate operating companies and no shared hiring feed is assumed. Con-Cast legal-name variation remains for review. No live collection permission established. December 15 industrial/energy follow-up: six exact production-feed labels, six recruitment references. Generation Mining and GrandBridge general application pages are not confirmed complete job feeds. A.O. Smith and Dow group portals require subsidiary identity and Canadian Ontario filtering; Ontario, California must be excluded. Indexed Amrize and Schneider postings are evidence of recruitment pages, not confirmed current vacancies. No automated collection approved. December 15 missing endpoint recovery: Cosm official career landing https://www.cosm.care/careers shows general application but no vacancies retrieved; MTD official https://www.mtdmetro.com/job-opening shows a Mississauga tool and die role with posting date not established; BBS https://bbsconstruction.ca/about-us/ has an undated career section and general applications; AOC official contact links to ADP https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?ccId=19000101_000001&cid=a0724e4b-3de1-425e-8907-bc75e0da964f&lang=en_US but browser-dependent listings not retrieved. Hitachi Construction Truck (two labels) remains unresolved for employer-controlled career feed despite Guelph third-party posting https://emplois.ca.indeed.com/viewjob?jk=4ba229b00e936bf6; federal corporate identity reference https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=190721&p= does not establish automatic alias join. Markham District Energy and Kropf have third-party employer profiles https://ca.indeed.com/cmp/Markham-District-Energy and https://ca.indeed.com/cmp/Kropf-Industrial only; Dancor official site was reviewed without a dedicated career endpoint confirmed. No vacancy freshness, completeness or source rights inferred.",
   "organizations": [
     {
       "name": "Ford Motor Company of Canada",
@@ -638,25 +638,25 @@
       "name": "BBS Construction",
       "project_reference": "C115",
       "website": "https://bbsconstruction.ca/",
-      "careers": null,
+      "careers": "https://bbsconstruction.ca/about-us/",
       "evidence": "https://bbsconstruction.ca/about-us/",
-      "career_status": "UNRESOLVED",
+      "career_status": "OFFICIAL_CAREER_SECTION_OCCUPATIONS_AND_GENERAL_APPLICATION_NO_DATES",
       "identity_evidence_status": "OFFICIAL_PAGE_MATCH",
       "access_status": "PENDING_VERIFICATION",
       "automated_collection_approved": false,
-      "checked_on": "2026-12-13"
+      "checked_on": "2026-12-15"
     },
     {
       "name": "MTD Metro Tool & Die",
       "project_reference": "C134",
       "website": "https://www.mtdmetro.com/",
-      "careers": null,
+      "careers": "https://www.mtdmetro.com/job-opening",
       "evidence": "https://www.mtdmetro.com/about",
-      "career_status": "UNRESOLVED",
+      "career_status": "OFFICIAL_CAREER_PAGE_MISSISSAUGA_POSTING_OBSERVED_DATE_UNVERIFIED",
       "identity_evidence_status": "OFFICIAL_PAGE_MATCH",
       "access_status": "PENDING_VERIFICATION",
       "automated_collection_approved": false,
-      "checked_on": "2026-12-13"
+      "checked_on": "2026-12-15"
     },
     {
       "name": "CUBE Building Systems",
@@ -818,13 +818,13 @@
       "name": "Cosm Medical",
       "project_reference": "C068",
       "website": "https://www.cosm.care/",
-      "careers": null,
+      "careers": "https://www.cosm.care/careers",
       "evidence": "https://www.cosm.care/",
-      "career_status": "UNRESOLVED",
+      "career_status": "OFFICIAL_CAREER_LANDING_GENERAL_APPLICATION_NO_LISTINGS_RETRIEVED",
       "identity_evidence_status": "OFFICIAL_PAGE_SEARCH_MATCH",
       "access_status": "PENDING_VERIFICATION",
       "automated_collection_approved": false,
-      "checked_on": "2026-12-13"
+      "checked_on": "2026-12-15"
     },
     {
       "name": "CIMA+",
@@ -1296,9 +1296,9 @@
       "name": "AOC Resins and Coatings Company",
       "project_reference": "ontario-ero:026-0107",
       "website": "https://aocformulations.com/en-amr/contact/locations/americas/canada/aoc-guelph-plant/",
-      "careers": null,
+      "careers": "https://aocformulations.com/en-amr/contact/",
       "evidence": "https://aocformulations.com/en-amr/contact/locations/americas/canada/aoc-guelph-plant/",
-      "career_status": "UNRESOLVED",
+      "career_status": "OFFICIAL_CAREER_SECTION_LINKS_ADP_LISTINGS_NOT_RETRIEVED",
       "identity_evidence_status": "OFFICIAL_SITE_OR_GROUP_LOCATION_EVIDENCE",
       "access_status": "PENDING_VERIFICATION",
       "automated_collection_approved": false,
