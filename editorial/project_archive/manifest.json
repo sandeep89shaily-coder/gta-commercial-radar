@@ -890,6 +890,21 @@
         "tdsb-tender:pj27-106p": "28100c1739db48378e46c12684cb6530c88e9533464ad124deeefc9a3586fb63",
         "entegrus-tender:2026-12-24f1": "b297c05809907e64d3bc80d9ab2146c65801fee2f3bd5eb23144187b7aa12ada"
       }
+    },
+    {
+      "snapshot": "release-2026-12-15-mica-ero-tenders",
+      "archive_approved_on": "2026-12-15",
+      "archive_reviewer": "Operator-authorized dated source review",
+      "record_digests": {
+        "lifecycle:LC-396": "9c027948254ea04e0902751dccd731f876cc725f82735fbef9f82aa53ea3dac3",
+        "lifecycle:LC-397": "338c93798b05b42519b31c09e38e886d09b4b9b25209a2663a9f97695f2c86ce",
+        "lifecycle:LC-398": "b2976fe61073016f9dd92e4068dd5a4843b017a2df4fc0c880943bbede227a8f",
+        "lifecycle:LC-399": "c976762bfa975d0a9e5f278435ce4d47925ba7dd3be6596909a936d75c2090e4",
+        "lifecycle:LC-400": "fcfbc3e5be63233281dce9965f888be07a547275465fc7931615efc9ba0f2f7e",
+        "lifecycle:LC-401": "7df59164c46807b7178f76b76d360a73a8c0148381aaae25d6794ec48347b538",
+        "tdsb-tender:dj27-103t": "e5a10ea15d0526d713bea0e3f890c33e8069bc3da3fa31ac6bc22743751af846",
+        "simcoe-tender:2026-093": "aed8c9ceb2b51037eae6f363b4720f5d6c559779b49b9d5aa06fd4b03b8aa765"
+      }
     }
   ],
   "revoked_record_ids": []

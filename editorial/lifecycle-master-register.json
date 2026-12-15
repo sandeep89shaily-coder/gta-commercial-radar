@@ -5,16 +5,16 @@
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 164,
-    "consolidated_register": 395,
+    "added_project_identities": 170,
+    "consolidated_register": 401,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 395,
+    "projects_with_linked_public_records": 401,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 456,
+    "unique_public_records": 464,
     "dispositions": {
       "linked_existing_project": 232,
-      "procurement_record_not_counted": 57,
-      "new_project_identity": 164,
+      "procurement_record_not_counted": 59,
+      "new_project_identity": 170,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -3575,6 +3575,60 @@
       "public_record_ids": [
         "lifecycle:LC-395"
       ]
+    },
+    {
+      "id": "LC-396",
+      "name": "CEMI — MICA-2 mining innovation commercialization initiative",
+      "location": "Greater Sudbury",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-396"
+      ]
+    },
+    {
+      "id": "LC-397",
+      "name": "Kenorland Minerals — Lang Lake geochemical exploration",
+      "location": "Northwestern Ontario",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-397"
+      ]
+    },
+    {
+      "id": "LC-398",
+      "name": "Kenorland Minerals — Garden Lake initial exploration program",
+      "location": "Northwestern Ontario",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-398"
+      ]
+    },
+    {
+      "id": "LC-399",
+      "name": "Derry Ten Limited — five-block Hurontario and Derry commercial development",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-399"
+      ]
+    },
+    {
+      "id": "LC-400",
+      "name": "Yukon PropCo — Midland Point Road sewage works replacement",
+      "location": "Midland",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-400"
+      ]
+    },
+    {
+      "id": "LC-401",
+      "name": "Dryden Gold — Ignace-area mechanized drilling permit",
+      "location": "Kenora District",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-401"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -5820,6 +5874,46 @@
       "status": "procurement_record_not_counted",
       "project_id": null,
       "basis": "Public procurement solicitation, not new capital-project identity."
+    },
+    "lifecycle:LC-396": {
+      "status": "new_project_identity",
+      "project_id": "LC-396",
+      "basis": "Distinct issuer program, property or approved works; accessible lifecycle register and production feed checked."
+    },
+    "lifecycle:LC-397": {
+      "status": "new_project_identity",
+      "project_id": "LC-397",
+      "basis": "Distinct issuer program, property or approved works; accessible lifecycle register and production feed checked."
+    },
+    "lifecycle:LC-398": {
+      "status": "new_project_identity",
+      "project_id": "LC-398",
+      "basis": "Distinct issuer program, property or approved works; accessible lifecycle register and production feed checked."
+    },
+    "lifecycle:LC-399": {
+      "status": "new_project_identity",
+      "project_id": "LC-399",
+      "basis": "Distinct issuer program, property or approved works; accessible lifecycle register and production feed checked."
+    },
+    "lifecycle:LC-400": {
+      "status": "new_project_identity",
+      "project_id": "LC-400",
+      "basis": "Distinct issuer program, property or approved works; accessible lifecycle register and production feed checked."
+    },
+    "lifecycle:LC-401": {
+      "status": "new_project_identity",
+      "project_id": "LC-401",
+      "basis": "Distinct issuer program, property or approved works; accessible lifecycle register and production feed checked."
+    },
+    "tdsb-tender:dj27-103t": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Public procurement solicitation, not a new capital-project identity."
+    },
+    "simcoe-tender:2026-093": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Public procurement solicitation, not a new capital-project identity."
     }
   }
 }

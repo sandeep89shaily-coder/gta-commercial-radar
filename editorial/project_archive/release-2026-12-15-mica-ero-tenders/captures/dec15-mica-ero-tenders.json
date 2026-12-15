@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-15",
+  "method": "Independent factual summaries of dated public issuer listings, Ontario ERO decisions and proposals, a federal funding release and an issuer exploration announcement. Separate property identities only where distinct work plans were specified. Original dates and procurement limitations retained.",
+  "observations": [
+    {
+      "record_id": "lifecycle:LC-396",
+      "source_url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-invests-45-million-to-advance-innovation-in-the-mining-sector.html",
+      "corroboration": [
+        "https://cemi.ca/contact-us"
+      ],
+      "contact_source_url": "https://cemi.ca/contact-us",
+      "source_date": "2026-12-15",
+      "stage": "Federal program funding announced; downstream calls and recipients not identified",
+      "scope": "The federal government announced CAD 45M for a five-year second phase of the accelerator, targeting more than 40 late-stage mining technology commercialization projects nationwide. Potential relevance to mine automation, processing technology, productivity and environmental solutions. Ontario recipient locations and individual awards remain unverified.",
+      "bid_deadline": null,
+      "public_contact": "CEMI: info@cemi.ca; 705-673-6568. General program enquiry, not verified purchasing authority.",
+      "limitations": "CAD 45M federal program contribution, not an open tender or site-level equipment budget."
+    },
+    {
+      "record_id": "lifecycle:LC-397",
+      "source_url": "https://www.newsfilecorp.com/release/328689/Kenorland-Minerals-Provides-2026-Exploration-Update",
+      "corroboration": [
+        "https://www.kenorlandminerals.com/contact/"
+      ],
+      "contact_source_url": "https://www.kenorlandminerals.com/contact/",
+      "source_date": "2026-12-15",
+      "stage": "2027 survey planned; LiDAR work completed",
+      "scope": "The company's year-end update describes completed LiDAR and historical data compilation at the 88,296-hectare Lang Lake property. A property-wide soil geochemical survey on a 1,000 by 200 metre grid is planned for 2027. Sampling, field logistics and analytical services are prospective categories only.",
+      "bid_deadline": null,
+      "public_contact": "Kenorland Minerals corporate enquiries: info@kenorlandminerals.com; no project purchasing officer verified.",
+      "limitations": "Exploration planning; funding allocated to this property, contract values and open packages not verified."
+    },
+    {
+      "record_id": "lifecycle:LC-398",
+      "source_url": "https://www.newsfilecorp.com/release/328689/Kenorland-Minerals-Provides-2026-Exploration-Update",
+      "corroboration": [
+        "https://www.kenorlandminerals.com/contact/"
+      ],
+      "contact_source_url": "https://www.kenorlandminerals.com/contact/",
+      "source_date": "2026-12-15",
+      "stage": "Initial field program planned for 2027",
+      "scope": "The issuer identifies an initial 2027 soil sampling program for the 48,847-hectare Garden Lake property, with around 1,300 samples on a 1,000 by 200 metre grid to assist target selection. The plan is distinct from the Lang Lake property; no field-service award or tender is established.",
+      "bid_deadline": null,
+      "public_contact": "Kenorland Minerals corporate enquiries: info@kenorlandminerals.com; no project purchasing officer verified.",
+      "limitations": "Exploration planning; funding allocated to this property, contract values and open packages not verified."
+    },
+    {
+      "record_id": "lifecycle:LC-399",
+      "source_url": "https://ero.ontario.ca/notice/026-1221",
+      "corroboration": [],
+      "contact_source_url": "https://ero.ontario.ca/notice/026-1221",
+      "source_date": "2026-12-14",
+      "stage": "Ministerial zoning-order request under consultation",
+      "scope": "MHBC Planning has requested zoning changes for Derry Ten Limited on approximately 12.98 hectares of vacant employment land. Multiple buildings are proposed, comprising 42,209 m² office, 19,368 m² retail and 7,146 m² industrial floor area. Public consultation ends January 23, 2027. No building permit, tender or award established.",
+      "bid_deadline": null,
+      "public_contact": "MHBC Planning named as planning agent; Ministry consultation contact mmahzoningorders@ontario.ca (not a buyer).",
+      "limitations": "Planning proposal; investment cost and available packages unknown."
+    },
+    {
+      "record_id": "lifecycle:LC-400",
+      "source_url": "https://ero.ontario.ca/notice/026-1041",
+      "corroboration": [],
+      "contact_source_url": "https://ero.ontario.ca/notice/026-1041",
+      "source_date": "2026-12-14",
+      "stage": "Environmental Compliance Approval granted",
+      "scope": "New approval for replacement of domestic sewage infrastructure with 89,000 litres/day rated capacity, serving units 5, 19, 29 and 34, and authorizing separate works serving 59 other units. Approved components include septic tanks, pump chambers, filter beds, controls and associated piping. Construction status, supplier selection and equipment quantities not confirmed.",
+      "bid_deadline": null,
+      "public_contact": "Proponent office: 5520 Explorer Drive, Suite 202, Mississauga. MECP approval enquiries: 416-314-8001 or 1-800-461-6290; regulator, not procurement contact.",
+      "limitations": "Approved works; project cost and unawarded supplier packages not established."
+    },
+    {
+      "record_id": "lifecycle:LC-401",
+      "source_url": "https://ero.ontario.ca/notice/026-0809",
+      "corroboration": [
+        "https://drydengold.com/contact/"
+      ],
+      "contact_source_url": "https://ero.ontario.ca/notice/026-0809",
+      "source_date": "2026-12-14",
+      "stage": "Mineral exploration permit issued; program procurement unverified",
+      "scope": "The permit authorizes mechanized drilling using equipment above 150 kg, for a term of up to three years with possible renewal. No drilling length, mobilization schedule, budget or unawarded work package is established in the decision.",
+      "bid_deadline": null,
+      "public_contact": "Tyler Manning, Ministry permit enquiries: tyler.manning@ontario.ca; 807-632-5565 (regulator, not buyer). Proponent corporate contact via Dryden Gold website.",
+      "limitations": "Exploration authorization only; no confirmed equipment order or open tender."
+    },
+    {
+      "record_id": "tdsb-tender:dj27-103t",
+      "source_url": "https://tdsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/19a7102c-5bdf-49d7-a266-3a5a3895a7cf",
+      "corroboration": [],
+      "contact_source_url": "https://tdsb.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/19a7102c-5bdf-49d7-a266-3a5a3895a7cf",
+      "source_date": "2026-12-11",
+      "stage": "Open public construction tender",
+      "scope": "School heating system conversion and washroom refurbishment. The issuer specifies substantial completion by August 31, 2027 and digital labour/material and performance bonds for submissions above CAD 500,000. Scope and eligibility are governed by bid documents; quantities and budget are not disclosed.",
+      "bid_deadline": "2027-01-08 14:00 EST",
+      "public_contact": "TDSB contract specialist through issuer portal; named officer not verified.",
+      "limitations": "Advertised public solicitation; contract value, award and separate downstream packages not verified."
+    },
+    {
+      "record_id": "simcoe-tender:2026-093",
+      "source_url": "https://simcoecounty.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/c89bbcde-5314-4ef2-8bdc-aa37a07b00b7",
+      "corroboration": [],
+      "contact_source_url": "https://simcoecounty.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/c89bbcde-5314-4ef2-8bdc-aa37a07b00b7",
+      "source_date": "2026-12-14",
+      "stage": "Open public service RFQ",
+      "scope": "Collection, transport and delivery of separated organics to a designated transfer facility, including supply and upkeep of containers. Locations include administrative facilities, waste management sites, long-term care homes and other affiliated properties. Container quantities and contract value not confirmed.",
+      "bid_deadline": "2027-01-12 14:00:01 EST",
+      "public_contact": "County procurement via issuer portal; named contracting officer not verified.",
+      "limitations": "Advertised public solicitation; contract value, award and separate downstream packages not verified."
+    }
+  ]
+}
