@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-15",
+  "method": "Independent factual summaries of three individually named Indigenous-led funded projects, a separate federal food-processing intake, an ERO exploration decision, and corroborating Ontario Tenders Portal mirrors for one dam tender. Distinct recipients and original dates retained; funding is not procurement and the dam issuer page was inaccessible.",
+  "observations": [
+    {
+      "record_id": "lifecycle:LC-402",
+      "source_url": "https://www.canada.ca/en/agriculture-agri-food/news/2026/12/canada-and-ontario-investing-22-million-to-support-indigenous-agri-food-initiatives.html",
+      "corroboration": [
+        "https://news.ontario.ca/en/release/1008413/canada_and_ontario_investing_22_million_to_support_indigenous_agri_food_initiatives"
+      ],
+      "contact_source_url": "https://www.canada.ca/en/agriculture-agri-food/news/2026/12/canada-and-ontario-investing-22-million-to-support-indigenous-agri-food-initiatives.html",
+      "source_date": "2026-12-15",
+      "stage": "Recipient funding announced; expansion procurement unverified",
+      "scope": "Up to CAD 499,999 to improve maple production efficiency and capacity and expand storage. The recipient expects to more than double its tree-tapping operation. Potential relevance to processing, storage and handling equipment; specifications, vendors and installation schedule not disclosed.",
+      "bid_deadline": null,
+      "public_contact": "OMAFA Agricultural Information Contact Centre: 1-877-424-1300; ag.info.omafa@ontario.ca. Program information only, not recipient procurement authority.",
+      "limitations": "Up to CAD 499,999 in announced public support; not a confirmed equipment order or open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-403",
+      "source_url": "https://www.canada.ca/en/agriculture-agri-food/news/2026/12/canada-and-ontario-investing-22-million-to-support-indigenous-agri-food-initiatives.html",
+      "corroboration": [
+        "https://news.ontario.ca/en/release/1008413/canada_and_ontario_investing_22_million_to_support_indigenous_agri_food_initiatives"
+      ],
+      "contact_source_url": "https://www.canada.ca/en/agriculture-agri-food/news/2026/12/canada-and-ontario-investing-22-million-to-support-indigenous-agri-food-initiatives.html",
+      "source_date": "2026-12-15",
+      "stage": "Recipient funding announced; work packages not disclosed",
+      "scope": "Funding of up to CAD 175,000 supports expanded community gardens, additional food preservation and storage capability, and traditional food production knowledge sharing. Storage and preservation equipment are potential supplier categories only; no particular equipment, facility contract or bid confirmed.",
+      "bid_deadline": null,
+      "public_contact": "OMAFA Agricultural Information Contact Centre: 1-877-424-1300; ag.info.omafa@ontario.ca. Program information only, not recipient procurement authority.",
+      "limitations": "Up to CAD 175,000 announced contribution; no unawarded supplier package verified."
+    },
+    {
+      "record_id": "lifecycle:LC-404",
+      "source_url": "https://www.canada.ca/en/agriculture-agri-food/news/2026/12/canada-and-ontario-investing-22-million-to-support-indigenous-agri-food-initiatives.html",
+      "corroboration": [
+        "https://news.ontario.ca/en/release/1008413/canada_and_ontario_investing_22_million_to_support_indigenous_agri_food_initiatives"
+      ],
+      "contact_source_url": "https://www.canada.ca/en/agriculture-agri-food/news/2026/12/canada-and-ontario-investing-22-million-to-support-indigenous-agri-food-initiatives.html",
+      "source_date": "2026-12-15",
+      "stage": "Food hub planning and pilots funded; construction not sanctioned",
+      "scope": "Up to CAD 499,999 supports planning and community engagement, partnership formation, pilot work and research toward a future food hub. This is a preparatory initiative rather than a building contract; potential planning and feasibility consultancy subject to recipient confirmation.",
+      "bid_deadline": null,
+      "public_contact": "OMAFA Agricultural Information Contact Centre: 1-877-424-1300; ag.info.omafa@ontario.ca. Program information only, not recipient procurement authority.",
+      "limitations": "Up to CAD 499,999 for preparatory activities; construction funding and procurement unverified."
+    },
+    {
+      "record_id": "lifecycle:LC-405",
+      "source_url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/12/government-of-canada-launches-regional-food-processing-innovation-fund-in-southern-ontario.html",
+      "corroboration": [
+        "https://feddev-ontario.canada.ca/en/funding-southern-ontario/regional-food-processing-innovation-fund-southern-ontario"
+      ],
+      "contact_source_url": "https://feddev-ontario.canada.ca/en/funding-southern-ontario/regional-food-processing-innovation-fund-southern-ontario",
+      "source_date": "2026-12-14",
+      "stage": "Funding applications open; recipient projects not yet identified",
+      "scope": "Federal program invites eligible food processors to pursue capacity expansion, productivity improvements and adoption of ready-to-use technology. Contributions up to CAD 10M per eligible project. National program totals CAD 150M over three years, not an Ontario allocation. Intake closes January 28, 2027 at 4:59 PM ET; information session December 17 at 1 PM.",
+      "bid_deadline": null,
+      "public_contact": "FedDev Ontario application and information-session links on the official funding page; individual project buying contacts unavailable.",
+      "limitations": "Funding intake, not a procurement solicitation or awarded recipient equipment budget."
+    },
+    {
+      "record_id": "lifecycle:LC-406",
+      "source_url": "https://ero.ontario.ca/notice/026-1091",
+      "corroboration": [],
+      "contact_source_url": "https://ero.ontario.ca/notice/026-1091",
+      "source_date": "2026-12-14",
+      "stage": "Exploration permit issued; mobilization and contractor status unverified",
+      "scope": "The ministry issued an early exploration permit allowing mechanized drilling on specified claims and leases. Permit term is up to three years with possible renewal; the decision does not establish drilling metres, a budget, work schedule or contractor appointment.",
+      "bid_deadline": null,
+      "public_contact": "Proponent business address per ERO: 20 Bay Street, 11th floor, Toronto. No named purchasing officer verified.",
+      "limitations": "Exploration authorization only; no verified open order or funding amount."
+    },
+    {
+      "record_id": "ontario-tender:tender_22336",
+      "source_url": "https://ontariotenders.app.jaggaer.com/esop/toolkit/opportunity/current/120527/detail.si",
+      "corroboration": [
+        "https://www.awardmatcher.com/bid/shaw-lake-dam-construction-677526",
+        "https://app.narwin.ai/opportunities/593ed4d8-11ef-40b9-8c06-2fb7738e42aa/shaw-lake-dam-construction"
+      ],
+      "contact_source_url": "https://www.awardmatcher.com/bid/shaw-lake-dam-construction-677526",
+      "source_date": "2026-12-11",
+      "stage": "Open construction tender reported by listing mirrors; issuer portal recheck required",
+      "scope": "Construction of a replacement dam downstream of the existing structure and partial removal of the old dam. Secondary listings report a January 20, 2027 mandatory information session, 10% bid deposit and comparable-project experience requirements. These conditions, drawings and bid eligibility must be confirmed with the issuer.",
+      "bid_deadline": "2027-02-24 11:00 (mirror; verify issuer time zone and addenda)",
+      "public_contact": "Elaine Fontebasso, Elaine.Fontebasso@supplyontario.ca, 437-223-0192, reported by procurement listing mirrors; verify in issuer portal.",
+      "limitations": "Open status reported by secondary listings; direct portal status, award and contract value not independently verified."
+    }
+  ]
+}
