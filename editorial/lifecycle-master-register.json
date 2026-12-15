@@ -5,16 +5,16 @@
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 162,
-    "consolidated_register": 393,
+    "added_project_identities": 164,
+    "consolidated_register": 395,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 393,
+    "projects_with_linked_public_records": 395,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 451,
+    "unique_public_records": 456,
     "dispositions": {
       "linked_existing_project": 232,
-      "procurement_record_not_counted": 54,
-      "new_project_identity": 162,
+      "procurement_record_not_counted": 57,
+      "new_project_identity": 164,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -3557,6 +3557,24 @@
       "public_record_ids": [
         "lifecycle:LC-393"
       ]
+    },
+    {
+      "id": "LC-394",
+      "name": "GFG Resources — Goldarm 2027 exploration program",
+      "location": "Timmins",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-394"
+      ]
+    },
+    {
+      "id": "LC-395",
+      "name": "Thunder Gold — Tower Mountain 2027 drilling program",
+      "location": "Thunder Bay district",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-395"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -5777,6 +5795,31 @@
       "status": "new_project_identity",
       "project_id": "LC-393",
       "basis": "Distinct December 15 public announcement or issuer milestone; accessible lifecycle master checked for matching names and scope. No new tender or first-ever disclosure claimed."
+    },
+    "lifecycle:LC-394": {
+      "status": "new_project_identity",
+      "project_id": "LC-394",
+      "basis": "Distinct issuer project identity, checked against accessible register."
+    },
+    "lifecycle:LC-395": {
+      "status": "new_project_identity",
+      "project_id": "LC-395",
+      "basis": "Distinct issuer project identity, checked against accessible register."
+    },
+    "dpcdsb-tender:t-2026-86": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Public procurement solicitation, not new capital-project identity."
+    },
+    "tdsb-tender:pj27-106p": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Public procurement solicitation, not new capital-project identity."
+    },
+    "entegrus-tender:2026-12-24f1": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Public procurement solicitation, not new capital-project identity."
     }
   }
 }
