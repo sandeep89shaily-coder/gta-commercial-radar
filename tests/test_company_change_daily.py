@@ -43,6 +43,30 @@ class CompanyChanges(unittest.TestCase):
             self.assertEqual(len(third["signals"]),1)
             self.assertEqual(third["sources"][1]["status"],"BLOCKED_UNAPPROVED_OR_INVALID")
 
+    def test_duplicate_normalized_jobs_preserve_previous_baseline(self):
+        with tempfile.TemporaryDirectory() as folder:
+            p = Path(folder)
+            reg = p / "registry.json"
+            source = dict(id="jobs", employer="Test", kind="hiring_json",
+                          permission="approved", permission_evidence="fixture",
+                          province="ON", url="https://example.com/jobs")
+            reg.write_text(json.dumps({"sources":[source]}))
+            first = {"id":"a","province":"ON","title":"Engineer"}
+            second = {"id":"b","province":"ON","title":"Maintenance technician"}
+            run(p, reg, lambda *_: json.dumps({"jobs":[first]}))
+            before = (p / "COMPANY_CHANGE_STATE.json").read_bytes()
+            bad = run(p, reg, lambda *_: json.dumps({"jobs":[first,dict(first,province="AB")]}))
+            self.assertEqual(bad["sources"][0]["reason"], "DUPLICATE_NORMALIZED_JOB_ID")
+            self.assertEqual((p / "COMPANY_CHANGE_STATE.json").read_bytes(), before)
+            resumed = run(p, reg, lambda *_: json.dumps({"jobs":[first,second]}))
+            self.assertEqual([s["job_id"] for s in resumed["signals"]], ["b"])
+
+    def test_malformed_job_identifier_is_rejected(self):
+        for identifier in (True, "  ", ["a"]):
+            with self.subTest(identifier=identifier), self.assertRaises(ValueError):
+                hiring_delta(None,json.dumps({"jobs":[
+                    {"id":identifier,"province":"ON","title":"Engineer"}]}))
+
     def test_no_registry(self):
         with tempfile.TemporaryDirectory() as folder:
             p = Path(folder)
