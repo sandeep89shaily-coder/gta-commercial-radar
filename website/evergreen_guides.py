@@ -94,3 +94,43 @@ GUIDES["upcoming-industrial-projects-ontario"] = (
         ("ComIntel project lifecycle register", "https://comintel.ca/project-lifecycles.html"),
     ],
 )
+
+
+GUIDES["ontario-mining-projects-supplier-procurement"] = (
+    "Ontario mining and quarry projects: supplier procurement guide",
+    "Find mining, mineral exploration, aggregate and quarry research signals and qualify equipment opportunities by documented project stage.",
+    [
+        ("Separate exploration from mine development", "Ontario's mining sequence distinguishes exploration, evaluation, development, production and closure. Exploration permits may indicate drilling or field services, but do not authorize every later mining activity or establish a mine construction award. Use the Mining Lands Administration System and the original permit to check the proponent, location, activities and conditions."),
+        ("Follow the actual buying milestones", "For a proposed mine, distinguish technical studies, financing, regulatory decisions, owner investment decisions, engineering packages, purchase commitments and construction. Check dated owner disclosures for awarded equipment and delivery commitments before approaching a project. A resource estimate is not an equipment budget."),
+        ("Qualify quarry and aggregate equipment", "Quarry operations may require crushing, screening, conveying, dust control and water management. A water-taking renewal may concern existing operations rather than an expansion. The Danford quarry notice is an example of why a supplier should distinguish permitted water volume from pump duty and an actual equipment order."),
+        ("Screen mineral processing and site services", "Potential categories include grinding, separation, slurry handling, filtration, tailings management, power distribution and maintenance. Match these categories to the documented process and determine whether an owner, EPC contractor or integrator controls purchasing. Never assume a package is open from a generic equipment list."),
+        ("Maintain a dated supplier watchlist", "Record project identity, owner, latest verified milestone, official source, documented equipment, known award status and next verification action. Use ComIntel's mining directory and lifecycle register to review existing research, and verify procurement with the original source."),
+    ],
+    [
+        ("Ontario mining sequence", "https://www.ontario.ca/page/mining-sequence"),
+        ("Ontario Mining Lands Administration System", "https://www.ontario.ca/page/mining-lands-administration-system"),
+        ("Ontario exploration plan and permit guide", "https://www.ontario.ca/page/exploration-plan-submission-and-permit-application-guide"),
+        ("Danford quarry water-taking notice", "https://ero.ontario.ca/notice/026-1284"),
+        ("ComIntel mining projects", "https://comintel.ca/industries/mining.html"),
+        ("ComIntel industrial equipment research", "https://comintel.ca/industries/equipment.html"),
+    ],
+)
+
+GUIDES["ontario-pumping-station-equipment-procurement"] = (
+    "Ontario pumping station upgrades: pumps, controls and drive package procurement",
+    "A practical guide for pump manufacturers, drive suppliers, controls integrators and water infrastructure contractors researching Ontario station projects.",
+    [
+        ("Determine which station and service are involved", "Identify whether the project is a wastewater lift station, water booster station, stormwater station or industrial pumping facility. Record the site, owner, source date and stated scope. These different services can require different hydraulic and electrical design criteria."),
+        ("Who supplies the pump drive package?", "The procurement documents determine responsibility. A municipal owner may buy equipment directly, a prime contractor may procure a specified package, or a pump vendor or electrical integrator may supply the motor, drive and controls. Do not assume the pump OEM supplies the variable frequency drive. Check the equipment schedule, specifications, approved suppliers and division of responsibilities."),
+        ("Extract specifications without inventing quantities", "Record design duty, head, pump count, motor rating, drive requirements, standby capacity, controls and installation scope only when documented. Daily permitted water volume cannot establish a pump's design duty or motor rating. Check operating conditions and redundancy requirements in engineering documents."),
+        ("Separate new installation from maintenance", "An environmental approval may describe existing assets. A rehabilitation tender may require replacement, testing, servicing or temporary bypass rather than a complete station package. Read the tender and addenda for mandatory site visits, commissioning responsibilities and qualification rules."),
+        ("Track the owner and procurement route", "Follow council capital plans, original municipal tender notices, consultant assignments and award announcements. Confirm the current deadline and remaining purchasing scope with the authorized channel. Use ComIntel's station and wastewater directories for source-linked context, not as proof of open orders."),
+    ],
+    [
+        ("Environmental Registry of Ontario", "https://ero.ontario.ca/search"),
+        ("Ontario environmental permissions", "https://www.ontario.ca/page/environmental-permissions"),
+        ("ComIntel pumping station projects", "https://comintel.ca/industries/pumping-stations.html"),
+        ("ComIntel water and wastewater research", "https://comintel.ca/industries/water-treatment.html"),
+        ("ComIntel watermain construction research", "https://comintel.ca/industries/watermain-construction.html"),
+    ],
+)
