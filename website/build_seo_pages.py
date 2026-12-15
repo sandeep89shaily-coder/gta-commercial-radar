@@ -149,6 +149,12 @@ PROJECT_SEARCH_COPY = {
     "projects/c947812d954c778fc52f660c.html": (
         "Milhaus SRG — 5180 Ninth Line Mississauga Rental Development",
         "Follow the announced Mississauga rental development at 5180 Ninth Line, planned construction and potential trade relevance. Verify actual tender status."),
+    "projects/e505035d4485aa2f47a64089.html": (
+        "Galt Wastewater Treatment Plant — Primary Clarifier Supply RFP",
+        "Cambridge Galt wastewater treatment plant Contract 3: primary clarifier mechanisms supply, Region of Waterloo RFP P2026-24. Check issuer for current requirements."),
+    "projects/29b5408cf9790e5553396cb6.html": (
+        "Dunns Valley Solar — Neoen 200 MW Ontario Project",
+        "Follow Dunns Valley Solar in Algoma District: 200 MW contracted capacity, proposed 253 MWp design and community consultation. EPC awards remain unverified."),
 }
 
 
