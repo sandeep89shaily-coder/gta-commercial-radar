@@ -1,7 +1,7 @@
 {
   "status": "IDENTITY_AND_ENDPOINT_REVIEW_ONLY",
   "checked_on": "2026-12-15",
-  "notes": "These URLs are manually located employer web and career destinations, not approval for automated access or commercial reuse. Ontario-only filtering, source-level permission and adapter tests are required. Embassy corporate site requires JavaScript and its history content was not validated by the text reader; King career page is an application/contact page, not necessarily a job feed. Project references are dossier mentions, not automatic alias joins. Six additional entries have official-page search evidence. Null career URLs are unresolved; no automated permission inferred. December 13 follow-up distinguishes actual job search, landing pages, placeholder pages and directory-only corporate URLs. No automated collection approved. Further official employer page matches are review evidence only; sector-specific and shared group job boards do not establish unique corporate identity or complete coverage. Third batch includes employer-linked ATS destinations; inaccessible boards and general application pages are explicitly distinguished from retrievable job feeds. Live-pilot follow-up includes official page search matches; career landing pages do not guarantee a usable feed. December 15: nine exact production-feed labels matched to public official-site evidence; career landing pages are not validated APIs or approved collection sources. Kenorland LC-397 also relates to LC-398; exact-label grouping preserves both document links. Algoma legal-name variation is retained pending formal entity resolution. December 15 follow-up: six industrial and utility employer labels reviewed. Shared group career systems (Miller/Colas and Aspire) require separate employer identity and Ontario posting verification; no automation permission inferred. Porter JazzHR board is a named employer endpoint, not an approved API.",
+  "notes": "These URLs are manually located employer web and career destinations, not approval for automated access or commercial reuse. Ontario-only filtering, source-level permission and adapter tests are required. Embassy corporate site requires JavaScript and its history content was not validated by the text reader; King career page is an application/contact page, not necessarily a job feed. Project references are dossier mentions, not automatic alias joins. Six additional entries have official-page search evidence. Null career URLs are unresolved; no automated permission inferred. December 13 follow-up distinguishes actual job search, landing pages, placeholder pages and directory-only corporate URLs. No automated collection approved. Further official employer page matches are review evidence only; sector-specific and shared group job boards do not establish unique corporate identity or complete coverage. Third batch includes employer-linked ATS destinations; inaccessible boards and general application pages are explicitly distinguished from retrievable job feeds. Live-pilot follow-up includes official page search matches; career landing pages do not guarantee a usable feed. December 15: nine exact production-feed labels matched to public official-site evidence; career landing pages are not validated APIs or approved collection sources. Kenorland LC-397 also relates to LC-398; exact-label grouping preserves both document links. Algoma legal-name variation is retained pending formal entity resolution. December 15 follow-up: six industrial and utility employer labels reviewed. Shared group career systems (Miller/Colas and Aspire) require separate employer identity and Ontario posting verification; no automation permission inferred. Porter JazzHR board is a named employer endpoint, not an approved API. December 15 follow-up: seven endpoint reviews cover six exact register labels. The OPG variants remain alias candidates; the two BWXT/Westinghouse participant endpoints are kept separate under the existing compound project label, not merged as one legal employer. Danford's site is under construction; no careers endpoint is inferred. No source activated.",
   "organizations": [
     {
       "name": "Ford Motor Company of Canada",
@@ -1154,6 +1154,92 @@
       "evidence": "https://www.aspirebakeries.com/careers",
       "career_status": "GROUP_CAREER_PORTAL_ONTARIO_LISTINGS_LEGAL_ENTITY_REVIEW",
       "identity_evidence_status": "OFFICIAL_SITE_OR_NAMED_EMPLOYER_BOARD_REVIEW",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-15"
+    },
+    {
+      "name": "Ontario Power Generation Inc.",
+      "project_reference": "ontario-ero:026-0271",
+      "website": "https://www.opg.com/",
+      "careers": "https://jobs.opg.com/job-search/",
+      "evidence": "https://www.opg.com/careers/",
+      "career_status": "OFFICIAL_EMPLOYER_JOB_SEARCH",
+      "identity_evidence_status": "SHARED_DOMAIN_WITH_OPG_LABEL_ALIAS_REVIEW",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-15"
+    },
+    {
+      "name": "Ontario Power Generation",
+      "project_reference": "LC-165",
+      "website": "https://www.opg.com/",
+      "careers": "https://jobs.opg.com/job-search/",
+      "evidence": "https://www.opg.com/careers/",
+      "career_status": "OFFICIAL_EMPLOYER_JOB_SEARCH",
+      "identity_evidence_status": "SHARED_DOMAIN_WITH_OPG_INC_LABEL_ALIAS_REVIEW",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-15"
+    },
+    {
+      "name": "Stellantis",
+      "project_reference": "stellantis-brampton:2026-12-11-framework",
+      "website": "https://www.stellantis.com/",
+      "careers": "https://careers.stellantis.com/job-search-results/",
+      "evidence": "https://www.stellantis.com/en/news/press-releases/2026/december/stellantis-canada-ontario-and-unifor-sign-three-year-agreement-to-chart-a-new-future-for-brampton-assembly",
+      "career_status": "GLOBAL_GROUP_JOB_SEARCH_ONTARIO_FILTER_REQUIRED",
+      "identity_evidence_status": "OFFICIAL_ISSUER_PROJECT_RELEASE_AND_CAREERS",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-15"
+    },
+    {
+      "name": "Pastway Planing Ltd.",
+      "project_reference": "ontario-ero:025-0589",
+      "website": "https://pastwayplaning.com/",
+      "careers": null,
+      "evidence": "https://pastwayplaning.com/contact-us/",
+      "career_status": "UNRESOLVED",
+      "identity_evidence_status": "OFFICIAL_SITE_COMBERMERE_LOCATION_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-15"
+    },
+    {
+      "name": "Danford Construction Ltd.",
+      "project_reference": "ontario-ero:026-1284",
+      "website": "https://danfordconstructionltd.com/",
+      "careers": null,
+      "evidence": "https://danfordconstructionltd.com/",
+      "career_status": "UNRESOLVED_SITE_UNDER_CONSTRUCTION",
+      "identity_evidence_status": "OFFICIAL_SITE_MADOC_CONTACT_MATCH",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-15"
+    },
+    {
+      "name": "BWXT Canada Ltd. / Westinghouse",
+      "participant": "BWXT Canada Ltd.",
+      "project_reference": "LC-230",
+      "website": "https://www.bwxt.com/",
+      "careers": "https://careers.bwxt.com/go/Canadian-and-International-Jobs/3930200",
+      "evidence": "https://www.bwxt.com/careers/power-your-career-in-cambridge/",
+      "career_status": "OFFICIAL_GROUP_JOB_BOARD_ONTARIO_POSTINGS_OBSERVED",
+      "identity_evidence_status": "COMPOUND_PROJECT_LABEL_PARTICIPANT_ENDPOINT_NOT_LEGAL_ENTITY_MERGE",
+      "access_status": "PENDING_VERIFICATION",
+      "automated_collection_approved": false,
+      "checked_on": "2026-12-15"
+    },
+    {
+      "name": "BWXT Canada Ltd. / Westinghouse",
+      "participant": "Westinghouse",
+      "project_reference": "LC-230",
+      "website": "https://westinghousenuclear.com/canada/about-us/",
+      "careers": "https://westinghousenuclear.com/canada/about-us/careers/",
+      "evidence": "https://westinghousenuclear.com/canada/about-us/careers/",
+      "career_status": "OFFICIAL_CANADA_CAREER_LANDING",
+      "identity_evidence_status": "COMPOUND_PROJECT_LABEL_PARTICIPANT_ENDPOINT_NOT_LEGAL_ENTITY_MERGE",
       "access_status": "PENDING_VERIFICATION",
       "automated_collection_approved": false,
       "checked_on": "2026-12-15"

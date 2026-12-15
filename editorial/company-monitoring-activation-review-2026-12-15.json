@@ -1,0 +1,21 @@
+{
+  "reviewed_on": "2026-12-15",
+  "status": "MANUAL_RECRUITMENT_EVIDENCE_REVIEW_ONLY",
+  "publication": false,
+  "automated_collection_approved": false,
+  "observations": [
+    {
+      "employer": "BWXT Canada Ltd.",
+      "project_reference": "LC-230",
+      "location": "Cambridge, Ontario",
+      "source_date": "2026-12-09",
+      "observed_on": "2026-12-15",
+      "source_url": "https://careers.bwxt.com/job/Cambridge-Shop-Supervisor,-Heavy-Component-Fabrication-(9-Open-Positions)-ON/1457106900/",
+      "related_source_url": "https://careers.bwxt.com/go/Canadian-and-International-Jobs/3930200",
+      "posting_id": "1457106900",
+      "facts": "Employer advertises nine heavy-fabrication supervisory openings and expects approximately 160 additional skilled-trade and production staff plus 17 production leadership roles in Cambridge over the following year.",
+      "interpretation": "Direct employer evidence of planned workforce scaling at the existing Cambridge nuclear manufacturing operation. The nine advertised positions may be part of the 17; do not add them to the forecast. Hiring is not proof of a new facility, a confirmed supplier package, an equipment order or a change from a previously captured baseline.",
+      "supplier_follow_up": "Monitor independently confirmed manufacturing tooling, inspection and production-support procurement. Keep as an existing project observation, not a new lifecycle project or confirmed tender."
+    }
+  ]
+}
