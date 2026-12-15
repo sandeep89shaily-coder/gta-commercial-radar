@@ -168,6 +168,35 @@ def mining_research(current, historical):
     return content
 
 
+def specialist_supplier_context(key):
+    """Editorial qualification guidance, with links to existing sector hubs."""
+    details = {
+        "pumping-stations": (
+            "Pump, motor, drive and controls packages",
+            "For a Canadian pumping station upgrade, check the equipment schedules and contract divisions to determine who supplies the drive package: the owner, prime contractor, pump vendor or electrical integrator. Confirm design duty, motor power, controls, redundancy, bypass and commissioning requirements. A permit does not establish a new equipment order.",
+            ("water-treatment", "watermain-construction", "equipment")),
+        "water-treatment": (
+            "Municipal water and wastewater equipment purchasing",
+            "Distinguish plant expansion, septage receiving, sludge handling, treatment and equipment maintenance. For cooperative purchasing, check participating organizations, eligibility, contract scope and the actual procurement documents. Track pumps, screening, filtration, dosing and controls only where supported by specifications.",
+            ("pumping-stations", "watermain-construction", "equipment")),
+        "equipment": (
+            "Industrial equipment procurement and supplier qualification",
+            "Compare plant investments, equipment specifications, tender notices and contract awards. Identify which organization controls the purchase, whether equipment is already installed, and what specifications, delivery and commissioning requirements apply. Capital investment is not available supplier spending.",
+            ("manufacturing", "factory-automation", "pumping-stations", "mining")),
+        "watermain-construction": (
+            "Watermain design, installation and rehabilitation",
+            "Identify the project limits, pipe material, diameter, pressure testing, connections and construction method from the original engineering and tender documents. Distinguish design consultant selection from a construction contract; verify eligibility, bid dates and actual material requirements.",
+            ("pumping-stations", "water-treatment", "roads-bridges")),
+    }
+    if key not in details:
+        return ""
+    heading, copy, related = details[key]
+    return ('<section class="seo-card"><h2>' + esc(heading) + '</h2><p>' + esc(copy)
+            + '</p><p>Related industry research: '
+            + ' · '.join(link("industries/" + item + ".html", SECTORS[item][0]) for item in related)
+            + '</p></section>')
+
+
 def market_research(current, historical, trade=False):
     content = "<h2>Current matching research</h2>"
     content += directory_cards(current, trade) if current else "<p>No matching tender in the current public selection.</p>"
@@ -567,6 +596,7 @@ def generate(out, today=None):
         matched=[r for r in rows if sector_matches(r,key,terms)]
         archived = [r for r in historical_rows if sector_matches(r,key,terms)]
         market_content = mining_research(matched, archived) if key == "mining" else market_research(matched, archived, trade=True)
+        market_content += specialist_supplier_context(key)
         body=f'<p class="seo-eyebrow">INDUSTRY RESEARCH</p><h1>{esc(title)}</h1><p class="seo-lead">For {esc(audience.lower())}. {esc(guide)}</p><h2>How to qualify a project</h2><p>Check the original notice, publication date and project stage. Confirm the buyer, procurement route and whether a relevant package remains open. The records below are keyword-matched research signals, not confirmed sales leads.</p>{market_content}<p>{link("project-lifecycles.html","Explore longer-term project lifecycles")} · {link("project-archive.html","Browse historical project records")}</p><p>{link("opportunities.html","Explore the full opportunity map")} · {link("request-sample.html","Request a sample report")}</p><h2>Research guides</h2><ul class="seo-links">{guide_links}</ul><h2>Explore by city</h2><ul class="seo-links">{city_links}</ul>'
         write(path,title,guide,body,[("","Home"),("research.html","Research directory"),(path,audience)])
     for key,(city,guide) in CITIES.items():
