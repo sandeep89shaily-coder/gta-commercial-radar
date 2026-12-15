@@ -217,7 +217,7 @@ class WebsiteTests(unittest.TestCase):
             import build_seo_pages as seo
         finally:
             sys.path.remove(str(ROOT))
-        self.assertEqual(len(seo.PROJECT_SEARCH_COPY), 20)
+        self.assertEqual(len(seo.PROJECT_SEARCH_COPY), 25)
         for path, (title, description) in seo.PROJECT_SEARCH_COPY.items():
             html = seo.page(path, "Old title", "Old description", "<h1>Source research</h1>", [("", "Home"), (path, "Project")])
             self.assertIn("<title>" + seo.esc(title) + " | ComIntel</title>", html)
