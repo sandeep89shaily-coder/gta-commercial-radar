@@ -7,6 +7,8 @@ first-seen; no assumption of an open equipment order or purchasing contact.
 from __future__ import annotations
 import argparse
 import csv
+import socket
+import time
 import datetime as dt
 import hashlib
 import html
@@ -17,6 +19,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import urljoin,urlsplit,urlunsplit
 from urllib.request import Request,urlopen
+from urllib.error import HTTPError, URLError
 
 from gta_freshness import _date
 from gta_official_industrial_announcement_monitor import (
@@ -82,7 +85,7 @@ def _allowed(url):
     p=urlsplit(str(url or ""))
     return p.scheme=="https" and p.hostname in HOSTS and not p.username and not p.password
 
-def _fetch(url):
+def _fetch_once(url):
     if not _allowed(url):
         raise ValueError("UNAUTHORIZED_SOURCE_URL")
     req=Request(url,headers={"User-Agent":"GTA-Radar-Industrial-Evidence/1.0",
@@ -93,6 +96,31 @@ def _fetch(url):
         data=response.read(MAX_INDEX_BYTES+1)
         if len(data)>MAX_INDEX_BYTES:raise ValueError("OVERSIZE_RESPONSE")
         return data
+
+def _fetch(url):
+    # Retry only transient transport failures; never retry access/rate-limit errors
+    # or switch host to circumvent a publisher restriction.
+    try:
+        return _fetch_once(url)
+    except (TimeoutError, URLError) as exc:
+        if isinstance(exc, HTTPError):
+            raise
+        reason = getattr(exc, "reason", exc)
+        if not (isinstance(reason, TimeoutError) or
+                isinstance(reason, socket.gaierror) and reason.errno == socket.EAI_AGAIN):
+            raise
+        time.sleep(2)
+        return _fetch_once(url)
+
+def _network_reason(exc):
+    if isinstance(exc, HTTPError):
+        return "HTTP_" + str(exc.code)
+    reason = getattr(exc, "reason", exc)
+    if isinstance(reason, TimeoutError):
+        return "TRANSPORT_TIMEOUT"
+    if isinstance(reason, socket.gaierror):
+        return "DNS_RESOLUTION"
+    return type(reason).__name__
 
 class Page(HTMLParser):
     def __init__(self):
@@ -335,7 +363,7 @@ def run(results,*,today=None,fetcher=None,indexes=None,max_articles=MAX_ARTICLES
                 if canonical in visited:continue
                 visited.add(canonical);pending.append((source,url,title,feed_date))
         except (OSError,ValueError,TypeError,ET.ParseError) as exc:
-            health[source]={"status":"INDEX_FAILED","error_type":type(exc).__name__,
+            health[source]={"status":"INDEX_FAILED","error_type":type(exc).__name__,"error_reason":_network_reason(exc),
                             "candidate_links":0,"articles_ok":0,"articles_failed":0,
                             "publisher_dated":0,"industrial":0}
     # Give each accessible publisher a chance before the large FedDev archives
