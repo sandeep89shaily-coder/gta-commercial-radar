@@ -41,7 +41,7 @@ SECTORS = {
     "food-processing": ("Food processing and packaging projects in Ontario", "Food industry suppliers", "Explore Ontario food manufacturing, dairy processing and packaging investments. Verify processing capacity, equipment scope and procurement stage from dated sources.", ("food processing", "food manufacturing", "packaging", "dairy", "meat processing")),
     "energy": ("Energy and utility infrastructure projects in Ontario", "Energy equipment suppliers", "Review Ontario energy infrastructure, generation, substations and utility investments. Compare documented development, licensing and procurement milestones.", ("nuclear", "hydroelectric", "substation", "transmission", "power generation")),
     "healthcare": ("Hospital and healthcare infrastructure projects in Ontario", "Healthcare facility suppliers", "Explore Ontario hospital redevelopments, healthcare facilities and clinical infrastructure. Distinguish planning, consultant selection, construction awards and supplier packages.", ("hospital", "healthcare", "health care", "medical centre")),
-    "mining": ("Mining and mineral processing projects in Ontario", "Mining equipment suppliers", "Review Ontario mine developments, exploration, mineral processing and equipment investments. Check permitting, financing and construction decisions before pursuing supplier work.", ("mining", "mine ", "mineral processing", "ore processing")),
+    "mining": ("Ontario mining, quarry and mineral processing projects", "Mining and aggregate equipment suppliers", "Track Ontario mine development, mineral exploration, quarry permits, processing equipment and water-management milestones. Check original evidence and purchasing status before pursuing supplier work.", ("mining", "mine ", "mineral processing", "ore processing")),
 }
 CITIES = {
     "newmarket": ("Newmarket", "Compare the regional vaccine depot expansion tender and Southlake Phase 1 hospital planning. Distinguish an active procurement from functional planning; consult the original notices for requirements and status."),
@@ -125,6 +125,47 @@ def directory_cards(rows, trade=False):
             + esc(r.get("stage")) + '</p></article>'
         )
     return '<div class="seo-grid">' + "".join(items) + '</div>'
+
+
+def mining_category(row):
+    """Classify source-reviewed research by documented scope, not sales potential."""
+    title = str(row.get("title") or "").casefold()
+    scope = str(row.get("scope") or "").casefold()
+    # A municipal purchase of aggregate or an asphalt plant is not a quarry project.
+    if re.search(r"\b(?:quarr(?:y|ies)|aggregate (?:site|licen[cs]e|pit|extraction|wash[- ]water))\b", title + " " + scope):
+        return "Quarries and aggregates"
+    if re.search(r"\b(?:exploration permits?|exploration plan|mechanized exploration|mineral exploration)\b", title + " " + scope):
+        return "Mineral exploration"
+    if re.search(r"\b(?:mines?|mining|mineral processing|ore processing|tailings|haul[- ]trucks?)\b", title + " " + scope):
+        return "Mine development, operations and equipment"
+    return None
+
+
+def sector_matches(row, key, terms):
+    return mining_category(row) is not None if key == "mining" else matches(row, terms)
+
+
+def mining_research(current, historical):
+    content = ('<h2>Ontario mining and quarry project intelligence</h2>'
+               '<p>Follow mine construction, exploration, existing mine operations and aggregate sites separately. '
+               'A permit renewal is not a purchase order; exploration approval is not a mine construction award. '
+               'Read each source-linked profile for documented scope and procurement status.</p>')
+    for heading, entries, limit in (
+        ("Current matching research", current, None),
+        ("Dated project research from the archive", historical, 8),
+    ):
+        content += "<h2>" + esc(heading) + "</h2>"
+        if not entries:
+            content += "<p>No matching record in this selection.</p>"
+            continue
+        for category in ("Mine development, operations and equipment", "Mineral exploration", "Quarries and aggregates"):
+            selected = [row for row in entries if mining_category(row) == category]
+            if selected:
+                content += "<h3>" + esc(category) + "</h3>" + directory_cards(selected[:limit], trade=True)
+    content += ('<h2>Supplier research areas</h2><p>Crushing and grinding, mineral separation, slurry pumps, '
+                'dewatering, filtration, material handling, dust control, power systems and site services '
+                'are categories to investigate. Their inclusion does not imply a specific project has an open package.</p>')
+    return content
 
 
 def market_research(current, historical, trade=False):
@@ -264,7 +305,7 @@ def contextual_project_links(row):
             related.append(link("cities/" + key + ".html", name + " commercial and industrial projects"))
             break
     for key, (title, audience, guide, terms) in SECTORS.items():
-        if matches(row, terms):
+        if sector_matches(row, key, terms):
             related.append(link("industries/" + key + ".html", title))
     if not related:
         return ""
@@ -523,9 +564,9 @@ def generate(out, today=None):
     write("research.html","Ontario Industrial & Commercial Project Directory","Find Ontario industrial construction, factory expansions and infrastructure projects. Browse source-linked project stages, locations and supplier research.",hub,[("","Home"),("research.html","Research directory")])
     for key,(title,audience,guide,terms) in SECTORS.items():
         path="industries/"+key+".html"
-        matched=[r for r in rows if matches(r,terms)]
-        archived = [r for r in historical_rows if matches(r, terms)]
-        body=f'<p class="seo-eyebrow">INDUSTRY RESEARCH</p><h1>{esc(title)}</h1><p class="seo-lead">For {esc(audience.lower())}. {esc(guide)}</p><h2>How to qualify a project</h2><p>Check the original notice, publication date and project stage. Confirm the buyer, procurement route and whether a relevant package remains open. The records below are keyword-matched research signals, not confirmed sales leads.</p>{market_research(matched, archived, trade=True)}<p>{link("project-lifecycles.html","Explore longer-term project lifecycles")} · {link("project-archive.html","Browse historical project records")}</p><p>{link("opportunities.html","Explore the full opportunity map")} · {link("request-sample.html","Request a sample report")}</p><h2>Research guides</h2><ul class="seo-links">{guide_links}</ul><h2>Explore by city</h2><ul class="seo-links">{city_links}</ul>'
+        matched=[r for r in rows if sector_matches(r,key,terms)]
+        archived = [r for r in historical_rows if sector_matches(r,key,terms)]
+        body=f'<p class="seo-eyebrow">INDUSTRY RESEARCH</p><h1>{esc(title)}</h1><p class="seo-lead">For {esc(audience.lower())}. {esc(guide)}</p><h2>How to qualify a project</h2><p>Check the original notice, publication date and project stage. Confirm the buyer, procurement route and whether a relevant package remains open. The records below are keyword-matched research signals, not confirmed sales leads.</p>{mining_research(matched, archived) if key == 'mining' else market_research(matched, archived, trade=True)}<p>{link("project-lifecycles.html","Explore longer-term project lifecycles")} · {link("project-archive.html","Browse historical project records")}</p><p>{link("opportunities.html","Explore the full opportunity map")} · {link("request-sample.html","Request a sample report")}</p><h2>Research guides</h2><ul class="seo-links">{guide_links}</ul><h2>Explore by city</h2><ul class="seo-links">{city_links}</ul>'
         write(path,title,guide,body,[("","Home"),("research.html","Research directory"),(path,audience)])
     for key,(city,guide) in CITIES.items():
         path="cities/"+key+".html"
