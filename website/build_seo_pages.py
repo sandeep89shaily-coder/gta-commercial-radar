@@ -92,7 +92,38 @@ def matches(row, terms):
     hay = " ".join(str(row.get(k, "")) for k in ("title", "scope", "equipment_quantity_summary")).lower()
     return any(term in hay for term in terms)
 
+# Search Console query-to-page mapping for exact existing approved profiles.
+# Keep canonical paths and source-reviewed page bodies unchanged.
+PROJECT_SEARCH_COPY = {
+    "projects/e311ac38d797b4e2abf95481.html": (
+        "Piston Automotive Mississauga Manufacturing Facility",
+        "Source-linked research on Piston Automotive's first Canadian facility in Mississauga, its reported investment, equipment scope and supplier status."),
+    "projects/fbcff6d3277eb976a6ae3e3b.html": (
+        "Piston Automotive Canada Facility — Supplier Research",
+        "Review the Mississauga facility's supplier onboarding route, robotics and tooling signals. Current equipment orders and sourcing status require verification."),
+    "projects/30199f2b529fba050c1e0876.html": (
+        "SickKids Project Horizon — Ambulatory Care Tower, Toronto",
+        "Follow SickKids Project Horizon, the Toronto ambulatory care tower, its planning milestones, consultant procurement and future construction tracking."),
+    "projects/9f760a0d29db1b2b90bf50a6.html": (
+        "Metrolinx Yonge North Subway Extension — Procurement Pipeline",
+        "Track source-linked Yonge North Subway Extension procurement milestones, station and rail systems packages and supplier research. Verify current tender status."),
+    "projects/c277790db27d7e21786390ed.html": (
+        "Daybar Industries Brampton — Steel Door Manufacturing Expansion",
+        "Review Daybar Industries' Brampton manufacturing modernization, reported funding and steel door and frame capacity plans. Equipment orders remain unverified."),
+    "projects/d6435a7cb54ee14ff50a1046.html": (
+        "Asahi Kasei Battery Separator Plant — 5088 Highway 140, Port Colborne",
+        "Track the Port Colborne battery separator facility at 5088 Highway 140, construction milestones and proposed wastewater works. Verify supplier package status."),
+    "cities/thunder-bay.html": (
+        "Thunder Bay Bids and Tenders — Construction & Industrial Projects",
+        "Browse selected Thunder Bay municipal tenders, infrastructure and industrial project research. Check original issuer notices for deadlines and eligibility."),
+    "industries/battery-storage.html": (
+        "Ontario Battery Storage Projects — Grid-Scale BESS Research",
+        "Track Ontario battery energy storage projects, documented capacity, grid connections and construction milestones. Supplier awards and open bids require verification."),
+}
+
+
 def page(path, title, description, body, crumbs, extra=None):
+    title, description = PROJECT_SEARCH_COPY.get(path, (title, description))
     data = [{"@context":"https://schema.org","@type":"WebPage","name":title,"description":description,"url":BASE+path,"isPartOf":{"@type":"WebSite","name":"ComIntel","url":BASE}},
             {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":BASE+p} for i,(p,n) in enumerate(crumbs)]}]
     if extra:
@@ -633,6 +664,15 @@ def generate(out, today=None):
         dossier = linked_dossiers.get(r["id"])
         if dossier:
             body += (f'<section class="seo-card"><h2>Detailed commercial investigation — {esc(dossier["id"])}</h2><p>{esc(dossier["summary"])}</p><p><a href="/{esc(dossier["path"])}">Read the detailed investigation, contact channels and evidence</a></p></section>')
+        if r["id"] == "feddev-2026-12-04:piston-automotive":
+            related = next((row for row in archive_rows
+                            if row["id"] == "feddev-peel-20261204:piston-automotive"
+                            and row.get("source_url") == r.get("source_url")), None)
+            if related:
+                body += ('<section class="seo-card"><h2>Related facility research</h2><p>'
+                         'These two briefs concern the same Mississauga facility, not separate investments. '
+                         + link(project_path(related), "Piston Automotive Mississauga investment profile")
+                         + '</p></section>')
         body += contextual_project_links(r)
         description = r["scope"]
         # Exact source-reviewed record; preserve its ID and canonical URL.
