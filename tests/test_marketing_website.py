@@ -210,6 +210,21 @@ class WebsiteTests(unittest.TestCase):
             self.assertIn(seo.project_path(old), (out / "sitemap.xml").read_text(encoding="utf-8"))
 
 
+    def test_named_project_search_copy_preserves_canonicals(self):
+        import sys
+        sys.path.insert(0, str(ROOT))
+        try:
+            import build_seo_pages as seo
+        finally:
+            sys.path.remove(str(ROOT))
+        self.assertEqual(len(seo.PROJECT_SEARCH_COPY), 8)
+        for path, (title, description) in seo.PROJECT_SEARCH_COPY.items():
+            html = seo.page(path, "Old title", "Old description", "<h1>Source research</h1>", [("", "Home"), (path, "Project")])
+            self.assertIn("<title>" + seo.esc(title) + " | ComIntel</title>", html)
+            self.assertIn('rel="canonical" href="https://comintel.ca/' + path + '"', html)
+            self.assertIn(seo.esc(description), html)
+            self.assertIn("<h1>Source research</h1>", html)
+
     def test_lifecycle_dossiers_show_identity_contacts_and_dated_history(self):
         import sys
         sys.path.insert(0, str(ROOT))
