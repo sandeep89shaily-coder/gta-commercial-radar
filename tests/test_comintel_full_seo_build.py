@@ -121,6 +121,18 @@ class TestFullSeoBuild(unittest.TestCase):
             self.assertEqual(result["sitemap_urls"], result["html_files"])
             self.assertEqual(result["duplicate_title_groups"], [])
             self.assertEqual(result["duplicate_description_groups"], [])
+            originals = sorted((root / "original-50").glob("*.html"))
+            self.assertEqual(len(originals), 50)
+            original_index = root / "original-50-projects.html"
+            self.assertTrue(original_index.is_file())
+            index_markup = original_index.read_text(encoding="utf-8")
+            for path in originals:
+                url = seo.BASE + path.relative_to(root).as_posix()
+                self.assertIn(url, index_markup)
+                markup = path.read_text(encoding="utf-8")
+                self.assertIn(seo.BASE + "original-50-projects.html", markup)
+            self.assertIn("OPG Darlington New Nuclear Project — SMR Construction",
+                          (root / "original-50/darlington-new-nuclear-project.html").read_text(encoding="utf-8"))
 
 if __name__ == "__main__":
     unittest.main()
