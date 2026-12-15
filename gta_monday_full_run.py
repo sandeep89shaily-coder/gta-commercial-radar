@@ -92,6 +92,10 @@ def stages(workspace, results, *, industrial_limit=10, skip_collection=False, al
          ["gta_feddev_recipient_import.py", "--results", out], False),
         # Consolidate official ERO equipment notices with independently
         # cited industrial investment announcements: offline, zero extra spend.
+        ("lifecycle_organization_review",
+         ["gta_lifecycle_organization_registry.py", "--results", out, "--directory-live"], False),
+        ("company_hiring_and_website_changes",
+         ["gta_company_change_daily.py", "--results", out], False),
         ("equipment_commercial_index",
          ["gta_equipment_commercial_daily.py", "--results", out], False),
         # The project harness remains capped and idempotent; its paid requests
@@ -106,7 +110,9 @@ def stages(workspace, results, *, industrial_limit=10, skip_collection=False, al
         base = [stage for stage in base[1:]
                 if stage[0] not in ("official_industrial_announcements",
                                     "industrial_fulltext_news",
-                                    "feddev_all40_evidence")]
+                                    "feddev_all40_evidence",
+                                    "lifecycle_organization_review",
+                                    "company_hiring_and_website_changes")]
     return base
 
 
@@ -349,6 +355,29 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
 
         row = run_stage(name, cmd, log, critical)
         exit_code = row["exit_code"]
+        if name == "company_hiring_and_website_changes" and runner is None:
+            company_file = results / "GTA_RADAR_COMPANY_CHANGE_STATUS.json"
+            try:
+                if company_file.stat().st_mtime < run_threshold:
+                    raise ValueError("STALE_COMPANY_STATUS")
+                company = json.loads(company_file.read_text(encoding="utf-8"))
+                report["company_change_diagnostics"] = {
+                    k: company.get(k) for k in (
+                        "status", "registered_employers", "registered_sources",
+                        "verified_employers", "source_status_counts", "signal_count",
+                        "cross_lane_candidate_count", "publication", "paid_ai")
+                }
+                # An intentionally unconfigured pilot is a source hold, not a
+                # municipal collector failure. Keep genuine fetch/parser
+                # failures as FAILED and never imply successful live coverage.
+                if (exit_code == 2 and company.get("status") == "NO_VERIFIED_SOURCES"
+                        and company.get("registered_sources") == 0
+                        and company.get("verified_employers") == 0):
+                    row["status"] = "SKIPPED_NO_APPROVED_COMPANY_SOURCES"
+            except (OSError, ValueError, TypeError, AttributeError) as exc:
+                report["company_change_diagnostics"] = {
+                    "status": "COMPANY_STATUS_UNAVAILABLE",
+                    "error_type": type(exc).__name__}
         if name == "council_agenda_intelligence":
             council_file = results / "COUNCIL_INTELLIGENCE_REVIEW" / "COUNCIL_INTEGRATED_REVIEW_STATUS.json"
             try:
@@ -1656,6 +1685,7 @@ def execute(workspace=None, *, industrial_limit=10, skip_collection=False,
     has_warnings=bool(report["optional_source_warnings"]["optional_failed_stages"]
                       or report["optional_source_warnings"]["blocked_sources"]
                       or industrial_warnings
+                      or report.get("company_change_diagnostics", {}).get("status") not in (None, "REVIEW_ONLY")
                       or report.get("ontario_expansion", {}).get("status") == "PARTIAL_EXPANSION_RESEARCH_ONLY"
                       or report.get("combined_24_city_source_readiness", {}).get("blocked_city_names")
                       or any(report.get(key, {}).get("status") not in (None, "COLLECTED")

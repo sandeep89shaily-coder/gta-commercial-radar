@@ -1,0 +1,176 @@
+{
+  "reviewed_on": "2026-12-13",
+  "status": "INTERNAL_REVIEW_ONLY",
+  "publication": false,
+  "automated_collection_approved": 0,
+  "notes": "Manually reviewed public source facts, not a change from a prior baseline or confirmation of open procurement. No copied job descriptions, personal details, or automated site approvals.",
+  "observations": [
+    {
+      "employer": "MTE Consultants",
+      "kind": "hiring",
+      "observed_on": "2026-12-13",
+      "source": "https://mte85.com/careers/",
+      "facts": "Current career page lists building engineering project coordination, structural engineering, survey coordination and technical roles in Ontario.",
+      "interpretation": "Technical recruitment is a workload signal only; no named new project or equipment purchase inferred."
+    },
+    {
+      "employer": "Can Art Aluminum",
+      "kind": "corporate",
+      "event_date": "2026-09-14",
+      "source": "https://www.canart.com/public/news",
+      "facts": "Company announced completion of its acquisition of BRT Extrusions.",
+      "interpretation": "Historical acquisition and integration signal, not new procurement."
+    },
+    {
+      "employer": "IAMGOLD",
+      "kind": "corporate",
+      "event_date": "2026-12-10",
+      "observed_on": "2026-12-13",
+      "project_reference": "C159",
+      "source": "https://www.iamgold.com/English/investors/news-releases/news-releases-details/2026/IAMGOLD-Announces-Results-of-Ct-Gold-Technical-Report-Mineral-Reserves-up-93-to-13-6-Moz-Mine-Life-Extended-to-35-Years/default.aspx",
+      "facts": "Updated Côté Gold plan extends mine life to 2061, raises reserves to 13.6 Moz and targets 40,000 tonnes/day from nominal 36,000. Planned upgrades include third Vertimill in 2027, ball mill optimization, leaching and fines stockpile capacity.",
+      "interpretation": "High-priority existing-project update candidate. Investigate package award and procurement status; no open bid verified. Do not assign new lifecycle ID without reconciliation."
+    },
+    {
+      "employer": "TWD",
+      "kind": "hiring",
+      "observed_on": "2026-12-13",
+      "project_reference": "C149",
+      "source": "https://twd.applytojob.com/apply",
+      "facts": "Employer board lists Ontario instrumentation, electrical, process, mechanical, cost estimation, contracting and refinery shutdown planning vacancies in Burlington/Sarnia.",
+      "interpretation": "Technical capacity and turnaround workload signals only. No evidence that the jobs relate to C149."
+    },
+    {
+      "employer": "Sciemetric Instruments",
+      "kind": "hiring",
+      "observed_on": "2026-12-13",
+      "project_reference": "C124",
+      "source": "https://www.sciemetric.com/company/careers",
+      "facts": "Employer page lists Ottawa-based embedded software and electronics engineering vacancies.",
+      "interpretation": "Industrial product development workload signal, not confirmed equipment procurement."
+    },
+    {
+      "employer": "Sciemetric Instruments",
+      "kind": "corporate",
+      "event_date": "2026-09",
+      "observed_on": "2026-12-13",
+      "source": "https://www.sciemetric.com/news/qualityworx-4",
+      "facts": "Announced QualityWorX 4.0 manufacturing analytics product in September 2026.",
+      "interpretation": "Historical product development context, not a new December announcement."
+    }
+  ],
+  "source_review": [
+    {
+      "employer": "Can Art Aluminum",
+      "lane": "corporate",
+      "url": "https://www.canart.com/public/news",
+      "rights": "https://www.canart.com/terms-use",
+      "status": "HOLD_NONCOMMERCIAL_TERMS",
+      "reason": "Website terms restrict the granted website usage rights to personal, educational and noncommercial purposes."
+    },
+    {
+      "employer": "MTE Consultants",
+      "lane": "hiring",
+      "url": "https://mte85.com/careers/",
+      "status": "HOLD_COLLECTION_PERMISSION_UNCONFIRMED",
+      "reason": "Public human-readable postings are not a confirmed commercial automated feed."
+    },
+    {
+      "employer": "Baylis Medical Technologies",
+      "lane": "hiring",
+      "url": "https://baylismedtech.com/careers/",
+      "status": "HOLD_ATS_PERMISSION_AND_ADAPTER",
+      "reason": "Employer links an UKG/UltiPro portal; Greenhouse and Lever adapters do not apply."
+    },
+    {
+      "employer": "Temspec",
+      "lane": "hiring",
+      "url": "https://temspec.com/an-inside-look/careers/",
+      "status": "HOLD_APPLICATION_PAGE",
+      "reason": "General application destination, no usable machine-readable listings confirmed."
+    },
+    {
+      "employer": "Flynn Group of Companies",
+      "lane": "hiring",
+      "url": "https://jobs.lever.co/flynncompanies",
+      "provider_documentation": "https://github.com/lever/postings-api",
+      "status": "HOLD_NO_EXACT_LIFECYCLE_MATCH",
+      "reason": "GitHub Actions review found no exact match among the five tested Flynn organization aliases in the extracted lifecycle worklist. This does not rule out other aliases. Do not activate until membership and API rights are confirmed."
+    },
+    {
+      "provider": "PressStream",
+      "lane": "corporate",
+      "url": "https://pressstream.ca/api/functions/releasesJsonApi?per_page=5",
+      "documentation": "https://pressstream.ca/Syndication",
+      "status": "HOLD_COMMERCIAL_PERMISSION_UNCONFIRMED",
+      "reason": "Public aggregator metadata endpoint returned 5/5 valid records in GitHub Actions; publisher documentation offers syndication and editorial selection, but the terms do not expressly confirm this commercial intelligence use, retention or downstream reuse. Obtain confirmation before recurring collection.",
+      "technical_validation": {
+        "run_url": "https://github.com/sandeep89shaily-coder/gta-commercial-radar/actions/runs/49192530000",
+        "status": "SCHEMA_OK",
+        "rows": 5,
+        "valid_metadata_rows": 5,
+        "publication": false
+      },
+      "rights": "https://pressstream.ca/Terms",
+      "publisher_documentation": "https://pressstream.ca/Publishers",
+      "partner_api_documentation": "https://pressstream.ca/SyndicationAPI",
+      "permission_contact": "press@pressstream.ca",
+      "permission_requested": false
+    },
+    {
+      "employer": "IAMGOLD",
+      "lane": "hiring",
+      "url": "https://iamgold-iacezv.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
+      "status": "HOLD_ORACLE_HCM_ADAPTER_AND_PERMISSION",
+      "reason": "Manual public source review only; no automated commercial permission established."
+    },
+    {
+      "employer": "Agnico Eagle",
+      "lane": "hiring",
+      "url": "https://jobs.agnicoeagle.com/ca/en/",
+      "status": "HOLD_DYNAMIC_BOARD_AND_PERMISSION",
+      "reason": "Manual public source review only; no automated commercial permission established."
+    },
+    {
+      "employer": "TWD",
+      "lane": "hiring",
+      "url": "https://twd.applytojob.com/apply",
+      "status": "HOLD_JAZZHR_ADAPTER_AND_PERMISSION",
+      "reason": "Manual public source review only; no automated commercial permission established."
+    },
+    {
+      "employer": "Sciemetric Instruments",
+      "lane": "hiring",
+      "url": "https://www.sciemetric.com/company/careers",
+      "status": "HOLD_COLLECTION_PERMISSION_UNCONFIRMED",
+      "reason": "Manual public source review only; no automated commercial permission established."
+    },
+    {
+      "employer": "Vive Crop Protection",
+      "lane": "hiring",
+      "url": "https://www.vivecrop.com/careers",
+      "status": "HOLD_LISTINGS_AND_PERMISSION",
+      "reason": "Manual public source review only; no automated commercial permission established."
+    },
+    {
+      "employer": "Avion Technologies",
+      "lane": "hiring",
+      "url": "https://avion-tech.com/careers/",
+      "status": "HOLD_GENERAL_APPLICATION_PAGE",
+      "reason": "Manual public source review only; no automated commercial permission established."
+    }
+  ],
+  "extraction_checkpoint": {
+    "run_url": "https://github.com/sandeep89shaily-coder/gta-commercial-radar/actions/runs/49192530000",
+    "registered_projects": 374,
+    "documents": 610,
+    "organization_candidate_labels": 954,
+    "labels_with_endpoint_evidence": 226,
+    "labels_with_career_evidence": 62,
+    "unresolved_labels": 728,
+    "possible_alias_groups": 57,
+    "verified_official_domains": 0,
+    "verified_career_endpoints": 0,
+    "automated_sources_approved": 0
+  }
+}

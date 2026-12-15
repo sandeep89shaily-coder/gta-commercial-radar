@@ -1,0 +1,95 @@
+name: Company organization review
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'gta_lifecycle_organization_registry.py'
+      - 'gta_company_endpoint_discovery.py'
+      - 'gta_company_wikidata.py'
+      - 'gta_company_ats.py'
+      - 'gta_company_change_daily.py'
+      - 'tests/test_company_ats.py'
+      - 'tests/test_company_wikidata.py'
+      - 'editorial/company-public-directory-names.json'
+      - 'editorial/company-wikidata-cache-seed.json'
+      - 'tests/test_company_endpoint_discovery.py'
+      - 'editorial/lifecycle-master-register.json'
+      - 'editorial/company-dossier-party-review.json'
+      - 'editorial/company-organization-endpoint-review.json'
+      - 'editorial/project_archive/**'
+      - 'website/**'
+      - '.github/workflows/company-organization-review.yml'
+permissions:
+  contents: read
+jobs:
+  extract:
+    if: github.head_ref == 'feature/ontario-company-change-collectors'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test bulk endpoint discovery
+        run: |
+          python -m unittest discover -s tests -p test_company_endpoint_discovery.py
+          python -m unittest discover -s tests -p test_company_wikidata.py
+          python -m unittest discover -s tests -p test_company_ats.py
+      - name: Extract complete lifecycle review queue
+        run: |
+          python gta_lifecycle_organization_registry.py --results "${RUNNER_TEMP}/company-review"
+          python -c 'import json, os, pathlib; r=json.loads((pathlib.Path(os.environ["RUNNER_TEMP"])/"company-review"/"COMPANY_ORGANIZATION_REVIEW.json").read_text()); print(json.dumps(r["counts"], indent=2)); assert r["counts"]["documents"] > 0; assert r["counts"]["registered_projects"] > 0; assert r["status"] == "REVIEW_ONLY_NOT_APPROVED_FOR_FETCH"'
+      - name: Enumerate unresolved document identities
+        run: |
+          python -c 'import json, os, pathlib; r=json.loads((pathlib.Path(os.environ["RUNNER_TEMP"])/"company-review"/"COMPANY_ORGANIZATION_REVIEW.json").read_text()); print("\n".join(json.dumps({k:d.get(k) for k in ("id","title","project_id")},ensure_ascii=False) for d in r["documents"] if not d["organization_candidates"]))'
+      - name: Audit alias-group sizes without exposing document content
+        run: |
+          python -c 'import json, os, pathlib; r=json.loads((pathlib.Path(os.environ["RUNNER_TEMP"])/"company-review"/"COMPANY_ORGANIZATION_REVIEW.json").read_text()); g=r.get("possible_alias_groups", []); sizes=sorted((len(x["labels"]) for x in g),reverse=True); print(json.dumps({"group_sizes":sizes,"group_label_total":sum(sizes),"groups_over_ten":sum(n>10 for n in sizes),"manual_endpoint_matches":r["counts"].get("exact_labels_with_manual_endpoint_review"),"unmatched_endpoint_reviews":r["counts"].get("unmatched_endpoint_reviews")},indent=2)); assert sum(sizes)==r["counts"].get("labels_in_possible_alias_groups",0); assert all(n>=2 for n in sizes)'
+      - name: Validate published aggregator metadata feed and lifecycle board membership
+        run: |
+          python - <<'PY'
+          import json, os, pathlib, urllib.request, urllib.error, urllib.robotparser
+          root = pathlib.Path(os.environ["RUNNER_TEMP"])/"company-review"
+          report = json.loads((root/"COMPANY_ORGANIZATION_REVIEW.json").read_text())
+          names = [x["name"] for x in report["organizations"]]
+          matches = [n for n in names if n.strip().casefold() in {"flynn group of companies","flynn canada ltd","flynn canada ltd.","flynn canada","flynn group"}]
+          print(json.dumps({"flynn_exact_lifecycle_matches":matches}))
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  return None
+          opener = urllib.request.build_opener(NoRedirect)
+          agent = "ComIntelResearch/1.0 (+https://comintel.ca)"
+          url = "https://pressstream.ca/api/functions/releasesJsonApi?per_page=5"
+          def read(url, cap):
+              with opener.open(urllib.request.Request(url, headers={"User-Agent":agent,"Accept":"application/json, text/plain"}),timeout=15) as response:
+                  body=response.read(cap+1)
+                  if len(body)>cap: raise ValueError("BODY_LIMIT")
+                  return body
+          try:
+              try:
+                  robots = read("https://pressstream.ca/robots.txt", 524288).decode("utf-8",errors="replace")
+                  parser=urllib.robotparser.RobotFileParser()
+                  parser.parse(robots.splitlines())
+                  if not parser.can_fetch("ComIntelResearch",url): raise PermissionError("ROBOTS_DISALLOWED")
+              except urllib.error.HTTPError as error:
+                  if error.code not in (404,410): raise
+              payload=json.loads(read(url,2000000))
+              rows=payload.get("data") if isinstance(payload,dict) else None
+              if not isinstance(rows,list): raise ValueError("UNEXPECTED_SCHEMA")
+              fields=sum(isinstance(x,dict) and bool(x.get("id")) and bool(x.get("title")) and isinstance(x.get("company"),dict) and isinstance(x.get("dateline"),dict) for x in rows)
+              print(json.dumps({"pressstream_metadata_pilot":"SCHEMA_OK" if fields==len(rows) and rows else "EMPTY_OR_PARTIAL","rows":len(rows),"valid_metadata_rows":fields,"commercial_reuse_confirmed":False,"publication":False}))
+          except Exception as exc:
+              print(json.dumps({"pressstream_metadata_pilot":"HOLD","reason":type(exc).__name__,"detail":str(exc)[:180],"publication":False}))
+          PY
+      - name: Retain review-only worklist
+        uses: actions/upload-artifact@v4
+        with:
+          name: company-organization-review
+          path: |
+            ${{ runner.temp }}/company-review/COMPANY_ORGANIZATION_REVIEW.json
+            ${{ runner.temp }}/company-review/COMPANY_ENDPOINT_DISCOVERY.json
+            ${{ runner.temp }}/company-review/COMPANY_WIKIDATA_EVIDENCE.json
+            ${{ runner.temp }}/company-review/COMPANY_WIKIDATA_CACHE.json
+          retention-days: 14
+          if-no-files-found: error

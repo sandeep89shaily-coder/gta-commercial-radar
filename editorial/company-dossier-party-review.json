@@ -1,0 +1,2567 @@
+{
+  "status": "MANUAL_DOSSIER_MENTIONS_REVIEW_ONLY",
+  "reviewed_on": "2026-12-13",
+  "notes": "Names transcribed from project narratives and supporting dossier links; roles are historical or reported, not confirmed current procurement or permission. No project titles inferred. Do not silently merge aliases.",
+  "mentions": [
+    {
+      "dossier_id": "C101",
+      "name": "Embassy Ingredients",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C102",
+      "name": "City of Burlington",
+      "role": "project owner"
+    },
+    {
+      "dossier_id": "C102",
+      "name": "Halton Region",
+      "role": "project owner"
+    },
+    {
+      "dossier_id": "C102",
+      "name": "King Paving & Construction Ltd.",
+      "role": "contract awardee"
+    },
+    {
+      "dossier_id": "C103",
+      "name": "Atlas Engineered Products",
+      "role": "project owner"
+    },
+    {
+      "dossier_id": "C104",
+      "name": "Hitachi Construction Truck Manufacturing",
+      "role": "manufacturer"
+    },
+    {
+      "dossier_id": "C104",
+      "name": "Wajax",
+      "role": "delivery and support"
+    },
+    {
+      "dossier_id": "C104",
+      "name": "Algoma Steel",
+      "role": "named steel supplier"
+    },
+    {
+      "dossier_id": "C105",
+      "name": "Kenogamisis Energy",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C105",
+      "name": "Stantec",
+      "role": "environmental consultant"
+    },
+    {
+      "dossier_id": "C106",
+      "name": "Letar Inc.",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C107",
+      "name": "Magna Mining",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C107",
+      "name": "SGS Canada",
+      "role": "technical report participant"
+    },
+    {
+      "dossier_id": "C107",
+      "name": "Libertas Metallurgy",
+      "role": "technical report participant"
+    },
+    {
+      "dossier_id": "C108",
+      "name": "Menkes",
+      "role": "developer"
+    },
+    {
+      "dossier_id": "C108",
+      "name": "QuadReal",
+      "role": "developer"
+    },
+    {
+      "dossier_id": "C108",
+      "name": "Turner Fleischer Architects",
+      "role": "historically named designer"
+    },
+    {
+      "dossier_id": "C108",
+      "name": "IBI Group",
+      "role": "historically named designer"
+    },
+    {
+      "dossier_id": "C109",
+      "name": "Milhaus SRG",
+      "role": "developer"
+    },
+    {
+      "dossier_id": "C109",
+      "name": "RBC",
+      "role": "financing"
+    },
+    {
+      "dossier_id": "C110",
+      "name": "National Dry Beverages",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C110",
+      "name": "Tacoma Engineers",
+      "role": "reported designer"
+    },
+    {
+      "dossier_id": "C111",
+      "name": "Ducon Contractors & Homes Ltd.",
+      "role": "design-build contractor"
+    },
+    {
+      "dossier_id": "C111",
+      "name": "Ontario Truss & Wall",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C112",
+      "name": "Pharmaline",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C113",
+      "name": "Ranovus",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C114",
+      "name": "Velan",
+      "role": "manufacturer"
+    },
+    {
+      "dossier_id": "C114",
+      "name": "GE Hitachi",
+      "role": "services agreement counterparty"
+    },
+    {
+      "dossier_id": "C115",
+      "name": "ABIC Manufacturing",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C115",
+      "name": "Caivan",
+      "role": "associated business"
+    },
+    {
+      "dossier_id": "C115",
+      "name": "Figurr",
+      "role": "historical designer"
+    },
+    {
+      "dossier_id": "C115",
+      "name": "BBS Construction",
+      "role": "historical construction"
+    },
+    {
+      "dossier_id": "C115",
+      "name": "Drycore",
+      "role": "historical electrical"
+    },
+    {
+      "dossier_id": "C116",
+      "name": "Acier Duval Steel",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C117",
+      "name": "Celebright",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C118",
+      "name": "Equispheres",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C119",
+      "name": "Evik Diagnostic Innovations",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C120",
+      "name": "Ottawa Valley Grain Products",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C120",
+      "name": "Fotenn",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C120",
+      "name": "WitzelDyce",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C121",
+      "name": "Growcer",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C121",
+      "name": "Modern Niagara",
+      "role": "strategic investor"
+    },
+    {
+      "dossier_id": "C121",
+      "name": "Freight Farms",
+      "role": "acquired business"
+    },
+    {
+      "dossier_id": "C121",
+      "name": "Artspan",
+      "role": "manufacturing partner"
+    },
+    {
+      "dossier_id": "C121",
+      "name": "Growlink",
+      "role": "existing control platform"
+    },
+    {
+      "dossier_id": "C121",
+      "name": "Agrowtek",
+      "role": "evaluated vendor"
+    },
+    {
+      "dossier_id": "C121",
+      "name": "AGEYE",
+      "role": "evaluated vendor"
+    },
+    {
+      "dossier_id": "C121",
+      "name": "GrowDirector",
+      "role": "evaluated vendor"
+    },
+    {
+      "dossier_id": "C122",
+      "name": "J-Squared Technologies",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C122",
+      "name": "BBS",
+      "role": "historically reported contractor"
+    },
+    {
+      "dossier_id": "C123",
+      "name": "Ottawa Rapid FC",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C123",
+      "name": "RA Centre",
+      "role": "facility partner"
+    },
+    {
+      "dossier_id": "C123",
+      "name": "Arcadia MapleLeaf Soccer",
+      "role": "investor"
+    },
+    {
+      "dossier_id": "C124",
+      "name": "Sciemetric Instruments",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C124",
+      "name": "TASI",
+      "role": "historical acquirer"
+    },
+    {
+      "dossier_id": "C125",
+      "name": "Twin Equipment",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C125",
+      "name": "Clearspring Capital Partners",
+      "role": "acquirer"
+    },
+    {
+      "dossier_id": "C125",
+      "name": "Roynat",
+      "role": "shareholder"
+    },
+    {
+      "dossier_id": "C125",
+      "name": "Alverna",
+      "role": "shareholder"
+    },
+    {
+      "dossier_id": "C126",
+      "name": "University of Ottawa",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C126",
+      "name": "PCL Constructors Canada",
+      "role": "certificate contractor"
+    },
+    {
+      "dossier_id": "C126",
+      "name": "Parkin Architects",
+      "role": "certificate architect"
+    },
+    {
+      "dossier_id": "C126",
+      "name": "WSP",
+      "role": "engineering"
+    },
+    {
+      "dossier_id": "C127",
+      "name": "Virica Biotech",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C128",
+      "name": "A’s Precision Machining",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C128",
+      "name": "Dieform Tool",
+      "role": "historically acquired company"
+    },
+    {
+      "dossier_id": "C128",
+      "name": "Dieform Automation",
+      "role": "reported rebrand"
+    },
+    {
+      "dossier_id": "C129",
+      "name": "Avion Technologies",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C130",
+      "name": "Benson Steel",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C131",
+      "name": "CUBE Building Systems",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C132",
+      "name": "Custom Contract Manufacturing Services",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C133",
+      "name": "Integran Technologies",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C134",
+      "name": "MTD Metro Tool & Die",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C135",
+      "name": "Piston Automotive",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C135",
+      "name": "Ford",
+      "role": "reported customer"
+    },
+    {
+      "dossier_id": "C136",
+      "name": "The Produce Counter",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C136",
+      "name": "Eagle Restoration",
+      "role": "historical contractor"
+    },
+    {
+      "dossier_id": "C136",
+      "name": "ABBARCH Architecture",
+      "role": "historical architect"
+    },
+    {
+      "dossier_id": "C136",
+      "name": "Sun Rich Fresh Foods",
+      "role": "historical certificate party"
+    },
+    {
+      "dossier_id": "C137",
+      "name": "Temspec",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C137",
+      "name": "Systemair",
+      "role": "acquirer"
+    },
+    {
+      "dossier_id": "C138",
+      "name": "TRUELY Foods",
+      "role": "recipient"
+    },
+    {
+      "dossier_id": "C139",
+      "name": "Tsubaki of Canada",
+      "role": "manufacturer"
+    },
+    {
+      "dossier_id": "C140",
+      "name": "Van der Graaf",
+      "role": "manufacturer"
+    },
+    {
+      "dossier_id": "C141",
+      "name": "Vive Crop Protection",
+      "role": "recipient"
+    },
+    {
+      "dossier_id": "C141",
+      "name": "Stonehenge Commercial Interiors",
+      "role": "historical contractor"
+    },
+    {
+      "dossier_id": "C142",
+      "name": "ACCIONA Infrastructure Canada",
+      "role": "named team member"
+    },
+    {
+      "dossier_id": "C142",
+      "name": "Amico Major Projects",
+      "role": "named team member"
+    },
+    {
+      "dossier_id": "C142",
+      "name": "WSP Canada",
+      "role": "named team member"
+    },
+    {
+      "dossier_id": "C143",
+      "name": "LCP Quarry",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C143",
+      "name": "MHBC",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C143",
+      "name": "Azimuth",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C143",
+      "name": "AMICK",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C143",
+      "name": "HGC",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C143",
+      "name": "TYLin",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C144",
+      "name": "Con-Cast Pipe",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C144",
+      "name": "GHD",
+      "role": "drainage consultant"
+    },
+    {
+      "dossier_id": "C144",
+      "name": "Stormcon",
+      "role": "amalgamated party"
+    },
+    {
+      "dossier_id": "C145",
+      "name": "G. Williams Paving",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C145",
+      "name": "Fotenn",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C145",
+      "name": "ASC Environmental",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C145",
+      "name": "Groundwork",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C145",
+      "name": "Forefront",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C145",
+      "name": "Lombard",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C146",
+      "name": "Bluewater Environmental",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C147",
+      "name": "King Paving",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C147",
+      "name": "Halton Region",
+      "role": "lease party"
+    },
+    {
+      "dossier_id": "C147",
+      "name": "DeLoyde",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C147",
+      "name": "S. Llewellyn",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C147",
+      "name": "HGC",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C147",
+      "name": "GeoProcess",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C147",
+      "name": "Landtek",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C147",
+      "name": "Paradigm",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C147",
+      "name": "WSP",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C148",
+      "name": "AAROC Aggregates",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C148",
+      "name": "J-AAR",
+      "role": "associated group"
+    },
+    {
+      "dossier_id": "C149",
+      "name": "CHAR Bioveld",
+      "role": "project company"
+    },
+    {
+      "dossier_id": "C149",
+      "name": "BMI",
+      "role": "joint venture investor"
+    },
+    {
+      "dossier_id": "C149",
+      "name": "CHAR",
+      "role": "joint venture party"
+    },
+    {
+      "dossier_id": "C149",
+      "name": "TWD",
+      "role": "engineering partner"
+    },
+    {
+      "dossier_id": "C150",
+      "name": "Schneider Electric",
+      "role": "property party"
+    },
+    {
+      "dossier_id": "C151",
+      "name": "Kiewit Canada Group",
+      "role": "advance works contractor"
+    },
+    {
+      "dossier_id": "C151",
+      "name": "Graham Brothers",
+      "role": "separate advance works"
+    },
+    {
+      "dossier_id": "C151",
+      "name": "Stantec",
+      "role": "separate advance works"
+    },
+    {
+      "dossier_id": "C151",
+      "name": "GHD",
+      "role": "separate advance works"
+    },
+    {
+      "dossier_id": "C152",
+      "name": "Winshear Metals",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C152",
+      "name": "Winshear Gold",
+      "role": "former name"
+    },
+    {
+      "dossier_id": "C152",
+      "name": "Fladgate Exploration Consulting",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C152",
+      "name": "Actlabs",
+      "role": "historical assay lab"
+    },
+    {
+      "dossier_id": "C153",
+      "name": "STLLR Gold",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C153",
+      "name": "ALS",
+      "role": "separate project laboratory"
+    },
+    {
+      "dossier_id": "C154",
+      "name": "Indwell",
+      "role": "developer"
+    },
+    {
+      "dossier_id": "C154",
+      "name": "Invizij Architects",
+      "role": "architect"
+    },
+    {
+      "dossier_id": "C154",
+      "name": "Intrinsik",
+      "role": "environmental consultant"
+    },
+    {
+      "dossier_id": "C154",
+      "name": "G2S",
+      "role": "environmental consultant"
+    },
+    {
+      "dossier_id": "C154",
+      "name": "Comcor",
+      "role": "environmental consultant"
+    },
+    {
+      "dossier_id": "C154",
+      "name": "Chandos",
+      "role": "reported team member"
+    },
+    {
+      "dossier_id": "C155",
+      "name": "McCann Redi-Mix",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C156",
+      "name": "Habitat GTA",
+      "role": "applicant representative"
+    },
+    {
+      "dossier_id": "C156",
+      "name": "Rinomato",
+      "role": "reported party"
+    },
+    {
+      "dossier_id": "C156",
+      "name": "Architecture Unfolded",
+      "role": "reported party"
+    },
+    {
+      "dossier_id": "C156",
+      "name": "MHBC",
+      "role": "reported consultant"
+    },
+    {
+      "dossier_id": "C156",
+      "name": "Gradient Wind",
+      "role": "reported consultant"
+    },
+    {
+      "dossier_id": "C157",
+      "name": "Asurexe",
+      "role": "representative"
+    },
+    {
+      "dossier_id": "C157",
+      "name": "200 Skyway Corp",
+      "role": "landowner party"
+    },
+    {
+      "dossier_id": "C157",
+      "name": "Assyrian Church of the East",
+      "role": "landowner party"
+    },
+    {
+      "dossier_id": "C158",
+      "name": "Oxford County",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C158",
+      "name": "Jackson Electric",
+      "role": "installation participant"
+    },
+    {
+      "dossier_id": "C158",
+      "name": "Ruks Engineering",
+      "role": "equipment supplier"
+    },
+    {
+      "dossier_id": "C158",
+      "name": "AECOM",
+      "role": "design consultant"
+    },
+    {
+      "dossier_id": "C158",
+      "name": "Rangar Constructors",
+      "role": "civil participant"
+    },
+    {
+      "dossier_id": "C159",
+      "name": "IAMGOLD",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C159",
+      "name": "Sumitomo Metal Mining",
+      "role": "joint venture partner"
+    },
+    {
+      "dossier_id": "C159",
+      "name": "Caron Equipment",
+      "role": "historical contractor"
+    },
+    {
+      "dossier_id": "C160",
+      "name": "Can Art Aluminum",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C160",
+      "name": "RWDI",
+      "role": "historical consultant"
+    },
+    {
+      "dossier_id": "C160",
+      "name": "BRT",
+      "role": "acquired company"
+    },
+    {
+      "dossier_id": "C161",
+      "name": "Can Art Aluminum",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C162",
+      "name": "Dan Patrie Exploration",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C162",
+      "name": "Bear Creek Gold",
+      "role": "prior permit holder"
+    },
+    {
+      "dossier_id": "C163",
+      "name": "Amrize Canada",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C163",
+      "name": "Lafarge Canada",
+      "role": "former name"
+    },
+    {
+      "dossier_id": "C164",
+      "name": "Agnico Eagle",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C165",
+      "name": "CRH",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C165",
+      "name": "MHBC",
+      "role": "planning consultant"
+    },
+    {
+      "dossier_id": "C165",
+      "name": "Dufferin Aggregates",
+      "role": "operating business"
+    },
+    {
+      "dossier_id": "C166",
+      "name": "Ontario Redimix",
+      "role": "operating division"
+    },
+    {
+      "dossier_id": "C166",
+      "name": "CRH Canada",
+      "role": "corporate party"
+    },
+    {
+      "dossier_id": "C167",
+      "name": "Sensient Colors",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C168",
+      "name": "Dow",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C169",
+      "name": "River Valley Developments",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C169",
+      "name": "City of Guelph",
+      "role": "municipal water planning"
+    },
+    {
+      "dossier_id": "C170",
+      "name": "Fox River Resources",
+      "role": "acquired proponent"
+    },
+    {
+      "dossier_id": "C170",
+      "name": "Avenir",
+      "role": "acquirer"
+    },
+    {
+      "dossier_id": "C170",
+      "name": "Agnico Eagle",
+      "role": "parent"
+    },
+    {
+      "dossier_id": "C170",
+      "name": "Hatch",
+      "role": "historical study consultant"
+    },
+    {
+      "dossier_id": "C170",
+      "name": "JESA",
+      "role": "historical study consultant"
+    },
+    {
+      "dossier_id": "C170",
+      "name": "DMT",
+      "role": "historical study consultant"
+    },
+    {
+      "dossier_id": "C170",
+      "name": "Ausenco",
+      "role": "historical study consultant"
+    },
+    {
+      "dossier_id": "C170",
+      "name": "Chemetics",
+      "role": "historical study consultant"
+    },
+    {
+      "dossier_id": "C171",
+      "name": "Gay Lea Foods",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C171",
+      "name": "GCL Builds",
+      "role": "historical construction"
+    },
+    {
+      "dossier_id": "C171",
+      "name": "Secant Engineers",
+      "role": "historical engineering"
+    },
+    {
+      "dossier_id": "C171",
+      "name": "TAES",
+      "role": "reported design"
+    },
+    {
+      "dossier_id": "C172",
+      "name": "Clean Soils Services",
+      "role": "site operator"
+    },
+    {
+      "dossier_id": "C172",
+      "name": "GFL",
+      "role": "separate same-address approval holder"
+    },
+    {
+      "dossier_id": "C173",
+      "name": "Business Point",
+      "role": "developer"
+    },
+    {
+      "dossier_id": "C173",
+      "name": "PrimePoint",
+      "role": "reported project participant"
+    },
+    {
+      "dossier_id": "C173",
+      "name": "TAES",
+      "role": "architect"
+    },
+    {
+      "dossier_id": "C173",
+      "name": "FormTek Construction",
+      "role": "certificate party"
+    },
+    {
+      "dossier_id": "C173",
+      "name": "1000558934 Ontario Inc.",
+      "role": "certificate party"
+    },
+    {
+      "dossier_id": "C174",
+      "name": "Westmont Hospitality Group",
+      "role": "reported development party"
+    },
+    {
+      "dossier_id": "C174",
+      "name": "King Street Enterprises Ltd.",
+      "role": "associated legal entity"
+    },
+    {
+      "dossier_id": "C174",
+      "name": "architecttura",
+      "role": "designer"
+    },
+    {
+      "dossier_id": "C174",
+      "name": "Hyatt",
+      "role": "hotel management"
+    },
+    {
+      "dossier_id": "C175",
+      "name": "City of Waterloo",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C175",
+      "name": "S.G. Cunningham (Kitchener) Ltd.",
+      "role": "reported awardee"
+    },
+    {
+      "dossier_id": "C175",
+      "name": "Zehr",
+      "role": "earlier phase awardee"
+    },
+    {
+      "dossier_id": "C175",
+      "name": "Ward99",
+      "role": "design consultant"
+    },
+    {
+      "dossier_id": "C176",
+      "name": "Municipality of West Perth",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C176",
+      "name": "iN4Structure Ltd.",
+      "role": "awardee"
+    },
+    {
+      "dossier_id": "C176",
+      "name": "B. M. Ross",
+      "role": "engineering"
+    },
+    {
+      "dossier_id": "C176",
+      "name": "FGC",
+      "role": "historical land purchaser"
+    },
+    {
+      "dossier_id": "C177",
+      "name": "Argo",
+      "role": "development party"
+    },
+    {
+      "dossier_id": "C177",
+      "name": "Caledon Community Partners",
+      "role": "front-ending negotiation party"
+    },
+    {
+      "dossier_id": "C177",
+      "name": "Torbear Contracting",
+      "role": "related contract awardee"
+    },
+    {
+      "dossier_id": "C177",
+      "name": "Region of Peel",
+      "role": "related contract issuer"
+    },
+    {
+      "dossier_id": "C177",
+      "name": "GSAI",
+      "role": "historical planning"
+    },
+    {
+      "dossier_id": "C177",
+      "name": "DS Consultants",
+      "role": "historical environmental"
+    },
+    {
+      "dossier_id": "C178",
+      "name": "Agnico Eagle Mines Limited",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C179",
+      "name": "Ontario Power Generation Inc.",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C180",
+      "name": "Public Services and Procurement Canada",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C180",
+      "name": "Bird Construction Group Ltd.",
+      "role": "construction management"
+    },
+    {
+      "dossier_id": "C180",
+      "name": "Architecture49",
+      "role": "design team"
+    },
+    {
+      "dossier_id": "C180",
+      "name": "B+H",
+      "role": "design team"
+    },
+    {
+      "dossier_id": "C181",
+      "name": "Michipicoten First Nation",
+      "role": "community proponent"
+    },
+    {
+      "dossier_id": "C182",
+      "name": "Pikangikum First Nation",
+      "role": "community proponent"
+    },
+    {
+      "dossier_id": "C183",
+      "name": "Kitchenuhmaykoosib Inninuwug First Nation",
+      "role": "community proponent"
+    },
+    {
+      "dossier_id": "C184",
+      "name": "Seine River First Nation",
+      "role": "community proponent"
+    },
+    {
+      "dossier_id": "C185",
+      "name": "Dokis First Nation",
+      "role": "community proponent"
+    },
+    {
+      "dossier_id": "C186",
+      "name": "Hydro One Networks Inc.",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C187",
+      "name": "Region of Peel",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C187",
+      "name": "McNally Construction Inc.",
+      "role": "named contractor"
+    },
+    {
+      "dossier_id": "C188",
+      "name": "Hamilton-Oshawa Port Authority",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C189",
+      "name": "Transport Canada",
+      "role": "project party"
+    },
+    {
+      "dossier_id": "C189",
+      "name": "Parks Canada",
+      "role": "project party"
+    },
+    {
+      "dossier_id": "C189",
+      "name": "WSP Canada Inc.",
+      "role": "engineering awardee"
+    },
+    {
+      "dossier_id": "C190",
+      "name": "Evergreen Hospice",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C190",
+      "name": "Zgemi Inc.",
+      "role": "named builder"
+    },
+    {
+      "dossier_id": "C191",
+      "name": "Bearskin Lake First Nation",
+      "role": "community proponent"
+    },
+    {
+      "dossier_id": "C192",
+      "name": "Ojibways of Onigaming First Nation",
+      "role": "community proponent"
+    },
+    {
+      "dossier_id": "C193",
+      "name": "City of Ottawa",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C193",
+      "name": "National Capital Commission",
+      "role": "federal land party"
+    },
+    {
+      "dossier_id": "C194",
+      "name": "City of Ottawa",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C194",
+      "name": "National Capital Commission",
+      "role": "federal assessment party"
+    },
+    {
+      "dossier_id": "C195",
+      "name": "National Capital Commission",
+      "role": "project contributor"
+    },
+    {
+      "dossier_id": "C195",
+      "name": "City of Ottawa",
+      "role": "project lead"
+    },
+    {
+      "dossier_id": "C196",
+      "name": "THEIA Group",
+      "role": "project party"
+    },
+    {
+      "dossier_id": "C196",
+      "name": "Public Services and Procurement Canada",
+      "role": "infrastructure owner"
+    },
+    {
+      "dossier_id": "C196",
+      "name": "Dream",
+      "role": "development party"
+    },
+    {
+      "dossier_id": "C197",
+      "name": "Grassy Narrows First Nation",
+      "role": "community proponent"
+    },
+    {
+      "dossier_id": "C198",
+      "name": "Public Services and Procurement Canada",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C199",
+      "name": "Correctional Service Canada",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C200",
+      "name": "Department of National Defence",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C201",
+      "name": "Department of National Defence",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C202",
+      "name": "Canadian Nuclear Laboratories",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C055",
+      "name": "Hydro One Networks",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C056",
+      "name": "Hydro One",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C056",
+      "name": "Wataynikaneyap Power",
+      "role": "separate station buyer"
+    },
+    {
+      "dossier_id": "C058",
+      "name": "Canada Nickel Company",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C058",
+      "name": "Ausenco Engineering Canada",
+      "role": "engineering awardee"
+    },
+    {
+      "dossier_id": "C058",
+      "name": "SMS Equipment",
+      "role": "selected fleet vendor"
+    },
+    {
+      "dossier_id": "C058",
+      "name": "Komatsu",
+      "role": "selected fleet vendor"
+    },
+    {
+      "dossier_id": "C058",
+      "name": "Stantec",
+      "role": "historical impact report author"
+    },
+    {
+      "dossier_id": "C058",
+      "name": "Taykwa Tagamou Nation",
+      "role": "financing discussions"
+    },
+    {
+      "dossier_id": "C058",
+      "name": "SSH Mining",
+      "role": "secondary reported party"
+    },
+    {
+      "dossier_id": "C059",
+      "name": "Mayfair Gold",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C059",
+      "name": "Ausenco",
+      "role": "FEED consultant"
+    },
+    {
+      "dossier_id": "C059",
+      "name": "T Maunula",
+      "role": "geological consultant"
+    },
+    {
+      "dossier_id": "C059",
+      "name": "AGP",
+      "role": "open pit consultant"
+    },
+    {
+      "dossier_id": "C059",
+      "name": "Knight Piesold",
+      "role": "study consultant"
+    },
+    {
+      "dossier_id": "C059",
+      "name": "Ecometrix",
+      "role": "study consultant"
+    },
+    {
+      "dossier_id": "C059",
+      "name": "Macquarie",
+      "role": "financing party"
+    },
+    {
+      "dossier_id": "C060",
+      "name": "Frontier Lithium",
+      "role": "project owner"
+    },
+    {
+      "dossier_id": "C060",
+      "name": "Mitsubishi",
+      "role": "reported equity partner"
+    },
+    {
+      "dossier_id": "C060",
+      "name": "DRA Americas",
+      "role": "feasibility awardee"
+    },
+    {
+      "dossier_id": "C060",
+      "name": "SLR",
+      "role": "study consultant"
+    },
+    {
+      "dossier_id": "C060",
+      "name": "Fluor",
+      "role": "reported planning party"
+    },
+    {
+      "dossier_id": "C061",
+      "name": "First Mining Gold",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C061",
+      "name": "Ausenco",
+      "role": "PFS consultant"
+    },
+    {
+      "dossier_id": "C061",
+      "name": "AGP",
+      "role": "PFS consultant"
+    },
+    {
+      "dossier_id": "C061",
+      "name": "SRK",
+      "role": "PFS consultant"
+    },
+    {
+      "dossier_id": "C061",
+      "name": "WSP",
+      "role": "PFS consultant"
+    },
+    {
+      "dossier_id": "C061",
+      "name": "Forest Helicopter",
+      "role": "reported support"
+    },
+    {
+      "dossier_id": "C061",
+      "name": "First Majestic",
+      "role": "stream financing"
+    },
+    {
+      "dossier_id": "C063",
+      "name": "Markham District Energy",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C063",
+      "name": "GHD Contractors Limited",
+      "role": "construction manager"
+    },
+    {
+      "dossier_id": "C063",
+      "name": "FVB",
+      "role": "engineer of record"
+    },
+    {
+      "dossier_id": "C063",
+      "name": "RVA",
+      "role": "civil consultant"
+    },
+    {
+      "dossier_id": "C063",
+      "name": "Baldassarra",
+      "role": "architect"
+    },
+    {
+      "dossier_id": "C063",
+      "name": "Quasar",
+      "role": "electrical consultant"
+    },
+    {
+      "dossier_id": "C063",
+      "name": "Noventa",
+      "role": "technology provider"
+    },
+    {
+      "dossier_id": "C063",
+      "name": "York Region",
+      "role": "sewer owner"
+    },
+    {
+      "dossier_id": "C063",
+      "name": "HUBER",
+      "role": "reported equipment brand"
+    },
+    {
+      "dossier_id": "C064",
+      "name": "University of Toronto",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C064",
+      "name": "MCW Custom Energy Solutions",
+      "role": "delivery partner"
+    },
+    {
+      "dossier_id": "C064",
+      "name": "Ecosystem",
+      "role": "delivery partner"
+    },
+    {
+      "dossier_id": "C064",
+      "name": "MGAC",
+      "role": "project manager"
+    },
+    {
+      "dossier_id": "C064",
+      "name": "RBC",
+      "role": "financing party"
+    },
+    {
+      "dossier_id": "C065",
+      "name": "Glencore Canada",
+      "role": "joint development party"
+    },
+    {
+      "dossier_id": "C065",
+      "name": "Vale Base Metals",
+      "role": "joint development party"
+    },
+    {
+      "dossier_id": "C066",
+      "name": "3143 Holdings Inc",
+      "role": "applicant"
+    },
+    {
+      "dossier_id": "C066",
+      "name": "Times Group",
+      "role": "developer"
+    },
+    {
+      "dossier_id": "C066",
+      "name": "Macaulay Shiomi Howson",
+      "role": "planning consultant"
+    },
+    {
+      "dossier_id": "C066",
+      "name": "Times 3143 GP Inc",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C066",
+      "name": "Tung Kee Investment",
+      "role": "historical owner"
+    },
+    {
+      "dossier_id": "C066",
+      "name": "Pacifica",
+      "role": "historical joint letter party"
+    },
+    {
+      "dossier_id": "C067",
+      "name": "Baylis Medical Technologies",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C068",
+      "name": "Cosm Medical",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C068",
+      "name": "iGan Partners",
+      "role": "investor"
+    },
+    {
+      "dossier_id": "C068",
+      "name": "Spring Impact Capital",
+      "role": "investor"
+    },
+    {
+      "dossier_id": "C068",
+      "name": "Hamilton Health Sciences",
+      "role": "historical collaborator"
+    },
+    {
+      "dossier_id": "C068",
+      "name": "Autodesk",
+      "role": "historical R&D case party"
+    },
+    {
+      "dossier_id": "C069",
+      "name": "Flosonics Medical",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C069",
+      "name": "NORCAT",
+      "role": "historical prototype support"
+    },
+    {
+      "dossier_id": "C069",
+      "name": "New Leaf Venture Partners",
+      "role": "financing lead"
+    },
+    {
+      "dossier_id": "C069",
+      "name": "Arboretum",
+      "role": "historical investor"
+    },
+    {
+      "dossier_id": "C069",
+      "name": "Genesys",
+      "role": "historical investor"
+    },
+    {
+      "dossier_id": "C069",
+      "name": "iGan",
+      "role": "historical investor"
+    },
+    {
+      "dossier_id": "C069",
+      "name": "Vizient",
+      "role": "sales contract counterparty"
+    },
+    {
+      "dossier_id": "C070",
+      "name": "Genomadix",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C070",
+      "name": "Mayo Clinic",
+      "role": "historical collaborator"
+    },
+    {
+      "dossier_id": "C070",
+      "name": "LuminUltra",
+      "role": "historical licensee"
+    },
+    {
+      "dossier_id": "C071",
+      "name": "Octane Clinical Systems",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C071",
+      "name": "Jubilant DraxImage",
+      "role": "historical collaborator"
+    },
+    {
+      "dossier_id": "C071",
+      "name": "Lonza",
+      "role": "group transaction party"
+    },
+    {
+      "dossier_id": "C071",
+      "name": "B Braun",
+      "role": "group transaction party"
+    },
+    {
+      "dossier_id": "C071",
+      "name": "BioOra",
+      "role": "separate group LOI party"
+    },
+    {
+      "dossier_id": "C072",
+      "name": "Vital Biosciences",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C073",
+      "name": "IDENTOS",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C074",
+      "name": "MolecuLight",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C074",
+      "name": "BDC Capital",
+      "role": "historical financing"
+    },
+    {
+      "dossier_id": "C074",
+      "name": "iGan Ventures",
+      "role": "historical financing"
+    },
+    {
+      "dossier_id": "C075",
+      "name": "Epineuron Technologies",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C075",
+      "name": "Saint John Regional Hospital",
+      "role": "historical deployment"
+    },
+    {
+      "dossier_id": "C075",
+      "name": "Sunnybrook",
+      "role": "early clinical use"
+    },
+    {
+      "dossier_id": "C076",
+      "name": "Moyers Apple Products",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C076",
+      "name": "Brouwer Building Systems",
+      "role": "builder"
+    },
+    {
+      "dossier_id": "C076",
+      "name": "Court Holding Limited",
+      "role": "certificate owner"
+    },
+    {
+      "dossier_id": "C076",
+      "name": "TLG Inc o/a Trenchline & Roads",
+      "role": "historical contractor"
+    },
+    {
+      "dossier_id": "C076",
+      "name": "MTE Consultants",
+      "role": "historical payment certifier"
+    },
+    {
+      "dossier_id": "C077",
+      "name": "Piramal Pharma",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C078",
+      "name": "Traferox Technologies",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C079",
+      "name": "Urbacon Data Centre Solutions",
+      "role": "developer"
+    },
+    {
+      "dossier_id": "C079",
+      "name": "Alectra",
+      "role": "reported utility expansion party"
+    },
+    {
+      "dossier_id": "C080",
+      "name": "LG",
+      "role": "anchor tenant"
+    },
+    {
+      "dossier_id": "C080",
+      "name": "King Jane Industrial Holdings Ltd",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C080",
+      "name": "Blackwood",
+      "role": "associated owner or manager"
+    },
+    {
+      "dossier_id": "C080",
+      "name": "MHBC",
+      "role": "planning agent"
+    },
+    {
+      "dossier_id": "C080",
+      "name": "Nicola Value Add Real Estate LP",
+      "role": "investment party"
+    },
+    {
+      "dossier_id": "C081",
+      "name": "Dancor Construction",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C081",
+      "name": "Arcadis",
+      "role": "planning consultant"
+    },
+    {
+      "dossier_id": "C081",
+      "name": "Upper Thames River Conservation Authority",
+      "role": "land dedication party"
+    },
+    {
+      "dossier_id": "C082",
+      "name": "Region of Peel",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C083",
+      "name": "Region of Peel",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C084",
+      "name": "Region of Peel",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C084",
+      "name": "Stantec",
+      "role": "shared design awardee"
+    },
+    {
+      "dossier_id": "C084",
+      "name": "AtkinsRealis",
+      "role": "shared geotechnical awardee"
+    },
+    {
+      "dossier_id": "C085",
+      "name": "Region of Peel",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C085",
+      "name": "Stantec",
+      "role": "shared design awardee"
+    },
+    {
+      "dossier_id": "C085",
+      "name": "AtkinsRealis",
+      "role": "shared geotechnical awardee"
+    },
+    {
+      "dossier_id": "C003",
+      "name": "Metrolinx",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C003",
+      "name": "Aecon",
+      "role": "contract participant"
+    },
+    {
+      "dossier_id": "C003",
+      "name": "Alstom",
+      "role": "historical agreement party"
+    },
+    {
+      "dossier_id": "C003",
+      "name": "FCC Canada",
+      "role": "contract participant"
+    },
+    {
+      "dossier_id": "C003",
+      "name": "Deutsche Bahn",
+      "role": "historical agreement party"
+    },
+    {
+      "dossier_id": "C003",
+      "name": "ONxpress Civils Contractor GP",
+      "role": "target-price alliance contractor"
+    },
+    {
+      "dossier_id": "C004",
+      "name": "Metrolinx",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C004",
+      "name": "Infrastructure Ontario",
+      "role": "contract oversight"
+    },
+    {
+      "dossier_id": "C004",
+      "name": "Mobilinx Hurontario General Partnership",
+      "role": "awardee"
+    },
+    {
+      "dossier_id": "C004",
+      "name": "Hitachi",
+      "role": "reported construction disclosure party"
+    },
+    {
+      "dossier_id": "C004",
+      "name": "Alstom",
+      "role": "fleet supplier"
+    },
+    {
+      "dossier_id": "C005",
+      "name": "Metrolinx",
+      "role": "contracting authority"
+    },
+    {
+      "dossier_id": "C005",
+      "name": "Infrastructure Ontario",
+      "role": "procurement partner"
+    },
+    {
+      "dossier_id": "C005",
+      "name": "TTC",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C005",
+      "name": "STRABAG",
+      "role": "advance tunnel awardee"
+    },
+    {
+      "dossier_id": "C005",
+      "name": "Herrenknecht",
+      "role": "machine manufacturer"
+    },
+    {
+      "dossier_id": "C005",
+      "name": "CSI",
+      "role": "lining manufacturer"
+    },
+    {
+      "dossier_id": "C005",
+      "name": "Alstom",
+      "role": "related fleet awardee"
+    },
+    {
+      "dossier_id": "C006",
+      "name": "Metrolinx",
+      "role": "planning authority"
+    },
+    {
+      "dossier_id": "C006",
+      "name": "City of Mississauga",
+      "role": "section lead"
+    },
+    {
+      "dossier_id": "C006",
+      "name": "Stantec",
+      "role": "estimate author"
+    },
+    {
+      "dossier_id": "C006",
+      "name": "AECOM",
+      "role": "environmental report participant"
+    },
+    {
+      "dossier_id": "C007",
+      "name": "Metrolinx",
+      "role": "planning lead"
+    },
+    {
+      "dossier_id": "C007",
+      "name": "Durham Region",
+      "role": "contracting authority"
+    },
+    {
+      "dossier_id": "C007",
+      "name": "Durham Region Transit",
+      "role": "collaborating agency"
+    },
+    {
+      "dossier_id": "C007",
+      "name": "City of Toronto",
+      "role": "collaborating municipality"
+    },
+    {
+      "dossier_id": "C007",
+      "name": "TTC",
+      "role": "collaborating agency"
+    },
+    {
+      "dossier_id": "C008",
+      "name": "Webequie First Nation",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C008",
+      "name": "Ontario Ministry of Transportation",
+      "role": "contracting authority"
+    },
+    {
+      "dossier_id": "C008",
+      "name": "AtkinsRéalis",
+      "role": "preliminary engineering"
+    },
+    {
+      "dossier_id": "C009",
+      "name": "Marten Falls First Nation",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C009",
+      "name": "Bird",
+      "role": "reported contractor"
+    },
+    {
+      "dossier_id": "C009",
+      "name": "Piinahzii",
+      "role": "reported contractor partner"
+    },
+    {
+      "dossier_id": "C009",
+      "name": "Hatch",
+      "role": "engineering"
+    },
+    {
+      "dossier_id": "C015",
+      "name": "Stevenson Memorial Hospital",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C015",
+      "name": "Infrastructure Ontario",
+      "role": "procurement support"
+    },
+    {
+      "dossier_id": "C015",
+      "name": "Pomerleau Inc.",
+      "role": "construction awardee"
+    },
+    {
+      "dossier_id": "C015",
+      "name": "Kasian",
+      "role": "designer"
+    },
+    {
+      "dossier_id": "C021",
+      "name": "Fitzroy BESS Inc.",
+      "role": "project company"
+    },
+    {
+      "dossier_id": "C021",
+      "name": "Brookfield Renewable Power Inc.",
+      "role": "partner"
+    },
+    {
+      "dossier_id": "C021",
+      "name": "Evolugen",
+      "role": "partner brand"
+    },
+    {
+      "dossier_id": "C021",
+      "name": "Algonquins of Pikwàkanagàn First Nation",
+      "role": "partner"
+    },
+    {
+      "dossier_id": "C021",
+      "name": "AOP Fitzroy Holding Ltd.",
+      "role": "historical holding entity"
+    },
+    {
+      "dossier_id": "C021",
+      "name": "AOP South March Holding",
+      "role": "reported holding entity"
+    },
+    {
+      "dossier_id": "C022",
+      "name": "Hedley BESS LP",
+      "role": "project company"
+    },
+    {
+      "dossier_id": "C022",
+      "name": "Aypa Power Canada Development LP",
+      "role": "partner"
+    },
+    {
+      "dossier_id": "C022",
+      "name": "Six Nations of the Grand River Development Corporation",
+      "role": "partner"
+    },
+    {
+      "dossier_id": "C022",
+      "name": "15338085 Canada Limited",
+      "role": "holding entity"
+    },
+    {
+      "dossier_id": "C023",
+      "name": "North Glengarry BESS Inc.",
+      "role": "project company"
+    },
+    {
+      "dossier_id": "C023",
+      "name": "Compass Greenfield Development",
+      "role": "developer"
+    },
+    {
+      "dossier_id": "C023",
+      "name": "Algonquins of Pikwakanagan First Nation",
+      "role": "partner"
+    },
+    {
+      "dossier_id": "C023",
+      "name": "Wahgoshig Solar FIT5 LP",
+      "role": "qualified applicant"
+    },
+    {
+      "dossier_id": "C023",
+      "name": "AOP North Glengarry Holding Ltd.",
+      "role": "holding entity"
+    },
+    {
+      "dossier_id": "C024",
+      "name": "Oxford Battery Energy Storage Project Inc.",
+      "role": "project company"
+    },
+    {
+      "dossier_id": "C024",
+      "name": "Boralex",
+      "role": "partner"
+    },
+    {
+      "dossier_id": "C024",
+      "name": "Six Nations of the Grand River Development Corporation",
+      "role": "partner"
+    },
+    {
+      "dossier_id": "C024",
+      "name": "CIBC",
+      "role": "financing arranger"
+    },
+    {
+      "dossier_id": "C024",
+      "name": "National Bank",
+      "role": "financing arranger"
+    },
+    {
+      "dossier_id": "C024",
+      "name": "Selkirk",
+      "role": "financial advisor"
+    },
+    {
+      "dossier_id": "C024",
+      "name": "Riverside Risk Advisors",
+      "role": "hedge advisor"
+    },
+    {
+      "dossier_id": "C024",
+      "name": "Blakes",
+      "role": "borrower counsel"
+    },
+    {
+      "dossier_id": "C024",
+      "name": "Norton Rose Fulbright",
+      "role": "lender counsel"
+    },
+    {
+      "dossier_id": "C024",
+      "name": "Fogler Rubinoff",
+      "role": "partner counsel"
+    },
+    {
+      "dossier_id": "C025",
+      "name": "Neoen Ontario BESS 1 Inc.",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C025",
+      "name": "Neoen",
+      "role": "developer"
+    },
+    {
+      "dossier_id": "C025",
+      "name": "Shift Solar Inc.",
+      "role": "qualified applicant"
+    },
+    {
+      "dossier_id": "C026",
+      "name": "Skyview BESS Inc.",
+      "role": "project company"
+    },
+    {
+      "dossier_id": "C026",
+      "name": "Algonquins of Pikwàkanagàn First Nation",
+      "role": "ownership partner"
+    },
+    {
+      "dossier_id": "C026",
+      "name": "Power Sustainable Energy Infrastructure",
+      "role": "ownership partner"
+    },
+    {
+      "dossier_id": "C026",
+      "name": "Potentia Renewables",
+      "role": "asset management"
+    },
+    {
+      "dossier_id": "C026",
+      "name": "PR Development LP",
+      "role": "developer affiliate"
+    },
+    {
+      "dossier_id": "C026",
+      "name": "Canadian Solar",
+      "role": "reported award party"
+    },
+    {
+      "dossier_id": "C028",
+      "name": "Hanon Systems EFP Canada Ltd.",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C029",
+      "name": "Napanee BESS Phase 2 Inc.",
+      "role": "project company"
+    },
+    {
+      "dossier_id": "C029",
+      "name": "Portlands Energy Centre L.P.",
+      "role": "affiliate"
+    },
+    {
+      "dossier_id": "C029",
+      "name": "Atura Power",
+      "role": "developer"
+    },
+    {
+      "dossier_id": "C029",
+      "name": "Ontario Power Generation",
+      "role": "parent"
+    },
+    {
+      "dossier_id": "C029",
+      "name": "Mississaugas of Scugog Island First Nation",
+      "role": "equity partner"
+    },
+    {
+      "dossier_id": "C030",
+      "name": "Neoen Ontario BESS 2 Inc.",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C030",
+      "name": "Neoen",
+      "role": "developer"
+    },
+    {
+      "dossier_id": "C030",
+      "name": "Eagle Lake First Nation",
+      "role": "partner"
+    },
+    {
+      "dossier_id": "C032",
+      "name": "Timmins Mountjoy Solar LP",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C032",
+      "name": "Mattagami First Nation",
+      "role": "partner"
+    },
+    {
+      "dossier_id": "C032",
+      "name": "Flying Post First Nation",
+      "role": "partner"
+    },
+    {
+      "dossier_id": "C032",
+      "name": "Hydro One",
+      "role": "interconnection utility"
+    },
+    {
+      "dossier_id": "C034",
+      "name": "Portlands Energy Centre L.P.",
+      "role": "proponent"
+    },
+    {
+      "dossier_id": "C034",
+      "name": "Atura Power",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C034",
+      "name": "Ontario Power Generation",
+      "role": "parent"
+    },
+    {
+      "dossier_id": "C034",
+      "name": "Mitsubishi Power",
+      "role": "identified turbine technology"
+    },
+    {
+      "dossier_id": "C042",
+      "name": "Hydro One Networks Inc.",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C042",
+      "name": "Ontario Power Generation",
+      "role": "host site"
+    },
+    {
+      "dossier_id": "C043",
+      "name": "Hydro One Networks Inc.",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C047",
+      "name": "Hydro One Networks Inc.",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C049",
+      "name": "Hydro One Networks Inc.",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C086",
+      "name": "Region of Peel",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C086",
+      "name": "CIMA+",
+      "role": "reported design and construction services"
+    },
+    {
+      "dossier_id": "C086",
+      "name": "Black & Veatch",
+      "role": "reported participant"
+    },
+    {
+      "dossier_id": "C086",
+      "name": "Jacobs",
+      "role": "historical strategy"
+    },
+    {
+      "dossier_id": "C087",
+      "name": "Region of Peel",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C087",
+      "name": "APG-Neuros",
+      "role": "identified blower OEM"
+    },
+    {
+      "dossier_id": "C087",
+      "name": "CIMA+",
+      "role": "engineering"
+    },
+    {
+      "dossier_id": "C087",
+      "name": "Black & Veatch",
+      "role": "engineering"
+    },
+    {
+      "dossier_id": "C087",
+      "name": "OCWA",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C088",
+      "name": "Region of Peel",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C088",
+      "name": "AECOM",
+      "role": "environmental planning"
+    },
+    {
+      "dossier_id": "C089",
+      "name": "York Region",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C089",
+      "name": "ETO Solutions Corp",
+      "role": "historical awardee"
+    },
+    {
+      "dossier_id": "C089",
+      "name": "Black & McDonald",
+      "role": "prequalified"
+    },
+    {
+      "dossier_id": "C089",
+      "name": "Lexsan Electrical",
+      "role": "prequalified"
+    },
+    {
+      "dossier_id": "C089",
+      "name": "North America Construction (1993)",
+      "role": "prequalified"
+    },
+    {
+      "dossier_id": "C089",
+      "name": "Sutherland Schultz",
+      "role": "prequalified"
+    },
+    {
+      "dossier_id": "C090",
+      "name": "York Region",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C090",
+      "name": "Kingdom Construction Limited",
+      "role": "phase 1 awardee"
+    },
+    {
+      "dossier_id": "C090",
+      "name": "EllisDon Civil",
+      "role": "reported prequalified"
+    },
+    {
+      "dossier_id": "C090",
+      "name": "Clearway",
+      "role": "reported prequalified"
+    },
+    {
+      "dossier_id": "C090",
+      "name": "H2 Ontario",
+      "role": "reported prequalified"
+    },
+    {
+      "dossier_id": "C090",
+      "name": "Torbear",
+      "role": "reported prequalified"
+    },
+    {
+      "dossier_id": "C091",
+      "name": "York Region",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C091",
+      "name": "Clearway Construction",
+      "role": "prequalified"
+    },
+    {
+      "dossier_id": "C091",
+      "name": "Fer-Pal Construction",
+      "role": "prequalified"
+    },
+    {
+      "dossier_id": "C091",
+      "name": "Insituform Technologies",
+      "role": "prequalified"
+    },
+    {
+      "dossier_id": "C091",
+      "name": "Robert B Somerville",
+      "role": "prequalified"
+    },
+    {
+      "dossier_id": "C092",
+      "name": "York Region",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C092",
+      "name": "McNally Construction Inc",
+      "role": "awardee"
+    },
+    {
+      "dossier_id": "C092",
+      "name": "Bessac/EBC",
+      "role": "prequalified JV"
+    },
+    {
+      "dossier_id": "C092",
+      "name": "Eiffage Demathieu Bard JV",
+      "role": "prequalified"
+    },
+    {
+      "dossier_id": "C092",
+      "name": "Strabag",
+      "role": "prequalified"
+    },
+    {
+      "dossier_id": "C092",
+      "name": "Dragados Ghella JV",
+      "role": "prequalified"
+    },
+    {
+      "dossier_id": "C092",
+      "name": "Delcan-Geodata JV",
+      "role": "historical engineering awardee"
+    },
+    {
+      "dossier_id": "C092",
+      "name": "Aqua Tech",
+      "role": "plan taker"
+    },
+    {
+      "dossier_id": "C092",
+      "name": "Armtec",
+      "role": "plan taker"
+    },
+    {
+      "dossier_id": "C092",
+      "name": "Con Cast",
+      "role": "plan taker"
+    },
+    {
+      "dossier_id": "C092",
+      "name": "Decast",
+      "role": "plan taker"
+    },
+    {
+      "dossier_id": "C092",
+      "name": "Groundwater Environmental Management",
+      "role": "plan taker"
+    },
+    {
+      "dossier_id": "C092",
+      "name": "Guild Electric",
+      "role": "plan taker"
+    },
+    {
+      "dossier_id": "C092",
+      "name": "Power Precast",
+      "role": "plan taker"
+    },
+    {
+      "dossier_id": "C092",
+      "name": "Xypex",
+      "role": "plan taker"
+    },
+    {
+      "dossier_id": "C092",
+      "name": "Technicore",
+      "role": "plan taker"
+    },
+    {
+      "dossier_id": "C092",
+      "name": "Ward & Burke",
+      "role": "plan taker"
+    },
+    {
+      "dossier_id": "C093",
+      "name": "Region of Peel",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C094",
+      "name": "Sanofi",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C095",
+      "name": "PowerCo",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C095",
+      "name": "Magil",
+      "role": "foundation contractor"
+    },
+    {
+      "dossier_id": "C095",
+      "name": "Steelcon",
+      "role": "structural steel"
+    },
+    {
+      "dossier_id": "C095",
+      "name": "EllisDon",
+      "role": "general contractor"
+    },
+    {
+      "dossier_id": "C095",
+      "name": "BGIS",
+      "role": "historical site clearing management"
+    },
+    {
+      "dossier_id": "C095",
+      "name": "Amico Design-Build",
+      "role": "historical grading"
+    },
+    {
+      "dossier_id": "C096",
+      "name": "Axiom Plastics",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C096",
+      "name": "University of Toronto",
+      "role": "historical research collaborator"
+    },
+    {
+      "dossier_id": "C096",
+      "name": "Intex Tooling Technologies",
+      "role": "historical tooling party"
+    },
+    {
+      "dossier_id": "C096",
+      "name": "Smart Attend",
+      "role": "historical monitoring party"
+    },
+    {
+      "dossier_id": "C097",
+      "name": "Barocco Coffee Company",
+      "role": "funding recipient"
+    },
+    {
+      "dossier_id": "C097",
+      "name": "SOVDA",
+      "role": "historical equipment vendor"
+    },
+    {
+      "dossier_id": "C097",
+      "name": "BUNN",
+      "role": "historical wholesale relationship"
+    },
+    {
+      "dossier_id": "C097",
+      "name": "Zuccarini",
+      "role": "historical wholesale relationship"
+    },
+    {
+      "dossier_id": "C097",
+      "name": "Faema",
+      "role": "historical wholesale relationship"
+    },
+    {
+      "dossier_id": "C098",
+      "name": "BWXT",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C098",
+      "name": "Westinghouse",
+      "role": "reported customer relationship"
+    },
+    {
+      "dossier_id": "C099",
+      "name": "Atlas Engineered Products",
+      "role": "owner"
+    },
+    {
+      "dossier_id": "C100",
+      "name": "G&W Electric",
+      "role": "operator"
+    },
+    {
+      "dossier_id": "C100",
+      "name": "Survalent Technology",
+      "role": "shared-address business"
+    }
+  ]
+}
