@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "published_on": "2026-12-15",
+  "window_days": 5,
+  "minimum_records": 0,
+  "records": [
+    {
+      "id": "canadabuys:WS6022137611-Doc6022201254",
+      "title": "Tomography gantry robot for neutron imaging",
+      "city": "Ontario (exact delivery site unverified)",
+      "company": "Royal Military College of Canada / Department of National Defence",
+      "address": "Ontario delivery region (exact receiving address in solicitation)",
+      "source_project_id": "WS6022137611 / W0046-270095",
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6022137611-doc6022201254",
+      "source_date": "2026-12-11",
+      "date_basis": "Original notice December 4; amendment 005 dated December 11 in the official-source procurement snapshot collected December 15, 2026. Not independently live-rechecked.",
+      "stage": "Open in collected official snapshot; live portal recheck required",
+      "lane": "industrial_equipment",
+      "scope": "Supply and delivery of a gantry robot to position samples in a neutron imaging beamline, including design review, installation, commissioning and on-site training. Federal notice states eligibility restricted to Canadian suppliers under reciprocal procurement rules.",
+      "public_contact": "PSPC / Department of National Defence contracting office via the solicitation. Named contracting officer and direct email not independently verified.",
+      "contact_source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6022137611-doc6022201254",
+      "supplier_follow_up": "The December 15 official-source snapshot states amendment 001 extended closing to January 8, 2027, at 14:00. Confirm the current deadline, time zone, latest addenda and eligibility in the issuer portal before bidding.",
+      "bid_deadline": "2027-01-08 14:00 (snapshot; verify time zone and latest addenda)",
+      "procurement_value_status": "Open in the December 15 official-source snapshot; current live status, contract value, award and named contracting officer not independently verified.",
+      "approved_for_publication": true,
+      "rights_checked": true,
+      "source_checked": true,
+      "first_publication_verified": false,
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    }
+  ]
+}

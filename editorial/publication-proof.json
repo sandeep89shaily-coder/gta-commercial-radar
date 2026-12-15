@@ -7426,24 +7426,24 @@
     "verification_limitation": "Official notice supports a regulatory lifecycle milestone only. Procurement, buyer authority and new equipment orders are unverified."
   },
   "canadabuys:WS6022137611-Doc6022201254": {
-    "record_sha256": "cf6446c65e85f75f9125db444e6c2707d5b126e6e8aeedbb9986d90a1b28eb6d",
+    "record_sha256": "ef9e3d162541704561d041b83341bf5474cfc88b542f725fa8a1c96a184625f2",
     "publisher": "Public Services and Procurement Canada, CanadaBuys",
-    "capture_file": "captures/comintel-2026-12-08-gantry-robot-review.json",
-    "capture_sha256": "80e94a941fbddedadd33c1fb4523ea5de2f80ede6e3dcd3ab69c9819027eabe6",
-    "captured_at": "2026-12-08T17:31:43.866Z",
-    "approved_at": "2026-12-08T17:31:43.866Z",
-    "stage_as_of": "2026-12-08",
-    "reviewer": "ComIntel editorial review — operator authorized publication",
+    "capture_file": "captures/dec15-gantry-deadline-correction.json",
+    "capture_sha256": "ad4d818277aca9d474d86486b02cbf014e89f6cd6fad2b4ed475d7e36082971a",
+    "captured_at": "2026-12-15T09:02:33-05:00",
+    "approved_at": "2026-12-15T09:20:00-05:00",
+    "stage_as_of": "2026-12-15",
+    "reviewer": "ComIntel operator-authorized snapshot-based deadline correction; pending repository validation",
     "rights_basis": "Original factual summary of public federal tender metadata, no reproduction of solicitation documents.",
-    "rights_url": "https://canadabuys.canada.ca/en/tender-opportunities",
+    "rights_url": "https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv",
     "reviewed_claims": {
-      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities?items_per_page=200",
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6022137611-doc6022201254",
       "source_project_id": "WS6022137611 / W0046-270095",
       "address": "Ontario delivery region (exact receiving address in solicitation)",
       "scope": "Supply and delivery of a gantry robot to position samples in a neutron imaging beamline, including design review, installation, commissioning and on-site training. Federal notice states eligibility restricted to Canadian suppliers under reciprocal procurement rules.",
-      "source_date": "2026-12-07",
-      "date_basis": "Amendment date published on CanadaBuys; original notice December 4",
-      "stage": "Open public equipment tender",
+      "source_date": "2026-12-11",
+      "date_basis": "Original notice December 4; amendment 005 dated December 11 in the official-source procurement snapshot collected December 15, 2026. Not independently live-rechecked.",
+      "stage": "Open in collected official snapshot; live portal recheck required",
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
@@ -7459,11 +7459,11 @@
       "design_capacity_lpd": null,
       "design_capacity_basis": null,
       "equipment_quantity_summary": null,
-      "procurement_value_status": "Open solicitation; contract value, award and named contracting officer not verified.",
+      "procurement_value_status": "Open in the December 15 official-source snapshot; current live status, contract value, award and named contracting officer not independently verified.",
       "dwelling_units": null,
       "commercial_area_sqm": null
     },
-    "verification_limitation": "Official public listing and collector source support the solicitation and closing date. Precise contracting contact, exact delivery site and award remain unverified."
+    "verification_limitation": "Operator archive row records amendment 005 and January 8 at 14:00; live notice inaccessible to reviewer. Deadline and open status must be verified in the issuing portal."
   },
   "waterloo-tender:t2026-189": {
     "record_sha256": "a68e46a36b2ba8bbf748d389497268ed31464601617d589131696c5d61e8d0e5",

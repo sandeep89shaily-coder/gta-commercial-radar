@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-15",
+  "method": "Independent factual summary of a row in the December 15 operator-provided official-source collection archive; direct live notice retrieval unavailable.",
+  "observations": [
+    {
+      "record_id": "canadabuys:WS6022137611-Doc6022201254",
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6022137611-doc6022201254",
+      "dataset_url": "https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv",
+      "source_record": "WS6022137611-Doc6022201254",
+      "original_posting": "2026-12-04",
+      "amendment_number": "005",
+      "amendment_date": "2026-12-11",
+      "closing_at": "2027-01-08T14:00:00",
+      "source_status": "OPEN",
+      "procurement_state": "OPEN_SNAPSHOT_REQUIRES_BUYER_RECHECK",
+      "observed_on": "2026-12-15",
+      "scope": "Supply and delivery of a gantry robot to position samples in a neutron imaging beamline, including design review, installation, commissioning and on-site training. Federal notice states eligibility restricted to Canadian suppliers under reciprocal procurement rules.",
+      "limitations": "Amendment 001 extended the closing date. Time zone and current live status not independently verified. No private archive or email material reproduced."
+    }
+  ]
+}

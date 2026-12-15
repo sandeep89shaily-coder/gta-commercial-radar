@@ -849,6 +849,14 @@
         "ajax-tender:nrfp26132": "5836b213eb771f044f25bdf8fdf18a18e48dc14d69a7d968d7a016a4c753bf4b",
         "tdsb-tender:pj27-099p": "bdfb5746f9a1c62004a7c901f6c8ff981e4389af582efd39cb1d562f1ec302f8"
       }
+    },
+    {
+      "snapshot": "release-2026-12-15-gantry-deadline-correction",
+      "archive_approved_on": "2026-12-15",
+      "archive_reviewer": "Operator authorized snapshot-based deadline correction, subject to validation",
+      "record_digests": {
+        "canadabuys:WS6022137611-Doc6022201254": "ef9e3d162541704561d041b83341bf5474cfc88b542f725fa8a1c96a184625f2"
+      }
     }
   ],
   "revoked_record_ids": []
