@@ -30,3 +30,13 @@ class MiningSeoTests(unittest.TestCase):
         self.assertIn("Quarries and aggregates", output)
         self.assertIn("Dated project research from the archive", output)
         self.assertIn("not a purchase order", output)
+
+
+    def test_specialist_context_links_existing_industries(self):
+        for key in ("pumping-stations", "water-treatment", "equipment", "watermain-construction"):
+            markup = seo.specialist_supplier_context(key)
+            self.assertIn("Related industry research", markup)
+            self.assertIn("industries/", markup)
+        self.assertIn("drive package", seo.specialist_supplier_context("pumping-stations"))
+        self.assertIn("cooperative purchasing", seo.specialist_supplier_context("water-treatment"))
+        self.assertEqual(seo.specialist_supplier_context("mining"), "")
