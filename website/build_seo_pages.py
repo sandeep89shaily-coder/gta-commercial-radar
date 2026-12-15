@@ -155,6 +155,21 @@ PROJECT_SEARCH_COPY = {
     "projects/29b5408cf9790e5553396cb6.html": (
         "Dunns Valley Solar — Neoen 200 MW Ontario Project",
         "Follow Dunns Valley Solar in Algoma District: 200 MW contracted capacity, proposed 253 MWp design and community consultation. EPC awards remain unverified."),
+    "original-50/darlington-new-nuclear-project.html": (
+        "OPG Darlington New Nuclear Project — SMR Construction",
+        "Review Darlington’s first small modular reactor project, documented construction milestones, supplier commitments and cost and schedule reassessment."),
+    "original-50/welland-thorold-power-line-niagara.html": (
+        "Hydro One Welland–Thorold Power Line — Niagara",
+        "Explore the Welland–Thorold transmission project, Crowland station works, regulatory milestones and documented procurement status."),
+    "original-50/hanon-systems-woodbridge-ecompressor-plant.html": (
+        "Hanon Systems Woodbridge E-Compressor Manufacturing Plant",
+        "Review Hanon Systems’ Woodbridge manufacturing investment, e-compressor production plans and documented facility and supplier milestones."),
+    "original-50/kakabeka-falls-hydroelectric-redevelopment.html": (
+        "OPG Kakabeka Falls Hydroelectric Redevelopment",
+        "Review the Kakabeka Falls generating station redevelopment, documented design-build and equipment awards, construction and commissioning milestones."),
+    "original-50/longwood-to-lakeshore.html": (
+        "Hydro One Longwood to Lakeshore Transmission Line",
+        "Explore the Longwood to Lakeshore transmission project, current regulatory application, route scope and documented supplier procurement milestones."),
 }
 
 
@@ -657,6 +672,8 @@ def generate(out, today=None):
         write(path,title,description,body,[("","Home"),("research.html","Research directory"),(path,title)])
     hub = '<p class="seo-eyebrow">AI-ASSISTED ONTARIO PROJECT INTELLIGENCE</p><h1>Ontario industrial and commercial project directory</h1><p class="seo-lead">ComIntel uses AI-assisted research and human source review to organize Ontario factory expansions, industrial construction, commercial developments and infrastructure projects. Compare source-linked milestones, project stage, and possible supplier relevance; verify current status with the original authority before acting.</p><h2>Find industrial projects and procurement signals</h2><p>Use this industrial project list to identify factory expansions, facility upgrades and infrastructure investments across Southern Ontario. Browse by city or industry below, then review individual project records for source dates, documented scope and next steps.</p><p>' + link("opportunities.html","Browse current Ontario opportunities") + ' · ' + link("project-lifecycles.html","Track project lifecycles") + '</p><h2>How AI-assisted project research works</h2><p>We connect available planning, investment, regulatory and procurement records to help make project lifecycles easier to follow. AI-supported analysis is not proof of an award, buyer, opening date or purchasing package. We distinguish documented facts from hypotheses and unresolved questions.</p><h2>Explore project lifecycles</h2><p>Review named investments, project stages, available public business contacts and documented equipment requirements. Potential supplier needs are not confirmed open contracts.</p><p>' + link("project-lifecycles.html","Browse Ontario project lifecycles") + ' · ' + link("request-sample.html","Request a sample report") + '</p><h2>Browse by industry</h2><ul class="seo-links">'+sector_links+'</ul><h2>Browse by city</h2><ul class="seo-links">'+city_links+'</ul><h2>Practical supplier research guides</h2><ul class="seo-links">'+guide_links+'</ul><h2>Current approved project briefs</h2>'+cards(rows)
     hub += '<h2>Historical project research</h2><p>' + link("project-archive.html","Browse the dated project archive") + '</p>'
+    if (Path(__file__).resolve().parent / "original-50-projects.html").is_file():
+        hub += '<h2>Original project research collection</h2><p>' + link("original-50-projects.html","Explore the original 50 Ontario project profiles") + '</p>'
     write("research.html","Ontario Industrial & Commercial Project Directory","Find Ontario industrial construction, factory expansions and infrastructure projects. Browse source-linked project stages, locations and supplier research.",hub,[("","Home"),("research.html","Research directory")])
     for key,(title,audience,guide,terms) in SECTORS.items():
         path="industries/"+key+".html"
@@ -734,9 +751,39 @@ def generate(out, today=None):
     for record_id, dossier in linked_dossiers.items():
         if record_id not in published_records or public_ids.get(record_id) != dossier["lc_id"]:
             raise ValueError("Unreconciled detailed research: " + dossier["id"])
+    original_dossiers = [d for d in dossiers if d["path"].startswith("original-50/")]
+    if original_dossiers:
+        groups = {}
+        for d in original_dossiers:
+            groups.setdefault(d["sector"], []).append(d)
+        original_body = ('<p class="seo-eyebrow">ONTARIO PROJECT LIFECYCLE RESEARCH</p>'
+                         '<h1>Original 50 Ontario project research profiles</h1>'
+                         '<p class="seo-lead">Explore the original research collection by industry, from transportation and nuclear energy to manufacturing and utility infrastructure.</p>'
+                         '<p class="seo-notice">These are dated research profiles, not a list of open tenders. Confirm current project and purchasing status with original sources before acting.</p>')
+        for sector, entries in groups.items():
+            original_body += "<h2>" + esc(sector) + "</h2><ul class=\"seo-links\">" + "".join(
+                "<li>" + link(d["path"], d["title"]) + "</li>" for d in entries) + "</ul>"
+        original_body += '<p>' + link("project-lifecycles.html","Full project lifecycle directory") + ' · ' + link("research.html","Browse all industry and city research") + '</p>'
+        write("original-50-projects.html", "50 Ontario infrastructure and industrial project profiles",
+              "Explore ComIntel’s original 50 project dossiers by sector: transportation, nuclear, manufacturing, energy storage and utilities. Review dated source evidence.",
+              original_body, [("","Home"),("project-lifecycles.html","Project lifecycles"),("original-50-projects.html","Original 50 projects")])
     for dossier in dossiers:
-        write(dossier["path"], dossier["title"] + " — detailed project research", "Detailed Ontario project lifecycle research: " + dossier["title"], render_profile(dossier), [("","Home"),("project-lifecycles.html","Project lifecycles"),(dossier["path"],dossier["title"])])
+        path = dossier["path"]
+        body = render_profile(dossier)
+        if path.startswith("original-50/"):
+            title = dossier["title"] + " — Ontario project research"
+            description = ("Explore " + dossier["title"] + " in ComIntel’s " + dossier["sector"].lower()
+                           + " research collection. Review documented milestones, evidence and supplier relevance.")
+            body += '<p>' + link("original-50-projects.html","Browse the original 50 project profiles") + '</p>'
+            crumbs = [("","Home"),("project-lifecycles.html","Project lifecycles"),("original-50-projects.html","Original 50 projects"),(path,dossier["title"])]
+        else:
+            title = dossier["title"] + " — detailed project research"
+            description = "Detailed Ontario project lifecycle research: " + dossier["title"]
+            crumbs = [("","Home"),("project-lifecycles.html","Project lifecycles"),(path,dossier["title"])]
+        write(path, title, description, body, crumbs)
     lifecycle_body = '<p class="seo-eyebrow">AI-ASSISTED ONTARIO INDUSTRIAL &amp; COMMERCIAL INTELLIGENCE</p><h1>Ontario project lifecycle intelligence</h1><p class="seo-lead">ComIntel combines AI-assisted research with source review to organize named commercial and industrial investments, documented project stages, available business contacts and supplier follow-up questions. Follow projects from planning through construction and operations; dates represent source milestones, not necessarily recent changes.</p><p>' + link("opportunities.html","Live procurement") + ' · ' + link("project-archive.html","All dated research and past tenders") + '</p><h2>Latest project updates first</h2><p>New and updated projects are prioritized for 72 hours after publication; remaining projects are ordered by source milestone. Tracking entries remain searchable; a routine review does not make a project new.</p>' + lifecycle_dossiers(lifecycle_rows, lifecycle_contact_ids, today, tracking, public_ids, master_stats, publication_events, dossiers)
+    if original_dossiers:
+        lifecycle_body += '<p>' + link("original-50-projects.html","Explore the original 50 Ontario project profiles") + '</p>'
     write("project-lifecycles.html","AI-assisted Ontario industrial and commercial project lifecycle research","Explore source-reviewed Ontario industrial and commercial project lifecycles, planning and investment milestones, public business contacts and possible supplier follow-up. Not all projects have open bids.",lifecycle_body,[("","Home"),("project-lifecycles.html","Project lifecycles")])
     lifecycle_ids = {r["id"] for r in lifecycle_items(archive_rows)}
     for r in archive_rows:
