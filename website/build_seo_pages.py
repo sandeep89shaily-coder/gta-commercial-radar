@@ -634,7 +634,19 @@ def generate(out, today=None):
         if dossier:
             body += (f'<section class="seo-card"><h2>Detailed commercial investigation — {esc(dossier["id"])}</h2><p>{esc(dossier["summary"])}</p><p><a href="/{esc(dossier["path"])}">Read the detailed investigation, contact channels and evidence</a></p></section>')
         body += contextual_project_links(r)
-        write(path,title,r["scope"],body,[("","Home"),("research.html","Research directory"),(path,r["title"])])
+        description = r["scope"]
+        # Exact source-reviewed record; preserve its ID and canonical URL.
+        if r["id"] == "ontario-ero:026-1284" and r.get("source_url") == "https://ero.ontario.ca/notice/026-1284":
+            title = "Danford Construction Ltd. | Madoc Quarry Permit Renewal"
+            description = ("Danford Construction's Madoc quarry water-taking renewal (ERO 026-1284): "
+                           "dewatering, dust suppression and supplier implications. No open order confirmed.")
+            body += ('<section class="seo-card"><h2>Danford Construction quarry water management</h2>'
+                     '<p>The December 11, 2026 proposal concerns an existing water-taking permit, not a new quarry or a confirmed equipment purchase. '
+                     'The proposed maximum daily volumes are 16,546,240 litres for dewatering and 80,000 litres for dust suppression. '
+                     'The public consultation closes January 10, 2027; check the official notice for the current status.</p>'
+                     '<p>Pump maintenance, water monitoring and dust suppression are potential supplier research areas, not verified purchasing requirements. '
+                     'No named purchasing contact or unawarded equipment package has been established.</p></section>')
+        write(path,title,description,body,[("","Home"),("research.html","Research directory"),(path,r["title"])])
     root=Element("urlset",xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
     for path in urls:
         SubElement(SubElement(root,"url"),"loc").text=BASE+path
