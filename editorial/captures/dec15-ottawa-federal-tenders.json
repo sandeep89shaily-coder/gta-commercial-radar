@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-15",
+  "method": "Independent factual summaries based on public CanadaBuys listings corroborated by the December 15 issuer notification; individual notice URLs inaccessible in reviewer environment. No private email reproduced.",
+  "observations": [
+    {
+      "record_id": "canadabuys:WS5940349738-Doc5940371210",
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws5940349738-doc5940371210",
+      "official_listing": "https://canadabuys.canada.ca/en/tender-opportunities?current_tab=c&items_per_page=50&order=pub_ifnot_amended&sort=desc&wbdisable=true&words=CAPITAL+FOODSERVICE+LIMITED",
+      "secondary_scope": "https://tenderscan.ca/tenders/t/elevator-modernization-at-580-booth-street-108206",
+      "secondary_crosscheck": "https://tenderbell.ca/tender/271429-elevator-modernization-at-580-booth-street",
+      "source_date": "2026-12-14",
+      "bid_deadline": "2027-01-06",
+      "scope": "Modernization of elevators at the federal building. Secondary listings report an 84-week completion period from award; elevator count, technical specification and construction value are not independently confirmed.",
+      "limitations": "Closing times conflict across secondary sources. Exact time, named officer and specifications held."
+    },
+    {
+      "record_id": "canadabuys:cb-387-2651855",
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-387-2651855",
+      "official_listing": "https://canadabuys.canada.ca/en/tender-opportunities?current_tab=c&items_per_page=50&order=pub_ifnot_amended&sort=desc&wbdisable=true&words=HQ+Fine+Foods",
+      "original_solicitation": "https://canadabuys.canada.ca/sites/default/files/webform/tender_notice/114043/solicitation-esc-2627-143.pdf",
+      "original_date": "2026-11-19",
+      "source_date": "2026-12-14",
+      "bid_deadline": "2027-01-12",
+      "scope": "Construction of a collections consolidation unit in room 4110. Original solicitation specifies a mandatory site visit, security requirements, bid security and subcontractor listing. Architectural, mechanical and electrical documents are listed in the tender package; detailed quantities are not verified.",
+      "limitations": "Original cover page and mandatory site visit reviewed. Current amended site visit and deadline time not verified."
+    }
+  ]
+}
