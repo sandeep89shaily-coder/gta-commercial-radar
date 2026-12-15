@@ -120,6 +120,12 @@ def run(index_folder, output, *, fetch=False, fetcher=None):
         report["selected_urls"] = [item["url"] for item in selected]
         if not selected:
             report["status"] = "NO_DIRECT_PDC_URLS_SOURCE_ADAPTER_GAP"
+            report["official_recovery_route"] = {
+                "calendar": "https://mississauga.ca/council/council-activities/council-and-committees-calendar/",
+                "planning_committee": "https://web.mississauga.ca/council/committees/planning-and-development-committee/",
+                "method": "Official calendar and agenda/minutes subscription; no fabricated eSCRIBE IDs",
+                "automatic_collection_verified": False,
+            }
         elif not fetch:
             report["status"] = "EXPLICIT_MANUAL_FETCH_NOT_REQUESTED"
         else:
