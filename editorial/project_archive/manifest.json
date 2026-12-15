@@ -878,6 +878,18 @@
         "lifecycle:LC-392": "ab86939ad9b9d30784ee3b375164f65f3b3a4b33acaf9a2634123a4e2a619770",
         "lifecycle:LC-393": "bda227fa45d5339df164ad7d51a9e18c476101f87fb1b5dbf2b63bb664db8980"
       }
+    },
+    {
+      "snapshot": "release-2026-12-15-mining-and-recent-tenders",
+      "archive_approved_on": "2026-12-15",
+      "archive_reviewer": "Operator-authorized dated source review",
+      "record_digests": {
+        "lifecycle:LC-394": "e53948127c91bf1020f4a84a00df3f42c7ddde5707385934c7be053fb85cd9c7",
+        "lifecycle:LC-395": "29caee0d52985b43483e5e6c24ced2e08318d5c82f22d2ed9454bd352f80150d",
+        "dpcdsb-tender:t-2026-86": "699bae2db3049a754f9a7fd78b4c07fee60c12b60476beb38606678bc529e597",
+        "tdsb-tender:pj27-106p": "28100c1739db48378e46c12684cb6530c88e9533464ad124deeefc9a3586fb63",
+        "entegrus-tender:2026-12-24f1": "b297c05809907e64d3bc80d9ab2146c65801fee2f3bd5eb23144187b7aa12ada"
+      }
     }
   ],
   "revoked_record_ids": []
