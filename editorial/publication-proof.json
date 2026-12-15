@@ -13887,5 +13887,85 @@
       "dwelling_units": null,
       "commercial_area_sqm": null
     }
+  },
+  "canadabuys:WS5940349738-Doc5940371210": {
+    "record_sha256": "9258b3c5aeb47be5f9d7dadc871e01530303146c88b4d224d633f95d0e4026a4",
+    "publisher": "Public Services and Procurement Canada",
+    "capture_file": "captures/dec15-ottawa-federal-tenders.json",
+    "capture_sha256": "d0b72cff36da6d185996f34094675db05b14c909a0c272d1fe891b18ad4248f7",
+    "captured_at": "2026-12-15T09:20:00-05:00",
+    "approved_at": "2026-12-15T09:20:00-05:00",
+    "stage_as_of": "2026-12-15",
+    "reviewer": "ComIntel operator-authorized issuer-list and solicitation review; release subject to CI",
+    "rights_basis": "Independent factual summary of publicly listed federal procurement with original source links; no redistribution of solicitation or private notification.",
+    "rights_url": "https://www.canada.ca/en/transparency/terms.html",
+    "reviewed_claims": {
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws5940349738-doc5940371210",
+      "source_project_id": "WS5940349738",
+      "address": "580 Booth Street, Ottawa",
+      "scope": "Modernization of elevators at the federal building. Secondary listings report an 84-week completion period from award; elevator count, technical specification and construction value are not independently confirmed.",
+      "source_date": "2026-12-14",
+      "date_basis": "CanadaBuys listing dated December 14, 2026, and December 15 issuer alert; original posting versus amendment not independently resolved.",
+      "stage": "Public tender listed open in December 15 issuer alert; verify latest addenda",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    "metrics_reviewed": {
+      "project_value_cad": null,
+      "project_value_basis": null,
+      "construction_cost_estimate_cad": null,
+      "construction_cost_basis": null,
+      "project_area_sqft_min": null,
+      "project_area_basis": null,
+      "building_area_sqm": null,
+      "building_area_basis": null,
+      "design_capacity_lpd": null,
+      "design_capacity_basis": null,
+      "equipment_quantity_summary": null,
+      "procurement_value_status": "Advertised public solicitation. Award, contract value and separate downstream supplier packages not verified.",
+      "dwelling_units": null,
+      "commercial_area_sqm": null
+    },
+    "verification_limitation": "Review mandatory eligibility, elevator specifications and addenda; confirm exact closing time because secondary listings disagree."
+  },
+  "canadabuys:cb-387-2651855": {
+    "record_sha256": "3ce6481e6230ca5dfa752c1e4338f0b16d142b6bd2bae564ff364e5360230e94",
+    "publisher": "Agriculture and Agri-Food Canada",
+    "capture_file": "captures/dec15-ottawa-federal-tenders.json",
+    "capture_sha256": "d0b72cff36da6d185996f34094675db05b14c909a0c272d1fe891b18ad4248f7",
+    "captured_at": "2026-12-15T09:20:00-05:00",
+    "approved_at": "2026-12-15T09:20:00-05:00",
+    "stage_as_of": "2026-12-15",
+    "reviewer": "ComIntel operator-authorized issuer-list and solicitation review; release subject to CI",
+    "rights_basis": "Independent factual summary of publicly listed federal procurement with original source links; no redistribution of solicitation or private notification.",
+    "rights_url": "https://www.canada.ca/en/transparency/terms.html",
+    "reviewed_claims": {
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-387-2651855",
+      "source_project_id": "ESC-2627-143 / cb-387-2651855",
+      "address": "Room 4110, K.W. Neatby Building 20, 960 Carling Avenue, Ottawa",
+      "scope": "Construction of a collections consolidation unit in room 4110. Original solicitation specifies a mandatory site visit, security requirements, bid security and subcontractor listing. Architectural, mechanical and electrical documents are listed in the tender package; detailed quantities are not verified.",
+      "source_date": "2026-12-14",
+      "date_basis": "Original solicitation November 19; CanadaBuys December 14 amendment listing and December 15 alert report revised January closing.",
+      "stage": "Public construction tender; mandatory site-visit eligibility must be confirmed",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    "metrics_reviewed": {
+      "project_value_cad": null,
+      "project_value_basis": null,
+      "construction_cost_estimate_cad": null,
+      "construction_cost_basis": null,
+      "project_area_sqft_min": null,
+      "project_area_basis": null,
+      "building_area_sqm": null,
+      "building_area_basis": null,
+      "design_capacity_lpd": null,
+      "design_capacity_basis": null,
+      "equipment_quantity_summary": null,
+      "procurement_value_status": "Advertised public solicitation. Award, contract value and separate downstream supplier packages not verified.",
+      "dwelling_units": null,
+      "commercial_area_sqm": null
+    },
+    "verification_limitation": "The original mandatory site visit was November 26. Confirm whether later amendments permit additional bidders to qualify; do not assume the revised closing reopens the site-visit requirement."
   }
 }
