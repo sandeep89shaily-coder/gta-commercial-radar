@@ -857,6 +857,15 @@
       "record_digests": {
         "canadabuys:WS6022137611-Doc6022201254": "ef9e3d162541704561d041b83341bf5474cfc88b542f725fa8a1c96a184625f2"
       }
+    },
+    {
+      "snapshot": "release-2026-12-15-ottawa-federal-tenders",
+      "archive_approved_on": "2026-12-15",
+      "archive_reviewer": "Operator-authorized source-reviewed public tender release",
+      "record_digests": {
+        "canadabuys:WS5940349738-Doc5940371210": "9258b3c5aeb47be5f9d7dadc871e01530303146c88b4d224d633f95d0e4026a4",
+        "canadabuys:cb-387-2651855": "3ce6481e6230ca5dfa752c1e4338f0b16d142b6bd2bae564ff364e5360230e94"
+      }
     }
   ],
   "revoked_record_ids": []
