@@ -1,0 +1,115 @@
+{
+  "reviewed_on": "2026-12-15",
+  "scope": "Ontario employer-level commercial change intelligence; no applicant data, no paid subscription, no presumed access or republication permission",
+  "status": "PROVIDER_ACCESS_REVIEW_ONLY",
+  "automated_sources_approved": 0,
+  "providers": [
+    {
+      "id": "job_bank_xml",
+      "name": "Canada Job Bank outgoing XML feed",
+      "priority": 1,
+      "access_status": "REQUEST_REQUIRED",
+      "evidence_urls": [
+        "https://www.jobbank.gc.ca/reseau",
+        "https://www.on.jobbank.gc.ca/network"
+      ],
+      "finding": "Job Bank advertises an outgoing XML feed through a request process intended for job boards. ComIntel's commercial intelligence use is different from ordinary job advertising; eligibility and permitted internal use must be confirmed with ESDC.",
+      "next_action": "Request feed eligibility for Ontario employer-level commercial analysis, storage of minimal factual fields, change tracking, factual derived summaries and source links. Request terms, costs, limits and correction handling. Do not submit an application asserting ComIntel is a job board."
+    },
+    {
+      "id": "job_bank_open_data",
+      "name": "Canada Job Bank monthly open data",
+      "priority": 5,
+      "access_status": "OPEN_LICENCE_SCOPE_IDENTIFIED_SCHEMA_REVIEW_PENDING",
+      "evidence_urls": [
+        "https://open.canada.ca/data/dataset/ea639e28-c0fc-48bf-b5dd-b8899bd43072",
+        "https://open.canada.ca/en/open-government-licence-canada/",
+        "https://canquery.com/resources/271cca4e-ddd6-44b1-a6a1-c105f6a2afa2"
+      ],
+      "finding": "Official catalogue lists November 2026 data; commercial reuse under OGL Canada is subject to attribution and exclusions. October schema mirror contains posting date, city, province, NOC, NAICS and vacancy counts, not employer names or source job URLs. Official file bytes not obtained during this review.",
+      "next_action": "Use only as monthly geographic/sector demand context after validating official file header. Never construct employer identities or daily job changes from this dataset."
+    },
+    {
+      "id": "jazzhr",
+      "name": "JazzHR employer boards",
+      "priority": 2,
+      "access_status": "EMPLOYER_OR_PROVIDER_APPROVAL_PENDING",
+      "evidence_urls": [
+        "https://info.jazzhr.com/Integration_Partner_Application.html",
+        "https://www.jazzhr.com/job-seekers",
+        "https://marketplace.jazzhr.com/providers/indeed/"
+      ],
+      "employer_candidates": [
+        {
+          "name": "Can Art Aluminum",
+          "url": "https://canartaluminumextrusion.applytojob.com/"
+        },
+        {
+          "name": "TWD",
+          "url": "https://twd.applytojob.com/apply"
+        }
+      ],
+      "finding": "Existing endpoint register records two employer-linked JazzHR boards with Ontario listings. Provider offers integration partner route; no approved feed or commercial collection permission established.",
+      "next_action": "Ask provider or employer for authorized public-posting metadata feed and written scope for internal commercial research. No authenticated candidate records or application data."
+    },
+    {
+      "id": "lever",
+      "name": "Lever public Postings API and employer XML feed",
+      "priority": 3,
+      "access_status": "DOCUMENTED_INTERFACE_EMPLOYER_SCOPE_PENDING",
+      "evidence_urls": [
+        "https://hire.lever.co/developer/support",
+        "https://github.com/lever/postings-api",
+        "https://help.lever.co/s/article/Generating-and-using-API-credentials",
+        "https://hire.lever.co/developer/usecases"
+      ],
+      "finding": "Provider documents public posting endpoints and an employer-generated XML feed for partners. Existing JSON adapter is not proof of authorized commercial use for specific employers.",
+      "next_action": "Prefer employer-authorized partner XML feed or documented permission to use JSON metadata for ComIntel. Review employer identity, location, allowed frequency and permitted derivatives."
+    },
+    {
+      "id": "greenhouse",
+      "name": "Greenhouse Job Board API",
+      "priority": 4,
+      "access_status": "DOCUMENTED_INTERFACE_COMMERCIAL_SCOPE_PENDING",
+      "evidence_urls": [
+        "https://support.greenhouse.io/hc/en-us/articles/10568627186203-Greenhouse-API-overview",
+        "https://docs.greenhouse.io/job-board.html"
+      ],
+      "finding": "Provider describes the public job-board interface for employer career sites. The existing JSON adapter is available in draft; no blanket third-party commercial intelligence licence established.",
+      "next_action": "Confirm employer board ownership and applicable permitted-use terms before automatic collection. Restrict to published job metadata, no applicant records or submissions."
+    },
+    {
+      "id": "pressstream",
+      "name": "PressStream corporate announcements",
+      "priority": 1,
+      "access_status": "PARTNER_TERMS_CONFIRMATION_PENDING",
+      "evidence_urls": [
+        "https://pressstream.ca/Syndication",
+        "https://pressstream.ca/SyndicationAPI",
+        "https://pressstream.ca/Terms",
+        "https://pressstream.ca/Publishers"
+      ],
+      "finding": "Public publisher-facing syndication routes advertise RSS/JSON access for aggregators. Prior pilot reported 5/5 metadata records. No recurring commercial use scope or rate allowance confirmed.",
+      "next_action": "Seek explicit confirmation of no-cost recurring metadata access, retained factual summaries, attribution, paid-product usage if relevant, limits and takedown requirements."
+    },
+    {
+      "id": "lmia_quarterly",
+      "name": "ESDC positive LMIA employer list",
+      "priority": 6,
+      "access_status": "HISTORICAL_DATASET_REVIEW_PENDING",
+      "evidence_urls": [
+        "https://open.canada.ca/data/en/dataset/90fed587-1364-4f33-a9ee-208181dc0b97",
+        "https://open.canada.ca/data/en/dataset/90fed587-1364-4f33-a9ee-208181dc0b97/resource/2b94f80d-fa27-4d2e-9b90-6f67fe69bf50"
+      ],
+      "finding": "Latest catalogue period located April–June 2026; published October 30, 2026. Not live recruitment data. Positive LMIA is an administrative decision, not evidence of an actual hire, active vacancy, expansion or procurement.",
+      "next_action": "Only consider exact existing Ontario business identity matching as historical internal context after official XLSX schema and licence validation; exclude individuals and unrelated employers. No publication of applicant data or automatic project creation."
+    }
+  ],
+  "constraints": [
+    "Do not enable source from this review file. Approval must be explicitly evidenced per endpoint in the separate local source registry.",
+    "No Alberta or other provinces; Ontario location must be explicit.",
+    "No paid service signup, credentials, or external outreach made by this review.",
+    "Recruitment observations are hypotheses, not open procurement; preserve source dates and observed dates separately.",
+    "Open government aggregate data, named employer feed, and ATS interface are distinct sources."
+  ]
+}
