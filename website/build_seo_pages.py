@@ -119,6 +119,36 @@ PROJECT_SEARCH_COPY = {
     "industries/battery-storage.html": (
         "Ontario Battery Storage Projects — Grid-Scale BESS Research",
         "Track Ontario battery energy storage projects, documented capacity, grid connections and construction milestones. Supplier awards and open bids require verification."),
+    "projects/af8a582fca96ac8e35144153.html": (
+        "Trillium Guideway Partners — Ontario Line Contract Award",
+        "Ontario Line elevated guideway and stations: Trillium Guideway Partners, Acciona, Amico and WSP. Review awarded scope and downstream procurement status."),
+    "projects/7b32e9c4cec05f8383c260a9.html": (
+        "Vianode Via TWO — St. Thomas Synthetic Graphite Plant",
+        "Follow Vianode Via TWO in St. Thomas, phased graphite production capacity and documented construction milestones. Supplier packages require verification."),
+    "projects/ce5e4fad537bfe1144b45740.html": (
+        "Hitachi Construction Truck Manufacturing — Guelph Fleet Project",
+        "Explore Hitachi Guelph haul-truck manufacturing for the Troilus fleet, documented production scope and equipment sourcing. No building expansion confirmed."),
+    "projects/95ba6c44eecdc0d07d63f99e.html": (
+        "Hydro One Waasigan Transmission Line — Phase 1",
+        "Follow Waasigan Phase 1 energization and First Nations equity participation in Northwestern Ontario. Later construction and supplier scope require verification."),
+    "projects/a26cb2f6b085a3d06f3487e9.html": (
+        "NCC Ottawa Bridge Rehabilitation — Contractor Prequalification",
+        "Review National Capital Commission qualification for two Ottawa bridges, original solicitation and eligibility. This is not a construction contract award."),
+    "projects/72ca39868da16d2ccfdc481b.html": (
+        "Hamilton LRT Package 2 — Stops, Rail and Systems",
+        "Track Hamilton LRT Package 2 planning, stations, rail and systems. Distinguish future procurement from the separately awarded civil and utility package."),
+    "projects/f5adaddd4279e40dee210075.html": (
+        "Twin Equipment Ottawa — Manufacturing Expansion and Acquisition",
+        "Review Twin Equipment's Ottawa facility investment and Clearspring acquisition. Equipment orders and expansion installation schedule remain unconfirmed."),
+    "projects/f85499744de629e855ed6f8e.html": (
+        "BWXT Cambridge Nuclear Manufacturing Expansion",
+        "Follow BWXT's completed Cambridge expansion, Pickering steam generator work and AP1000 qualification. No new supplier package has been verified."),
+    "projects/4d6f83c56a05ab34839eb742.html": (
+        "Castlebrook Fan-Coil Replacement — Peel Region Tender",
+        "Review the Castlebrook apartment fan-coil replacement solicitation in Mississauga. Confirm quantities, eligibility and current deadline at the issuer portal."),
+    "projects/c947812d954c778fc52f660c.html": (
+        "Milhaus SRG — 5180 Ninth Line Mississauga Rental Development",
+        "Follow the announced Mississauga rental development at 5180 Ninth Line, planned construction and potential trade relevance. Verify actual tender status."),
 }
 
 
