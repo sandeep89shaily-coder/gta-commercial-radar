@@ -5,16 +5,16 @@
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 170,
-    "consolidated_register": 401,
+    "added_project_identities": 175,
+    "consolidated_register": 406,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 401,
+    "projects_with_linked_public_records": 406,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 464,
+    "unique_public_records": 470,
     "dispositions": {
       "linked_existing_project": 232,
-      "procurement_record_not_counted": 59,
-      "new_project_identity": 170,
+      "procurement_record_not_counted": 60,
+      "new_project_identity": 175,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -3629,6 +3629,51 @@
       "public_record_ids": [
         "lifecycle:LC-401"
       ]
+    },
+    {
+      "id": "LC-402",
+      "name": "Wasauksing Maple Products production and storage expansion",
+      "location": "Wasauksing First Nation",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-402"
+      ]
+    },
+    {
+      "id": "LC-403",
+      "name": "Matawa food preservation and storage capacity project",
+      "location": "Thunder Bay region",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-403"
+      ]
+    },
+    {
+      "id": "LC-404",
+      "name": "Grand Council Treaty 3 — regional food hub development planning",
+      "location": "Treaty 3 territory",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-404"
+      ]
+    },
+    {
+      "id": "LC-405",
+      "name": "Regional Food Processing Innovation Fund — Southern Ontario modernization intake",
+      "location": "Southern Ontario",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-405"
+      ]
+    },
+    {
+      "id": "LC-406",
+      "name": "Total Metals — Ewart Township early exploration drilling authorization",
+      "location": "Kenora District",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-406"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -5911,6 +5956,36 @@
       "basis": "Public procurement solicitation, not a new capital-project identity."
     },
     "simcoe-tender:2026-093": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Public procurement solicitation, not a new capital-project identity."
+    },
+    "lifecycle:LC-402": {
+      "status": "new_project_identity",
+      "project_id": "LC-402",
+      "basis": "Distinct recipient, program or exploration site; accessible production feed and lifecycle register checked."
+    },
+    "lifecycle:LC-403": {
+      "status": "new_project_identity",
+      "project_id": "LC-403",
+      "basis": "Distinct recipient, program or exploration site; accessible production feed and lifecycle register checked."
+    },
+    "lifecycle:LC-404": {
+      "status": "new_project_identity",
+      "project_id": "LC-404",
+      "basis": "Distinct recipient, program or exploration site; accessible production feed and lifecycle register checked."
+    },
+    "lifecycle:LC-405": {
+      "status": "new_project_identity",
+      "project_id": "LC-405",
+      "basis": "Distinct recipient, program or exploration site; accessible production feed and lifecycle register checked."
+    },
+    "lifecycle:LC-406": {
+      "status": "new_project_identity",
+      "project_id": "LC-406",
+      "basis": "Distinct recipient, program or exploration site; accessible production feed and lifecycle register checked."
+    },
+    "ontario-tender:tender_22336": {
       "status": "procurement_record_not_counted",
       "project_id": null,
       "basis": "Public procurement solicitation, not a new capital-project identity."
