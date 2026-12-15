@@ -905,6 +905,19 @@
         "tdsb-tender:dj27-103t": "e5a10ea15d0526d713bea0e3f890c33e8069bc3da3fa31ac6bc22743751af846",
         "simcoe-tender:2026-093": "aed8c9ceb2b51037eae6f363b4720f5d6c559779b49b9d5aa06fd4b03b8aa765"
       }
+    },
+    {
+      "snapshot": "release-2026-12-15-50-recent-records",
+      "archive_approved_on": "2026-12-15",
+      "archive_reviewer": "Operator-authorized dated source review",
+      "record_digests": {
+        "lifecycle:LC-402": "44b9c4ad2a88035a1cd1f3d0d84d10516d0b4743335dadd278aaf361e55191c6",
+        "lifecycle:LC-403": "12263f676499dbb0843c49d57a66b13d9584a9fdb425fe2c0f76c522f89c3be2",
+        "lifecycle:LC-404": "1ba1ea23521f376f3543d8c3151b9b13c76f440a6e506f1266bc793145922485",
+        "lifecycle:LC-405": "176937188aec8ac5359625153b33ceecbd5f37f7bc293b8a04a81002b3297f44",
+        "lifecycle:LC-406": "f8c1a6dc9cc6a45943daf05ba21f3cc44a3135731942d8f23107b782ea48352c",
+        "ontario-tender:tender_22336": "a5e12cce65f26b1558f17c1bf3b4d6ec37484b189c7238baf0e54dad04c84782"
+      }
     }
   ],
   "revoked_record_ids": []
