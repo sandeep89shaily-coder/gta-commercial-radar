@@ -194,6 +194,23 @@ def run(results, registry, fetcher=fetch):
                         else "REVIEW_ONLY")
     atomic(state_path, state)
     atomic(results / "COMPANY_CHANGE_REPORT.json", report)
+    # The daily archive includes this deliberately limited summary, never the
+    # registry, raw source URLs, job texts, exceptions or prior snapshot state.
+    atomic(results / "GTA_RADAR_COMPANY_CHANGE_STATUS.json", {
+        "observed_utc": report["observed_utc"],
+        "status": report["status"],
+        "registered_employers": report["registered_employers"],
+        "registered_sources": report["registered_sources"],
+        "verified_employers": report["verified_employers"],
+        "source_status_counts": {
+            label: sum(item["status"] == label for item in report["sources"])
+            for label in sorted({item["status"] for item in report["sources"]})
+        },
+        "signal_count": len(report["signals"]),
+        "cross_lane_candidate_count": len(report["cross_lane_candidates"]),
+        "publication": "REVIEW_ONLY",
+        "paid_ai": False,
+    })
     return report
 
 def main():
