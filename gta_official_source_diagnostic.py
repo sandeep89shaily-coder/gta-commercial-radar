@@ -44,11 +44,12 @@ def inspect(data,kind,truncated=False):
         return {"status":"SERVICE_METADATA_OBSERVED","layers":[{"id":v["id"],"name":v["name"]} for v in obj["layers"]],"max_record_count":obj.get("maxRecordCount")}
     if not text.strip():raise ValueError("Empty dictionary")
     return {"status":"DICTIONARY_OBSERVED","dictionary_text":text}
-def run(output,fetcher=fetch):
+def run(output,fetcher=fetch,*,source_names=None):
     out=Path(output).resolve()
     if out.is_relative_to(ROOT/"website"):raise ValueError("Private diagnostic only")
     rows={}
-    for name,(url,kind) in SOURCES.items():
+    selected = SOURCES if source_names is None else {name: SOURCES[name] for name in source_names}
+    for name,(url,kind) in selected.items():
         try:
             data,truncated,final=fetcher(url,kind)
             rows[name]={"url":url,"final_url":final,**inspect(data,kind,truncated)}
