@@ -27,7 +27,18 @@ PINNED_ISSUERS = {
     "CGI": {"cik_str":1061574,"title":"CGI Inc"},
     "AECOM": {"cik_str":868857,"title":"AECOM"},
     "PSTG": {"cik_str":1474432,"title":"Everpure Inc"},
+    # Verified same legal issuer; SEC 8-K dated Jan 26, 2026 (AXL -> DCH).
+    "AXL": {"cik_str":1062231,"title":"Dauch Corporation"},
+    "DCH": {"cik_str":1062231,"title":"Dauch Corporation"},
+    "CDE": {"cik_str":215466,"title":"Coeur Mining, Inc."},
+    "AG": {"cik_str":1308648,"title":"First Majestic Silver Corp."},
+    "QXO": {"cik_str":1236275,"title":"QXO, Inc."},
 }
+def historical_issuer_review():
+    path = Path(__file__).resolve().parent / "config/sec_historical_issuer_review.json"
+    review = json.loads(path.read_text(encoding="utf-8"))
+    return {**review["historical_acquisitions"], **review.get("historical_non_acquisitions", {})}
+
 def resolve_issuer(ticker, index):
     pinned=PINNED_ISSUERS.get(ticker)
     current=index.get(ticker)
@@ -236,7 +247,23 @@ def run(root,agent,tickers,days):
         save_json(root/"GTA_RADAR_CORPORATE_STATUS.json",{"run_utc":now,"status":"FAILED","error":str(exc),"publication":"REVIEW_ONLY"})
         return 1
     by_ticker={v["ticker"].upper():v for v in index.values()}
+    historical = historical_issuer_review()
+    retired = []
+    canadian_source_holds = []
+    requested = set(tickers)
     for ticker in dict.fromkeys(tickers):
+        if ticker == "WSP":
+            unresolved.append(ticker)
+            canadian_source_holds.append({"ticker": ticker, "issuer": "WSP Global Inc.", "source_url": "https://www.wsp.com/en-gl/investors/reports-and-filings", "status": "SEC_IDENTITY_NOT_VERIFIED_CANADIAN_SOURCE_REVIEW"})
+            continue
+        if ticker in historical:
+            info = historical[ticker]
+            # Do not attribute a parent filing to the former subsidiary or a reused symbol.
+            retired.append(dict(info, ticker=ticker,
+                successor_requested=bool(info.get("successor_ticker") in requested),
+                historical_filings_require_separate_review=dt.date.fromisoformat(info["closed_on"]) >= cutoff,
+                qualification="HISTORICAL_IDENTITY_NOT_CURRENT_ISSUER"))
+            continue
         try:
             issuer=resolve_issuer(ticker,by_ticker)
         except ValueError as exc:
@@ -315,10 +342,10 @@ def run(root,agent,tickers,days):
         tmp.replace(path)
     write("GTA_RADAR_CORPORATE_REVIEW_QUEUE.csv",signals.values())
     write("GTA_RADAR_CORPORATE_NEW_SIGNALS.csv",fresh)
-    status={"run_utc":now,"cutoff":str(cutoff),"resolved_issuers":len(issuers),"requested_tickers":len(set(tickers)),"unresolved_tickers":unresolved,"completed_accessions":checked,"new_documents_checked":documents_checked,"new_exhibits_checked":exhibits_checked,"unsupported_exhibits":unsupported,"new_candidate_signals":len(fresh),"cumulative_candidate_signals":len(signals),"errors":errors,"status":"ACCESS_HOLD" if hold else ("PARTIAL" if errors or unresolved or unsupported else "PASSED"),"publication":"REVIEW_ONLY","coverage":"Primary documents and local HTML/text/PDF EX-99/10/96 exhibits; PDF extraction is bounded and has no OCR; no historical archive coverage; keyword signals are not verified projects."}
+    status={"run_utc":now,"cutoff":str(cutoff),"resolved_issuers":len(issuers),"requested_tickers":len(set(tickers)),"unresolved_tickers":unresolved,"historical_issuer_review":retired,"historical_issuer_count":len(retired),"canadian_source_holds":canadian_source_holds,"completed_accessions":checked,"new_documents_checked":documents_checked,"new_exhibits_checked":exhibits_checked,"unsupported_exhibits":unsupported,"new_candidate_signals":len(fresh),"cumulative_candidate_signals":len(signals),"errors":errors,"status":"ACCESS_HOLD" if hold else ("PARTIAL" if errors or unresolved or unsupported or any(not r["successor_requested"] or r["historical_filings_require_separate_review"] for r in retired) else "PASSED"),"publication":"REVIEW_ONLY","coverage":"Primary documents and local HTML/text/PDF EX-99/10/96 exhibits; PDF extraction is bounded and has no OCR; no historical archive coverage; keyword signals are not verified projects."}
     save_json(root/"GTA_RADAR_CORPORATE_STATUS.json",status)
     print(json.dumps(status,indent=2))
-    return 1 if errors or unresolved or unsupported else 0
+    return 1 if hold or errors or unresolved or unsupported or any(not r["successor_requested"] or r["historical_filings_require_separate_review"] for r in retired) else 0
 def self_test():
     assert list(extract("<p>We plan expansion of our Ontario battery plant.</p>"))
     assert not list(extract("<p>Ontario registered office</p><p>Expansion of factory in Texas</p>"))

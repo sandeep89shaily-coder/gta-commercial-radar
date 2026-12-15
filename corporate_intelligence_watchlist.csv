@@ -458,3 +458,7 @@ MINE,mining_metals,SEC_CIK_VERIFIED,UNVERIFIED,Confirm Ontario asset or project 
 ELBM,mining_metals,SEC_CIK_VERIFIED,UNVERIFIED,Confirm Ontario asset or project and current disclosure before publication
 DNN,mining_metals,SEC_CIK_VERIFIED,UNVERIFIED,Confirm Ontario asset or project and current disclosure before publication
 MUX,mining_metals,SEC_CIK_VERIFIED,UNVERIFIED,Confirm Ontario asset or project and current disclosure before publication
+DCH,automotive_transport_equipment,CANDIDATE,UNVERIFIED,Source-reviewed issuer identity; verify Ontario project nexus separately
+CDE,mining_metals,CANDIDATE,UNVERIFIED,Source-reviewed issuer identity; verify Ontario project nexus separately
+AG,mining_metals,CANDIDATE,UNVERIFIED,Source-reviewed issuer identity; verify Ontario project nexus separately
+QXO,logistics_construction_real_estate,CANDIDATE,UNVERIFIED,Source-reviewed issuer identity; verify Ontario project nexus separately

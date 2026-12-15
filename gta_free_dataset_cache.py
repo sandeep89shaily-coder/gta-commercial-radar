@@ -6,6 +6,7 @@ No scraping, API keys, paid services, or automatic publication.
 from __future__ import annotations
 import argparse,csv,datetime as dt,hashlib,json,shutil,time
 from pathlib import Path
+from http.client import HTTPException, IncompleteRead
 from urllib.error import HTTPError
 from urllib.parse import urlsplit
 from urllib.request import Request,build_opener,HTTPRedirectHandler
@@ -34,6 +35,23 @@ def check_header(path):
         header=next(csv.reader(f),[])
         if not REQUIRED.issubset(header):raise ValueError("Official CSV schema mismatch")
         if not next(csv.reader(f),[]):raise ValueError("Empty CSV")
+def check_chunked_csv(path):
+    # HTTP chunk framing establishes transport completion, not publisher completeness.
+    # A second bounded-memory structural pass rejects malformed or incomplete rows.
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        reader = csv.reader(f, strict=True)
+        header = next(reader, [])
+        if not REQUIRED.issubset(header) or len(set(header)) != len(header):
+            raise ValueError("Official CSV schema mismatch")
+        count = 0
+        for row in reader:
+            if len(row) != len(header):
+                raise ValueError("CSV row width mismatch")
+            count += 1
+        if not count:
+            raise ValueError("Empty CSV")
+        return count
+
 def refresh(cache,*,now=None,opener=None,max_bytes=MAX_BYTES):
     now=now or dt.datetime.now(dt.timezone.utc)
     root=Path(cache).resolve()
@@ -71,9 +89,17 @@ def refresh(cache,*,now=None,opener=None,max_bytes=MAX_BYTES):
             if not approved(resp.geturl()):raise ValueError("Unapproved download destination")
             if getattr(resp,"status",200)!=200:raise ValueError("Unexpected HTTP status")
             length=resp.headers.get("Content-Length")
-            if not length or not length.isdigit():raise ValueError("Content-Length required for snapshot completeness")
-            expected=int(length)
-            if not 0<expected<=max_bytes:raise ValueError("Download exceeds allowed size")
+            transfer = str(resp.headers.get("Transfer-Encoding", "")).strip().lower()
+            if transfer == "chunked" and not length and getattr(resp, "chunked", False) is True:
+                expected = None
+                transfer_basis = "HTTP_CHUNKED_FRAMING"
+            else:
+                if transfer or not length or not length.isdigit():
+                    raise ValueError("Content-Length required for snapshot completeness")
+                expected = int(length)
+                if not 0 < expected <= max_bytes:
+                    raise ValueError("Download exceeds allowed size")
+                transfer_basis = "CONTENT_LENGTH"
             if resp.headers.get("Content-Encoding","identity").lower()!="identity":raise ValueError("Unexpected content encoding")
             digest=hashlib.sha256();count=0;started=time.monotonic()
             with part.open("wb") as out:
@@ -81,17 +107,21 @@ def refresh(cache,*,now=None,opener=None,max_bytes=MAX_BYTES):
                     block=resp.read(CHUNK)
                     if not block:break
                     count+=len(block)
-                    if count>expected or time.monotonic()-started>7200:raise ValueError("Download bounds exceeded")
+                    if count > max_bytes or (expected is not None and count > expected) or time.monotonic()-started>7200:raise ValueError("Download bounds exceeded")
                     digest.update(block);out.write(block)
-            if count!=expected:raise ValueError("Incomplete response")
-            check_header(part)
+            if expected is not None and count != expected:raise ValueError("Incomplete response")
+            rows_checked = None
+            if expected is None:
+                rows_checked = check_chunked_csv(part)
+            else:
+                check_header(part)
             # Replace only after length and header checks; no assumption that
             # a valid snapshot proves publisher completeness or new awards.
-            updated={"source_url":URL,"bytes":count,"sha256":digest.hexdigest(),"etag":resp.headers.get("ETag"),"last_modified":resp.headers.get("Last-Modified"),"downloaded_utc":now.isoformat(),"last_validated_utc":now.isoformat(),"last_attempt_utc":now.isoformat()}
+            updated={"source_url":URL,"bytes":count,"sha256":digest.hexdigest(),"etag":resp.headers.get("ETag"),"last_modified":resp.headers.get("Last-Modified"),"downloaded_utc":now.isoformat(),"last_validated_utc":now.isoformat(),"last_attempt_utc":now.isoformat(),"transfer_basis":transfer_basis,"structural_rows_checked":rows_checked}
             part.replace(target)
             save(meta,updated)
-            return result("DOWNLOADED_SCHEMA_HEADER_VALIDATED",cache_available=True,bytes=count,sha256=updated["sha256"])
-    except (OSError,ValueError,UnicodeError,csv.Error) as exc:
+            return result("DOWNLOADED_SCHEMA_HEADER_VALIDATED",cache_available=True,bytes=count,sha256=updated["sha256"],transfer_basis=transfer_basis,structural_rows_checked=rows_checked)
+    except (OSError,ValueError,UnicodeError,csv.Error,HTTPException) as exc:
         # Report a finite diagnostic code; never export raw exceptions or URLs with secrets.
         known = {
             "Unapproved redirect destination": "UNAPPROVED_REDIRECT",
@@ -104,8 +134,9 @@ def refresh(cache,*,now=None,opener=None,max_bytes=MAX_BYTES):
             "Incomplete response": "INCOMPLETE_RESPONSE",
             "Official CSV schema mismatch": "SCHEMA_MISMATCH",
             "Empty CSV": "EMPTY_CSV",
+            "CSV row width mismatch": "SCHEMA_ROW_WIDTH_MISMATCH",
         }
-        reason = known.get(str(exc), "HTTP_ERROR" if isinstance(exc, HTTPError) else "UNCLASSIFIED")
+        reason = known.get(str(exc), "HTTP_ERROR" if isinstance(exc, HTTPError) else "INCOMPLETE_RESPONSE" if isinstance(exc, IncompleteRead) else "UNCLASSIFIED")
         return result("DOWNLOAD_HELD",error_type=type(exc).__name__,error_reason=reason,
                       **({"http_status": exc.code} if isinstance(exc, HTTPError) else {}))
     finally:

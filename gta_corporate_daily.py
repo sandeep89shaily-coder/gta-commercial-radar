@@ -37,7 +37,7 @@ def run_daily(results, *, day=None):
     try:
         rc=collect(root,agent,tickers,LOOKBACK)
         status=json.loads((root/"GTA_RADAR_CORPORATE_STATUS.json").read_text(encoding="utf-8"))
-        summary.update(collection_performed_this_run=True,collector_status=status.get("status"),collector_return_code=rc,new_candidate_signals=status.get("new_candidate_signals",0),resolved_issuers=status.get("resolved_issuers"),unresolved_tickers=status.get("unresolved_tickers",[]),full_scan_completed=status.get("status")=="PASSED")
+        summary.update(collection_performed_this_run=True,collector_status=status.get("status"),collector_return_code=rc,new_candidate_signals=status.get("new_candidate_signals",0),resolved_issuers=status.get("resolved_issuers"),unresolved_tickers=status.get("unresolved_tickers",[]),historical_issuer_review=status.get("historical_issuer_review",[]),historical_issuer_count=status.get("historical_issuer_count",0),full_scan_completed=status.get("status")=="PASSED")
         # On failed source access do not misrepresent older evidence as current.
         if status.get("status") not in {"PASSED","PARTIAL"}:
             summary["status"]="COLLECTION_HELD"
