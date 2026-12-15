@@ -108,15 +108,25 @@ def hiring_delta(old, body):
     if not isinstance(data, dict) or not isinstance(data.get("jobs"), list):
         raise ValueError("EXPECTED_JOBS_ARRAY")
     jobs = {}
-    # Approved normalized feeds must supply explicit province and stable id.
+    seen = set()
+    # Validate the complete snapshot before advancing the previous baseline.
+    # Duplicate IDs across provinces are ambiguous, not competing observations.
     for row in data["jobs"]:
-        if not isinstance(row, dict) or not row.get("id") or not row.get("title") or not row.get("province"):
+        if (not isinstance(row, dict) or
+                not isinstance(row.get("id"), (str, int)) or isinstance(row.get("id"), bool) or
+                not str(row["id"]).strip() or
+                not isinstance(row.get("title"), str) or not row["title"].strip() or
+                not isinstance(row.get("province"), str) or not row["province"].strip()):
             raise ValueError("INVALID_JOB_RECORD")
+        key = str(row["id"]).strip()
+        if key in seen:
+            raise ValueError("DUPLICATE_NORMALIZED_JOB_ID")
+        seen.add(key)
         if row["province"] != "ON":
             continue
         job = {"title":norm(row["title"]), "city":norm(row.get("city","")),
                "url":norm(row.get("url","")), "published":norm(row.get("published",""))}
-        jobs[str(row["id"])] = job
+        jobs[key] = job
     if old is None:
         return jobs, [], "BASELINE"
     changes = []
