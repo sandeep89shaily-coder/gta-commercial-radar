@@ -27,7 +27,13 @@ def context_candidates(row):
     # A Metrolinx project can use network context, but not imply the exact line.
     if re.search(r"\b(?:metrolinx|go transit)\b", owner) or re.search(r"\b(?:go transit|go expansion|go rail|go station|go train)\b", title):
         candidates.append("go-rail-context")
-    for city in ("toronto", "brampton", "mississauga"):
+    if re.search(r"\b(?:hospital|patient care tower|healthcare facility)\b", title):
+        candidates.append("hospital-context")
+    if re.search(r"\b(?:highway (?:\d+|construction|widening|rehabilitation|interchange)|road widening|highway interchange)\b", title):
+        candidates.append("highway-context")
+    if re.search(r"\b(?:electrical substation|transformer station|power substation|hydro substation|substation expansion|substation upgrade)\b", title):
+        candidates.append("substation-context")
+    for city in ("toronto", "brampton", "mississauga", "hamilton", "ottawa", "london"):
         if re.match(r"^(?:city of " + city + r"|" + city + r" city council)(?:$|[\s,/—–-])", owner):
             candidates.append(city + "-city-hall")
     return candidates
@@ -38,7 +44,7 @@ def photo_choice(identity, out, row=None):
         return None
     exact = PHOTOS.get(ALIASES.get(identity, identity))
     candidates = [(exact, "project / facility context")] if exact else []
-    candidates += [(CONTEXT_PHOTOS[key], "representative context") for key in context_candidates(row)]
+    candidates += [(CONTEXT_PHOTOS[key], "representative context") for key in context_candidates(row) if key in CONTEXT_PHOTOS]
     for item, kind in candidates:
         path = "project-images/" + item["name"] + ".jpg"
         if (Path(out) / path).is_file():
@@ -73,7 +79,7 @@ def photo_markup(identity, out, row=None):
             + e(item["source"], quote=True) + '" rel="noopener noreferrer">'
             + e(item["credit"]) + '</a> · <a href="' + e(item["license"], quote=True)
             + '" rel="noopener noreferrer">' + e(item["license_label"])
-            + '</a> · Wikimedia Commons thumbnail (resized).</figcaption></figure>')
+            + '</a> · Wikimedia Commons; image may be resized.</figcaption></figure>')
 
 
 def fetch_photos(out):
