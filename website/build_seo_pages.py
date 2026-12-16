@@ -169,12 +169,13 @@ def page(path, title, description, body, crumbs, extra=None):
     if extra:
         data.append(extra)
     ld = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
+    briefing_assets = '<link rel="stylesheet" href="/research-briefing.css"><script defer src="/research-briefing.js"></script>' if path == "project-lifecycles.html" else ""
     return f"""<!doctype html>
 <html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)} | ComIntel</title><meta name="description" content="{esc(description)}"><link rel="canonical" href="{esc(BASE+path)}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{esc(BASE+path)}"><meta property="og:type" content="website">
 <link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/premium.css"><link rel="stylesheet" href="/seo.css">
-<script type="application/ld+json">{ld}</script><script src="/analytics.js" defer></script></head><body><a class="skip-link" href="#main">Skip to content</a>
+<script type="application/ld+json">{ld}</script><script src="/analytics.js" defer></script>{briefing_assets}</head><body><a class="skip-link" href="#main">Skip to content</a>
 <header class="seo-header"><div class="wrap seo-nav">{link("", "COMINTEL.")}<nav aria-label="Main navigation">{link("opportunities.html","Live opportunities")} {link("project-lifecycles.html","Project lifecycles")} {link("research.html","Industries and cities")} {link("request-sample.html","Request sample")}</nav></div></header>
 <main id="main" class="wrap seo-main"><nav class="seo-crumbs" aria-label="Breadcrumb">{" / ".join(link(p,n) for p,n in crumbs[:-1])} / {esc(crumbs[-1][1])}</nav>{body}</main>
 <footer class="seo-footer"><div class="wrap">ComIntel · Ontario commercial and industrial research. Public evidence does not guarantee open supplier packages. {link("","Home")} · {link("opportunities.html","Live procurement feed")}</div></footer></body></html>"""
@@ -669,6 +670,9 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
         if isinstance(lat,(int,float)) and isinstance(lon,(int,float)) and 41 <= lat <= 57 and -96 <= lon <= -74 and precision in {"address","site_vicinity","municipality"}:
             coord = f' data-lat="{lat}" data-lon="{lon}" data-precision="{esc(precision)}"'
         href = BASE + project_path(r)
+        export_context = " — ".join(str(x) for x in ([f"CAD {v:,.0f}", basis] if v is not None else []) if x)
+        export_context = " | ".join(x for x in (export_context, r.get("procurement_value_status") or "") if x)
+        export_attrs = f' data-financial-context="{esc(export_context)}" data-source-url="{esc(r["source_url"])}"'
         pid = public_ids.get(r["id"], "")
         event = publication_events.get(r["id"])
         freshness = (f' data-publication-kind="{esc(event["kind"])}" data-publication-at="{esc(event["published_at"])}"' if event else "")
@@ -679,7 +683,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
         detail_link = (f'<p class="lc-change"><strong>Detailed investigation {esc(dossier["id"])}:</strong> {esc(dossier["summary"])} <a href="/{esc(dossier["path"])}">Read detailed research</a></p>' if dossier else "")
         search = " ".join([pid] + [str(r.get(k,"")) for k in ("company","title","city","scope","equipment_quantity_summary","supplier_follow_up","address")] + ([dossier["id"], dossier["markdown"]] if dossier else []))
         return (f'<article class="lc-card" data-kind="published"{detailed_attr} data-project-id="{esc(pid)}" data-industry="{esc(lifecycle_industry(r))}" data-location="{esc(r["city"])}" data-stage="{esc(lifecycle_stage(r))}"'
-                f' data-date="{esc(r["source_date"])}" data-name="{esc(r["company"])}" data-value="{v if v is not None else -1}" data-supplier="{esc("|".join(tags))}" data-commercial="{esc(commercial)}" data-contact="{"route" if has_contact else ""}" data-search="{esc(search)}" data-href="{esc(href)}"{coord}{freshness}>'
+                f' data-date="{esc(r["source_date"])}" data-name="{esc(r["company"])}" data-value="{v if v is not None else -1}" data-supplier="{esc("|".join(tags))}" data-commercial="{esc(commercial)}" data-contact="{"route" if has_contact else ""}" data-search="{esc(search)}" data-href="{esc(href)}"{coord}{freshness}{export_attrs}>'
                 f'<div class="lc-card-top"><time datetime="{esc(r["source_date"])}" title="Source milestone date">Source: {esc(r["source_date"])}</time><span class="lc-chip">{esc(lifecycle_stage(r))}</span></div>'
                 f'<h3>{link(project_path(r),r["company"])}</h3><p class="lc-card-title">{esc(r["title"])}</p>'
                 + photo +
@@ -719,6 +723,9 @@ def generate(out, today=None):
     out.mkdir(parents=True, exist_ok=True)
     dashboard_asset = Path(__file__).resolve().parent / "lifecycle-dashboard.js"
     (out / dashboard_asset.name).write_bytes(dashboard_asset.read_bytes())
+    for name in ("research-briefing.js", "research-briefing.css"):
+        asset = dashboard_asset.with_name(name)
+        (out / name).write_bytes(asset.read_bytes())
     urls = ["", "opportunities.html"]
     def write(path, title, desc, body, crumbs):
         target=out/path
