@@ -974,6 +974,46 @@ def services_body():
             + inquiry_cta())
 
 
+def render_homepage_snapshot(out, current_rows, lifecycle_rows, dossiers, master_stats, today):
+    """Assemble a dated, crawlable initial view from exactly the approved public corpus."""
+    path = out / "index.html"
+    if not path.is_file():
+        return
+    page_html = path.read_text(encoding="utf-8")
+    count_anchor = '<!-- PUBLIC RESEARCH COUNTS -->'
+    initial_anchor = '<!-- INITIAL APPROVED RECORDS -->'
+    # Older fixtures and downstream users can generate the research pages independently.
+    if count_anchor not in page_html and initial_anchor not in page_html:
+        return
+    if page_html.count(count_anchor) != 1 or page_html.count(initial_anchor) != 1:
+        raise ValueError("Homepage snapshot placeholders missing or duplicated")
+    published = len(lifecycle_items(lifecycle_rows)) + len(dossiers)
+    counts = [
+        (master_stats[0], "Registered project identities") if master_stats is not None else None,
+        (published, "Published lifecycle research records"),
+        (len(dossiers), "Detailed investigations"),
+    ]
+    metrics = '<div class="home-research-stats" aria-label="Published research coverage">' + "".join(
+        '<div><strong>' + str(n) + '</strong><span>' + esc(label) + '</span></div>'
+        for n, label in (x for x in counts if x is not None)) + '</div>'
+    metrics += '<p class="home-snapshot-note">Research coverage as assembled on ' + esc(today.isoformat()) + ' (Ontario date). These are not counts of open bids.</p>'
+    selected = sorted(current_rows, key=lambda r: (r["source_date"], r["id"]), reverse=True)[:6]
+    intro = '<p class="home-snapshot-note" data-initial-research>Published procurement snapshot · ' + esc(today.isoformat()) + '. Confirm deadlines and eligibility with the issuer. Interactive filters load separately.</p>'
+    entries = []
+    for row in selected:
+        entries.append('<article class="op-card home-initial-card"><div class="op-card-content">'
+                       '<p class="op-card-city">' + esc(row["city"]) + ' · Source ' + esc(row["source_date"]) + '</p>'
+                       '<h3>' + link(project_path(row), row["title"]) + '</h3>'
+                       '<p class="op-card-scope">' + esc(row.get("stage") or "Recorded stage unconfirmed") + '</p>'
+                       + ('<p><strong>Recorded deadline:</strong> ' + esc(row["bid_deadline"]) + '</p>' if row.get("bid_deadline") else "")
+                       + '<p class="op-card-scope">' + esc(row["scope"]) + '</p>'
+                       '<p>' + evidence(row["source_url"], "Original issuer notice") + '</p></div></article>')
+    if not selected:
+        intro += '<p>No eligible procurement records in this assembled snapshot. Browse project lifecycles for earlier-stage research.</p>'
+    path.write_text(page_html.replace(count_anchor, metrics).replace(initial_anchor, intro + "".join(entries)), encoding="utf-8")
+    print(f"Homepage snapshot: {len(selected)} initial procurement briefs; {published} published lifecycle research records.")
+
+
 def generate(out, today=None):
     validate_publication()
     today = today or dt.datetime.now(ZoneInfo("America/Toronto")).date()
@@ -1106,6 +1146,7 @@ def generate(out, today=None):
     (out / "lifecycle-publication-events.json").write_text(json.dumps(list(publication_events.values()), ensure_ascii=False), encoding="utf-8")
     # Curated linked dossiers are released independently of the live tender feed.
     dossiers = load_dossiers(linked_root=ROOT, today=today)
+    render_homepage_snapshot(out, rows, lifecycle_rows, dossiers, master_stats, today)
     iaac_existing_updates = load_existing_updates(ROOT, today)
     if any(key.startswith("lifecycle:") and key not in {r["id"] for r in lifecycle_items(lifecycle_rows)} for key in iaac_existing_updates):
         raise ValueError("IAAC update references an unknown lifecycle brief")
