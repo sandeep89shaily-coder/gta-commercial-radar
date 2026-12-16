@@ -177,7 +177,7 @@ def page(path, title, description, body, crumbs, extra=None):
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{esc(BASE+path)}"><meta property="og:type" content="website">
 <link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/premium.css"><link rel="stylesheet" href="/seo.css">
 <script type="application/ld+json">{ld}</script><script src="/analytics.js" defer></script>{briefing_assets}</head><body><a class="skip-link" href="#main">Skip to content</a>
-<header class="seo-header"><div class="wrap seo-nav">{link("", "COMINTEL.")}<nav aria-label="Main navigation">{link("opportunities.html","Live opportunities")} {link("project-lifecycles.html","Project lifecycles")} {link("research.html","Industries and cities")} {link("request-sample.html","Request sample")}</nav></div></header>
+<header class="seo-header"><div class="wrap seo-nav">{link("", "COMINTEL.")}<nav aria-label="Main navigation">{link("opportunities.html","Live opportunities")} {link("project-lifecycles.html","Project lifecycles")} {link("research.html","Industries and cities")} {link("organizations.html","Company research")} {link("request-sample.html","Request sample")}</nav></div></header>
 <main id="main" class="wrap seo-main"><nav class="seo-crumbs" aria-label="Breadcrumb">{" / ".join(link(p,n) for p,n in crumbs[:-1])} / {esc(crumbs[-1][1])}</nav>{body}</main>
 <footer class="seo-footer"><div class="wrap">ComIntel · Ontario commercial and industrial research. Public evidence does not guarantee open supplier packages. {link("","Home")} · {link("opportunities.html","Live procurement feed")}</div></footer></body></html>"""
 
@@ -893,6 +893,56 @@ def market_hub(rows, historical_rows):
     )
 
 
+def organization_directory(rows, active_ids, release_ids):
+    """Public brief labels, not a legal-entity register or asserted buyer list."""
+    groups = {}
+    seen = set()
+    unknown = {"unknown", "not confirmed", "tenant/operator not confirmed", "not identified", "not disclosed", "none", "n/a"}
+    for row in rows:
+        name = " ".join(str(row.get("company") or "").split())
+        if not name or name.casefold() in unknown or row["id"] in seen:
+            continue
+        seen.add(row["id"])
+        # Preserve exact compound names and legal suffixes; do not infer aliases or split parties.
+        groups.setdefault(name, []).append(row)
+    rendered = []
+    for name, records in sorted(groups.items(), key=lambda item: (item[0].casefold(), item[0])):
+        records.sort(key=lambda row: (row["source_date"], row["id"]), reverse=True)
+        cities = sorted({row["city"] for row in records if row.get("city")}, key=str.casefold)
+        current = sum(row["id"] in active_ids for row in records)
+        items = []
+        for row in records:
+            roles = contact_roles(row, release_ids)
+            route = ""
+            if roles:
+                route = ('<p><strong>Described inquiry role:</strong> ' + esc("; ".join(roles))
+                         + ' · ' + evidence(row.get("contact_source_url"), "Public contact source")
+                         + '. Buyer authority not established.</p>')
+            follow = row.get("supplier_follow_up") if row["id"] in release_ids else ""
+            status = "Current board selection — confirm status" if row["id"] in active_ids else "Historical / lifecycle research — confirm status"
+            items.append('<li class="org-record"><h3>' + link(project_path(row), row["title"]) + '</h3>'
+                         '<p>' + esc(row["city"]) + ' · Source ' + esc(row["source_date"]) + '</p>'
+                         '<p><strong>Recorded stage:</strong> ' + esc(row.get("stage") or "Not established") + '</p>'
+                         '<p class="lc-note">' + esc(status) + '</p>' + route
+                         + ('<p><strong>Supplier follow-up:</strong> ' + esc(follow) + '</p>' if follow else "")
+                         + '<p>' + evidence(row["source_url"], "Original project evidence") + '</p></li>')
+        rendered.append('<details class="org-group"><summary><strong>' + esc(name) + '</strong>'
+                        '<span>' + esc(str(len(records)) + " dated brief(s) · " + str(current) + " in current board selection") + '</span>'
+                        '<small>' + esc("; ".join(cities)) + '</small></summary><ul class="org-records">' + "".join(items) + '</ul></details>')
+    return ('<p class="seo-eyebrow">SOURCE-LINKED ORGANIZATION RESEARCH</p>'
+            '<h1>Ontario company and public buyer research</h1>'
+            '<p class="seo-lead">Find organizations named in published project research and follow their recorded investments, procurement notices and milestones.</p>'
+            '<p class="seo-notice">Names are taken from the approved project briefs. A label may name several parties, a regulator, a consultant or an applicant. '
+            'These are not reconciled legal identities or verified buyers. Current-board counts are not open-tender counts. Dates describe source evidence, not current purchasing authority.</p>'
+            '<p><strong>' + str(len(groups)) + '</strong> distinct published organization labels · <strong>' + str(len(seen)) + '</strong> associated dated briefs.</p>'
+            '<div id="org-search-wrap" hidden><label for="org-search">Search organization, project, municipality or recorded role</label>'
+            '<input id="org-search" type="search" placeholder="e.g. Metrolinx, pumps, Brampton" autocomplete="off">'
+            '<p id="org-results" role="status" aria-live="polite"></p></div>'
+            '<div id="org-groups">' + "".join(rendered) + '</div>'
+            '<p>' + link("opportunities.html", "Check the current procurement board") + ' · ' + link("project-lifecycles.html", "Explore project lifecycles") + '</p>'
+            '<script defer src="/organization-directory.js"></script>')
+
+
 def generate(out, today=None):
     validate_publication()
     today = today or dt.datetime.now(ZoneInfo("America/Toronto")).date()
@@ -906,7 +956,7 @@ def generate(out, today=None):
     write_photo_map(archive_rows, out)
     dashboard_asset = Path(__file__).resolve().parent / "lifecycle-dashboard.js"
     (out / dashboard_asset.name).write_bytes(dashboard_asset.read_bytes())
-    for name in ("research-briefing.js", "research-briefing.css"):
+    for name in ("research-briefing.js", "research-briefing.css", "organization-directory.js"):
         asset = dashboard_asset.with_name(name)
         (out / name).write_bytes(asset.read_bytes())
     urls = ["", "opportunities.html"]
@@ -948,7 +998,7 @@ def generate(out, today=None):
         source_html="".join('<li><a href="'+esc(url)+'" rel="noopener noreferrer">'+esc(label)+'</a></li>' for label,url in sources)
         body='<p class="seo-eyebrow">COMINTEL RESEARCH GUIDE</p><h1>'+esc(title)+'</h1><p class="seo-lead">'+esc(description)+'</p>'+sections_html+'<h2>Official references</h2><ul>'+source_html+'</ul><h2>Related research guides</h2><ul class="seo-links">'+guide_links+'</ul><p>'+link("opportunities.html","Browse current Ontario opportunities")+'</p>'
         write(path,title,description,body,[("","Home"),("research.html","Research directory"),(path,title)])
-    hub = '<p class="seo-eyebrow">AI-ASSISTED ONTARIO PROJECT INTELLIGENCE</p><h1>Ontario industrial and commercial project directory</h1><p class="seo-lead">ComIntel uses AI-assisted research and human source review to organize Ontario factory expansions, industrial construction, commercial developments and infrastructure projects. Compare source-linked milestones, project stage, and possible supplier relevance; verify current status with the original authority before acting.</p><h2>Find industrial projects and procurement signals</h2><p>Use this industrial project list to identify factory expansions, facility upgrades and infrastructure investments across Southern Ontario. Browse by city or industry below, then review individual project records for source dates, documented scope and next steps.</p><p>' + link("opportunities.html","Browse current Ontario opportunities") + ' · ' + link("project-lifecycles.html","Track project lifecycles") + '</p><h2>How AI-assisted project research works</h2><p>We connect available planning, investment, regulatory and procurement records to help make project lifecycles easier to follow. AI-supported analysis is not proof of an award, buyer, opening date or purchasing package. We distinguish documented facts from hypotheses and unresolved questions.</p><h2>Explore project lifecycles</h2><p>Review named investments, project stages, available public business contacts and documented equipment requirements. Potential supplier needs are not confirmed open contracts.</p><p>' + link("project-lifecycles.html","Browse Ontario project lifecycles") + ' · ' + link("request-sample.html","Request a sample report") + '</p>' + market_hub(rows, historical_rows) + '<h2 id="research-guides">Practical supplier research guides</h2><ul class="seo-links">'+guide_links+'</ul><h2 id="current-research">Current approved project briefs</h2>'+cards(rows)
+    hub = '<p class="seo-eyebrow">AI-ASSISTED ONTARIO PROJECT INTELLIGENCE</p><h1>Ontario industrial and commercial project directory</h1><p class="seo-lead">ComIntel uses AI-assisted research and human source review to organize Ontario factory expansions, industrial construction, commercial developments and infrastructure projects. Compare source-linked milestones, project stage, and possible supplier relevance; verify current status with the original authority before acting.</p><h2>Find industrial projects and procurement signals</h2><p>Use this industrial project list to identify factory expansions, facility upgrades and infrastructure investments across Southern Ontario. Browse by city or industry below, then review individual project records for source dates, documented scope and next steps.</p><p>' + link("opportunities.html","Browse current Ontario opportunities") + ' · ' + link("project-lifecycles.html","Track project lifecycles") + ' · ' + link("organizations.html","Research companies and public organizations") + '</p><h2>How AI-assisted project research works</h2><p>We connect available planning, investment, regulatory and procurement records to help make project lifecycles easier to follow. AI-supported analysis is not proof of an award, buyer, opening date or purchasing package. We distinguish documented facts from hypotheses and unresolved questions.</p><h2>Explore project lifecycles</h2><p>Review named investments, project stages, available public business contacts and documented equipment requirements. Potential supplier needs are not confirmed open contracts.</p><p>' + link("project-lifecycles.html","Browse Ontario project lifecycles") + ' · ' + link("request-sample.html","Request a sample report") + '</p>' + market_hub(rows, historical_rows) + '<h2 id="research-guides">Practical supplier research guides</h2><ul class="seo-links">'+guide_links+'</ul><h2 id="current-research">Current approved project briefs</h2>'+cards(rows)
     hub += '<h2>Historical project research</h2><p>' + link("project-archive.html","Browse the dated project archive") + '</p>'
     write("research.html","Ontario Industrial & Commercial Project Directory","Find Ontario industrial construction, factory expansions and infrastructure projects. Browse source-linked project stages, locations and supplier research.",hub,[("","Home"),("research.html","Research directory")])
     for key,(title,audience,guide,terms) in SECTORS.items():
@@ -993,6 +1043,7 @@ def generate(out, today=None):
     write("project-archive.html","Ontario industrial and commercial project research archive","Browse historical, source-linked Ontario industrial and commercial project intelligence. Archived research does not indicate open bids or current buying activity.",archive_body,[("","Home"),("research.html","Research directory"),("project-archive.html","Project archive")])
     release_ids = {r["id"] for r in feed["records"]}
     lifecycle_contact_ids = release_ids | LIFECYCLE_ARCHIVE_CONTACT_IDS
+    write("organizations.html", "Ontario Company and Public Buyer Research", "Explore organizations named in Ontario commercial and industrial project briefs, recorded milestones, original sources and published inquiry roles.", organization_directory(archive_rows, active_ids, lifecycle_contact_ids), [("", "Home"), ("research.html", "Research directory"), ("organizations.html", "Organization research")])
     # Apply the existing editorial map corrections only to exact record/site matches.
     # A stale override or an explicit unmapped decision never produces a pin.
     override_file = ROOT / "data/opportunity-map-overrides.json"
