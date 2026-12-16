@@ -11,9 +11,19 @@ sys.path.insert(0, str(ROOT))
 from sample_intelligence import generate_sample, SAMPLE_IDS, REPORT, CSV, safe_cell
 
 
+def sample_rows():
+    # Use the retained original release snapshots, not the rotating live feed.
+    archive = ROOT.parent / "editorial/project_archive"
+    result = []
+    for snapshot in ("release-2026-12-15-current-day-industrial-infrastructure",
+                     "release-2026-12-15-mining-and-recent-tenders"):
+        result.extend(json.loads((archive / snapshot / "opportunities.json").read_text(encoding="utf-8-sig"))["records"])
+    return result
+
+
 class SampleIntelligenceTests(unittest.TestCase):
     def test_production_examples_and_disclosures(self):
-        rows = json.loads((ROOT / "data/opportunities.json").read_text(encoding="utf-8"))["records"]
+        rows = sample_rows()
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp)
             card = generate_sample(rows, out, lambda r: "projects/" + r["id"].split(":")[-1] + ".html", set(SAMPLE_IDS))
@@ -32,7 +42,7 @@ class SampleIntelligenceTests(unittest.TestCase):
             self.assertEqual(safe_cell("  @formula"), "'  @formula")
 
     def test_reject_unapproved_and_protect_nonpublic_contacts(self):
-        rows = json.loads((ROOT / "data/opportunities.json").read_text(encoding="utf-8"))["records"]
+        rows = sample_rows()
         row = next(r for r in rows if r["id"] == SAMPLE_IDS[0])
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp)
