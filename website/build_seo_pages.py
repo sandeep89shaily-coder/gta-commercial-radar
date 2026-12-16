@@ -171,13 +171,15 @@ def page(path, title, description, body, crumbs, extra=None):
         data.append(extra)
     ld = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
     briefing_assets = '<link rel="stylesheet" href="/research-briefing.css"><script defer src="/research-briefing.js"></script>' if path == "project-lifecycles.html" else ""
+    nav_items = (("opportunities.html", "Live opportunities"), ("project-lifecycles.html", "Project lifecycles"), ("research.html", "Industries and cities"), ("organizations.html", "Company research"), ("services.html", "Research services"), ("request-sample.html", "Request sample"))
+    nav_html = " ".join('<a href="' + esc(BASE + target) + '"' + (' aria-current="page"' if path == target else "") + '>' + esc(label) + "</a>" for target, label in nav_items)
     return f"""<!doctype html>
 <html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)} | ComIntel</title><meta name="description" content="{esc(description)}"><link rel="canonical" href="{esc(BASE+path)}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{esc(BASE+path)}"><meta property="og:type" content="website">
 <link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/premium.css"><link rel="stylesheet" href="/seo.css">
 <script type="application/ld+json">{ld}</script><script src="/analytics.js" defer></script>{briefing_assets}</head><body><a class="skip-link" href="#main">Skip to content</a>
-<header class="seo-header"><div class="wrap seo-nav">{link("", "COMINTEL.")}<nav aria-label="Main navigation">{link("opportunities.html","Live opportunities")} {link("project-lifecycles.html","Project lifecycles")} {link("research.html","Industries and cities")} {link("organizations.html","Company research")} {link("services.html","Research services")} {link("request-sample.html","Request sample")}</nav></div></header>
+<header class="seo-header"><div class="wrap seo-nav">{link("", "COMINTEL.")}<nav aria-label="Main navigation">{nav_html}</nav></div></header>
 <main id="main" class="wrap seo-main"><nav class="seo-crumbs" aria-label="Breadcrumb">{" / ".join(link(p,n) for p,n in crumbs[:-1])} / {esc(crumbs[-1][1])}</nav>{body}</main>
 <footer class="seo-footer"><div class="wrap">ComIntel · Ontario commercial and industrial research. Public evidence does not guarantee open supplier packages. {link("","Home")} · {link("opportunities.html","Live procurement feed")} · {link("about.html","About ComIntel")} · {link("services.html","Research services")}</div></footer></body></html>"""
 
