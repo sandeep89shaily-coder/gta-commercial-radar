@@ -412,6 +412,56 @@ def supplier_status(row):
     return "Monitor / verify purchasing"
 
 
+# Research classifications are secondary signals, not open procurement claims.
+COMMERCIAL_TOPICS = (
+    "Supplier qualification route", "Subcontracting research", "Maintenance prospect",
+    "Closed / awarded package research",
+)
+CONTACT_ROLES = (
+    "Procurement channel", "Supplier registration portal", "Contractor inquiry",
+    "General corporate / proponent inquiry", "Planning / regulatory information",
+    "Program / funding information", "Unclassified public inquiry",
+)
+
+
+def contact_roles(row, release_ids):
+    # Never derive a public contact from unreleased evidence or from project scope.
+    if row.get("id") not in release_ids or not row.get("contact_source_url") or not row.get("public_contact"):
+        return []
+    contact = str(row["public_contact"]).casefold()
+    roles = []
+    # Classify positive role descriptions; exclude disclaimers about missing authority.
+    if re.search(r"\b(?:supplier registration|vendor registration|supplier portal|vendor portal)\b", contact):
+        roles.append("Supplier registration portal")
+    if re.search(r"\b(?:township procurement|municipal procurement|county procurement|board procurement|contract specialist|contracting authority through|procurement via|procurement through|procurement portal|procurement department|purchasing department)\b", contact):
+        roles.append("Procurement channel")
+    if re.search(r"\b(?:prime contractor|general contractor|construction manager)\s+(?:contact|enquir|inquir|office|portal)", contact):
+        roles.append("Contractor inquiry")
+    if re.search(r"\b(?:corporate (?:enquir|inquir|contact|channel)|proponent (?:business address|office|corporate contact)|business development (?:officer|partnership)|vp business development|president and ceo)\b", contact):
+        roles.append("General corporate / proponent inquiry")
+    if re.search(r"\b(?:planning agent|planning officer|planning department|ministry consultation contact|permit enquiries|approval enquiries|regulator)\b", contact):
+        roles.append("Planning / regulatory information")
+    if re.search(r"\b(?:program information|program enquiry|program inquiry|funding information|application and information.session|agricultural information contact centre)\b", contact):
+        roles.append("Program / funding information")
+    return roles or ["Unclassified public inquiry"]
+
+
+def commercial_topics(row, release_ids):
+    result = [supplier_status(row)]
+    roles = contact_roles(row, release_ids)
+    stage = str(row.get("stage") or "").casefold()
+    if "Supplier registration portal" in roles:
+        result.append("Supplier qualification route")
+    # Only affirmative stage wording, not speculative future packages in follow-up text.
+    if re.search(r"\b(?:prime contractor (?:appointed|selected|awarded|identified)|prime contract awarded|general contractor (?:appointed|selected|awarded))\b", stage) and not re.search(r"\b(?:unverified|not (?:confirmed|verified|appointed|selected)|pending)\b", stage):
+        result.append("Subcontracting research")
+    if re.search(r"\b(?:maintenance|overhaul|refurbishment|rehabilitation|inspection)\b", stage) and not re.search(r"\b(?:completed|cancelled|not (?:confirmed|verified)|unverified)\b", stage):
+        result.append("Maintenance prospect")
+    if supplier_status(row) == "Award mentioned — verify scope" or re.search(r"\b(?:already contracted|contract already awarded|tender closed|award confirmed|contractor already appointed)\b", stage):
+        result.append("Closed / awarded package research")
+    return result
+
+
 def supplier_tag_markup(tags):
     return ('<p class="lc-supplier-label">Topics mentioned in research:</p>'
             '<div class="lc-supplier-tags">' + "".join('<span>' + esc(tag) + '</span>' for tag in tags) + '</div>') if tags else ""
@@ -545,6 +595,8 @@ def supplier_summary(r, contact_ids):
 
 def lifecycle_profile(r, release_ids, publication_event=None, photo=""):
     contact = lifecycle_contact(r, release_ids)
+    roles = contact_roles(r, release_ids)
+    topics = commercial_topics(r, release_ids)
     follow = r.get("supplier_follow_up") or "Verify the next project milestone and procurement route."
     tags = supplier_tags(" ".join(str(r.get(k) or "") for k in
                                  ("title", "scope", "equipment_quantity_summary", "supplier_follow_up")))
@@ -563,8 +615,10 @@ def lifecycle_profile(r, release_ids, publication_event=None, photo=""):
             f'<div><span>Commercial status</span><strong>{esc(supplier_status(r))}</strong></div>'
             '<div><span>Financial context</span>' + lifecycle_financial_display(r) + '</div></div>'
             '<p class="lc-note">Research lead, not a verified open order. Check the original evidence before approaching the organization.</p>'
-            + supplier_tag_markup(tags) +
-            '<h3>Recommended supplier follow-up</h3><p>' + esc(follow) + '</p>'
+            + supplier_tag_markup(tags)
+            + (f'<p><strong>Research directions:</strong> {esc("; ".join(topics[1:]))}</p>' if len(topics) > 1 else "")
+            + '<h3>Recommended supplier follow-up</h3><p>' + esc(follow) + '</p>'
+            '<p><strong>Contact role:</strong> ' + esc("; ".join(roles) if roles else "Not verified") + '</p>'
             '<p><strong>Public inquiry route:</strong> ' + contact + '</p>'
             '<div class="lc-profile-actions">' + evidence(r["source_url"], "Open original project source") +
             '<a href="/request-sample.html">Request tailored intelligence</a>'
@@ -698,14 +752,15 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
       <label>Location<select id="lc-location">{options([r["city"] for r in items] + [r["location"] for r in tracking] + (["Ontario"] if dossiers else []),"All Ontario")}</select></label>
       <label>Stage<select id="lc-stage">{options([lifecycle_stage(r) for r in items] + (["Detailed research"] if dossiers else []) + (["Tracking / verification pending"] if tracking else []),"All stages")}</select></label>
       <label>Products &amp; services<select id="lc-supplier">{options(SUPPLIER_TERMS,"All supplier topics")}</select></label>
-      <label>Commercial status<select id="lc-commercial">{options(["Early-stage research","Award mentioned — verify scope","Monitor / verify purchasing","Detailed research — verify purchasing","Tracking only"],"All commercial statuses")}</select></label>
+      <label>Commercial status<select id="lc-commercial">{options(["Early-stage research","Award mentioned — verify scope","Monitor / verify purchasing","Detailed research — verify purchasing","Tracking only"] + list(COMMERCIAL_TOPICS),"All commercial statuses")}</select></label>
       <label>Publication recency<select id="lc-recency"><option value="">Any publication date</option><option value="7">Published in last 7 days</option><option value="30">Published in last 30 days</option></select></label>
       <label>Contact availability<select id="lc-contact"><option value="">Any contact status</option><option value="route">Public inquiry route on file</option></select></label>
+      <label>Contact role<select id="lc-contact-role">{options(CONTACT_ROLES,"All contact roles")}</select></label>
       <label>Regional market<select id="lc-region"><option value="">All Ontario</option><option value="ggh">Greater Golden Horseshoe</option></select></label>
       <label>Reported project-scale amount<select id="lc-investment"><option value="">Any disclosed or unknown amount</option><option value="under1">Under CAD 1 million</option><option value="1to10">CAD 1–under 10 million</option><option value="10to100">CAD 10–under 100 million</option><option value="100to1000">CAD 100–under 1 billion</option><option value="over1000">CAD 1 billion and above</option><option value="unranked">No rankable project-scale amount</option></select></label>
       <label>Research depth<select id="lc-depth"><option value="">All research levels</option><option value="detailed">Detailed investigation</option><option value="brief">Published brief only</option><option value="tracking">Tracking only</option></select></label></div>
       <p class="lc-note">Regional matching uses identified municipalities in the provincial <a href="https://www.ontario.ca/document/size-and-location-urban-growth-centres-greater-golden-horseshoe/introduction">GGH geography</a>; ambiguous locations are excluded from the regional filter. Amount ranges exclude funding, financing and contract-only disclosures from ranking where their basis identifies them; figures may be conditional estimates, not available supplier spend.</p>
-      <p class="lc-note">Supplier topics match terms mentioned in published research, including historical or awarded work. They are not confirmed requirements. Recency uses recorded publication events, not source dates. For open bids, use the <a href="/opportunities.html">procurement board</a>.</p>
+      <p class="lc-note">Supplier topics match terms mentioned in published research, including historical or awarded work. They are not confirmed requirements. Recency uses recorded publication events, not source dates. Commercial topics indicate research directions, not unawarded packages. Contact roles are based on published descriptions; none guarantees buyer authority. For open and restricted tenders, use the <a href="/opportunities.html">procurement board</a>.</p>
       <div class="lc-toolbar"><p id="lc-count" aria-live="polite">{published_document_count} published research records · {len(dossiers)} with detailed research · {len(items) + len(standalone_dossiers)} published directory entries · {len(tracking)} tracking-only entries</p>
       <label>Sort <select id="lc-sort"><option value="recent">Latest updates first</option><option value="value">Highest reported value</option><option value="name">Company A–Z</option></select></label>
       <div class="lc-view" role="group" aria-label="Display view"><button type="button" data-view="grid" aria-pressed="true">Grid</button><button type="button" data-view="list" aria-pressed="false">List</button><button type="button" data-view="map" aria-pressed="false">Map</button></div>
@@ -724,6 +779,8 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
         financial = lifecycle_financial_display(r)
         photo = photo_markup(r["id"], photo_root)
         commercial = supplier_status(r)
+        topics = commercial_topics(r, release_ids)
+        roles = contact_roles(r, release_ids)
         tags = supplier_tags(" ".join(str(r.get(k) or "") for k in ("title","scope","equipment_quantity_summary","supplier_follow_up")))
         contact = lifecycle_contact(r, release_ids)
         has_contact = bool(r["id"] in release_ids and r.get("contact_source_url") and r.get("public_contact"))
@@ -746,13 +803,16 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
         detail_link = (f'<p class="lc-change"><strong>Detailed investigation {esc(dossier["id"])}:</strong> {esc(dossier["summary"])} <a href="/{esc(dossier["path"])}">Read detailed research</a></p>' if dossier else "")
         search = " ".join([pid] + [str(r.get(k,"")) for k in ("company","title","city","scope","equipment_quantity_summary","supplier_follow_up","address")] + ([dossier["id"], dossier["markdown"]] if dossier else []))
         return (f'<article class="lc-card" data-kind="published"{detailed_attr} data-project-id="{esc(pid)}" data-industry="{esc(lifecycle_industry(r))}" data-location="{esc(r["city"])}" data-stage="{esc(lifecycle_stage(r))}"'
-                f' data-date="{esc(r["source_date"])}" data-name="{esc(r["company"])}" data-value="{rank_value if rank_value is not None else -1}" data-market="{research_market(r["city"])}" data-supplier="{esc("|".join(tags))}" data-commercial="{esc(commercial)}" data-contact="{"route" if has_contact else ""}" data-search="{esc(search)}" data-href="{esc(href)}"{coord}{freshness}{export_attrs}>'
+                f' data-date="{esc(r["source_date"])}" data-name="{esc(r["company"])}" data-value="{rank_value if rank_value is not None else -1}" data-market="{research_market(r["city"])}" data-supplier="{esc("|".join(tags))}" data-commercial="{esc(commercial)}" data-commercial-topics="{esc("|".join(topics))}" data-contact-roles="{esc("|".join(roles))}" data-contact="{"route" if has_contact else ""}" data-search="{esc(search)}" data-href="{esc(href)}"{coord}{freshness}{export_attrs}>'
                 f'<div class="lc-card-top"><time datetime="{esc(r["source_date"])}" title="Source milestone date">Source: {esc(r["source_date"])}</time><span class="lc-chip">{esc(lifecycle_stage(r))}</span></div>'
                 f'<h3>{link(project_path(r),r["company"])}</h3><p class="lc-card-title">{esc(r["title"])}</p>'
                 + photo +
                 f'<p class="lc-location">{esc(r["city"])} · {esc(lifecycle_industry(r))}</p><p class="lc-commercial"><strong>Commercial status:</strong> {esc(commercial)}</p>{financial}'
-                + supplier_tag_markup(tags) + change + detail_link + f'<p class="lc-summary">{esc(r["scope"])}</p><p class="lc-note">{"Public inquiry route on file — buyer authority unconfirmed" if has_contact else "Contact not verified"}</p>'
-                '<details><summary>Quick details</summary>'
+                + supplier_tag_markup(tags) + change + detail_link + f'<p class="lc-summary">{esc(r["scope"])}</p>'
+                + (f'<p class="lc-commercial-extra"><strong>Research direction:</strong> {esc("; ".join(topics[1:]))}</p>' if len(topics) > 1 else "")
+                + f'<p class="lc-note"><strong>Contact role:</strong> {esc("; ".join(roles) if roles else "Not verified")}</p>'
+                + (f'<p class="lc-next-action"><strong>Next action:</strong> {esc(r["supplier_follow_up"])}</p>' if r.get("supplier_follow_up") and r["id"] in release_ids else '<p class="lc-next-action"><strong>Next action:</strong> Check the next documented milestone and procurement route.</p>')
+                + '<details><summary>Quick details</summary>'
                 f'<p><strong>Recorded stage:</strong> {esc(r.get("stage"))}</p><p><strong>Contact:</strong> {contact}</p>'
                 f'<p><strong>Next action:</strong> {esc(r.get("supplier_follow_up") or "Verify the next milestone.")}</p>'
                 + lifecycle_timeline(r) + '</details>'
@@ -771,7 +831,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
                 f'<h3>{esc(r["name"])}</h3><p class="lc-location">{esc(r["location"])}</p>'
                 '<p class="lc-note">Project identity, current status and commercial details await publication review.</p>'
                 '<details><summary>Tracking details</summary><p>This entry is part of the research register. No verified milestone, investment, contact or live procurement package is asserted here. A published brief may exist separately until identities are reconciled.</p></details></article>')
-    return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + "".join(dossier_card(r) for r in standalone_dossiers) + "".join(tracking_card(r) for r in tracking) + '</div><div class="lc-load-controls" id="lc-load-controls" hidden><button id="lc-load-more" type="button">Show more projects</button><a href="#lc-count">Back to filters</a></div></section><script defer src="/lifecycle-dashboard.js?v=20261215-incremental-display"></script>'
+    return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + "".join(dossier_card(r) for r in standalone_dossiers) + "".join(tracking_card(r) for r in tracking) + '</div><div class="lc-load-controls" id="lc-load-controls" hidden><button id="lc-load-more" type="button">Show more projects</button><a href="#lc-count">Back to filters</a></div></section><script defer src="/lifecycle-dashboard.js?v=20261215-contact-role"></script>'
 
 
 # Keep existing SEO destinations and use the same matching logic as their landing pages.

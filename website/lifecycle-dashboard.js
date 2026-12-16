@@ -74,7 +74,7 @@
   const grid = el("lc-cards");
   if (!grid) return;
   const cards = Array.from(grid.querySelectorAll(".lc-card"));
-  const inputs = ["lc-search","lc-industry","lc-location","lc-stage","lc-sort","lc-supplier","lc-commercial","lc-recency","lc-contact","lc-region","lc-investment","lc-depth"].map(el).filter(Boolean);
+  const inputs = ["lc-search","lc-industry","lc-location","lc-stage","lc-sort","lc-supplier","lc-commercial","lc-recency","lc-contact","lc-region","lc-investment","lc-depth","lc-contact-role"].map(el).filter(Boolean);
   const normalize = value => String(value || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
   const searchable = new Map(cards.map(c => [c, normalize([c.dataset.projectId,c.dataset.name,c.dataset.search,c.textContent].join(" "))]));
   const titleText = c => normalize(c.querySelector("h3")?.textContent || c.dataset.name);
@@ -231,6 +231,7 @@
     const [search,industry,location,stage,sort] = ["lc-search","lc-industry","lc-location","lc-stage","lc-sort"].map(id => el(id)?.value || "");
     const [supplier,commercial,recency,contact] = ["lc-supplier","lc-commercial","lc-recency","lc-contact"].map(id => el(id)?.value || "");
     const [market,investment,depth] = ["lc-region","lc-investment","lc-depth"].map(id => el(id)?.value || "");
+    const contactRole = el("lc-contact-role")?.value || "";
     const signature = JSON.stringify([...inputs.map(i => i.value), Boolean(el("lc-saved-only")?.checked)]);
     if (signature !== filterSignature) { displayLimit = DISPLAY_BATCH; filterSignature = signature; }
     const now = Date.now();
@@ -241,7 +242,7 @@
       const d=c.dataset;
       const publishedAt = Date.parse(d.publicationAt);
       const recentMatch = !recency || (Number.isFinite(publishedAt) && publishedAt <= now && now - publishedAt <= Number(recency)*86400000);
-      return (!el("lc-saved-only")?.checked||saved.has(profileKey(c)))&&(!industry||d.industry===industry||d.dossierIndustry===industry)&&(!location||d.location===location)&&(!stage||(stage==="Detailed research"?d.detailed==="true":d.stage===stage))&&(!supplier||(d.supplier||"").split("|").includes(supplier))&&(!commercial||d.commercial===commercial)&&(!contact||d.contact===contact)&&recentMatch&&matchesCommercialFilters(d,market,investment,depth)&&words.every(w=>searchable.get(c).includes(w));
+      return (!el("lc-saved-only")?.checked||saved.has(profileKey(c)))&&(!industry||d.industry===industry||d.dossierIndustry===industry)&&(!location||d.location===location)&&(!stage||(stage==="Detailed research"?d.detailed==="true":d.stage===stage))&&(!supplier||(d.supplier||"").split("|").includes(supplier))&&(!commercial||d.commercial===commercial||(d.commercialTopics||"").split("|").includes(commercial))&&(!contact||d.contact===contact)&&(!contactRole||(d.contactRoles||"").split("|").includes(contactRole))&&recentMatch&&matchesCommercialFilters(d,market,investment,depth)&&words.every(w=>searchable.get(c).includes(w));
     });
     const active = c => fresh(c.dataset.publicationKind,c.dataset.publicationAt,now);
     cards.forEach(c => {
