@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "scope": "Internal consolidated lifecycle identity register. No new editorial publication approvals, current procurement claims or verified website indexing. Original IDs preserved. New entries are named approved non-tender project identities; distinct-site and project-package identities are retained, not unique organizations. Procurement records without independently reconciled identity are excluded from project totals.",
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 175,
-    "consolidated_register": 406,
+    "added_project_identities": 181,
+    "consolidated_register": 412,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 406,
+    "projects_with_linked_public_records": 412,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 470,
+    "unique_public_records": 476,
     "dispositions": {
       "linked_existing_project": 232,
       "procurement_record_not_counted": 60,
-      "new_project_identity": 175,
+      "new_project_identity": 181,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -3674,6 +3674,60 @@
       "public_record_ids": [
         "lifecycle:LC-406"
       ]
+    },
+    {
+      "id": "LC-407",
+      "name": "Sonele — Markham ultrasound and medical device manufacturing expansion",
+      "location": "Markham",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "invest-ontario:sonele-markham-expansion"
+      ]
+    },
+    {
+      "id": "LC-408",
+      "name": "Halton Central Booster Pumping Station and transmission watermains",
+      "location": "Milton / Oakville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "halton-mcea:w3586a"
+      ]
+    },
+    {
+      "id": "LC-409",
+      "name": "North Aldershot reservoir and pumping station",
+      "location": "Burlington",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "halton-mcea:w3558a"
+      ]
+    },
+    {
+      "id": "LC-410",
+      "name": "Welland Ridge Road employment and industrial lands zoning",
+      "location": "Welland",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ero:026-1144"
+      ]
+    },
+    {
+      "id": "LC-411",
+      "name": "Linamar — Myant textile computing manufacturing partnership",
+      "location": "Guelph",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "linamar:2026-12-15-myant-partnership"
+      ]
+    },
+    {
+      "id": "LC-412",
+      "name": "Pinty's Oakville — Line 3 dust collector replacement with scrubber",
+      "location": "Oakville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ero:026-1152"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -5989,6 +6043,36 @@
       "status": "procurement_record_not_counted",
       "project_id": null,
       "basis": "Public procurement solicitation, not a new capital-project identity."
+    },
+    "invest-ontario:sonele-markham-expansion": {
+      "status": "new_project_identity",
+      "project_id": "LC-407",
+      "basis": "Distinct named project or industrial operation milestone; current feed, lifecycle register and source-proof register checked."
+    },
+    "halton-mcea:w3586a": {
+      "status": "new_project_identity",
+      "project_id": "LC-408",
+      "basis": "Distinct named project or industrial operation milestone; current feed, lifecycle register and source-proof register checked."
+    },
+    "halton-mcea:w3558a": {
+      "status": "new_project_identity",
+      "project_id": "LC-409",
+      "basis": "Distinct named project or industrial operation milestone; current feed, lifecycle register and source-proof register checked."
+    },
+    "ero:026-1144": {
+      "status": "new_project_identity",
+      "project_id": "LC-410",
+      "basis": "Distinct named project or industrial operation milestone; current feed, lifecycle register and source-proof register checked."
+    },
+    "linamar:2026-12-15-myant-partnership": {
+      "status": "new_project_identity",
+      "project_id": "LC-411",
+      "basis": "Distinct named project or industrial operation milestone; current feed, lifecycle register and source-proof register checked."
+    },
+    "ero:026-1152": {
+      "status": "new_project_identity",
+      "project_id": "LC-412",
+      "basis": "Distinct named project or industrial operation milestone; current feed, lifecycle register and source-proof register checked."
     }
   }
 }

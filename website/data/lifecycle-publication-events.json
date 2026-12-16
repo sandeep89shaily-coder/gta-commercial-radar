@@ -616,6 +616,62 @@
       "kind": "new",
       "published_at": "2026-12-15T18:59:37Z",
       "summary": "Exploration permit issued; mobilization and contractor status unverified"
+    },
+    {
+      "project_id": "LC-191",
+      "record_id": "lifecycle:LC-191",
+      "kind": "updated",
+      "published_at": "2026-12-16T19:01:59Z",
+      "summary": "December 16: Metso Canada preferred process plant OEM; Ausenco EPCM selected; long-lead electrical equipment evaluations complete, orders anticipated."
+    },
+    {
+      "project_id": "LC-018",
+      "record_id": "lifecycle:LC-018",
+      "kind": "updated",
+      "published_at": "2026-12-16T19:01:59Z",
+      "summary": "December 16: mechanical and electrical installation continues; commissioning proposals being evaluated and mechanical completion targeted Q2 2027."
+    },
+    {
+      "project_id": "LC-407",
+      "record_id": "invest-ontario:sonele-markham-expansion",
+      "kind": "new",
+      "published_at": "2026-12-16T19:01:59Z",
+      "summary": "December 15 announced CAD 96.7 million Markham medical device manufacturing investment."
+    },
+    {
+      "project_id": "LC-408",
+      "record_id": "halton-mcea:w3586a",
+      "kind": "new",
+      "published_at": "2026-12-16T19:01:59Z",
+      "summary": "December 15 commencement of environmental assessment for new booster station and associated transmission watermains."
+    },
+    {
+      "project_id": "LC-409",
+      "record_id": "halton-mcea:w3558a",
+      "kind": "new",
+      "published_at": "2026-12-16T19:01:59Z",
+      "summary": "December 15 commencement of North Aldershot reservoir and pumping station environmental assessment."
+    },
+    {
+      "project_id": "LC-410",
+      "record_id": "ero:026-1144",
+      "kind": "new",
+      "published_at": "2026-12-16T19:01:59Z",
+      "summary": "December 14 proposed employment and industrial zoning for Ridge Road lands."
+    },
+    {
+      "project_id": "LC-411",
+      "record_id": "linamar:2026-12-15-myant-partnership",
+      "kind": "new",
+      "published_at": "2026-12-16T14:12:20-05:00",
+      "summary": "December 15 manufacturing partnership announced; approximately 30 computerized knitting machines already installed."
+    },
+    {
+      "project_id": "LC-412",
+      "record_id": "ero:026-1152",
+      "kind": "new",
+      "published_at": "2026-12-16T14:12:20-05:00",
+      "summary": "November 6 environmental proposal for Line 3 scrubber replacement; consultation remains open December 16."
     }
   ]
 }
