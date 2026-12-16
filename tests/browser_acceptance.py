@@ -179,7 +179,7 @@ def audit_layout(browser, width, height):
             result = page.evaluate("async () => await axe.run(document, {runOnly: {type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}})")
             geometry = page.evaluate("() => ({viewport:innerWidth,scroll:document.documentElement.scrollWidth,body:document.body.scrollWidth})")
             timing = page.evaluate("() => {const n=performance.getEntriesByType('navigation')[0];return n?{domContentLoadedMs:Math.round(n.domContentLoadedEventEnd),responseEndMs:Math.round(n.responseEnd),transferBytes:n.transferSize}:{} }")
-            violations = [{"id":v["id"],"impact":v["impact"],"nodes":len(v["nodes"]),"examples":[n["target"] for n in v["nodes"][:3]]} for v in result["violations"]]
+            violations = [{"id":v["id"],"impact":v["impact"],"nodes":len(v["nodes"]),"examples":[{"target":n["target"],"failure":n.get("failureSummary","")} for n in v["nodes"][:40]]} for v in result["violations"]]
             report["diagnostics"].append({"page":path,"viewport":width,"geometry":geometry,"timing":timing,"axe":violations})
             print("AUDIT", path, width, json.dumps({"geometry":geometry,"timing":timing,"violations":violations}), flush=True)
             page.screenshot(path=str(OUT / (str(width)+"-"+(path.strip("/").replace(".html","") or "home")+".png")), full_page=False)
