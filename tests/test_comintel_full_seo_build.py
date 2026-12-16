@@ -115,6 +115,8 @@ class TestFullSeoBuild(unittest.TestCase):
                          "opportunities.js", "robots.txt", "seo.css"):
                 shutil.copy2(ROOT / "website" / name, root / name)
             seo.generate(root)
+            self.assertEqual((root / "comintel-logo.webp").read_bytes(),
+                             (ROOT / "website/comintel-logo.webp").read_bytes())
             result = audit_site(root)
             print("SEO build audit:", json.dumps(result, ensure_ascii=False))
             self.assertEqual(result["errors"], [], "\n".join(result["errors"]))

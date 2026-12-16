@@ -263,7 +263,16 @@
     byId("op-result-count").textContent = filtered.length + " of " + count + " approved records shown";
   }
   function focusMapRecord(rec) {
-    if (!state.map || !rec || !Number.isFinite(Number(rec.map_latitude)) || !Number.isFinite(Number(rec.map_longitude))) return;
+    if (!rec || !Number.isFinite(Number(rec.map_latitude)) || !Number.isFinite(Number(rec.map_longitude))) return;
+    if (!state.map || !state.mapLoaded) {
+      var fallback = byId("opportunity-map");
+      if (fallback) {
+        fallback.scrollIntoView({ behavior: "smooth", block: "center" });
+        var link = Array.from(fallback.querySelectorAll("a[data-record-id]")).find(function (a) { return a.dataset.recordId === String(rec.id); });
+        if (link) link.focus();
+      }
+      return;
+    }
     byId("opportunity-map").scrollIntoView({ behavior: "smooth", block: "center" });
     var showPopup = function () {
       var node = mapPopup(rec);
@@ -390,7 +399,7 @@
   function renderOpportunityMarkers() {
     activeMarkers.forEach(function (marker) { marker.remove(); });
     activeMarkers = [];
-    if (!state.map) { updateMapStatus(state.mapRecords, 0); return; }
+    if (!state.map) { renderMapFallback(state.mapRecords); return; }
     var features = mapGeoJson(state.mapRecords).features;
     var groups = [];
     var plotted = 0;
@@ -461,9 +470,57 @@
     }
   }
 
+  // Keep geographically qualified records usable even when external map services fail.
+  var mapRetryStarted = false;
+  function renderMapFallback(records) {
+    var node = byId("opportunity-map");
+    if (!node || state.map) return;
+    var points = mapGeoJson(records).features;
+    node.classList.add("op-map-fallback");
+    node.replaceChildren();
+    node.appendChild(textEl("h4", "", "Interactive map unavailable"));
+    node.appendChild(textEl("p", "", "Open an individual location on OpenStreetMap. Approximate coordinates are not exact project addresses."));
+    var list = textEl("ul", "op-map-location-list", "");
+    points.forEach(function (f) {
+      var rec = records.find(function (r) { return String(r.id) === f.properties.id; });
+      if (!rec) return;
+      var coords = f.geometry.coordinates;
+      var li = textEl("li", "", "");
+      var a = textEl("a", "", rec.title + " — " + rec.city);
+      a.href = "https://www.openstreetmap.org/?mlat=" + coords[1] + "&mlon=" + coords[0] + "#map=" + (f.properties.precision === "address" ? 15 : 10) + "/" + coords[1] + "/" + coords[0];
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      a.dataset.recordId = String(rec.id);
+      li.appendChild(a);
+      li.appendChild(textEl("span", "", " (" + f.properties.precision.replace("_", " ") + ")"));
+      list.appendChild(li);
+    });
+    if (points.length) node.appendChild(list);
+    else node.appendChild(textEl("p", "", "No verified map coordinates for the current selection."));
+    updateMapStatus(records, 0);
+    byId("map-count").textContent = "0";
+    byId("map-status").textContent = "Interactive map unavailable · " + points.length + " of " + records.length + " records have usable coordinates.";
+    ["map-fit", "map-fullscreen"].forEach(function (id) { var b = byId(id); if (b) b.disabled = true; });
+  }
   function initializeMap() {
     var mapNode = byId("opportunity-map");
-    if (!mapNode || !window.maplibregl) return;
+    if (!mapNode || state.map) return;
+    if (!window.maplibregl) {
+      renderMapFallback(state.mapRecords);
+      if (!mapRetryStarted) {
+        mapRetryStarted = true;
+        var css = document.createElement("link");
+        css.rel = "stylesheet"; css.href = "https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.2/dist/maplibre-gl.css";
+        document.head.appendChild(css);
+        var script = document.createElement("script");
+        script.src = "https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.2/dist/maplibre-gl.js";
+        script.onload = initializeMap;
+        document.head.appendChild(script);
+      }
+      return;
+    }
+    mapNode.classList.remove("op-map-fallback");
+    mapNode.replaceChildren();
     try {
       state.map = new maplibregl.Map({
         container: mapNode,
@@ -478,12 +535,23 @@
       });
     } catch (error) {
       console.error("Comintel map initialization:", error);
+      state.map = null;
+      renderMapFallback(state.mapRecords);
       return;
     }
     state.map.addControl(new maplibregl.NavigationControl({ visualizePitch: false, showCompass: false }), "top-right");
     state.map.addControl(new maplibregl.ScaleControl({ maxWidth: 110, unit: "metric" }), "bottom-left");
+    var mapInstance = state.map;
+    window.setTimeout(function () {
+      if (state.map !== mapInstance || state.mapLoaded) return;
+      state.map = null;
+      mapInstance.remove();
+      activeMarkers = [];
+      renderMapFallback(state.mapRecords);
+    }, 15000);
     state.map.on("load", function () {
       state.mapLoaded = true;
+      ["map-fit", "map-fullscreen"].forEach(function (id) { var b = byId(id); if (b) b.disabled = false; });
       state.map.resize();
       if (!didFit && mapGeoJson(state.mapRecords).features.length) didFit = !!fitOpportunities(0);
       renderOpportunityMarkers();
@@ -491,9 +559,10 @@
     state.map.on("moveend", renderOpportunityMarkers);
     state.map.on("resize", renderOpportunityMarkers);
     var fit = byId("map-fit");
-    if (fit) fit.addEventListener("click", function () { fitOpportunities(350); });
+    if (fit) fit.addEventListener("click", function () { if (state.mapLoaded) fitOpportunities(350); });
     var full = byId("map-fullscreen");
     if (full) full.addEventListener("click", function () {
+      if (!state.map || !state.mapLoaded) return;
       var panel = byId("op-map-panel");
       function toggleExpanded() {
         var expanded = panel.classList.toggle("op-map-expanded");

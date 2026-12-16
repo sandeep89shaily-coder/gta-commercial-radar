@@ -68,12 +68,23 @@ class WebsiteTests(unittest.TestCase):
 
     def test_homepage_ai_lifecycle_seo_metadata(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
-        self.assertIn("<title>ComIntel | AI-Powered Ontario Project Lifecycle Intelligence</title>", html)
+        self.assertIn("<title>ComIntel | AI-Powered Ontario Business Development Intelligence</title>", html)
         self.assertIn('rel="canonical" href="https://comintel.ca/"', html)
-        self.assertIn('property="og:title" content="ComIntel | AI-Powered Ontario Project Lifecycle Intelligence"', html)
+        self.assertIn('property="og:title" content="ComIntel | AI-Powered Ontario Business Development Intelligence"', html)
         self.assertIn('name="twitter:card" content="summary"', html)
         self.assertIn('"inLanguage":"en-CA"', html)
         self.assertIn('AI-assisted research and source verification', html)
+
+    def test_approved_brand_asset_is_shared(self):
+        logo = ROOT / "comintel-logo.webp"
+        self.assertTrue(logo.is_file())
+        self.assertEqual(logo.read_bytes()[:4], b"RIFF")
+        self.assertEqual(logo.read_bytes()[8:12], b"WEBP")
+        for name in ("index.html", "opportunities.html", "build_seo_pages.py"):
+            markup = (ROOT / name).read_text(encoding="utf-8")
+            self.assertIn("comintel-logo.webp", markup)
+            self.assertIn("approved-brand-image", markup)
+            self.assertIn("approved-brand-header", markup)
 
     def test_homepage_uses_shared_opportunity_feed(self):
         home = (ROOT / "index.html").read_text(encoding="utf-8")
@@ -123,11 +134,17 @@ class WebsiteTests(unittest.TestCase):
 
     def test_hero_explains_customer_product_in_plain_language(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
-        self.assertIn("Find your next business opportunity earlier", html)
-        self.assertIn("who is investing, what they may need and how to follow up", html)
+        self.assertIn("Find your next business opportunity earlier.", html)
+        self.assertIn("AI-POWERED BUSINESS DEVELOPMENT INTELLIGENCE", html)
+        self.assertLess(html.index('id="lc-home-recent"'), html.index('class="customer-routes"'))
+        self.assertIn("For contractors, suppliers, engineering consultants and industrial service providers.", html)
+        self.assertIn("Discover who is investing in Ontario, what they may need and when to approach them.", html)
         self.assertIn('id="report"', html)
         self.assertIn("View free sample and CSV downloads", html)
         self.assertIn("not confirmed open orders", html)
+        self.assertLess(html.index('id="lc-home-recent"'), html.index('class="home-board-meta"'))
+        self.assertIn('<details class="home-mobile-menu"><summary>Menu</summary>', html)
+        self.assertIn('href="#lc-home-recent">Discover business opportunities', html)
 
     def test_homepage_examples_are_real_and_source_dated(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
@@ -142,8 +159,8 @@ class WebsiteTests(unittest.TestCase):
     def test_simple_navigation_describes_delivery_and_sample(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('href="#report">What you get', html)
-        self.assertIn('href="./services.html">Research services', html)
-        self.assertIn('href="./organizations.html">Company research', html)
+        self.assertIn('href="./services.html">Custom research', html)
+        self.assertIn('href="./organizations.html">Company intelligence', html)
         self.assertIn('id="solutions"', html)
         self.assertIn('href="./request-sample.html" class="nav-button"', html)
         self.assertIn('id="coverage"', html)

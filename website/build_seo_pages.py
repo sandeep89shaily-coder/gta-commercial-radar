@@ -177,9 +177,9 @@ def page(path, title, description, body, crumbs, extra=None):
 <html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)} | ComIntel</title><meta name="description" content="{esc(description)}"><link rel="canonical" href="{esc(BASE+path)}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{esc(BASE+path)}"><meta property="og:type" content="website">
-<link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/premium.css"><link rel="stylesheet" href="/seo.css">
+<link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/premium.css?v=20261216-approved-brand"><link rel="stylesheet" href="/seo.css">
 <script type="application/ld+json">{ld}</script><script src="/analytics.js" defer></script>{briefing_assets}</head><body><a class="skip-link" href="#main">Skip to content</a>
-<header class="seo-header"><div class="wrap seo-nav">{link("", "COMINTEL.")}<nav aria-label="Main navigation">{nav_html}</nav></div></header>
+<header class="seo-header approved-brand-header"><div class="wrap seo-nav"><a href="/" aria-label="ComIntel homepage"><img class="approved-brand-image" src="/comintel-logo.webp" width="360" height="120" alt="ComIntel — Commercial Intelligence. Ontario Projects, Opportunities, Market Insights." fetchpriority="high"></a><nav aria-label="Main navigation">{nav_html}</nav></div></header>
 <main id="main" class="wrap seo-main"><nav class="seo-crumbs" aria-label="Breadcrumb">{" / ".join(link(p,n) for p,n in crumbs[:-1])} / {esc(crumbs[-1][1])}</nav>{body}</main>
 <footer class="seo-footer"><div class="wrap">ComIntel · Ontario commercial and industrial research. Public evidence does not guarantee open supplier packages. {link("","Home")} · {link("opportunities.html","Live procurement feed")} · {link("about.html","About ComIntel")} · {link("services.html","Research services")}</div></footer></body></html>"""
 
@@ -1047,7 +1047,7 @@ def generate(out, today=None):
     write_photo_map(archive_rows, out)
     dashboard_asset = Path(__file__).resolve().parent / "lifecycle-dashboard.js"
     (out / dashboard_asset.name).write_bytes(dashboard_asset.read_bytes())
-    for name in ("research-briefing.js", "research-briefing.css", "organization-directory.js"):
+    for name in ("research-briefing.js", "research-briefing.css", "organization-directory.js", "comintel-logo.webp"):
         asset = dashboard_asset.with_name(name)
         (out / name).write_bytes(asset.read_bytes())
     urls = ["", "opportunities.html"]

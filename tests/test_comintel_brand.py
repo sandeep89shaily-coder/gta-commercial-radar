@@ -18,7 +18,7 @@ class ComIntelBrandTests(unittest.TestCase):
     def test_title_and_domain_present(self):
         home=(SITE/"index.html").read_text(encoding="utf-8")
         opportunities=(SITE/"opportunities.html").read_text(encoding="utf-8")
-        self.assertIn("<title>ComIntel | AI-Powered Ontario Project Lifecycle Intelligence</title>",home)
+        self.assertIn("<title>ComIntel | AI-Powered Ontario Business Development Intelligence</title>",home)
         self.assertIn('<link rel="canonical" href="https://comintel.ca/">',home)
         self.assertIn("ComIntel.ca",opportunities)
         self.assertIn("./opportunities.html",home)

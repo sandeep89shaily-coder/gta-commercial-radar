@@ -64,5 +64,71 @@
     "caption": "Representative bridge construction — Cottrelle Boulevard, Brampton, March 2024; not the profiled worksite or a current progress photo.",
     "width": 960,
     "height": 590
+  },
+  "hamilton-city-hall": {
+    "name": "hamilton-city-hall",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Hamilton-cityhall.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hamilton-cityhall.jpg",
+    "credit": "Montrealais",
+    "license": "https://creativecommons.org/licenses/by/3.0/",
+    "license_label": "CC BY 3.0",
+    "caption": "Representative owner context — Hamilton City Hall, uploaded April 2009; not the contract worksite.",
+    "width": 896,
+    "height": 592
+  },
+  "ottawa-city-hall": {
+    "name": "ottawa-city-hall",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Ottawa_City_Hall.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ottawa_City_Hall.jpg",
+    "credit": "SimonP",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "license_label": "CC BY-SA 3.0",
+    "caption": "Representative owner context — Ottawa City Hall, January 2005; not the contract worksite.",
+    "width": 900,
+    "height": 452
+  },
+  "london-city-hall": {
+    "name": "london-city-hall",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/London_City_Hall%2C_London%2C_Ontario_%2821217490533%29.jpg/960px-London_City_Hall%2C_London%2C_Ontario_%2821217490533%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:London_City_Hall%2C_London%2C_Ontario_%2821217490533%29.jpg",
+    "credit": "Ken Lund",
+    "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "license_label": "CC BY-SA 2.0",
+    "caption": "Representative owner context — London City Hall, September 2015; not the contract worksite.",
+    "width": 960,
+    "height": 720
+  },
+  "hospital-context": {
+    "name": "hospital-context",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/TorontoGeneralHospitalTorontoOntario.JPG/960px-TorontoGeneralHospitalTorontoOntario.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:TorontoGeneralHospitalTorontoOntario.JPG",
+    "credit": "Nanomed Dreams~commonswiki (attributed on Commons)",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "license_label": "CC BY-SA 3.0",
+    "caption": "Representative hospital infrastructure — Toronto General Hospital, July 2005; not the profiled project or current work.",
+    "width": 960,
+    "height": 720
+  },
+  "highway-context": {
+    "name": "highway-context",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Ontario_Highway_407_Construction_at_Harmony_Road.JPG/960px-Ontario_Highway_407_Construction_at_Harmony_Road.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Ontario_Highway_407_Construction_at_Harmony_Road.JPG",
+    "credit": "Kelapstick",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license_label": "CC BY-SA 4.0",
+    "caption": "Representative highway infrastructure — Highway 407 construction at Harmony Road, July 2015; not the profiled project or current progress.",
+    "width": 960,
+    "height": 720
+  },
+  "substation-context": {
+    "name": "substation-context",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Toronto_Hydro_Junction_Substation.jpg/960px-Toronto_Hydro_Junction_Substation.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Toronto_Hydro_Junction_Substation.jpg",
+    "credit": "Leventio",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license_label": "CC BY-SA 4.0",
+    "caption": "Representative electrical infrastructure — Toronto Hydro Junction Substation, April 2019; not the profiled facility or new works.",
+    "width": 960,
+    "height": 720
   }
 }

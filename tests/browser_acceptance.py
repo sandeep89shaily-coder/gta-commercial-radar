@@ -65,14 +65,18 @@ def directory(page):
 
 def test_home(page):
     goto(page, "/")
-    expect(page.locator("h1")).to_contain_text("Find your next business opportunity")
+    expect(page.locator("h1")).to_contain_text("Find your next business opportunity earlier.")
+    expect(page.locator(".approved-brand-image")).to_be_visible()
+    expect(page.locator(".approved-brand-image")).to_have_js_property("naturalWidth", 360)
+    expect(page.locator("#lc-home-recent")).to_be_visible()
+    expect(page.locator(".lc-home-card").first).to_be_visible()
     expect(page.locator(".home-research-stats")).to_be_visible()
     expect(page.locator(".customer-routes a")).to_have_count(4)
     expect(page.locator(".customer-routes a[href='./organizations.html']")).to_be_visible()
 
 
 def test_fallback(browser):
-    ctx = browser.new_context(java_script_enabled=False)
+    ctx = browser.new_context(java_script_enabled=False, viewport={"width":390,"height":844})
     ctx.route("**/*", route_request)
     page = ctx.new_page()
     try:
@@ -80,6 +84,19 @@ def test_fallback(browser):
         assert page.locator("[data-initial-research]").count() == 1
         assert 0 < page.locator(".home-initial-card").count() <= 6, "No initial procurement cards"
         assert page.locator(".home-initial-card a[href*='/projects/']").count() >= 1
+        assert 0 < page.locator(".lc-home-card").count() <= 6
+        assert page.locator(".lc-home-card time").count() == page.locator(".lc-home-card").count()
+        assert page.locator(".lc-home-card").first.bounding_box()["y"] < page.viewport_size["height"], "Latest project intelligence must begin above the fold on mobile"
+        expect(page.locator(".home-mobile-menu summary")).to_be_visible()
+        expect(page.locator(".approved-brand-image")).to_be_visible()
+        expect(page.locator(".approved-brand-image")).to_have_js_property("naturalWidth", 360)
+        assert page.locator(".approved-brand-image").bounding_box()["width"] <= 210
+        expect(page.locator(".home-mobile-links")).not_to_be_visible()
+        page.locator(".home-mobile-menu summary").click()
+        expect(page.locator(".home-mobile-links")).to_be_visible()
+        expect(page.locator(".home-mobile-links a")).to_have_count(6)
+        page.locator(".home-mobile-menu summary").click()
+        expect(page.locator(".home-mobile-links")).not_to_be_visible()
     finally:
         ctx.close()
 
@@ -151,8 +168,18 @@ def test_unified_navigation(page):
     expected = ["/opportunities.html", "/project-lifecycles.html", "/research.html", "/organizations.html", "/services.html", "/request-sample.html"]
     for path in ("/", "/opportunities.html", "/project-lifecycles.html", "/research.html", "/organizations.html", "/request-sample.html"):
         goto(page, path)
+        expect(page.locator(".approved-brand-image")).to_have_js_property("naturalWidth", 360)
+        expect(page.locator(".approved-brand-header")).to_have_css("background-color", "rgb(255, 255, 255)")
         targets = page.get_by_role("navigation", name="Main navigation").locator("a").evaluate_all("links => links.map(a=>new URL(a.href).pathname)")
         assert targets == expected, f"Inconsistent primary navigation: {path} {targets}"
+
+
+def test_opportunity_map_fallback(page):
+    goto(page, "/opportunities.html")
+    expect(page.locator("#opportunity-map")).to_contain_text("Interactive map unavailable")
+    expect(page.locator("#map-status")).to_contain_text("records have usable coordinates")
+    expect(page.locator("#map-fit")).to_be_disabled()
+    expect(page.locator("#op-results")).to_have_attribute("aria-busy", "false")
 
 
 def test_company_services(page):
@@ -203,6 +230,7 @@ with sync_playwright() as p:
         ("Sample download and inquiry form", lambda: test_sample(page)),
         ("Organization search and services pages", lambda: test_company_services(page)),
         ("Unified primary navigation", lambda: test_unified_navigation(page)),
+        ("Opportunity map graceful fallback", lambda: test_opportunity_map_fallback(page)),
         ("Desktop accessibility and viewport diagnostics", lambda: audit_layout(browser,1366,900)),
         ("Mobile accessibility and viewport diagnostics", lambda: audit_layout(browser,390,844)),
     ]:
