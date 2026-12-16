@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "published_on": "2026-12-16",
+  "window_days": 5,
+  "minimum_records": 50,
+  "records": [
+    {
+      "id": "toronto-planning:26-183202-ste-10-oz",
+      "source_project_id": "26 183202 STE 10 OZ",
+      "title": "Toronto Carpet Factory — 37-storey mixed-use redevelopment proposal",
+      "company": "Hullmark / York Heritage (published project contact)",
+      "city": "Toronto",
+      "address": "70 Fraser Avenue / 1179–1189 King Street West, Liberty Village",
+      "source_url": "https://hullmark.ca/properties/toronto-carpet-factory-development",
+      "source_date": "2026-12-03",
+      "date_basis": "Developer's dated community consultation milestone; July 24 City application notice and City consultation listing independently confirm the application identity. No decision verified.",
+      "stage": "Planning and community consultation; approval and construction schedule unverified",
+      "scope": "Proposed 37-storey mixed-use development at the southeast corner of the heritage campus, including 263 residences, 168 hotel suites, ground-floor retail and a three-storey replacement building for office uses at 100 Liberty Street. Plans include a below-grade parking/loading facility, courtyard improvements and restoration of pedestrian routes. The project is a proposal, not approved construction.",
+      "first_seen": "2026-12-16",
+      "observation": "City file and developer timeline reconciled December 16; December 3 is the listed consultation milestone rather than a new December 16 application.",
+      "public_contact": "Project enquiries: info@yorkheritage.com, 416-533-3000 (developer website); City senior planner George Pantazis, George.Pantazis@toronto.ca, 416-392-3566 (planning enquiries only).",
+      "contact_source_url": "https://hullmark.ca/properties/toronto-carpet-factory-development",
+      "supplier_follow_up": "Monitor planning decisions and any design team or construction management appointments; potential future requirements include heritage restoration, building systems, hotel fit-out, commercial interiors, underground services and landscaping. Do not treat these as open packages.",
+      "procurement_value_status": "Planning-stage opportunity; no sanctioned construction cost, awarded general contractor or open supply package verified.",
+      "lane": "commercial_development",
+      "approved_for_publication": true,
+      "source_checked": true,
+      "rights_checked": true,
+      "first_publication_verified": false,
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-16",
+  "method": "Independent factual paraphrase from developer project page, original municipal application and municipal consultation notice. No protected materials reproduced.",
+  "observations": [
+    {
+      "record_id": "toronto-planning:26-183202-ste-10-oz",
+      "candidate": 3,
+      "publisher": "Hullmark / City of Toronto",
+      "source_url": "https://hullmark.ca/properties/toronto-carpet-factory-development",
+      "source_date": "2026-12-03",
+      "scope": "Proposed 37-storey mixed-use development at the southeast corner of the heritage campus, including 263 residences, 168 hotel suites, ground-floor retail and a three-storey replacement building for office uses at 100 Liberty Street. Plans include a below-grade parking/loading facility, courtyard improvements and restoration of pedestrian routes. The project is a proposal, not approved construction.",
+      "public_contact": "Project enquiries: info@yorkheritage.com, 416-533-3000 (developer website); City senior planner George Pantazis, George.Pantazis@toronto.ca, 416-392-3566 (planning enquiries only).",
+      "contact_source_url": "https://hullmark.ca/properties/toronto-carpet-factory-development",
+      "corroboration": "https://secure.toronto.ca/nm/api/individual/notice/7718.do",
+      "consultation_source": "https://haveyoursay.toronto.ca/city-planning-development-review-community-consultations/1179-1189-king-street-west",
+      "limitations": "Planning-stage opportunity; no sanctioned construction cost, awarded general contractor or open supply package verified."
+    }
+  ]
+}
