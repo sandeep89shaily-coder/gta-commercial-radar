@@ -177,9 +177,9 @@ def page(path, title, description, body, crumbs, extra=None):
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{esc(BASE+path)}"><meta property="og:type" content="website">
 <link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/premium.css"><link rel="stylesheet" href="/seo.css">
 <script type="application/ld+json">{ld}</script><script src="/analytics.js" defer></script>{briefing_assets}</head><body><a class="skip-link" href="#main">Skip to content</a>
-<header class="seo-header"><div class="wrap seo-nav">{link("", "COMINTEL.")}<nav aria-label="Main navigation">{link("opportunities.html","Live opportunities")} {link("project-lifecycles.html","Project lifecycles")} {link("research.html","Industries and cities")} {link("organizations.html","Company research")} {link("request-sample.html","Request sample")}</nav></div></header>
+<header class="seo-header"><div class="wrap seo-nav">{link("", "COMINTEL.")}<nav aria-label="Main navigation">{link("opportunities.html","Live opportunities")} {link("project-lifecycles.html","Project lifecycles")} {link("research.html","Industries and cities")} {link("organizations.html","Company research")} {link("services.html","Research services")} {link("request-sample.html","Request sample")}</nav></div></header>
 <main id="main" class="wrap seo-main"><nav class="seo-crumbs" aria-label="Breadcrumb">{" / ".join(link(p,n) for p,n in crumbs[:-1])} / {esc(crumbs[-1][1])}</nav>{body}</main>
-<footer class="seo-footer"><div class="wrap">ComIntel · Ontario commercial and industrial research. Public evidence does not guarantee open supplier packages. {link("","Home")} · {link("opportunities.html","Live procurement feed")}</div></footer></body></html>"""
+<footer class="seo-footer"><div class="wrap">ComIntel · Ontario commercial and industrial research. Public evidence does not guarantee open supplier packages. {link("","Home")} · {link("opportunities.html","Live procurement feed")} · {link("about.html","About ComIntel")} · {link("services.html","Research services")}</div></footer></body></html>"""
 
 def cards(rows):
     if not rows:
@@ -943,6 +943,37 @@ def organization_directory(rows, active_ids, release_ids):
             '<script defer src="/organization-directory.js"></script>')
 
 
+def inquiry_cta():
+    return ('<aside class="seo-card profile-inquiry" aria-label="Tailored project research">'
+            '<h2>Need research relevant to your business?</h2>'
+            '<p>Tell us what you supply and where you operate. Request a tailored sample or discuss a project research question.</p>'
+            '<p>' + link("request-sample.html", "Request a tailored sample") + ' · '
+            + link("services.html", "Explore research services") + '</p></aside>')
+
+
+def credibility_body():
+    return ('<p class="seo-eyebrow">ABOUT COMINTEL</p><h1>Source-linked commercial intelligence for Ontario suppliers</h1>'
+            '<p class="seo-lead">ComIntel helps contractors, equipment suppliers and business-development teams explore commercial and industrial projects, from early planning and investment to procurement, construction and operation.</p>'
+            '<div class="seo-grid"><section class="seo-card"><h2>Evidence before conclusions</h2><p>Public research links to the source and records its date. AI-assisted research organizes the evidence; the original issuer remains the authority for current status.</p></section>'
+            '<section class="seo-card"><h2>Useful commercial context</h2><p>Research distinguishes published procurement notices, early project signals and historical milestones. Financial amounts are qualified by what the source reports; they are not automatically available purchasing budgets.</p></section>'
+            '<section class="seo-card"><h2>Contact information with limits</h2><p>Where published, business inquiry roles are described. A general, regulatory or planning contact is not necessarily a buyer. Verify the relevant route before contacting an organization.</p></section></div>'
+            '<h2>Explore the evidence yourself</h2><p>' + link("project-lifecycles.html", "Project lifecycles") + ' · '
+            + link("opportunities.html", "Procurement board") + ' · ' + link("request-sample.html", "Free sample report") + '</p>'
+            '<h2>Get in touch</h2><p>Questions about research coverage or a correction? Email <a href="mailto:info@comintel.ca">info@comintel.ca</a>.</p>'
+            + inquiry_cta())
+
+
+def services_body():
+    return ('<p class="seo-eyebrow">COMMERCIAL RESEARCH SERVICES</p><h1>Find research relevant to your products and services</h1>'
+            '<p class="seo-lead">Explore the public research tools and discuss a tailored research question with ComIntel.</p>'
+            '<div class="seo-grid"><section class="seo-card"><h2>Current procurement research</h2><p>Find published procurement notices and inspect the issuer, deadlines and eligibility before acting.</p><p>' + link("opportunities.html", "Browse the procurement board") + '</p></section>'
+            '<section class="seo-card"><h2>Early-stage project intelligence</h2><p>Follow investment, design, approvals and construction milestones. Potential requirements remain research signals until verified.</p><p>' + link("project-lifecycles.html", "Explore project lifecycles") + '</p></section>'
+            '<section class="seo-card"><h2>Industry and market discovery</h2><p>Explore source-linked research by equipment, specialist trade, industry and Ontario municipality.</p><p>' + link("research.html", "Browse industries and cities") + '</p></section>'
+            '<section class="seo-card"><h2>Company and public organization research</h2><p>Find organizations named in approved project briefs, with dated associations and qualified inquiry roles.</p><p>' + link("organizations.html", "Browse organization research") + '</p></section></div>'
+            '<h2>Discuss a tailored research question</h2><p>Share the products or services you supply, your target market and the type of intelligence you need. We can discuss relevant research and available evidence; coverage and outcomes depend on source availability.</p>'
+            + inquiry_cta())
+
+
 def generate(out, today=None):
     validate_publication()
     today = today or dt.datetime.now(ZoneInfo("America/Toronto")).date()
@@ -978,6 +1009,9 @@ def generate(out, today=None):
           <select id="lead-sector" name="sector"><option value="General commercial intelligence">Select a sector</option><option>Industrial equipment</option><option>HVAC / mechanical</option><option>Electrical</option><option>Security / fire systems</option><option>Insurance</option><option>Facility services</option><option>Other</option></select>
           <label for="lead-market">Area of interest</label>
           <select id="lead-market" name="market"><option>Southern Ontario</option><option>Toronto</option><option>Peel Region</option><option>Halton Region</option><option>York Region</option><option>Durham Region</option><option>Waterloo Region</option><option>Hamilton</option></select>
+          <label for="lead-intelligence">Intelligence required</label>
+          <select id="lead-intelligence" name="intelligence"><option>General sample</option><option>Open tenders</option><option>Upcoming projects</option><option>Company expansion intelligence</option><option>Equipment procurement research</option></select>
+          <p class="form-disclosure">Your email draft is for this business inquiry. No automatic mailing-list signup or account is created.</p>
           <button class="btn btn-main submit-btn" type="submit" disabled>Prepare email request <span aria-hidden="true">↗</span></button>
           <p id="request-feedback" class="feedback" role="status" aria-live="polite"></p>
           <div id="request-draft" hidden><label for="request-message">Prepared request (copy if your email app does not open)</label><textarea id="request-message" rows="8" readonly></textarea><button type="button" id="request-copy">Copy request text</button></div><p class="form-disclosure">This opens an email draft in your email app; please press Send there. The website does not automatically store your address or send a download. If your email app does not open, copy the prepared request and send it to info@comintel.ca.</p>
@@ -989,6 +1023,8 @@ def generate(out, today=None):
         urls.append("sample-intelligence-report.html")
     sample_body = '<p class="seo-eyebrow">COMINTEL · SAMPLE RESEARCH</p><h1>Request a sample report</h1><p class="seo-lead">See the research before you request a tailored sample. Tell us your business and market so we can discuss relevant Ontario projects.</p><div class="sample-page-grid"><section>' + free_sample + '<h2>Preview our research</h2>' + example + '<p>Published examples are dated research, not guaranteed open purchasing opportunities.</p><p class="sample-direct">Prefer email? <a href="mailto:info@comintel.ca?subject=ComIntel%20sample%20report%20request">Email info@comintel.ca directly</a>, or copy the address into your webmail.</p></section><section aria-label="Sample report request">' + sample_form + '</section></div><script src="/app.js" defer></script>'
     write("request-sample.html","Request a ComIntel sample report","Download a free dated Ontario project intelligence sample and request tailored research by email.",sample_body,[("","Home"),("request-sample.html","Request sample")])
+    write("about.html", "About ComIntel — Ontario Commercial Intelligence", "Learn how ComIntel organizes source-linked Ontario industrial and commercial research, qualifies evidence and presents supplier inquiry roles.", credibility_body(), [("", "Home"), ("about.html", "About ComIntel")])
+    write("services.html", "Commercial Project Research Services", "Explore Ontario procurement, early-stage projects, industry and organization research and request a tailored sample.", services_body(), [("", "Home"), ("services.html", "Research services")])
     sector_links = "".join("<li>"+link("industries/"+key+".html",v[0])+"</li>" for key,v in SECTORS.items())
     city_links = "".join("<li>"+link("cities/"+key+".html",v[0]+" project research")+"</li>" for key,v in CITIES.items())
     guide_links = "".join("<li>"+link("guides/"+key+".html",v[0])+"</li>" for key,v in GUIDES.items())
@@ -1079,7 +1115,7 @@ def generate(out, today=None):
         if record_id not in published_records or public_ids.get(record_id) != dossier["lc_id"]:
             raise ValueError("Unreconciled detailed research: " + dossier["id"])
     for dossier in dossiers:
-        write(dossier["path"], dossier["title"] + " — detailed project research", "Detailed Ontario project lifecycle research: " + dossier["title"], render_profile(dossier).replace("</h1>", "</h1>" + photo_markup(dossier["id"], out, dossier), 1), [("","Home"),("project-lifecycles.html","Project lifecycles"),(dossier["path"],dossier["title"])])
+        write(dossier["path"], dossier["title"] + " — detailed project research", "Detailed Ontario project lifecycle research: " + dossier["title"], render_profile(dossier).replace("</h1>", "</h1>" + photo_markup(dossier["id"], out, dossier), 1) + inquiry_cta(), [("","Home"),("project-lifecycles.html","Project lifecycles"),(dossier["path"],dossier["title"])])
     lifecycle_body = '<p class="seo-eyebrow">AI-ASSISTED ONTARIO INDUSTRIAL &amp; COMMERCIAL INTELLIGENCE</p><h1>Ontario project lifecycle intelligence</h1><p class="seo-lead">ComIntel combines AI-assisted research with source review to organize named commercial and industrial investments, documented project stages, available business contacts and supplier follow-up questions. Follow projects from planning through construction and operations; dates represent source milestones, not necessarily recent changes.</p><p>' + link("opportunities.html","Live procurement") + ' · ' + link("project-archive.html","All dated research and past tenders") + '</p><h2>Latest project updates first</h2><p>New and updated projects are prioritized for 72 hours after publication; remaining projects are ordered by source milestone. Tracking entries remain searchable; a routine review does not make a project new.</p>' + lifecycle_dossiers(lifecycle_rows, lifecycle_contact_ids, today, tracking, public_ids, master_stats, publication_events, dossiers, out)
     write("project-lifecycles.html","AI-assisted Ontario industrial and commercial project lifecycle research","Explore source-reviewed Ontario industrial and commercial project lifecycles, planning and investment milestones, public business contacts and possible supplier follow-up. Not all projects have open bids.",lifecycle_body,[("","Home"),("project-lifecycles.html","Project lifecycles")])
     lifecycle_ids = {r["id"] for r in lifecycle_items(archive_rows)}
@@ -1121,7 +1157,7 @@ def generate(out, today=None):
                          'These two briefs concern the same Mississauga facility, not separate investments. '
                          + link(project_path(related), "Piston Automotive Mississauga investment profile")
                          + '</p></section>')
-        body += contextual_project_links(r)
+        body += contextual_project_links(r) + inquiry_cta()
         description = r["scope"]
         # Exact source-reviewed record; preserve its ID and canonical URL.
         if r["id"] == "ontario-ero:026-1284" and r.get("source_url") == "https://ero.ontario.ca/notice/026-1284":
