@@ -1,0 +1,53 @@
+name: Visitor experience browser acceptance
+on:
+  pull_request:
+    paths:
+      - 'website/**'
+      - 'tests/browser_acceptance.py'
+      - '.github/workflows/visitor-browser-acceptance.yml'
+  workflow_dispatch:
+    inputs:
+      live:
+        description: 'Test actual production site instead of the locally assembled preview'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  visitor-browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser and accessibility checker
+        run: |
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+          npm install --prefix "${RUNNER_TEMP}/visitor-audit" --no-save --ignore-scripts axe-core@4.10.3
+      - name: Assemble approved public site
+        if: ${{ inputs.live != true }}
+        run: |
+          mkdir -p _site/data _site/original-50
+          cp website/original-50/*.html _site/original-50/
+          cp website/index.html website/original-50-projects.html website/styles.css website/premium.css website/app.js website/analytics.js _site/
+          cp website/opportunities.html website/opportunities.css website/premium-opportunities.css website/opportunities.js website/seo.css _site/
+          cp website/robots.txt website/sitemap.xml _site/
+          cp website/data/opportunities.json website/data/opportunity-map-overrides.json _site/data/
+          python website/build_seo_pages.py --out _site
+      - name: Browser acceptance and diagnostic audit
+        env:
+          LIVE_SITE: ${{ inputs.live == true && '1' || '0' }}
+          AXE_JS: ${{ runner.temp }}/visitor-audit/node_modules/axe-core/axe.min.js
+        run: python tests/browser_acceptance.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: visitor-browser-evidence
+          path: visitor-browser-evidence/
+          if-no-files-found: warn
