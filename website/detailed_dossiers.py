@@ -155,6 +155,53 @@ def load_dossiers(root=ROOT, *, linked_root=None, today=None):
     return result
 
 
+# Explicit source-reviewed financial summaries for exact existing dossiers.
+# Never infer total project cost from arbitrary numbers or funding disclosures.
+DOSSIER_FINANCIALS = {
+    "C028": ("original-50/hanon-systems-woodbridge-ecompressor-plant.html", "CAD 198.75M — announced total project investment", "Includes CAD 155M direct investment and eligible indirect costs; CAD 10M federal support is not additional project value or open procurement.",
+        "https://www.hanonsystems.com/En/Media/NewsDetails/396", 198750000),
+    "C036": ("original-50/kakabeka-falls-hydroelectric-redevelopment.html", "CAD 519M — approved project budget", "CAD 342M spent through September 30, 2026, per OPG Q3 reporting; not a measure of uncommitted purchasing.",
+        "https://www.opg.com/wp-content/uploads/2026/11/2026_Q3_OPG_PR_MDA__FS_-_FINAL_FINAL_secured.pdf", 519000000),
+    "C047": ("original-50/welland-thorold-power-line-niagara.html", "CAD 311M — estimated project cost (rounded)", "Hydro One Q3 2026 estimate; excludes separate future Crowland switching station. CAD 69M incurred is not an open purchasing balance.",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf", 311000000),
+    "C033": ("original-50/darlington-new-nuclear-project.html", "Former CAD 7.7B Unit 1 budget — superseded", "OPG no longer expects to meet the former budget; revised estimate pending reassessment expected substantially complete by mid-2027. Includes common scope; excluded from current-value sorting.",
+        "https://www.opg.com/release/opg-reports-2026-third-quarter-financial-results/", None),
+    "C003": ("original-50/go-expansion.html", "CAD 714M — Aecon's reported backlog additions", "CAD 649M Q3 plus CAD 65M Q2 for Aecon's share of alliance contracts; not total programme cost or outstanding supplier spend.",
+        "https://www.aecon.com/press-room/news/2026/08/27/aecon-joint-venture-executes-alliance-contracts-to-advance-go-expansion-rail-transit-project-in-ontario", None),
+    "C027": ("original-50/trail-road-bess.html", "CAD 150,000 annually — community fund commitment", "Not capital cost or a supplier budget. Project capital cost remains unverified.",
+        "https://www.getchargedottawa.ca/trail-road-bess", None),
+    "C014": ("original-50/south-niagara-hospital.html", "CAD 3.6B — awarded DBFM contract", "Fixed-price 2023 design-build-finance-maintain award includes 30-year maintenance and service payments; not construction-only cost or remaining spend.",
+        "https://www.infrastructureontario.ca/en/news-and-media/news/south-niagara-hospital/contract-awarded-for-south-niagara-hospital-project/", None),
+    "C015": ("original-50/stevenson-memorial-hospital.html", "CAD 405M — redevelopment and equipment cost", "Hospital foundation August 2026 figure; CAD 174M fixed-price construction award is a separate measure, not additive. Local share CAD 80M.",
+        "https://stevensonfoundation.ca/news/press-releases/why-were-raising-80-million-for-our-new-hospital/", 405000000),
+    "C039": ("original-50/waasigan-transmission-line.html", "CAD 1.140B — estimated project cost", "Hydro One Q3 2026: CAD 731M capital cost to date; difference is not available supplier spend.",
+        "https://www.hydroone.com/investorrelations/Reports/Hydro%20One%20Limited%203Q26%20Results.pdf", 1140000000),
+    "C040": ("original-50/st-clair-transmission-line.html", "CAD 435M — revised project estimate", "Hydro One Q3 2026: CAD 314M capital cost to date. Revised estimate supersedes original CAD 471.9M; no remaining procurement amount established.",
+        "https://www.hydroone.com/investorrelations/Reports/Hydro%20One%20Limited%203Q26%20Results.pdf", 435000000),
+    "C037": ("original-50/rh-saunders-generating-station-refurbishment.html", "More than CAD 600M — announced refurbishment programme", "OPG May 2024 announcement for 16 units; not a current firm outturn or an open contract.",
+        "https://www.opg.com/news-resources/newsroom/our-stories/story/opg-advancing-refurbishment-of-r-h-saunders-gs-ontarios-second-largest-hydro-station/", None),
+    "C038": ("original-50/otto-holden-generating-station-refurbishment.html", "CAD 30M — Bird's reported overhaul project value", "Separate CAD 108M estimate for stop-log sluice-pier rehabilitation is not part of the reported overhaul value; no combined station cost established.",
+        "https://www.bird.ca/project-experience/project/otto-holden-overhaul/", None),
+    "C034": ("original-50/napanee-generating-station-expansion.html", "CAD 400,000/year — community fund commitment", "The approximately CAD 1.5B Atura development budget covers several projects, not this station alone. Individual capital budget unverified.",
+        "https://www.aturapower.com/our-projects/natural-gas/napanee-generating-station-expansion/", None),
+    "C035": ("original-50/niagara-hydrogen-centre.html", "CAD 28,070,460 — federal contribution", "Natural Resources Canada agreement CFF-A-2114; total project cost not independently established. Do not allocate the grouped Atura budget to this project.",
+        "https://search.open.canada.ca/grants/record/nrcan-rncan,115-2024-2025-Q4-16668,current", None),
+}
+
+
+def dossier_financials(r):
+    entry = DOSSIER_FINANCIALS.get(r["id"])
+    if not entry:
+        return "", -1
+    path, label, basis, source, value = entry
+    if r["path"] != path or source not in r["markdown"]:
+        raise ValueError("Financial evidence does not match dossier: " + r["id"])
+    markup = ('<p class="lc-value">' + html.escape(label) + '</p>'
+              '<p class="lc-note">' + html.escape(basis) + ' · <a href="'
+              + html.escape(source, quote=True) + '" rel="noopener noreferrer">Financial source</a></p>')
+    return markup, value if value is not None else -1
+
+
 def render_profile(r):
     esc = html.escape
     parts = sections(r["markdown"])
@@ -172,9 +219,10 @@ def render_card(r):
     search = " ".join((r["id"], r["title"], r["sector"], r["markdown"]))
     topics = " · ".join(title for title,_ in sections(r["markdown"]) if title != "Research overview")
     href = "/" + r["path"]
+    financial, value = dossier_financials(r)
     return (f'<article class="lc-card" data-kind="dossier" data-project-id="{esc(r["id"])}" data-industry="{esc(r["sector"])}" '
-            f'data-location="Ontario" data-stage="Detailed research" data-date="" data-name="{esc(r["title"])}" data-value="-1" '
+            f'data-location="Ontario" data-stage="Detailed research" data-date="" data-name="{esc(r["title"])}" data-value="{value}" '
             f'data-search="{esc(search)}" data-href="{esc(href)}">'
             f'<div class="lc-card-top"><span>{esc(r["id"])}</span><span class="lc-chip">Detailed research</span></div>'
             f'<h3><a href="{esc(href)}">{esc(r["title"])}</a></h3><p class="lc-location">Ontario · {esc(r["sector"])}</p>'
-            f'<p class="lc-summary">{esc(topics)}</p><a class="lc-action" href="{esc(href)}">View detailed project profile →</a></article>')
+            + financial + f'<p class="lc-summary">{esc(topics)}</p><a class="lc-action" href="{esc(href)}">View detailed project profile →</a></article>')
