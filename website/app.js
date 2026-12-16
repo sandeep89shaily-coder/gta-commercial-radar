@@ -28,6 +28,7 @@
     var productsField = document.getElementById("lead-products");
     var sectorField = document.getElementById("lead-sector");
     var marketField = document.getElementById("lead-market");
+    var intelligenceField = document.getElementById("lead-intelligence");
     var feedback = document.getElementById("request-feedback");
 
     if (!emailField || !sectorField || !marketField || !feedback) return;
@@ -53,6 +54,7 @@
       "Products/services: " + (productsField ? productsField.value.trim() : ""),
       "My industry: " + sectorField.value,
       "Preferred market: " + marketField.value,
+      "Intelligence required: " + (intelligenceField ? intelligenceField.value : "General sample"),
       "",
       "Please let me know which sample material is currently available.",
     ].join("\n");
