@@ -1,0 +1,58 @@
+# ComIntel visitor-experience acceptance benchmark
+
+Established 2026-12-15 (Toronto), from the visitor audit supplied by the owner and the follow-up implementation audit. Original subjective baseline: 6.8/10; follow-up estimate: 7.5/10. These are not measured usability results.
+
+## Purpose and owner constraints
+Help Ontario suppliers, contractors and business-development teams find who may buy, what they may need, when buying could occur, and how to approach them. Prioritize the Greater Golden Horseshoe while retaining Ontario coverage. Keep publicly accessible research and the new visitor tools free. Do not publish subscription plans, prices, payment prompts or paid membership offers. No unverified leads, invented values, misleading buyer contacts, or images that misrepresent construction. Preserve existing canonical project URLs and source-reviewed content.
+
+## Acceptance rules
+A code commit is not completion. Record each item's evidence and distinguish:
+- Outstanding: no implementation.
+- Partial: only part of acceptance criteria satisfied.
+- In review: branch/PR exists; not yet validated.
+- Validated: relevant automated tests pass against the current production base.
+- Deployed: successful production deployment and asset checks.
+- Verified: deployed behavior tested against acceptance criteria on the public site.
+Only call a visitor-facing item complete when verified. Use exact dates, PRs, deployment runs, and test evidence. Do not equate a green deployment with functional browser verification. Acknowledge blockers and do not repeat a stale result as a new accomplishment.
+
+## Fixed acceptance checklist
+| ID | Requirement | Acceptance evidence | Baseline status on 2026-12-15 |
+|---|---|---|---|
+| H01 | Clear headline, supplier benefit, prominent discovery and sample CTAs | Public homepage first screen | Visible / deployed |
+| H02 | Four discovery paths; latest genuine projects and accurate research counts | Correct links, dynamic counts distinguish records from open bids | Partial |
+| H03 | Remove redundant simulated radar and fabricated example clutter; retain genuine examples and concise method | Desktop/mobile homepage review | Outstanding |
+| H04 | Company intelligence directory, owners and expansions | Source-linked company search with reconciled identities | Outstanding |
+| C01 | Standardized concise lifecycle cards with stage, financial basis, recent update and supplier topics | Representative visual checks; no prominent unavailable-value placeholder | Deployed; browser review pending |
+| C02 | Recommended supplier action on card without opening full research | Actual next step visible and grounded | Partial |
+| C03 | Project photos/official renderings, source, date, credit, reuse rights; label existing facility versus new work | Actual rendered photo; missing photo graceful | Three pilot files deployed, expanded coverage outstanding |
+| C04 | Eight distinct commercial readiness categories | Open/restricted tenders, early-stage, supplier qualification, subcontracting, maintenance, monitoring, closed/awarded; no unsupported opportunity assertions | Partial |
+| F01 | Company, project, municipality and lifecycle stage search | Functional combined-filter and reset tests | Deployed; browser verification pending |
+| F02 | Supplier/product/service and independent commercial-readiness filters | Grounded multi-topic matches, honest uncertainty labels | 14 topic categories deployed; readiness partial |
+| F03 | Regional market, project-scale amount range, research depth, recency and contact filters | Known geography, qualified amount boundaries, unknown values excluded, combined filters and saved searches | Recency/contact deployed; regional/value/depth in review |
+| P01 | Commercial-first project profile | Executive summary, recent change, financial context, equipment/packages, owner/contractor/contact, timeline, next action and sources | Template deployed; public layout verification pending |
+| P02 | Buyer/contact-role classification and current procurement routes | Separate procurement buyer, supplier portal, prime contractor, corporate contact, planning/regulatory contacts | Partial |
+| P03 | Financial enrichment and audit | Total project cost, estimate, funding, awards, spending to date separately labelled, source/date/basis; no funding counted as project investment | 14 dossiers enriched; database-wide audit outstanding |
+| A01 | Real downloadable sample and spreadsheet-compatible export without registration | Working public downloads, source-linked dated examples | Deployment successful in PR 606; public behavior pending |
+| A02 | Tailored inquiry details and consistent CTA | Company, work email, supplied products/services, market, requested research; truthful delivery | Email draft only; direct submission outstanding |
+| A03 | Secure direct inquiry submission | Approved backend, privacy/consent, actual delivery and confirmation; no fake success | Blocked on backend selection/configuration |
+| A04 | Business credibility and commercial services pages | Clear factual claims and contact route; no pricing or paid plans | Outstanding |
+| R01 | Local watchlist and saved searches | Save/remove/reload/restore/clear; privacy disclosure | Deployment successful in PR 606; browser verification pending |
+| R02 | On-demand personalized 7-day briefing and full filtered CSV | Actual publication dates; source URLs and financial qualifications; exclude tracking-only; export matches all filters | Integration in review |
+| R03 | Automated personalized daily briefings and milestone notifications | Consent, account/backend, opt-out and reliable delivery | Outstanding; no email alerts activated |
+| R04 | Custom company and competitor monitoring, CRM integration | Defined workflow and reliable source evidence | Deferred pending validated core functionality |
+| T01 | Pagination/incremental display and crawlable project URLs | No lost records in search/export; accessible navigation; no SEO regression | Outstanding |
+| T02 | Useful server-rendered homepage initial results | Real approved records before client JS, date/status distinction | Outstanding |
+| T03 | Unified navigation and improved industry/city directory | Consistent labels/routes; organized specialist and market discovery | Partial |
+| T04 | Separate source, publication, update and verification dates; ledger validation | Accurate Toronto display, no fake freshness, source trail | Source/publication and ledger deployed; verification partial |
+| T05 | Responsive layout, concise cards, contextual warnings | Desktop/mobile visual checks and keyboard/accessibility tests | Partial |
+| T06 | Measured page-speed and accessibility audit | Document test device/browser, metrics, issues and corrective changes | Outstanding |
+
+## Evidence log (initial)
+- PR 602: merged; deployment succeeded. Corrected 18 missing December 15 publication events and financial presentation.
+- PR 603: merged; deployment succeeded. Fourteen financial disclosures across the original project dossiers; not a full data audit.
+- PR 604: merged; both test suites and deployment succeeded. Published three photo assets, customer-first homepage, supplier filters and profile generator.
+- PR 606: merged at 1e0454a1b5f20bc5b26a809460aae2a42424e47e after both suites passed; Pages run 49696578414 succeeded and listed sample-intelligence-report.html, sample-intelligence-report.csv and three JPGs. Public web retrieval still showed older content, so actual downloads and browser interactions are not marked verified.
+- PR 607: tests passed on its former base; needs reconciliation with PR 606. Current integration includes additional filter acceptance tests.
+- PR 601: older SEO directory changes not merged; reconcile before any integration.
+
+Update evidence and statuses when work is actually validated. Do not add subscription pricing to the public website.

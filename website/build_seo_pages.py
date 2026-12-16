@@ -170,12 +170,13 @@ def page(path, title, description, body, crumbs, extra=None):
     if extra:
         data.append(extra)
     ld = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
+    briefing_assets = '<link rel="stylesheet" href="/research-briefing.css"><script defer src="/research-briefing.js"></script>' if path == "project-lifecycles.html" else ""
     return f"""<!doctype html>
 <html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)} | ComIntel</title><meta name="description" content="{esc(description)}"><link rel="canonical" href="{esc(BASE+path)}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{esc(BASE+path)}"><meta property="og:type" content="website">
 <link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/premium.css"><link rel="stylesheet" href="/seo.css">
-<script type="application/ld+json">{ld}</script><script src="/analytics.js" defer></script></head><body><a class="skip-link" href="#main">Skip to content</a>
+<script type="application/ld+json">{ld}</script><script src="/analytics.js" defer></script>{briefing_assets}</head><body><a class="skip-link" href="#main">Skip to content</a>
 <header class="seo-header"><div class="wrap seo-nav">{link("", "COMINTEL.")}<nav aria-label="Main navigation">{link("opportunities.html","Live opportunities")} {link("project-lifecycles.html","Project lifecycles")} {link("research.html","Industries and cities")} {link("request-sample.html","Request sample")}</nav></div></header>
 <main id="main" class="wrap seo-main"><nav class="seo-crumbs" aria-label="Breadcrumb">{" / ".join(link(p,n) for p,n in crumbs[:-1])} / {esc(crumbs[-1][1])}</nav>{body}</main>
 <footer class="seo-footer"><div class="wrap">ComIntel · Ontario commercial and industrial research. Public evidence does not guarantee open supplier packages. {link("","Home")} · {link("opportunities.html","Live procurement feed")}</div></footer></body></html>"""
@@ -439,6 +440,54 @@ def lifecycle_value(r):
     return None, ""
 
 
+# A conservative municipality allowlist for the Province's 21-area GGH geography.
+# Ambiguous, province-wide and unmapped dossier locations remain unclassified.
+# https://www.ontario.ca/document/size-and-location-urban-growth-centres-greater-golden-horseshoe/introduction
+GGH_LOCATIONS = frozenset(x.casefold() for x in (
+    "Ajax", "Alliston", "Aurora", "Barrie", "Bolton", "Bowmanville", "Brampton",
+    "Brantford", "Burlington", "Burlington to St. Catharines", "Caledon", "Cambridge",
+    "Centre Wellington", "Clarington", "Collingwood", "Durham Region", "Elora",
+    "Fergus", "Guelph", "Guelph-Eramosa", "Halton Hills", "Halton Region", "Hamilton",
+    "Kawartha Lakes", "King Township", "Kitchener", "Kitchener–Guelph", "Lindsay",
+    "Markham", "Midland", "Milton", "Mississauga", "Mississauga and Brampton",
+    "New Tecumseth / Adjala-Tosorontio", "Newmarket", "Niagara Falls", "Niagara Region",
+    "Niagara-on-the-Lake", "Oakville", "Orillia", "Oro-Medonte", "Oshawa", "Peel / Dufferin",
+    "Peel Region", "Peterborough", "Pickering", "Port Colborne", "Puslinch",
+    "Puslinch / Wellington County", "Ramara", "Richmond Hill", "Shelburne", "Simcoe County",
+    "St. Catharines", "Thorold", "Toronto", "Toronto / York Region", "Uxbridge",
+    "Vaughan", "Waterloo", "Waterloo Region", "Wellington", "Whitby", "York Region",
+    "Brock", "Scugog", "East Gwillimbury", "Georgina", "Whitchurch-Stouffville",
+    "Whitchurch Stouffville", "King", "Orangeville", "Dufferin County", "Wellington County",
+    "Brant", "Brant County", "Haldimand County", "Haldimand", "Grimsby", "Lincoln",
+    "Fort Erie", "Welland", "Pelham", "Wainfleet", "West Lincoln", "Cobourg", "Port Hope",
+    "Northumberland County", "Peterborough County", "Innisfil", "Bradford West Gwillimbury",
+    "New Tecumseth", "Adjala-Tosorontio", "Clearview", "Essa", "Springwater", "Tiny",
+    "Tay", "Penetanguishene", "Severn", "Wasaga Beach", "Woolwich", "Wilmot",
+    "Wellesley", "North Dumfries", "Mapleton", "Minto", "Erin", "Wellington North",
+))
+
+
+def research_market(location):
+    return "ggh" if str(location or "").strip().casefold() in GGH_LOCATIONS else ""
+
+
+def lifecycle_rank_value(r):
+    """Only rank positive, explicitly project-scale amounts; retain all raw evidence."""
+    value, basis = lifecycle_value(r)
+    if value is None:
+        return None
+    text = str(basis).casefold()
+    # Contributions, funding and package/contract/financing values are not total costs.
+    # A statement that the total includes a contribution is not itself a contribution.
+    if re.search(r"\bnot (?:the )?(?:total|entire|project capital|[a-z0-9/]+ construction cost)\b", text):
+        return None
+    if re.search(r"\b(?:financing package|financing across|repayable contribution|federal contribution announced|combined federal/provincial funding|prime target price|prime contract awarded|value of two announced major awarded contracts)\b", text):
+        return None
+    if re.search(r"\b(?:total project cost|total project value|total hub project cost|construction (?:budget|cost|estimate)|project (?:investment|budget|cost estimate|capital cost)|(?:announced|reported|potential|expansion|completed|enhancement|originally announced|rounded owner-reported|lower bound of) (?:[a-z'-]+ )?investment|investment disclosed|investment cited|retooling plan|exploration budget|approved capital budget|capital cost estimate)\b", text):
+        return value
+    return None
+
+
 def lifecycle_financial_display(r):
     """Show approved financial evidence without conflating funding with project cost."""
     value, basis = lifecycle_value(r)
@@ -446,6 +495,10 @@ def lifecycle_financial_display(r):
     # Use the approved full disclosure verbatim, including its caveats.
     # Never extract an amount from unstructured scope into a numeric ranking.
     monetary_disclosure = disclosure if re.search(r"(?:\bCAD\s*\$?\s*\d|\$\s*\d)", disclosure, re.I) else ""
+    if value is not None and lifecycle_rank_value(r) is None:
+        return (f'<p class="lc-financial-basis"><strong>Reported financial information:</strong> CAD {value:,.0f} — {esc(basis)}</p>'
+                + ('<p class="lc-financial-basis">' + esc(monetary_disclosure) + '</p>' if monetary_disclosure else "")
+                + '<p class="lc-note">Not used in project-value ranking.</p>')
     if value is not None:
         return f'<p class="lc-value" title="{esc(basis)}">CAD {value:,.0f}</p><p class="lc-financial-basis">{esc(basis)}</p>' + (
             '<p class="lc-financial-basis"><strong>Funding / procurement context:</strong> ' + esc(monetary_disclosure) + '</p>' if monetary_disclosure else "")
@@ -647,7 +700,11 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
       <label>Products &amp; services<select id="lc-supplier">{options(SUPPLIER_TERMS,"All supplier topics")}</select></label>
       <label>Commercial status<select id="lc-commercial">{options(["Early-stage research","Award mentioned — verify scope","Monitor / verify purchasing","Detailed research — verify purchasing","Tracking only"],"All commercial statuses")}</select></label>
       <label>Publication recency<select id="lc-recency"><option value="">Any publication date</option><option value="7">Published in last 7 days</option><option value="30">Published in last 30 days</option></select></label>
-      <label>Contact availability<select id="lc-contact"><option value="">Any contact status</option><option value="route">Public inquiry route on file</option></select></label></div>
+      <label>Contact availability<select id="lc-contact"><option value="">Any contact status</option><option value="route">Public inquiry route on file</option></select></label>
+      <label>Regional market<select id="lc-region"><option value="">All Ontario</option><option value="ggh">Greater Golden Horseshoe</option></select></label>
+      <label>Reported project-scale amount<select id="lc-investment"><option value="">Any disclosed or unknown amount</option><option value="under1">Under CAD 1 million</option><option value="1to10">CAD 1–under 10 million</option><option value="10to100">CAD 10–under 100 million</option><option value="100to1000">CAD 100–under 1 billion</option><option value="over1000">CAD 1 billion and above</option><option value="unranked">No rankable project-scale amount</option></select></label>
+      <label>Research depth<select id="lc-depth"><option value="">All research levels</option><option value="detailed">Detailed investigation</option><option value="brief">Published brief only</option><option value="tracking">Tracking only</option></select></label></div>
+      <p class="lc-note">Regional matching uses identified municipalities in the provincial <a href="https://www.ontario.ca/document/size-and-location-urban-growth-centres-greater-golden-horseshoe/introduction">GGH geography</a>; ambiguous locations are excluded from the regional filter. Amount ranges exclude funding, financing and contract-only disclosures from ranking where their basis identifies them; figures may be conditional estimates, not available supplier spend.</p>
       <p class="lc-note">Supplier topics match terms mentioned in published research, including historical or awarded work. They are not confirmed requirements. Recency uses recorded publication events, not source dates. For open bids, use the <a href="/opportunities.html">procurement board</a>.</p>
       <div class="lc-toolbar"><p id="lc-count" aria-live="polite">{published_document_count} published research records · {len(dossiers)} with detailed research · {len(items) + len(standalone_dossiers)} published directory entries · {len(tracking)} tracking-only entries</p>
       <label>Sort <select id="lc-sort"><option value="recent">Latest updates first</option><option value="value">Highest reported value</option><option value="name">Company A–Z</option></select></label>
@@ -662,6 +719,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
       <noscript><p>All projects are listed below. Enable JavaScript to use filters and the map.</p></noscript>'''
     def card(r):
         v,basis = lifecycle_value(r)
+        rank_value = lifecycle_rank_value(r)
         financial = lifecycle_financial_display(r)
         photo = photo_markup(r["id"], photo_root)
         commercial = supplier_status(r)
@@ -674,6 +732,9 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
         if isinstance(lat,(int,float)) and isinstance(lon,(int,float)) and 41 <= lat <= 57 and -96 <= lon <= -74 and precision in {"address","site_vicinity","municipality"}:
             coord = f' data-lat="{lat}" data-lon="{lon}" data-precision="{esc(precision)}"'
         href = BASE + project_path(r)
+        export_context = " — ".join(str(x) for x in ([f"CAD {v:,.0f}", basis] if v is not None else []) if x)
+        export_context = " | ".join(x for x in (export_context, r.get("procurement_value_status") or "") if x)
+        export_attrs = f' data-financial-context="{esc(export_context)}" data-source-url="{esc(r["source_url"])}"'
         pid = public_ids.get(r["id"], "")
         event = publication_events.get(r["id"])
         freshness = (f' data-publication-kind="{esc(event["kind"])}" data-publication-at="{esc(event["published_at"])}"' if event else "")
@@ -684,7 +745,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
         detail_link = (f'<p class="lc-change"><strong>Detailed investigation {esc(dossier["id"])}:</strong> {esc(dossier["summary"])} <a href="/{esc(dossier["path"])}">Read detailed research</a></p>' if dossier else "")
         search = " ".join([pid] + [str(r.get(k,"")) for k in ("company","title","city","scope","equipment_quantity_summary","supplier_follow_up","address")] + ([dossier["id"], dossier["markdown"]] if dossier else []))
         return (f'<article class="lc-card" data-kind="published"{detailed_attr} data-project-id="{esc(pid)}" data-industry="{esc(lifecycle_industry(r))}" data-location="{esc(r["city"])}" data-stage="{esc(lifecycle_stage(r))}"'
-                f' data-date="{esc(r["source_date"])}" data-name="{esc(r["company"])}" data-value="{v if v is not None else -1}" data-supplier="{esc("|".join(tags))}" data-commercial="{esc(commercial)}" data-contact="{"route" if has_contact else ""}" data-search="{esc(search)}" data-href="{esc(href)}"{coord}{freshness}>'
+                f' data-date="{esc(r["source_date"])}" data-name="{esc(r["company"])}" data-value="{rank_value if rank_value is not None else -1}" data-market="{research_market(r["city"])}" data-supplier="{esc("|".join(tags))}" data-commercial="{esc(commercial)}" data-contact="{"route" if has_contact else ""}" data-search="{esc(search)}" data-href="{esc(href)}"{coord}{freshness}{export_attrs}>'
                 f'<div class="lc-card-top"><time datetime="{esc(r["source_date"])}" title="Source milestone date">Source: {esc(r["source_date"])}</time><span class="lc-chip">{esc(lifecycle_stage(r))}</span></div>'
                 f'<h3>{link(project_path(r),r["company"])}</h3><p class="lc-card-title">{esc(r["title"])}</p>'
                 + photo +
@@ -703,13 +764,13 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
     def tracking_card(r):
         search = " ".join((r["id"],r["name"],r["location"]))
         return (f'<article class="lc-card lc-tracking" data-kind="tracking" data-commercial="Tracking only" data-industry="Unclassified"'
-                f' data-location="{esc(r["location"])}" data-stage="Tracking / verification pending"'
+                f' data-location="{esc(r["location"])}" data-market="{research_market(r["location"])}" data-stage="Tracking / verification pending"'
                 f' data-date="" data-name="{esc(r["name"])}" data-value="-1" data-search="{esc(search)}">'
                 f'<div class="lc-card-top"><span>{esc(r["id"])}</span><span class="lc-chip">Tracking only</span></div>'
                 f'<h3>{esc(r["name"])}</h3><p class="lc-location">{esc(r["location"])}</p>'
                 '<p class="lc-note">Project identity, current status and commercial details await publication review.</p>'
                 '<details><summary>Tracking details</summary><p>This entry is part of the research register. No verified milestone, investment, contact or live procurement package is asserted here. A published brief may exist separately until identities are reconciled.</p></details></article>')
-    return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + "".join(dossier_card(r) for r in standalone_dossiers) + "".join(tracking_card(r) for r in tracking) + '</div></section><script defer src="/lifecycle-dashboard.js?v=20261215-watchlist"></script>'
+    return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + "".join(dossier_card(r) for r in standalone_dossiers) + "".join(tracking_card(r) for r in tracking) + '</div></section><script defer src="/lifecycle-dashboard.js?v=20261215-market-value-depth"></script>'
 
 
 def generate(out, today=None):
@@ -724,6 +785,9 @@ def generate(out, today=None):
     out.mkdir(parents=True, exist_ok=True)
     dashboard_asset = Path(__file__).resolve().parent / "lifecycle-dashboard.js"
     (out / dashboard_asset.name).write_bytes(dashboard_asset.read_bytes())
+    for name in ("research-briefing.js", "research-briefing.css"):
+        asset = dashboard_asset.with_name(name)
+        (out / name).write_bytes(asset.read_bytes())
     urls = ["", "opportunities.html"]
     def write(path, title, desc, body, crumbs):
         target=out/path

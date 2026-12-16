@@ -3,6 +3,28 @@
   "use strict";
   const el = id => document.getElementById(id);
   const FRESH_MS = 72 * 60 * 60 * 1000;
+  function matchesCommercialFilters(d, market, investment, depth) {
+    if (market && d.market !== market) return false;
+    if (depth === "detailed" && d.detailed !== "true") return false;
+    if (depth === "brief" && (d.kind !== "published" || d.detailed === "true")) return false;
+    if (depth === "tracking" && d.kind !== "tracking") return false;
+    if (!investment) return true;
+    if (d.kind !== "published") return false;
+    const n = d.value === "" || d.value == null ? NaN : Number(d.value);
+    const rankable = Number.isFinite(n) && n >= 0;
+    if (investment === "unranked") return !rankable;
+    if (!rankable) return false;
+    if (investment === "under1") return n < 1e6;
+    if (investment === "1to10") return n >= 1e6 && n < 1e7;
+    if (investment === "10to100") return n >= 1e7 && n < 1e8;
+    if (investment === "100to1000") return n >= 1e8 && n < 1e9;
+    if (investment === "over1000") return n >= 1e9;
+    return false;
+  }
+  if (typeof module !== "undefined" && module.exports) {
+    module.exports = {matchesCommercialFilters};
+    return;
+  }
   function fresh(kind, stamp, now = Date.now()) {
     const t = Date.parse(stamp);
     return (kind === "new" || kind === "updated") && Number.isFinite(t) && t <= now && now - t < FRESH_MS;
@@ -47,7 +69,7 @@
   const grid = el("lc-cards");
   if (!grid) return;
   const cards = Array.from(grid.querySelectorAll(".lc-card"));
-  const inputs = ["lc-search","lc-industry","lc-location","lc-stage","lc-sort","lc-supplier","lc-commercial","lc-recency","lc-contact"].map(el).filter(Boolean);
+  const inputs = ["lc-search","lc-industry","lc-location","lc-stage","lc-sort","lc-supplier","lc-commercial","lc-recency","lc-contact","lc-region","lc-investment","lc-depth"].map(el).filter(Boolean);
   const normalize = value => String(value || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
   const searchable = new Map(cards.map(c => [c, normalize([c.dataset.projectId,c.dataset.name,c.dataset.search,c.textContent].join(" "))]));
   const titleText = c => normalize(c.querySelector("h3")?.textContent || c.dataset.name);
@@ -188,6 +210,7 @@
   function render() {
     const [search,industry,location,stage,sort] = ["lc-search","lc-industry","lc-location","lc-stage","lc-sort"].map(id => el(id)?.value || "");
     const [supplier,commercial,recency,contact] = ["lc-supplier","lc-commercial","lc-recency","lc-contact"].map(id => el(id)?.value || "");
+    const [market,investment,depth] = ["lc-region","lc-investment","lc-depth"].map(id => el(id)?.value || "");
     const now = Date.now();
     const query = normalize(search);
     const words = query.split(/\s+/).filter(Boolean);
@@ -196,7 +219,7 @@
       const d=c.dataset;
       const publishedAt = Date.parse(d.publicationAt);
       const recentMatch = !recency || (Number.isFinite(publishedAt) && publishedAt <= now && now - publishedAt <= Number(recency)*86400000);
-      return (!el("lc-saved-only")?.checked||saved.has(profileKey(c)))&&(!industry||d.industry===industry||d.dossierIndustry===industry)&&(!location||d.location===location)&&(!stage||(stage==="Detailed research"?d.detailed==="true":d.stage===stage))&&(!supplier||(d.supplier||"").split("|").includes(supplier))&&(!commercial||d.commercial===commercial)&&(!contact||d.contact===contact)&&recentMatch&&words.every(w=>searchable.get(c).includes(w));
+      return (!el("lc-saved-only")?.checked||saved.has(profileKey(c)))&&(!industry||d.industry===industry||d.dossierIndustry===industry)&&(!location||d.location===location)&&(!stage||(stage==="Detailed research"?d.detailed==="true":d.stage===stage))&&(!supplier||(d.supplier||"").split("|").includes(supplier))&&(!commercial||d.commercial===commercial)&&(!contact||d.contact===contact)&&recentMatch&&matchesCommercialFilters(d,market,investment,depth)&&words.every(w=>searchable.get(c).includes(w));
     });
     const active = c => fresh(c.dataset.publicationKind,c.dataset.publicationAt,now);
     cards.forEach(c => {
