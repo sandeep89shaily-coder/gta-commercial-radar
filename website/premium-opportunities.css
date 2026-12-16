@@ -142,3 +142,12 @@
 
 /* Representative photos have explicit captions, never implied project evidence. */
 .op-context-photo{margin:10px 0 12px;overflow:hidden;border-radius:7px;background:#f1f5f5}.op-context-photo img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.op-context-photo figcaption{font-size:11px;line-height:1.45;padding:7px 9px;color:#344b5c;overflow-wrap:anywhere}.op-context-photo figcaption a{color:#176a58;text-decoration:underline}
+
+/* WCAG text contrast corrections: light procurement surfaces only. */
+.op-page .op-section-label:not(.light),.op-page .op-filter-heading span,.op-page .op-feed-heading>div>span{color:#31576e}
+.op-page .op-board-intro p,.op-page .op-filter-heading p,.op-page .op-filter-sidebar .op-result-meta,.op-page .op-card-date,.op-page .op-card-city,.op-page .op-card-scope,.op-page .op-card-more,.op-page .op-card-id,.op-page .op-empty p,.op-page .op-demo-dossier p,.op-page .op-map-foot{color:#40576a}
+.op-page .op-card-lane,.op-page .op-card-lane.industrial_equipment,.op-page .op-stat-label,.op-page .op-stat small,.op-page .op-demo-overline{color:#31576e}
+.op-page .op-stat:first-child .op-stat-label,.op-page .op-stat:first-child small{color:#c2dfeb}
+.op-page .op-filter-sidebar .op-search input::placeholder{color:#4b6474;opacity:1}
+.op-page .op-card-bottom a,.op-page .op-empty>a,.op-page .op-filter-sidebar .op-clear{color:#18596a}
+.op-page .op-card-content a,.op-page .op-card-bottom a,.op-page .op-disclaimer a,.op-page .op-map-foot a{text-decoration:underline;text-underline-offset:3px}
