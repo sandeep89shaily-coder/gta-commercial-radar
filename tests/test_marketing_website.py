@@ -123,7 +123,7 @@ class WebsiteTests(unittest.TestCase):
 
     def test_hero_explains_customer_product_in_plain_language(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
-        self.assertIn("Ontario’s next business opportunities. Identified earlier.", html)
+        self.assertIn("See opportunities earlier. Build relationships sooner.", html)
         self.assertIn("AI-POWERED COMMERCIAL INTELLIGENCE", html)
         self.assertLess(html.index('id="lc-home-recent"'), html.index('class="customer-routes"'))
         self.assertIn("who is investing, what they may need and how to follow up", html)
