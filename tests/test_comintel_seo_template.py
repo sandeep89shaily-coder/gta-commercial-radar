@@ -63,6 +63,23 @@ class TestComIntelSeoTemplate(unittest.TestCase):
         self.assertEqual(crumbs[-1]["item"], seo.BASE + path)
         self.assertIn('id="main"', result)
 
+    def test_road_rehabilitation_search_intent(self):
+        path = "industries/roads-bridges.html"
+        context = seo.specialist_supplier_context("roads-bridges")
+        result = seo.page(path, "Original title", "Original description",
+                          "<h1>Road projects</h1>" + context,
+                          [("", "Home"), ("research.html", "Research"), (path, "Road projects")])
+        parser = PageParser()
+        parser.feed(result)
+        self.assertEqual(parser.canonicals, [seo.BASE + path])
+        self.assertEqual(parser.h1_count, 1)
+        self.assertIn("Ontario Road Rehabilitation", result)
+        self.assertIn("prequalifications", parser.descriptions[0])
+        self.assertIn("Road rehabilitation contractors in Ontario", context)
+        self.assertIn("not an invitation to bid", context)
+        for key in ("watermain-construction", "stormwater-drainage", "construction"):
+            self.assertIn(seo.BASE + "industries/" + key + ".html", context)
+
     def test_robots_sitemap(self):
         content = (ROOT / "website" / "robots.txt").read_text(encoding="utf-8")
         self.assertIn("Sitemap: " + seo.BASE + "sitemap.xml", content)
