@@ -24,6 +24,8 @@
   form.addEventListener("submit", function (event) {
     event.preventDefault();
     var emailField = document.getElementById("lead-email");
+    var companyField = document.getElementById("lead-company");
+    var productsField = document.getElementById("lead-products");
     var sectorField = document.getElementById("lead-sector");
     var marketField = document.getElementById("lead-market");
     var feedback = document.getElementById("request-feedback");
@@ -47,6 +49,8 @@
       "I would like to request a sample of your source-linked commercial intelligence report.",
       "",
       "Reply-to email: " + emailField.value.trim(),
+      "Company: " + (companyField ? companyField.value.trim() : ""),
+      "Products/services: " + (productsField ? productsField.value.trim() : ""),
       "My industry: " + sectorField.value,
       "Preferred market: " + marketField.value,
       "",
