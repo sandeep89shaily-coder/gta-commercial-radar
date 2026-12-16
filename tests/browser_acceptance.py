@@ -160,6 +160,14 @@ def test_unified_navigation(page):
         assert targets == expected, f"Inconsistent primary navigation: {path} {targets}"
 
 
+def test_opportunity_map_fallback(page):
+    goto(page, "/opportunities.html")
+    expect(page.locator("#opportunity-map")).to_contain_text("Interactive map unavailable")
+    expect(page.locator("#map-status")).to_contain_text("records have usable coordinates")
+    expect(page.locator("#map-fit")).to_be_disabled()
+    expect(page.locator("#op-results")).to_have_attribute("aria-busy", "false")
+
+
 def test_company_services(page):
     for path in ("/organizations.html", "/about.html", "/services.html", "/research.html"):
         goto(page, path)
@@ -208,6 +216,7 @@ with sync_playwright() as p:
         ("Sample download and inquiry form", lambda: test_sample(page)),
         ("Organization search and services pages", lambda: test_company_services(page)),
         ("Unified primary navigation", lambda: test_unified_navigation(page)),
+        ("Opportunity map graceful fallback", lambda: test_opportunity_map_fallback(page)),
         ("Desktop accessibility and viewport diagnostics", lambda: audit_layout(browser,1366,900)),
         ("Mobile accessibility and viewport diagnostics", lambda: audit_layout(browser,390,844)),
     ]:
