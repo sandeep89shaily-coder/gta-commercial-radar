@@ -918,6 +918,17 @@
         "lifecycle:LC-406": "f8c1a6dc9cc6a45943daf05ba21f3cc44a3135731942d8f23107b782ea48352c",
         "ontario-tender:tender_22336": "a5e12cce65f26b1558f17c1bf3b4d6ec37484b189c7238baf0e54dad04c84782"
       }
+    },
+    {
+      "snapshot": "release-2026-12-16-four-primary-projects",
+      "archive_approved_on": "2026-12-16",
+      "archive_reviewer": "Operator-authorized dated source review; subject to repository validation",
+      "record_digests": {
+        "invest-ontario:sonele-markham-expansion": "021901b6bc9b7da59f1d21c9d10af17f0a3d49a61e1b9855108f1f8afc74828b",
+        "halton-mcea:w3586a": "f44548d0e25d51418242437c3bd6e5e1b2b636daad6fae8fb08cab138067c1b2",
+        "halton-mcea:w3558a": "b9b1778d383408c5acdb65460b96202e1df01682adf990a6cb10fdba7fbe5b59",
+        "ero:026-1144": "b6a6297c9e4176f38beb8f14af046fd2799cb0143144ece39aac61f4167a16b1"
+      }
     }
   ],
   "revoked_record_ids": []
