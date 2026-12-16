@@ -4,21 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1d2f">
-  <meta name="description" content="ComIntel combines AI-assisted research and source verification to map Ontario commercial and industrial project lifecycles, from early planning and investment through procurement, construction and maintenance. Explore public-source project intelligence and tender opportunities.">
+  <meta name="description" content="Find Ontario business opportunities earlier. AI-assisted research and source verification help contractors, suppliers, consultants and industrial service providers identify prospective customers and upcoming projects.">
   <link rel="canonical" href="https://comintel.ca/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ComIntel">
   <meta property="og:locale" content="en_CA">
   <meta property="og:url" content="https://comintel.ca/">
-  <meta property="og:title" content="ComIntel | AI-Powered Ontario Project Lifecycle Intelligence">
-  <meta property="og:description" content="Track Ontario commercial and industrial projects from early planning through procurement, construction and maintenance with AI-assisted, source-reviewed research.">
+  <meta property="og:title" content="ComIntel | AI-Powered Ontario Business Development Intelligence">
+  <meta property="og:description" content="Discover who is investing in Ontario, what they may need and when to approach them. Source-reviewed intelligence for contractors, suppliers and business development teams.">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="ComIntel | AI-Powered Ontario Project Lifecycle Intelligence">
-  <meta name="twitter:description" content="AI-assisted Ontario project lifecycle intelligence backed by public-source research, with project stages and procurement uncertainty clearly identified.">
-  <title>ComIntel | AI-Powered Ontario Project Lifecycle Intelligence</title>
+  <meta name="twitter:title" content="ComIntel | AI-Powered Ontario Business Development Intelligence">
+  <meta name="twitter:description" content="AI-assisted Ontario business development intelligence for contractors, suppliers and consultants, with purchasing status clearly identified.">
+  <title>ComIntel | AI-Powered Ontario Business Development Intelligence</title>
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./premium.css?v=20261128-mobile-layout">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ComIntel","url":"https://comintel.ca/","description":"AI-assisted Ontario commercial and industrial project lifecycle intelligence based on public sources and human review.","inLanguage":"en-CA","publisher":{"@type":"Organization","name":"ComIntel","url":"https://comintel.ca/","description":"Ontario commercial and industrial project lifecycle research and procurement intelligence.","email":"info@comintel.ca"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ComIntel","url":"https://comintel.ca/","description":"AI-assisted Ontario business development intelligence based on public sources and human review.","inLanguage":"en-CA","publisher":{"@type":"Organization","name":"ComIntel","url":"https://comintel.ca/","description":"Ontario commercial and industrial project lifecycle research and procurement intelligence.","email":"info@comintel.ca"}}</script>
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.css" crossorigin="">
   <link rel="stylesheet" href="./opportunities.css">
   <link rel="stylesheet" href="./premium-opportunities.css">
@@ -111,11 +111,36 @@
 @media(max-width:900px){.corporate-home #lc-home-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.corporate-home .home-op-board{padding-top:14px}.corporate-home .home-board-meta{max-width:none}.corporate-home .home-research-stats>div{display:block;padding:8px}.corporate-home .home-research-stats strong{font-size:20px}.corporate-home .home-research-stats span{font-size:11px}.corporate-home .customer-routes{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.corporate-home #lc-home-list{grid-template-columns:1fr}.corporate-home .lc-home-card{padding:10px 0}.corporate-home .home-op-board #board-title{font-size:28px}}
+/* Customer-first compact mobile navigation; native disclosure works without JS. */
+.corporate-home .home-mobile-menu{display:none}
+.corporate-home .home-board-meta{display:flex;flex-wrap:wrap;max-width:none;align-items:center;gap:8px 16px;margin-top:8px}
+.corporate-home .home-credibility{margin:8px 0 12px}
+.corporate-home .home-op-board .op-board-intro{margin-bottom:8px}
+.corporate-home .lc-home-recent{margin-top:12px}
+@media(max-width:760px){
+.corporate-home .eyebrow-bar{display:none}
+.corporate-home .header .header-inner{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;min-height:56px;padding-block:8px}
+.corporate-home .header .brand{align-self:center;flex:1;min-width:0}
+.corporate-home .header .header-inner>nav{display:none}
+.corporate-home .home-mobile-menu{display:block;position:relative;color:#d1e6f3}
+.corporate-home .home-mobile-menu summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;padding:0 12px;border:1px solid #6aafa9;border-radius:4px;font-size:14px;font-weight:700;list-style:none}
+.corporate-home .home-mobile-menu summary::-webkit-details-marker{display:none}
+.corporate-home .home-mobile-menu summary::before{content:"☰";font-size:18px}
+.corporate-home .home-mobile-menu[open]{flex:1 1 100%}
+.corporate-home .header .home-mobile-links{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:8px}
+.corporate-home .home-mobile-menu:not([open]) .home-mobile-links{display:none}
+.corporate-home .home-op-board #board-title{font-size:clamp(27px,7vw,34px);line-height:1.13;margin:6px 0 9px}
+.corporate-home .op-board-intro p{font-size:14px;line-height:1.48}
+.corporate-home .customer-cta{gap:7px;margin-top:10px}
+.corporate-home .customer-cta a{font-size:13px;line-height:1.35;min-height:44px;display:inline-flex;align-items:center;padding:7px 10px}
+.corporate-home .lc-home-recent{margin-top:12px;padding-top:9px}
+.corporate-home .home-board-meta{font-size:11px}
+}
 </style>
 </head>
 <body class="corporate-home">
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="eyebrow-bar">AI-POWERED COMMERCIAL INTELLIGENCE <span aria-hidden="true">·</span> ONTARIO</div>
+  <div class="eyebrow-bar">AI-POWERED BUSINESS DEVELOPMENT INTELLIGENCE <span aria-hidden="true">·</span> ONTARIO</div>
   <header class="header" id="top">
     <div class="wrap header-inner">
       <a class="brand" href="#top" aria-label="ComIntel homepage">
@@ -123,13 +148,21 @@
         <span class="brand-text"><strong>COMINTEL<span class="brand-dot">.</span></strong><small>COMMERCIAL INTELLIGENCE</small></span>
       </a>
       <nav class="nav" aria-label="Main navigation">
-        <a href="./opportunities.html">Live opportunities</a>
-        <a href="./project-lifecycles.html">Project lifecycles</a>
-        <a href="./research.html">Industries and cities</a>
-        <a href="./organizations.html">Company research</a>
-        <a href="./services.html">Research services</a>
-        <a href="./request-sample.html" class="nav-button">Request sample <span aria-hidden="true">↗</span></a>
+        <a href="./opportunities.html">Business opportunities</a>
+        <a href="./project-lifecycles.html">Upcoming projects</a>
+        <a href="./research.html">Markets &amp; industries</a>
+        <a href="./organizations.html">Company intelligence</a>
+        <a href="./services.html">Custom research</a>
+        <a href="./request-sample.html" class="nav-button">Request a sample <span aria-hidden="true">↗</span></a>
       </nav>
+      <details class="home-mobile-menu"><summary>Menu</summary><nav class="nav home-mobile-links" aria-label="Mobile navigation">
+        <a href="./opportunities.html">Business opportunities</a>
+        <a href="./project-lifecycles.html">Upcoming projects</a>
+        <a href="./research.html">Markets &amp; industries</a>
+        <a href="./organizations.html">Company intelligence</a>
+        <a href="./services.html">Custom research</a>
+        <a href="./request-sample.html" class="nav-button">Request a sample <span aria-hidden="true">↗</span></a>
+      </nav></details>
     </div>
   </header>
 
@@ -138,21 +171,22 @@
       <div class="wrap">
         <div class="op-board-intro">
           <div>
-            <div class="op-section-label">Project intelligence for Ontario businesses</div>
-            <h1 id="board-title">Tracking investment. Identifying opportunity.</h1>
-            <p>Independent intelligence on Ontario’s industrial expansions, commercial developments, infrastructure projects and emerging business opportunities. Our AI-assisted research connects documented investments, project milestones and company activity with original public sources.</p><div class="customer-cta"><a href="./project-lifecycles.html">Explore project intelligence →</a><a href="./request-sample.html">View sample report</a></div><p class="home-credibility"><a href="./about.html">About ComIntel</a> · <a href="#method">Research methodology</a> · <a href="mailto:info@comintel.ca">Contact us</a></p>
+            <div class="op-section-label">AI-powered business development intelligence · Ontario</div>
+            <h1 id="board-title">Find your next business opportunity earlier.</h1>
+            <p>For contractors, suppliers, engineering consultants and industrial service providers. Discover who is investing in Ontario, what they may need and when to approach them.</p><div class="customer-cta"><a href="#lc-home-recent">Discover business opportunities →</a><a href="./request-sample.html">Request a tailored sample</a></div>
           </div>
-          <div class="home-board-meta"><span id="window-label">Latest five days; older research retained if needed</span><div class="op-updated" id="publication-status" role="status" aria-live="polite">Checking published research…</div><a class="home-map-link" href="#op-map-panel">Explore the Ontario project map ↘</a></div>
         </div>
 
         <!-- PUBLIC RESEARCH COUNTS -->
         <section id="lc-home-recent" class="lc-home-recent" aria-labelledby="lc-home-title">
-          <h2 id="lc-home-title">Emerging opportunities &amp; market developments</h2>
-          <p id="lc-home-status">Latest recorded publication updates. Dates below identify when each update was published.</p>
+          <h2 id="lc-home-title">Latest business intelligence</h2>
+          <p id="lc-home-status">Recent project updates · Publication dates shown. Potential demand is not a confirmed purchasing commitment.</p>
           <div id="lc-home-list"><!-- INITIAL LIFECYCLE UPDATES --></div>
-          <p><a href="./project-lifecycles.html">Browse all project updates and profiles</a></p>
+          <p><a href="./project-lifecycles.html">Explore upcoming projects and company profiles</a></p>
         </section>
-        <nav class="customer-routes" aria-label="Find the right commercial intelligence"><a href="./opportunities.html"><strong>Open bids &amp; procurement</strong><span>Identify active purchasing opportunities and qualification requirements.</span></a><a href="./project-lifecycles.html"><strong>Early-stage projects</strong><span>Anticipate potential demand during planning, investment and design.</span></a><a href="#lc-home-recent"><strong>Latest project updates</strong><span>Identify changes that could influence your sales pipeline.</span></a><a href="./organizations.html"><strong>Company intelligence</strong><span>Research prospective customers and their investment activity.</span></a></nav>
+          <div class="home-board-meta"><span id="window-label">Latest five days; older research retained if needed</span><div class="op-updated" id="publication-status" role="status" aria-live="polite">Checking published research…</div><a class="home-map-link" href="#op-map-panel">Explore the Ontario project map ↘</a></div>
+        <p class="home-credibility"><a href="./about.html">About ComIntel</a> · <a href="#method">Research methodology</a> · <a href="mailto:info@comintel.ca">Contact us</a></p>
+        <nav class="customer-routes" aria-label="Find the right commercial intelligence"><a href="./opportunities.html"><strong>Open purchasing opportunities</strong><span>Find published bids and check qualification requirements.</span></a><a href="./project-lifecycles.html"><strong>Upcoming projects</strong><span>Identify prospects during planning, investment and design.</span></a><a href="#lc-home-recent"><strong>Recent developments</strong><span>See changes that may affect your sales pipeline.</span></a><a href="./organizations.html"><strong>Company intelligence</strong><span>Research prospective customers and their investment activity.</span></a></nav>
         <p class="home-snapshot-note"><a href="./research.html">Browse by industry, equipment and city</a></p>
         <div class="op-explore-layout">
           <aside class="op-filter-sidebar" aria-label="Opportunity filters">
@@ -256,12 +290,14 @@
 
     <section class="section sector-section" id="solutions">
       <div class="wrap">
-        <div class="section-heading"><span class="section-number">Industries served</span><h2>Intelligence for suppliers and contractors</h2><p>Different businesses enter a development at different stages. Tell us what you supply and we can focus the research accordingly.</p></div>
+        <div class="section-heading"><span class="section-number">Industries served</span><h2>Find opportunities for your business</h2><p>Different businesses enter a development at different stages. Tell us what you supply and we can focus the research accordingly.</p></div>
         <div class="sector-grid">
           <article class="sector-card"><div class="sector-head"><span>01</span><span aria-hidden="true">↗</span></div><h3>HVAC &amp; mechanical</h3><p>Commercial facilities, new builds, expansions and possible mechanical-system requirements.</p><span class="sector-tag">CONSTRUCTION &amp; RETROFIT</span></article>
           <article class="sector-card"><div class="sector-head"><span>02</span><span aria-hidden="true">↗</span></div><h3>Industrial equipment</h3><p>Manufacturing investments, environmental approvals and proposed plant-equipment changes.</p><span class="sector-tag">PLANTS &amp; EQUIPMENT</span></article>
           <article class="sector-card"><div class="sector-head"><span>03</span><span aria-hidden="true">↗</span></div><h3>Electrical &amp; security</h3><p>Commercial and industrial developments that may require new systems and specialist trades.</p><span class="sector-tag">SYSTEMS &amp; INSTALLATION</span></article>
-          <article class="sector-card"><div class="sector-head"><span>04</span><span aria-hidden="true">↗</span></div><h3>Insurance &amp; facility services</h3><p>New and changing commercial properties that may eventually need ongoing business services.</p><span class="sector-tag">BUSINESS SERVICES</span></article>
+          <article class="sector-card"><div class="sector-head"><span>04</span><span aria-hidden="true">↗</span></div><h3>Facility &amp; business services</h3><p>New and changing commercial properties that may eventually need ongoing business services.</p><span class="sector-tag">BUSINESS SERVICES</span></article>
+          <article class="sector-card"><h3>Engineering &amp; consulting</h3><p>Feasibility, planning and design milestones where professional services may be needed.</p><span class="sector-tag">DESIGN &amp; ADVISORY</span></article>
+          <article class="sector-card"><h3>Construction &amp; specialist trades</h3><p>Commercial and industrial developments, infrastructure and potential subcontracting requirements.</p><span class="sector-tag">CONSTRUCTION &amp; INFRASTRUCTURE</span></article>
         </div>
       </div>
     </section>
@@ -309,7 +345,7 @@
           <label for="lead-products">Products or services (optional)</label>
           <input id="lead-products" name="products" type="text" maxlength="240" placeholder="e.g. pumps, switchgear, industrial HVAC">
           <label for="lead-sector">Your business</label>
-          <select id="lead-sector" name="sector"><option value="General commercial intelligence">Select a sector</option><option>Industrial equipment</option><option>HVAC / mechanical</option><option>Electrical</option><option>Security / fire systems</option><option>Insurance</option><option>Facility services</option><option>Other</option></select>
+          <select id="lead-sector" name="sector"><option value="General commercial intelligence">Select a sector</option><option>Construction / specialist trades</option><option>Engineering / consulting</option><option>Industrial equipment</option><option>HVAC / mechanical</option><option>Electrical</option><option>Security / fire systems</option><option>Insurance</option><option>Facility services</option><option>Other</option></select>
           <label for="lead-market">Area of interest</label>
           <select id="lead-market" name="market"><option>Southern Ontario</option><option>Toronto</option><option>Peel Region</option><option>Halton Region</option><option>York Region</option><option>Durham Region</option><option>Waterloo Region</option><option>Hamilton</option></select>
           <label for="lead-intelligence">Intelligence required</label>
@@ -323,7 +359,7 @@
     </section>
   </main>
   <footer class="footer">
-    <div class="wrap footer-top" id="contact"><div><a href="#top" class="footer-brand">COMINTEL<span>.</span></a><p>Commercial &amp; industrial development research<br>for suppliers in Southern Ontario.</p></div><div class="footer-links"><a href="./research.html">Research by industry and city</a><a href="#report">What you get</a><a href="./about.html">About ComIntel</a><a href="./services.html">Research services</a><a href="./opportunities.html">Opportunities</a><a href="./project-lifecycles.html">Project Lifecycles</a><a href="#solutions">Industries</a><a href="./request-sample.html">Sample report</a><a href="mailto:info@comintel.ca?subject=ComIntel%20inquiry">info@comintel.ca</a><a href="tel:+16473549898">647-354-9898</a></div></div>
+    <div class="wrap footer-top" id="contact"><div><a href="#top" class="footer-brand">COMINTEL<span>.</span></a><p>AI-powered business development intelligence<br>for Ontario contractors, suppliers and service providers.</p></div><div class="footer-links"><a href="./research.html">Research by industry and city</a><a href="#report">What you get</a><a href="./about.html">About ComIntel</a><a href="./services.html">Research services</a><a href="./opportunities.html">Opportunities</a><a href="./project-lifecycles.html">Project Lifecycles</a><a href="#solutions">Industries</a><a href="./request-sample.html">Sample report</a><a href="mailto:info@comintel.ca?subject=ComIntel%20inquiry">info@comintel.ca</a><a href="tel:+16473549898">647-354-9898</a></div></div>
     <div class="wrap footer-bottom"><span>© <span id="year">2026</span> ComIntel · comintel.ca</span><span>ComIntel.ca · Research is subject to source availability and verification. No guaranteed open tenders or purchasing authority.</span></div>
   </footer>
   <script src="./app.js" defer></script>
