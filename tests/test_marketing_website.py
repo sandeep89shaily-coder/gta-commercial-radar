@@ -270,9 +270,13 @@ class WebsiteTests(unittest.TestCase):
         linked = seo.lifecycle_dossiers([row],{row["id"]},public_ids={row["id"]:"LC-233"},dossiers=[dossier])
         for expected in ('data-detailed="true"', 'data-dossier-id="C101"',
                          'data-dossier-industry="Institutional construction"', 'data-research-record-count="2"',
-                         'Specialist equipment keyword', '/detailed-projects/c101.html',
+                         '/detailed-projects/c101.html',
                          '2 published research records · 1 with detailed research · 1 published directory entries'):
             self.assertIn(expected,linked)
+        # Search index is normalized, not a verbatim copy of dossier prose.
+        import re
+        search_index = re.search(r'data-search="([^"]*)"', linked).group(1)
+        self.assertTrue({"specialist", "equipment", "keyword"}.issubset(set(search_index.split())))
         self.assertEqual(linked.count('data-kind="published"'),1)
         self.assertIn('<strong>2</strong><span>Published project research records</span>', linked)
         standalone = {k:v for k,v in dossier.items() if k not in ("record_id","lc_id")}
