@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-16",
+  "method": "Independent factual paraphrases of issuer announcements; preserved historical project identity and budget basis. No open supplier packages asserted.",
+  "observations": [
+    {
+      "record_id": "lifecycle:LC-191",
+      "publisher": "Mayfair Gold Corp. via SEC",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1823255/000106299326006567/exhibit99-1.htm",
+      "source_lines": "6–27, 55–63",
+      "contact_corroboration": "https://mayfairgold.ca/contact/",
+      "previous_identity": "C059 / LC-191",
+      "scope": "Mayfair selected Metso Canada as preferred process plant OEM and Ausenco Engineering Canada ULC as EPCM consultant. Evaluation of 115 kV primary transformers and key high-voltage substation equipment is complete; firm orders are anticipated by year-end and early 2027. Detailed engineering and procurement preparation advance alongside provincial permitting; construction decision and start targeted for 2028, production for 2030, conditional on approvals.",
+      "public_contact": "Drew Anwyll, CEO; Desmond Tranquilla, Chief Projects Officer. Corporate enquiries: info@mayfairgold.ca, 1-855-350-5600. Not verified purchasing authority.",
+      "limitations": "CAD 450 million PFS initial development estimate, not awarded contract value. Specific electrical suppliers, order values, open packages and purchasing officer not confirmed."
+    },
+    {
+      "record_id": "lifecycle:LC-018",
+      "publisher": "Electra Battery Materials Corporation via GlobeNewswire",
+      "source_url": "https://www.globenewswire.com/news-release/2026/12/16/3422461/0/en/electra-provides-refinery-construction-update-targets-production-in-2027.html",
+      "source_lines": "54–77, 87–93",
+      "previous_identity": "LC-018",
+      "scope": "Electra reports major equipment installation about 90% complete in solvent extraction and crystallizer areas. WB Melback, FRP Systems, Kilmarnock Enterprises, Pro Pipe Construction and Pedersen Construction have assigned works. Piping, electrical and instrumentation installation continue. Mechanical completion targeted Q2 2027, commissioning and production in H2 2027. Several commissioning service proposals are being evaluated; no selected commissioning contractor announced.",
+      "public_contact": "Heather Smiles, VP External Affairs and Corporate Development, info@electrabmc.com, 416-900-3891. Garzon Duenas leads operational readiness and commissioning. Corporate route, not purchasing authority.",
+      "limitations": "No verified open supplier package, invitation deadline or unawarded purchasing value; commissioning proposals already under evaluation.",
+      "prior_budget_basis": "https://www.sec.gov/Archives/edgar/data/1907184/000117184326007252/exh_993.htm"
+    }
+  ]
+}
