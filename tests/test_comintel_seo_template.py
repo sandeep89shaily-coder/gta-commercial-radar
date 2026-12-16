@@ -80,6 +80,40 @@ class TestComIntelSeoTemplate(unittest.TestCase):
         for key in ("watermain-construction", "stormwater-drainage", "construction"):
             self.assertIn(seo.BASE + "industries/" + key + ".html", context)
 
+    def test_financial_disclosure_distinguishes_funding_and_project_value(self):
+        funding = {"procurement_value_status": "Up to CAD 30,848,956.80 federal contribution; total cost unknown."}
+        self.assertIsNone(seo.lifecycle_value(funding)[0])
+        markup = seo.lifecycle_financial_display(funding)
+        self.assertIn("30,848,956.80", markup)
+        self.assertIn("Total project cost not verified", markup)
+        self.assertNotIn('class="lc-value"', markup)
+        project = {"project_value_cad": 1700000000, "project_value_basis": "Potential investment if sanctioned", "procurement_value_status": "Up to CAD 31.5M federal funding."}
+        markup = seo.lifecycle_financial_display(project)
+        self.assertIn("1,700,000,000", markup)
+        self.assertIn("Potential investment if sanctioned", markup)
+        self.assertIn("31.5M", markup)
+        self.assertIn("Project cost not verified", seo.lifecycle_financial_display({}))
+        self.assertNotIn("Value not disclosed", seo.lifecycle_financial_display({}))
+
+    def test_dec15_publication_ledger_covers_new_approved_lifecycle_releases(self):
+        root = ROOT / "website"
+        feed = json.loads((root / "data/opportunities.json").read_text(encoding="utf-8"))
+        ledger = json.loads((root / "data/lifecycle-publication-events.json").read_text(encoding="utf-8"))
+        register = json.loads((ROOT / "editorial/lifecycle-master-register.json").read_text(encoding="utf-8"))
+        mapping = register["public_record_crosswalk"]
+        recorded = {e["record_id"]: e for e in ledger["events"]}
+        required = {f"lifecycle:LC-{n}" for n in range(389, 407)}
+        # New, approved lifecycle identities in releases since the Dec 15 cutover
+        # must be accompanied by a real editorial publication event.
+        for row in seo.lifecycle_items(feed["records"]):
+            entry = mapping.get(row["id"], {})
+            if (row.get("approved_for_publication") and row.get("first_seen", "") >= "2026-12-15"
+                    and entry.get("status") == "new_project_identity"):
+                required.add(row["id"])
+        self.assertFalse(required - recorded.keys(), sorted(required - recorded.keys()))
+        for rid in required:
+            self.assertEqual(recorded[rid]["project_id"], mapping[rid]["project_id"])
+
     def test_robots_sitemap(self):
         content = (ROOT / "website" / "robots.txt").read_text(encoding="utf-8")
         self.assertIn("Sitemap: " + seo.BASE + "sitemap.xml", content)
