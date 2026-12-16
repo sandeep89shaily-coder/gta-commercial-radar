@@ -1,0 +1,68 @@
+{
+  "toronto-city-hall": {
+    "name": "toronto-city-hall",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/City_Hall%2C_Toronto%2C_Ontario.jpg/960px-City_Hall%2C_Toronto%2C_Ontario.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:City_Hall,_Toronto,_Ontario.jpg",
+    "credit": "Jerome Decq; perspective and colour adjustments by Jacek Halicki",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "license_label": "CC BY 2.0",
+    "caption": "Representative owner context — Toronto City Hall, August 2008; not the contract worksite.",
+    "width": 960,
+    "height": 718
+  },
+  "brampton-city-hall": {
+    "name": "brampton-city-hall",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Brampton_ON_City-Hall_2024-03-25.jpg/960px-Brampton_ON_City-Hall_2024-03-25.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Brampton_ON_City-Hall_2024-03-25.jpg",
+    "credit": "Milan Suvajac",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license_label": "CC BY-SA 4.0",
+    "caption": "Representative owner context — Brampton City Hall, March 2024; not the contract worksite.",
+    "width": 960,
+    "height": 641
+  },
+  "mississauga-city-hall": {
+    "name": "mississauga-city-hall",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/MississaugaCityHall.jpg/960px-MississaugaCityHall.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:MississaugaCityHall.jpg",
+    "credit": "Mikerussell",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "license_label": "CC BY-SA 3.0",
+    "caption": "Representative owner context — Mississauga Civic Centre, uploaded September 2007; not the contract worksite.",
+    "width": 960,
+    "height": 716
+  },
+  "go-rail-context": {
+    "name": "go-rail-context",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Toronto_ON_GO-Transit_2021-09-15.jpg/960px-Toronto_ON_GO-Transit_2021-09-15.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Toronto_ON_GO-Transit_2021-09-15.jpg",
+    "credit": "Milan Suvajac",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license_label": "CC BY-SA 4.0",
+    "caption": "Representative transit network context — GO trains at Toronto rail corridor, September 2021; not the specific project or new works.",
+    "width": 960,
+    "height": 638
+  },
+  "wastewater-context": {
+    "name": "wastewater-context",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Ashbridges_Bay_Wastewater_Treatment_Plant.JPG/960px-Ashbridges_Bay_Wastewater_Treatment_Plant.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Ashbridges_Bay_Wastewater_Treatment_Plant.JPG",
+    "credit": "SimonP",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "license_label": "CC BY-SA 3.0",
+    "caption": "Representative wastewater infrastructure — Ashbridges Bay treatment plant, Toronto, May 2010; not the profiled project or current work.",
+    "width": 960,
+    "height": 544
+  },
+  "bridge-context": {
+    "name": "bridge-context",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Cottrelle_Blvd_bridge_construction_Brampton.jpg/960px-Cottrelle_Blvd_bridge_construction_Brampton.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cottrelle_Blvd_bridge_construction_Brampton.jpg",
+    "credit": "Transportfan70",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license_label": "CC BY-SA 4.0",
+    "caption": "Representative bridge construction — Cottrelle Boulevard, Brampton, March 2024; not the profiled worksite or a current progress photo.",
+    "width": 960,
+    "height": 590
+  }
+}

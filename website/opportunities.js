@@ -2,7 +2,7 @@
 (function () {
   "use strict";
 
-  var state = { records: [], lane: "all", city: "all", query: "", sort: "recent", loaded: false, map: null, mapLoaded: false, mapRecords: [], markersById: {} };
+  var state = { records: [], lane: "all", city: "all", query: "", sort: "recent", loaded: false, map: null, mapLoaded: false, mapRecords: [], markersById: {}, photos: {} };
   var byId = function (id) { return document.getElementById(id); };
 
   function torontoToday() {
@@ -95,6 +95,25 @@
     byId("window-label").textContent = pretty(begin, true) + " — " + pretty(today, false) +
       (older.length ? " · " + older.length + " older procurement notices retained" : "");
   }
+  function photoFigure(rec) {
+    var photo = state.photos[rec.id];
+    if (!photo || !/^\/project-images\/[a-z0-9-]+\.jpg$/.test(photo.path || "") ||
+        !validUrl(photo.source) || !validUrl(photo.license) || typeof photo.caption !== "string" ||
+        typeof photo.credit !== "string" || typeof photo.license_label !== "string") return null;
+    var figure = textEl("figure", "op-context-photo", "");
+    var img = document.createElement("img");
+    img.src = photo.path; img.alt = photo.caption; img.loading = "lazy"; img.decoding = "async";
+    img.width = Number(photo.width) || 960; img.height = Number(photo.height) || 640;
+    img.addEventListener("error", function () { figure.remove(); }, {once:true});
+    var caption = textEl("figcaption", "", photo.caption + " · ");
+    var source = textEl("a", "", photo.credit);
+    source.href = photo.source; source.rel = "noopener noreferrer";
+    var license = textEl("a", "", photo.license_label);
+    license.href = photo.license; license.rel = "noopener noreferrer";
+    caption.append(source, document.createTextNode(" · "), license, document.createTextNode(" · resized"));
+    figure.append(img, caption);
+    return figure;
+  }
   function makeCard(rec) {
     var card = textEl("article", "op-card " + rec.lane, "");
     card.dataset.recordId = rec.id || "";
@@ -108,6 +127,8 @@
     var body = textEl("div", "op-card-content", "");
     body.appendChild(textEl("div", "op-card-city", rec.city));
     body.appendChild(textEl("h3", "", rec.title));
+    var photo = photoFigure(rec);
+    if (photo) body.appendChild(photo);
     if (rec.bid_deadline) {
       body.appendChild(textEl("p", "op-card-scope", "Bid deadline: " + rec.bid_deadline));
       if (rec.stage) body.appendChild(textEl("p", "op-card-scope", rec.stage));
@@ -597,6 +618,14 @@
             item.map_source_name = override.map_source_name;
           });
           initialize(items, payload.published_on || "", today);
+          // Optional photo assets never block displaying procurement research.
+          fetch("/project-photo-map.json", {cache:"no-cache"})
+            .then(function (response) { if (!response.ok) throw Error("Photo map unavailable"); return response.json(); })
+            .then(function (photos) {
+              if (!photos || typeof photos !== "object" || Array.isArray(photos)) return;
+              state.photos = photos;
+              render();
+            }).catch(function () {});
         });
     })
     .catch(function () {
