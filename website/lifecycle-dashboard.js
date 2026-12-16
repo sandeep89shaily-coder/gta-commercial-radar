@@ -47,7 +47,7 @@
   const grid = el("lc-cards");
   if (!grid) return;
   const cards = Array.from(grid.querySelectorAll(".lc-card"));
-  const inputs = ["lc-search","lc-industry","lc-location","lc-stage","lc-sort"].map(el);
+  const inputs = ["lc-search","lc-industry","lc-location","lc-stage","lc-sort","lc-supplier","lc-commercial","lc-recency","lc-contact"].map(el).filter(Boolean);
   const normalize = value => String(value || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
   const searchable = new Map(cards.map(c => [c, normalize([c.dataset.projectId,c.dataset.name,c.dataset.search,c.textContent].join(" "))]));
   const titleText = c => normalize(c.querySelector("h3")?.textContent || c.dataset.name);
@@ -114,15 +114,18 @@
     }
   }
   function render() {
-    const [search,industry,location,stage,sort] = inputs.map(i => i.value);
+    const [search,industry,location,stage,sort] = ["lc-search","lc-industry","lc-location","lc-stage","lc-sort"].map(id => el(id)?.value || "");
+    const [supplier,commercial,recency,contact] = ["lc-supplier","lc-commercial","lc-recency","lc-contact"].map(id => el(id)?.value || "");
+    const now = Date.now();
     const query = normalize(search);
     const words = query.split(/\s+/).filter(Boolean);
     const relevance = c => !query ? 0 : (normalize(c.dataset.projectId) === query || normalize(c.dataset.dossierId) === query) ? 4 : titleText(c) === query ? 3 : titleText(c).includes(query) ? 2 : words.every(w => titleText(c).includes(w)) ? 1 : 0;
     selected = cards.filter(c => {
       const d=c.dataset;
-      return (!industry||d.industry===industry||d.dossierIndustry===industry)&&(!location||d.location===location)&&(!stage||(stage==="Detailed research"?d.detailed==="true":d.stage===stage))&&words.every(w=>searchable.get(c).includes(w));
+      const publishedAt = Date.parse(d.publicationAt);
+      const recentMatch = !recency || (Number.isFinite(publishedAt) && publishedAt <= now && now - publishedAt <= Number(recency)*86400000);
+      return (!industry||d.industry===industry||d.dossierIndustry===industry)&&(!location||d.location===location)&&(!stage||(stage==="Detailed research"?d.detailed==="true":d.stage===stage))&&(!supplier||(d.supplier||"").split("|").includes(supplier))&&(!commercial||d.commercial===commercial)&&(!contact||d.contact===contact)&&recentMatch&&words.every(w=>searchable.get(c).includes(w));
     });
-    const now = Date.now();
     const active = c => fresh(c.dataset.publicationKind,c.dataset.publicationAt,now);
     cards.forEach(c => {
       const existing = c.querySelector(".lc-fresh-badge");
