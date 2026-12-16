@@ -49,3 +49,11 @@
 .lc-home-card time{font-size:.85rem}
 
 .lc-card .lc-financial-basis{font-size:13px;line-height:1.45;color:#324b58}.lc-card .lc-financial-basis strong{color:#176a58}
+
+/* Customer-first project presentation */
+.project-photo{margin:12px 0;max-width:840px}.project-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#eef3f5;border-radius:8px}.project-photo figcaption{font-size:12px;color:#526578;line-height:1.45;margin-top:6px}.lc-card .project-photo{margin:2px 0}.lc-card .project-photo figcaption{font-size:11px}.lc-card .lc-commercial{font-size:13px;background:#edf4f4;padding:7px 9px;border-radius:6px}.lc-cards{align-items:stretch}.lc-card .lc-action{margin-top:auto}
+
+.lc-supplier-label{font-size:11px;color:#526578;font-weight:650}.lc-supplier-tags{display:flex;flex-wrap:wrap;gap:4px}.lc-supplier-tags span{font-size:11px;color:#1b4d52;background:#edf5f4;border:1px solid #d4e6e3;border-radius:5px;padding:3px 6px}.lc-controls{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:900px){.lc-controls{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.lc-controls{grid-template-columns:1fr}}
+
+/* Commercial-first project profile: preserve full research further down. */
+.lc-commercial-brief{border-top:4px solid #176a58}.lc-profile-facts{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:12px;margin:12px 0}.lc-profile-facts>div{background:#f1f6f6;border:1px solid #dce6e8;border-radius:8px;padding:13px;min-width:0;overflow-wrap:anywhere}.lc-profile-facts>div>span{display:block;font-size:12px;color:#526578;margin-bottom:5px}.lc-profile-facts>div>strong{font-size:16px;display:block}.lc-profile-facts p{margin:4px 0}.lc-profile-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}.lc-profile-actions a{padding:9px 13px;border:1px solid #176a58;border-radius:6px;color:#176a58;text-decoration:none;font-weight:650}.lc-profile-actions a:first-child{background:#176a58;color:#fff}.lc-profile-actions a:focus-visible{outline:2px solid #176a58;outline-offset:3px}@media(max-width:700px){.lc-profile-facts{grid-template-columns:1fr}.lc-profile-actions a{flex:1 1 100%;text-align:center}}

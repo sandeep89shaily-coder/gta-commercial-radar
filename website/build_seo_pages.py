@@ -11,6 +11,7 @@ from zoneinfo import ZoneInfo
 from xml.etree.ElementTree import Element, SubElement, ElementTree
 from validate_public_feed import validate_publication, select_live_rows
 from evergreen_guides import GUIDES
+from project_photos import photo_markup
 from project_archive import project_rows
 from detailed_dossiers import load_dossiers, render_profile, render_card, load_existing_updates, sections as dossier_sections, render_lines as dossier_render_lines
 
@@ -376,6 +377,44 @@ def lifecycle_stage(r):
     return "Other / unclassified"
 
 
+# Keyword-based research navigation, not verified package availability.
+SUPPLIER_TERMS = {
+    "Pumps & fluid systems": r"\b(pumps?|pumping|valves?|hydraulics?|dewatering|fluid handling)\b",
+    "Electrical & power systems": r"\b(electrical|switchgear|transformers?|substations?|generators?|power distribution|transmission lines?)\b",
+    "Automation & robotics": r"\b(automation|robotics?|robotic|plc|scada|process controls?|instrumentation)\b",
+    "Machining & fabrication": r"\b(cnc|machining|fabrication|welding|machine tools?|metrology)\b",
+    "HVAC & mechanical": r"\b(hvac|mechanical|boilers?|chillers?|ventilation|refrigeration|cooling towers?)\b",
+    "Water & environmental systems": r"\b(wastewater|sewage|filtration|water treatment|stormwater|environmental remediation)\b",
+    "Civil & concrete works": r"\b(civil|concrete|excavation|earthworks?|paving|road rehabilitation|bridges?)\b",
+    "Building & roofing trades": r"\b(roofing|roofs?|cladding|building envelope|fit.out|drywall|structural steel)\b",
+    "Fire & security systems": r"\b(fire protection|fire alarms?|sprinklers?|access control|security systems?)\b",
+    "Mining & drilling services": r"\b(drilling|geophysics|geochemical|mineral processing|crushers?|mine development)\b",
+    "Material handling & storage": r"\b(conveyors?|material handling|warehousing|storage racks?|cranes?|lifting equipment)\b",
+    "Food processing & packaging": r"\b(food processing|food preservation|packaging|dairy processing|pasteuri[sz]ation)\b",
+    "Engineering & design": r"\b(engineering|feasibility|design services?|design consulting|geotechnical)\b",
+    "Maintenance & inspection": r"\b(maintenance|refurbishment|overhauls?|inspection|non.destructive testing|ndt)\b",
+}
+
+
+def supplier_tags(text):
+    return [label for label, pattern in SUPPLIER_TERMS.items()
+            if re.search(pattern, text or "", re.I)]
+
+
+def supplier_status(row):
+    stage = lifecycle_stage(row)
+    if stage == "Awarded":
+        return "Award mentioned — verify scope"
+    if stage in {"Planning / proposed", "Approvals / permits", "Design", "Investment / funding"}:
+        return "Early-stage research"
+    return "Monitor / verify purchasing"
+
+
+def supplier_tag_markup(tags):
+    return ('<p class="lc-supplier-label">Topics mentioned in research:</p>'
+            '<div class="lc-supplier-tags">' + "".join('<span>' + esc(tag) + '</span>' for tag in tags) + '</div>') if tags else ""
+
+
 def lifecycle_contact(r, release_ids):
     contact = r.get("public_contact") if r["id"] in release_ids and r.get("contact_source_url") else None
     return (esc(contact) + " · " + evidence(r["contact_source_url"], "Contact source")
@@ -450,30 +489,50 @@ def supplier_summary(r, contact_ids):
     )
 
 
-def lifecycle_profile(r, release_ids):
-    v, basis = lifecycle_value(r)
-    investment = f"CAD {v:,} — {basis}" if v is not None else "Not publicly established."
-    contact = lifecycle_contact(r,release_ids)
+def lifecycle_profile(r, release_ids, publication_event=None, photo=""):
+    contact = lifecycle_contact(r, release_ids)
+    follow = r.get("supplier_follow_up") or "Verify the next project milestone and procurement route."
+    tags = supplier_tags(" ".join(str(r.get(k) or "") for k in
+                                 ("title", "scope", "equipment_quantity_summary", "supplier_follow_up")))
+    change = ""
+    if publication_event:
+        stamp = publication_event["published_at"]
+        date = dt.datetime.fromisoformat(stamp.replace("Z", "+00:00")).astimezone(ZoneInfo("America/Toronto")).date().isoformat()
+        change = (f'<section class="seo-card lc-change" id="project-update"><h2>What changed</h2>'
+                  f'<p>{esc(publication_event["summary"])}</p>'
+                  f'<p>Published <time datetime="{esc(stamp)}">{esc(date)}</time></p></section>')
     return (f'<p class="seo-eyebrow">LATEST RECORDED MILESTONE · {esc(r["source_date"])}</p>'
             f'<h1>{esc(r["title"])}</h1><p class="seo-lead">{esc(r["company"])} · {esc(r["city"])}</p>'
-            + supplier_summary(r, release_ids) +
-            f'<p>{link("project-lifecycles.html","Back to project directory")}</p>'
+            '<section class="seo-card lc-commercial-brief" aria-label="Commercial summary">'
+            '<h2>Commercial intelligence at a glance</h2><div class="lc-profile-facts">'
+            f'<div><span>Project stage</span><strong>{esc(r.get("stage") or "Stage unconfirmed")}</strong></div>'
+            f'<div><span>Commercial status</span><strong>{esc(supplier_status(r))}</strong></div>'
+            '<div><span>Financial context</span>' + lifecycle_financial_display(r) + '</div></div>'
+            '<p class="lc-note">Research lead, not a verified open order. Check the original evidence before approaching the organization.</p>'
+            + supplier_tag_markup(tags) +
+            '<h3>Recommended supplier follow-up</h3><p>' + esc(follow) + '</p>'
+            '<p><strong>Public inquiry route:</strong> ' + contact + '</p>'
+            '<div class="lc-profile-actions">' + evidence(r["source_url"], "Open original project source") +
+            '<a href="/request-sample.html">Request tailored intelligence</a>'
+            '<a href="/project-lifecycles.html">Back to project directory</a></div></section>'
+            + change + photo +
             '<div class="lc-profile-grid">'
             f'<section class="seo-card"><h2>Project overview &amp; investment</h2><dl class="lc-facts">'
             f'<dt>Location</dt><dd>{esc(r.get("address") or "Exact site not established")}</dd>'
-            f'<dt>Recorded stage</dt><dd>{esc(r.get("stage"))}</dd><dt>Reported value</dt><dd>{esc(investment)}</dd>'
-            f'<dt>Latest development</dt><dd>{esc(r["scope"])}</dd></dl></section>'
+            f'<dt>Recorded stage</dt><dd>{esc(r.get("stage"))}</dd><dt>Latest development</dt><dd>{esc(r["scope"])}</dd></dl>'
+            + lifecycle_financial_display(r) + '</section>'
             '<section class="seo-card"><h2>Dated lifecycle timeline</h2>' + lifecycle_timeline(r) + '</section>'
-            f'<section class="seo-card"><h2>Owners, consultants, contractors &amp; suppliers</h2><p>{esc(r["company"])}</p>'
-            '<p class="lc-note">Organizations named in the approved brief. Individual roles, suppliers and awards are not assumed; consult the documented scope above.</p></section>'
             f'<section class="seo-card"><h2>Equipment &amp; awarded packages</h2><p>{esc(r.get("equipment_quantity_summary") or "See documented scope; a separate equipment schedule is not established.")}</p>'
             f'<p>{esc(r.get("procurement_value_status") or "No separately verified package award data.")}</p></section>'
-            f'<section class="seo-card"><h2>Outstanding &amp; potential requirements</h2><p>{esc(r.get("supplier_follow_up") or "Verify the next project milestone and procurement route.")}</p>'
+            f'<section class="seo-card"><h2>Owners, consultants, contractors &amp; suppliers</h2><p>{esc(r["company"])}</p>'
+            '<p class="lc-note">Organizations named in the approved brief. Individual roles, suppliers and awards are not assumed; consult the documented scope above.</p></section>'
+            f'<section class="seo-card"><h2>Outstanding &amp; potential requirements</h2><p>{esc(follow)}</p>'
             '<p class="lc-note">Research direction, not proof of an open order or unawarded package.</p></section>'
             f'<section class="seo-card"><h2>Contact directory</h2><p>{contact}</p><p class="lc-note">Verify the current role; purchasing authority is not confirmed.</p></section>'
             '<section class="seo-card"><h2>Original source documents</h2><p>' + evidence(r["source_url"],"Original project source") +
             (' · ' + evidence(r["contact_source_url"],"Public contact source") if r["id"] in release_ids and r.get("contact_source_url") else '') +
             '</p><p>Individual timeline sources are linked above.</p></section></div>')
+
 
 
 def load_tracking_index(path):
@@ -555,7 +614,7 @@ def lifecycle_publication_events(path, items, public_ids):
             href=BASE + project_path(eligible[event["record_id"]])) for event in latest.values()}
 
 
-def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=None, master_stats=None, publication_events=None, dossiers=()):
+def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=None, master_stats=None, publication_events=None, dossiers=(), photo_root=None):
     items = lifecycle_items(rows)
     linked_dossiers = {r["record_id"]: r for r in dossiers if r.get("record_id")}
     standalone_dossiers = [r for r in dossiers if not r.get("record_id")]
@@ -583,7 +642,12 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
       <div class="lc-controls"><label>Search<input id="lc-search" type="search" placeholder="Company, project, equipment…"></label>
       <label>Industry<select id="lc-industry">{options([lifecycle_industry(r) for r in items] + [r["sector"] for r in dossiers] + (["Unclassified"] if tracking else []),"All industries")}</select></label>
       <label>Location<select id="lc-location">{options([r["city"] for r in items] + [r["location"] for r in tracking] + (["Ontario"] if dossiers else []),"All Ontario")}</select></label>
-      <label>Stage<select id="lc-stage">{options([lifecycle_stage(r) for r in items] + (["Detailed research"] if dossiers else []) + (["Tracking / verification pending"] if tracking else []),"All stages")}</select></label></div>
+      <label>Stage<select id="lc-stage">{options([lifecycle_stage(r) for r in items] + (["Detailed research"] if dossiers else []) + (["Tracking / verification pending"] if tracking else []),"All stages")}</select></label>
+      <label>Products &amp; services<select id="lc-supplier">{options(SUPPLIER_TERMS,"All supplier topics")}</select></label>
+      <label>Commercial status<select id="lc-commercial">{options(["Early-stage research","Award mentioned — verify scope","Monitor / verify purchasing","Detailed research — verify purchasing","Tracking only"],"All commercial statuses")}</select></label>
+      <label>Publication recency<select id="lc-recency"><option value="">Any publication date</option><option value="7">Published in last 7 days</option><option value="30">Published in last 30 days</option></select></label>
+      <label>Contact availability<select id="lc-contact"><option value="">Any contact status</option><option value="route">Public inquiry route on file</option></select></label></div>
+      <p class="lc-note">Supplier topics match terms mentioned in published research, including historical or awarded work. They are not confirmed requirements. Recency uses recorded publication events, not source dates. For open bids, use the <a href="/opportunities.html">procurement board</a>.</p>
       <div class="lc-toolbar"><p id="lc-count" aria-live="polite">{published_document_count} published research records · {len(dossiers)} with detailed research · {len(items) + len(standalone_dossiers)} published directory entries · {len(tracking)} tracking-only entries</p>
       <label>Sort <select id="lc-sort"><option value="recent">Latest updates first</option><option value="value">Highest reported value</option><option value="name">Company A–Z</option></select></label>
       <div class="lc-view" role="group" aria-label="Display view"><button type="button" data-view="grid" aria-pressed="true">Grid</button><button type="button" data-view="list" aria-pressed="false">List</button><button type="button" data-view="map" aria-pressed="false">Map</button></div>
@@ -594,6 +658,9 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
     def card(r):
         v,basis = lifecycle_value(r)
         financial = lifecycle_financial_display(r)
+        photo = photo_markup(r["id"], photo_root)
+        commercial = supplier_status(r)
+        tags = supplier_tags(" ".join(str(r.get(k) or "") for k in ("title","scope","equipment_quantity_summary","supplier_follow_up")))
         contact = lifecycle_contact(r, release_ids)
         has_contact = bool(r["id"] in release_ids and r.get("contact_source_url") and r.get("public_contact"))
         lat,lon = r.get("map_latitude"),r.get("map_longitude")
@@ -612,26 +679,32 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
         detail_link = (f'<p class="lc-change"><strong>Detailed investigation {esc(dossier["id"])}:</strong> {esc(dossier["summary"])} <a href="/{esc(dossier["path"])}">Read detailed research</a></p>' if dossier else "")
         search = " ".join([pid] + [str(r.get(k,"")) for k in ("company","title","city","scope","equipment_quantity_summary","supplier_follow_up","address")] + ([dossier["id"], dossier["markdown"]] if dossier else []))
         return (f'<article class="lc-card" data-kind="published"{detailed_attr} data-project-id="{esc(pid)}" data-industry="{esc(lifecycle_industry(r))}" data-location="{esc(r["city"])}" data-stage="{esc(lifecycle_stage(r))}"'
-                f' data-date="{esc(r["source_date"])}" data-name="{esc(r["company"])}" data-value="{v if v is not None else -1}" data-search="{esc(search)}" data-href="{esc(href)}"{coord}{freshness}>'
+                f' data-date="{esc(r["source_date"])}" data-name="{esc(r["company"])}" data-value="{v if v is not None else -1}" data-supplier="{esc("|".join(tags))}" data-commercial="{esc(commercial)}" data-contact="{"route" if has_contact else ""}" data-search="{esc(search)}" data-href="{esc(href)}"{coord}{freshness}>'
                 f'<div class="lc-card-top"><time datetime="{esc(r["source_date"])}" title="Source milestone date">Source: {esc(r["source_date"])}</time><span class="lc-chip">{esc(lifecycle_stage(r))}</span></div>'
                 f'<h3>{link(project_path(r),r["company"])}</h3><p class="lc-card-title">{esc(r["title"])}</p>'
-                f'<p class="lc-location">{esc(r["city"])} · {esc(lifecycle_industry(r))}</p>{financial}'
-                + change + detail_link + f'<p class="lc-summary">{esc(r["scope"])}</p><p class="lc-note">{"Public contact available" if has_contact else "Contact not verified"}</p>'
+                + photo +
+                f'<p class="lc-location">{esc(r["city"])} · {esc(lifecycle_industry(r))}</p><p class="lc-commercial"><strong>Commercial status:</strong> {esc(commercial)}</p>{financial}'
+                + supplier_tag_markup(tags) + change + detail_link + f'<p class="lc-summary">{esc(r["scope"])}</p><p class="lc-note">{"Public inquiry route on file — buyer authority unconfirmed" if has_contact else "Contact not verified"}</p>'
                 '<details><summary>Quick details</summary>'
                 f'<p><strong>Recorded stage:</strong> {esc(r.get("stage"))}</p><p><strong>Contact:</strong> {contact}</p>'
                 f'<p><strong>Next action:</strong> {esc(r.get("supplier_follow_up") or "Verify the next milestone.")}</p>'
                 + lifecycle_timeline(r) + '</details>'
                 f'<a class="lc-action" href="{esc(href)}">View project profile →</a></article>')
+    def dossier_card(r):
+        markup = render_card(r).replace('data-kind="dossier"', 'data-kind="published" data-detailed="true"', 1)
+        tags = supplier_tags(r["title"] + " " + r["markdown"])
+        markup = markup.replace('data-kind="published"', 'data-kind="published" data-commercial="Detailed research — verify purchasing" data-supplier="' + esc("|".join(tags)) + '"', 1)
+        return markup.replace('<p class="lc-location">', photo_markup(r["id"], photo_root) + supplier_tag_markup(tags) + '<p class="lc-location">', 1)
     def tracking_card(r):
         search = " ".join((r["id"],r["name"],r["location"]))
-        return (f'<article class="lc-card lc-tracking" data-kind="tracking" data-industry="Unclassified"'
+        return (f'<article class="lc-card lc-tracking" data-kind="tracking" data-commercial="Tracking only" data-industry="Unclassified"'
                 f' data-location="{esc(r["location"])}" data-stage="Tracking / verification pending"'
                 f' data-date="" data-name="{esc(r["name"])}" data-value="-1" data-search="{esc(search)}">'
                 f'<div class="lc-card-top"><span>{esc(r["id"])}</span><span class="lc-chip">Tracking only</span></div>'
                 f'<h3>{esc(r["name"])}</h3><p class="lc-location">{esc(r["location"])}</p>'
                 '<p class="lc-note">Project identity, current status and commercial details await publication review.</p>'
                 '<details><summary>Tracking details</summary><p>This entry is part of the research register. No verified milestone, investment, contact or live procurement package is asserted here. A published brief may exist separately until identities are reconciled.</p></details></article>')
-    return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + "".join(render_card(r).replace('data-kind="dossier"', 'data-kind="published" data-detailed="true"', 1) for r in standalone_dossiers) + "".join(tracking_card(r) for r in tracking) + '</div></section><script defer src="/lifecycle-dashboard.js?v=20261213-document-count"></script>'
+    return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + "".join(dossier_card(r) for r in standalone_dossiers) + "".join(tracking_card(r) for r in tracking) + '</div></section><script defer src="/lifecycle-dashboard.js?v=20261215-supplier-filters"></script>'
 
 
 def generate(out, today=None):
@@ -758,8 +831,8 @@ def generate(out, today=None):
         if record_id not in published_records or public_ids.get(record_id) != dossier["lc_id"]:
             raise ValueError("Unreconciled detailed research: " + dossier["id"])
     for dossier in dossiers:
-        write(dossier["path"], dossier["title"] + " — detailed project research", "Detailed Ontario project lifecycle research: " + dossier["title"], render_profile(dossier), [("","Home"),("project-lifecycles.html","Project lifecycles"),(dossier["path"],dossier["title"])])
-    lifecycle_body = '<p class="seo-eyebrow">AI-ASSISTED ONTARIO INDUSTRIAL &amp; COMMERCIAL INTELLIGENCE</p><h1>Ontario project lifecycle intelligence</h1><p class="seo-lead">ComIntel combines AI-assisted research with source review to organize named commercial and industrial investments, documented project stages, available business contacts and supplier follow-up questions. Follow projects from planning through construction and operations; dates represent source milestones, not necessarily recent changes.</p><p>' + link("opportunities.html","Live procurement") + ' · ' + link("project-archive.html","All dated research and past tenders") + '</p><h2>Latest project updates first</h2><p>New and updated projects are prioritized for 72 hours after publication; remaining projects are ordered by source milestone. Tracking entries remain searchable; a routine review does not make a project new.</p>' + lifecycle_dossiers(lifecycle_rows, lifecycle_contact_ids, today, tracking, public_ids, master_stats, publication_events, dossiers)
+        write(dossier["path"], dossier["title"] + " — detailed project research", "Detailed Ontario project lifecycle research: " + dossier["title"], render_profile(dossier).replace("</h1>", "</h1>" + photo_markup(dossier["id"], out), 1), [("","Home"),("project-lifecycles.html","Project lifecycles"),(dossier["path"],dossier["title"])])
+    lifecycle_body = '<p class="seo-eyebrow">AI-ASSISTED ONTARIO INDUSTRIAL &amp; COMMERCIAL INTELLIGENCE</p><h1>Ontario project lifecycle intelligence</h1><p class="seo-lead">ComIntel combines AI-assisted research with source review to organize named commercial and industrial investments, documented project stages, available business contacts and supplier follow-up questions. Follow projects from planning through construction and operations; dates represent source milestones, not necessarily recent changes.</p><p>' + link("opportunities.html","Live procurement") + ' · ' + link("project-archive.html","All dated research and past tenders") + '</p><h2>Latest project updates first</h2><p>New and updated projects are prioritized for 72 hours after publication; remaining projects are ordered by source milestone. Tracking entries remain searchable; a routine review does not make a project new.</p>' + lifecycle_dossiers(lifecycle_rows, lifecycle_contact_ids, today, tracking, public_ids, master_stats, publication_events, dossiers, out)
     write("project-lifecycles.html","AI-assisted Ontario industrial and commercial project lifecycle research","Explore source-reviewed Ontario industrial and commercial project lifecycles, planning and investment milestones, public business contacts and possible supplier follow-up. Not all projects have open bids.",lifecycle_body,[("","Home"),("project-lifecycles.html","Project lifecycles")])
     lifecycle_ids = {r["id"] for r in lifecycle_items(archive_rows)}
     for r in archive_rows:
@@ -784,14 +857,10 @@ def generate(out, today=None):
         status_notice = "Historical research: this dated project brief is outside the live procurement selection. Its deadline or stage may have changed." if r["id"] not in active_ids else "Current opportunity-board research: verify its original source and current purchasing status."
         body=f'<p class="seo-eyebrow">PUBLIC RESEARCH BRIEF · {esc(r["source_date"])}</p><h1>{esc(title)}</h1>{supplier_summary(r, release_ids)}<p class="seo-notice">{esc(status_notice)} This is a dated research brief, not a confirmed open supplier package. Verify current status with the source before acting.</p><h2>Project information</h2><dl class="seo-facts">{dl}</dl><h2>Evidence and next steps</h2><p>{source}. Buyer authority and unawarded supplier scope are not confirmed unless explicitly supported by the source.</p><p>{link("opportunities.html","View current opportunities")} · {link("research.html","Browse industry and city research")} · {link("project-archive.html","Historical project archive")}</p>'
         if r["id"] in lifecycle_ids:
-            body = lifecycle_profile(r, lifecycle_contact_ids)
+            body = lifecycle_profile(r, lifecycle_contact_ids, publication_events.get(r["id"]), photo_markup(r["id"], out))
             update = iaac_existing_updates.get(r["id"])
             if update:
                 body += ('<section class="seo-card"><h2>IAAC research update — ' + esc(update["review_date"]) + '</h2><p>' + esc(update["source_basis"]) + '</p>' + ''.join('<h3>' + esc(heading) + '</h3>' + dossier_render_lines(lines) for heading, lines in dossier_sections(update["markdown"])) + '</section>')
-            event = publication_events.get(r["id"])
-            if event:
-                body += (f'<section class="seo-card lc-change"><h2>What changed</h2><p>{esc(event["summary"])}</p>'
-                         f'<p>Published <time datetime="{esc(event["published_at"])}">{esc(event["published_at"][:10])}</time></p></section>')
         dossier = linked_dossiers.get(r["id"])
         if dossier:
             body += (f'<section class="seo-card"><h2>Detailed commercial investigation — {esc(dossier["id"])}</h2><p>{esc(dossier["summary"])}</p><p><a href="/{esc(dossier["path"])}">Read the detailed investigation, contact channels and evidence</a></p></section>')

@@ -19,6 +19,8 @@ on:
       - 'website/premium.css'
       - 'website/analytics.js'
       - 'website/build_seo_pages.py'
+      - 'website/project_photos.py'
+      - 'website/data/project-photos.json'
       - 'website/detailed_dossiers.py'
       - 'website/data/linked-detailed-dossiers.json'
       - 'website/lifecycle-dashboard.js'
@@ -75,6 +77,7 @@ jobs:
           cp website/data/opportunities.json website/data/opportunity-map-overrides.json _site/data/
           test -s _site/data/opportunity-map-overrides.json
           cp website/seo.css _site/
+          python3 website/project_photos.py _site
           python3 website/build_seo_pages.py --out _site
           test -s _site/research.html
           test -s _site/project-archive.html

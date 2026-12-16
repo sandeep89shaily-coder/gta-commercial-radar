@@ -32,6 +32,7 @@
   @media(max-width:760px){.header .nav .nav-contact{border-color:#6aafa9}}
   </style>
   <style>
+  .customer-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.customer-cta a{border:1px solid #176a58;padding:10px 15px;border-radius:7px;color:#176a58;font-weight:700;text-decoration:none}.customer-cta a:first-child{background:#176a58;color:#fff}.customer-routes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0 24px}.customer-routes a{display:flex;flex-direction:column;gap:5px;background:#fff;border:1px solid #dce6e8;border-radius:9px;padding:15px;color:#17364a;text-decoration:none}.customer-routes span{font-size:13px;color:#526578}.customer-routes a:hover{border-color:#176a58}@media(max-width:900px){.customer-routes{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:440px){.customer-routes{grid-template-columns:1fr}}
   .home-op-board{padding:24px 0 48px;scroll-margin-top:120px}
   .home-op-board .op-board-intro{align-items:center;margin-bottom:20px}
   .home-op-board #board-title{font-size:clamp(30px,4vw,52px);line-height:1.1;letter-spacing:-.045em;margin:8px 0 10px;color:#153149}
@@ -85,12 +86,13 @@
         <div class="op-board-intro">
           <div>
             <div class="op-section-label">ONTARIO / AI-POWERED PROJECT LIFECYCLE INTELLIGENCE</div>
-            <h1 id="board-title">See Ontario projects earlier. Understand what comes next<span class="op-mark">.</span></h1>
-            <p>ComIntel uses AI-assisted research and human source review to connect public evidence across the project lifecycle—from investment and planning to procurement, construction and maintenance. <a href="./project-lifecycles.html">Explore project lifecycle intelligence</a>, or browse dated public tenders and contractor qualifications below. Verify tender eligibility, deadlines and addenda with the issuing authority before bidding.</p>
+            <h1 id="board-title">Find your next business opportunity earlier<span class="op-mark">.</span></h1>
+            <p>Discover Ontario industrial expansions, infrastructure projects and procurement signals. Find out who is investing, what they may need and how to follow up — with original public sources and clear purchasing-status labels.</p><div class="customer-cta"><a href="./project-lifecycles.html">Explore project intelligence →</a><a href="./request-sample.html">Request a tailored sample</a></div>
           </div>
           <div class="home-board-meta"><span id="window-label">Latest five days; older research retained if needed</span><div class="op-updated" id="publication-status" role="status" aria-live="polite">Checking published research…</div><a class="home-map-link" href="#op-map-panel">Explore the Ontario project map ↘</a></div>
         </div>
 
+        <nav class="customer-routes" aria-label="Find the right commercial intelligence"><a href="./opportunities.html"><strong>Open bids &amp; procurement</strong><span>Check deadlines and buyer eligibility.</span></a><a href="./project-lifecycles.html"><strong>Early-stage projects</strong><span>Track investment, design and construction.</span></a><a href="#lc-home-recent"><strong>Latest project updates</strong><span>See newly published milestones.</span></a><a href="./research.html"><strong>Industry &amp; city intelligence</strong><span>Find projects relevant to your business.</span></a></nav>
         <section id="lc-home-recent" class="lc-home-recent" aria-labelledby="lc-home-title" hidden>
           <h2 id="lc-home-title">New &amp; updated projects</h2>
           <p>Published in the last 72 hours. See what changed in existing project profiles.</p>
@@ -117,7 +119,7 @@
 
           </aside>
           <div class="op-feed-main">
-            <div class="op-feed-heading"><div><span>02 / SOURCE-LINKED INTELLIGENCE</span><h2>Live procurement opportunities</h2></div><span class="feed-review-stamp">PUBLIC / EDITORIALLY REVIEWED</span></div>
+            <div class="op-feed-heading"><div><span>02 / SOURCE-LINKED INTELLIGENCE</span><h2>Recent procurement and project research</h2></div><span class="feed-review-stamp">PUBLIC / EDITORIALLY REVIEWED</span></div>
         <div id="op-results" class="op-results" aria-live="polite" aria-busy="true"></div><noscript><p>Enable JavaScript to browse the live feed and map, or <a href="./research.html">browse the historical research directory</a>.</p></noscript>
         <div id="op-empty" class="op-empty" hidden>
           <span class="op-empty-symbol" aria-hidden="true">⌁</span>
