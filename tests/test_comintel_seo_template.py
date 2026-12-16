@@ -125,6 +125,25 @@ class TestComIntelSeoTemplate(unittest.TestCase):
         self.assertEqual(seo.supplier_status({"stage": "Planning"}), "Early-stage research")
         self.assertEqual(seo.supplier_status({"stage": "Operational"}), "Monitor / verify purchasing")
 
+    def test_commercial_profile_prioritizes_action_and_publication_date(self):
+        row = {"id":"test", "title":"Pump station project", "company":"Example owner",
+               "city":"Ottawa", "stage":"Planning", "source_date":"2026-12-10",
+               "scope":"New pumping station under design.", "source_url":"https://example.org/project",
+               "procurement_value_status":"CAD 2M funding; not a project budget.",
+               "public_contact":"private@example.org", "contact_source_url":"https://example.org/contact",
+               "supplier_follow_up":"Verify pump duty and procurement schedule."}
+        event = {"published_at":"2026-12-16T01:00:00Z", "summary":"New planning brief"}
+        markup = seo.lifecycle_profile(row, set(), event)
+        self.assertLess(markup.index("Commercial intelligence at a glance"), markup.index("Dated lifecycle timeline"))
+        self.assertLess(markup.index("Recommended supplier follow-up"), markup.index("Project overview"))
+        self.assertIn("Pumps &amp; fluid systems", markup)
+        self.assertIn("CAD 2M funding", markup)
+        self.assertIn("2026-12-15</time>", markup)
+        self.assertEqual(markup.count("What changed"), 1)
+        self.assertNotIn("private@example.org", markup)
+        self.assertIn('/request-sample.html', markup)
+        self.assertIn("Original source documents", markup)
+
     def test_robots_sitemap(self):
         content = (ROOT / "website" / "robots.txt").read_text(encoding="utf-8")
         self.assertIn("Sitemap: " + seo.BASE + "sitemap.xml", content)
