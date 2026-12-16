@@ -673,7 +673,7 @@
               delete item.map_latitude;
               delete item.map_longitude;
               item.map_precision = "unmapped";
-            } else if (["address", "site_vicinity"].includes(override.map_precision) &&
+            } else if (["address", "site_vicinity", "municipality"].includes(override.map_precision) &&
                 typeof override.map_latitude === "number" && typeof override.map_longitude === "number" &&
                 Number.isFinite(override.map_latitude) && Number.isFinite(override.map_longitude) &&
                 override.map_latitude >= 41 && override.map_latitude <= 57 &&
