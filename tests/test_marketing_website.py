@@ -142,7 +142,9 @@ class WebsiteTests(unittest.TestCase):
     def test_simple_navigation_describes_delivery_and_sample(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('href="#report">What you get', html)
-        self.assertIn('href="#solutions">Who it', html)
+        self.assertIn('href="./services.html">Research services', html)
+        self.assertIn('href="./organizations.html">Company research', html)
+        self.assertIn('id="solutions"', html)
         self.assertIn('href="./request-sample.html" class="nav-button"', html)
         self.assertIn('id="coverage"', html)
         self.assertIn('id="method"', html)
