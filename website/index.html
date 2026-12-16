@@ -61,10 +61,61 @@
 <style>
 .real-research{padding:32px 0}.real-research-intro{max-width:740px;margin-bottom:20px}.real-research-intro h2{font-size:clamp(24px,3vw,36px);line-height:1.2;color:inherit;margin:8px 0}.real-research-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.real-research-grid article{display:flex;flex-direction:column;gap:8px;background:#fff;color:#17364a;border:1px solid #dce6e8;border-radius:10px;padding:18px;overflow-wrap:anywhere}.real-research-grid article>span{font-size:11px;font-weight:650;color:#526578}.real-research-grid h3{font-size:20px;margin:0;color:#17364a}.real-research-grid strong{color:#176a58}.real-research-grid p{font-size:14px;margin:0;color:#40586b}.real-research-grid a{color:#176a58;text-decoration:underline;margin-top:auto}.real-research-links{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:20px}.real-research-links>a:last-child{color:inherit;text-decoration:underline}@media(max-width:760px){.real-research-grid{grid-template-columns:1fr}}
 </style>
+<style>
+/* Corporate editorial presentation. Scoped to the homepage. */
+.corporate-home .eyebrow-bar{font-size:11px;letter-spacing:.065em;padding:6px 12px;font-weight:650}
+.corporate-home .header .header-inner{min-height:62px;padding-block:8px}
+.corporate-home .header .nav-button,.corporate-home .customer-cta a{border-radius:3px}
+.corporate-home .home-op-board{background:#fff;padding:20px 0 40px}
+.corporate-home .home-op-board .op-board-intro{align-items:flex-start;gap:28px;margin-bottom:12px}
+.corporate-home .home-op-board #board-title{font-size:clamp(28px,3vw,38px);line-height:1.15;letter-spacing:-.025em;margin:5px 0 8px;max-width:850px}
+.corporate-home .op-board-intro .op-section-label{font-size:12px;letter-spacing:.025em;text-transform:none;color:#31576e}
+.corporate-home .op-board-intro p{font-size:14px;line-height:1.55;max-width:790px}
+.corporate-home .customer-cta{margin-top:12px}
+.corporate-home .customer-cta a{padding:8px 14px;font-size:14px}
+.corporate-home .home-credibility{margin-top:9px;font-size:12px}
+.corporate-home .home-credibility a{color:#18596a;text-decoration:underline}
+.corporate-home .home-board-meta{font-size:12px;max-width:250px;gap:5px;flex-shrink:1}
+.corporate-home .home-research-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-block:1px solid #cbd7de;margin:12px 0 0}
+.corporate-home .home-research-stats>div{display:flex;align-items:baseline;gap:9px;border:0;border-radius:0;padding:10px 14px;background:transparent}
+.corporate-home .home-research-stats>div+div{border-left:1px solid #cbd7de}
+.corporate-home .home-research-stats strong{font-size:24px;white-space:nowrap}
+.corporate-home .home-research-stats span{font-size:12px;line-height:1.35}
+.corporate-home .home-snapshot-note{margin:5px 0 9px;font-size:12px}
+.corporate-home .home-snapshot-note a{color:#18596a;text-decoration:underline}
+.corporate-home .lc-home-recent{margin:18px 0 20px;border-top:3px solid #17364a;padding-top:12px}
+.corporate-home .lc-home-recent h2{font-size:clamp(23px,2.2vw,28px);letter-spacing:-.02em;line-height:1.2;margin:0 0 5px;color:#17364a}
+.corporate-home #lc-home-status{font-size:12px;color:#40576a;margin:0 0 8px}
+.corporate-home #lc-home-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-bottom:1px solid #cbd7de}
+.corporate-home .lc-home-card{border:0;border-top:1px solid #cbd7de;border-radius:0;background:#fff;padding:12px 15px;overflow-wrap:anywhere}
+.corporate-home .lc-home-card h3{font-size:16px;line-height:1.3;letter-spacing:0;margin:0 0 5px}
+.corporate-home .lc-home-card h3 a,.corporate-home .lc-home-recent>p a{color:#18596a;text-decoration:underline}
+.corporate-home .lc-home-card p{font-size:13px;line-height:1.45;margin:0 0 6px;color:#334e61}
+.corporate-home .lc-home-card time{font-size:12px;color:#40576a}
+.corporate-home .lc-home-recent>p:last-child{font-size:13px;margin:8px 0}
+.corporate-home .customer-routes{gap:0;border-block:1px solid #cbd7de;margin:12px 0 6px}
+.corporate-home .customer-routes a{border:0;border-radius:0;padding:10px 12px;gap:3px}
+.corporate-home .customer-routes a strong{font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.corporate-home .customer-routes a:hover{background:#f1f5fa}
+.corporate-home .home-op-board .op-card{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto;min-height:0;border-radius:3px;box-shadow:none}
+.corporate-home .home-op-board .op-card:before,.corporate-home .home-op-board .op-card:after{display:none}
+.corporate-home .home-op-board .op-card-top{grid-column:1;grid-row:1;padding:10px 15px}
+.corporate-home .home-op-board .op-card-content{grid-column:1;grid-row:2;padding:12px 15px}
+.corporate-home .home-op-board .op-card-bottom{grid-column:1;grid-row:3;padding:10px 15px}
+.corporate-home .home-op-board .op-card h3{font-size:18px;letter-spacing:-.015em;margin:6px 0}
+.corporate-home .home-op-board .op-card:hover{transform:none;box-shadow:none}
+.corporate-home .section-heading h2,.corporate-home .coverage-grid h2,.corporate-home .contact-intro h2{font-size:clamp(25px,3vw,38px);letter-spacing:-.025em;line-height:1.2}
+.corporate-home .section-number,.corporate-home .section-number.light{letter-spacing:.035em;font-size:12px}
+.corporate-home .real-research-grid article,.corporate-home .sector-card,.corporate-home .deliverables article{border-radius:3px;box-shadow:none}
+.corporate-home .real-research-grid h3{font-size:18px;letter-spacing:0}
+@media(max-width:900px){.corporate-home #lc-home-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.corporate-home .home-op-board{padding-top:14px}.corporate-home .home-board-meta{max-width:none}.corporate-home .home-research-stats>div{display:block;padding:8px}.corporate-home .home-research-stats strong{font-size:20px}.corporate-home .home-research-stats span{font-size:11px}.corporate-home .customer-routes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.corporate-home #lc-home-list{grid-template-columns:1fr}.corporate-home .lc-home-card{padding:10px 0}.corporate-home .home-op-board #board-title{font-size:28px}}
+</style>
 </head>
-<body>
+<body class="corporate-home">
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="eyebrow-bar">AI-ASSISTED COMMERCIAL &amp; INDUSTRIAL PROJECT RESEARCH <span aria-hidden="true">•</span> ONTARIO</div>
+  <div class="eyebrow-bar">AI-POWERED COMMERCIAL INTELLIGENCE <span aria-hidden="true">·</span> ONTARIO</div>
   <header class="header" id="top">
     <div class="wrap header-inner">
       <a class="brand" href="#top" aria-label="ComIntel homepage">
@@ -87,25 +138,25 @@
       <div class="wrap">
         <div class="op-board-intro">
           <div>
-            <div class="op-section-label">ONTARIO / AI-POWERED PROJECT LIFECYCLE INTELLIGENCE</div>
-            <h1 id="board-title">Find your next business opportunity earlier<span class="op-mark">.</span></h1>
-            <p>Discover Ontario industrial expansions, infrastructure projects and procurement signals. Find out who is investing, what they may need and how to follow up — with original public sources and clear purchasing-status labels.</p><div class="customer-cta"><a href="./project-lifecycles.html">Explore project intelligence →</a><a href="./request-sample.html">Request a tailored sample</a></div>
+            <div class="op-section-label">Project intelligence for Ontario businesses</div>
+            <h1 id="board-title">Ontario’s next business opportunities. Identified earlier.</h1>
+            <p>AI-powered research for suppliers, contractors and business development teams. Discover who is investing, what they may need and how to follow up, with source-linked evidence.</p><div class="customer-cta"><a href="./project-lifecycles.html">Explore project intelligence →</a><a href="./request-sample.html">View sample report</a></div><p class="home-credibility"><a href="./about.html">About ComIntel</a> · <a href="#method">Research methodology</a> · <a href="mailto:info@comintel.ca">Contact us</a></p>
           </div>
           <div class="home-board-meta"><span id="window-label">Latest five days; older research retained if needed</span><div class="op-updated" id="publication-status" role="status" aria-live="polite">Checking published research…</div><a class="home-map-link" href="#op-map-panel">Explore the Ontario project map ↘</a></div>
         </div>
 
         <!-- PUBLIC RESEARCH COUNTS -->
-        <nav class="customer-routes" aria-label="Find the right commercial intelligence"><a href="./opportunities.html"><strong>Open bids &amp; procurement</strong><span>Check deadlines and buyer eligibility.</span></a><a href="./project-lifecycles.html"><strong>Early-stage projects</strong><span>Track investment, design and construction.</span></a><a href="#lc-home-recent"><strong>Latest project updates</strong><span>See newly published milestones.</span></a><a href="./organizations.html"><strong>Company intelligence</strong><span>Find organizations and their dated project research.</span></a></nav>
-        <p class="home-snapshot-note"><a href="./research.html">Browse by industry, equipment and city</a></p>
         <section id="lc-home-recent" class="lc-home-recent" aria-labelledby="lc-home-title">
-          <h2 id="lc-home-title">New &amp; updated projects</h2>
+          <h2 id="lc-home-title">Latest project intelligence</h2>
           <p id="lc-home-status">Latest recorded publication updates. Dates below identify when each update was published.</p>
           <div id="lc-home-list"><!-- INITIAL LIFECYCLE UPDATES --></div>
-          <p><a href="./project-lifecycles.html">Browse all project lifecycles</a></p>
+          <p><a href="./project-lifecycles.html">Browse all project updates and profiles</a></p>
         </section>
+        <nav class="customer-routes" aria-label="Find the right commercial intelligence"><a href="./opportunities.html"><strong>Open bids &amp; procurement</strong><span>Check deadlines and buyer eligibility.</span></a><a href="./project-lifecycles.html"><strong>Early-stage projects</strong><span>Track investment, design and construction.</span></a><a href="#lc-home-recent"><strong>Latest project updates</strong><span>See newly published milestones.</span></a><a href="./organizations.html"><strong>Company intelligence</strong><span>Find organizations and their dated project research.</span></a></nav>
+        <p class="home-snapshot-note"><a href="./research.html">Browse by industry, equipment and city</a></p>
         <div class="op-explore-layout">
           <aside class="op-filter-sidebar" aria-label="Opportunity filters">
-            <div class="op-filter-heading"><span>01 / RESEARCH FILTERS</span><strong>Refine your view</strong><p>Explore by category, location and original-source details.</p></div>
+            <div class="op-filter-heading"><span>Research filters</span><strong>Refine your view</strong><p>Explore by category, location and original-source details.</p></div>
         <div class="op-toolbar" aria-label="Filter opportunities">
           <div class="op-tabs" role="group" aria-label="Opportunity category">
             <button class="op-tab active" data-lane="all" type="button" aria-pressed="true">All research <span id="tab-all-count"></span></button>
@@ -123,7 +174,7 @@
 
           </aside>
           <div class="op-feed-main">
-            <div class="op-feed-heading"><div><span>02 / SOURCE-LINKED INTELLIGENCE</span><h2>Recent procurement and project research</h2></div><span class="feed-review-stamp">PUBLIC / EDITORIALLY REVIEWED</span></div>
+            <div class="op-feed-heading"><div><span>Source-linked research</span><h2>Recent procurement and project research</h2></div><span class="feed-review-stamp">PUBLIC / EDITORIALLY REVIEWED</span></div>
         <div id="op-results" class="op-results" aria-live="polite" aria-busy="true"><!-- INITIAL APPROVED RECORDS --></div><noscript><p>The dated snapshot above is available without JavaScript. Enable JavaScript for live filters and the map, or <a href="./research.html">browse the historical research directory</a>.</p></noscript>
         <div id="op-empty" class="op-empty" hidden>
           <span class="op-empty-symbol" aria-hidden="true">⌁</span>
@@ -181,7 +232,7 @@
         <div class="real-research-intro">
           <span class="section-number">REAL PROJECT RESEARCH / DECEMBER 15, 2026</span>
           <h2 id="example-heading">See the evidence behind a commercial lead.</h2>
-          <p>Three genuine source-dated examples from our public sample report. These are research snapshots, not confirmed open orders. Our opportunity board includes all eligible records in its published selection. No arbitrary Top 10.</p>
+          <p>Three source-dated examples from our public sample report. These are research snapshots, not confirmed open orders.</p>
         </div>
         <div class="real-research-grid">
           <article><span>STEEL MANUFACTURING · SAULT STE. MARIE</span><h3>Algoma Steel</h3><strong>Potential CAD 1.7B investment</strong><p>Plate mill upgrade and proposed structural beam mill; up to CAD 31.5M in federal engineering support. Construction sanction pending.</p><a href="https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-invests-in-algoma-steel-to-advance-major-domestic-expansion.html">Original government source</a></article>
@@ -193,7 +244,7 @@
     </section>
 
     <section class="section wrap" id="report">
-      <div class="section-heading"><span class="section-number">01 / THE DELIVERABLE</span><h2>A useful project brief.<br><span>Not just another permit number.</span></h2><p>Each report is designed to answer the questions a potential supplier would ask before spending time researching or contacting a company.</p></div>
+      <div class="section-heading"><span class="section-number">Our research</span><h2>What a project brief includes</h2><p>Each report is designed to answer the questions a potential supplier would ask before spending time researching or contacting a company.</p></div>
       <div class="deliverables">
         <article><span class="item-number">01</span><div class="item-symbol" aria-hidden="true">⌁</div><h3>Project &amp; scope</h3><p>Location, proposed work, project stage, relevant trades and what the available documents actually describe.</p></article>
         <article><span class="item-number">02</span><div class="item-symbol" aria-hidden="true">◎</div><h3>Original source</h3><p>A municipal application, council document or industrial notice to check—not just an unsupported AI summary.</p></article>
@@ -205,7 +256,7 @@
 
     <section class="section sector-section" id="solutions">
       <div class="wrap">
-        <div class="section-heading"><span class="section-number">02 / WHO IT HELPS</span><h2>Built for companies<br><span>that sell into projects.</span></h2><p>Different businesses enter a development at different stages. Tell us what you supply and we can focus the research accordingly.</p></div>
+        <div class="section-heading"><span class="section-number">Industries served</span><h2>Intelligence for suppliers and contractors</h2><p>Different businesses enter a development at different stages. Tell us what you supply and we can focus the research accordingly.</p></div>
         <div class="sector-grid">
           <article class="sector-card"><div class="sector-head"><span>01</span><span aria-hidden="true">↗</span></div><h3>HVAC &amp; mechanical</h3><p>Commercial facilities, new builds, expansions and possible mechanical-system requirements.</p><span class="sector-tag">CONSTRUCTION &amp; RETROFIT</span></article>
           <article class="sector-card"><div class="sector-head"><span>02</span><span aria-hidden="true">↗</span></div><h3>Industrial equipment</h3><p>Manufacturing investments, environmental approvals and proposed plant-equipment changes.</p><span class="sector-tag">PLANTS &amp; EQUIPMENT</span></article>
@@ -216,7 +267,7 @@
     </section>
 
     <section class="section wrap method-section" id="method">
-      <div class="section-heading"><span class="section-number">03 / HOW IT WORKS</span><h2>From public documents<br><span>to a clear research brief.</span></h2></div>
+      <div class="section-heading"><span class="section-number">Research methodology</span><h2>From public sources to commercial intelligence</h2></div>
       <div class="method-grid">
         <div class="method-step"><span class="method-count">1</span><h3>Find the signal</h3><p>Collect available municipal planning records, industrial notices and council material from public sources.</p></div>
         <div class="method-step"><span class="method-count">2</span><h3>Check the context</h3><p>Connect project references, inspect source evidence and distinguish verified facts from uncertain company or purchasing information.</p></div>
@@ -226,13 +277,13 @@
 
     <section class="coverage-section section" id="coverage">
       <div class="wrap coverage-grid">
-        <div><span class="section-number light">04 / GEOGRAPHIC FOCUS</span><h2>Ontario first.<br><span>Built to expand.</span></h2><p>We are starting with Toronto, Peel and other Southern Ontario development markets rather than making broad national coverage claims before the underlying sources are proven.</p><p class="coverage-disclaimer"><strong>Source coverage is not uniform.</strong> Some municipalities have incomplete or restricted data access. Geographic research scope should not be mistaken for complete project coverage.</p></div>
+        <div><span class="section-number light">Market coverage</span><h2>Ontario market coverage</h2><p>We are starting with Toronto, Peel and other Southern Ontario development markets rather than making broad national coverage claims before the underlying sources are proven.</p><p class="coverage-disclaimer"><strong>Source coverage is not uniform.</strong> Some municipalities have incomplete or restricted data access. Geographic research scope should not be mistaken for complete project coverage.</p></div>
         <div class="coverage-box"><div class="coverage-box-head">REGIONS IN OUR RESEARCH SCOPE <span>ONTARIO</span></div><div class="region-list"><span>Toronto</span><span>Brampton &amp; Mississauga</span><span>Halton</span><span>York</span><span>Durham</span><span>Waterloo</span><span>Hamilton</span><span>Other Southern Ontario communities</span></div><p>Availability and depth of information vary by source, city and project.</p></div>
       </div>
     </section>
 
     <section class="section wrap faq-section">
-      <div class="section-heading compact"><span class="section-number">05 / COMMON QUESTIONS</span><h2>What to expect.</h2></div>
+      <div class="section-heading compact"><span class="section-number">Frequently asked questions</span><h2>What to expect.</h2></div>
       <div class="faq-grid">
         <div><h3>Are these confirmed projects or open bids?</h3><p>Not always. Reports can include early research candidates. We clearly distinguish original-source facts, unresolved project identity, and procurement that has not been verified.</p></div>
         <div><h3>Is this just a list of building permits?</h3><p>No. The research also considers planning activity, industrial filings, council documents and company context. Each source has its own limitations.</p></div>
@@ -243,7 +294,7 @@
 
     <section class="section contact-section" id="sample">
       <div class="wrap contact-grid">
-        <div class="contact-intro"><span class="section-number light">06 / REQUEST A SAMPLE</span><h2>Tell us what you sell.<br><span>See whether ComIntel fits.</span></h2><p>Request an example report format focused on your industry and area. We can explain what the research includes, the limits of current coverage and the evidence behind any supplied project.</p>
+        <div class="contact-intro"><span class="section-number light">Contact ComIntel</span><h2>Request research for your business</h2><p>Request an example report format focused on your industry and area. We can explain what the research includes, the limits of current coverage and the evidence behind any supplied project.</p>
           <div class="contact-mini"><span aria-hidden="true">✓</span> No made-up projects or buyer contacts</div>
           <div class="contact-mini"><span aria-hidden="true">✓</span> Research suited to your trade or service</div>
           <div class="contact-mini"><span aria-hidden="true">✓</span> Source and uncertainty clearly identified</div>
