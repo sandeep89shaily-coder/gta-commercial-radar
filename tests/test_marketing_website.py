@@ -97,6 +97,18 @@ class WebsiteTests(unittest.TestCase):
         self.assertNotIn("fetch(", js)
         self.assertNotIn("localStorage", js)
 
+    def test_sample_intent_requires_valid_prepared_draft(self):
+        app = (ROOT / "app.js").read_text(encoding="utf-8")
+        analytics = (ROOT / "analytics.js").read_text(encoding="utf-8")
+        signal = 'document.dispatchEvent(new Event("comintel:sample-request-intent"))'
+        self.assertEqual(app.count(signal), 1)
+        self.assertLess(app.index("emailField.checkValidity()"), app.index(signal))
+        self.assertLess(app.index("var mailto ="), app.index(signal))
+        self.assertLess(app.index(signal), app.index("window.location.href = mailto"))
+        self.assertIn('document.addEventListener("comintel:sample-request-intent",function(){event("sample_request_intent");})', analytics)
+        self.assertNotIn('closest("#sample")', analytics)
+        self.assertIn('if (active && !window["ga-disable-" + id])', analytics)
+
     def test_responsive_and_accessibility_protections(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         css = (ROOT / "styles.css").read_text(encoding="utf-8")
