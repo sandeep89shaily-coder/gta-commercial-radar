@@ -965,6 +965,14 @@
         "lifecycle:LC-192": "20d6dff59fc5c8eb83deb6ea9d17a36e53920ad0cd55275cc335cc906ecf41a5",
         "lifecycle:LC-144": "b174ebb4e7b8753bae6d15bd2bc25a928ffa52e2a3bffc5cf29a5f244a2d296d"
       }
+    },
+    {
+      "snapshot": "release-2026-12-16-meaford-harbour",
+      "archive_approved_on": "2026-12-16",
+      "archive_reviewer": "Operator-authorized public-source review; subject to repository validation",
+      "record_digests": {
+        "canadabuys:cb-505-70833783": "9f8ef21dae5a167565db6de59c53895629ba413ffae36c47397cdb993316d133"
+      }
     }
   ],
   "revoked_record_ids": []

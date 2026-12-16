@@ -15580,5 +15580,45 @@
     },
     "verification_limitation": "Outstanding supplier package and purchase value unverified.",
     "independent_source_url": "https://ero.ontario.ca/notice/026-1304"
+  },
+  "canadabuys:cb-505-70833783": {
+    "record_sha256": "9f8ef21dae5a167565db6de59c53895629ba413ffae36c47397cdb993316d133",
+    "publisher": "Fisheries and Oceans Canada (CanadaBuys)",
+    "capture_file": "captures/dec16-meaford-harbour.json",
+    "capture_sha256": "1b62c86c1458aa494dc56aa731afc7794137926c5bbcc3a20c28dea1088d00b9",
+    "captured_at": "2026-12-16T19:41:35.116Z",
+    "approved_at": "2026-12-16T19:41:35.116Z",
+    "stage_as_of": "2026-12-16",
+    "reviewer": "ComIntel operator-authorized source review; subject to repository validation",
+    "rights_basis": "Independent factual paraphrase of official tender notice under its Open Government Licence terms; no reproduction of procurement documents.",
+    "rights_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-505-70833783",
+    "verification_limitation": "Open bid verified; contract value, award and downstream packages not disclosed.",
+    "reviewed_claims": {
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-505-70833783",
+      "source_project_id": "30008729",
+      "address": "Meaford small craft harbour, east wharf, Georgian Bay",
+      "scope": "Remove and replace designated sections of the concrete wharf deck and parapet, install safety ladders and a guardrail, and supply all required labour, equipment and materials. The notice estimates a two-month contract starting January 18, 2027.",
+      "source_date": "2026-12-15",
+      "date_basis": "Original federal solicitation posted December 15; live CanadaBuys notice checked December 16.",
+      "stage": "Open competitive construction procurement",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    "metrics_reviewed": {
+      "project_value_cad": null,
+      "project_value_basis": null,
+      "construction_cost_estimate_cad": null,
+      "construction_cost_basis": null,
+      "project_area_sqft_min": null,
+      "project_area_basis": null,
+      "building_area_sqm": null,
+      "building_area_basis": null,
+      "design_capacity_lpd": null,
+      "design_capacity_basis": null,
+      "equipment_quantity_summary": null,
+      "procurement_value_status": "Open bid verified; contract value, award and downstream packages not disclosed.",
+      "dwelling_units": null,
+      "commercial_area_sqm": null
+    }
   }
 }

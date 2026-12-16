@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "published_on": "2026-12-16",
+  "window_days": 5,
+  "minimum_records": 50,
+  "records": [
+    {
+      "id": "canadabuys:cb-505-70833783",
+      "source_project_id": "30008729",
+      "title": "Meaford harbour concrete wharf and safety repairs",
+      "company": "Fisheries and Oceans Canada (DFO)",
+      "city": "Meaford",
+      "address": "Meaford small craft harbour, east wharf, Georgian Bay",
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-505-70833783",
+      "source_date": "2026-12-15",
+      "date_basis": "Original federal solicitation posted December 15; live CanadaBuys notice checked December 16.",
+      "stage": "Open competitive construction procurement",
+      "scope": "Remove and replace designated sections of the concrete wharf deck and parapet, install safety ladders and a guardrail, and supply all required labour, equipment and materials. The notice estimates a two-month contract starting January 18, 2027.",
+      "bid_deadline": "2027-01-11 14:00 EST",
+      "public_contact": "Fedaa Khirallah, DFO contracting authority, 343-224-9427, fedaa.khirallah@dfo-mpo.gc.ca.",
+      "contact_source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-505-70833783",
+      "supplier_follow_up": "Review the official ITT, technical specifications and drawings; contact the contracting authority for clarification. Lowest-price selection applies to compliant bids.",
+      "procurement_value_status": "Open bid verified; contract value, award and downstream packages not disclosed.",
+      "lane": "commercial_development",
+      "first_seen": "2026-12-16",
+      "approved_for_publication": true,
+      "source_checked": true,
+      "rights_checked": true,
+      "first_publication_verified": false,
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    }
+  ]
+}

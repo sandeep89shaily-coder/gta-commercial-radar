@@ -3,12 +3,10 @@
   "review_date": "2026-12-16",
   "method": "Consolidated disposition of the 50 candidates reported in the conversation, not a raw collector export. Original numbering retained; statuses are editorial dispositions, not 50 live opportunities. Secondary candidates remain held until primary-source or identity checks are resolved.",
   "counts": {
-    "released": 6,
-    "hold": 25,
-    "proposed new": 9,
-    "released update": 2,
-    "existing": 6,
-    "proposed update": 2
+    "released": 16,
+    "hold": 23,
+    "released update": 4,
+    "existing": 7
   },
   "candidates": [
     {
@@ -32,8 +30,8 @@
     {
       "number": 4,
       "project": "309–311 Augusta hotel",
-      "status": "proposed new",
-      "reason": "Municipal source; applicant unverified."
+      "status": "released",
+      "reason": "Municipal source; applicant unverified. Published in merged PR 627."
     },
     {
       "number": 5,
@@ -128,14 +126,14 @@
     {
       "number": 20,
       "project": "Thornbury outfall",
-      "status": "proposed new",
-      "reason": "Awarded construction monitoring, not open tender."
+      "status": "released",
+      "reason": "Awarded construction monitoring, not open tender. Published in merged PR 627."
     },
     {
       "number": 21,
       "project": "Shelburne WPCP",
-      "status": "proposed new",
-      "reason": "April source, December award target unconfirmed."
+      "status": "released",
+      "reason": "April source, December award target unconfirmed. Published in merged PR 627."
     },
     {
       "number": 22,
@@ -176,14 +174,14 @@
     {
       "number": 28,
       "project": "Frontier PAK",
-      "status": "proposed update",
-      "reason": "LC-192; separate bridge milestone and water notice listing."
+      "status": "released update",
+      "reason": "LC-192; separate bridge milestone and water notice listing. Published in merged PR 627."
     },
     {
       "number": 29,
       "project": "Bowmanville hospital",
-      "status": "proposed update",
-      "reason": "LC-144; prime already awarded."
+      "status": "released update",
+      "reason": "LC-144; prime already awarded. Published in merged PR 627."
     },
     {
       "number": 30,
@@ -206,14 +204,14 @@
     {
       "number": 33,
       "project": "Harris Brothers",
-      "status": "proposed new",
-      "reason": "Existing equipment, no new purchase established."
+      "status": "released",
+      "reason": "Existing equipment, no new purchase established. Published in merged PR 627."
     },
     {
       "number": 34,
       "project": "Pacific Industrial",
-      "status": "proposed new",
-      "reason": "September construction status, January announcement."
+      "status": "released",
+      "reason": "September construction status, January announcement. Published in merged PR 627."
     },
     {
       "number": 35,
@@ -248,26 +246,26 @@
     {
       "number": 40,
       "project": "Wallace Avenue",
-      "status": "proposed new",
-      "reason": "Planning signal; applicant not verified."
+      "status": "released",
+      "reason": "Planning signal; applicant not verified. Published in merged PR 627."
     },
     {
       "number": 41,
       "project": "Rodman Hall",
-      "status": "proposed new",
-      "reason": "Institutional planning, applicant not verified."
+      "status": "released",
+      "reason": "Institutional planning, applicant not verified. Published in merged PR 627."
     },
     {
       "number": 42,
       "project": "8 Gale Crescent",
-      "status": "proposed new",
-      "reason": "Mixed-use planning, applicant not verified."
+      "status": "released",
+      "reason": "Mixed-use planning, applicant not verified. Published in merged PR 627."
     },
     {
       "number": 43,
       "project": "Fourth Avenue",
-      "status": "proposed new",
-      "reason": "Named owner and planning consultant; September approval."
+      "status": "released",
+      "reason": "Named owner and planning consultant; September approval. Published in merged PR 627."
     },
     {
       "number": 44,
@@ -285,7 +283,7 @@
       "number": 46,
       "project": "Jordan research farm",
       "status": "hold",
-      "reason": "Issuer notice inaccessible."
+      "reason": "Existing archive record canadabuys:ws6003769993-doc6003799161; list reports December 15 amendment and January 12 deadline, but individual notice unavailable. Hold update."
     },
     {
       "number": 47,
@@ -296,14 +294,14 @@
     {
       "number": 48,
       "project": "Meaford safety repairs",
-      "status": "hold",
-      "reason": "Issuer notice inaccessible."
+      "status": "released",
+      "reason": "Direct CanadaBuys source verified open: 30008729, scope, contact and January 11 deadline. Included in this publication changeset."
     },
     {
       "number": 49,
       "project": "Bath Institution doors",
-      "status": "hold",
-      "reason": "Issuer notice inaccessible."
+      "status": "existing",
+      "reason": "Existing published record canadabuys:cb-458-96232671; no duplicate release."
     },
     {
       "number": 50,
