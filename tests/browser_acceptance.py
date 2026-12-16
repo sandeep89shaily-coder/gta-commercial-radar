@@ -147,6 +147,14 @@ def test_sample(page):
     expect(page.locator("#sample-form")).to_contain_text("does not automatically store your address")
 
 
+def test_unified_navigation(page):
+    expected = ["/opportunities.html", "/project-lifecycles.html", "/research.html", "/organizations.html", "/services.html", "/request-sample.html"]
+    for path in ("/", "/opportunities.html", "/project-lifecycles.html", "/research.html", "/organizations.html", "/request-sample.html"):
+        goto(page, path)
+        targets = page.get_by_role("navigation", name="Main navigation").locator("a").evaluate_all("links => links.map(a=>new URL(a.href).pathname)")
+        assert targets == expected, f"Inconsistent primary navigation: {path} {targets}"
+
+
 def test_company_services(page):
     for path in ("/organizations.html", "/about.html", "/services.html", "/research.html"):
         goto(page, path)
@@ -171,7 +179,7 @@ def audit_layout(browser, width, height):
             result = page.evaluate("async () => await axe.run(document, {runOnly: {type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}})")
             geometry = page.evaluate("() => ({viewport:innerWidth,scroll:document.documentElement.scrollWidth,body:document.body.scrollWidth})")
             timing = page.evaluate("() => {const n=performance.getEntriesByType('navigation')[0];return n?{domContentLoadedMs:Math.round(n.domContentLoadedEventEnd),responseEndMs:Math.round(n.responseEnd),transferBytes:n.transferSize}:{} }")
-            violations = [{"id":v["id"],"impact":v["impact"],"nodes":len(v["nodes"]),"examples":[n["target"] for n in v["nodes"][:3]]} for v in result["violations"]]
+            violations = [{"id":v["id"],"impact":v["impact"],"nodes":len(v["nodes"]),"examples":[{"target":n["target"],"failure":n.get("failureSummary","")} for n in v["nodes"][:40]]} for v in result["violations"]]
             report["diagnostics"].append({"page":path,"viewport":width,"geometry":geometry,"timing":timing,"axe":violations})
             print("AUDIT", path, width, json.dumps({"geometry":geometry,"timing":timing,"violations":violations}), flush=True)
             page.screenshot(path=str(OUT / (str(width)+"-"+(path.strip("/").replace(".html","") or "home")+".png")), full_page=False)
@@ -194,6 +202,7 @@ with sync_playwright() as p:
         ("CSV includes all matching results and briefing renders", lambda: test_csv(page)),
         ("Sample download and inquiry form", lambda: test_sample(page)),
         ("Organization search and services pages", lambda: test_company_services(page)),
+        ("Unified primary navigation", lambda: test_unified_navigation(page)),
         ("Desktop accessibility and viewport diagnostics", lambda: audit_layout(browser,1366,900)),
         ("Mobile accessibility and viewport diagnostics", lambda: audit_layout(browser,390,844)),
     ]:

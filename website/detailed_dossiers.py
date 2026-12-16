@@ -3,6 +3,7 @@ import datetime as dt
 import html
 import json
 import re
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -214,9 +215,22 @@ def render_profile(r):
             '<nav class="seo-card" aria-label="Contents"><h2>Project research contents</h2><ul>' + toc + '</ul></nav>' + body)
 
 
+def compact_search_text(text):
+    """Equivalent index for the browser's normalized AND-of-substring-word search.
+
+    Queries are normalized to ASCII words, then each word is checked separately.
+    Repeated tokens, punctuation and token order therefore carry no search meaning.
+    Preserve all unique normalized tokens (not a keyword whitelist or truncation).
+    Full source text remains in the corresponding public profile.
+    """
+    normalized = unicodedata.normalize("NFKD", text)
+    normalized = re.sub(r"[\u0300-\u036f]", "", normalized).lower()
+    return " ".join(dict.fromkeys(re.findall(r"[a-z0-9]+", normalized)))
+
+
 def render_card(r):
     esc = html.escape
-    search = " ".join((r["id"], r["title"], r["sector"], r["markdown"]))
+    search = compact_search_text(" ".join((r["id"], r["title"], r["sector"], r["markdown"])))
     topics = " · ".join(title for title,_ in sections(r["markdown"]) if title != "Research overview")
     href = "/" + r["path"]
     financial, value = dossier_financials(r)

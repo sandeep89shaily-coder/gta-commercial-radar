@@ -179,3 +179,6 @@ h2 span{color:#789b84}
 .lc-home-card{border:1px solid #a1a1aa;border-radius:.6rem;padding:1rem}
 .lc-home-card h3{margin:0 0 .5rem}
 .lc-home-card time{font-size:.85rem}
+
+/* Legible inquiry form disclosures and placeholders on light form surfaces. */
+.sample-form .form-overline{color:#315c47}.sample-form .form-disclosure{color:#405b4b}.sample-form input::placeholder{color:#536a5c;opacity:1}.sample-form input:focus-visible,.sample-form select:focus-visible,.sample-form textarea:focus-visible{outline:2px solid #176a58;outline-offset:2px}
