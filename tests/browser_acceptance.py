@@ -66,6 +66,8 @@ def directory(page):
 def test_home(page):
     goto(page, "/")
     expect(page.locator("h1")).to_contain_text("Find your next business opportunity earlier.")
+    expect(page.locator(".approved-brand-image")).to_be_visible()
+    assert page.locator(".approved-brand-image").evaluate("(img) => img.complete && img.naturalWidth === 360")
     expect(page.locator("#lc-home-recent")).to_be_visible()
     expect(page.locator(".lc-home-card").first).to_be_visible()
     expect(page.locator(".home-research-stats")).to_be_visible()
@@ -86,6 +88,9 @@ def test_fallback(browser):
         assert page.locator(".lc-home-card time").count() == page.locator(".lc-home-card").count()
         assert page.locator(".lc-home-card").first.bounding_box()["y"] < page.viewport_size["height"], "Latest project intelligence must begin above the fold on mobile"
         expect(page.locator(".home-mobile-menu summary")).to_be_visible()
+        expect(page.locator(".approved-brand-image")).to_be_visible()
+        assert page.locator(".approved-brand-image").evaluate("(img) => img.complete && img.naturalWidth === 360")
+        assert page.locator(".approved-brand-image").bounding_box()["width"] <= 210
         expect(page.locator(".home-mobile-links")).not_to_be_visible()
         page.locator(".home-mobile-menu summary").click()
         expect(page.locator(".home-mobile-links")).to_be_visible()

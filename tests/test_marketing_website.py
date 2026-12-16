@@ -75,6 +75,17 @@ class WebsiteTests(unittest.TestCase):
         self.assertIn('"inLanguage":"en-CA"', html)
         self.assertIn('AI-assisted research and source verification', html)
 
+    def test_approved_brand_asset_is_shared(self):
+        logo = ROOT / "comintel-logo.webp"
+        self.assertTrue(logo.is_file())
+        self.assertEqual(logo.read_bytes()[:4], b"RIFF")
+        self.assertEqual(logo.read_bytes()[8:12], b"WEBP")
+        for name in ("index.html", "opportunities.html", "build_seo_pages.py"):
+            markup = (ROOT / name).read_text(encoding="utf-8")
+            self.assertIn("comintel-logo.webp", markup)
+            self.assertIn("approved-brand-image", markup)
+            self.assertIn("approved-brand-header", markup)
+
     def test_homepage_uses_shared_opportunity_feed(self):
         home = (ROOT / "index.html").read_text(encoding="utf-8")
         monitor = (ROOT / "opportunities.html").read_text(encoding="utf-8")

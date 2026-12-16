@@ -186,3 +186,17 @@ h2 span{color:#488698}
 /* Final contrast corrections from Chromium axe report 49711558480. */
 #report .section-heading>p,#solutions .section-heading>p,.deliverables>article>p,.sector-card>p,.method-step>p,.faq-grid>div>p,.contact-intro>p{color:#40576a}
 .deliverables .item-number,.sector-card .sector-head>span:first-child,#solutions .section-heading>.section-number,.contact-intro>.light.section-number{color:#31576e}
+
+/* Owner-approved Ontario lens logo. The original artwork is resized, not redesigned. */
+body .approved-brand-header{background:#fff;color:#123149;border-bottom:1px solid #dce6e8;box-shadow:none;backdrop-filter:none}
+body .approved-brand-header .approved-brand-image{display:block;width:252px;height:auto;max-width:100%;object-fit:contain;flex-shrink:0}
+body .approved-brand-header .nav a:not(.nav-button),body .approved-brand-header .seo-nav a{color:#123149}
+body .approved-brand-header .nav a:not(.nav-button):hover,body .approved-brand-header .seo-nav a:hover{color:#006b73}
+body .approved-brand-header .nav a[aria-current="page"]{color:#006b73;background:#e9f5f5}
+body .approved-brand-header .nav-button{background:#123149!important;color:#fff!important;box-shadow:none}
+body .approved-brand-header .home-mobile-menu{color:#123149}
+body .approved-brand-header .home-mobile-menu summary{border-color:#527887}
+body .seo-header.approved-brand-header{padding:8px 0}
+body .approved-brand-header .seo-nav{gap:12px}
+@media(max-width:760px){body .approved-brand-header .approved-brand-image{width:210px;max-width:100%}body .approved-brand-header .brand{min-width:0}body .seo-header.approved-brand-header{padding:8px 0}}
+@media(max-width:360px){body .approved-brand-header .approved-brand-image{width:180px}}
