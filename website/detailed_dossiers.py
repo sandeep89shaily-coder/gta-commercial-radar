@@ -155,6 +155,37 @@ def load_dossiers(root=ROOT, *, linked_root=None, today=None):
     return result
 
 
+# Explicit source-reviewed financial summaries for exact existing dossiers.
+# Never infer total project cost from arbitrary numbers or funding disclosures.
+DOSSIER_FINANCIALS = {
+    "C028": ("original-50/hanon-systems-woodbridge-ecompressor-plant.html", "CAD 198.75M — announced total project investment", "Includes CAD 155M direct investment and eligible indirect costs; CAD 10M federal support is not additional project value or open procurement.",
+        "https://www.hanonsystems.com/En/Media/NewsDetails/396", 198750000),
+    "C036": ("original-50/kakabeka-falls-hydroelectric-redevelopment.html", "CAD 519M — approved project budget", "CAD 342M spent through September 30, 2026, per OPG Q3 reporting; not a measure of uncommitted purchasing.",
+        "https://www.opg.com/wp-content/uploads/2026/11/2026_Q3_OPG_PR_MDA__FS_-_FINAL_FINAL_secured.pdf", 519000000),
+    "C047": ("original-50/welland-thorold-power-line-niagara.html", "CAD 311M — estimated project cost (rounded)", "Hydro One Q3 2026 estimate; excludes separate future Crowland switching station. CAD 69M incurred is not an open purchasing balance.",
+        "https://www.hydroone.com/investorrelations/Reports/2026%20Q3%20HOL%20MDA.pdf", 311000000),
+    "C033": ("original-50/darlington-new-nuclear-project.html", "Former CAD 7.7B Unit 1 budget — superseded", "OPG no longer expects to meet the former budget; revised estimate pending reassessment expected substantially complete by mid-2027. Includes common scope; excluded from current-value sorting.",
+        "https://www.opg.com/release/opg-reports-2026-third-quarter-financial-results/", None),
+    "C003": ("original-50/go-expansion.html", "CAD 714M — Aecon's reported backlog additions", "CAD 649M Q3 plus CAD 65M Q2 for Aecon's share of alliance contracts; not total programme cost or outstanding supplier spend.",
+        "https://www.aecon.com/press-room/news/2026/08/27/aecon-joint-venture-executes-alliance-contracts-to-advance-go-expansion-rail-transit-project-in-ontario", None),
+    "C027": ("original-50/trail-road-bess.html", "CAD 150,000 annually — community fund commitment", "Not capital cost or a supplier budget. Project capital cost remains unverified.",
+        "https://www.getchargedottawa.ca/trail-road-bess", None),
+}
+
+
+def dossier_financials(r):
+    entry = DOSSIER_FINANCIALS.get(r["id"])
+    if not entry:
+        return "", -1
+    path, label, basis, source, value = entry
+    if r["path"] != path or source not in r["markdown"]:
+        raise ValueError("Financial evidence does not match dossier: " + r["id"])
+    markup = ('<p class="lc-value">' + html.escape(label) + '</p>'
+              '<p class="lc-note">' + html.escape(basis) + ' · <a href="'
+              + html.escape(source, quote=True) + '" rel="noopener noreferrer">Financial source</a></p>')
+    return markup, value if value is not None else -1
+
+
 def render_profile(r):
     esc = html.escape
     parts = sections(r["markdown"])
@@ -172,9 +203,10 @@ def render_card(r):
     search = " ".join((r["id"], r["title"], r["sector"], r["markdown"]))
     topics = " · ".join(title for title,_ in sections(r["markdown"]) if title != "Research overview")
     href = "/" + r["path"]
+    financial, value = dossier_financials(r)
     return (f'<article class="lc-card" data-kind="dossier" data-project-id="{esc(r["id"])}" data-industry="{esc(r["sector"])}" '
-            f'data-location="Ontario" data-stage="Detailed research" data-date="" data-name="{esc(r["title"])}" data-value="-1" '
+            f'data-location="Ontario" data-stage="Detailed research" data-date="" data-name="{esc(r["title"])}" data-value="{value}" '
             f'data-search="{esc(search)}" data-href="{esc(href)}">'
             f'<div class="lc-card-top"><span>{esc(r["id"])}</span><span class="lc-chip">Detailed research</span></div>'
             f'<h3><a href="{esc(href)}">{esc(r["title"])}</a></h3><p class="lc-location">Ontario · {esc(r["sector"])}</p>'
-            f'<p class="lc-summary">{esc(topics)}</p><a class="lc-action" href="{esc(href)}">View detailed project profile →</a></article>')
+            + financial + f'<p class="lc-summary">{esc(topics)}</p><a class="lc-action" href="{esc(href)}">View detailed project profile →</a></article>')
