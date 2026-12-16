@@ -36,7 +36,7 @@ class CompactSearchIndexTests(unittest.TestCase):
             before += len(text.encode("utf-8"))
             after += len(new.encode("utf-8"))
         self.assertLess(after, before)
-        print(f"Public dossier search data: {before:,} original UTF-8 bytes → {after:,} compact bytes; all normalized tokens preserved.")
+        print(f"Public dossier search data: {before:,} original UTF-8 bytes -> {after:,} compact bytes; all normalized tokens preserved.")
 
 
 if __name__ == "__main__":
