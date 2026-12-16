@@ -114,6 +114,17 @@ class TestComIntelSeoTemplate(unittest.TestCase):
         for rid in required:
             self.assertEqual(recorded[rid]["project_id"], mapping[rid]["project_id"])
 
+    def test_supplier_topic_navigation(self):
+        self.assertEqual(seo.supplier_tags("No relevant equipment described"), [])
+        tags = seo.supplier_tags("Existing pumps, valves, switchgear and a CNC machining line")
+        for topic in ("Pumps & fluid systems", "Electrical & power systems", "Machining & fabrication"):
+            self.assertIn(topic, tags)
+        self.assertNotIn("Fire & security systems", tags)
+        self.assertIn("Topics mentioned in research", seo.supplier_tag_markup(tags))
+        self.assertEqual(seo.supplier_status({"stage": "Contract awarded"}), "Award mentioned — verify scope")
+        self.assertEqual(seo.supplier_status({"stage": "Planning"}), "Early-stage research")
+        self.assertEqual(seo.supplier_status({"stage": "Operational"}), "Monitor / verify purchasing")
+
     def test_robots_sitemap(self):
         content = (ROOT / "website" / "robots.txt").read_text(encoding="utf-8")
         self.assertIn("Sitemap: " + seo.BASE + "sitemap.xml", content)
