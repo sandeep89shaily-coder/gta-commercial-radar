@@ -625,7 +625,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
                 f'<p><strong>Recorded stage:</strong> {esc(r.get("stage"))}</p><p><strong>Contact:</strong> {contact}</p>'
                 f'<p><strong>Next action:</strong> {esc(r.get("supplier_follow_up") or "Verify the next milestone.")}</p>'
                 + lifecycle_timeline(r) + '</details>'
-                f'<a class="lc-action" href="{esc(href)}">View project intelligence →</a></article>')
+                f'<a class="lc-action" href="{esc(href)}">View project profile →</a></article>')
     def dossier_card(r):
         markup = render_card(r).replace('data-kind="dossier"', 'data-kind="published" data-detailed="true"', 1)
         return markup.replace('<p class="lc-location">', photo_markup(r["id"], photo_root) + '<p class="lc-location">', 1)
