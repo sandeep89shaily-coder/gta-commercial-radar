@@ -65,7 +65,7 @@ def directory(page):
 
 def test_home(page):
     goto(page, "/")
-    expect(page.locator("h1")).to_contain_text("Tracking investment. Identifying opportunity.")
+    expect(page.locator("h1")).to_contain_text("Find your next business opportunity earlier.")
     expect(page.locator("#lc-home-recent")).to_be_visible()
     expect(page.locator(".lc-home-card").first).to_be_visible()
     expect(page.locator(".home-research-stats")).to_be_visible()
@@ -74,7 +74,7 @@ def test_home(page):
 
 
 def test_fallback(browser):
-    ctx = browser.new_context(java_script_enabled=False)
+    ctx = browser.new_context(java_script_enabled=False, viewport={"width":390,"height":844})
     ctx.route("**/*", route_request)
     page = ctx.new_page()
     try:
@@ -84,7 +84,14 @@ def test_fallback(browser):
         assert page.locator(".home-initial-card a[href*='/projects/']").count() >= 1
         assert 0 < page.locator(".lc-home-card").count() <= 6
         assert page.locator(".lc-home-card time").count() == page.locator(".lc-home-card").count()
-        assert page.locator(".lc-home-card").first.bounding_box()["y"] < page.viewport_size["height"], "Latest project intelligence must begin above the fold"
+        assert page.locator(".lc-home-card").first.bounding_box()["y"] < page.viewport_size["height"], "Latest project intelligence must begin above the fold on mobile"
+        expect(page.locator(".home-mobile-menu summary")).to_be_visible()
+        expect(page.locator(".home-mobile-links")).not_to_be_visible()
+        page.locator(".home-mobile-menu summary").click()
+        expect(page.locator(".home-mobile-links")).to_be_visible()
+        expect(page.locator(".home-mobile-links a")).to_have_count(6)
+        page.locator(".home-mobile-menu summary").click()
+        expect(page.locator(".home-mobile-links")).not_to_be_visible()
     finally:
         ctx.close()
 
