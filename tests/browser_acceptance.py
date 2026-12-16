@@ -82,6 +82,9 @@ def test_fallback(browser):
         assert page.locator("[data-initial-research]").count() == 1
         assert 0 < page.locator(".home-initial-card").count() <= 6, "No initial procurement cards"
         assert page.locator(".home-initial-card a[href*='/projects/']").count() >= 1
+        assert 0 < page.locator(".lc-home-card").count() <= 6
+        assert page.locator(".lc-home-card time").count() == page.locator(".lc-home-card").count()
+        assert page.locator(".lc-home-card").first.bounding_box()["y"] < page.viewport_size["height"], "Latest project intelligence must begin above the fold"
     finally:
         ctx.close()
 
