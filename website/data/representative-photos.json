@@ -64,5 +64,82 @@
     "caption": "Representative bridge construction — Cottrelle Boulevard, Brampton, March 2024; not the profiled worksite or a current progress photo.",
     "width": 960,
     "height": 590
+  },
+  "hospital-context": {
+    "name": "hospital-context",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Toronto_General_Hospital%2C_September_27_2025.jpg/960px-Toronto_General_Hospital%2C_September_27_2025.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Toronto_General_Hospital%2C_September_27_2025.jpg",
+    "credit": "Dillan Payne",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license_label": "CC BY-SA 4.0",
+    "caption": "Representative healthcare facility — Toronto General Hospital, September 2025; not necessarily the profiled hospital or worksite.",
+    "width": 960,
+    "height": 640
+  },
+  "cnc-context": {
+    "name": "cnc-context",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Kent_USA_KLS-1840N_CNC_Lathe.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kent_USA_KLS-1840N_CNC_Lathe.jpg",
+    "credit": "Mike Zielinski",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license_label": "CC BY-SA 4.0",
+    "caption": "Representative CNC lathe, September 2017; illustrative equipment only, not a specified make, model or supplier.",
+    "width": 876,
+    "height": 657
+  },
+  "transformer-context": {
+    "name": "transformer-context",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Substation_Power_Transformer_1.jpg/960px-Substation_Power_Transformer_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Substation_Power_Transformer_1.jpg",
+    "credit": "Yoshieslunchbox",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license_label": "CC BY-SA 4.0",
+    "caption": "Representative substation power transformer, June 2024; not the specified equipment or project site.",
+    "width": 960,
+    "height": 720
+  },
+  "wind-context": {
+    "name": "wind-context",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Ganaraska_Wind_Farm%2C_October_30_2026_(01).jpg/960px-Ganaraska_Wind_Farm%2C_October_30_2026_(01).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ganaraska_Wind_Farm%2C_October_30_2026_(01).jpg",
+    "credit": "Dillan Payne",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license_label": "CC BY-SA 4.0",
+    "caption": "Representative wind energy infrastructure — Ganaraska Wind Farm, Clarington, October 2026; not necessarily the profiled project.",
+    "width": 960,
+    "height": 640
+  },
+  "mining-context": {
+    "name": "mining-context",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Nickel_Rim_South_mine.JPG/960px-Nickel_Rim_South_mine.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Nickel_Rim_South_mine.JPG",
+    "credit": "P199",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "license_label": "CC BY-SA 3.0",
+    "caption": "Representative mining facility — Nickel Rim South mine near Sudbury, May 2010; not the profiled mine, exploration site or current work.",
+    "width": 960,
+    "height": 608
+  },
+  "warehouse-context": {
+    "name": "warehouse-context",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Brampton_ON_Amazon-Fulfillment-Centre-YYZ4_2023-11-04.jpg/960px-Brampton_ON_Amazon-Fulfillment-Centre-YYZ4_2023-11-04.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Brampton_ON_Amazon-Fulfillment-Centre-YYZ4_2023-11-04.jpg",
+    "credit": "Milan Suvajac",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license_label": "CC BY-SA 4.0",
+    "caption": "Representative logistics building — Amazon YYZ4, Brampton, November 2023; no connection to the profiled project or buyer implied.",
+    "width": 960,
+    "height": 720
+  },
+  "manufacturing-context": {
+    "name": "manufacturing-context",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Vexos_Manufacturing_Facility_Markham.jpg/960px-Vexos_Manufacturing_Facility_Markham.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vexos_Manufacturing_Facility_Markham.jpg",
+    "credit": "Vexos Manufacturing",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license_label": "CC BY-SA 4.0",
+    "caption": "Representative manufacturing facility — Vexos, Markham, March 2021; no connection to the profiled project or buyer implied.",
+    "width": 960,
+    "height": 514
   }
 }
