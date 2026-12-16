@@ -65,3 +65,6 @@ Owner instructed that photography is secondary within this website improvement e
 
 ## Website conversion priority
 The original audit's Section 8 (customer conversion, baseline 4/10) remains an outstanding major issue. PR 616 passed both suites and merged; production verification pending. This package implements business credibility and research services pages, adds intelligence type to the inquiry draft, and supplies a consistent inquiry CTA on project profiles and detailed dossiers. Direct submission remains blocked on an approved working backend; do not claim a draft is a submitted inquiry. No subscription or payment features. Validate deployment and actual browser behavior before declaring completion.
+
+## Homepage snapshot acceptance (H02/T02)
+PR 617 passed both suites and merged; deployment verification outstanding. This package uses the same approved public corpus and counts as the lifecycle directory, adds a direct company discovery route and renders up to six dated procurement records into the assembled homepage before JavaScript. If the live feed fails, preserve the dated snapshot and clearly state that interactive filters are unavailable. No new research collection and no simulated data. This is build-time rendering, not live backend confirmation. Verify public output and no-JavaScript behavior.
