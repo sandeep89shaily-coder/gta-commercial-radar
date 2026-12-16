@@ -180,3 +180,5 @@ h2 span{color:#488698}
   .op-page .op-map-count {grid-column:1/-1;min-height:30px}
   .op-page .op-hero h1 {font-size:clamp(36px,10vw,47px)}
 }
+
+.home-research-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0 4px}.home-research-stats>div{padding:12px;background:#fff;border:1px solid #dce6e8;border-radius:8px}.home-research-stats strong{display:block;font-size:clamp(21px,3vw,32px);line-height:1.2;color:#17364a}.home-research-stats span{display:block;font-size:12px;color:#526578}.home-snapshot-note{color:#526578;font-size:13px;margin:8px 0 14px}.op-results>.home-snapshot-note{grid-column:1/-1}.home-initial-card .op-card-content{padding:14px}.home-initial-card h3{margin:8px 0}@media(max-width:600px){.home-research-stats{gap:5px}.home-research-stats>div{padding:8px}.home-research-stats span{font-size:11px}}

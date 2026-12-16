@@ -629,6 +629,13 @@
         });
     })
     .catch(function () {
+      // Preserve approved build-time cards when the optional interactive feed fails.
+      if (document.querySelector("[data-initial-research]")) {
+        byId("op-results").setAttribute("aria-busy", "false");
+        byId("op-result-count").textContent = "Dated published snapshot shown; interactive filters unavailable";
+        byId("publication-status").textContent = "Live feed unavailable. Verify the dated snapshot with the issuer.";
+        return;
+      }
       initialize([], "", today);
       byId("publication-status").textContent = "No public briefing available";
     });
