@@ -979,7 +979,7 @@ def services_body():
             + inquiry_cta())
 
 
-def render_homepage_snapshot(out, current_rows, lifecycle_rows, dossiers, master_stats, today):
+def render_homepage_snapshot(out, current_rows, lifecycle_rows, dossiers, master_stats, today, publication_events=None):
     """Assemble a dated, crawlable initial view from exactly the approved public corpus."""
     path = out / "index.html"
     if not path.is_file():
@@ -1015,6 +1015,21 @@ def render_homepage_snapshot(out, current_rows, lifecycle_rows, dossiers, master
                        '<p>' + evidence(row["source_url"], "Original issuer notice") + '</p></div></article>')
     if not selected:
         intro += '<p>No eligible procurement records in this assembled snapshot. Browse project lifecycles for earlier-stage research.</p>'
+    # A dated fallback remains truthful even if the live feed or JavaScript fails.
+    update_anchor = '<!-- INITIAL LIFECYCLE UPDATES -->'
+    if update_anchor in page_html:
+        events = sorted((publication_events or {}).values(),
+                        key=lambda e: dt.datetime.fromisoformat(e["published_at"].replace("Z", "+00:00")),
+                        reverse=True)[:6]
+        updates = []
+        for event in events:
+            stamp = dt.datetime.fromisoformat(event["published_at"].replace("Z", "+00:00"))
+            date = stamp.astimezone(ZoneInfo("America/Toronto")).date().isoformat()
+            label = "New project" if event["kind"] == "new" else "Project update"
+            updates.append(f'<article class="lc-home-card"><h3><a href="{esc(event["href"])}">{esc(event["company"])}</a></h3>'
+                           f'<p>{esc(label)} — {esc(event["summary"])}</p>'
+                           f'<time datetime="{esc(event["published_at"])}">Published {date}</time></article>')
+        page_html = page_html.replace(update_anchor, "".join(updates) or '<p>No published updates in this snapshot. Browse the project directory below.</p>')
     path.write_text(page_html.replace(count_anchor, metrics).replace(initial_anchor, intro + "".join(entries)), encoding="utf-8")
     print(f"Homepage snapshot: {len(selected)} initial procurement briefs; {published} published lifecycle research records.")
 
@@ -1151,7 +1166,7 @@ def generate(out, today=None):
     (out / "lifecycle-publication-events.json").write_text(json.dumps(list(publication_events.values()), ensure_ascii=False), encoding="utf-8")
     # Curated linked dossiers are released independently of the live tender feed.
     dossiers = load_dossiers(linked_root=ROOT, today=today)
-    render_homepage_snapshot(out, rows, lifecycle_rows, dossiers, master_stats, today)
+    render_homepage_snapshot(out, rows, lifecycle_rows, dossiers, master_stats, today, publication_events)
     iaac_existing_updates = load_existing_updates(ROOT, today)
     if any(key.startswith("lifecycle:") and key not in {r["id"] for r in lifecycle_items(lifecycle_rows)} for key in iaac_existing_updates):
         raise ValueError("IAAC update references an unknown lifecycle brief")
