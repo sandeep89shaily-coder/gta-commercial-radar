@@ -27,7 +27,7 @@
       "number": 3,
       "project": "Toronto Carpet Factory / 70 Fraser",
       "status": "hold",
-      "reason": "Undated developer page; resolve relationship to #13 and permit date."
+      "reason": "Undated developer page; reconcile with collector's 1187 King West record and verify permit date."
     },
     {
       "number": 4,
@@ -87,7 +87,7 @@
       "number": 13,
       "project": "2 St Clair Rexall",
       "status": "hold",
-      "reason": "Address mismatch; note Carpet Factory alias separately if present in original collector."
+      "reason": "Address discrepancy between permit and store listing; confirm actual store identity."
     },
     {
       "number": 14,
