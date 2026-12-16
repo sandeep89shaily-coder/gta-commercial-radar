@@ -21,7 +21,7 @@ def photo_markup(identity, out):
     e = html.escape
     return ('<figure class="project-photo"><img src="/' + e(path, quote=True)
             + '" alt="' + e(item["caption"], quote=True)
-            + '" width="960" height="640" loading="lazy" decoding="async">'
+            + '" width="' + str(item.get("width", 960)) + '" height="' + str(item.get("height", 640)) + '" loading="lazy" decoding="async">'
             + '<figcaption>' + e(item["caption"]) + ' · <a href="'
             + e(item["source"], quote=True) + '" rel="noopener noreferrer">'
             + e(item["credit"]) + '</a> · <a href="' + e(item["license"], quote=True)
