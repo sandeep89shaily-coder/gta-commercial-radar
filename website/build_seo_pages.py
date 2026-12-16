@@ -11,6 +11,7 @@ from zoneinfo import ZoneInfo
 from xml.etree.ElementTree import Element, SubElement, ElementTree
 from validate_public_feed import validate_publication, select_live_rows
 from evergreen_guides import GUIDES
+from sample_intelligence import generate_sample
 from project_archive import project_rows
 from detailed_dossiers import load_dossiers, render_profile, render_card, load_existing_updates, sections as dossier_sections, render_lines as dossier_render_lines
 
@@ -657,6 +658,10 @@ def generate(out, today=None):
           <h3>What are you looking for?</h3>
           <label for="lead-email">Work email *</label>
           <input id="lead-email" name="email" type="email" required autocomplete="email" placeholder="name@yourcompany.com" maxlength="254">
+          <label for="lead-company">Company name (optional)</label>
+          <input id="lead-company" name="company" type="text" autocomplete="organization" maxlength="120" placeholder="Your company">
+          <label for="lead-products">Products or services (optional)</label>
+          <input id="lead-products" name="products" type="text" maxlength="240" placeholder="e.g. pumps, switchgear, industrial HVAC">
           <label for="lead-sector">Your business</label>
           <select id="lead-sector" name="sector"><option value="General commercial intelligence">Select a sector</option><option>Industrial equipment</option><option>HVAC / mechanical</option><option>Electrical</option><option>Security / fire systems</option><option>Insurance</option><option>Facility services</option><option>Other</option></select>
           <label for="lead-market">Area of interest</label>
@@ -667,8 +672,9 @@ def generate(out, today=None):
         <noscript><p>JavaScript is disabled. Use the direct email link instead.</p></noscript></form>'''
     examples = lifecycle_items(archive_rows)
     example = ('<div class="seo-card"><p class="seo-eyebrow">PUBLISHED EXAMPLE · ' + esc(examples[0]["source_date"]) + '</p><h3>' + esc(examples[0]["company"]) + '</h3><p>' + esc(examples[0]["title"]) + ' · ' + esc(examples[0]["city"]) + '</p><p>' + esc(examples[0]["scope"]) + '</p><p>' + link(project_path(examples[0]),"Open example project profile") + '</p></div>' if examples else '<p>' + link("project-lifecycles.html","Browse available project profiles") + '</p>')
-    sample_body = '<p class="seo-eyebrow">COMINTEL · SAMPLE RESEARCH</p><h1>Request a sample report</h1><p class="seo-lead">See the research before you request a tailored sample. Tell us your business and market so we can discuss relevant Ontario projects.</p><div class="sample-page-grid"><section><h2>Preview our research</h2>' + example + '<p>Published examples are dated research, not guaranteed open purchasing opportunities.</p><p class="sample-direct">Prefer email? <a href="mailto:info@comintel.ca?subject=ComIntel%20sample%20report%20request">Email info@comintel.ca directly</a>, or copy the address into your webmail.</p></section><section aria-label="Sample report request">' + sample_form + '</section></div><script src="/app.js" defer></script>'
-    write("request-sample.html","Request a ComIntel sample report","Preview a published project profile and request a tailored Ontario commercial intelligence sample by email.",sample_body,[("","Home"),("request-sample.html","Request sample")])
+    free_sample = generate_sample(archive_rows, out, project_path, {r["id"] for r in feed["records"]})
+    sample_body = '<p class="seo-eyebrow">COMINTEL · SAMPLE RESEARCH</p><h1>Request a sample report</h1><p class="seo-lead">See the research before you request a tailored sample. Tell us your business and market so we can discuss relevant Ontario projects.</p><div class="sample-page-grid"><section>' + free_sample + '<h2>Preview our research</h2>' + example + '<p>Published examples are dated research, not guaranteed open purchasing opportunities.</p><p class="sample-direct">Prefer email? <a href="mailto:info@comintel.ca?subject=ComIntel%20sample%20report%20request">Email info@comintel.ca directly</a>, or copy the address into your webmail.</p></section><section aria-label="Sample report request">' + sample_form + '</section></div><script src="/app.js" defer></script>'
+    write("request-sample.html","Request a ComIntel sample report","Download a free dated Ontario project intelligence sample and request tailored research by email.",sample_body,[("","Home"),("request-sample.html","Request sample")])
     sector_links = "".join("<li>"+link("industries/"+key+".html",v[0])+"</li>" for key,v in SECTORS.items())
     city_links = "".join("<li>"+link("cities/"+key+".html",v[0]+" project research")+"</li>" for key,v in CITIES.items())
     guide_links = "".join("<li>"+link("guides/"+key+".html",v[0])+"</li>" for key,v in GUIDES.items())
