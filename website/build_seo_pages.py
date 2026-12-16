@@ -774,6 +774,65 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
     return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + "".join(dossier_card(r) for r in standalone_dossiers) + "".join(tracking_card(r) for r in tracking) + '</div><div class="lc-load-controls" id="lc-load-controls" hidden><button id="lc-load-more" type="button">Show more projects</button><a href="#lc-count">Back to filters</a></div></section><script defer src="/lifecycle-dashboard.js?v=20261215-incremental-display"></script>'
 
 
+# Keep existing SEO destinations and use the same matching logic as their landing pages.
+INDUSTRY_GROUPS = (
+    ("Manufacturing & industrial equipment", ("manufacturing", "metal-fabrication", "precision-machining", "factory-automation", "equipment", "automotive", "food-processing")),
+    ("Building systems & specialist trades", ("construction", "hvac", "electrical", "security", "standby-power", "healthcare")),
+    ("Water, civil & transportation", ("water-treatment", "pumping-stations", "watermain-construction", "stormwater-drainage", "roads-bridges", "rail-transit")),
+    ("Energy & utilities", ("energy", "nuclear", "solar", "transmission", "battery-storage")),
+    ("Mining & quarry services", ("mining",)),
+)
+CITY_GROUPS = (
+    ("Toronto, Peel & Halton", ("toronto", "brampton", "mississauga", "oakville", "milton", "burlington")),
+    ("York & Durham", ("vaughan", "markham", "richmond-hill", "aurora", "newmarket", "oshawa", "pickering")),
+    ("Hamilton, Niagara & Grand River", ("hamilton", "niagara-falls", "st-catharines", "brantford", "guelph", "cambridge", "kitchener", "waterloo")),
+    ("Other Ontario markets", ("orillia", "peterborough", "ottawa", "kingston", "london", "st-thomas", "windsor", "sault-ste-marie", "thunder-bay")),
+)
+
+
+def market_hub(rows, historical_rows):
+    """Navigation counts are research briefs, not projects, tenders or market size."""
+    def group_cards(groups, catalog, kind):
+        flat = [key for _, keys in groups for key in keys]
+        if len(flat) != len(set(flat)) or set(flat) != set(catalog):
+            raise ValueError("Research hub groups must cover every destination exactly once: " + kind)
+        result = []
+        for label, keys in groups:
+            entries = []
+            for key in keys:
+                if kind == "industries":
+                    title, audience, _, terms = catalog[key]
+                    def matches_market(r):
+                        return sector_matches(r, key, terms)
+                    description = audience
+                else:
+                    title = catalog[key][0]
+                    def matches_market(r):
+                        return r["city"].casefold() == title.casefold()
+                    description = "Local project research"
+                current = sum(matches_market(r) for r in rows)
+                historical = sum(matches_market(r) for r in historical_rows)
+                counts = f"{current} current board briefs · {historical} archived briefs"
+                entries.append(
+                    '<li><a class="market-nav-card" href="/' + kind + '/' + esc(key) + '.html">'
+                    '<strong>' + esc(title) + '</strong><span>' + esc(description) + '</span>'
+                    '<small>' + esc(counts) + '</small></a></li>')
+            result.append('<section class="market-nav-group"><h3>' + esc(label) + '</h3><ul class="market-nav-grid">' + "".join(entries) + '</ul></section>')
+        return "".join(result)
+    return (
+        '<nav class="market-jump" aria-label="Research directory sections"><a href="#browse-industry">Browse industries</a>'
+        '<a href="#browse-city">Browse cities</a><a href="#research-guides">Research guides</a>'
+        '<a href="#current-research">Current research</a></nav>'
+        '<p class="lc-note">Counts refer to published research briefs, not unique projects or open orders. '
+        'One brief may appear under several industries; archived records may be historical or closed. '
+        'City counts use the recorded municipality only. A zero count does not establish absence of projects.</p>'
+        '<section id="browse-industry"><h2>Browse by industry · ' + str(len(SECTORS)) + ' specialist categories</h2>'
+        + group_cards(INDUSTRY_GROUPS, SECTORS, "industries") + '</section>'
+        '<section id="browse-city"><h2>Browse by city · ' + str(len(CITIES)) + ' Ontario markets</h2>'
+        + group_cards(CITY_GROUPS, CITIES, "cities") + '</section>'
+    )
+
+
 def generate(out, today=None):
     validate_publication()
     today = today or dt.datetime.now(ZoneInfo("America/Toronto")).date()
@@ -828,7 +887,7 @@ def generate(out, today=None):
         source_html="".join('<li><a href="'+esc(url)+'" rel="noopener noreferrer">'+esc(label)+'</a></li>' for label,url in sources)
         body='<p class="seo-eyebrow">COMINTEL RESEARCH GUIDE</p><h1>'+esc(title)+'</h1><p class="seo-lead">'+esc(description)+'</p>'+sections_html+'<h2>Official references</h2><ul>'+source_html+'</ul><h2>Related research guides</h2><ul class="seo-links">'+guide_links+'</ul><p>'+link("opportunities.html","Browse current Ontario opportunities")+'</p>'
         write(path,title,description,body,[("","Home"),("research.html","Research directory"),(path,title)])
-    hub = '<p class="seo-eyebrow">AI-ASSISTED ONTARIO PROJECT INTELLIGENCE</p><h1>Ontario industrial and commercial project directory</h1><p class="seo-lead">ComIntel uses AI-assisted research and human source review to organize Ontario factory expansions, industrial construction, commercial developments and infrastructure projects. Compare source-linked milestones, project stage, and possible supplier relevance; verify current status with the original authority before acting.</p><h2>Find industrial projects and procurement signals</h2><p>Use this industrial project list to identify factory expansions, facility upgrades and infrastructure investments across Southern Ontario. Browse by city or industry below, then review individual project records for source dates, documented scope and next steps.</p><p>' + link("opportunities.html","Browse current Ontario opportunities") + ' · ' + link("project-lifecycles.html","Track project lifecycles") + '</p><h2>How AI-assisted project research works</h2><p>We connect available planning, investment, regulatory and procurement records to help make project lifecycles easier to follow. AI-supported analysis is not proof of an award, buyer, opening date or purchasing package. We distinguish documented facts from hypotheses and unresolved questions.</p><h2>Explore project lifecycles</h2><p>Review named investments, project stages, available public business contacts and documented equipment requirements. Potential supplier needs are not confirmed open contracts.</p><p>' + link("project-lifecycles.html","Browse Ontario project lifecycles") + ' · ' + link("request-sample.html","Request a sample report") + '</p><h2>Browse by industry</h2><ul class="seo-links">'+sector_links+'</ul><h2>Browse by city</h2><ul class="seo-links">'+city_links+'</ul><h2>Practical supplier research guides</h2><ul class="seo-links">'+guide_links+'</ul><h2>Current approved project briefs</h2>'+cards(rows)
+    hub = '<p class="seo-eyebrow">AI-ASSISTED ONTARIO PROJECT INTELLIGENCE</p><h1>Ontario industrial and commercial project directory</h1><p class="seo-lead">ComIntel uses AI-assisted research and human source review to organize Ontario factory expansions, industrial construction, commercial developments and infrastructure projects. Compare source-linked milestones, project stage, and possible supplier relevance; verify current status with the original authority before acting.</p><h2>Find industrial projects and procurement signals</h2><p>Use this industrial project list to identify factory expansions, facility upgrades and infrastructure investments across Southern Ontario. Browse by city or industry below, then review individual project records for source dates, documented scope and next steps.</p><p>' + link("opportunities.html","Browse current Ontario opportunities") + ' · ' + link("project-lifecycles.html","Track project lifecycles") + '</p><h2>How AI-assisted project research works</h2><p>We connect available planning, investment, regulatory and procurement records to help make project lifecycles easier to follow. AI-supported analysis is not proof of an award, buyer, opening date or purchasing package. We distinguish documented facts from hypotheses and unresolved questions.</p><h2>Explore project lifecycles</h2><p>Review named investments, project stages, available public business contacts and documented equipment requirements. Potential supplier needs are not confirmed open contracts.</p><p>' + link("project-lifecycles.html","Browse Ontario project lifecycles") + ' · ' + link("request-sample.html","Request a sample report") + '</p>' + market_hub(rows, historical_rows) + '<h2 id="research-guides">Practical supplier research guides</h2><ul class="seo-links">'+guide_links+'</ul><h2 id="current-research">Current approved project briefs</h2>'+cards(rows)
     hub += '<h2>Historical project research</h2><p>' + link("project-archive.html","Browse the dated project archive") + '</p>'
     write("research.html","Ontario Industrial & Commercial Project Directory","Find Ontario industrial construction, factory expansions and infrastructure projects. Browse source-linked project stages, locations and supplier research.",hub,[("","Home"),("research.html","Research directory")])
     for key,(title,audience,guide,terms) in SECTORS.items():
