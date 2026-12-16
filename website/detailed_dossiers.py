@@ -170,6 +170,22 @@ DOSSIER_FINANCIALS = {
         "https://www.aecon.com/press-room/news/2026/08/27/aecon-joint-venture-executes-alliance-contracts-to-advance-go-expansion-rail-transit-project-in-ontario", None),
     "C027": ("original-50/trail-road-bess.html", "CAD 150,000 annually — community fund commitment", "Not capital cost or a supplier budget. Project capital cost remains unverified.",
         "https://www.getchargedottawa.ca/trail-road-bess", None),
+    "C014": ("original-50/south-niagara-hospital.html", "CAD 3.6B — awarded DBFM contract", "Fixed-price 2023 design-build-finance-maintain award includes 30-year maintenance and service payments; not construction-only cost or remaining spend.",
+        "https://www.infrastructureontario.ca/en/news-and-media/news/south-niagara-hospital/contract-awarded-for-south-niagara-hospital-project/", None),
+    "C015": ("original-50/stevenson-memorial-hospital.html", "CAD 405M — redevelopment and equipment cost", "Hospital foundation August 2026 figure; CAD 174M fixed-price construction award is a separate measure, not additive. Local share CAD 80M.",
+        "https://stevensonfoundation.ca/news/press-releases/why-were-raising-80-million-for-our-new-hospital/", 405000000),
+    "C039": ("original-50/waasigan-transmission-line.html", "CAD 1.140B — estimated project cost", "Hydro One Q3 2026: CAD 731M capital cost to date; difference is not available supplier spend.",
+        "https://www.hydroone.com/investorrelations/Reports/Hydro%20One%20Limited%203Q26%20Results.pdf", 1140000000),
+    "C040": ("original-50/st-clair-transmission-line.html", "CAD 435M — revised project estimate", "Hydro One Q3 2026: CAD 314M capital cost to date. Revised estimate supersedes original CAD 471.9M; no remaining procurement amount established.",
+        "https://www.hydroone.com/investorrelations/Reports/Hydro%20One%20Limited%203Q26%20Results.pdf", 435000000),
+    "C037": ("original-50/rh-saunders-generating-station-refurbishment.html", "More than CAD 600M — announced refurbishment programme", "OPG May 2024 announcement for 16 units; not a current firm outturn or an open contract.",
+        "https://www.opg.com/news-resources/newsroom/our-stories/story/opg-advancing-refurbishment-of-r-h-saunders-gs-ontarios-second-largest-hydro-station/", None),
+    "C038": ("original-50/otto-holden-generating-station-refurbishment.html", "CAD 30M — Bird's reported overhaul project value", "Separate CAD 108M estimate for stop-log sluice-pier rehabilitation is not part of the reported overhaul value; no combined station cost established.",
+        "https://www.bird.ca/project-experience/project/otto-holden-overhaul/", None),
+    "C034": ("original-50/napanee-generating-station-expansion.html", "CAD 400,000/year — community fund commitment", "The approximately CAD 1.5B Atura development budget covers several projects, not this station alone. Individual capital budget unverified.",
+        "https://www.aturapower.com/our-projects/natural-gas/napanee-generating-station-expansion/", None),
+    "C035": ("original-50/niagara-hydrogen-centre.html", "CAD 28,070,460 — federal contribution", "Natural Resources Canada agreement CFF-A-2114; total project cost not independently established. Do not allocate the grouped Atura budget to this project.",
+        "https://search.open.canada.ca/grants/record/nrcan-rncan,115-2024-2025-Q4-16668,current", None),
 }
 
 
