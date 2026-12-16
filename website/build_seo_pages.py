@@ -812,7 +812,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
                 + (f'<p class="lc-commercial-extra"><strong>Research direction:</strong> {esc("; ".join(topics[1:]))}</p>' if len(topics) > 1 else "")
                 + f'<p class="lc-note"><strong>Contact role:</strong> {esc("; ".join(roles) if roles else "Not verified")}</p>'
                 + (f'<p class="lc-next-action"><strong>Next action:</strong> {esc(r["supplier_follow_up"])}</p>' if r.get("supplier_follow_up") and r["id"] in release_ids else '<p class="lc-next-action"><strong>Next action:</strong> Check the next documented milestone and procurement route.</p>')
-                '<details><summary>Quick details</summary>'
+                + '<details><summary>Quick details</summary>'
                 f'<p><strong>Recorded stage:</strong> {esc(r.get("stage"))}</p><p><strong>Contact:</strong> {contact}</p>'
                 f'<p><strong>Next action:</strong> {esc(r.get("supplier_follow_up") or "Verify the next milestone.")}</p>'
                 + lifecycle_timeline(r) + '</details>'
