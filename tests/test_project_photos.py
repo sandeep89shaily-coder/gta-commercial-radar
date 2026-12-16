@@ -73,8 +73,8 @@ class TestProjectPhotos(unittest.TestCase):
     def test_homepage_customer_routes(self):
         home = (ROOT / "website/index.html").read_text(encoding="utf-8")
         self.assertIn('class="customer-routes"', home)
-        self.assertIn("Tracking investment. Identifying opportunity.", home)
-        self.assertIn('href="./request-sample.html">View sample report', home)
+        self.assertIn("Find your next business opportunity earlier.", home)
+        self.assertIn('href="./request-sample.html">Request a tailored sample', home)
 
 
 if __name__ == "__main__":

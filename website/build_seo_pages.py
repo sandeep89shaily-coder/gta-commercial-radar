@@ -1047,7 +1047,7 @@ def generate(out, today=None):
     write_photo_map(archive_rows, out)
     dashboard_asset = Path(__file__).resolve().parent / "lifecycle-dashboard.js"
     (out / dashboard_asset.name).write_bytes(dashboard_asset.read_bytes())
-    for name in ("research-briefing.js", "research-briefing.css", "organization-directory.js"):
+    for name in ("research-briefing.js", "research-briefing.css", "organization-directory.js", "comintel-logo.webp"):
         asset = dashboard_asset.with_name(name)
         (out / name).write_bytes(asset.read_bytes())
     urls = ["", "opportunities.html"]
