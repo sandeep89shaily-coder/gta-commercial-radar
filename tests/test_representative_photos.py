@@ -36,6 +36,27 @@ class RepresentativePhotosTests(unittest.TestCase):
             self.assertEqual(set(choices), {"city-tender","rail","water"})
             self.assertTrue((root / "project-photo-map.json").is_file())
 
+    def test_sector_photos_match_substantive_title(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "project-images").mkdir()
+            cases = (
+                ("Two CNC toolroom lathes", "cnc-context"),
+                ("New electrical substation", "transformer-context"),
+                ("Wind farm expansion", "wind-context"),
+                ("Hospital redevelopment", "hospital-context"),
+                ("Mineral exploration program", "mining-context"),
+                ("Industrial warehouse expansion", "warehouse-context"),
+                ("Manufacturing facility expansion", "manufacturing-context"),
+            )
+            for title, key in cases:
+                item = CONTEXT_PHOTOS[key]
+                (root / "project-images" / (item["name"] + ".jpg")).write_bytes(b"test")
+                selected = photo_choice("fixture", root, {"title": title, "company": "Example owner"})
+                self.assertEqual(selected["name"], key)
+                self.assertIn("Representative", selected["caption"])
+                self.assertIn("creativecommons.org/licenses/by-sa/", selected["license"])
+
     def test_missing_assets_omit_photo(self):
         with tempfile.TemporaryDirectory() as tmp:
             self.assertEqual(photo_markup("city", Path(tmp), {"company":"City of Brampton"}), "")

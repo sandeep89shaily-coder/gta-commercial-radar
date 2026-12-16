@@ -27,6 +27,18 @@ def context_candidates(row):
     # A Metrolinx project can use network context, but not imply the exact line.
     if re.search(r"\b(?:metrolinx|go transit)\b", owner) or re.search(r"\b(?:go transit|go expansion|go rail|go station|go train)\b", title):
         candidates.append("go-rail-context")
+    # Scope-specific visual context is preferred to an unrelated branded building.
+    for key, pattern in (
+        ("cnc-context", r"\b(?:cnc|toolroom lathes?|machining cent(?:re|er)s?|precision machining)\b"),
+        ("transformer-context", r"\b(?:substation|transformer|switchyard|transmission line|electrical feeder)\b"),
+        ("wind-context", r"\b(?:wind farm|wind power|wind energy|wind turbines?)\b"),
+        ("hospital-context", r"\b(?:hospital|medical cent(?:re|er)|healthcare facility)\b"),
+        ("mining-context", r"\b(?:mine|mining|mineral exploration|gold exploration|exploration drilling|drilling authorization|drilling permit|geochemical exploration|exploration program)\b"),
+        ("warehouse-context", r"\b(?:warehouse|warehousing|distribution cent(?:re|er)|fulfill?ment cent(?:re|er)|logistics facility|industrial storage|industrial (?:two-building|multi-building) development)\b"),
+        ("manufacturing-context", r"\b(?:manufacturing|factory|production plant|production facility|industrial plant|food processing)\b"),
+    ):
+        if re.search(pattern, title):
+            candidates.append(key)
     for city in ("toronto", "brampton", "mississauga"):
         if re.match(r"^(?:city of " + city + r"|" + city + r" city council)(?:$|[\s,/—–-])", owner):
             candidates.append(city + "-city-hall")
@@ -73,7 +85,7 @@ def photo_markup(identity, out, row=None):
             + e(item["source"], quote=True) + '" rel="noopener noreferrer">'
             + e(item["credit"]) + '</a> · <a href="' + e(item["license"], quote=True)
             + '" rel="noopener noreferrer">' + e(item["license_label"])
-            + '</a> · Wikimedia Commons thumbnail (resized).</figcaption></figure>')
+            + '</a> · Wikimedia Commons image (display size may be adjusted).</figcaption></figure>')
 
 
 def fetch_photos(out):
