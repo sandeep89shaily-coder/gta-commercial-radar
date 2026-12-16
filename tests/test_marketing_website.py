@@ -263,6 +263,19 @@ class WebsiteTests(unittest.TestCase):
                          "2026-11-30","Track procurement packages","Contact source"):
             self.assertIn(expected, result)
         self.assertNotIn("Do not include tender",result)
+        # Keep the primary card focused on actionable evidence; retain caveats in details.
+        card = result.split('<article class="lc-card"', 1)[1].split('</article>', 1)[0]
+        visible, details = card.split('<details>', 1)
+        self.assertNotIn("Project cost not verified.", visible)
+        self.assertIn("Project cost not verified.", details)
+        self.assertEqual(card.count("<strong>Next action:</strong>"), 1)
+        self.assertIn("Track procurement packages", visible)
+        funded = {**row, "procurement_value_status":"Up to CAD 100,000 in announced funding"}
+        funded_result = seo.lifecycle_dossiers([funded], {row["id"]})
+        funded_card = funded_result.split('<article class="lc-card"', 1)[1].split('</article>', 1)[0]
+        funded_visible, funded_details = funded_card.split('<details>', 1)
+        self.assertIn("Up to CAD 100,000 in announced funding", funded_visible)
+        self.assertIn("Total project cost not verified.", funded_details)
         dossier = {"id":"C101","record_id":row["id"],"lc_id":"LC-233",
                    "title":"Detailed patient care research","sector":"Institutional construction",
                    "summary":"Reviewed scope","markdown":"Specialist equipment keyword",
