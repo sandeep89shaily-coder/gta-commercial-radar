@@ -24,7 +24,7 @@ Only call a visitor-facing item complete when verified. Use exact dates, PRs, de
 | H04 | Company intelligence directory, owners and expansions | Source-linked company search with reconciled identities | Outstanding |
 | C01 | Standardized concise lifecycle cards with stage, financial basis, recent update and supplier topics | Representative visual checks; no prominent unavailable-value placeholder | Deployed; browser review pending |
 | C02 | Recommended supplier action on card without opening full research | Actual next step visible and grounded | Partial |
-| C03 | Project photos/official renderings, source, date, credit, reuse rights; label existing facility versus new work | Actual rendered photo; missing photo graceful | Three pilot files deployed, expanded coverage outstanding |
+| C03 | Best representative photo: exact project first, then relevant facility/network, owner building or related infrastructure; source, date, credit and reuse rights; explicitly identify context images | Actual rendered photo, correct relevance and qualification; missing photo graceful | Expanded contextual photography in review; coverage and production rendering not yet verified |
 | C04 | Eight distinct commercial readiness categories | Open/restricted tenders, early-stage, supplier qualification, subcontracting, maintenance, monitoring, closed/awarded; no unsupported opportunity assertions | Partial |
 | F01 | Company, project, municipality and lifecycle stage search | Functional combined-filter and reset tests | Deployed; browser verification pending |
 | F02 | Supplier/product/service and independent commercial-readiness filters | Grounded multi-topic matches, honest uncertainty labels | 14 topic categories deployed; readiness partial |
@@ -56,3 +56,6 @@ Only call a visitor-facing item complete when verified. Use exact dates, PRs, de
 - PR 601: older SEO directory changes not merged; reconcile before any integration.
 
 Update evidence and statuses when work is actually validated. Do not add subscription pricing to the public website.
+
+## Photography policy clarification — December 15, 2026 (Toronto)
+Owner approved representative imagery when an exact project photograph is unavailable. Match exact project/facility first, then relevant network, scope-specific infrastructure or explicitly named municipal owner. Do not use a municipal owner image for an unrelated private project merely because it shares a city. A representative photograph must name what it really depicts and say that it is not the actual project or current construction. Use commercially reusable images with source, creator, license and date (or upload date if capture date is unknown). Do not fabricate images, project progress or procurement evidence. Missing assets must not block research publication. Measure coverage in build logs and keep expanding the curated library.
