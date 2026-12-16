@@ -11,6 +11,7 @@ from zoneinfo import ZoneInfo
 from xml.etree.ElementTree import Element, SubElement, ElementTree
 from validate_public_feed import validate_publication, select_live_rows
 from evergreen_guides import GUIDES
+from sample_intelligence import generate_sample
 from project_photos import photo_markup
 from project_archive import project_rows
 from detailed_dossiers import load_dossiers, render_profile, render_card, load_existing_updates, sections as dossier_sections, render_lines as dossier_render_lines
@@ -652,6 +653,10 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
       <label>Sort <select id="lc-sort"><option value="recent">Latest updates first</option><option value="value">Highest reported value</option><option value="name">Company A–Z</option></select></label>
       <div class="lc-view" role="group" aria-label="Display view"><button type="button" data-view="grid" aria-pressed="true">Grid</button><button type="button" data-view="list" aria-pressed="false">List</button><button type="button" data-view="map" aria-pressed="false">Map</button></div>
       <button type="button" id="lc-apply-search">Search projects</button><button type="button" id="lc-reset">Clear filters</button></div>
+      <div class="lc-watchlist" id="lc-watchlist" hidden><div><strong>My research watchlist</strong><p>Save project profiles and a preferred search on this browser. No account or email needed; no automatic notifications.</p></div>
+      <label><input type="checkbox" id="lc-saved-only"> Show saved profiles only</label>
+      <button type="button" id="lc-save-search">Save current filters</button><button type="button" id="lc-restore-search">Restore saved filters</button><button type="button" id="lc-clear-saved">Clear saved research</button>
+      <p id="lc-watch-status" role="status" aria-live="polite"></p></div>
       <div id="lc-map-wrap" hidden><div id="lc-map" aria-label="Map of project briefs" role="region"></div><p id="lc-map-note" role="status"></p></div>
       <p id="lc-empty" hidden>No projects match these filters.</p>
       <noscript><p>All projects are listed below. Enable JavaScript to use filters and the map.</p></noscript>'''
@@ -704,7 +709,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
                 f'<h3>{esc(r["name"])}</h3><p class="lc-location">{esc(r["location"])}</p>'
                 '<p class="lc-note">Project identity, current status and commercial details await publication review.</p>'
                 '<details><summary>Tracking details</summary><p>This entry is part of the research register. No verified milestone, investment, contact or live procurement package is asserted here. A published brief may exist separately until identities are reconciled.</p></details></article>')
-    return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + "".join(dossier_card(r) for r in standalone_dossiers) + "".join(tracking_card(r) for r in tracking) + '</div></section><script defer src="/lifecycle-dashboard.js?v=20261215-supplier-filters"></script>'
+    return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + "".join(dossier_card(r) for r in standalone_dossiers) + "".join(tracking_card(r) for r in tracking) + '</div></section><script defer src="/lifecycle-dashboard.js?v=20261215-watchlist"></script>'
 
 
 def generate(out, today=None):
@@ -730,6 +735,10 @@ def generate(out, today=None):
           <h3>What are you looking for?</h3>
           <label for="lead-email">Work email *</label>
           <input id="lead-email" name="email" type="email" required autocomplete="email" placeholder="name@yourcompany.com" maxlength="254">
+          <label for="lead-company">Company name (optional)</label>
+          <input id="lead-company" name="company" type="text" autocomplete="organization" maxlength="120" placeholder="Your company">
+          <label for="lead-products">Products or services (optional)</label>
+          <input id="lead-products" name="products" type="text" maxlength="240" placeholder="e.g. pumps, switchgear, industrial HVAC">
           <label for="lead-sector">Your business</label>
           <select id="lead-sector" name="sector"><option value="General commercial intelligence">Select a sector</option><option>Industrial equipment</option><option>HVAC / mechanical</option><option>Electrical</option><option>Security / fire systems</option><option>Insurance</option><option>Facility services</option><option>Other</option></select>
           <label for="lead-market">Area of interest</label>
@@ -740,8 +749,9 @@ def generate(out, today=None):
         <noscript><p>JavaScript is disabled. Use the direct email link instead.</p></noscript></form>'''
     examples = lifecycle_items(archive_rows)
     example = ('<div class="seo-card"><p class="seo-eyebrow">PUBLISHED EXAMPLE · ' + esc(examples[0]["source_date"]) + '</p><h3>' + esc(examples[0]["company"]) + '</h3><p>' + esc(examples[0]["title"]) + ' · ' + esc(examples[0]["city"]) + '</p><p>' + esc(examples[0]["scope"]) + '</p><p>' + link(project_path(examples[0]),"Open example project profile") + '</p></div>' if examples else '<p>' + link("project-lifecycles.html","Browse available project profiles") + '</p>')
-    sample_body = '<p class="seo-eyebrow">COMINTEL · SAMPLE RESEARCH</p><h1>Request a sample report</h1><p class="seo-lead">See the research before you request a tailored sample. Tell us your business and market so we can discuss relevant Ontario projects.</p><div class="sample-page-grid"><section><h2>Preview our research</h2>' + example + '<p>Published examples are dated research, not guaranteed open purchasing opportunities.</p><p class="sample-direct">Prefer email? <a href="mailto:info@comintel.ca?subject=ComIntel%20sample%20report%20request">Email info@comintel.ca directly</a>, or copy the address into your webmail.</p></section><section aria-label="Sample report request">' + sample_form + '</section></div><script src="/app.js" defer></script>'
-    write("request-sample.html","Request a ComIntel sample report","Preview a published project profile and request a tailored Ontario commercial intelligence sample by email.",sample_body,[("","Home"),("request-sample.html","Request sample")])
+    free_sample = generate_sample(archive_rows, out, project_path, {r["id"] for r in feed["records"]})
+    sample_body = '<p class="seo-eyebrow">COMINTEL · SAMPLE RESEARCH</p><h1>Request a sample report</h1><p class="seo-lead">See the research before you request a tailored sample. Tell us your business and market so we can discuss relevant Ontario projects.</p><div class="sample-page-grid"><section>' + free_sample + '<h2>Preview our research</h2>' + example + '<p>Published examples are dated research, not guaranteed open purchasing opportunities.</p><p class="sample-direct">Prefer email? <a href="mailto:info@comintel.ca?subject=ComIntel%20sample%20report%20request">Email info@comintel.ca directly</a>, or copy the address into your webmail.</p></section><section aria-label="Sample report request">' + sample_form + '</section></div><script src="/app.js" defer></script>'
+    write("request-sample.html","Request a ComIntel sample report","Download a free dated Ontario project intelligence sample and request tailored research by email.",sample_body,[("","Home"),("request-sample.html","Request sample")])
     sector_links = "".join("<li>"+link("industries/"+key+".html",v[0])+"</li>" for key,v in SECTORS.items())
     city_links = "".join("<li>"+link("cities/"+key+".html",v[0]+" project research")+"</li>" for key,v in CITIES.items())
     guide_links = "".join("<li>"+link("guides/"+key+".html",v[0])+"</li>" for key,v in GUIDES.items())
