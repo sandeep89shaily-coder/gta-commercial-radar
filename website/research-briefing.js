@@ -2,8 +2,8 @@
 (function () {
   "use strict";
   const headers = ["Project ID","Organization / profile title","Project","Location","Industry",
-    "Recorded stage","Commercial status","Source milestone date","Publication timestamp",
-    "Financial context — not open spend","Supplier research topics","Public inquiry route on file",
+    "Recorded stage","Commercial status / research directions","Source milestone date","Publication timestamp",
+    "Financial context — not open spend","Supplier research topics","Public inquiry route / described contact roles",
     "Project summary","Original source","ComIntel profile"];
   function csvCell(value) {
     let text = String(value ?? "");
@@ -44,8 +44,8 @@
       const fallback = [text(c, ".lc-value"), ...Array.from(c.querySelectorAll(".lc-financial-basis")).map(n=>clean(n.textContent)),
         text(c, ".lc-value + .lc-note")].filter(Boolean).join(" — ");
       return [d.projectId, d.name, text(c, ".lc-card-title") || text(c,"h3"), d.location, d.industry,
-        d.stage, d.commercial, d.date, d.publicationAt, d.financialContext || fallback,
-        (d.supplier || "").split("|").join("; "), d.contact === "route" ? "Yes — buyer authority unconfirmed" : "Not established",
+        d.stage, (d.commercialTopics || d.commercial || "").split("|").join("; "), d.date, d.publicationAt, d.financialContext || fallback,
+        (d.supplier || "").split("|").join("; "), d.contact === "route" ? ((d.contactRoles || "Unclassified public inquiry").split("|").join("; ") + " — buyer authority unconfirmed") : "Not established",
         text(c, ".lc-summary"), d.sourceUrl ? safeUrl(d.sourceUrl, false) : "", safeUrl(d.href, true)];
     }
     const box = document.createElement("section");
