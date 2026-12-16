@@ -929,6 +929,15 @@
         "halton-mcea:w3558a": "b9b1778d383408c5acdb65460b96202e1df01682adf990a6cb10fdba7fbe5b59",
         "ero:026-1144": "b6a6297c9e4176f38beb8f14af046fd2799cb0143144ece39aac61f4167a16b1"
       }
+    },
+    {
+      "snapshot": "release-2026-12-16-two-mining-milestones",
+      "archive_approved_on": "2026-12-16",
+      "archive_reviewer": "Operator-authorized source review; subject to repository validation",
+      "record_digests": {
+        "lifecycle:LC-191": "25b35a33a6eeb4bd0441d934e4c255b8f8dd89ce17502b359df505f0dde209f3",
+        "lifecycle:LC-018": "dff2086288925ac9b9d692fca71806622e50425cd2be662a5e2ea2972577b1d7"
+      }
     }
   ],
   "revoked_record_ids": []

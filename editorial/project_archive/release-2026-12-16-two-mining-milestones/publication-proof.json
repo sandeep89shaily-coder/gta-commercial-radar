@@ -1,0 +1,82 @@
+{
+  "lifecycle:LC-191": {
+    "record_sha256": "25b35a33a6eeb4bd0441d934e4c255b8f8dd89ce17502b359df505f0dde209f3",
+    "publisher": "Mayfair Gold Corp. via SEC",
+    "capture_file": "captures/dec16-two-mining-milestones.json",
+    "capture_sha256": "5573139b8b2661ea94f29b455075a5926fd8e886b55b2757266293612dc4bd2e",
+    "captured_at": "2026-12-16T13:54:11-05:00",
+    "approved_at": "2026-12-16T13:54:11-05:00",
+    "stage_as_of": "2026-12-16",
+    "reviewer": "ComIntel operator-authorized source review; subject to repository validation",
+    "rights_basis": "Independent factual summary with public source links; no redistribution of source documents.",
+    "rights_url": "https://www.sec.gov/Archives/edgar/data/1823255/000106299326006567/exhibit99-1.htm",
+    "reviewed_claims": {
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1823255/000106299326006567/exhibit99-1.htm",
+      "source_project_id": "LC-191",
+      "address": "Fenn-Gib project, Timmins region, Ontario",
+      "scope": "Mayfair selected Metso Canada as preferred process plant OEM and Ausenco Engineering Canada ULC as EPCM consultant. Evaluation of 115 kV primary transformers and key high-voltage substation equipment is complete; firm orders are anticipated by year-end and early 2027. Detailed engineering and procurement preparation advance alongside provincial permitting; construction decision and start targeted for 2028, production for 2030, conditional on approvals.",
+      "source_date": "2026-12-16",
+      "date_basis": "Mayfair Gold December 16, 2026 release filed with SEC; original PFS capital estimate retained.",
+      "stage": "Preferred process plant supplier and EPCM consultant selected; electrical orders anticipated",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    "metrics_reviewed": {
+      "project_value_cad": 450000000,
+      "project_value_basis": "Initial development capital estimated in the 2026 pre-feasibility study.",
+      "construction_cost_estimate_cad": null,
+      "construction_cost_basis": null,
+      "project_area_sqft_min": null,
+      "project_area_basis": null,
+      "building_area_sqm": null,
+      "building_area_basis": null,
+      "design_capacity_lpd": null,
+      "design_capacity_basis": null,
+      "equipment_quantity_summary": "115 kV primary transformers and key HV substation equipment; supplier evaluation complete, quantities and prices undisclosed.",
+      "procurement_value_status": "CAD 450 million PFS initial development estimate, not awarded contract value. Specific electrical suppliers, order values, open packages and purchasing officer not confirmed.",
+      "dwelling_units": null,
+      "commercial_area_sqm": null
+    },
+    "verification_limitation": "CAD 450 million PFS initial development estimate, not awarded contract value. Specific electrical suppliers, order values, open packages and purchasing officer not confirmed."
+  },
+  "lifecycle:LC-018": {
+    "record_sha256": "dff2086288925ac9b9d692fca71806622e50425cd2be662a5e2ea2972577b1d7",
+    "publisher": "Electra Battery Materials Corporation via GlobeNewswire",
+    "capture_file": "captures/dec16-two-mining-milestones.json",
+    "capture_sha256": "5573139b8b2661ea94f29b455075a5926fd8e886b55b2757266293612dc4bd2e",
+    "captured_at": "2026-12-16T13:54:11-05:00",
+    "approved_at": "2026-12-16T13:54:11-05:00",
+    "stage_as_of": "2026-12-16",
+    "reviewer": "ComIntel operator-authorized source review; subject to repository validation",
+    "rights_basis": "Independent factual summary with public source links; no redistribution of source documents.",
+    "rights_url": "https://www.globenewswire.com/news-release/2026/12/16/3422461/0/en/electra-provides-refinery-construction-update-targets-production-in-2027.html",
+    "reviewed_claims": {
+      "source_url": "https://www.globenewswire.com/news-release/2026/12/16/3422461/0/en/electra-provides-refinery-construction-update-targets-production-in-2027.html",
+      "source_project_id": "LC-018",
+      "address": "Existing Ontario refinery site",
+      "scope": "Electra reports major equipment installation about 90% complete in solvent extraction and crystallizer areas. WB Melback, FRP Systems, Kilmarnock Enterprises, Pro Pipe Construction and Pedersen Construction have assigned works. Piping, electrical and instrumentation installation continue. Mechanical completion targeted Q2 2027, commissioning and production in H2 2027. Several commissioning service proposals are being evaluated; no selected commissioning contractor announced.",
+      "source_date": "2026-12-16",
+      "date_basis": "Electra's dated December 16, 2026 issuer release; earlier approved construction budget retained from third-quarter filing.",
+      "stage": "Mechanical and electrical installation underway; commissioning contractor selection pending",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    "metrics_reviewed": {
+      "project_value_cad": 100000000,
+      "project_value_basis": "Board-approved February 2026 construction budget, per Electra's third-quarter filing.",
+      "construction_cost_estimate_cad": null,
+      "construction_cost_basis": null,
+      "project_area_sqft_min": null,
+      "project_area_basis": null,
+      "building_area_sqm": null,
+      "building_area_basis": null,
+      "design_capacity_lpd": null,
+      "design_capacity_basis": null,
+      "equipment_quantity_summary": "Remaining piping, electrical and instrumentation installation and commissioning; no new equipment quantities or open bid verified.",
+      "procurement_value_status": "No verified open supplier package, invitation deadline or unawarded purchasing value; commissioning proposals already under evaluation.",
+      "dwelling_units": null,
+      "commercial_area_sqm": null
+    },
+    "verification_limitation": "No verified open supplier package, invitation deadline or unawarded purchasing value; commissioning proposals already under evaluation."
+  }
+}
