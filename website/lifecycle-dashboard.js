@@ -47,8 +47,12 @@
       .then(events => {
         function renderHome() {
           const now = Date.now();
-          const rows = events.filter(e => fresh(e.kind,e.published_at,now))
+          const published = events.filter(e => ["new","updated"].includes(e.kind) && Number.isFinite(Date.parse(e.published_at)) && Date.parse(e.published_at) <= now)
             .sort((a,b) => Date.parse(b.published_at)-Date.parse(a.published_at));
+          const recent = published.filter(e => fresh(e.kind,e.published_at,now));
+          const rows = (recent.length ? recent : published).slice(0,6);
+          const status = el("lc-home-status");
+          if (status) status.textContent = recent.length ? "Latest six updates published in the last 72 hours (or fewer if available)." : "Latest recorded updates. No updates published in the last 72 hours.";
           const list = el("lc-home-list");
           list.replaceChildren();
           rows.forEach(e => {
@@ -57,7 +61,8 @@
             const title = document.createElement("h3");
             const link = document.createElement("a");
             link.href = e.href; link.textContent = e.company;
-            title.append(badge(e.kind), document.createTextNode(" "), link);
+            if (fresh(e.kind,e.published_at,now)) title.append(badge(e.kind), document.createTextNode(" "));
+            title.append(link);
             const summary = document.createElement("p");
             summary.textContent = e.summary;
             const time = document.createElement("time");
@@ -65,11 +70,12 @@
             time.textContent = "Published " + new Date(e.published_at).toLocaleDateString("en-CA",{timeZone:"America/Toronto"});
             card.append(title,summary,time); list.append(card);
           });
-          home.hidden = rows.length === 0;
+          if (!rows.length) list.textContent = "No published updates available. Browse the project directory below.";
+          home.hidden = false;
         }
         renderHome();
         setInterval(renderHome, 60000);
-      }).catch(() => { home.hidden = true; });
+      }).catch(() => { /* Keep the dated, server-rendered snapshot visible. */ });
   }
   const grid = el("lc-cards");
   if (!grid) return;
