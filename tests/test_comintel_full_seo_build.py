@@ -126,6 +126,9 @@ class TestFullSeoBuild(unittest.TestCase):
             original_index = root / "original-50-projects.html"
             self.assertTrue(original_index.is_file())
             index_markup = original_index.read_text(encoding="utf-8")
+            for hub in ("research.html", "project-lifecycles.html"):
+                self.assertIn(seo.BASE + "original-50-projects.html",
+                              (root / hub).read_text(encoding="utf-8"))
             for path in originals:
                 url = seo.BASE + path.relative_to(root).as_posix()
                 self.assertIn(url, index_markup)
