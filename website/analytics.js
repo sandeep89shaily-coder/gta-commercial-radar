@@ -42,7 +42,8 @@
       else if(el.closest(".op-card[data-record-id]"))event("opportunity_click");
       else if(el.matches('a[href^="mailto:"]'))event("contact_click");
     });
-    document.addEventListener("submit",function(e){if(e.target.closest("#sample"))event("sample_request_intent");});
+    // The form dispatches this only after validation and draft preparation.
+    document.addEventListener("comintel:sample-request-intent",function(){event("sample_request_intent");});
   }
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
 }());

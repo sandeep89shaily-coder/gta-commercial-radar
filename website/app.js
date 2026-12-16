@@ -59,6 +59,8 @@
       draft.hidden = false;
     }
     feedback.textContent = "Your email application should open with a draft. Please press Send there to complete your request; nothing has been submitted automatically. If no email app opens, copy the text below and send it to info@comintel.ca.";
+    // Report intent only after a valid email draft is prepared; never pass form values.
+    document.dispatchEvent(new Event("comintel:sample-request-intent"));
     window.location.href = mailto;
   });
 })();
