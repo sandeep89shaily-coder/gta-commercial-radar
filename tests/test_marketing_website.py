@@ -218,7 +218,8 @@ class WebsiteTests(unittest.TestCase):
         finally:
             sys.path.remove(str(ROOT))
         # Existing overrides must remain present; new approved SEO targets may extend the mapping.
-        self.assertGreaterEqual(len(seo.PROJECT_SEARCH_COPY), 21)
+        self.assertGreaterEqual(len(seo.PROJECT_SEARCH_COPY), 26)
+        self.assertIn("original-50/hanon-systems-woodbridge-ecompressor-plant.html", seo.PROJECT_SEARCH_COPY)
         self.assertIn("industries/roads-bridges.html", seo.PROJECT_SEARCH_COPY)
         for path, (title, description) in seo.PROJECT_SEARCH_COPY.items():
             html = seo.page(path, "Old title", "Old description", "<h1>Source research</h1>", [("", "Home"), (path, "Project")])
