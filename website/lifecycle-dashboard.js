@@ -51,6 +51,78 @@
   const normalize = value => String(value || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
   const searchable = new Map(cards.map(c => [c, normalize([c.dataset.projectId,c.dataset.name,c.dataset.search,c.textContent].join(" "))]));
   const titleText = c => normalize(c.querySelector("h3")?.textContent || c.dataset.name);
+  const STORAGE_KEY = "comintel-research-watchlist-v1";
+  const watch = el("lc-watchlist");
+  let saved = new Set(), preferred = null, persistence = true;
+  function profileKey(card) {
+    if (card.dataset.kind !== "published" || !card.dataset.href) return "";
+    try {
+      const url = new URL(card.dataset.href, window.location.origin);
+      return url.origin === window.location.origin && /^\/(projects|original-50|detailed-projects)\/[a-z0-9-]+\.html$/i.test(url.pathname) ? url.pathname : "";
+    } catch (_) { return ""; }
+  }
+  const saveButtons = new Map();
+  const setNotice = text => { if (el("lc-watch-status")) el("lc-watch-status").textContent = text; };
+  function readWatchlist() {
+    try {
+      const value = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+      saved = new Set(Array.isArray(value.profiles) ? value.profiles.filter(x => typeof x === "string" && /^\/(projects|original-50|detailed-projects)\/[a-z0-9-]+\.html$/i.test(x)).slice(0,1000) : []);
+      preferred = value.filters && typeof value.filters === "object" && !Array.isArray(value.filters) ? value.filters : null;
+    } catch (_) { persistence = false; }
+  }
+  function storeWatchlist() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify({profiles:[...saved],filters:preferred})); persistence = true; }
+    catch (_) { persistence = false; }
+  }
+  function refreshWatchlist(message) {
+    saveButtons.forEach((button, key) => {
+      button.textContent = saved.has(key) ? "★ Saved profile" : "☆ Save profile";
+      button.setAttribute("aria-pressed", String(saved.has(key)));
+    });
+    const restore = el("lc-restore-search");
+    if (restore) restore.disabled = !preferred;
+    const count = cards.filter(c => saved.has(profileKey(c))).length;
+    setNotice((message ? message + " " : "") + count + " saved profiles in this directory." + (persistence ? "" : " Browser storage unavailable; changes may disappear on reload."));
+  }
+  if (watch) {
+    readWatchlist();
+    watch.hidden = false;
+    cards.forEach(card => {
+      const key = profileKey(card);
+      if (!key) return;
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "lc-save-profile";
+      button.addEventListener("click", () => {
+        if (saved.has(key)) saved.delete(key); else if (saved.size < 1000) saved.add(key);
+        storeWatchlist(); refreshWatchlist(); render();
+      });
+      card.appendChild(button);
+      saveButtons.set(key, button);
+    });
+    el("lc-saved-only").addEventListener("change", render);
+    el("lc-save-search").addEventListener("click", () => {
+      preferred = Object.fromEntries(inputs.map(i => [i.id, i.value]));
+      storeWatchlist(); refreshWatchlist("Current filters saved.");
+    });
+    el("lc-restore-search").addEventListener("click", () => {
+      if (!preferred) return;
+      inputs.forEach(i => {
+        const value = preferred[i.id];
+        if (typeof value !== "string") return;
+        if (i.tagName === "SELECT" && !Array.from(i.options).some(o => o.value === value)) return;
+        i.value = value;
+      });
+      el("lc-saved-only").checked = false;
+      view = "grid"; refreshWatchlist("Saved filters restored."); render();
+    });
+    el("lc-clear-saved").addEventListener("click", () => {
+      saved.clear(); preferred = null; el("lc-saved-only").checked = false;
+      try { localStorage.removeItem(STORAGE_KEY); persistence = true; } catch (_) { persistence = false; }
+      refreshWatchlist("Saved research cleared."); render();
+    });
+    refreshWatchlist();
+  }
   let view = "grid", map = null, markers = [], loading = null, selected = cards.slice();
   let mapVersion = 0;
   const buttons = Array.from(document.querySelectorAll(".lc-view button"));
@@ -124,7 +196,7 @@
       const d=c.dataset;
       const publishedAt = Date.parse(d.publicationAt);
       const recentMatch = !recency || (Number.isFinite(publishedAt) && publishedAt <= now && now - publishedAt <= Number(recency)*86400000);
-      return (!industry||d.industry===industry||d.dossierIndustry===industry)&&(!location||d.location===location)&&(!stage||(stage==="Detailed research"?d.detailed==="true":d.stage===stage))&&(!supplier||(d.supplier||"").split("|").includes(supplier))&&(!commercial||d.commercial===commercial)&&(!contact||d.contact===contact)&&recentMatch&&words.every(w=>searchable.get(c).includes(w));
+      return (!el("lc-saved-only")?.checked||saved.has(profileKey(c)))&&(!industry||d.industry===industry||d.dossierIndustry===industry)&&(!location||d.location===location)&&(!stage||(stage==="Detailed research"?d.detailed==="true":d.stage===stage))&&(!supplier||(d.supplier||"").split("|").includes(supplier))&&(!commercial||d.commercial===commercial)&&(!contact||d.contact===contact)&&recentMatch&&words.every(w=>searchable.get(c).includes(w));
     });
     const active = c => fresh(c.dataset.publicationKind,c.dataset.publicationAt,now);
     cards.forEach(c => {
@@ -162,7 +234,7 @@
   const applySearch = el("lc-apply-search");
   if(applySearch) applySearch.addEventListener("click",()=>{view="grid";render();});
   buttons.forEach(b=>b.addEventListener("click",()=>{view=b.dataset.view;render();}));
-  el("lc-reset").addEventListener("click",()=>{inputs.forEach(i=>i.value=i.id==="lc-sort"?"recent":"");render();});
+  el("lc-reset").addEventListener("click",()=>{inputs.forEach(i=>i.value=i.id==="lc-sort"?"recent":"");if(el("lc-saved-only"))el("lc-saved-only").checked=false;render();});
   render();
   setInterval(() => { if (view !== "map") render(); }, 60000);
 })();
