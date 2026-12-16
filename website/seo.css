@@ -47,3 +47,5 @@
 .lc-home-card{border:1px solid #a1a1aa;border-radius:.6rem;padding:1rem}
 .lc-home-card h3{margin:0 0 .5rem}
 .lc-home-card time{font-size:.85rem}
+
+.lc-card .lc-financial-basis{font-size:13px;line-height:1.45;color:#324b58}.lc-card .lc-financial-basis strong{color:#176a58}
