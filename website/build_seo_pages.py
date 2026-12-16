@@ -635,6 +635,9 @@ def generate(out, today=None):
     # Only current publication and explicitly approved retained snapshots.
     archive_rows = project_rows(feed, today, ROOT.parent / "editorial/project_archive")
     historical_rows = [r for r in archive_rows if r["id"] not in active_ids]
+    # Use the approved dossier collection for both index generation and navigation.
+    dossiers = load_dossiers(linked_root=ROOT, today=today)
+    original_dossiers = [d for d in dossiers if d["path"].startswith("original-50/")]
     out.mkdir(parents=True, exist_ok=True)
     dashboard_asset = Path(__file__).resolve().parent / "lifecycle-dashboard.js"
     (out / dashboard_asset.name).write_bytes(dashboard_asset.read_bytes())
@@ -672,7 +675,7 @@ def generate(out, today=None):
         write(path,title,description,body,[("","Home"),("research.html","Research directory"),(path,title)])
     hub = '<p class="seo-eyebrow">AI-ASSISTED ONTARIO PROJECT INTELLIGENCE</p><h1>Ontario industrial and commercial project directory</h1><p class="seo-lead">ComIntel uses AI-assisted research and human source review to organize Ontario factory expansions, industrial construction, commercial developments and infrastructure projects. Compare source-linked milestones, project stage, and possible supplier relevance; verify current status with the original authority before acting.</p><h2>Find industrial projects and procurement signals</h2><p>Use this industrial project list to identify factory expansions, facility upgrades and infrastructure investments across Southern Ontario. Browse by city or industry below, then review individual project records for source dates, documented scope and next steps.</p><p>' + link("opportunities.html","Browse current Ontario opportunities") + ' · ' + link("project-lifecycles.html","Track project lifecycles") + '</p><h2>How AI-assisted project research works</h2><p>We connect available planning, investment, regulatory and procurement records to help make project lifecycles easier to follow. AI-supported analysis is not proof of an award, buyer, opening date or purchasing package. We distinguish documented facts from hypotheses and unresolved questions.</p><h2>Explore project lifecycles</h2><p>Review named investments, project stages, available public business contacts and documented equipment requirements. Potential supplier needs are not confirmed open contracts.</p><p>' + link("project-lifecycles.html","Browse Ontario project lifecycles") + ' · ' + link("request-sample.html","Request a sample report") + '</p><h2>Browse by industry</h2><ul class="seo-links">'+sector_links+'</ul><h2>Browse by city</h2><ul class="seo-links">'+city_links+'</ul><h2>Practical supplier research guides</h2><ul class="seo-links">'+guide_links+'</ul><h2>Current approved project briefs</h2>'+cards(rows)
     hub += '<h2>Historical project research</h2><p>' + link("project-archive.html","Browse the dated project archive") + '</p>'
-    if (Path(__file__).resolve().parent / "original-50-projects.html").is_file():
+    if original_dossiers:
         hub += '<h2>Original project research collection</h2><p>' + link("original-50-projects.html","Explore the original 50 Ontario project profiles") + '</p>'
     write("research.html","Ontario Industrial & Commercial Project Directory","Find Ontario industrial construction, factory expansions and infrastructure projects. Browse source-linked project stages, locations and supplier research.",hub,[("","Home"),("research.html","Research directory")])
     for key,(title,audience,guide,terms) in SECTORS.items():
@@ -742,7 +745,6 @@ def generate(out, today=None):
     publication_events = lifecycle_publication_events(ROOT / "data/lifecycle-publication-events.json", lifecycle_items(lifecycle_rows), public_ids)
     (out / "lifecycle-publication-events.json").write_text(json.dumps(list(publication_events.values()), ensure_ascii=False), encoding="utf-8")
     # Curated linked dossiers are released independently of the live tender feed.
-    dossiers = load_dossiers(linked_root=ROOT, today=today)
     iaac_existing_updates = load_existing_updates(ROOT, today)
     if any(key.startswith("lifecycle:") and key not in {r["id"] for r in lifecycle_items(lifecycle_rows)} for key in iaac_existing_updates):
         raise ValueError("IAAC update references an unknown lifecycle brief")
@@ -751,7 +753,6 @@ def generate(out, today=None):
     for record_id, dossier in linked_dossiers.items():
         if record_id not in published_records or public_ids.get(record_id) != dossier["lc_id"]:
             raise ValueError("Unreconciled detailed research: " + dossier["id"])
-    original_dossiers = [d for d in dossiers if d["path"].startswith("original-50/")]
     if original_dossiers:
         groups = {}
         for d in original_dossiers:
