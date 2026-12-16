@@ -86,7 +86,9 @@ class WebsiteTests(unittest.TestCase):
 
     def test_no_fake_live_leads_or_success_claim(self):
         text = (ROOT / "index.html").read_text(encoding="utf-8")
-        self.assertIn("Not a depiction of verified live opportunities", text)
+        self.assertIn("These are research snapshots, not confirmed open orders.", text)
+        self.assertNotIn("SIMULATED VIEW", text)
+        self.assertNotIn("NOT A REAL PROJECT", text)
         self.assertIn("Source coverage is not uniform", text)
         self.assertIn("does not automatically store your address", text)
         js = (ROOT / "app.js").read_text(encoding="utf-8")
