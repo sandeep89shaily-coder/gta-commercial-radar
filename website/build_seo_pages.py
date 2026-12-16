@@ -615,7 +615,7 @@ def lifecycle_profile(r, release_ids, publication_event=None, photo=""):
             f'<div><span>Commercial status</span><strong>{esc(supplier_status(r))}</strong></div>'
             '<div><span>Financial context</span>' + lifecycle_financial_display(r) + '</div></div>'
             '<p class="lc-note">Research lead, not a verified open order. Check the original evidence before approaching the organization.</p>'
-            + supplier_tag_markup(tags) +
+            + supplier_tag_markup(tags)
             + (f'<p><strong>Research directions:</strong> {esc("; ".join(topics[1:]))}</p>' if len(topics) > 1 else "")
             + '<h3>Recommended supplier follow-up</h3><p>' + esc(follow) + '</p>'
             '<p><strong>Contact role:</strong> ' + esc("; ".join(roles) if roles else "Not verified") + '</p>'
