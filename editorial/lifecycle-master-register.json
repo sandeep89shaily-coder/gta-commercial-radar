@@ -5,16 +5,16 @@
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 190,
-    "consolidated_register": 421,
+    "added_project_identities": 191,
+    "consolidated_register": 422,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 421,
+    "projects_with_linked_public_records": 422,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 486,
+    "unique_public_records": 487,
     "dispositions": {
       "linked_existing_project": 232,
       "procurement_record_not_counted": 61,
-      "new_project_identity": 190,
+      "new_project_identity": 191,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -3809,6 +3809,15 @@
       "public_record_ids": [
         "stc-planning:25-113482-op"
       ]
+    },
+    {
+      "id": "LC-422",
+      "name": "Toronto Carpet Factory — 37-storey mixed-use redevelopment proposal",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "toronto-planning:26-183202-ste-10-oz"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -6204,6 +6213,11 @@
       "status": "procurement_record_not_counted",
       "project_id": null,
       "basis": "Verified open solicitation, not an independently reconciled lifecycle project identity."
+    },
+    "toronto-planning:26-183202-ste-10-oz": {
+      "status": "new_project_identity",
+      "project_id": "LC-422",
+      "basis": "Distinct City of Toronto planning application number and multi-address site reconciled with developer page, current feed, master register and proof records. No new permit or procurement claim."
     }
   }
 }

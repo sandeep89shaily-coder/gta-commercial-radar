@@ -15620,5 +15620,46 @@
       "dwelling_units": null,
       "commercial_area_sqm": null
     }
+  },
+  "toronto-planning:26-183202-ste-10-oz": {
+    "record_sha256": "03c9c87892094dacd27c0978cac3c40a2db924e9f133613647bc8bee327c9bcf",
+    "publisher": "Hullmark and City of Toronto",
+    "capture_file": "captures/dec16-carpet-factory-planning.json",
+    "capture_sha256": "b30687982fd29dce4bed2b843adc3af674465b40447e3db6301e3adde7d98c54",
+    "captured_at": "2026-12-16T19:46:30.044Z",
+    "approved_at": "2026-12-16T19:46:30.044Z",
+    "stage_as_of": "2026-12-16",
+    "reviewer": "ComIntel operator-authorized review; subject to repository validation",
+    "rights_basis": "Independent factual summary with original primary source links; no redistribution of source documents or images.",
+    "rights_url": "https://hullmark.ca/properties/toronto-carpet-factory-development",
+    "independent_source_url": "https://secure.toronto.ca/nm/api/individual/notice/7718.do",
+    "verification_limitation": "Planning-stage opportunity; no sanctioned construction cost, awarded general contractor or open supply package verified.",
+    "reviewed_claims": {
+      "source_url": "https://hullmark.ca/properties/toronto-carpet-factory-development",
+      "source_project_id": "26 183202 STE 10 OZ",
+      "address": "70 Fraser Avenue / 1179–1189 King Street West, Liberty Village",
+      "scope": "Proposed 37-storey mixed-use development at the southeast corner of the heritage campus, including 263 residences, 168 hotel suites, ground-floor retail and a three-storey replacement building for office uses at 100 Liberty Street. Plans include a below-grade parking/loading facility, courtyard improvements and restoration of pedestrian routes. The project is a proposal, not approved construction.",
+      "source_date": "2026-12-03",
+      "date_basis": "Developer's dated community consultation milestone; July 24 City application notice and City consultation listing independently confirm the application identity. No decision verified.",
+      "stage": "Planning and community consultation; approval and construction schedule unverified",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    "metrics_reviewed": {
+      "project_value_cad": null,
+      "project_value_basis": null,
+      "construction_cost_estimate_cad": null,
+      "construction_cost_basis": null,
+      "project_area_sqft_min": null,
+      "project_area_basis": null,
+      "building_area_sqm": null,
+      "building_area_basis": null,
+      "design_capacity_lpd": null,
+      "design_capacity_basis": null,
+      "equipment_quantity_summary": null,
+      "procurement_value_status": "Planning-stage opportunity; no sanctioned construction cost, awarded general contractor or open supply package verified.",
+      "dwelling_units": null,
+      "commercial_area_sqm": null
+    }
   }
 }

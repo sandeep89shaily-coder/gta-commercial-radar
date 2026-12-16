@@ -3,8 +3,8 @@
   "review_date": "2026-12-16",
   "method": "Consolidated disposition of the 50 candidates reported in the conversation, not a raw collector export. Original numbering retained; statuses are editorial dispositions, not 50 live opportunities. Secondary candidates remain held until primary-source or identity checks are resolved.",
   "counts": {
-    "released": 16,
-    "hold": 23,
+    "released": 17,
+    "hold": 22,
     "released update": 4,
     "existing": 7
   },
@@ -24,8 +24,8 @@
     {
       "number": 3,
       "project": "Toronto Carpet Factory / 70 Fraser",
-      "status": "hold",
-      "reason": "Undated developer page; reconcile with collector's 1187 King West record and verify permit date."
+      "status": "released",
+      "reason": "City official notice 26 183202 STE 10 OZ and Hullmark project page reconcile 70 Fraser with 1179–1189 King West; December 3 consultation milestone listed. Released as planning-stage research, not as a permit or open tender."
     },
     {
       "number": 4,
@@ -289,7 +289,7 @@
       "number": 47,
       "project": "Westlake Hall drains",
       "status": "hold",
-      "reason": "Issuer notice inaccessible."
+      "reason": "Existing archived record WS6003445778-Doc6003484500 has inconsistent Kingston/Bracebridge location. Listing reports December 15 amendment; direct notice confirmation required. Hold update."
     },
     {
       "number": 48,

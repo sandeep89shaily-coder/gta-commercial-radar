@@ -973,6 +973,14 @@
       "record_digests": {
         "canadabuys:cb-505-70833783": "9f8ef21dae5a167565db6de59c53895629ba413ffae36c47397cdb993316d133"
       }
+    },
+    {
+      "snapshot": "release-2026-12-16-carpet-factory-planning",
+      "archive_approved_on": "2026-12-16",
+      "archive_reviewer": "Operator-authorized public-source review",
+      "record_digests": {
+        "toronto-planning:26-183202-ste-10-oz": "03c9c87892094dacd27c0978cac3c40a2db924e9f133613647bc8bee327c9bcf"
+      }
     }
   ],
   "revoked_record_ids": []
