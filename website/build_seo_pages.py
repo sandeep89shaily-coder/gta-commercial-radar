@@ -14,7 +14,7 @@ from evergreen_guides import GUIDES
 from sample_intelligence import generate_sample
 from project_photos import photo_markup, write_photo_map
 from project_archive import project_rows
-from detailed_dossiers import load_dossiers, render_profile, render_card, load_existing_updates, sections as dossier_sections, render_lines as dossier_render_lines
+from detailed_dossiers import compact_search_text, load_dossiers, render_profile, render_card, load_existing_updates, sections as dossier_sections, render_lines as dossier_render_lines
 
 ROOT = Path(__file__).resolve().parent
 BASE = "https://comintel.ca/"
@@ -803,7 +803,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
         dossier = linked_dossiers.get(r["id"])
         detailed_attr = (f' data-detailed="true" data-research-record-count="2" data-dossier-id="{esc(dossier["id"])}" data-dossier-industry="{esc(dossier["sector"])}"' if dossier else "")
         detail_link = (f'<p class="lc-change"><strong>Detailed investigation {esc(dossier["id"])}:</strong> {esc(dossier["summary"])} <a href="/{esc(dossier["path"])}">Read detailed research</a></p>' if dossier else "")
-        search = " ".join([pid] + [str(r.get(k,"")) for k in ("company","title","city","scope","equipment_quantity_summary","supplier_follow_up","address")] + ([dossier["id"], dossier["markdown"]] if dossier else []))
+        search = compact_search_text(" ".join([pid] + [str(r.get(k,"")) for k in ("company","title","city","scope","equipment_quantity_summary","supplier_follow_up","address")] + ([dossier["id"], dossier["markdown"]] if dossier else [])))
         return (f'<article class="lc-card" data-kind="published"{detailed_attr} data-project-id="{esc(pid)}" data-industry="{esc(lifecycle_industry(r))}" data-location="{esc(r["city"])}" data-stage="{esc(lifecycle_stage(r))}"'
                 f' data-date="{esc(r["source_date"])}" data-name="{esc(r["company"])}" data-value="{rank_value if rank_value is not None else -1}" data-market="{research_market(r["city"])}" data-supplier="{esc("|".join(tags))}" data-commercial="{esc(commercial)}" data-commercial-topics="{esc("|".join(topics))}" data-contact-roles="{esc("|".join(roles))}" data-contact="{"route" if has_contact else ""}" data-search="{esc(search)}" data-href="{esc(href)}"{coord}{freshness}{export_attrs}>'
                 f'<div class="lc-card-top"><time datetime="{esc(r["source_date"])}" title="Source milestone date">Source: {esc(r["source_date"])}</time><span class="lc-chip">{esc(lifecycle_stage(r))}</span></div>'
