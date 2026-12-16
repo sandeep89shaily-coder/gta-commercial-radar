@@ -1,0 +1,315 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-16",
+  "method": "Consolidated disposition of the 50 candidates reported in the conversation, not a raw collector export. Original numbering retained; statuses are editorial dispositions, not 50 live opportunities. Secondary candidates remain held until primary-source or identity checks are resolved.",
+  "counts": {
+    "released": 6,
+    "hold": 25,
+    "proposed new": 9,
+    "released update": 2,
+    "existing": 6,
+    "proposed update": 2
+  },
+  "candidates": [
+    {
+      "number": 1,
+      "project": "Sonele",
+      "status": "released",
+      "reason": "PR 624"
+    },
+    {
+      "number": 2,
+      "project": "Linamar–Myant",
+      "status": "released",
+      "reason": "PR 626"
+    },
+    {
+      "number": 3,
+      "project": "Toronto Carpet Factory / 70 Fraser",
+      "status": "hold",
+      "reason": "Undated developer page; resolve relationship to #13 and permit date."
+    },
+    {
+      "number": 4,
+      "project": "309–311 Augusta hotel",
+      "status": "proposed new",
+      "reason": "Municipal source; applicant unverified."
+    },
+    {
+      "number": 5,
+      "project": "115 Midair Court",
+      "status": "hold",
+      "reason": "Occupant not verified as permit applicant."
+    },
+    {
+      "number": 6,
+      "project": "One Bloor West",
+      "status": "hold",
+      "reason": "Exact permit revision and current owner status need evidence."
+    },
+    {
+      "number": 7,
+      "project": "1245 Dupont",
+      "status": "hold",
+      "reason": "Exact revision and project identity reconciliation."
+    },
+    {
+      "number": 8,
+      "project": "Walmart Steeles medical fit-out",
+      "status": "hold",
+      "reason": "Buyer and current permit evidence needed."
+    },
+    {
+      "number": 9,
+      "project": "Yorkdale retail sprinkler fit-out",
+      "status": "hold",
+      "reason": "Tenant and package status unknown."
+    },
+    {
+      "number": 10,
+      "project": "65 Vulcan racking",
+      "status": "hold",
+      "reason": "Occupant is not verified applicant."
+    },
+    {
+      "number": 11,
+      "project": "37 Minford",
+      "status": "hold",
+      "reason": "Occupant not verified purchaser."
+    },
+    {
+      "number": 12,
+      "project": "7535 Financial Drive",
+      "status": "hold",
+      "reason": "Applicant unidentified."
+    },
+    {
+      "number": 13,
+      "project": "2 St Clair Rexall",
+      "status": "hold",
+      "reason": "Address mismatch; note Carpet Factory alias separately if present in original collector."
+    },
+    {
+      "number": 14,
+      "project": "Fenn-Gib",
+      "status": "released update",
+      "reason": "PR 625, LC-191"
+    },
+    {
+      "number": 15,
+      "project": "Springpole",
+      "status": "existing",
+      "reason": "LC-193; November approval already researched; no verified fresh milestone."
+    },
+    {
+      "number": 16,
+      "project": "Island Gold",
+      "status": "existing",
+      "reason": "LC-382; no distinct new milestone."
+    },
+    {
+      "number": 17,
+      "project": "Electra",
+      "status": "released update",
+      "reason": "PR 625, LC-018"
+    },
+    {
+      "number": 18,
+      "project": "Halton Central Booster",
+      "status": "released",
+      "reason": "PR 624"
+    },
+    {
+      "number": 19,
+      "project": "North Aldershot",
+      "status": "released",
+      "reason": "PR 624"
+    },
+    {
+      "number": 20,
+      "project": "Thornbury outfall",
+      "status": "proposed new",
+      "reason": "Awarded construction monitoring, not open tender."
+    },
+    {
+      "number": 21,
+      "project": "Shelburne WPCP",
+      "status": "proposed new",
+      "reason": "April source, December award target unconfirmed."
+    },
+    {
+      "number": 22,
+      "project": "Manga Spadina hotel",
+      "status": "hold",
+      "reason": "Revised permit scope and room count not verified."
+    },
+    {
+      "number": 23,
+      "project": "O'Reilly Steeles",
+      "status": "hold",
+      "reason": "Secondary permit and hiring evidence; original permit and current applicant verification outstanding."
+    },
+    {
+      "number": 24,
+      "project": "720 King self-storage",
+      "status": "hold",
+      "reason": "Operator and application evidence pending."
+    },
+    {
+      "number": 25,
+      "project": "270 Barton school",
+      "status": "hold",
+      "reason": "Current construction/occupancy status unclear."
+    },
+    {
+      "number": 26,
+      "project": "850 Kipling HVAC",
+      "status": "hold",
+      "reason": "Buyer unverified."
+    },
+    {
+      "number": 27,
+      "project": "88 Industry Street",
+      "status": "hold",
+      "reason": "Applicant unverified."
+    },
+    {
+      "number": 28,
+      "project": "Frontier PAK",
+      "status": "proposed update",
+      "reason": "LC-192; separate bridge milestone and water notice listing."
+    },
+    {
+      "number": 29,
+      "project": "Bowmanville hospital",
+      "status": "proposed update",
+      "reason": "LC-144; prime already awarded."
+    },
+    {
+      "number": 30,
+      "project": "Craighurst",
+      "status": "existing",
+      "reason": "LC-390 already contains December 15 milestone."
+    },
+    {
+      "number": 31,
+      "project": "Welland Ridge Road",
+      "status": "released",
+      "reason": "PR 624"
+    },
+    {
+      "number": 32,
+      "project": "Pinty's scrubber",
+      "status": "released",
+      "reason": "PR 626; November date retained."
+    },
+    {
+      "number": 33,
+      "project": "Harris Brothers",
+      "status": "proposed new",
+      "reason": "Existing equipment, no new purchase established."
+    },
+    {
+      "number": 34,
+      "project": "Pacific Industrial",
+      "status": "proposed new",
+      "reason": "September construction status, January announcement."
+    },
+    {
+      "number": 35,
+      "project": "Ace Brampton",
+      "status": "existing",
+      "reason": "LC-312; no new milestone."
+    },
+    {
+      "number": 36,
+      "project": "OCTAVE",
+      "status": "existing",
+      "reason": "LC-313; move-in readiness undated; no new source date."
+    },
+    {
+      "number": 37,
+      "project": "Dixie Inspire",
+      "status": "hold",
+      "reason": "Reconcile with other Dixie/Mayfield industrial profiles and current occupancy."
+    },
+    {
+      "number": 38,
+      "project": "Hitachi Guelph",
+      "status": "existing",
+      "reason": "LC-236; fleet announcement already published; recruitment not verified as new capex."
+    },
+    {
+      "number": 39,
+      "project": "McDonald's Queen East",
+      "status": "hold",
+      "reason": "Franchisee and primary permit record outstanding."
+    },
+    {
+      "number": 40,
+      "project": "Wallace Avenue",
+      "status": "proposed new",
+      "reason": "Planning signal; applicant not verified."
+    },
+    {
+      "number": 41,
+      "project": "Rodman Hall",
+      "status": "proposed new",
+      "reason": "Institutional planning, applicant not verified."
+    },
+    {
+      "number": 42,
+      "project": "8 Gale Crescent",
+      "status": "proposed new",
+      "reason": "Mixed-use planning, applicant not verified."
+    },
+    {
+      "number": 43,
+      "project": "Fourth Avenue",
+      "status": "proposed new",
+      "reason": "Named owner and planning consultant; September approval."
+    },
+    {
+      "number": 44,
+      "project": "119 Finch",
+      "status": "hold",
+      "reason": "Original application inaccessible; source date conflict between mirrors."
+    },
+    {
+      "number": 45,
+      "project": "London research centre retrofit",
+      "status": "hold",
+      "reason": "Issuer notice inaccessible; precise deadline and contracting officer unverified."
+    },
+    {
+      "number": 46,
+      "project": "Jordan research farm",
+      "status": "hold",
+      "reason": "Issuer notice inaccessible."
+    },
+    {
+      "number": 47,
+      "project": "Westlake Hall drains",
+      "status": "hold",
+      "reason": "Issuer notice inaccessible."
+    },
+    {
+      "number": 48,
+      "project": "Meaford safety repairs",
+      "status": "hold",
+      "reason": "Issuer notice inaccessible."
+    },
+    {
+      "number": 49,
+      "project": "Bath Institution doors",
+      "status": "hold",
+      "reason": "Issuer notice inaccessible."
+    },
+    {
+      "number": 50,
+      "project": "Kingston fence detection",
+      "status": "hold",
+      "reason": "Issuer notice inaccessible."
+    }
+  ]
+}

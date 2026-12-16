@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-16",
+  "method": "Independent factual summaries of public source notices; contact roles and limitations retained. Planning and awarded projects are not open tenders. Source dates are original dates; duplicate screening used feed, master crosswalk, proof register and available dossier indexes, including archive ID coverage.",
+  "observations": [
+    {
+      "record_id": "tbm:thornbury-wwtp-outfall",
+      "candidate": 20,
+      "publisher": "Town of The Blue Mountains",
+      "source_url": "https://www.thebluemountains.ca/town-hall/news-notices/contractor-temporarily-suspending-construction-activities-thornbury-wastewater-treatment-plant",
+      "source_date": "2026-12-15",
+      "contact_source_url": "https://www.thebluemountains.ca/town-hall/news-notices/contractor-temporarily-suspending-construction-activities-thornbury-wastewater-treatment-plant",
+      "scope": "Clearway plans to demobilize and resume remaining marine outfall work in the next suitable in-water construction window. Equipment and resource constraints, weather and environmental limitations delayed work. Winterization, site restoration, protection and inspection may continue during shutdown.",
+      "public_contact": "Allison Kershaw, Manager of Water and Wastewater Services, 519-599-3131 ext. 226 (municipal project enquiry).",
+      "limitations": "No new unawarded package or restart date verified.",
+      "corroboration": null
+    },
+    {
+      "record_id": "shelburne:wpcp-expansion",
+      "candidate": 21,
+      "publisher": "Town of Shelburne",
+      "source_url": "https://www.shelburne.ca/town-hall/town-projects/water-pollution-control-plant-wpcp-upgrade-and-expansion/",
+      "source_date": "2026-04-13",
+      "contact_source_url": "https://www.shelburne.ca/news/posts/increased-capacity-of-the-town-of-shelburne-s-water-pollution-control-plant-wpcp-notice-of-completion-correction/",
+      "scope": "Municipality reports provincial support of up to CAD 35 million to expand and upgrade the plant. Published proposed schedule targets construction tender award December 2026, commencement January–April 2027 and completion/commissioning March 2029. Current award and contractor not established.",
+      "public_contact": "Ian Callum, S. Burnett & Associates, 519-215-6893, ian.callum@sbaengineering.com; Jim Moss, town Development and Operations Director, 519-925-2600 ext. 227, jmoss@shelburne.ca (March 2026 project contacts; verify current roles).",
+      "limitations": "Up to CAD 35 million provincial funding, not full project cost or available procurement.",
+      "corroboration": null
+    },
+    {
+      "record_id": "forager:2075-mcnicoll-pacific-industrial",
+      "candidate": 34,
+      "publisher": "CBRE / Pacific Industrial Condos",
+      "source_url": "https://www.cbre.com/insights/articles/cbre-launches-sale-of-pacific-industrial-condos-in-toronto",
+      "source_date": "2026-01-26",
+      "contact_source_url": "https://www.pacificindustrialcondos.com/",
+      "scope": "Sixteen industrial condominium units with truck-level and drive-in doors, 28-foot clear height, and up to 400 A service. Developer reports Building A foundations complete in September 2026, Building B foundations and paving underway and steel targeted Q4. Subsequent completion not confirmed. Potential tenant fit-out market after possession.",
+      "public_contact": "Developer website lists Colliers: Newton Leung, Senior VP, 416-318-8056, newton.leung@colliers.com; Hunter Cook, 416-559-6562, hunter.cook@colliers.com (sales, not purchasing).",
+      "limitations": "No open trade contract verified.",
+      "corroboration": null
+    },
+    {
+      "record_id": "ero:026-1110",
+      "candidate": 33,
+      "publisher": "Ontario Environmental Registry",
+      "source_url": "https://ero.ontario.ca/notice/026-1110",
+      "source_date": "2026-10-27",
+      "contact_source_url": "https://harrisbrothers.ca/contact/",
+      "scope": "Air and noise approval application for asphalt and concrete waste stockyard operations. Described emission sources include a crusher, screener, stacker and four material handling operations. These are disclosed equipment sources, not new orders.",
+      "public_contact": "Harris Brothers business office, 519-360-0222, HarrisBrosPeter@aol.com.",
+      "limitations": "No equipment purchase or open supply package verified.",
+      "corroboration": null
+    },
+    {
+      "record_id": "toronto-planning:26-206718-ste-11-oz",
+      "candidate": 4,
+      "publisher": "City of Toronto",
+      "source_url": "https://secure.toronto.ca/nm/api/individual/notice/8004.do",
+      "source_date": "2026-11-06",
+      "contact_source_url": "https://secure.toronto.ca/nm/api/individual/notice/8004.do",
+      "scope": "Proposed six-storey hotel with restaurant component and 2,194 square metres of non-residential gross floor area.",
+      "public_contact": "Hector Alonso, City planner, 416-338-1096, Hector.Alonso2@toronto.ca; regulatory enquiries only.",
+      "limitations": "Developer, prime contractor and available packages not established.",
+      "corroboration": null
+    },
+    {
+      "record_id": "toronto-planning:26-160909-ste-09-oz",
+      "candidate": 40,
+      "publisher": "City of Toronto",
+      "source_url": "https://secure.toronto.ca/nm/api/individual/notice/8086.do",
+      "source_date": "2026-12-04",
+      "contact_source_url": "https://secure.toronto.ca/nm/api/individual/notice/8086.do",
+      "scope": "Application seeks to change land designation from Core Employment Areas to Mixed Use Areas. Municipal notice does not establish a construction program, building dimensions or developer.",
+      "public_contact": "Camryn Chin, City planner, 416-392-9318, Camryn.Chin@toronto.ca.",
+      "limitations": "Preliminary planning signal only.",
+      "corroboration": null
+    },
+    {
+      "record_id": "stc-planning:26-106602-op",
+      "candidate": 41,
+      "publisher": "City of St. Catharines",
+      "source_url": "https://www.stcatharines.ca/news/posts/notice-of-complete-applications-and-open-house-109-st-paul-crescent/",
+      "source_date": "2026-11-12",
+      "contact_source_url": "https://www.stcatharines.ca/news/posts/notice-of-complete-applications-and-open-house-109-st-paul-crescent/",
+      "scope": "Proposal retains Rodman Hall, adds a three-storey institutional annex with 15 rooms and facilitates ten detached dwellings on a private road. Separate future property consent proposed.",
+      "public_contact": "Dasha Litviniuc, City planner, 905-680-7115, dlitviniuc@stcatharines.ca.",
+      "limitations": "No approval, contractor, budget or bid verified.",
+      "corroboration": null
+    },
+    {
+      "record_id": "stc-planning:26-112777-op",
+      "candidate": 42,
+      "publisher": "City of St. Catharines",
+      "source_url": "https://www.stcatharines.ca/news/posts/notice-of-complete-applications-and-open-house-8-gale-crescent/",
+      "source_date": "2026-11-10",
+      "contact_source_url": "https://www.stcatharines.ca/news/posts/notice-of-complete-applications-and-open-house-8-gale-crescent/",
+      "scope": "Three apartment buildings of 21–24 storeys proposed, comprising 785 dwellings and 1,165 square metres of ground-floor commercial space in two connected buildings.",
+      "public_contact": "Charlotte McEwan, Senior Planner, 905-680-7175, cmcewan@stcatharines.ca.",
+      "limitations": "No prime contractor or open procurement verified.",
+      "corroboration": null
+    },
+    {
+      "record_id": "stc-planning:25-113482-op",
+      "candidate": 43,
+      "publisher": "City of St. Catharines",
+      "source_url": "https://www.stcatharines.ca/news/posts/notice-of-decision-1262-and-1290-fourth-avenue/",
+      "source_date": "2026-09-30",
+      "contact_source_url": "https://www.westonconsulting.com/leadership/martin-quarcoopome/",
+      "scope": "Council adopted amendments to facilitate two eight-storey mixed-use buildings and a separate future development block. Owner and planning applicant named in decision notice.",
+      "public_contact": "Martin Quarcoopome, Weston Consulting, Partner and Planning Lead, mquarcoopome@westonconsulting.com; Charlotte McEwan, Senior Planner, 905-688-5601 ext. 1716, cmcewan@stcatharines.ca.",
+      "limitations": "Planning decision only; budget and procurement schedule not verified.",
+      "corroboration": null
+    },
+    {
+      "record_id": "lifecycle:LC-192",
+      "candidate": 28,
+      "publisher": "Frontier Lithium via CNW",
+      "source_url": "https://www.newswire.ca/news-releases/frontier-lithium-congratulates-pikangikum-first-nation-whitefeather-forest-community-resource-management-authority-ontario-and-canada-on-completion-of-the-temporary-trestle-bridge-at-the-berens-river-822340610.html",
+      "source_date": "2026-12-15",
+      "contact_source_url": "https://www.newswire.ca/news-releases/frontier-lithium-congratulates-pikangikum-first-nation-whitefeather-forest-community-resource-management-authority-ontario-and-canada-on-completion-of-the-temporary-trestle-bridge-at-the-berens-river-822340610.html",
+      "scope": "Frontier acknowledged completion of a temporary Berens River crossing by government and First Nation partners. The bridge is a separate regional project, not Frontier's Junction Road contract. Frontier previously targeted Q1 2027 Junction Road permitting, Q4 2027 broader permits and revised feasibility during 2027. ERO lists a water-taking proposal 026-1304 with December 15 posting; detail page was inaccessible during review.",
+      "public_contact": "Bora Ugurgel, Senior Manager, Investor Relations, 705-897-7622; corporate enquiry, not purchasing authority.",
+      "limitations": "Outstanding supplier package and purchase value unverified.",
+      "corroboration": "https://ero.ontario.ca/notice/026-1304"
+    },
+    {
+      "record_id": "lifecycle:LC-144",
+      "candidate": 29,
+      "publisher": "Lakeridge Health",
+      "source_url": "https://www.lh.ca/news-and-stories/posts/lakeridge-health-breaks-ground-on-bowmanville-hospital-redevelopment/",
+      "source_date": "2026-12-14",
+      "contact_source_url": "https://www.pcl.com/ca/en/who-we-are/our-offices/toronto-buildings-and-civil",
+      "scope": "Lakeridge Health, Infrastructure Ontario and PCL Partnerships broke ground December 14. PCL is mobilizing for major construction in early 2027. The redevelopment includes private patient rooms, outpatient clinics, haemodialysis, rooftop helipad and Level 3 critical care. The November CAD 861.4 million fixed-price design-build-finance prime contract is already awarded.",
+      "public_contact": "Geoff Howe, PCL Senior VP and District Manager, named in owner release; PCL Toronto Buildings and Civil regional office is the general trade enquiry route, not verified buyer.",
+      "limitations": "No separately verified open supplier package or unawarded purchasing value.",
+      "corroboration": "https://www.infrastructureontario.ca/en/news-and-media/news/bowmanville-hospital-redevelopment/contract-awarded-for-lakeridge-health-bowmanville-hospital/"
+    }
+  ]
+}

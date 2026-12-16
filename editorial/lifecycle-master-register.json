@@ -5,16 +5,16 @@
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 181,
-    "consolidated_register": 412,
+    "added_project_identities": 190,
+    "consolidated_register": 421,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 412,
+    "projects_with_linked_public_records": 421,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 476,
+    "unique_public_records": 485,
     "dispositions": {
       "linked_existing_project": 232,
       "procurement_record_not_counted": 60,
-      "new_project_identity": 181,
+      "new_project_identity": 190,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -3728,6 +3728,87 @@
       "public_record_ids": [
         "ero:026-1152"
       ]
+    },
+    {
+      "id": "LC-413",
+      "name": "Thornbury wastewater treatment plant outfall — marine construction restart monitoring",
+      "location": "Thornbury",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "tbm:thornbury-wwtp-outfall"
+      ]
+    },
+    {
+      "id": "LC-414",
+      "name": "Shelburne wastewater plant expansion — tender award and commissioning monitoring",
+      "location": "Shelburne",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "shelburne:wpcp-expansion"
+      ]
+    },
+    {
+      "id": "LC-415",
+      "name": "Pacific Industrial Condos — Scarborough construction and tenant activation",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "forager:2075-mcnicoll-pacific-industrial"
+      ]
+    },
+    {
+      "id": "LC-416",
+      "name": "Harris Brothers — Chatham asphalt and concrete recycling operations",
+      "location": "Chatham",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ero:026-1110"
+      ]
+    },
+    {
+      "id": "LC-417",
+      "name": "309–311 Augusta Avenue — Kensington Market hotel proposal",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "toronto-planning:26-206718-ste-11-oz"
+      ]
+    },
+    {
+      "id": "LC-418",
+      "name": "Wallace Avenue and Ward Street employment lands — redesignation application",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "toronto-planning:26-160909-ste-09-oz"
+      ]
+    },
+    {
+      "id": "LC-419",
+      "name": "Rodman Hall / Twelve-Mile Recovery Centre — institutional annex proposal",
+      "location": "St. Catharines",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "stc-planning:26-106602-op"
+      ]
+    },
+    {
+      "id": "LC-420",
+      "name": "8 Gale Crescent — three-building mixed-use proposal",
+      "location": "St. Catharines",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "stc-planning:26-112777-op"
+      ]
+    },
+    {
+      "id": "LC-421",
+      "name": "Fourth Avenue — two mixed-use buildings and future development block",
+      "location": "St. Catharines",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "stc-planning:25-113482-op"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -6073,6 +6154,51 @@
       "status": "new_project_identity",
       "project_id": "LC-412",
       "basis": "Distinct named project or industrial operation milestone; current feed, lifecycle register and source-proof register checked."
+    },
+    "tbm:thornbury-wwtp-outfall": {
+      "status": "new_project_identity",
+      "project_id": "LC-413",
+      "basis": "Distinct site and source reference checked against current feed, consolidated register, archived proof register and dossier indexes."
+    },
+    "shelburne:wpcp-expansion": {
+      "status": "new_project_identity",
+      "project_id": "LC-414",
+      "basis": "Distinct site and source reference checked against current feed, consolidated register, archived proof register and dossier indexes."
+    },
+    "forager:2075-mcnicoll-pacific-industrial": {
+      "status": "new_project_identity",
+      "project_id": "LC-415",
+      "basis": "Distinct site and source reference checked against current feed, consolidated register, archived proof register and dossier indexes."
+    },
+    "ero:026-1110": {
+      "status": "new_project_identity",
+      "project_id": "LC-416",
+      "basis": "Distinct site and source reference checked against current feed, consolidated register, archived proof register and dossier indexes."
+    },
+    "toronto-planning:26-206718-ste-11-oz": {
+      "status": "new_project_identity",
+      "project_id": "LC-417",
+      "basis": "Distinct site and source reference checked against current feed, consolidated register, archived proof register and dossier indexes."
+    },
+    "toronto-planning:26-160909-ste-09-oz": {
+      "status": "new_project_identity",
+      "project_id": "LC-418",
+      "basis": "Distinct site and source reference checked against current feed, consolidated register, archived proof register and dossier indexes."
+    },
+    "stc-planning:26-106602-op": {
+      "status": "new_project_identity",
+      "project_id": "LC-419",
+      "basis": "Distinct site and source reference checked against current feed, consolidated register, archived proof register and dossier indexes."
+    },
+    "stc-planning:26-112777-op": {
+      "status": "new_project_identity",
+      "project_id": "LC-420",
+      "basis": "Distinct site and source reference checked against current feed, consolidated register, archived proof register and dossier indexes."
+    },
+    "stc-planning:25-113482-op": {
+      "status": "new_project_identity",
+      "project_id": "LC-421",
+      "basis": "Distinct site and source reference checked against current feed, consolidated register, archived proof register and dossier indexes."
     }
   }
 }

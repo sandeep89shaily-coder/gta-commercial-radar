@@ -947,6 +947,24 @@
         "linamar:2026-12-15-myant-partnership": "a810ab8ec0d8f6b71461b2efe6de2d151e7ab426b34d30d6096453a9a1b4151f",
         "ero:026-1152": "aab1de0e068248d668e9629d22545bfc456ddc8f12c50364133a38565e695128"
       }
+    },
+    {
+      "snapshot": "release-2026-12-16-consolidated-remaining",
+      "archive_approved_on": "2026-12-16",
+      "archive_reviewer": "Operator-authorized source review; subject to repository validation",
+      "record_digests": {
+        "tbm:thornbury-wwtp-outfall": "0f7d8e13392431b78c208b09bd203e0a4e716137f0ac2371e96cd9bfe62d26e1",
+        "shelburne:wpcp-expansion": "3b843e22ae2211aa4abbe2d9c6e64a513d86dd1878af4621550bf2a3e29a9267",
+        "forager:2075-mcnicoll-pacific-industrial": "a9707d4f826fa1f5b0e5b8ee0952533c451ed0417194d13aee4777da10f1da15",
+        "ero:026-1110": "03eb27b946b1a81404d1d6ba1a8ab0a7e61563c1dddcc5ec1a49141be8e34fbc",
+        "toronto-planning:26-206718-ste-11-oz": "e92e8777c667c942602fd3c87126d22060167569419992fcdadad523791dc699",
+        "toronto-planning:26-160909-ste-09-oz": "4610479ebe88e55b148394ef0525218be6402ab19a96df4bb7a732de6607a3db",
+        "stc-planning:26-106602-op": "76378369a1835db9fb1997749ddd4faaeda871ba581ee9fe3c405fb92005751b",
+        "stc-planning:26-112777-op": "51ea2ffa1389611445b7d5b9986a4add903ef6686b9ecbb42b623bb370d81955",
+        "stc-planning:25-113482-op": "4c87a13abcb8d5a05deb098556cd30b82479315e08eb44868c66567286439b75",
+        "lifecycle:LC-192": "20d6dff59fc5c8eb83deb6ea9d17a36e53920ad0cd55275cc335cc906ecf41a5",
+        "lifecycle:LC-144": "b174ebb4e7b8753bae6d15bd2bc25a928ffa52e2a3bffc5cf29a5f244a2d296d"
+      }
     }
   ],
   "revoked_record_ids": []
