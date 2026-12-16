@@ -10,10 +10,10 @@
     "original_projects_linked": 231,
     "projects_with_linked_public_records": 421,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 485,
+    "unique_public_records": 486,
     "dispositions": {
       "linked_existing_project": 232,
-      "procurement_record_not_counted": 60,
+      "procurement_record_not_counted": 61,
       "new_project_identity": 190,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
@@ -6199,6 +6199,11 @@
       "status": "new_project_identity",
       "project_id": "LC-421",
       "basis": "Distinct site and source reference checked against current feed, consolidated register, archived proof register and dossier indexes."
+    },
+    "canadabuys:cb-505-70833783": {
+      "status": "procurement_record_not_counted",
+      "project_id": null,
+      "basis": "Verified open solicitation, not an independently reconciled lifecycle project identity."
     }
   }
 }
