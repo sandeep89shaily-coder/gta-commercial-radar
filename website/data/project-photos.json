@@ -1,0 +1,29 @@
+{
+  "lifecycle:LC-389": {
+    "name": "algoma-steel",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Algoma_Steel_%2814516613891%29.jpg/960px-Algoma_Steel_%2814516613891%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Algoma_Steel_(14516613891).jpg",
+    "credit": "Tino Rossini",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "license_label": "CC BY 2.0",
+    "caption": "Existing Algoma Steel facility, June 2014; not the proposed mill expansion."
+  },
+  "C036": {
+    "name": "kakabeka-intake",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Kakabeka_Intake_for_the_Kakabeka_Falls_Generating_Station.jpg/960px-Kakabeka_Intake_for_the_Kakabeka_Falls_Generating_Station.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kakabeka_Intake_for_the_Kakabeka_Falls_Generating_Station.jpg",
+    "credit": "Quintin Soloviev",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "license_label": "CC BY 4.0",
+    "caption": "Kakabeka Falls generating station intake, August 19, 2026; facility context."
+  },
+  "C033": {
+    "name": "darlington-station",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Darlington_Nuclear_Generating_Station_at_Courtice_Waterfront%2C_August_18_2026.jpg/960px-Darlington_Nuclear_Generating_Station_at_Courtice_Waterfront%2C_August_18_2026.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Darlington_Nuclear_Generating_Station_at_Courtice_Waterfront,_August_18_2026.jpg",
+    "credit": "Dillan Payne",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license_label": "CC BY-SA 4.0",
+    "caption": "Existing Darlington generating station, August 18, 2026; not a photograph of the new SMR works."
+  }
+}
