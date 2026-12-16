@@ -303,7 +303,7 @@ class PublicOpportunityWebsite(unittest.TestCase):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('href="./opportunities.html"', html)
         self.assertIn("Browse opportunity research", html)
-        self.assertIn("No arbitrary Top 10", html)
+        self.assertIn("all eligible published records", html)
 
 if __name__ == "__main__":
     unittest.main()
