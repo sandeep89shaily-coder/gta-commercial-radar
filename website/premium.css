@@ -182,3 +182,7 @@ h2 span{color:#488698}
 }
 
 .home-research-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0 4px}.home-research-stats>div{padding:12px;background:#fff;border:1px solid #dce6e8;border-radius:8px}.home-research-stats strong{display:block;font-size:clamp(21px,3vw,32px);line-height:1.2;color:#17364a}.home-research-stats span{display:block;font-size:12px;color:#526578}.home-snapshot-note{color:#526578;font-size:13px;margin:8px 0 14px}.op-results>.home-snapshot-note{grid-column:1/-1}.home-initial-card .op-card-content{padding:14px}.home-initial-card h3{margin:8px 0}@media(max-width:600px){.home-research-stats{gap:5px}.home-research-stats>div{padding:8px}.home-research-stats span{font-size:11px}}
+
+/* Final contrast corrections from Chromium axe report 49711558480. */
+#report .section-heading>p,#solutions .section-heading>p,.deliverables>article>p,.sector-card>p,.method-step>p,.faq-grid>div>p,.contact-intro>p{color:#40576a}
+.deliverables .item-number,.sector-card .sector-head>span:first-child,#solutions .section-heading>.section-number,.contact-intro>.light.section-number{color:#31576e}
