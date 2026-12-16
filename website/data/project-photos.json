@@ -25,5 +25,38 @@
     "license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "license_label": "CC BY-SA 4.0",
     "caption": "Existing Darlington generating station, August 18, 2026; not a photograph of the new SMR works."
+  },
+  "lifecycle:LC-164": {
+    "name": "pickering-station",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Pickering_Nuclear_Generating_Station.jpg/960px-Pickering_Nuclear_Generating_Station.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pickering_Nuclear_Generating_Station.jpg",
+    "credit": "Takipoint123",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license_label": "CC BY-SA 4.0",
+    "caption": "Existing Pickering generating station, January 4, 2025; not current refurbishment construction.",
+    "width": 960,
+    "height": 723
+  },
+  "C011": {
+    "name": "bruce-station",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Bruce_Nuclear_Generating_Station_From_Plane.jpg/960px-Bruce_Nuclear_Generating_Station_From_Plane.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bruce_Nuclear_Generating_Station_From_Plane.jpg",
+    "credit": "Haljackey",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "license_label": "CC BY-SA 3.0",
+    "caption": "Existing Bruce generating station, June 20, 2013; not current major component replacement work.",
+    "width": 960,
+    "height": 557
+  },
+  "C037": {
+    "name": "rh-saunders-station",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/OPG_RH_Saunders_Dam-1.jpg/960px-OPG_RH_Saunders_Dam-1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:OPG_RH_Saunders_Dam-1.jpg",
+    "credit": "ceedub13",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "license_label": "CC BY 2.0",
+    "caption": "Existing R.H. Saunders generating station, February 20, 2008; not current refurbishment work.",
+    "width": 960,
+    "height": 720
   }
 }

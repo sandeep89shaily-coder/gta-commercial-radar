@@ -28,6 +28,26 @@ class TestProjectPhotos(unittest.TestCase):
             self.assertEqual(photo_markup("lifecycle:LC-168", root), photo_markup("C036", root))
             self.assertIn("not the proposed mill expansion", photo_markup("lifecycle:LC-389", root))
 
+    def test_expanded_photo_identity_and_license(self):
+        import json
+        from urllib.parse import urlparse
+        records = json.loads((ROOT / "website/data/opportunities.json").read_text(encoding="utf-8"))["records"]
+        pickering = next(r for r in records if r["id"] == "lifecycle:LC-164")
+        self.assertIn("Pickering Nuclear Refurbishment", pickering["title"])
+        archive = json.loads((ROOT / "editorial/project_archive/release-2026-12-09-final-nineteen-lifecycle/opportunities.json").read_text(encoding="utf-8"))["records"]
+        self.assertIn("Kakabeka Falls", next(r for r in archive if r["id"] == "lifecycle:LC-168")["title"])
+        index = (ROOT / "website/original-50-projects.html").read_text(encoding="utf-8")
+        self.assertIn("<td>C011</td><td><strong>Bruce Power Major Component Replacement", index)
+        self.assertIn("<td>C037</td><td><strong>R.H. Saunders Generating Station Refurbishment", index)
+        for key in ("lifecycle:LC-164", "C011", "C037"):
+            photo = PHOTOS[key]
+            self.assertEqual(urlparse(photo["source"]).hostname, "commons.wikimedia.org")
+            self.assertEqual(urlparse(photo["url"]).hostname, "thumb.wikimedia.org")
+            self.assertIn("creativecommons.org/licenses/by", photo["license"])
+            self.assertIn("Existing", photo["caption"])
+            self.assertIn("not current", photo["caption"])
+        self.assertEqual(len({p["name"] for p in PHOTOS.values()}), len(PHOTOS))
+
     def test_homepage_customer_routes(self):
         home = (ROOT / "website/index.html").read_text(encoding="utf-8")
         self.assertIn('class="customer-routes"', home)
