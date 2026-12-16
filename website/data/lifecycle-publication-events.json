@@ -490,6 +490,132 @@
       "kind": "new",
       "published_at": "2026-12-14T13:16:00-05:00",
       "summary": "December 16 special council review scheduled; earlier boiler work reported awarded. New procurement not established."
+    },
+    {
+      "project_id": "LC-389",
+      "record_id": "lifecycle:LC-389",
+      "kind": "new",
+      "published_at": "2026-12-15T17:21:32Z",
+      "summary": "Front-end engineering design funded; construction sanction pending"
+    },
+    {
+      "project_id": "LC-390",
+      "record_id": "lifecycle:LC-390",
+      "kind": "new",
+      "published_at": "2026-12-15T17:21:32Z",
+      "summary": "Federal funding announced; procurement schedule unverified"
+    },
+    {
+      "project_id": "LC-391",
+      "record_id": "lifecycle:LC-391",
+      "kind": "new",
+      "published_at": "2026-12-15T17:21:32Z",
+      "summary": "Federal demonstration funding announced; procurement unverified"
+    },
+    {
+      "project_id": "LC-392",
+      "record_id": "lifecycle:LC-392",
+      "kind": "new",
+      "published_at": "2026-12-15T17:21:32Z",
+      "summary": "Energy planning funded; no construction or equipment tender verified"
+    },
+    {
+      "project_id": "LC-393",
+      "record_id": "lifecycle:LC-393",
+      "kind": "new",
+      "published_at": "2026-12-15T17:21:32Z",
+      "summary": "Exploration update; drilling contractor already appointed, additional permit pending"
+    },
+    {
+      "project_id": "LC-394",
+      "record_id": "lifecycle:LC-394",
+      "kind": "new",
+      "published_at": "2026-12-15T18:28:13Z",
+      "summary": "Exploration funded; Aljo drilling underway"
+    },
+    {
+      "project_id": "LC-395",
+      "record_id": "lifecycle:LC-395",
+      "kind": "new",
+      "published_at": "2026-12-15T18:28:13Z",
+      "summary": "Funded exploration program; drilling planned to resume January"
+    },
+    {
+      "project_id": "LC-396",
+      "record_id": "lifecycle:LC-396",
+      "kind": "new",
+      "published_at": "2026-12-15T18:50:49Z",
+      "summary": "Federal program funding announced; downstream calls and recipients not identified"
+    },
+    {
+      "project_id": "LC-397",
+      "record_id": "lifecycle:LC-397",
+      "kind": "new",
+      "published_at": "2026-12-15T18:50:49Z",
+      "summary": "2027 survey planned; LiDAR work completed"
+    },
+    {
+      "project_id": "LC-398",
+      "record_id": "lifecycle:LC-398",
+      "kind": "new",
+      "published_at": "2026-12-15T18:50:49Z",
+      "summary": "Initial field program planned for 2027"
+    },
+    {
+      "project_id": "LC-399",
+      "record_id": "lifecycle:LC-399",
+      "kind": "new",
+      "published_at": "2026-12-15T18:50:49Z",
+      "summary": "Ministerial zoning-order request under consultation"
+    },
+    {
+      "project_id": "LC-400",
+      "record_id": "lifecycle:LC-400",
+      "kind": "new",
+      "published_at": "2026-12-15T18:50:49Z",
+      "summary": "Environmental Compliance Approval granted"
+    },
+    {
+      "project_id": "LC-401",
+      "record_id": "lifecycle:LC-401",
+      "kind": "new",
+      "published_at": "2026-12-15T18:50:49Z",
+      "summary": "Mineral exploration permit issued; program procurement unverified"
+    },
+    {
+      "project_id": "LC-402",
+      "record_id": "lifecycle:LC-402",
+      "kind": "new",
+      "published_at": "2026-12-15T18:59:37Z",
+      "summary": "Recipient funding announced; expansion procurement unverified"
+    },
+    {
+      "project_id": "LC-403",
+      "record_id": "lifecycle:LC-403",
+      "kind": "new",
+      "published_at": "2026-12-15T18:59:37Z",
+      "summary": "Recipient funding announced; work packages not disclosed"
+    },
+    {
+      "project_id": "LC-404",
+      "record_id": "lifecycle:LC-404",
+      "kind": "new",
+      "published_at": "2026-12-15T18:59:37Z",
+      "summary": "Food hub planning and pilots funded; construction not sanctioned"
+    },
+    {
+      "project_id": "LC-405",
+      "record_id": "lifecycle:LC-405",
+      "kind": "new",
+      "published_at": "2026-12-15T18:59:37Z",
+      "summary": "Funding applications open; recipient projects not yet identified"
+    },
+    {
+      "project_id": "LC-406",
+      "record_id": "lifecycle:LC-406",
+      "kind": "new",
+      "published_at": "2026-12-15T18:59:37Z",
+      "summary": "Exploration permit issued; mobilization and contractor status unverified"
     }
   ]
 }

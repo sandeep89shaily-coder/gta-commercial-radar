@@ -399,6 +399,21 @@ def lifecycle_value(r):
     return None, ""
 
 
+def lifecycle_financial_display(r):
+    """Show approved financial evidence without conflating funding with project cost."""
+    value, basis = lifecycle_value(r)
+    disclosure = str(r.get("procurement_value_status") or "").strip()
+    # Use the approved full disclosure verbatim, including its caveats.
+    # Never extract an amount from unstructured scope into a numeric ranking.
+    monetary_disclosure = disclosure if re.search(r"(?:\bCAD\s*\$?\s*\d|\$\s*\d)", disclosure, re.I) else ""
+    if value is not None:
+        return f'<p class="lc-value" title="{esc(basis)}">CAD {value:,.0f}</p><p class="lc-financial-basis">{esc(basis)}</p>' + (
+            '<p class="lc-financial-basis"><strong>Funding / procurement context:</strong> ' + esc(monetary_disclosure) + '</p>' if monetary_disclosure else "")
+    if monetary_disclosure:
+        return '<p class="lc-financial-basis"><strong>Reported financial information:</strong> ' + esc(monetary_disclosure) + '</p><p class="lc-note">Total project cost not verified.</p>'
+    return '<p class="lc-note">Project cost not verified.</p>'
+
+
 def contextual_project_links(row):
     """Link approved project briefs to relevant existing research hubs."""
     related = []
@@ -578,7 +593,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
       <noscript><p>All projects are listed below. Enable JavaScript to use filters and the map.</p></noscript>'''
     def card(r):
         v,basis = lifecycle_value(r)
-        value = f"CAD {v:,.0f}" if v is not None else "Value not disclosed"
+        financial = lifecycle_financial_display(r)
         contact = lifecycle_contact(r, release_ids)
         has_contact = bool(r["id"] in release_ids and r.get("contact_source_url") and r.get("public_contact"))
         lat,lon = r.get("map_latitude"),r.get("map_longitude")
@@ -590,16 +605,17 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
         pid = public_ids.get(r["id"], "")
         event = publication_events.get(r["id"])
         freshness = (f' data-publication-kind="{esc(event["kind"])}" data-publication-at="{esc(event["published_at"])}"' if event else "")
-        change = (f'<p class="lc-change"><strong>What changed:</strong> {esc(event["summary"])} · Published <time datetime="{esc(event["published_at"])}">{esc(event["published_at"][:10])}</time></p>' if event else "")
+        publication_date = dt.datetime.fromisoformat(event["published_at"].replace("Z", "+00:00")).astimezone(ZoneInfo("America/Toronto")).date().isoformat() if event else ""
+        change = (f'<p class="lc-change"><strong>What changed:</strong> {esc(event["summary"])} · Published <time datetime="{esc(event["published_at"])}">{esc(publication_date)}</time></p>' if event else "")
         dossier = linked_dossiers.get(r["id"])
         detailed_attr = (f' data-detailed="true" data-research-record-count="2" data-dossier-id="{esc(dossier["id"])}" data-dossier-industry="{esc(dossier["sector"])}"' if dossier else "")
         detail_link = (f'<p class="lc-change"><strong>Detailed investigation {esc(dossier["id"])}:</strong> {esc(dossier["summary"])} <a href="/{esc(dossier["path"])}">Read detailed research</a></p>' if dossier else "")
         search = " ".join([pid] + [str(r.get(k,"")) for k in ("company","title","city","scope","equipment_quantity_summary","supplier_follow_up","address")] + ([dossier["id"], dossier["markdown"]] if dossier else []))
         return (f'<article class="lc-card" data-kind="published"{detailed_attr} data-project-id="{esc(pid)}" data-industry="{esc(lifecycle_industry(r))}" data-location="{esc(r["city"])}" data-stage="{esc(lifecycle_stage(r))}"'
                 f' data-date="{esc(r["source_date"])}" data-name="{esc(r["company"])}" data-value="{v if v is not None else -1}" data-search="{esc(search)}" data-href="{esc(href)}"{coord}{freshness}>'
-                f'<div class="lc-card-top"><time datetime="{esc(r["source_date"])}">{esc(r["source_date"])}</time><span class="lc-chip">{esc(lifecycle_stage(r))}</span></div>'
+                f'<div class="lc-card-top"><time datetime="{esc(r["source_date"])}" title="Source milestone date">Source: {esc(r["source_date"])}</time><span class="lc-chip">{esc(lifecycle_stage(r))}</span></div>'
                 f'<h3>{link(project_path(r),r["company"])}</h3><p class="lc-card-title">{esc(r["title"])}</p>'
-                f'<p class="lc-location">{esc(r["city"])} · {esc(lifecycle_industry(r))}</p><p class="lc-value" title="{esc(basis)}">{esc(value)}</p>'
+                f'<p class="lc-location">{esc(r["city"])} · {esc(lifecycle_industry(r))}</p>{financial}'
                 + change + detail_link + f'<p class="lc-summary">{esc(r["scope"])}</p><p class="lc-note">{"Public contact available" if has_contact else "Contact not verified"}</p>'
                 '<details><summary>Quick details</summary>'
                 f'<p><strong>Recorded stage:</strong> {esc(r.get("stage"))}</p><p><strong>Contact:</strong> {contact}</p>'
