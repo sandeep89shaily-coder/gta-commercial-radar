@@ -21,8 +21,13 @@
     if (investment === "over1000") return n >= 1e9;
     return false;
   }
+  const DISPLAY_BATCH = 24;
+  function displayWindow(count, limit, view) {
+    const shown = view === "map" ? count : Math.min(count, limit);
+    return {shown, more: view !== "map" && shown < count};
+  }
   if (typeof module !== "undefined" && module.exports) {
-    module.exports = {matchesCommercialFilters};
+    module.exports = {matchesCommercialFilters, displayWindow};
     return;
   }
   function fresh(kind, stamp, now = Date.now()) {
@@ -146,6 +151,21 @@
     refreshWatchlist();
   }
   let view = "grid", map = null, markers = [], loading = null, selected = cards.slice();
+  let displayLimit = DISPLAY_BATCH, filterSignature = null;
+  let previousOrder = [];
+  function applyDisplayWindow() {
+    const windowState = displayWindow(selected.length, displayLimit, view);
+    const shown = new Set(selected.slice(0, windowState.shown));
+    // hidden is reserved for filter exclusion: exports and map use all matches.
+    cards.forEach(c => c.classList.toggle("lc-beyond-window", !c.hidden && !shown.has(c)));
+    const status = el("lc-display-count"), controls = el("lc-load-controls"), more = el("lc-load-more");
+    if (status) {
+      status.hidden = view === "map" || selected.length === 0;
+      status.textContent = "Showing " + windowState.shown + " of " + selected.length + " matching directory entries. Search and exports include all matches.";
+    }
+    if (controls) controls.hidden = !windowState.more;
+    if (more) more.textContent = "Show " + Math.min(DISPLAY_BATCH, Math.max(0, selected.length - windowState.shown)) + " more projects";
+  }
   let mapVersion = 0;
   const buttons = Array.from(document.querySelectorAll(".lc-view button"));
   function loadMapLibrary() {
@@ -211,6 +231,8 @@
     const [search,industry,location,stage,sort] = ["lc-search","lc-industry","lc-location","lc-stage","lc-sort"].map(id => el(id)?.value || "");
     const [supplier,commercial,recency,contact] = ["lc-supplier","lc-commercial","lc-recency","lc-contact"].map(id => el(id)?.value || "");
     const [market,investment,depth] = ["lc-region","lc-investment","lc-depth"].map(id => el(id)?.value || "");
+    const signature = JSON.stringify([...inputs.map(i => i.value), Boolean(el("lc-saved-only")?.checked)]);
+    if (signature !== filterSignature) { displayLimit = DISPLAY_BATCH; filterSignature = signature; }
     const now = Date.now();
     const query = normalize(search);
     const words = query.split(/\s+/).filter(Boolean);
@@ -236,7 +258,14 @@
     selected.sort((a,b)=> (query ? relevance(b)-relevance(a) : 0) || (sort==="value" ? Number(b.dataset.value)-Number(a.dataset.value)||cmp(a,b) : sort==="name" ? a.dataset.name.localeCompare(b.dataset.name)||cmp(a,b) : cmp(a,b)));
     const visible = new Set(selected);
     cards.forEach(c=>{c.hidden=!visible.has(c);});
-    selected.forEach(c=>grid.appendChild(c));
+    // Avoid reparenting all cards on every timer tick when ordering is unchanged.
+    if (selected.length !== previousOrder.length || selected.some((c,i)=>c!==previousOrder[i])) {
+      const fragment = document.createDocumentFragment();
+      selected.forEach(c=>fragment.appendChild(c));
+      grid.appendChild(fragment);
+      previousOrder = selected.slice();
+    }
+    applyDisplayWindow();
     const publishedCards = selected.filter(c=>c.dataset.kind==="published");
     const published = publishedCards.reduce((count,c)=>count + (c.dataset.researchRecordCount==="2" ? 2 : 1),0);
     const tracked = selected.filter(c=>c.dataset.kind==="tracking").length;
@@ -249,6 +278,18 @@
     buttons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===view)));
     renderMap();
   }
+  const loadMore = el("lc-load-more");
+  if (loadMore) loadMore.addEventListener("click", () => {
+    const next = selected[displayLimit];
+    displayLimit += DISPLAY_BATCH;
+    applyDisplayWindow();
+    // Keep keyboard focus in the newly revealed results, even when the last batch hides the button.
+    if (next) {
+      const target = next.querySelector("h3 a, a.lc-action");
+      if (target) target.focus();
+      else { next.tabIndex = -1; next.focus(); }
+    }
+  });
   inputs.forEach(i=>i.addEventListener(i.type==="search"?"input":"change",render));
   const searchInput = el("lc-search");
   searchInput.addEventListener("change",render);
