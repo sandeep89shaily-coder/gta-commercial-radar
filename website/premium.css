@@ -188,7 +188,7 @@ h2 span{color:#488698}
 .deliverables .item-number,.sector-card .sector-head>span:first-child,#solutions .section-heading>.section-number,.contact-intro>.light.section-number{color:#31576e}
 
 /* Owner-approved Ontario lens logo. The original artwork is resized, not redesigned. */
-body .approved-brand-header{background:#fff;color:#123149;border-bottom:1px solid #dce6e8;box-shadow:none;backdrop-filter:none}
+body .header.approved-brand-header,body .seo-header.approved-brand-header{background:#fff;color:#123149;border-bottom:1px solid #dce6e8;box-shadow:none;backdrop-filter:none}
 body .approved-brand-header .approved-brand-image{display:block;width:252px;height:auto;max-width:100%;object-fit:contain;flex-shrink:0}
 body .approved-brand-header .nav a:not(.nav-button),body .approved-brand-header .seo-nav a{color:#123149}
 body .approved-brand-header .nav a:not(.nav-button):hover,body .approved-brand-header .seo-nav a:hover{color:#006b73}

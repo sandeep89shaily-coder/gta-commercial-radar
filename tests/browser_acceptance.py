@@ -168,6 +168,8 @@ def test_unified_navigation(page):
     expected = ["/opportunities.html", "/project-lifecycles.html", "/research.html", "/organizations.html", "/services.html", "/request-sample.html"]
     for path in ("/", "/opportunities.html", "/project-lifecycles.html", "/research.html", "/organizations.html", "/request-sample.html"):
         goto(page, path)
+        expect(page.locator(".approved-brand-image")).to_have_js_property("naturalWidth", 360)
+        expect(page.locator(".approved-brand-header")).to_have_css("background-color", "rgb(255, 255, 255)")
         targets = page.get_by_role("navigation", name="Main navigation").locator("a").evaluate_all("links => links.map(a=>new URL(a.href).pathname)")
         assert targets == expected, f"Inconsistent primary navigation: {path} {targets}"
 
