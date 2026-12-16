@@ -489,30 +489,50 @@ def supplier_summary(r, contact_ids):
     )
 
 
-def lifecycle_profile(r, release_ids):
-    v, basis = lifecycle_value(r)
-    investment = f"CAD {v:,} — {basis}" if v is not None else "Not publicly established."
-    contact = lifecycle_contact(r,release_ids)
+def lifecycle_profile(r, release_ids, publication_event=None, photo=""):
+    contact = lifecycle_contact(r, release_ids)
+    follow = r.get("supplier_follow_up") or "Verify the next project milestone and procurement route."
+    tags = supplier_tags(" ".join(str(r.get(k) or "") for k in
+                                 ("title", "scope", "equipment_quantity_summary", "supplier_follow_up")))
+    change = ""
+    if publication_event:
+        stamp = publication_event["published_at"]
+        date = dt.datetime.fromisoformat(stamp.replace("Z", "+00:00")).astimezone(ZoneInfo("America/Toronto")).date().isoformat()
+        change = (f'<section class="seo-card lc-change" id="project-update"><h2>What changed</h2>'
+                  f'<p>{esc(publication_event["summary"])}</p>'
+                  f'<p>Published <time datetime="{esc(stamp)}">{esc(date)}</time></p></section>')
     return (f'<p class="seo-eyebrow">LATEST RECORDED MILESTONE · {esc(r["source_date"])}</p>'
             f'<h1>{esc(r["title"])}</h1><p class="seo-lead">{esc(r["company"])} · {esc(r["city"])}</p>'
-            + supplier_summary(r, release_ids) +
-            f'<p>{link("project-lifecycles.html","Back to project directory")}</p>'
+            '<section class="seo-card lc-commercial-brief" aria-label="Commercial summary">'
+            '<h2>Commercial intelligence at a glance</h2><div class="lc-profile-facts">'
+            f'<div><span>Project stage</span><strong>{esc(r.get("stage") or "Stage unconfirmed")}</strong></div>'
+            f'<div><span>Commercial status</span><strong>{esc(supplier_status(r))}</strong></div>'
+            '<div><span>Financial context</span>' + lifecycle_financial_display(r) + '</div></div>'
+            '<p class="lc-note">Research lead, not a verified open order. Check the original evidence before approaching the organization.</p>'
+            + supplier_tag_markup(tags) +
+            '<h3>Recommended supplier follow-up</h3><p>' + esc(follow) + '</p>'
+            '<p><strong>Public inquiry route:</strong> ' + contact + '</p>'
+            '<div class="lc-profile-actions">' + evidence(r["source_url"], "Open original project source") +
+            '<a href="/request-sample.html">Request tailored intelligence</a>'
+            '<a href="/project-lifecycles.html">Back to project directory</a></div></section>'
+            + change + photo +
             '<div class="lc-profile-grid">'
             f'<section class="seo-card"><h2>Project overview &amp; investment</h2><dl class="lc-facts">'
             f'<dt>Location</dt><dd>{esc(r.get("address") or "Exact site not established")}</dd>'
-            f'<dt>Recorded stage</dt><dd>{esc(r.get("stage"))}</dd><dt>Reported value</dt><dd>{esc(investment)}</dd>'
-            f'<dt>Latest development</dt><dd>{esc(r["scope"])}</dd></dl></section>'
+            f'<dt>Recorded stage</dt><dd>{esc(r.get("stage"))}</dd><dt>Latest development</dt><dd>{esc(r["scope"])}</dd></dl>'
+            + lifecycle_financial_display(r) + '</section>'
             '<section class="seo-card"><h2>Dated lifecycle timeline</h2>' + lifecycle_timeline(r) + '</section>'
-            f'<section class="seo-card"><h2>Owners, consultants, contractors &amp; suppliers</h2><p>{esc(r["company"])}</p>'
-            '<p class="lc-note">Organizations named in the approved brief. Individual roles, suppliers and awards are not assumed; consult the documented scope above.</p></section>'
             f'<section class="seo-card"><h2>Equipment &amp; awarded packages</h2><p>{esc(r.get("equipment_quantity_summary") or "See documented scope; a separate equipment schedule is not established.")}</p>'
             f'<p>{esc(r.get("procurement_value_status") or "No separately verified package award data.")}</p></section>'
-            f'<section class="seo-card"><h2>Outstanding &amp; potential requirements</h2><p>{esc(r.get("supplier_follow_up") or "Verify the next project milestone and procurement route.")}</p>'
+            f'<section class="seo-card"><h2>Owners, consultants, contractors &amp; suppliers</h2><p>{esc(r["company"])}</p>'
+            '<p class="lc-note">Organizations named in the approved brief. Individual roles, suppliers and awards are not assumed; consult the documented scope above.</p></section>'
+            f'<section class="seo-card"><h2>Outstanding &amp; potential requirements</h2><p>{esc(follow)}</p>'
             '<p class="lc-note">Research direction, not proof of an open order or unawarded package.</p></section>'
             f'<section class="seo-card"><h2>Contact directory</h2><p>{contact}</p><p class="lc-note">Verify the current role; purchasing authority is not confirmed.</p></section>'
             '<section class="seo-card"><h2>Original source documents</h2><p>' + evidence(r["source_url"],"Original project source") +
             (' · ' + evidence(r["contact_source_url"],"Public contact source") if r["id"] in release_ids and r.get("contact_source_url") else '') +
             '</p><p>Individual timeline sources are linked above.</p></section></div>')
+
 
 
 def load_tracking_index(path):
@@ -837,14 +857,10 @@ def generate(out, today=None):
         status_notice = "Historical research: this dated project brief is outside the live procurement selection. Its deadline or stage may have changed." if r["id"] not in active_ids else "Current opportunity-board research: verify its original source and current purchasing status."
         body=f'<p class="seo-eyebrow">PUBLIC RESEARCH BRIEF · {esc(r["source_date"])}</p><h1>{esc(title)}</h1>{supplier_summary(r, release_ids)}<p class="seo-notice">{esc(status_notice)} This is a dated research brief, not a confirmed open supplier package. Verify current status with the source before acting.</p><h2>Project information</h2><dl class="seo-facts">{dl}</dl><h2>Evidence and next steps</h2><p>{source}. Buyer authority and unawarded supplier scope are not confirmed unless explicitly supported by the source.</p><p>{link("opportunities.html","View current opportunities")} · {link("research.html","Browse industry and city research")} · {link("project-archive.html","Historical project archive")}</p>'
         if r["id"] in lifecycle_ids:
-            body = lifecycle_profile(r, lifecycle_contact_ids).replace("</h1>", "</h1>" + photo_markup(r["id"], out), 1)
+            body = lifecycle_profile(r, lifecycle_contact_ids, publication_events.get(r["id"]), photo_markup(r["id"], out))
             update = iaac_existing_updates.get(r["id"])
             if update:
                 body += ('<section class="seo-card"><h2>IAAC research update — ' + esc(update["review_date"]) + '</h2><p>' + esc(update["source_basis"]) + '</p>' + ''.join('<h3>' + esc(heading) + '</h3>' + dossier_render_lines(lines) for heading, lines in dossier_sections(update["markdown"])) + '</section>')
-            event = publication_events.get(r["id"])
-            if event:
-                body += (f'<section class="seo-card lc-change"><h2>What changed</h2><p>{esc(event["summary"])}</p>'
-                         f'<p>Published <time datetime="{esc(event["published_at"])}">{esc(event["published_at"][:10])}</time></p></section>')
         dossier = linked_dossiers.get(r["id"])
         if dossier:
             body += (f'<section class="seo-card"><h2>Detailed commercial investigation — {esc(dossier["id"])}</h2><p>{esc(dossier["summary"])}</p><p><a href="/{esc(dossier["path"])}">Read the detailed investigation, contact channels and evidence</a></p></section>')
