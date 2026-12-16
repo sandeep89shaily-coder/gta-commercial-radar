@@ -52,3 +52,5 @@
 
 /* Customer-first project presentation */
 .project-photo{margin:12px 0;max-width:840px}.project-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#eef3f5;border-radius:8px}.project-photo figcaption{font-size:12px;color:#526578;line-height:1.45;margin-top:6px}.lc-card .project-photo{margin:2px 0}.lc-card .project-photo figcaption{font-size:11px}.lc-card .lc-commercial{font-size:13px;background:#edf4f4;padding:7px 9px;border-radius:6px}.lc-cards{align-items:stretch}.lc-card .lc-action{margin-top:auto}
+
+.lc-supplier-label{font-size:11px;color:#526578;font-weight:650}.lc-supplier-tags{display:flex;flex-wrap:wrap;gap:4px}.lc-supplier-tags span{font-size:11px;color:#1b4d52;background:#edf5f4;border:1px solid #d4e6e3;border-radius:5px;padding:3px 6px}.lc-controls{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:900px){.lc-controls{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.lc-controls{grid-template-columns:1fr}}
