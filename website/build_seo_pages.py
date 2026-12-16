@@ -779,6 +779,9 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
         v,basis = lifecycle_value(r)
         rank_value = lifecycle_rank_value(r)
         financial = lifecycle_financial_display(r)
+        # Preserve unknown-cost caveats in expandable details, not the card headline.
+        financial_note = ''.join(re.findall(r'<p class="lc-note">.*?</p>', financial))
+        financial = re.sub(r'<p class="lc-note">.*?</p>', "", financial)
         photo = photo_markup(r["id"], photo_root, r)
         commercial = supplier_status(r)
         topics = commercial_topics(r, release_ids)
@@ -816,7 +819,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
                 + (f'<p class="lc-next-action"><strong>Next action:</strong> {esc(r["supplier_follow_up"])}</p>' if r.get("supplier_follow_up") and r["id"] in release_ids else '<p class="lc-next-action"><strong>Next action:</strong> Check the next documented milestone and procurement route.</p>')
                 + '<details><summary>Quick details</summary>'
                 f'<p><strong>Recorded stage:</strong> {esc(r.get("stage"))}</p><p><strong>Contact:</strong> {contact}</p>'
-                f'<p><strong>Next action:</strong> {esc(r.get("supplier_follow_up") or "Verify the next milestone.")}</p>'
+                + financial_note
                 + lifecycle_timeline(r) + '</details>'
                 f'<a class="lc-action" href="{esc(href)}">View project profile →</a></article>')
     def dossier_card(r):
