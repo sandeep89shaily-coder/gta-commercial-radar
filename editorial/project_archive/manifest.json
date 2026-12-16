@@ -938,6 +938,15 @@
         "lifecycle:LC-191": "25b35a33a6eeb4bd0441d934e4c255b8f8dd89ce17502b359df505f0dde209f3",
         "lifecycle:LC-018": "dff2086288925ac9b9d692fca71806622e50425cd2be662a5e2ea2972577b1d7"
       }
+    },
+    {
+      "snapshot": "release-2026-12-16-linamar-pintys",
+      "archive_approved_on": "2026-12-16",
+      "archive_reviewer": "Operator-authorized source review; subject to repository validation",
+      "record_digests": {
+        "linamar:2026-12-15-myant-partnership": "a810ab8ec0d8f6b71461b2efe6de2d151e7ab426b34d30d6096453a9a1b4151f",
+        "ero:026-1152": "aab1de0e068248d668e9629d22545bfc456ddc8f12c50364133a38565e695128"
+      }
     }
   ],
   "revoked_record_ids": []

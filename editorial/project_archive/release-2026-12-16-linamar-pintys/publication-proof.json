@@ -1,0 +1,82 @@
+{
+  "linamar:2026-12-15-myant-partnership": {
+    "record_sha256": "a810ab8ec0d8f6b71461b2efe6de2d151e7ab426b34d30d6096453a9a1b4151f",
+    "publisher": "Linamar Corporation via GlobeNewswire",
+    "capture_file": "captures/dec16-linamar-pintys-review.json",
+    "capture_sha256": "c1cad3dc6e53fdb07619c63f3127b05cc4e45a416f99f82ceab2d8ffb5fa2973",
+    "captured_at": "2026-12-16T14:12:20-05:00",
+    "approved_at": "2026-12-16T14:12:20-05:00",
+    "stage_as_of": "2026-12-16",
+    "reviewer": "ComIntel operator-authorized source review; subject to repository validation",
+    "rights_basis": "Independent factual paraphrase with original public source links; no redistribution of source documents.",
+    "rights_url": "https://www.globenewswire.com/news-release/2026/12/15/3422202/0/en/linamar-accelerates-medtech-strategy-with-myant-investment-and-global-manufacturing-partnership.html",
+    "reviewed_claims": {
+      "source_url": "https://www.globenewswire.com/news-release/2026/12/15/3422202/0/en/linamar-accelerates-medtech-strategy-with-myant-investment-and-global-manufacturing-partnership.html",
+      "source_project_id": "Linamar issuer release, December 15, 2026 — Myant partnership",
+      "address": "Linamar Guelph Innovation Hub; exact production building address not verified",
+      "scope": "Linamar announced a minority investment in Myant and an exclusive global manufacturing partnership for its textile computing products. Linamar reports approximately 30 computerized knitting machines already installed at its Guelph Innovation Hub. Future production expansion depends on demand. The investment amount, additional machinery orders and a new Ontario building project were not disclosed.",
+      "source_date": "2026-12-15",
+      "date_basis": "Dated issuer announcement; existing installed equipment distinguished from future demand-led scaling.",
+      "stage": "Global manufacturing partnership announced; existing Guelph equipment installed",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    "metrics_reviewed": {
+      "project_value_cad": null,
+      "project_value_basis": null,
+      "construction_cost_estimate_cad": null,
+      "construction_cost_basis": null,
+      "project_area_sqft_min": null,
+      "project_area_basis": null,
+      "building_area_sqm": null,
+      "building_area_basis": null,
+      "design_capacity_lpd": null,
+      "design_capacity_basis": null,
+      "equipment_quantity_summary": "Approximately 30 computerized knitting machines installed; not a future order quantity.",
+      "procurement_value_status": "Strategic partnership with installed machinery; transaction value, future capital spending and open procurement unverified.",
+      "dwelling_units": null,
+      "commercial_area_sqm": null
+    },
+    "verification_limitation": "Strategic partnership with installed machinery; transaction value, future capital spending and open procurement unverified."
+  },
+  "ero:026-1152": {
+    "record_sha256": "aab1de0e068248d668e9629d22545bfc456ddc8f12c50364133a38565e695128",
+    "publisher": "Ontario Ministry of the Environment, Conservation and Parks",
+    "capture_file": "captures/dec16-linamar-pintys-review.json",
+    "capture_sha256": "c1cad3dc6e53fdb07619c63f3127b05cc4e45a416f99f82ceab2d8ffb5fa2973",
+    "captured_at": "2026-12-16T14:12:20-05:00",
+    "approved_at": "2026-12-16T14:12:20-05:00",
+    "stage_as_of": "2026-12-16",
+    "reviewer": "ComIntel operator-authorized source review; subject to repository validation",
+    "rights_basis": "Independent factual paraphrase with original public source links; no redistribution of source documents.",
+    "rights_url": "https://ero.ontario.ca/notice/026-1152",
+    "reviewed_claims": {
+      "source_url": "https://ero.ontario.ca/notice/026-1152",
+      "source_project_id": "ERO 026-1152 / MECP 3577-DZ2PGJ",
+      "address": "2714 Bristol Circle, Oakville, Ontario",
+      "scope": "Pinty's applied to amend the air and noise approval for its processed chicken facility, including replacing the Line 3 dust collector with a scrubber and removing the limited operational flexibility condition. The notice identifies existing process and utility sources but does not establish additional equipment orders. Consultation closes December 21, 2026 at 11:59 p.m.; this is not a bid deadline.",
+      "source_date": "2026-11-06",
+      "date_basis": "Original ERO proposal posted November 6, 2026; consultation still open when reviewed December 16.",
+      "stage": "Environmental approval amendment proposed; consultation through December 21",
+      "buyer_verified": false,
+      "open_supplier_package_verified": false
+    },
+    "metrics_reviewed": {
+      "project_value_cad": null,
+      "project_value_basis": null,
+      "construction_cost_estimate_cad": null,
+      "construction_cost_basis": null,
+      "project_area_sqft_min": null,
+      "project_area_basis": null,
+      "building_area_sqm": null,
+      "building_area_basis": null,
+      "design_capacity_lpd": null,
+      "design_capacity_basis": null,
+      "equipment_quantity_summary": "One Line 3 dust collector replacement with a scrubber described; specifications, order and installation status not disclosed.",
+      "procurement_value_status": "Specific proposed replacement; budget, purchase order, named purchasing officer and open bid unverified.",
+      "dwelling_units": null,
+      "commercial_area_sqm": null
+    },
+    "verification_limitation": "Specific proposed replacement; budget, purchase order, named purchasing officer and open bid unverified."
+  }
+}
