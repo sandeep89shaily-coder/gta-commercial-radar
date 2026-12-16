@@ -176,3 +176,7 @@
 @media(max-width:480px){.opportunity-map{height:430px;min-height:350px}.op-map-action{font-size:10px;padding:6px 8px}}
 
 /* Map coordinates are source-cited in the separate map override evidence layer. */
+
+/* An unavailable third-party map must not leave an empty panel. */
+.opportunity-map.op-map-fallback{height:auto;min-height:0;max-height:430px;overflow:auto;padding:20px;background:#fff;border-radius:3px;color:#17364a}
+.op-map-fallback h4{font-size:18px;margin:0 0 8px}.op-map-fallback p{font-size:14px;margin:0 0 10px}.op-map-location-list{padding-left:20px;margin:0}.op-map-location-list li{padding:7px 0;overflow-wrap:anywhere}.op-map-location-list a{color:#18596a;text-decoration:underline}.op-map-action:disabled{opacity:.65;cursor:default}
