@@ -309,6 +309,33 @@ class WebsiteTests(unittest.TestCase):
         self.assertIn("Brantford",mixed)
         self.assertLess(mixed.index("North York General / EllisDon"),mixed.index("Ferrero"))
 
+    def test_homepage_latest_publication_snapshot_without_javascript(self):
+        import datetime as dt
+        import sys
+        import tempfile
+        sys.path.insert(0, str(ROOT))
+        try:
+            import build_seo_pages as seo
+        finally:
+            sys.path.remove(str(ROOT))
+        with tempfile.TemporaryDirectory() as temp:
+            out = Path(temp)
+            page = out / "index.html"
+            page.write_text((ROOT / "index.html").read_text(encoding="utf-8"), encoding="utf-8")
+            events = {
+                str(i): {"published_at": f"2026-12-{i:02d}T12:00:00Z", "kind": "updated",
+                         "company": f"Example project {i:02d}", "href": f"/project-{i}.html",
+                         "summary": "Approved milestone"} for i in range(1, 9)}
+            seo.render_homepage_snapshot(out, [], [], [], None, dt.date(2026, 12, 8), events)
+            html = page.read_text(encoding="utf-8")
+            recent = html.split('<section id="lc-home-recent"', 1)[1].split("</section>", 1)[0]
+            self.assertNotIn('aria-labelledby="lc-home-title" hidden', recent)
+            self.assertEqual(recent.count('class="lc-home-card"'), 6)
+            self.assertLess(recent.index("Example project 08"), recent.index("Example project 03"))
+            self.assertNotIn("Example project 02", recent)
+            self.assertIn("Published 2026-12-08", recent)
+            self.assertIn("/project-8.html", recent)
+
     def test_full_tracking_register_and_safe_projection(self):
         import sys
         sys.path.insert(0,str(ROOT))
