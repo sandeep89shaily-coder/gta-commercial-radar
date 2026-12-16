@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "website"))
-from project_photos import PHOTOS, photo_markup
+from project_photos import PHOTOS, CONTEXT_PHOTOS, context_candidates, photo_markup
 
 
 class TestProjectPhotos(unittest.TestCase):
@@ -48,11 +48,33 @@ class TestProjectPhotos(unittest.TestCase):
             self.assertIn("not current", photo["caption"])
         self.assertEqual(len({p["name"] for p in PHOTOS.values()}), len(PHOTOS))
 
+    def test_additional_representative_photos_are_relevant(self):
+        samples = [
+            ({"company": "City of Hamilton", "title": "Municipal facilities"}, "hamilton-city-hall"),
+            ({"company": "City of Ottawa", "title": "Facility renewal"}, "ottawa-city-hall"),
+            ({"company": "City of London", "title": "Municipal facilities"}, "london-city-hall"),
+            ({"title": "Patient care tower"}, "hospital-context"),
+            ({"title": "Highway 401 widening"}, "highway-context"),
+            ({"title": "Transformer station upgrade"}, "substation-context"),
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "project-images").mkdir()
+            for row, key in samples:
+                self.assertIn(key, context_candidates(row))
+                item = CONTEXT_PHOTOS[key]
+                (root / "project-images" / (item["name"] + ".jpg")).write_bytes(b"test")
+                markup = photo_markup("unmatched", root, row)
+                self.assertIn("representative context", markup)
+                self.assertIn(item["license"], markup)
+                self.assertIn(item["caption"], markup)
+            self.assertEqual(context_candidates({"company": "Private factory", "city": "Hamilton", "title": "Expansion"}), [])
+
     def test_homepage_customer_routes(self):
         home = (ROOT / "website/index.html").read_text(encoding="utf-8")
         self.assertIn('class="customer-routes"', home)
         self.assertIn("Tracking investment. Identifying opportunity.", home)
-        self.assertIn('href="./request-sample.html">Request a tailored sample', home)
+        self.assertIn('href="./request-sample.html">View sample report', home)
 
 
 if __name__ == "__main__":
