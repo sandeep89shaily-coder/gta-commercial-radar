@@ -65,7 +65,9 @@ def directory(page):
 
 def test_home(page):
     goto(page, "/")
-    expect(page.locator("h1")).to_contain_text("Find your next business opportunity")
+    expect(page.locator("h1")).to_contain_text("Ontario’s next business opportunities")
+    expect(page.locator("#lc-home-recent")).to_be_visible()
+    expect(page.locator(".lc-home-card").first).to_be_visible()
     expect(page.locator(".home-research-stats")).to_be_visible()
     expect(page.locator(".customer-routes a")).to_have_count(4)
     expect(page.locator(".customer-routes a[href='./organizations.html']")).to_be_visible()
