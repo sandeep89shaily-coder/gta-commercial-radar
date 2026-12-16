@@ -716,6 +716,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
       <p id="lc-watch-status" role="status" aria-live="polite"></p></div>
       <div id="lc-map-wrap" hidden><div id="lc-map" aria-label="Map of project briefs" role="region"></div><p id="lc-map-note" role="status"></p></div>
       <p id="lc-empty" hidden>No projects match these filters.</p>
+      <p id="lc-display-count" class="lc-note" role="status" hidden></p>
       <noscript><p>All projects are listed below. Enable JavaScript to use filters and the map.</p></noscript>'''
     def card(r):
         v,basis = lifecycle_value(r)
@@ -770,7 +771,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
                 f'<h3>{esc(r["name"])}</h3><p class="lc-location">{esc(r["location"])}</p>'
                 '<p class="lc-note">Project identity, current status and commercial details await publication review.</p>'
                 '<details><summary>Tracking details</summary><p>This entry is part of the research register. No verified milestone, investment, contact or live procurement package is asserted here. A published brief may exist separately until identities are reconciled.</p></details></article>')
-    return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + "".join(dossier_card(r) for r in standalone_dossiers) + "".join(tracking_card(r) for r in tracking) + '</div></section><script defer src="/lifecycle-dashboard.js?v=20261215-market-value-depth"></script>'
+    return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + "".join(dossier_card(r) for r in standalone_dossiers) + "".join(tracking_card(r) for r in tracking) + '</div><div class="lc-load-controls" id="lc-load-controls" hidden><button id="lc-load-more" type="button">Show more projects</button><a href="#lc-count">Back to filters</a></div></section><script defer src="/lifecycle-dashboard.js?v=20261215-incremental-display"></script>'
 
 
 def generate(out, today=None):
