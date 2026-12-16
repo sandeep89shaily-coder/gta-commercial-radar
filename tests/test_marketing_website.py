@@ -86,7 +86,9 @@ class WebsiteTests(unittest.TestCase):
 
     def test_no_fake_live_leads_or_success_claim(self):
         text = (ROOT / "index.html").read_text(encoding="utf-8")
-        self.assertIn("Not a depiction of verified live opportunities", text)
+        self.assertIn("These are research snapshots, not confirmed open orders.", text)
+        self.assertNotIn("SIMULATED VIEW", text)
+        self.assertNotIn("NOT A REAL PROJECT", text)
         self.assertIn("Source coverage is not uniform", text)
         self.assertIn("does not automatically store your address", text)
         js = (ROOT / "app.js").read_text(encoding="utf-8")
@@ -121,21 +123,21 @@ class WebsiteTests(unittest.TestCase):
 
     def test_hero_explains_customer_product_in_plain_language(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
-        self.assertIn("Know what's being planned.", html)
-        self.assertIn("See what comes next.", html)
-        self.assertIn("instead of sending you a pile of permits", html.lower())
+        self.assertIn("Find your next business opportunity earlier", html)
+        self.assertIn("who is investing, what they may need and how to follow up", html)
         self.assertIn('id="report"', html)
-        self.assertIn("See an example report", html)
-        self.assertIn("Purchasing / open bids", html)
-        self.assertIn("Not confirmed", html)
+        self.assertIn("View free sample and CSV downloads", html)
+        self.assertIn("not confirmed open orders", html)
 
-    def test_example_report_is_unambiguously_fictional(self):
+    def test_homepage_examples_are_real_and_source_dated(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
-        self.assertIn("NOT A REAL PROJECT", html)
-        self.assertIn("Illustrative Ontario location", html)
-        self.assertIn("Not a depiction of verified live opportunities", html)
-        self.assertNotIn("16 municipalities", html)
-        self.assertNotIn("RESEARCH WORKSPACE", html)
+        for name in ("Algoma Steel", "Craighurst Crossing", "GFG Resources", "DECEMBER 15, 2026",
+                     "Potential CAD 1.7B investment", "Up to CAD 30.85M federal contribution",
+                     "CAD 6.5M planned exploration budget", "Original government source", "Original issuer announcement"):
+            self.assertIn(name, html)
+        for stale in ("NOT A REAL PROJECT", "Illustrative Ontario location", "SIMULATED VIEW", "DEMO FORMAT",
+                      "16 municipalities", "RESEARCH WORKSPACE"):
+            self.assertNotIn(stale, html)
 
     def test_simple_navigation_describes_delivery_and_sample(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")

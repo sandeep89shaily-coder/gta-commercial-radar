@@ -32,10 +32,13 @@ class PremiumSiteTests(unittest.TestCase):
         parsed = Capture()
         parsed.feed(text)
         self.assertIn("./premium.css", parsed.assets)
-        self.assertIn("radar-console-map", text)
-        self.assertIn("SIMULATED VIEW", text)
-        self.assertIn("NOT A REAL PROJECT", text)
-        self.assertIn("Not a depiction of verified live opportunities", text)
+        self.assertIn("real-research-grid", text)
+        self.assertIn("DECEMBER 15, 2026", text)
+        self.assertIn("not confirmed open orders", text)
+        for name in ("Algoma Steel", "Craighurst Crossing", "GFG Resources"):
+            self.assertIn(name, text)
+        for removed in ("radar-console-map", "SIMULATED VIEW", "NOT A REAL PROJECT"):
+            self.assertNotIn(removed, text)
         self.assertIn("./opportunities.html", text)
         self.assertTrue(all((SITE / x).is_file() for x in parsed.assets))
 
