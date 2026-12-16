@@ -116,6 +116,9 @@ PROJECT_SEARCH_COPY = {
     "cities/thunder-bay.html": (
         "Thunder Bay Bids and Tenders — Construction & Industrial Projects",
         "Browse selected Thunder Bay municipal tenders, infrastructure and industrial project research. Check original issuer notices for deadlines and eligibility."),
+    "industries/roads-bridges.html": (
+        "Ontario Road Rehabilitation & Bridge Construction Tenders",
+        "Research Ontario road rehabilitation, paving and bridge projects for contractors. Compare dated tenders, prequalifications and awarded work; verify issuer status."),
     "industries/battery-storage.html": (
         "Ontario Battery Storage Projects — Grid-Scale BESS Research",
         "Track Ontario battery energy storage projects, documented capacity, grid connections and construction milestones. Supplier awards and open bids require verification."),
@@ -238,6 +241,10 @@ def mining_research(current, historical):
 def specialist_supplier_context(key):
     """Editorial qualification guidance, with links to existing sector hubs."""
     details = {
+        "roads-bridges": (
+            "Road rehabilitation contractors in Ontario: qualifying opportunities",
+            "For road rehabilitation and bridge work, confirm whether the notice is a public tender, an invitation restricted to prequalified contractors, an awarded project or a construction progress update. Review roadway limits, pavement and drainage scope, traffic management, bonding and eligibility in the issuer documents. Potential subcontracting must be verified with the prime contractor; a project update is not an invitation to bid.",
+            ("watermain-construction", "stormwater-drainage", "construction")),
         "pumping-stations": (
             "Pump, motor, drive and controls packages",
             "For a Canadian pumping station upgrade, check the equipment schedules and contract divisions to determine who supplies the drive package: the owner, prime contractor, pump vendor or electrical integrator. Confirm design duty, motor power, controls, redundancy, bypass and commissioning requirements. A permit does not establish a new equipment order.",
