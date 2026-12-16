@@ -231,11 +231,15 @@ class PublicOpportunityWebsite(unittest.TestCase):
         self.assertIn("opportunity-map-overrides.json", script)
         self.assertIn('override.expected_address !== item.address', script)
         self.assertIn('override.map_precision === "unmapped"', script)
+        self.assertIn('["address", "site_vicinity", "municipality"].includes(override.map_precision)', script)
         overrides = json.loads((ROOT / "data" / "opportunity-map-overrides.json").read_text())
         self.assertGreaterEqual(len(overrides["records"]), 15)
         for v in overrides["records"].values():
             self.assertTrue(v["expected_address"] and v["expected_city"] and v["map_note"])
-            self.assertIn(v["map_precision"], ("address", "site_vicinity", "unmapped"))
+            self.assertIn(v["map_precision"], ("address", "site_vicinity", "municipality", "unmapped"))
+            if v["map_precision"] == "municipality":
+                self.assertIn("not a verified worksite", v["map_note"])
+                self.assertIn("geonames.nrcan.gc.ca", v["map_source_url"])
             if v["map_precision"] == "unmapped":
                 self.assertNotIn("map_latitude", v)
                 self.assertNotIn("map_longitude", v)

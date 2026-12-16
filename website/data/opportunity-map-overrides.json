@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-06",
+  "updated_on": "2026-12-16",
   "coordinate_system": "WGS84 latitude/longitude",
   "records": {
     "ontario-ero:026-1248": {
@@ -322,6 +322,496 @@
       "map_source_url": "https://mapcarta.com/N383433075",
       "expected_address": "Bravo, Assembly Park, South Vaughan Metropolitan Centre",
       "expected_city": "Vaughan"
+    },
+    "dpcdsb-tender:t-2026-86": {
+      "map_latitude": 43.58566,
+      "map_longitude": -79.65711,
+      "map_precision": "municipality",
+      "map_note": "Official Mississauga municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FEAKO",
+      "expected_address": "St. Paul Catholic Secondary School, Mississauga",
+      "expected_city": "Mississauga"
+    },
+    "tdsb-tender:pj27-106p": {
+      "map_latitude": 43.7417,
+      "map_longitude": -79.3733,
+      "map_precision": "municipality",
+      "map_note": "Official Toronto municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FEUZB",
+      "expected_address": "Marc Garneau Collegiate Institute, Room 122, Toronto",
+      "expected_city": "Toronto"
+    },
+    "ontario-tender:tender_22336": {
+      "map_latitude": 46.2852778,
+      "map_longitude": -83.3691666,
+      "map_precision": "municipality",
+      "map_note": "Official Huron Shores municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FEVEC",
+      "expected_address": "Shaw Lake, approximately 11 km north of Thessalon, Algoma District",
+      "expected_city": "Huron Shores"
+    },
+    "tdsb-tender:dj27-103t": {
+      "map_latitude": 43.7417,
+      "map_longitude": -79.3733,
+      "map_precision": "municipality",
+      "map_note": "Official Toronto municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FEUZB",
+      "expected_address": "Ionview Public School, Toronto",
+      "expected_city": "Toronto"
+    },
+    "leamington-tender:rec-92-2026": {
+      "map_latitude": 42.09535,
+      "map_longitude": -82.55906,
+      "map_precision": "municipality",
+      "map_note": "Official Leamington municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FEVJN",
+      "expected_address": "Leamington Municipal Building, Ontario",
+      "expected_city": "Leamington"
+    },
+    "canadabuys:WS5984222761-Doc5984376422": {
+      "map_latitude": 44.2347222,
+      "map_longitude": -76.5108334,
+      "map_precision": "municipality",
+      "map_note": "Official Kingston municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FBUUF",
+      "expected_address": "Henry Traill Centre, Kingston, Ontario",
+      "expected_city": "Kingston"
+    },
+    "quintewest-tender:26-47": {
+      "map_latitude": 44.1963888,
+      "map_longitude": -77.5819445,
+      "map_precision": "municipality",
+      "map_note": "Official Quinte West municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FEUSX",
+      "expected_address": "Municipal recreation facility; delivery location in bid documents",
+      "expected_city": "Quinte West"
+    },
+    "ajax-tender:nrfp26132": {
+      "map_latitude": 43.85821,
+      "map_longitude": -79.03635,
+      "map_precision": "municipality",
+      "map_note": "Official Ajax municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FACAG",
+      "expected_address": "Town facilities; service locations specified in bid package",
+      "expected_city": "Ajax"
+    },
+    "cdsb-tender:rfq-housing-2026-01": {
+      "map_latitude": 51.334167,
+      "map_longitude": -80.721111,
+      "map_precision": "municipality",
+      "map_note": "Official Moosonee municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FEVNX",
+      "expected_address": "Moosonee local housing corporation",
+      "expected_city": "Moosonee"
+    },
+    "newmarket-tender:rfp-2026-201": {
+      "map_latitude": 44.05794,
+      "map_longitude": -79.45835,
+      "map_precision": "municipality",
+      "map_note": "Official Newmarket municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FDGED",
+      "expected_address": "Municipal locations in bid documents",
+      "expected_city": "Newmarket"
+    },
+    "burlington-tender:rft-26-343": {
+      "map_latitude": 43.37006,
+      "map_longitude": -79.81403,
+      "map_precision": "municipality",
+      "map_note": "Official Burlington municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FAMXK",
+      "expected_address": "Municipal building and property locations",
+      "expected_city": "Burlington"
+    },
+    "brampton-tender:t2026-294": {
+      "map_latitude": 43.6883334,
+      "map_longitude": -79.7608333,
+      "map_precision": "municipality",
+      "map_note": "Official Brampton municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FALIF",
+      "expected_address": "City fire services; exact delivery sites in tender",
+      "expected_city": "Brampton"
+    },
+    "mpac-tender:rfp-1354-2026": {
+      "map_latitude": 43.90688,
+      "map_longitude": -79.13097,
+      "map_precision": "municipality",
+      "map_note": "Official Pickering municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FAASQ",
+      "expected_address": "1340 Pickering Parkway",
+      "expected_city": "Pickering"
+    },
+    "mississauga-tender:prc005633": {
+      "map_latitude": 43.58566,
+      "map_longitude": -79.65711,
+      "map_precision": "municipality",
+      "map_note": "Official Mississauga municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FEAKO",
+      "expected_address": "2167 Royal Windsor Drive",
+      "expected_city": "Mississauga"
+    },
+    "markham-tender:228-q-26": {
+      "map_latitude": 43.87653,
+      "map_longitude": -79.2634,
+      "map_precision": "municipality",
+      "map_note": "Official Markham municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FDNFZ",
+      "expected_address": "Various city sewage pumping stations",
+      "expected_city": "Markham"
+    },
+    "mississauga-tender:prc005423": {
+      "map_latitude": 43.58566,
+      "map_longitude": -79.65711,
+      "map_precision": "municipality",
+      "map_note": "Official Mississauga municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FEAKO",
+      "expected_address": "City locations defined in scope appendix",
+      "expected_city": "Mississauga"
+    },
+    "onitconstruction-tender:on2026-lrfthm": {
+      "map_latitude": 43.242778,
+      "map_longitude": -79.989444,
+      "map_precision": "municipality",
+      "map_note": "Official Hamilton municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FEVNS",
+      "expected_address": "922 Main Street East",
+      "expected_city": "Hamilton"
+    },
+    "onitconstruction-tender:on2026-lrftag": {
+      "map_latitude": 43.242778,
+      "map_longitude": -79.989444,
+      "map_precision": "municipality",
+      "map_note": "Official Hamilton municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FEVNS",
+      "expected_address": "922 Main Street East",
+      "expected_city": "Hamilton"
+    },
+    "dcdsb-tender:t27-04": {
+      "map_latitude": 43.85821,
+      "map_longitude": -79.03635,
+      "map_precision": "municipality",
+      "map_note": "Official Ajax municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FACAG",
+      "expected_address": "Archbishop Denis O'Connor Catholic High School",
+      "expected_city": "Ajax"
+    },
+    "brantford-tender:2026-110": {
+      "map_latitude": 43.1569444,
+      "map_longitude": -80.2575,
+      "map_precision": "municipality",
+      "map_note": "Official Brantford municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FALJI",
+      "expected_address": "169 Charing Cross Street, Brantford",
+      "expected_city": "Brantford"
+    },
+    "oakville-tender:rfp-55-2026": {
+      "map_latitude": 43.45649,
+      "map_longitude": -79.71378,
+      "map_precision": "municipality",
+      "map_note": "Official Oakville municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FCGKZ",
+      "expected_address": "Various municipal departments, Oakville",
+      "expected_city": "Oakville"
+    },
+    "york-tender:rftc-4136-26-27-100": {
+      "map_latitude": 43.87653,
+      "map_longitude": -79.2634,
+      "map_precision": "municipality",
+      "map_note": "Official Markham municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FDNFZ",
+      "expected_address": "Warden Avenue from Major Mackenzie Drive to Elgin Mills Road",
+      "expected_city": "Markham"
+    },
+    "timmins-tender:1332": {
+      "map_latitude": 48.47153,
+      "map_longitude": -81.33132,
+      "map_precision": "municipality",
+      "map_note": "Official Timmins municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FCWMG",
+      "expected_address": "City supply locations in bid documents",
+      "expected_city": "Timmins"
+    },
+    "thecounty-tender:ini-0115-26": {
+      "map_latitude": 44.0061111,
+      "map_longitude": -77.1436111,
+      "map_precision": "municipality",
+      "map_note": "Official Picton municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FDGEI",
+      "expected_address": "Barker Street: Downes Avenue to Johnson Street; Bowery Street: Barker to King Street",
+      "expected_city": "Picton"
+    },
+    "durham-tender:d2026-08": {
+      "map_latitude": 43.9947222,
+      "map_longitude": -78.675,
+      "map_precision": "municipality",
+      "map_note": "Official Clarington municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FEUFQ",
+      "expected_address": "Port Darlington Water Pollution Control Plant",
+      "expected_city": "Clarington"
+    },
+    "regionofwaterloo-tender:p2026-24": {
+      "map_latitude": 43.397222,
+      "map_longitude": -80.311389,
+      "map_precision": "municipality",
+      "map_note": "Official Cambridge municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FANXK",
+      "expected_address": "Galt WWTP, 230 Water Street South",
+      "expected_city": "Cambridge"
+    },
+    "vaughan-tender:t26-419": {
+      "map_latitude": 43.85281,
+      "map_longitude": -79.5354,
+      "map_precision": "municipality",
+      "map_note": "Official Vaughan municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FCZRF",
+      "expected_address": "Garnet A. Williams facility",
+      "expected_city": "Vaughan"
+    },
+    "thunderbay-tender:006-2026-kgs": {
+      "map_latitude": 48.4013889,
+      "map_longitude": -89.2677778,
+      "map_precision": "municipality",
+      "map_note": "Official Thunder Bay municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FCWFX",
+      "expected_address": "Balmoral Police Station",
+      "expected_city": "Thunder Bay"
+    },
+    "brampton-tender:rfp2026-287": {
+      "map_latitude": 43.6883334,
+      "map_longitude": -79.7608333,
+      "map_precision": "municipality",
+      "map_note": "Official Brampton municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FALIF",
+      "expected_address": "Municipal facilities; sites specified in documents",
+      "expected_city": "Brampton"
+    },
+    "kawartha-lakes-tender:2026-115-rfhsq": {
+      "map_latitude": 44.58758,
+      "map_longitude": -78.8321,
+      "map_precision": "municipality",
+      "map_note": "Official Kawartha Lakes municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FEVMU",
+      "expected_address": "Lindsay Ops Landfill",
+      "expected_city": "Kawartha Lakes"
+    },
+    "centre-wellington-tender:rfsq-05-26-refresh-2027": {
+      "map_latitude": 43.7347223,
+      "map_longitude": -80.3897223,
+      "map_precision": "municipality",
+      "map_note": "Official Centre Wellington municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FEUXG",
+      "expected_address": "Multiple municipal sites",
+      "expected_city": "Centre Wellington"
+    },
+    "waterloo-tender:t2026-189": {
+      "map_latitude": 43.397222,
+      "map_longitude": -80.311389,
+      "map_precision": "municipality",
+      "map_note": "Official Cambridge municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FANXK",
+      "expected_address": "266 St Andrews Street, Cambridge, Ontario",
+      "expected_city": "Cambridge"
+    },
+    "tdsb-tender:pj27-099p": {
+      "map_latitude": 43.7417,
+      "map_longitude": -79.3733,
+      "map_precision": "municipality",
+      "map_note": "Official Toronto municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FEUZB",
+      "expected_address": "Northern Secondary School, Toronto",
+      "expected_city": "Toronto"
+    },
+    "tbm:thornbury-wwtp-outfall": {
+      "map_latitude": 44.5597222,
+      "map_longitude": -80.455,
+      "map_precision": "municipality",
+      "map_note": "Official Thornbury municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FCVZO",
+      "expected_address": "Thornbury wastewater treatment plant outfall",
+      "expected_city": "Thornbury"
+    },
+    "shelburne:wpcp-expansion": {
+      "map_latitude": 44.0763889,
+      "map_longitude": -80.2044445,
+      "map_precision": "municipality",
+      "map_note": "Official Shelburne municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FDJFL",
+      "expected_address": "Town water pollution control plant; facility street address not verified",
+      "expected_city": "Shelburne"
+    },
+    "forager:2075-mcnicoll-pacific-industrial": {
+      "map_latitude": 43.7417,
+      "map_longitude": -79.3733,
+      "map_precision": "municipality",
+      "map_note": "Official Toronto municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FEUZB",
+      "expected_address": "2075 McNicoll Avenue, Scarborough",
+      "expected_city": "Toronto"
+    },
+    "toronto-planning:26-206718-ste-11-oz": {
+      "map_latitude": 43.7417,
+      "map_longitude": -79.3733,
+      "map_precision": "municipality",
+      "map_note": "Official Toronto municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FEUZB",
+      "expected_address": "309 and 311 Augusta Avenue",
+      "expected_city": "Toronto"
+    },
+    "toronto-planning:26-160909-ste-09-oz": {
+      "map_latitude": 43.7417,
+      "map_longitude": -79.3733,
+      "map_precision": "municipality",
+      "map_note": "Official Toronto municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FEUZB",
+      "expected_address": "224–258 Wallace Avenue and 80–90 Ward Street",
+      "expected_city": "Toronto"
+    },
+    "stc-planning:26-106602-op": {
+      "map_latitude": 43.16544,
+      "map_longitude": -79.2533,
+      "map_precision": "municipality",
+      "map_note": "Official St. Catharines municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FDJFN",
+      "expected_address": "109 St. Paul Crescent",
+      "expected_city": "St. Catharines"
+    },
+    "stc-planning:26-112777-op": {
+      "map_latitude": 43.16544,
+      "map_longitude": -79.2533,
+      "map_precision": "municipality",
+      "map_note": "Official St. Catharines municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FDJFN",
+      "expected_address": "8 Gale Crescent",
+      "expected_city": "St. Catharines"
+    },
+    "stc-planning:25-113482-op": {
+      "map_latitude": 43.16544,
+      "map_longitude": -79.2533,
+      "map_precision": "municipality",
+      "map_note": "Official St. Catharines municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FDJFN",
+      "expected_address": "1262–1290 Fourth Avenue",
+      "expected_city": "St. Catharines"
+    },
+    "lifecycle:LC-144": {
+      "map_latitude": 43.9113889,
+      "map_longitude": -78.6875,
+      "map_precision": "municipality",
+      "map_note": "Official Bowmanville municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FDGDW",
+      "expected_address": "Existing Bowmanville Hospital site",
+      "expected_city": "Bowmanville"
+    },
+    "linamar:2026-12-15-myant-partnership": {
+      "map_latitude": 43.53571,
+      "map_longitude": -80.229,
+      "map_precision": "municipality",
+      "map_note": "Official Guelph municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FBKKK",
+      "expected_address": "Linamar Guelph Innovation Hub; exact production building address not verified",
+      "expected_city": "Guelph"
+    },
+    "ero:026-1152": {
+      "map_latitude": 43.45649,
+      "map_longitude": -79.71378,
+      "map_precision": "municipality",
+      "map_note": "Official Oakville municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FCGKZ",
+      "expected_address": "2714 Bristol Circle, Oakville, Ontario",
+      "expected_city": "Oakville"
+    },
+    "lifecycle:LC-191": {
+      "map_latitude": 48.53682,
+      "map_longitude": -80.46485,
+      "map_precision": "municipality",
+      "map_note": "Official Matheson municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FCDZF",
+      "expected_address": "Fenn-Gib project, Timmins region, Ontario",
+      "expected_city": "Matheson"
+    },
+    "lifecycle:LC-018": {
+      "map_latitude": 47.4936111,
+      "map_longitude": -79.7152778,
+      "map_precision": "municipality",
+      "map_note": "Official Temiskaming Shores municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FETFQ",
+      "expected_address": "Existing Ontario refinery site",
+      "expected_city": "Temiskaming Shores"
+    },
+    "invest-ontario:sonele-markham-expansion": {
+      "map_latitude": 43.87653,
+      "map_longitude": -79.2634,
+      "map_precision": "municipality",
+      "map_note": "Official Markham municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FDNFZ",
+      "expected_address": "2751 John Street (corporate contact address; expansion footprint to confirm)",
+      "expected_city": "Markham"
+    },
+    "halton-mcea:w3558a": {
+      "map_latitude": 43.37006,
+      "map_longitude": -79.81403,
+      "map_precision": "municipality",
+      "map_note": "Official Burlington municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FAMXK",
+      "expected_address": "North Aldershot; alternative sites under study",
+      "expected_city": "Burlington"
+    },
+    "ero:026-1144": {
+      "map_latitude": 42.99712,
+      "map_longitude": -79.22497,
+      "map_precision": "municipality",
+      "map_note": "Official Welland municipality/community reference point; not a verified worksite or delivery address. Check the source for the actual location.",
+      "map_source_name": "Natural Resources Canada — Canadian Geographical Names Database",
+      "map_source_url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=FDOAX",
+      "expected_address": "432 and 476 Ridge Road and adjacent unopened Strawn Road allowance",
+      "expected_city": "Welland"
     }
   }
 }
