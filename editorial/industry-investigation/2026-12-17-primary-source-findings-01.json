@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-17",
+  "status": "primary-source investigation underway; NOT final dossiers",
+  "records": [
+    {
+      "id": "LC-073",
+      "company": "VueReal",
+      "location": "Waterloo, Ontario",
+      "industry": "Semiconductor and microLED manufacturing",
+      "confirmed": [
+        {
+          "fact": "2026 federal project backgrounder identifies expansion of Waterloo facility and specialized production equipment; project value CAD 2,385,000 and federal contribution CAD 750,000.",
+          "url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html"
+        },
+        {
+          "fact": "2025 NRC grant record for custom microLED production line, value CAD 2,936,623.54, agreement ending 2026-12-31.",
+          "url": "https://search.open.canada.ca/grants/record/nrc-cnrc%2C172-2024-2025-Q4-1029642%2Ccurrent"
+        },
+        {
+          "fact": "Company announced doubling manufacturing space in July 2024.",
+          "url": "https://vuereal.com/news/vuereal-scales-microsolid-printing-doubles-production-facility-strengthens-leadership-for-automotive-and-consumer-innovation/"
+        }
+      ],
+      "possible_opportunities_not_confirmed": [
+        "specialized production equipment integration",
+        "clean manufacturing utilities and facility services"
+      ],
+      "unresolved": [
+        "Is 2026 expansion still procuring?",
+        "specific purchasing contact",
+        "site permits, vendor packages and equipment suppliers",
+        "relationship among separate grant-funded projects"
+      ]
+    },
+    {
+      "id": "LC-076",
+      "company": "Walters Inc.",
+      "location": "Princeton / Hamilton, Ontario",
+      "industry": "Structural steel fabrication",
+      "confirmed": [
+        {
+          "fact": "2026 federal backgrounder lists CAD 2,872,000 facility upgrade project and CAD 700,000 contribution.",
+          "url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html"
+        },
+        {
+          "fact": "Company history reports 2025 investments in Hamilton Dartnall Detail Plant and Princeton Coatings Facility.",
+          "url": "https://www.waltersgroupinc.com/about/history/"
+        },
+        {
+          "fact": "Corporate contact phone (905) 388-7111 and info@waltersinc.com; this is general contact, not verified procurement contact.",
+          "url": "https://www.waltersgroupinc.com/about/contact-us/"
+        }
+      ],
+      "possible_opportunities_not_confirmed": [
+        "coatings and fabrication equipment",
+        "plant utilities and maintenance"
+      ],
+      "unresolved": [
+        "Are 2025 and 2026 projects separate phases?",
+        "current purchasing stage",
+        "named procurement decision maker",
+        "municipal permits and equipment orders"
+      ]
+    }
+  ]
+}
