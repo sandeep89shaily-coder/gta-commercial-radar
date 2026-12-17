@@ -1,0 +1,669 @@
+{
+  "date": "2026-12-17",
+  "archive": "GTA_RADAR_RESULTS_2026-12-17_085525.zip",
+  "review": "Municipal source records extracted from user's collector snapshot; public contact and independent corroboration from web; issuer alerts recorded as public solicitation metadata only. No direct notice status or purchasing authority inferred. Source snapshots are not certified live responses.",
+  "records": [
+    {
+      "id": "toronto-active-permit:26-283255",
+      "source_review": {
+        "archive": {
+          "project_id": "toronto_active_building_permits:26 283255",
+          "city": "Toronto",
+          "address": "200 ELIZABETH ST M5G",
+          "source_keys": "26 283255 BLD|00 | 26 283255 PLB|00 | 26 283255 HVA|00",
+          "date": "2026-12-15",
+          "status": "Not Started",
+          "description": "Interior Alterations To prepare for the install of ups (uniteruptible power supply) for 2 existing imaging suites.  Each existing suite contains CT and Angiography equipment.  Also includes the relocation of an office, kitchenette and storage space. Hospital Hospital",
+          "exact": [],
+          "site_review": [],
+          "source_url": "",
+          "observation": "FIRST_OBSERVED"
+        },
+        "additional_source": "https://www.uhn.ca/corporate/Directions/Pages/directions_TGH.aspx",
+        "contact_source": "https://www.uhn.ca/corporate/AboutUHN/Business_with_UHN/pages/default.aspx",
+        "limitation": "Uploaded municipal source-key record reviewed; exact public link provided, direct live status not established. Independent site/organization evidence establishes only the facts stated. No open buying package."
+      },
+      "published_facts": {
+        "lane": "commercial_development",
+        "approved_for_publication": true,
+        "rights_checked": true,
+        "source_checked": true,
+        "first_publication_verified": false,
+        "buyer_verified": false,
+        "open_supplier_package_verified": false,
+        "first_seen": "2026-12-17",
+        "id": "toronto-active-permit:26-283255",
+        "title": "UHN Toronto General Hospital — imaging-suite UPS preparation",
+        "company": "University Health Network (site operator)",
+        "address": "200 Elizabeth Street, Toronto",
+        "city": "Toronto",
+        "source_project_id": "26 283255 BLD|00 | 26 283255 PLB|00 | 26 283255 HVA|00",
+        "source_date": "2026-12-15",
+        "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A%5B%2226%20283255%20BLD%22%2C%2226%20283255%20PLB%22%2C%2226%20283255%20HVA%22%5D%7D&limit=20",
+        "date_basis": "Municipal source record date in December 17 collector; not an independently verified issue or publication date.",
+        "stage": "Not Started — December 17 collector snapshot; current live status not independently rechecked",
+        "scope": "Power-system preparation for two imaging suites with CT and angiography equipment; associated office, kitchenette and storage relocation. The uploaded municipal source lists Not Started. UPS supplier, rating, contractor and schedule unknown.",
+        "public_contact": "UHN purchasing: purchasing@uhn.ca; procurement opportunities via Biddingo.",
+        "contact_source_url": "https://www.uhn.ca/corporate/AboutUHN/Business_with_UHN/pages/default.aspx",
+        "supplier_follow_up": "Ask facilities engineering and procurement whether UPS supply, installation, electrical integration and commissioning are already assigned.",
+        "procurement_value_status": "Project monitoring signal only; no open supplier package, purchasing officer, award or confirmed spend verified."
+      }
+    },
+    {
+      "id": "toronto-active-permit:26-260806",
+      "source_review": {
+        "archive": {
+          "project_id": "toronto_active_building_permits:26 260806",
+          "city": "Toronto",
+          "address": "101 HUMBER COLLEGE BLVD M9V",
+          "source_keys": "26 260806 HVA|00 | 26 260806 BLD|00 | 26 260806 PLB|00",
+          "date": "2026-12-15",
+          "status": "Permit Issued",
+          "description": "Interior Alterations Proposed interior fit-out of an existing shelled hospital space to create three critical care unit patient rooms and a charting alcove, including associated architectural, mechanical, electrical, medical gas, equipment, and life safety work. No structural modifications proposed. Hospital Hospital",
+          "exact": [],
+          "site_review": [],
+          "source_url": "",
+          "observation": "RECORD_CHANGED"
+        },
+        "additional_source": "https://www.centralwesthealthline.ca/displayService.aspx?id=200301",
+        "contact_source": "https://www.williamoslerhs.ca/who-we-are/business-development-and-partnership-opportunities/",
+        "limitation": "Uploaded municipal source-key record reviewed; exact public link provided, direct live status not established. Independent site/organization evidence establishes only the facts stated. No open buying package."
+      },
+      "published_facts": {
+        "lane": "commercial_development",
+        "approved_for_publication": true,
+        "rights_checked": true,
+        "source_checked": true,
+        "first_publication_verified": false,
+        "buyer_verified": false,
+        "open_supplier_package_verified": false,
+        "first_seen": "2026-12-17",
+        "id": "toronto-active-permit:26-260806",
+        "title": "Etobicoke General Hospital — critical-care fit-out",
+        "company": "William Osler Health System (site operator)",
+        "address": "101 Humber College Boulevard, Toronto",
+        "city": "Toronto",
+        "source_project_id": "26 260806 HVA|00 | 26 260806 BLD|00 | 26 260806 PLB|00",
+        "source_date": "2026-12-15",
+        "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A%5B%2226%20260806%20HVA%22%2C%2226%20260806%20BLD%22%2C%2226%20260806%20PLB%22%5D%7D&limit=20",
+        "date_basis": "Municipal source record date in December 17 collector; not an independently verified issue or publication date.",
+        "stage": "Permit Issued — December 17 collector snapshot; current live status not independently rechecked",
+        "scope": "Municipal collector identifies fit-out of existing hospital shell space for three critical-care rooms, charting area, mechanical, electrical, medical gas and life-safety work. Permit listed issued; remaining work and award status unknown.",
+        "public_contact": "Osler procurement opportunities on Biddingo; primary partner Shared Services West; general partnership enquiry bus.dev@williamoslerhs.ca.",
+        "contact_source_url": "https://www.williamoslerhs.ca/who-we-are/business-development-and-partnership-opportunities/",
+        "supplier_follow_up": "Qualify remaining medical gas, HVAC, electrical, monitoring and installation scope against the prime contractor and hospital procurement process.",
+        "procurement_value_status": "Project monitoring signal only; no open supplier package, purchasing officer, award or confirmed spend verified."
+      }
+    },
+    {
+      "id": "toronto-active-permit:26-283555",
+      "source_review": {
+        "archive": {
+          "project_id": "toronto_active_building_permits:26 283555",
+          "city": "Toronto",
+          "address": "130 KING ST W",
+          "source_keys": "26 283555 MSA|00",
+          "date": "2026-12-15",
+          "status": "Not Started",
+          "description": "HVAC: Groups  D & E Proposal for new mechanical / HVAC  work. See also 26-281159 FSU 00 FS for sprinkler work. Office Office",
+          "exact": [],
+          "site_review": [],
+          "source_url": "",
+          "observation": "FIRST_OBSERVED"
+        },
+        "additional_source": "https://fcpex.ca/building-info",
+        "contact_source": "https://fcpex.ca/building-info",
+        "limitation": "Uploaded municipal source-key record reviewed; exact public link provided, direct live status not established. Independent site/organization evidence establishes only the facts stated. No open buying package."
+      },
+      "published_facts": {
+        "lane": "commercial_development",
+        "approved_for_publication": true,
+        "rights_checked": true,
+        "source_checked": true,
+        "first_publication_verified": false,
+        "buyer_verified": false,
+        "open_supplier_package_verified": false,
+        "first_seen": "2026-12-17",
+        "id": "toronto-active-permit:26-283555",
+        "title": "Exchange Tower — mechanical and HVAC works",
+        "company": "Exchange Tower / CBRE management office (site contact)",
+        "address": "130 King Street West, Toronto",
+        "city": "Toronto",
+        "source_project_id": "26 283555 MSA|00",
+        "source_date": "2026-12-15",
+        "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A%5B%2226%20283555%20MSA%22%5D%7D&limit=20",
+        "date_basis": "Municipal source record date in December 17 collector; not an independently verified issue or publication date.",
+        "stage": "Not Started — December 17 collector snapshot; current live status not independently rechecked",
+        "scope": "Municipal collector reports new HVAC/mechanical permit application and references a separate sprinkler file. Status Not Started. Tenant, project contractor, capacity and order availability unknown.",
+        "public_contact": "Exchange Tower management: 416-864-6210; exchangetower@cbre.com (property management referral, not verified buyer).",
+        "contact_source_url": "https://fcpex.ca/building-info",
+        "supplier_follow_up": "Ask management for fit-out or base-building responsibility and approved contractor. Verify HVAC and sprinkler package status.",
+        "procurement_value_status": "Project monitoring signal only; no open supplier package, purchasing officer, award or confirmed spend verified."
+      }
+    },
+    {
+      "id": "toronto-active-permit:26-239784",
+      "source_review": {
+        "archive": {
+          "project_id": "toronto_active_building_permits:26 239784",
+          "city": "Toronto",
+          "address": "595 MARKHAM ST M6G",
+          "source_keys": "26 239784 BLD|01 | 26 239784 HVA|01",
+          "date": "2026-12-15",
+          "status": "Application Acceptable",
+          "description": "Interior Alterations Rev 01: Revision to permit for revised HVAC distribution and associated fire dampers at fire-rated floor penetrations Retail Store Eating Establishment - Restaurant (Pasta Basta)",
+          "exact": [],
+          "site_review": [],
+          "source_url": "",
+          "observation": "FIRST_OBSERVED"
+        },
+        "additional_source": "https://www.pastabasta.ca/",
+        "contact_source": "https://www.pastabasta.ca/contact-faq",
+        "limitation": "Uploaded municipal source-key record reviewed; exact public link provided, direct live status not established. Independent site/organization evidence establishes only the facts stated. No open buying package."
+      },
+      "published_facts": {
+        "lane": "commercial_development",
+        "approved_for_publication": true,
+        "rights_checked": true,
+        "source_checked": true,
+        "first_publication_verified": false,
+        "buyer_verified": false,
+        "open_supplier_package_verified": false,
+        "first_seen": "2026-12-17",
+        "id": "toronto-active-permit:26-239784",
+        "title": "Pasta Basta — restaurant HVAC and fire-damper revision",
+        "company": "Pasta Basta (site operator)",
+        "address": "595 Markham Street, Toronto",
+        "city": "Toronto",
+        "source_project_id": "26 239784 BLD|01 | 26 239784 HVA|01",
+        "source_date": "2026-12-15",
+        "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A%5B%2226%20239784%20BLD%22%2C%2226%20239784%20HVA%22%5D%7D&limit=20",
+        "date_basis": "Municipal source record date in December 17 collector; not an independently verified issue or publication date.",
+        "stage": "Application Acceptable — December 17 collector snapshot; current live status not independently rechecked",
+        "scope": "Revision 01 in uploaded municipal records covers revised HVAC distribution and fire dampers at rated floor penetrations. Status Application Acceptable. The operator website confirms the address; actual opening and contractor status are unknown.",
+        "public_contact": "ciao@pastabasta.ca (operator enquiry, not a confirmed buyer).",
+        "contact_source_url": "https://www.pastabasta.ca/contact-faq",
+        "supplier_follow_up": "Qualify outstanding HVAC balancing, fire damper, commissioning and restaurant mechanical needs; revision may already be assigned.",
+        "procurement_value_status": "Project monitoring signal only; no open supplier package, purchasing officer, award or confirmed spend verified."
+      }
+    },
+    {
+      "id": "toronto-active-permit:25-108198",
+      "source_review": {
+        "archive": {
+          "project_id": "toronto_active_building_permits:25 108198",
+          "city": "Toronto",
+          "address": "1845 BIRCHMOUNT RD M1P",
+          "source_keys": "25 108198 BLD|00",
+          "date": "2026-12-15",
+          "status": "Permit Issued",
+          "description": "New Building Proposal to construct a new 1 storey industrial shell building.See also 22  222178 ESC 21 SA, 24 100735 MV and 24 113497 ZAP. Vacant Industrial",
+          "exact": [],
+          "site_review": [],
+          "source_url": "",
+          "observation": "RECORD_CHANGED"
+        },
+        "additional_source": "https://www.collierscanada.com/en-ca/properties/premier-industrial-development-for-lease-in-toronto/can-1845-birchmount-road-toronto-on/can2020303",
+        "contact_source": "https://www.1845birchmountroad.com/",
+        "limitation": "Uploaded municipal source-key record reviewed; exact public link provided, direct live status not established. Independent site/organization evidence establishes only the facts stated. No open buying package."
+      },
+      "published_facts": {
+        "lane": "commercial_development",
+        "approved_for_publication": true,
+        "rights_checked": true,
+        "source_checked": true,
+        "first_publication_verified": false,
+        "buyer_verified": false,
+        "open_supplier_package_verified": false,
+        "first_seen": "2026-12-17",
+        "id": "toronto-active-permit:25-108198",
+        "title": "1845 Birchmount Road — industrial warehouse and tenant fixturing",
+        "company": "Secure Capital, Vestcor, Remington Group and Nicola Real Estate (named development team)",
+        "address": "1845 Birchmount Road, Toronto",
+        "city": "Toronto",
+        "source_project_id": "25 108198 BLD|00",
+        "source_date": "2026-12-15",
+        "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A%5B%2225%20108198%20BLD%22%5D%7D&limit=20",
+        "date_basis": "Municipal source record date in December 17 collector; not an independently verified issue or publication date.",
+        "stage": "Permit Issued — December 17 collector snapshot; current live status not independently rechecked",
+        "scope": "Municipal collector lists industrial shell building permit issued. Project website markets 268,598 sq ft, near-term tenant fixturing, 36-ft clear height, 32 truck-level doors, 2 drive-in doors, 3,000 A at 600 V and ESFR. These are building specifications, not purchase orders. November construction update shows envelope in progress; Q4 completion is a target.",
+        "public_contact": "Colliers project leasing referral: Colin Alves, 416-564-2500, colin.alves@colliers.com.",
+        "contact_source_url": "https://www.1845birchmountroad.com/",
+        "supplier_follow_up": "Focus on tenant-specific electrical, racking, dock, automation and fit-out qualification rather than assuming base-building packages are available.",
+        "procurement_value_status": "Project monitoring signal only; no open supplier package, purchasing officer, award or confirmed spend verified.",
+        "project_area_sqft_min": 268598,
+        "project_area_basis": "Total marketed building area per project website; not award scope."
+      }
+    },
+    {
+      "id": "toronto-planning:22-210126-esc-22-sa",
+      "source_review": {
+        "archive": {
+          "project_id": "toronto_development_applications:22210126ESC22SA",
+          "city": "Toronto",
+          "address": "2240 BIRCHMOUNT RD",
+          "source_keys": "22210126ESC22SA",
+          "date": "2026-12-17",
+          "status": "Under Review",
+          "description": "Community planning Demolish the existing 1-storey commercial plaza and replace it with a 10-storey  mixed-use building with 376 square metres of retail, 172 units and two below-grade parking levels totalling 188 vehicular and 140 bicycle parking spaces. Site Plan Approval",
+          "exact": [],
+          "site_review": [],
+          "source_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2722210126ESC22SA%27&outFields=%2A&returnGeometry=false&f=json",
+          "observation": "FIRST_OBSERVED"
+        },
+        "additional_source": "https://secure.toronto.ca/nm/api/individual/notice/7804.do",
+        "contact_source": "https://secure.toronto.ca/nm/api/individual/notice/7533.do",
+        "limitation": "Uploaded municipal source-key record reviewed; exact public link provided, direct live status not established. Independent site/organization evidence establishes only the facts stated. No open buying package."
+      },
+      "published_facts": {
+        "lane": "commercial_development",
+        "approved_for_publication": true,
+        "rights_checked": true,
+        "source_checked": true,
+        "first_publication_verified": false,
+        "buyer_verified": false,
+        "open_supplier_package_verified": false,
+        "first_seen": "2026-12-17",
+        "id": "toronto-planning:22-210126-esc-22-sa",
+        "title": "2240 Birchmount Road — mixed-use redevelopment",
+        "company": "Birchmount Developments LP (applicant)",
+        "address": "2240 Birchmount Road, Toronto",
+        "city": "Toronto",
+        "source_project_id": "22210126ESC22SA",
+        "source_date": "2026-12-17",
+        "source_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2722210126ESC22SA%27&outFields=%2A&returnGeometry=false&f=json",
+        "date_basis": "Municipal source record date in December 17 collector; not an independently verified issue or publication date.",
+        "stage": "Under Review — December 17 collector snapshot; current live status not independently rechecked",
+        "scope": "City Council passed Official Plan and zoning amendments July 30, 2026 for a ten-storey development of 172 residences with approximately 375 m² non-residential space. Uploaded December 17 site-plan file says Under Review; site plan approval, appeal status and construction award not confirmed.",
+        "public_contact": "City planning application enquiries: quote 22 210126 ESC 22 SA; council notice contact RegistrarCC@toronto.ca (not a purchasing contact).",
+        "contact_source_url": "https://secure.toronto.ca/nm/api/individual/notice/7533.do",
+        "supplier_follow_up": "Monitor site plan approval and developer construction management appointment; future building services and commercial fit-out only after procurement qualification.",
+        "procurement_value_status": "Project monitoring signal only; no open supplier package, purchasing officer, award or confirmed spend verified."
+      }
+    },
+    {
+      "id": "toronto-active-permit:26-239200",
+      "source_review": {
+        "archive": {
+          "project_id": "toronto_active_building_permits:26 239200",
+          "city": "Toronto",
+          "address": "161 COMMANDER BLVD M1S",
+          "source_keys": "26 239200 BLD|00",
+          "date": "2026-09-17",
+          "status": "Examiner's Notice Sent",
+          "description": "Interior Alterations Proposed interior alterations to existing industrial cosmetic manufacturing/compounding facility, including modifications to the reflected ceiling plan (RCP), ceiling assemblies, and associated roof work. No change to the existing use or occupancy. Industrial Industrial",
+          "exact": [],
+          "site_review": [],
+          "source_url": "",
+          "observation": "FIRST_OBSERVED"
+        },
+        "additional_source": "https://ero.ontario.ca/notice/026-0353",
+        "contact_source": "https://www.toronto.ca/services-payments/building-construction/building-permit/forms-documents-additional-resources/toronto-building-contact-us/",
+        "limitation": "Uploaded municipal source-key record reviewed; exact public link provided, direct live status not established. Independent site/organization evidence establishes only the facts stated. No open buying package."
+      },
+      "published_facts": {
+        "lane": "commercial_development",
+        "approved_for_publication": true,
+        "rights_checked": true,
+        "source_checked": true,
+        "first_publication_verified": false,
+        "buyer_verified": false,
+        "open_supplier_package_verified": false,
+        "first_seen": "2026-12-17",
+        "id": "toronto-active-permit:26-239200",
+        "title": "Estée Lauder — Scarborough cosmetics manufacturing alterations",
+        "company": "Estée Lauder Cosmetics Ltd. (verified facility operator)",
+        "address": "161 Commander Boulevard, Toronto",
+        "city": "Toronto",
+        "source_project_id": "26 239200 BLD|00",
+        "source_date": "2026-09-17",
+        "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A%5B%2226%20239200%20BLD%22%5D%7D&limit=20",
+        "date_basis": "Municipal source record date in December 17 collector; not an independently verified issue or publication date.",
+        "stage": "Examiner's Notice Sent — December 17 collector snapshot; current live status not independently rechecked",
+        "scope": "Municipal collector identifies alterations to existing cosmetics manufacturing/compounding space, ceiling assemblies and roof work, without occupancy change; examiner notice status. ERO 026-0353 confirms the operator and existing manufacturing site; separate air approval renewal is not this construction permit.",
+        "public_contact": "Toronto Building permit enquiries: 416-397-5330 / bldinquiries@toronto.ca; request referral to facility operator's project engineering team.",
+        "contact_source_url": "https://www.toronto.ca/services-payments/building-construction/building-permit/forms-documents-additional-resources/toronto-building-contact-us/",
+        "supplier_follow_up": "Qualify remaining ceiling, roof, controlled-environment coordination and mechanical work. No new process machinery specifications or buying package verified.",
+        "procurement_value_status": "Project monitoring signal only; no open supplier package, purchasing officer, award or confirmed spend verified."
+      }
+    },
+    {
+      "id": "toronto-active-permit:26-232608",
+      "source_review": {
+        "archive": {
+          "project_id": "toronto_active_building_permits:26 232608",
+          "city": "Toronto",
+          "address": "111 SINNOTT RD M1L",
+          "source_keys": "26 232608 HVA|00 | 26 232608 BLD|00",
+          "date": "2026-12-15",
+          "status": "Permit Issued",
+          "description": "Other(BA) Proposal for the installation of a spray paint booth Industrial Industrial",
+          "exact": [],
+          "site_review": [],
+          "source_url": "",
+          "observation": "RECORD_CHANGED"
+        },
+        "additional_source": null,
+        "contact_source": "https://www.toronto.ca/services-payments/building-construction/building-permit/forms-documents-additional-resources/toronto-building-contact-us/",
+        "limitation": "Uploaded municipal source-key record reviewed; exact public link provided, direct live status not established. Independent site/organization evidence establishes only the facts stated. No open buying package."
+      },
+      "published_facts": {
+        "lane": "commercial_development",
+        "approved_for_publication": true,
+        "rights_checked": true,
+        "source_checked": true,
+        "first_publication_verified": false,
+        "buyer_verified": false,
+        "open_supplier_package_verified": false,
+        "first_seen": "2026-12-17",
+        "id": "toronto-active-permit:26-232608",
+        "title": "111 Sinnott Road — industrial spray booth installation",
+        "company": "Owner / occupant not verified",
+        "address": "111 Sinnott Road, Toronto",
+        "city": "Toronto",
+        "source_project_id": "26 232608 HVA|00 | 26 232608 BLD|00",
+        "source_date": "2026-12-15",
+        "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A%5B%2226%20232608%20HVA%22%2C%2226%20232608%20BLD%22%5D%7D&limit=20",
+        "date_basis": "Municipal source record date in December 17 collector; not an independently verified issue or publication date.",
+        "stage": "Permit Issued — December 17 collector snapshot; current live status not independently rechecked",
+        "scope": "Uploaded Toronto municipal record identifies installation of an industrial spray paint booth with HVAC and building permit files, listed Permit Issued. No confirmed operator, booth model, awarded contractor or installation schedule.",
+        "public_contact": "Toronto Building permit enquiries: 416-397-5330 / bldinquiries@toronto.ca (not procurement).",
+        "contact_source_url": "https://www.toronto.ca/services-payments/building-construction/building-permit/forms-documents-additional-resources/toronto-building-contact-us/",
+        "supplier_follow_up": "Identify site occupant and contractor before approaching for ventilating, exhaust, controls, fire suppression or commissioning; the package may already be awarded.",
+        "procurement_value_status": "Project monitoring signal only; no open supplier package, purchasing officer, award or confirmed spend verified."
+      }
+    },
+    {
+      "id": "canadabuys:cb-378-33439647",
+      "source_review": {
+        "issuer_alert": {
+          "date": "2026-12-17",
+          "solicitation": "601699 - 04",
+          "public_notice": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-378-33439647"
+        },
+        "additional_source": "https://www.awardmatcher.com/bid/rfp-1495-heron-road-site-servicing-contractor-630354",
+        "contact_source": "https://canadabuys.canada.ca/sites/default/files/webform/tender_notice/114398/bch-heron-road-site-servicing-rfp.pdf",
+        "limitation": "Issuer email alert checked against publicly indexed source; original document recovered for Heron. Direct notice not independently retrieved; verify current closing and amendments."
+      },
+      "published_facts": {
+        "lane": "commercial_development",
+        "approved_for_publication": true,
+        "rights_checked": true,
+        "source_checked": true,
+        "first_publication_verified": false,
+        "buyer_verified": false,
+        "open_supplier_package_verified": false,
+        "first_seen": "2026-12-17",
+        "id": "canadabuys:cb-378-33439647",
+        "source_project_id": "601699 - 04",
+        "title": "1495 Heron Road — site servicing, utilities and asphalt",
+        "company": "Canada Lands Company CLC Limited / Build Canada Homes",
+        "city": "Ottawa",
+        "address": "1495 Heron Road, Ottawa",
+        "source_date": "2026-11-23",
+        "date_basis": "Official RFP issued November 23; Dec 17 issuer alert still lists notice. Original Jan 14 deadline conflicts with alert, possible amendment not verified.",
+        "stage": "RFP advertised; confirm amended closing and eligibility",
+        "scope": "Site services, asphalt, hydro and utilities for redevelopment. Original RFP targeted February 2027 agreement and July 30 substantial completion. Original intent-to-submit date Dec 4; verify amendment and eligibility before bidding.",
+        "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-378-33439647",
+        "public_contact": "Alexandra Cleave, Development Manager/RFP Coordinator: acleave@bch-mc.ca. Restricted communication via coordinator.",
+        "contact_source_url": "https://canadabuys.canada.ca/sites/default/files/webform/tender_notice/114398/bch-heron-road-site-servicing-rfp.pdf",
+        "supplier_follow_up": "Obtain current official solicitation, technical documents, mandatory eligibility and latest amendments before responding.",
+        "procurement_value_status": "Issuer alert reports advertised solicitation; direct notice retrieval failed. No confirmed award or separate downstream supplier package."
+      }
+    },
+    {
+      "id": "canadabuys:cb-382-76732828",
+      "source_review": {
+        "issuer_alert": {
+          "date": "2026-12-17",
+          "solicitation": "5P468-26-0006/A",
+          "public_notice": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-382-76732828"
+        },
+        "additional_source": "https://tendercomps.com/tender/cb-382-76732828",
+        "contact_source": "https://canadabuys.canada.ca/en/tender-opportunities?page=%2C1%2C0%2C0&search_filter=20262000",
+        "limitation": "Issuer email alert checked against publicly indexed source; original document recovered for Heron. Direct notice not independently retrieved; verify current closing and amendments."
+      },
+      "published_facts": {
+        "lane": "commercial_development",
+        "approved_for_publication": true,
+        "rights_checked": true,
+        "source_checked": true,
+        "first_publication_verified": false,
+        "buyer_verified": false,
+        "open_supplier_package_verified": false,
+        "first_seen": "2026-12-17",
+        "id": "canadabuys:cb-382-76732828",
+        "source_project_id": "5P468-26-0006/A",
+        "title": "Parks Canada — Ontario parks and historic sites engineering standing offer",
+        "company": "Parks Canada Agency",
+        "city": "Ontario",
+        "address": "National parks and historic sites in Ontario (excluding NCR per alert)",
+        "source_date": "2026-12-16",
+        "date_basis": "CanadaBuys dated public search listing and December 17 issuer alert; time varies in secondary mirrors.",
+        "stage": "Open in December 17 CanadaBuys alert; confirm live tender and addenda",
+        "scope": "Engineering services standing offer for Ontario national parks and historic sites. Standing offer qualification is not a guaranteed call-up or contract award. Public search listing confirms February 4 closing date; secondary listings disagree on exact time.",
+        "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-382-76732828",
+        "public_contact": "Annik Piché listed as contracting contact in secondary notice; use official solicitation instructions, not direct unsolicited bid.",
+        "contact_source_url": "https://canadabuys.canada.ca/en/tender-opportunities?page=%2C1%2C0%2C0&search_filter=20262000",
+        "supplier_follow_up": "Obtain current official solicitation, technical documents, mandatory eligibility and latest amendments before responding.",
+        "procurement_value_status": "Issuer alert reports advertised solicitation; direct notice retrieval failed. No confirmed award or separate downstream supplier package.",
+        "bid_deadline": "2027-02-04 (confirm time and submission instructions)"
+      }
+    },
+    {
+      "id": "canadabuys:ws6030931172-doc6031264253",
+      "source_review": {
+        "issuer_alert": {
+          "date": "2026-12-17",
+          "solicitation": "WS6030931172 / EQ754-270807",
+          "public_notice": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6030931172-doc6031264253"
+        },
+        "additional_source": "https://tenderbell.ca/tender/287319-eq754-270807-csc-cbi-lead-abatement-csc-collins-bay-institution-kingston-ontario",
+        "contact_source": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6030931172-doc6031264253",
+        "limitation": "Issuer email alert checked against publicly indexed source; original document recovered for Heron. Direct notice not independently retrieved; verify current closing and amendments."
+      },
+      "published_facts": {
+        "lane": "commercial_development",
+        "approved_for_publication": true,
+        "rights_checked": true,
+        "source_checked": true,
+        "first_publication_verified": false,
+        "buyer_verified": false,
+        "open_supplier_package_verified": false,
+        "first_seen": "2026-12-17",
+        "id": "canadabuys:ws6030931172-doc6031264253",
+        "source_project_id": "WS6030931172 / EQ754-270807",
+        "title": "Collins Bay Institution — lead abatement",
+        "company": "Public Services and Procurement Canada for Correctional Service Canada",
+        "city": "Kingston",
+        "address": "Collins Bay Institution, Kingston",
+        "source_date": "2026-12-15",
+        "date_basis": "Secondary listing date and December 17 CanadaBuys alert; direct notice not independently retrieved.",
+        "stage": "Open in December 17 CanadaBuys alert; confirm current notice",
+        "scope": "Lead abatement for the Spiritual Building; public tender description includes hazardous-materials abatement and associated documentation/design updates. This is distinct from fuel storage tank replacement at the same institution.",
+        "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6030931172-doc6031264253",
+        "public_contact": "Contracting authority via CanadaBuys solicitation; direct officer not verified.",
+        "contact_source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6030931172-doc6031264253",
+        "supplier_follow_up": "Obtain current official solicitation, technical documents, mandatory eligibility and latest amendments before responding.",
+        "procurement_value_status": "Issuer alert reports advertised solicitation; direct notice retrieval failed. No confirmed award or separate downstream supplier package.",
+        "bid_deadline": "2027-01-14 (inferred from issuer alert 4 weeks; confirm)"
+      }
+    },
+    {
+      "id": "canadabuys:ws5676774866-doc5676802430",
+      "source_review": {
+        "issuer_alert": {
+          "date": "2026-12-17",
+          "solicitation": "WS5676774866",
+          "public_notice": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws5676774866-doc5676802430"
+        },
+        "additional_source": "https://everybid.ca/bids/terminal-a-roof-replacement-01a28071-2ebb-792d-873c-c26c43d1f0ef",
+        "contact_source": "https://app.rfps.ca/rfps/13956-terminal-a-roof-replacement/",
+        "limitation": "Issuer email alert checked against publicly indexed source; original document recovered for Heron. Direct notice not independently retrieved; verify current closing and amendments."
+      },
+      "published_facts": {
+        "lane": "commercial_development",
+        "approved_for_publication": true,
+        "rights_checked": true,
+        "source_checked": true,
+        "first_publication_verified": false,
+        "buyer_verified": false,
+        "open_supplier_package_verified": false,
+        "first_seen": "2026-12-17",
+        "id": "canadabuys:ws5676774866-doc5676802430",
+        "source_project_id": "WS5676774866",
+        "title": "Terminal A — roof replacement",
+        "company": "Public Services and Procurement Canada",
+        "city": "Ottawa",
+        "address": "National Capital Region (specific facility address not verified)",
+        "source_date": "2026-12-16",
+        "date_basis": "December 17 issuer alert and secondary listings; Dec 16 update versus Dec 9 initial listing not resolved.",
+        "stage": "Open in December 17 CanadaBuys alert; confirm current notice",
+        "scope": "Roof replacement RFQ; quantities, membrane details and site location must be confirmed through the tender documents.",
+        "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws5676774866-doc5676802430",
+        "public_contact": "Alba Vani-Machado, PSPC: alba.vani-machado@tpsgc-pwgsc.gc.ca (secondary tender index; verify on official notice).",
+        "contact_source_url": "https://app.rfps.ca/rfps/13956-terminal-a-roof-replacement/",
+        "supplier_follow_up": "Obtain current official solicitation, technical documents, mandatory eligibility and latest amendments before responding.",
+        "procurement_value_status": "Issuer alert reports advertised solicitation; direct notice retrieval failed. No confirmed award or separate downstream supplier package.",
+        "bid_deadline": "2027-01-07 14:00 ET (confirm addenda)"
+      }
+    },
+    {
+      "id": "canadabuys:cb-624-44473755",
+      "source_review": {
+        "issuer_alert": {
+          "date": "2026-12-17",
+          "solicitation": "21443-28-5587583",
+          "public_notice": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-624-44473755"
+        },
+        "additional_source": "https://tenderscan.ca/tenders/t/air-break-switch-and-pole-replacement-108776",
+        "contact_source": "https://tenderbell.ca/tender/279762-air-break-switch-and-pole-replacement",
+        "limitation": "Issuer email alert checked against publicly indexed source; original document recovered for Heron. Direct notice not independently retrieved; verify current closing and amendments."
+      },
+      "published_facts": {
+        "lane": "commercial_development",
+        "approved_for_publication": true,
+        "rights_checked": true,
+        "source_checked": true,
+        "first_publication_verified": false,
+        "buyer_verified": false,
+        "open_supplier_package_verified": false,
+        "first_seen": "2026-12-17",
+        "id": "canadabuys:cb-624-44473755",
+        "source_project_id": "21443-28-5587583",
+        "title": "Beaver Creek Institution — air-break switch and pole replacement",
+        "company": "Correctional Service Canada",
+        "city": "Gravenhurst",
+        "address": "Beaver Creek Institution, Gravenhurst",
+        "source_date": "2026-12-16",
+        "date_basis": "December 17 issuer alert and secondary copies of Dec 16 reissue notice.",
+        "stage": "Open in December 17 CanadaBuys alert; reissued solicitation; verify latest notice",
+        "scope": "Replacement of utility pole and associated electrical switching work; secondary notice identifies a 44 kV air-break switch. Reissues earlier solicitations 21443-27-5505854 and 21422-27-5436048; do not count previous notices as new projects.",
+        "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-624-44473755",
+        "public_contact": "Robin Riha, contracting authority listed in secondary notice; official CanadaBuys contact route.",
+        "contact_source_url": "https://tenderbell.ca/tender/279762-air-break-switch-and-pole-replacement",
+        "supplier_follow_up": "Obtain current official solicitation, technical documents, mandatory eligibility and latest amendments before responding.",
+        "procurement_value_status": "Issuer alert reports advertised solicitation; direct notice retrieval failed. No confirmed award or separate downstream supplier package.",
+        "bid_deadline": "2027-01-28 14:00 ET (confirm addenda)"
+      }
+    },
+    {
+      "id": "lifecycle:LC-483",
+      "source_review": {
+        "archive": {
+          "project_id": "toronto_active_building_permits:26 221422",
+          "city": "Toronto",
+          "address": "60 BIRMINGHAM ST M8V",
+          "source_keys": "26 221422 PLB|00 | 26 221422 DRN|01",
+          "date": "2026-11-13",
+          "status": "Inspection",
+          "description": "Building Permit Related (DR) REV 01:  After surveying and scoping the existing sanitary lines, it was determined that the existing sanitary lines are in different locations than shown on the IFC drawings. As a result, the sub-slab drainage runs, drains, and cleanout locations have been revised to suit the as-built conditions. Drain - Proposal for p",
+          "exact": [
+            "LC-483"
+          ],
+          "site_review": [
+            "LC-483"
+          ],
+          "source_url": "",
+          "observation": "RECORD_CHANGED"
+        },
+        "additional_source": null,
+        "limitation": "Existing identity, collector snapshot source keys matched. Date retained; no fresh publication claim based on crawl."
+      },
+      "published_facts": {
+        "id": "lifecycle:LC-483",
+        "source_project_id": "26 221422 BLD; 26 221422 HVA",
+        "title": "60 Birmingham Street — Cleanroom fit-out",
+        "company": "Owner not verified — 60 Birmingham Street",
+        "city": "Toronto",
+        "address": "60 Birmingham Street, Toronto, Ontario",
+        "source_date": "2026-12-04",
+        "date_basis": "Municipal building revision issue date; source status refreshed December 16, 2026. Not publication date or award.",
+        "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A%5B%2226%20221422%20PLB%22%2C%2226%20221422%20DRN%22%5D%7D&limit=20",
+        "stage": "Drain revision reported at inspection; earlier building revision and separate HVAC file retained",
+        "scope": "At 60 Birmingham Street, Toronto building-permit records describe: Cleanroom fit-out with HVAC, plumbing, electrical and partial slab, demolition and foundation work. Building revision 01 issued; separate HVAC file remains at examiner notice. Municipal permit status reviewed on December 16, 2026: Building revision issued; HVAC examiner notice. Owner and current delivery status are not verified. December 17 collector also reports revision to sub-slab drainage runs and cleanout positions to reflect existing sanitary line locations. This is a revised construction scope, not evidence of an open order.",
+        "lane": "commercial_development",
+        "public_contact": "Toronto Building: 416-397-5330 / bldinquiries@toronto.ca (permit enquiry, not procurement). Quote 26 221422 BLD; 26 221422 HVA",
+        "contact_source_url": "https://www.toronto.ca/services-payments/building-construction/building-permit/forms-documents-additional-resources/toronto-building-contact-us/",
+        "supplier_follow_up": "Confirm drainage subcontractor responsibility and revised scope; cleanroom, mechanical and electrical work may already be contracted.",
+        "procurement_value_status": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender.",
+        "approved_for_publication": true,
+        "source_checked": true,
+        "rights_checked": true,
+        "first_publication_verified": false,
+        "buyer_verified": false,
+        "open_supplier_package_verified": false,
+        "observation": "December 17 uploaded municipal collector shows updated file scope/status; date of original source event retained."
+      }
+    },
+    {
+      "id": "lifecycle:LC-490",
+      "source_review": {
+        "archive": {
+          "project_id": "toronto_active_building_permits:26 234415",
+          "city": "Toronto",
+          "address": "905 KING ST W M6K",
+          "source_keys": "26 234415 BLD|00",
+          "date": "2026-09-09",
+          "status": "Under Review",
+          "description": "Interior Alterations Proposal to upgrade the infrastructure of the entire facility to increase both the electrical and a mechanical /cooling capacity of the building to allow for the future installation of data centre halls within spaces that were previously office spaces. Commercial (Office/Data Halls/Daycare) Commercial (Office/Data Halls/Daycare",
+          "exact": [
+            "LC-490"
+          ],
+          "site_review": [
+            "LC-490"
+          ],
+          "source_url": "",
+          "observation": "RECORD_CHANGED"
+        },
+        "additional_source": "https://www.telehouse.ca/data-centres/905-king-street-west-toronto/",
+        "limitation": "Existing identity, collector snapshot source keys matched. Date retained; no fresh publication claim based on crawl."
+      },
+      "published_facts": {
+        "id": "lifecycle:LC-490",
+        "source_project_id": "26 234415 HVA",
+        "title": "905 King Street West — Cooling and power infrastructure upgrade",
+        "company": "Owner not verified — 905 King Street West",
+        "city": "Toronto",
+        "address": "905 King Street West, Toronto, Ontario",
+        "source_date": "2026-09-09",
+        "date_basis": "Municipal application date; source status refreshed December 16, 2026. Not publication date or award.",
+        "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+234415+HVA%22%5D%7D&limit=20",
+        "stage": "Building permit under review in December 17 collector snapshot; no issue confirmed",
+        "scope": "At 905 King Street West, Toronto building-permit records describe: Mechanical cooling and electrical capacity work for possible future data-centre halls in former offices; this permit does not establish that those halls will be delivered. Municipal permit status reviewed on December 16, 2026: Examiner notice sent. Owner and current delivery status are not verified. December 17 municipal collector lists the building permit Under Review, not approval. Telehouse confirms its existing site at this address, but applicant and buyer of this upgrade are unverified.",
+        "lane": "commercial_development",
+        "public_contact": "Telehouse Canada site referral through official facility page; Toronto Building permit enquiries 416-397-5330 / bldinquiries@toronto.ca.",
+        "contact_source_url": "https://www.telehouse.ca/data-centres/905-king-street-west-toronto/",
+        "supplier_follow_up": "Ask site engineering whether mechanical cooling or power integration remains unassigned; no new orders confirmed.",
+        "procurement_value_status": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender.",
+        "approved_for_publication": true,
+        "source_checked": true,
+        "rights_checked": true,
+        "first_publication_verified": false,
+        "buyer_verified": false,
+        "open_supplier_package_verified": false,
+        "observation": "December 17 uploaded municipal collector shows updated file scope/status; date of original source event retained."
+      }
+    }
+  ]
+}

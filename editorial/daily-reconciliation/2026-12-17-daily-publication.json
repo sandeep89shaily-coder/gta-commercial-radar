@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-17",
+  "purpose": "Daily website opportunity publication, separate from historical detailed-dossier backlog",
+  "archive": "GTA_RADAR_RESULTS_2026-12-17_085525.zip",
+  "previous_feed_records": 444,
+  "next_feed_records": 457,
+  "new_opportunity_records": [
+    {
+      "id": "toronto-active-permit:26-283255",
+      "title": "UHN Toronto General Hospital — imaging-suite UPS preparation",
+      "source_date": "2026-12-15",
+      "stage": "Not Started — December 17 collector snapshot; current live status not independently rechecked"
+    },
+    {
+      "id": "toronto-active-permit:26-260806",
+      "title": "Etobicoke General Hospital — critical-care fit-out",
+      "source_date": "2026-12-15",
+      "stage": "Permit Issued — December 17 collector snapshot; current live status not independently rechecked"
+    },
+    {
+      "id": "toronto-active-permit:26-283555",
+      "title": "Exchange Tower — mechanical and HVAC works",
+      "source_date": "2026-12-15",
+      "stage": "Not Started — December 17 collector snapshot; current live status not independently rechecked"
+    },
+    {
+      "id": "toronto-active-permit:26-239784",
+      "title": "Pasta Basta — restaurant HVAC and fire-damper revision",
+      "source_date": "2026-12-15",
+      "stage": "Application Acceptable — December 17 collector snapshot; current live status not independently rechecked"
+    },
+    {
+      "id": "toronto-active-permit:25-108198",
+      "title": "1845 Birchmount Road — industrial warehouse and tenant fixturing",
+      "source_date": "2026-12-15",
+      "stage": "Permit Issued — December 17 collector snapshot; current live status not independently rechecked"
+    },
+    {
+      "id": "toronto-planning:22-210126-esc-22-sa",
+      "title": "2240 Birchmount Road — mixed-use redevelopment",
+      "source_date": "2026-12-17",
+      "stage": "Under Review — December 17 collector snapshot; current live status not independently rechecked"
+    },
+    {
+      "id": "toronto-active-permit:26-239200",
+      "title": "Estée Lauder — Scarborough cosmetics manufacturing alterations",
+      "source_date": "2026-09-17",
+      "stage": "Examiner's Notice Sent — December 17 collector snapshot; current live status not independently rechecked"
+    },
+    {
+      "id": "toronto-active-permit:26-232608",
+      "title": "111 Sinnott Road — industrial spray booth installation",
+      "source_date": "2026-12-15",
+      "stage": "Permit Issued — December 17 collector snapshot; current live status not independently rechecked"
+    },
+    {
+      "id": "canadabuys:cb-378-33439647",
+      "title": "1495 Heron Road — site servicing, utilities and asphalt",
+      "source_date": "2026-11-23",
+      "stage": "RFP advertised; confirm amended closing and eligibility"
+    },
+    {
+      "id": "canadabuys:cb-382-76732828",
+      "title": "Parks Canada — Ontario parks and historic sites engineering standing offer",
+      "source_date": "2026-12-16",
+      "stage": "Open in December 17 CanadaBuys alert; confirm live tender and addenda"
+    },
+    {
+      "id": "canadabuys:ws6030931172-doc6031264253",
+      "title": "Collins Bay Institution — lead abatement",
+      "source_date": "2026-12-15",
+      "stage": "Open in December 17 CanadaBuys alert; confirm current notice"
+    },
+    {
+      "id": "canadabuys:ws5676774866-doc5676802430",
+      "title": "Terminal A — roof replacement",
+      "source_date": "2026-12-16",
+      "stage": "Open in December 17 CanadaBuys alert; confirm current notice"
+    },
+    {
+      "id": "canadabuys:cb-624-44473755",
+      "title": "Beaver Creek Institution — air-break switch and pole replacement",
+      "source_date": "2026-12-16",
+      "stage": "Open in December 17 CanadaBuys alert; reissued solicitation; verify latest notice"
+    }
+  ],
+  "updated_records": [
+    {
+      "id": "lifecycle:LC-483",
+      "title": "60 Birmingham Street — Cleanroom fit-out",
+      "stage": "Drain revision reported at inspection; earlier building revision and separate HVAC file retained"
+    },
+    {
+      "id": "lifecycle:LC-490",
+      "title": "905 King Street West — Cooling and power infrastructure upgrade",
+      "stage": "Building permit under review in December 17 collector snapshot; no issue confirmed"
+    }
+  ],
+  "corporate_signals": {
+    "rows": 15,
+    "distinct_projects": 2,
+    "existing_ids": [
+      "lifecycle:LC-018",
+      "lifecycle:LC-191"
+    ],
+    "disposition": "Already published with Dec 16 source updates; no duplicate."
+  },
+  "other_existing_candidates": [
+    "toronto-planning:26-183202-ste-10-oz",
+    "invest-ontario:sonele-markham-expansion",
+    "linamar:2026-12-15-myant-partnership",
+    "lifecycle:LC-405"
+  ],
+  "email": {
+    "new_records": 5,
+    "already_present": 2,
+    "limitations": "Issuer alerts and independent indexes or official source documents; direct live tender pages unavailable, confirm dates/addenda. No package verified as unawarded."
+  },
+  "municipal": {
+    "new_records": 8,
+    "updated_records": 2,
+    "limitations": "Archive municipality source-key evidence, not independent live permit status. Many first-observed/revisions or generic source rows not eligible for publication."
+  },
+  "dots": "Recovered previous 32 already linked; no duplicate.",
+  "identity_register": "Daily opportunity publication only; not claiming new registered identities or detailed investigations."
+}
