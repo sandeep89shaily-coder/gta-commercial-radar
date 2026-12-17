@@ -1,0 +1,86 @@
+{
+  "as_of": "2026-12-17",
+  "status": "ongoing primary-source research; none complete",
+  "records": [
+    {
+      "id": "LC-099",
+      "name": "Coca-Cola Canada Bottling",
+      "facts": [
+        {
+          "statement": "CAD 141M Brampton expansion, high-speed line adds at least 20M cases annually",
+          "source": "https://news.ontario.ca/en/release/1007050/ontario-welcomes-141-million-investment-in-brampton-from-coca-cola-canada-bottling"
+        },
+        {
+          "statement": "Broccolini selected construction contractor March 9, 2026; active operating plant",
+          "source": "https://www.broccolini.com/en/media/broccolini-selected-to-deliver-major-expansion-for-coke-canada-bottling-in-brampton"
+        },
+        {
+          "statement": "Construction started by September 2026, 62,000 square feet addition, completion targeted late 2027",
+          "source": "https://canada.constructconnect.com/dcn/news/projects/2026/09/coke-canada-broccolini-break-ground-on-major-expansion"
+        }
+      ],
+      "status": "construction underway, prime contractor already selected",
+      "open_questions": [
+        "remaining subcontract packages",
+        "process equipment suppliers",
+        "named procurement contacts",
+        "permit records"
+      ]
+    },
+    {
+      "id": "LC-105",
+      "name": "Runnymede Caledon Recovery Centre",
+      "facts": [
+        {
+          "statement": "Design-bid-build 40-bed single-storey inpatient rehabilitation project; Infrastructure Ontario lists RFQ June 30 2026",
+          "source": "https://www.infrastructureontario.ca/en/what-we-do/projectssearch/runnymede-healthcare-centre-ptsi-centre-of-excellence-first-responders-caledon-recovery-centre/"
+        }
+      ],
+      "status": "RFQ recorded; verify whether shortlisting advanced",
+      "open_questions": [
+        "latest tender stage",
+        "site design documents",
+        "prime bidder teams",
+        "procurement contacts"
+      ]
+    },
+    {
+      "id": "LC-106",
+      "name": "Runnymede Toronto ambulatory centre",
+      "facts": [
+        {
+          "statement": "Combined RFQ for Toronto Station No. 3434 and Caledon facilities issued June 30 2026, separate sequential RFPs planned",
+          "source": "https://www-prod.infrastructureontario.ca/en/news-and-media/news/runnymede-healthcare-centre-ptsi-centre/request-for-qualifications-issued-runnymede-healthcare-ptsi-centre-of-excellence/"
+        }
+      ],
+      "status": "qualification process; verify Toronto-specific schedule",
+      "open_questions": [
+        "RFP status",
+        "facility scope",
+        "bidder teams",
+        "site drawings"
+      ]
+    },
+    {
+      "id": "LC-108",
+      "name": "MECP–MLITSD science facility",
+      "facts": [
+        {
+          "statement": "Oakville DBFM science/laboratory complex; RFP issued September 10 2026 to three shortlisted teams",
+          "source": "https://www-prod.infrastructureontario.ca/en/news-and-media/news/mecp-mlitsd-science-facility-complex/request-for-proposals-issued-for-new-science-facility-complex/"
+        },
+        {
+          "statement": "Environmental assessment project location northeast of William Halton Parkway West and Hospital Gate",
+          "source": "https://classea-reports.infrastructureontario.ca/project?projectid=10004299"
+        }
+      ],
+      "status": "RFP to prequalified consortia, not general open tender",
+      "open_questions": [
+        "current bid stage",
+        "full three bidder team identities",
+        "laboratory specialist subcontracting",
+        "contract award timetable"
+      ]
+    }
+  ]
+}
