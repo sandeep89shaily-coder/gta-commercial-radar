@@ -1,0 +1,212 @@
+{
+  "as_of": "2026-12-17",
+  "batch": 2,
+  "scope": "25 additional existing identities; no new identity additions",
+  "prior_batch": "PR #641, merged",
+  "baseline_backlog_after_batch_1": 310,
+  "projected_backlog_after_batch_2_merge": 285,
+  "baseline_register": 551,
+  "notes": "Public-source investigation and qualification, not verified open orders. Explicit grant dates are agreement dates only. Missing buying contacts, orders and package dates retained as unknown. Source-based location corrections are noted without duplicating project identities.",
+  "dossiers": [
+    {
+      "lc_id": "LC-021",
+      "dossier_id": "C270",
+      "record_id": "lifecycle:LC-021",
+      "path": "detailed-projects/c270.html",
+      "sector": "Building products",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-022",
+      "dossier_id": "C271",
+      "record_id": "lifecycle:LC-022",
+      "path": "detailed-projects/c271.html",
+      "sector": "HVAC manufacturing",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-023",
+      "dossier_id": "C272",
+      "record_id": "lifecycle:LC-023",
+      "path": "detailed-projects/c272.html",
+      "sector": "Electrical equipment manufacturing",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-024",
+      "dossier_id": "C273",
+      "record_id": "lifecycle:LC-024",
+      "path": "detailed-projects/c273.html",
+      "sector": "Metal fabrication",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-025",
+      "dossier_id": "C274",
+      "record_id": "lifecycle:LC-025",
+      "path": "detailed-projects/c274.html",
+      "sector": "Furniture manufacturing",
+      "source_count": 3
+    },
+    {
+      "lc_id": "LC-026",
+      "dossier_id": "C275",
+      "record_id": "lifecycle:LC-026",
+      "path": "detailed-projects/c275.html",
+      "sector": "Precision tooling",
+      "source_count": 2
+    },
+    {
+      "lc_id": "LC-028",
+      "dossier_id": "C276",
+      "record_id": "lifecycle:LC-028",
+      "path": "detailed-projects/c276.html",
+      "sector": "Packaging manufacturing",
+      "source_count": 5
+    },
+    {
+      "lc_id": "LC-029",
+      "dossier_id": "C277",
+      "record_id": "lifecycle:LC-029",
+      "path": "detailed-projects/c277.html",
+      "sector": "Architectural metal products",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-031",
+      "dossier_id": "C278",
+      "record_id": "lifecycle:LC-031",
+      "path": "detailed-projects/c278.html",
+      "sector": "Print and visual communications",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-033",
+      "dossier_id": "C279",
+      "record_id": "lifecycle:LC-033",
+      "path": "detailed-projects/c279.html",
+      "sector": "Medical and consumer products",
+      "source_count": 3
+    },
+    {
+      "lc_id": "LC-035",
+      "dossier_id": "C280",
+      "record_id": "lifecycle:LC-035",
+      "path": "detailed-projects/c280.html",
+      "sector": "Food manufacturing",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-036",
+      "dossier_id": "C281",
+      "record_id": "lifecycle:LC-036",
+      "path": "detailed-projects/c281.html",
+      "sector": "Industrial automation",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-037",
+      "dossier_id": "C282",
+      "record_id": "lifecycle:LC-037",
+      "path": "detailed-projects/c282.html",
+      "sector": "Food manufacturing",
+      "source_count": 3
+    },
+    {
+      "lc_id": "LC-047",
+      "dossier_id": "C283",
+      "record_id": "lifecycle:LC-047",
+      "path": "detailed-projects/c283.html",
+      "sector": "Packaging manufacturing",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-048",
+      "dossier_id": "C284",
+      "record_id": "lifecycle:LC-048",
+      "path": "detailed-projects/c284.html",
+      "sector": "Heavy fabrication",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-052",
+      "dossier_id": "C285",
+      "record_id": "lifecycle:LC-052",
+      "path": "detailed-projects/c285.html",
+      "sector": "Textile manufacturing",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-053",
+      "dossier_id": "C286",
+      "record_id": "lifecycle:LC-053",
+      "path": "detailed-projects/c286.html",
+      "sector": "Precision machining and automation",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-055",
+      "dossier_id": "C287",
+      "record_id": "lifecycle:LC-055",
+      "path": "detailed-projects/c287.html",
+      "sector": "Precision metal fabrication",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-056",
+      "dossier_id": "C288",
+      "record_id": "lifecycle:LC-056",
+      "path": "detailed-projects/c288.html",
+      "sector": "Metal fabrication",
+      "source_count": 3
+    },
+    {
+      "lc_id": "LC-057",
+      "dossier_id": "C289",
+      "record_id": "lifecycle:LC-057",
+      "path": "detailed-projects/c289.html",
+      "sector": "Precision fabrication",
+      "source_count": 3
+    },
+    {
+      "lc_id": "LC-059",
+      "dossier_id": "C290",
+      "record_id": "lifecycle:LC-059",
+      "path": "detailed-projects/c290.html",
+      "sector": "Precision machining",
+      "source_count": 3
+    },
+    {
+      "lc_id": "LC-060",
+      "dossier_id": "C291",
+      "record_id": "lifecycle:LC-060",
+      "path": "detailed-projects/c291.html",
+      "sector": "Food manufacturing",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-068",
+      "dossier_id": "C292",
+      "record_id": "lifecycle:LC-068",
+      "path": "detailed-projects/c292.html",
+      "sector": "Industrial automation and machining",
+      "source_count": 3
+    },
+    {
+      "lc_id": "LC-071",
+      "dossier_id": "C293",
+      "record_id": "lifecycle:LC-071",
+      "path": "detailed-projects/c293.html",
+      "sector": "Technical textiles",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-072",
+      "dossier_id": "C294",
+      "record_id": "lifecycle:LC-072",
+      "path": "detailed-projects/c294.html",
+      "sector": "Industrial packaging",
+      "source_count": 4
+    }
+  ]
+}
