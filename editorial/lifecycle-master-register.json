@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "scope": "Internal consolidated lifecycle identity register. No new editorial publication approvals, current procurement claims or verified website indexing. Original IDs preserved. New entries are named approved non-tender project identities; distinct-site and project-package identities are retained, not unique organizations. Procurement records without independently reconciled identity are excluded from project totals.",
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 288,
-    "consolidated_register": 519,
+    "added_project_identities": 320,
+    "consolidated_register": 551,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 519,
+    "projects_with_linked_public_records": 551,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 584,
+    "unique_public_records": 616,
     "dispositions": {
       "linked_existing_project": 232,
       "procurement_record_not_counted": 61,
-      "new_project_identity": 288,
+      "new_project_identity": 320,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -922,7 +922,7 @@
     },
     {
       "id": "LC-101",
-      "name": "Yonge North Subway Extension \u2013 stations, rail and systems",
+      "name": "Yonge North Subway Extension – stations, rail and systems",
       "location": "Toronto/York",
       "origin": "original_register",
       "public_record_ids": [
@@ -985,7 +985,7 @@
     },
     {
       "id": "LC-108",
-      "name": "MECP\u2013MLITSD science facility",
+      "name": "MECP–MLITSD science facility",
       "location": "Oakville",
       "origin": "original_register",
       "public_record_ids": [
@@ -1633,7 +1633,7 @@
     },
     {
       "id": "LC-180",
-      "name": "Hydro One Orl\u00e9ans Area Reinforcement",
+      "name": "Hydro One Orléans Area Reinforcement",
       "location": "Ontario (exact site to verify)",
       "origin": "original_register",
       "public_record_ids": [
@@ -1714,7 +1714,7 @@
     },
     {
       "id": "LC-189",
-      "name": "Great Bear \u2013 Kinross Gold",
+      "name": "Great Bear – Kinross Gold",
       "location": "Red Lake",
       "origin": "original_register",
       "public_record_ids": [
@@ -1723,7 +1723,7 @@
     },
     {
       "id": "LC-190",
-      "name": "Crawford \u2013 Canada Nickel Company",
+      "name": "Crawford – Canada Nickel Company",
       "location": "42 km north of Timmins",
       "origin": "original_register",
       "public_record_ids": [
@@ -1732,7 +1732,7 @@
     },
     {
       "id": "LC-191",
-      "name": "Fenn-Gib \u2013 Mayfair Gold",
+      "name": "Fenn-Gib – Mayfair Gold",
       "location": "East of Timmins",
       "origin": "original_register",
       "public_record_ids": [
@@ -1741,7 +1741,7 @@
     },
     {
       "id": "LC-192",
-      "name": "PAK Lithium \u2013 Frontier Lithium",
+      "name": "PAK Lithium – Frontier Lithium",
       "location": "Northwestern Ontario",
       "origin": "original_register",
       "public_record_ids": [
@@ -1750,7 +1750,7 @@
     },
     {
       "id": "LC-193",
-      "name": "Springpole \u2013 First Mining Gold",
+      "name": "Springpole – First Mining Gold",
       "location": "Northwestern Ontario",
       "origin": "original_register",
       "public_record_ids": [
@@ -1786,7 +1786,7 @@
     },
     {
       "id": "LC-197",
-      "name": "Glencore Canada Corporation \u2013 026-1200",
+      "name": "Glencore Canada Corporation – 026-1200",
       "location": "Nickel Rim South Mine Road, Greater Sudbury, ON P0M 1H0",
       "origin": "original_register",
       "public_record_ids": [
@@ -1795,7 +1795,7 @@
     },
     {
       "id": "LC-198",
-      "name": "Times 3143 GP Inc. on behalf of Times 3143 Limited Partnership \u2013 026-0421",
+      "name": "Times 3143 GP Inc. on behalf of Times 3143 Limited Partnership – 026-0421",
       "location": "3143 19th Avenue, Markham, ON",
       "origin": "original_register",
       "public_record_ids": [
@@ -1939,7 +1939,7 @@
     },
     {
       "id": "LC-214",
-      "name": "Peel Region \u2013 GE Booth outfall",
+      "name": "Peel Region – GE Booth outfall",
       "location": "Peel Region",
       "origin": "original_register",
       "public_record_ids": [
@@ -1948,7 +1948,7 @@
     },
     {
       "id": "LC-215",
-      "name": "Peel Region \u2013 Clarkson expansion 350 to 500 ML/day",
+      "name": "Peel Region – Clarkson expansion 350 to 500 ML/day",
       "location": "Peel Region",
       "origin": "original_register",
       "public_record_ids": [
@@ -1957,7 +1957,7 @@
     },
     {
       "id": "LC-216",
-      "name": "Peel Region \u2013 Queensway East trunk sewer",
+      "name": "Peel Region – Queensway East trunk sewer",
       "location": "Peel Region",
       "origin": "original_register",
       "public_record_ids": [
@@ -1966,7 +1966,7 @@
     },
     {
       "id": "LC-217",
-      "name": "Peel Region \u2013 Cawthra trunk sewer phase 4",
+      "name": "Peel Region – Cawthra trunk sewer phase 4",
       "location": "Peel Region",
       "origin": "original_register",
       "public_record_ids": [
@@ -1975,7 +1975,7 @@
     },
     {
       "id": "LC-218",
-      "name": "Peel Region \u2013 GE Booth odor control",
+      "name": "Peel Region – GE Booth odor control",
       "location": "Peel Region",
       "origin": "original_register",
       "public_record_ids": [
@@ -1984,7 +1984,7 @@
     },
     {
       "id": "LC-219",
-      "name": "Peel Region \u2013 GE Booth replace 8 blowers with 14 high-efficiency units",
+      "name": "Peel Region – GE Booth replace 8 blowers with 14 high-efficiency units",
       "location": "Peel Region",
       "origin": "original_register",
       "public_record_ids": [
@@ -2002,7 +2002,7 @@
     },
     {
       "id": "LC-221",
-      "name": "York Region \u2013 Leslie pumping station",
+      "name": "York Region – Leslie pumping station",
       "location": "York Region",
       "origin": "original_register",
       "public_record_ids": [
@@ -2011,7 +2011,7 @@
     },
     {
       "id": "LC-222",
-      "name": "York Region \u2013 South Maple reservoir",
+      "name": "York Region – South Maple reservoir",
       "location": "York Region",
       "origin": "original_register",
       "public_record_ids": [
@@ -2020,7 +2020,7 @@
     },
     {
       "id": "LC-223",
-      "name": "York Region \u2013 Humber\u2013Black Creek forcemain",
+      "name": "York Region – Humber–Black Creek forcemain",
       "location": "York Region",
       "origin": "original_register",
       "public_record_ids": [
@@ -2029,7 +2029,7 @@
     },
     {
       "id": "LC-224",
-      "name": "York Region \u2013 West Vaughan sewage servicing",
+      "name": "York Region – West Vaughan sewage servicing",
       "location": "York Region",
       "origin": "original_register",
       "public_record_ids": [
@@ -2038,7 +2038,7 @@
     },
     {
       "id": "LC-225",
-      "name": "Peel Region \u2013 Clarkson biosolids expansion",
+      "name": "Peel Region – Clarkson biosolids expansion",
       "location": "Mississauga, Ontario",
       "origin": "original_register",
       "public_record_ids": [
@@ -2093,7 +2093,7 @@
     },
     {
       "id": "LC-231",
-      "name": "Atlas Engineered Products \u2014 Clinton Building Components automation facility",
+      "name": "Atlas Engineered Products — Clinton Building Components automation facility",
       "location": "Vanastra / Clinton, Ontario",
       "origin": "original_register",
       "public_record_ids": [
@@ -2102,7 +2102,7 @@
     },
     {
       "id": "LC-232",
-      "name": "G&W Canada Corporation \u2014 G&W Brampton industrial renovation revision",
+      "name": "G&W Canada Corporation — G&W Brampton industrial renovation revision",
       "location": "Brampton",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2111,7 +2111,7 @@
     },
     {
       "id": "LC-233",
-      "name": "Embassy Ingredients Ltd. (listed site operator; permit applicant unconfirmed) \u2014 Food-manufacturing facility industrial renovation",
+      "name": "Embassy Ingredients Ltd. (listed site operator; permit applicant unconfirmed) — Food-manufacturing facility industrial renovation",
       "location": "Brampton",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2120,7 +2120,7 @@
     },
     {
       "id": "LC-234",
-      "name": "City of Burlington / Halton Region / King Paving & Construction \u2014 Spruce Avenue watermain tunnelling schedule update",
+      "name": "City of Burlington / Halton Region / King Paving & Construction — Spruce Avenue watermain tunnelling schedule update",
       "location": "Burlington",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2129,7 +2129,7 @@
     },
     {
       "id": "LC-235",
-      "name": "Atlas Engineered Products Ltd. \u2014 Colborne greenfield truss and panel automation site",
+      "name": "Atlas Engineered Products Ltd. — Colborne greenfield truss and panel automation site",
       "location": "Colborne",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2138,7 +2138,7 @@
     },
     {
       "id": "LC-236",
-      "name": "Hitachi Construction Truck Manufacturing Ltd. \u2014 Hitachi Guelph haul-truck manufacturing expansion signal",
+      "name": "Hitachi Construction Truck Manufacturing Ltd. — Hitachi Guelph haul-truck manufacturing expansion signal",
       "location": "Guelph",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2147,7 +2147,7 @@
     },
     {
       "id": "LC-237",
-      "name": "Kenogamisis Energy LP \u2014 Greenstone solar farm - engineering and approvals",
+      "name": "Kenogamisis Energy LP — Greenstone solar farm - engineering and approvals",
       "location": "Greenstone",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2156,7 +2156,7 @@
     },
     {
       "id": "LC-238",
-      "name": "Letar Inc. \u2014 Vaughan precision machining and chemical processing investment",
+      "name": "Letar Inc. — Vaughan precision machining and chemical processing investment",
       "location": "Vaughan",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2165,7 +2165,7 @@
     },
     {
       "id": "LC-239",
-      "name": "Magna Mining Inc. \u2014 Crean Hill mine development and engineering",
+      "name": "Magna Mining Inc. — Crean Hill mine development and engineering",
       "location": "Sudbury",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2174,7 +2174,7 @@
     },
     {
       "id": "LC-240",
-      "name": "Menkes Developments / QuadReal Property Group \u2014 Bravo tower milestone and retail leasing",
+      "name": "Menkes Developments / QuadReal Property Group — Bravo tower milestone and retail leasing",
       "location": "Vaughan",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2183,7 +2183,7 @@
     },
     {
       "id": "LC-241",
-      "name": "Milhaus SRG \u2014 $100M Ninth Line rental development",
+      "name": "Milhaus SRG — $100M Ninth Line rental development",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2192,7 +2192,7 @@
     },
     {
       "id": "LC-242",
-      "name": "National Dry Beverages \u2014 Toronto beverage manufacturing expansion",
+      "name": "National Dry Beverages — Toronto beverage manufacturing expansion",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2201,7 +2201,7 @@
     },
     {
       "id": "LC-243",
-      "name": "Ontario Truss & Wall \u2014 Foxboro manufacturing expansion and automation",
+      "name": "Ontario Truss & Wall — Foxboro manufacturing expansion and automation",
       "location": "Foxboro",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2210,7 +2210,7 @@
     },
     {
       "id": "LC-244",
-      "name": "Pharmaline Inc. \u2014 London pharmaceutical and nutraceutical manufacturing facility",
+      "name": "Pharmaline Inc. — London pharmaceutical and nutraceutical manufacturing facility",
       "location": "London",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2219,7 +2219,7 @@
     },
     {
       "id": "LC-245",
-      "name": "Ranovus \u2014 Ottawa optical semiconductor manufacturing expansion",
+      "name": "Ranovus — Ottawa optical semiconductor manufacturing expansion",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2228,7 +2228,7 @@
     },
     {
       "id": "LC-246",
-      "name": "Velan Inc. \u2014 Planned Durham nuclear safety valve manufacturing facility",
+      "name": "Velan Inc. — Planned Durham nuclear safety valve manufacturing facility",
       "location": "Durham Region",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2237,7 +2237,7 @@
     },
     {
       "id": "LC-247",
-      "name": "ABIC Manufacturing Inc. \u2014 Factory automation for building components",
+      "name": "ABIC Manufacturing Inc. — Factory automation for building components",
       "location": "Ottawa region",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2246,7 +2246,7 @@
     },
     {
       "id": "LC-248",
-      "name": "Acier Duval Steel Inc. \u2014 Steel fabrication facility modernization",
+      "name": "Acier Duval Steel Inc. — Steel fabrication facility modernization",
       "location": "Plantagenet",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2255,7 +2255,7 @@
     },
     {
       "id": "LC-249",
-      "name": "Celebright Inc. \u2014 LED manufacturing capacity",
+      "name": "Celebright Inc. — LED manufacturing capacity",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2264,7 +2264,7 @@
     },
     {
       "id": "LC-250",
-      "name": "Equispheres Inc. \u2014 Metal powder production expansion",
+      "name": "Equispheres Inc. — Metal powder production expansion",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2273,7 +2273,7 @@
     },
     {
       "id": "LC-251",
-      "name": "Evik Diagnostic Innovations Inc. \u2014 Diagnostic manufacturing expansion",
+      "name": "Evik Diagnostic Innovations Inc. — Diagnostic manufacturing expansion",
       "location": "Ottawa region",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2282,7 +2282,7 @@
     },
     {
       "id": "LC-252",
-      "name": "Ottawa Valley Grain Products \u2014 Grain packaging modernization",
+      "name": "Ottawa Valley Grain Products — Grain packaging modernization",
       "location": "Carp",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2291,7 +2291,7 @@
     },
     {
       "id": "LC-253",
-      "name": "Growcer \u2014 Controlled-environment farming modernization",
+      "name": "Growcer — Controlled-environment farming modernization",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2300,7 +2300,7 @@
     },
     {
       "id": "LC-254",
-      "name": "J-Squared Technologies Inc. \u2014 Testing capacity expansion",
+      "name": "J-Squared Technologies Inc. — Testing capacity expansion",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2309,7 +2309,7 @@
     },
     {
       "id": "LC-255",
-      "name": "Ottawa Rapid FC Inc. \u2014 Sports facility improvements",
+      "name": "Ottawa Rapid FC Inc. — Sports facility improvements",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2318,7 +2318,7 @@
     },
     {
       "id": "LC-256",
-      "name": "Sciemetric Instruments ULC \u2014 Automotive test platform modernization",
+      "name": "Sciemetric Instruments ULC — Automotive test platform modernization",
       "location": "Ottawa region",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2327,7 +2327,7 @@
     },
     {
       "id": "LC-257",
-      "name": "Twin Equipment Limited \u2014 Manufacturing facility expansion",
+      "name": "Twin Equipment Limited — Manufacturing facility expansion",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2336,7 +2336,7 @@
     },
     {
       "id": "LC-258",
-      "name": "University of Ottawa \u2014 University of Ottawa Health Innovation Hub activation",
+      "name": "University of Ottawa — University of Ottawa Health Innovation Hub activation",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2345,7 +2345,7 @@
     },
     {
       "id": "LC-259",
-      "name": "Virica Biotech Inc. \u2014 Biomanufacturing expansion",
+      "name": "Virica Biotech Inc. — Biomanufacturing expansion",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2354,7 +2354,7 @@
     },
     {
       "id": "LC-260",
-      "name": "A\u2019s Precision Machining \u2014 Precision machining expansion",
+      "name": "A’s Precision Machining — Precision machining expansion",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2363,7 +2363,7 @@
     },
     {
       "id": "LC-261",
-      "name": "Avion Technologies Inc. \u2014 Advanced manufacturing capacity expansion",
+      "name": "Avion Technologies Inc. — Advanced manufacturing capacity expansion",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2372,7 +2372,7 @@
     },
     {
       "id": "LC-262",
-      "name": "Benson Steel Limited \u2014 Welding operation modernization",
+      "name": "Benson Steel Limited — Welding operation modernization",
       "location": "Bolton",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2381,7 +2381,7 @@
     },
     {
       "id": "LC-263",
-      "name": "CUBE Building Systems \u2014 Cold-formed steel fabrication operations",
+      "name": "CUBE Building Systems — Cold-formed steel fabrication operations",
       "location": "Brampton",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2390,7 +2390,7 @@
     },
     {
       "id": "LC-264",
-      "name": "Custom Contract Manufacturing Services Inc. \u2014 Machining and robotic equipment for new product line",
+      "name": "Custom Contract Manufacturing Services Inc. — Machining and robotic equipment for new product line",
       "location": "Bolton",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2399,7 +2399,7 @@
     },
     {
       "id": "LC-265",
-      "name": "Integran Technologies Inc. \u2014 Production and infrastructure capacity upgrade",
+      "name": "Integran Technologies Inc. — Production and infrastructure capacity upgrade",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2408,7 +2408,7 @@
     },
     {
       "id": "LC-266",
-      "name": "MTD Metro Tool & Die Ltd. \u2014 Fabrication, laser cutting and forming expansion",
+      "name": "MTD Metro Tool & Die Ltd. — Fabrication, laser cutting and forming expansion",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2417,7 +2417,7 @@
     },
     {
       "id": "LC-267",
-      "name": "Piston Automotive Canada ULC \u2014 First Canadian advanced manufacturing facility",
+      "name": "Piston Automotive Canada ULC — First Canadian advanced manufacturing facility",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2426,7 +2426,7 @@
     },
     {
       "id": "LC-268",
-      "name": "The Produce Counter Ltd. \u2014 Food processing consolidation and modernization",
+      "name": "The Produce Counter Ltd. — Food processing consolidation and modernization",
       "location": "Brampton",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2435,7 +2435,7 @@
     },
     {
       "id": "LC-269",
-      "name": "Temspec Inc. \u2014 HVAC product development and new product lines",
+      "name": "Temspec Inc. — HVAC product development and new product lines",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2444,7 +2444,7 @@
     },
     {
       "id": "LC-270",
-      "name": "TRUELY Foods \u2014 Protein food production capacity upgrade",
+      "name": "TRUELY Foods — Protein food production capacity upgrade",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2453,7 +2453,7 @@
     },
     {
       "id": "LC-271",
-      "name": "Tsubaki of Canada Limited \u2014 Manufacturing automation and process modernization",
+      "name": "Tsubaki of Canada Limited — Manufacturing automation and process modernization",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2462,7 +2462,7 @@
     },
     {
       "id": "LC-272",
-      "name": "Van der Graaf Inc. \u2014 Automated industrial production equipment",
+      "name": "Van der Graaf Inc. — Automated industrial production equipment",
       "location": "Brampton",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2471,7 +2471,7 @@
     },
     {
       "id": "LC-273",
-      "name": "Vive Crop Protection Inc. \u2014 Crop protection technology commercialization",
+      "name": "Vive Crop Protection Inc. — Crop protection technology commercialization",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2480,7 +2480,7 @@
     },
     {
       "id": "LC-274",
-      "name": "Metrolinx / Trillium Guideway Partners \u2014 Ontario Line elevated guideway and stations contract award",
+      "name": "Metrolinx / Trillium Guideway Partners — Ontario Line elevated guideway and stations contract award",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2489,7 +2489,7 @@
     },
     {
       "id": "LC-275",
-      "name": "LCP Quarry Limited \u2014 New quarry licence decision",
+      "name": "LCP Quarry Limited — New quarry licence decision",
       "location": "Ramara",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2498,7 +2498,7 @@
     },
     {
       "id": "LC-276",
-      "name": "Con-Cast Pipe Limited \u2014 Precast concrete plant stormwater system upgrades",
+      "name": "Con-Cast Pipe Limited — Precast concrete plant stormwater system upgrades",
       "location": "Puslinch",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2507,7 +2507,7 @@
     },
     {
       "id": "LC-277",
-      "name": "G. Williams Paving Ltd. \u2014 Asphalt plant stormwater infrastructure",
+      "name": "G. Williams Paving Ltd. — Asphalt plant stormwater infrastructure",
       "location": "Kingston",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2516,7 +2516,7 @@
     },
     {
       "id": "LC-278",
-      "name": "Bluewater Environmental Solutions Inc. \u2014 Bluewater waste transfer station environmental approval",
+      "name": "Bluewater Environmental Solutions Inc. — Bluewater waste transfer station environmental approval",
       "location": "St. Catharines",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2525,7 +2525,7 @@
     },
     {
       "id": "LC-279",
-      "name": "King Paving & Construction Ltd. \u2014 King Paving asphalt plant air approval",
+      "name": "King Paving & Construction Ltd. — King Paving asphalt plant air approval",
       "location": "Burlington",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2534,7 +2534,7 @@
     },
     {
       "id": "LC-280",
-      "name": "AAROC Aggregates Ltd. \u2014 AAROC Ryckman pit capacity approval",
+      "name": "AAROC Aggregates Ltd. — AAROC Ryckman pit capacity approval",
       "location": "Central Elgin",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2543,7 +2543,7 @@
     },
     {
       "id": "LC-281",
-      "name": "CHAR Tech Thorold GP Inc. / CHAR Bioveld Thorold LP \u2014 CHAR Thorold renewable energy facility commissioning update",
+      "name": "CHAR Tech Thorold GP Inc. / CHAR Bioveld Thorold LP — CHAR Thorold renewable energy facility commissioning update",
       "location": "Thorold",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2552,7 +2552,7 @@
     },
     {
       "id": "LC-282",
-      "name": "Schneider Electric Canada Inc. \u2014 Schneider Electric Horner Avenue site development controls",
+      "name": "Schneider Electric Canada Inc. — Schneider Electric Horner Avenue site development controls",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2561,8 +2561,8 @@
     },
     {
       "id": "LC-283",
-      "name": "Ontario Ministry of Transportation \u2014 New Highway 7 Phase 3 proposed designation",
-      "location": "Kitchener\u2013Guelph",
+      "name": "Ontario Ministry of Transportation — New Highway 7 Phase 3 proposed designation",
+      "location": "Kitchener–Guelph",
       "origin": "approved_public_research",
       "public_record_ids": [
         "ontario-ero:026-0996"
@@ -2570,7 +2570,7 @@
     },
     {
       "id": "LC-284",
-      "name": "Winshear Gold Corp. \u2014 Winshear Gold Onion Lake exploration permits",
+      "name": "Winshear Gold Corp. — Winshear Gold Onion Lake exploration permits",
       "location": "Thunder Bay District",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2579,7 +2579,7 @@
     },
     {
       "id": "LC-285",
-      "name": "STLLR Gold Inc. \u2014 STLLR Gold Guibord\u2013Hislop exploration permit",
+      "name": "STLLR Gold Inc. — STLLR Gold Guibord–Hislop exploration permit",
       "location": "Timmins area",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2588,7 +2588,7 @@
     },
     {
       "id": "LC-286",
-      "name": "Indwell Community Homes \u2014 Creekside Apartments environmental risk management",
+      "name": "Indwell Community Homes — Creekside Apartments environmental risk management",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2597,7 +2597,7 @@
     },
     {
       "id": "LC-287",
-      "name": "McCann Redi-Mix Inc. \u2014 Pit extraction amendment proposal",
+      "name": "McCann Redi-Mix Inc. — Pit extraction amendment proposal",
       "location": "Perth South",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2606,7 +2606,7 @@
     },
     {
       "id": "LC-288",
-      "name": "Habitat for Humanity Greater Toronto Area (requester) \u2014 Evans and Arnold mixed-use zoning proposal",
+      "name": "Habitat for Humanity Greater Toronto Area (requester) — Evans and Arnold mixed-use zoning proposal",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2615,7 +2615,7 @@
     },
     {
       "id": "LC-289",
-      "name": "200 Skyway Corp. / Assyrian Church of the East; Asurexe Ltd (representative) \u2014 Skyway seniors residence and care facility zoning request",
+      "name": "200 Skyway Corp. / Assyrian Church of the East; Asurexe Ltd (representative) — Skyway seniors residence and care facility zoning request",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2624,7 +2624,7 @@
     },
     {
       "id": "LC-290",
-      "name": "County of Oxford \u2014 Tillsonburg wastewater plant odour-control equipment",
+      "name": "County of Oxford — Tillsonburg wastewater plant odour-control equipment",
       "location": "Tillsonburg",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2633,7 +2633,7 @@
     },
     {
       "id": "LC-291",
-      "name": "IAMGOLD Corporation \u2014 IAMGOLD tailings dam construction dewatering proposal",
+      "name": "IAMGOLD Corporation — IAMGOLD tailings dam construction dewatering proposal",
       "location": "Gogama area",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2642,7 +2642,7 @@
     },
     {
       "id": "LC-292",
-      "name": "Can Art Aluminum Extrusion Canada Inc. \u2014 Can Art chip collection and dust control changes",
+      "name": "Can Art Aluminum Extrusion Canada Inc. — Can Art chip collection and dust control changes",
       "location": "Brampton",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2651,7 +2651,7 @@
     },
     {
       "id": "LC-293",
-      "name": "Can Art Aluminum Extrusion Canada Inc. \u2014 Can Art anodizing ventilation and tank process changes",
+      "name": "Can Art Aluminum Extrusion Canada Inc. — Can Art anodizing ventilation and tank process changes",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2660,7 +2660,7 @@
     },
     {
       "id": "LC-294",
-      "name": "Dan Patrie Exploration Ltd. \u2014 Dan Patrie Exploration Clifford Township drilling proposal",
+      "name": "Dan Patrie Exploration Ltd. — Dan Patrie Exploration Clifford Township drilling proposal",
       "location": "Clifford Township",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2669,7 +2669,7 @@
     },
     {
       "id": "LC-295",
-      "name": "Amrize Canada Inc. \u2014 Amrize Cornwall West Quarry water-taking proposal",
+      "name": "Amrize Canada Inc. — Amrize Cornwall West Quarry water-taking proposal",
       "location": "South Stormont",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2678,7 +2678,7 @@
     },
     {
       "id": "LC-296",
-      "name": "Agnico Eagle Mines Limited \u2014 Agnico Eagle Sawbill Bay exploration proposals",
+      "name": "Agnico Eagle Mines Limited — Agnico Eagle Sawbill Bay exploration proposals",
       "location": "Atikokan area",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2687,7 +2687,7 @@
     },
     {
       "id": "LC-297",
-      "name": "CRH Canada Group Inc. \u2014 CRH Clarington aggregate wash-water permit renewal",
+      "name": "CRH Canada Group Inc. — CRH Clarington aggregate wash-water permit renewal",
       "location": "Clarington",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2696,7 +2696,7 @@
     },
     {
       "id": "LC-298",
-      "name": "CRH Canada Group Inc. \u2014 CRH Milton ready-mix plant air approval proposal",
+      "name": "CRH Canada Group Inc. — CRH Milton ready-mix plant air approval proposal",
       "location": "Milton",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2705,7 +2705,7 @@
     },
     {
       "id": "LC-299",
-      "name": "Sensient Colors Canada Ltd. \u2014 Sensient Kingston colourants facility environmental approval application",
+      "name": "Sensient Colors Canada Ltd. — Sensient Kingston colourants facility environmental approval application",
       "location": "Kingston",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2714,7 +2714,7 @@
     },
     {
       "id": "LC-300",
-      "name": "Dow Canada Materials Sciences ULC \u2014 Dow Toronto acrylic emulsions environmental application",
+      "name": "Dow Canada Materials Sciences ULC — Dow Toronto acrylic emulsions environmental application",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2723,7 +2723,7 @@
     },
     {
       "id": "LC-301",
-      "name": "River Valley Developments Inc. \u2014 Dolime Quarry dewatering approval application",
+      "name": "River Valley Developments Inc. — Dolime Quarry dewatering approval application",
       "location": "Guelph-Eramosa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2732,7 +2732,7 @@
     },
     {
       "id": "LC-302",
-      "name": "Fox River Resources Corporation \u2014 Fox River Resources Ridge Lake exploration proposal",
+      "name": "Fox River Resources Corporation — Fox River Resources Ridge Lake exploration proposal",
       "location": "Cochrane District",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2741,7 +2741,7 @@
     },
     {
       "id": "LC-303",
-      "name": "Gay Lea Foods Co-operative Limited \u2014 Gay Lea Clayson dairy expansion drainage permit revision",
+      "name": "Gay Lea Foods Co-operative Limited — Gay Lea Clayson dairy expansion drainage permit revision",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2750,7 +2750,7 @@
     },
     {
       "id": "LC-304",
-      "name": "Clean Soils Services Inc. (facility operator at address) \u2014 Industrial and storage building site plan update",
+      "name": "Clean Soils Services Inc. (facility operator at address) — Industrial and storage building site plan update",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2759,7 +2759,7 @@
     },
     {
       "id": "LC-305",
-      "name": "Business Point (public project announcement); PrimePoint Developments also lists project \u2014 Toronto East Business Centre industrial condominium update",
+      "name": "Business Point (public project announcement); PrimePoint Developments also lists project — Toronto East Business Centre industrial condominium update",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2768,7 +2768,7 @@
     },
     {
       "id": "LC-306",
-      "name": "Hyatt Regency Toronto (hotel operator; landowner/permit applicant unverified) \u2014 Hyatt Regency office-to-hotel conversion proposal",
+      "name": "Hyatt Regency Toronto (hotel operator; landowner/permit applicant unverified) — Hyatt Regency office-to-hotel conversion proposal",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2777,7 +2777,7 @@
     },
     {
       "id": "LC-307",
-      "name": "City of Waterloo \u2014 Albert McCormick community centre commercial kitchen and library renewal",
+      "name": "City of Waterloo — Albert McCormick community centre commercial kitchen and library renewal",
       "location": "Waterloo",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2786,7 +2786,7 @@
     },
     {
       "id": "LC-308",
-      "name": "Municipality of West Perth / iN4Structure Ltd. \u2014 Heron Industrial Park construction award",
+      "name": "Municipality of West Perth / iN4Structure Ltd. — Heron Industrial Park construction award",
       "location": "Mitchell",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2795,7 +2795,7 @@
     },
     {
       "id": "LC-309",
-      "name": "Argo Development Corporation \u2014 Macville housing-enabling infrastructure financing and groundbreaking",
+      "name": "Argo Development Corporation — Macville housing-enabling infrastructure financing and groundbreaking",
       "location": "Caledon",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2804,7 +2804,7 @@
     },
     {
       "id": "LC-310",
-      "name": "Woodbine Entertainment Group / City of Toronto \u2014 Woodbine lands infrastructure and transportation master planning",
+      "name": "Woodbine Entertainment Group / City of Toronto — Woodbine lands infrastructure and transportation master planning",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2813,7 +2813,7 @@
     },
     {
       "id": "LC-311",
-      "name": "Manga Hotels \u2014 Carlingview Drive 182-room hotel zoning approval",
+      "name": "Manga Hotels — Carlingview Drive 182-room hotel zoning approval",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2822,7 +2822,7 @@
     },
     {
       "id": "LC-312",
-      "name": "Storytime Developments / Fiera Real Estate \u2014 Ace Brampton industrial condominium development",
+      "name": "Storytime Developments / Fiera Real Estate — Ace Brampton industrial condominium development",
       "location": "Brampton",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2831,7 +2831,7 @@
     },
     {
       "id": "LC-313",
-      "name": "Beedie ON (Southdown Road) Holdings Ltd. \u2014 OCTAVE industrial condominiums at 770 Southdown Road",
+      "name": "Beedie ON (Southdown Road) Holdings Ltd. — OCTAVE industrial condominiums at 770 Southdown Road",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2840,7 +2840,7 @@
     },
     {
       "id": "LC-314",
-      "name": "Amexon Property Management Inc. \u2014 250 Ferrand Drive office-to-rental conversion",
+      "name": "Amexon Property Management Inc. — 250 Ferrand Drive office-to-rental conversion",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2849,7 +2849,7 @@
     },
     {
       "id": "LC-315",
-      "name": "North York Harvest Food Bank \u2014 Community Food Hub construction and fundraising",
+      "name": "North York Harvest Food Bank — Community Food Hub construction and fundraising",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2858,7 +2858,7 @@
     },
     {
       "id": "LC-316",
-      "name": "City of Kawartha Lakes \u2014 Lindsay and Oakwood drinking-water system capacity expansion",
+      "name": "City of Kawartha Lakes — Lindsay and Oakwood drinking-water system capacity expansion",
       "location": "Kawartha Lakes",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2867,7 +2867,7 @@
     },
     {
       "id": "LC-317",
-      "name": "City of Kawartha Lakes \u2014 Mill Street road and storm sewer reconstruction",
+      "name": "City of Kawartha Lakes — Mill Street road and storm sewer reconstruction",
       "location": "Kawartha Lakes",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2876,7 +2876,7 @@
     },
     {
       "id": "LC-318",
-      "name": "Hamilton-Oshawa Port Authority / Canada Clean Fuels \u2014 Port Colborne marine biofuel terminal environmental assessment",
+      "name": "Hamilton-Oshawa Port Authority / Canada Clean Fuels — Port Colborne marine biofuel terminal environmental assessment",
       "location": "Port Colborne",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2885,7 +2885,7 @@
     },
     {
       "id": "LC-319",
-      "name": "Allied Marine & Industrial Inc. \u2014 Port Colborne marine repair facility expansion and equipment modernization",
+      "name": "Allied Marine & Industrial Inc. — Port Colborne marine repair facility expansion and equipment modernization",
       "location": "Port Colborne",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2894,7 +2894,7 @@
     },
     {
       "id": "LC-320",
-      "name": "Amrize Canada Inc. (formerly Lafarge Canada Inc.) \u2014 Uxbridge pit rehabilitation site plan approval",
+      "name": "Amrize Canada Inc. (formerly Lafarge Canada Inc.) — Uxbridge pit rehabilitation site plan approval",
       "location": "Uxbridge",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2903,7 +2903,7 @@
     },
     {
       "id": "LC-321",
-      "name": "SASE Aggregates Ltd. \u2014 Uxbridge integrated aggregate site rehabilitation proposal",
+      "name": "SASE Aggregates Ltd. — Uxbridge integrated aggregate site rehabilitation proposal",
       "location": "Uxbridge",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2912,7 +2912,7 @@
     },
     {
       "id": "LC-322",
-      "name": "10144789 Canada Inc. \u2014 12434 Dixie Road cross-dock warehouse proposal",
+      "name": "10144789 Canada Inc. — 12434 Dixie Road cross-dock warehouse proposal",
       "location": "Caledon",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2921,7 +2921,7 @@
     },
     {
       "id": "LC-323",
-      "name": "QuadReal Property Group \u2014 12489 and 12861 Dixie Road five-building industrial development",
+      "name": "QuadReal Property Group — 12489 and 12861 Dixie Road five-building industrial development",
       "location": "Caledon",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2930,7 +2930,7 @@
     },
     {
       "id": "LC-324",
-      "name": "Region of Peel / Trisan Construction \u2014 Dixie Road and Old School Road watermain and sewer construction",
+      "name": "Region of Peel / Trisan Construction — Dixie Road and Old School Road watermain and sewer construction",
       "location": "Caledon",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2939,7 +2939,7 @@
     },
     {
       "id": "LC-325",
-      "name": "Region of Peel \u2014 West Caledon elevated storage and transmission mains",
+      "name": "Region of Peel — West Caledon elevated storage and transmission mains",
       "location": "Caledon",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2948,7 +2948,7 @@
     },
     {
       "id": "LC-326",
-      "name": "Region of Peel \u2014 Kennedy Road sanitary trunk sewer environmental study",
+      "name": "Region of Peel — Kennedy Road sanitary trunk sewer environmental study",
       "location": "Brampton",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2957,7 +2957,7 @@
     },
     {
       "id": "LC-327",
-      "name": "Region of Peel \u2014 Bolton Zone 7 elevated storage and transmission mains study",
+      "name": "Region of Peel — Bolton Zone 7 elevated storage and transmission mains study",
       "location": "Caledon",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2966,7 +2966,7 @@
     },
     {
       "id": "LC-328",
-      "name": "Region of Peel \u2014 King Street and Emil Kolb Parkway watermain and sanitary sewer",
+      "name": "Region of Peel — King Street and Emil Kolb Parkway watermain and sanitary sewer",
       "location": "Caledon",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2975,7 +2975,7 @@
     },
     {
       "id": "LC-329",
-      "name": "Region of Peel \u2014 Innis Lake Road watermains and sanitary sewer",
+      "name": "Region of Peel — Innis Lake Road watermains and sanitary sewer",
       "location": "Caledon",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2984,7 +2984,7 @@
     },
     {
       "id": "LC-330",
-      "name": "Region of Peel \u2014 Sandhill reservoir, pumping station and feedermain environmental study",
+      "name": "Region of Peel — Sandhill reservoir, pumping station and feedermain environmental study",
       "location": "Caledon",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -2993,7 +2993,7 @@
     },
     {
       "id": "LC-331",
-      "name": "Town of Caledon \u2014 Creditview Road four-lane widening environmental assessment",
+      "name": "Town of Caledon — Creditview Road four-lane widening environmental assessment",
       "location": "Caledon",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3002,7 +3002,7 @@
     },
     {
       "id": "LC-332",
-      "name": "Town of Caledon \u2014 Glasgow Road bridge rehabilitation or replacement study",
+      "name": "Town of Caledon — Glasgow Road bridge rehabilitation or replacement study",
       "location": "Caledon",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3011,7 +3011,7 @@
     },
     {
       "id": "LC-333",
-      "name": "London Transit Commission \u2014 Highbury transit facility rebuild design consultant award",
+      "name": "London Transit Commission — Highbury transit facility rebuild design consultant award",
       "location": "London",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3020,7 +3020,7 @@
     },
     {
       "id": "LC-334",
-      "name": "Municipality of Huron East \u2014 Seaforth wastewater treatment expansion and forcemain upgrades",
+      "name": "Municipality of Huron East — Seaforth wastewater treatment expansion and forcemain upgrades",
       "location": "Seaforth",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3029,7 +3029,7 @@
     },
     {
       "id": "LC-335",
-      "name": "Town of Bradford West Gwillimbury / Ledcor Design-Build (Ontario) Inc. \u2014 Bradford Civic Centre design-build award and construction",
+      "name": "Town of Bradford West Gwillimbury / Ledcor Design-Build (Ontario) Inc. — Bradford Civic Centre design-build award and construction",
       "location": "Bradford West Gwillimbury",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3065,7 +3065,7 @@
     },
     {
       "id": "LC-339",
-      "name": "Michipicoten First Nation \u2014 Water treatment plant upgrades",
+      "name": "Michipicoten First Nation — Water treatment plant upgrades",
       "location": "Michipicoten",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3074,7 +3074,7 @@
     },
     {
       "id": "LC-340",
-      "name": "Pikangikum First Nation \u2014 Short-term water and wastewater upgrades",
+      "name": "Pikangikum First Nation — Short-term water and wastewater upgrades",
       "location": "Pikangikum",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3083,7 +3083,7 @@
     },
     {
       "id": "LC-341",
-      "name": "Kitchenuhmaykoosib Inninuwug First Nation \u2014 Wastewater system upgrades and expansion",
+      "name": "Kitchenuhmaykoosib Inninuwug First Nation — Wastewater system upgrades and expansion",
       "location": "Kitchenuhmaykoosib Inninuwug",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3092,7 +3092,7 @@
     },
     {
       "id": "LC-342",
-      "name": "Seine River First Nation \u2014 Water treatment plant replacement and servicing",
+      "name": "Seine River First Nation — Water treatment plant replacement and servicing",
       "location": "Seine River First Nation",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3101,7 +3101,7 @@
     },
     {
       "id": "LC-343",
-      "name": "Dokis First Nation \u2014 Water treatment plant replacement",
+      "name": "Dokis First Nation — Water treatment plant replacement",
       "location": "Dokis First Nation",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3110,7 +3110,7 @@
     },
     {
       "id": "LC-344",
-      "name": "Hydro One Networks Inc. \u2014 D6 transmission line relocation",
+      "name": "Hydro One Networks Inc. — D6 transmission line relocation",
       "location": "Petawawa / Chalk River",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3119,7 +3119,7 @@
     },
     {
       "id": "LC-345",
-      "name": "Region of Peel \u2014 East-to-West wastewater diversion trunk sewer",
+      "name": "Region of Peel — East-to-West wastewater diversion trunk sewer",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3128,7 +3128,7 @@
     },
     {
       "id": "LC-346",
-      "name": "Hamilton-Oshawa Port Authority \u2014 West Wharf stormwater, surfacing and access gate",
+      "name": "Hamilton-Oshawa Port Authority — West Wharf stormwater, surfacing and access gate",
       "location": "Oshawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3137,7 +3137,7 @@
     },
     {
       "id": "LC-347",
-      "name": "Transport Canada / Parks Canada \u2014 Kingston Inner Harbour sediment management",
+      "name": "Transport Canada / Parks Canada — Kingston Inner Harbour sediment management",
       "location": "Kingston",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3146,7 +3146,7 @@
     },
     {
       "id": "LC-348",
-      "name": "Evergreen Hospice \u2014 Evergreen residential hospice",
+      "name": "Evergreen Hospice — Evergreen residential hospice",
       "location": "Markham",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3155,7 +3155,7 @@
     },
     {
       "id": "LC-349",
-      "name": "Bearskin Lake First Nation \u2014 Micro subdivision development",
+      "name": "Bearskin Lake First Nation — Micro subdivision development",
       "location": "Bearskin Lake First Nation",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3164,7 +3164,7 @@
     },
     {
       "id": "LC-350",
-      "name": "Ojibways of Onigaming First Nation \u2014 Mikinaak Community Youth Cultural Centre",
+      "name": "Ojibways of Onigaming First Nation — Mikinaak Community Youth Cultural Centre",
       "location": "Nestor Falls",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3173,7 +3173,7 @@
     },
     {
       "id": "LC-351",
-      "name": "City of Ottawa \u2014 Carling Avenue Bridge rehabilitation",
+      "name": "City of Ottawa — Carling Avenue Bridge rehabilitation",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3182,7 +3182,7 @@
     },
     {
       "id": "LC-352",
-      "name": "City of Ottawa \u2014 Kizell Municipal Drain maintenance and improvements",
+      "name": "City of Ottawa — Kizell Municipal Drain maintenance and improvements",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3191,7 +3191,7 @@
     },
     {
       "id": "LC-353",
-      "name": "National Capital Commission / City of Ottawa \u2014 Cave Creek Collector Sewer relocation \u2014 phase 1",
+      "name": "National Capital Commission / City of Ottawa — Cave Creek Collector Sewer relocation — phase 1",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3200,7 +3200,7 @@
     },
     {
       "id": "LC-354",
-      "name": "THEIA Group / Public Services and Procurement Canada \u2014 Odenak district energy distribution connection",
+      "name": "THEIA Group / Public Services and Procurement Canada — Odenak district energy distribution connection",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3209,7 +3209,7 @@
     },
     {
       "id": "LC-355",
-      "name": "Grassy Narrows First Nation \u2014 Kitapinoojiminaanik Family Services building",
+      "name": "Grassy Narrows First Nation — Kitapinoojiminaanik Family Services building",
       "location": "Grassy Narrows First Nation",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3218,7 +3218,7 @@
     },
     {
       "id": "LC-356",
-      "name": "Public Services and Procurement Canada \u2014 98 Manitoba Street environmental remediation",
+      "name": "Public Services and Procurement Canada — 98 Manitoba Street environmental remediation",
       "location": "Bracebridge",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3227,7 +3227,7 @@
     },
     {
       "id": "LC-357",
-      "name": "Correctional Service Canada \u2014 Collins Bay Institution fuel storage tank replacements",
+      "name": "Correctional Service Canada — Collins Bay Institution fuel storage tank replacements",
       "location": "Kingston",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3236,7 +3236,7 @@
     },
     {
       "id": "LC-358",
-      "name": "Department of National Defence \u2014 Fort York Armoury roof and drainage rehabilitation",
+      "name": "Department of National Defence — Fort York Armoury roof and drainage rehabilitation",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3245,7 +3245,7 @@
     },
     {
       "id": "LC-359",
-      "name": "Department of National Defence \u2014 Petroleum storage tank system upgrades",
+      "name": "Department of National Defence — Petroleum storage tank system upgrades",
       "location": "North Bay",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3254,7 +3254,7 @@
     },
     {
       "id": "LC-360",
-      "name": "Canadian Nuclear Laboratories \u2014 Chalk River Near Surface Disposal Facility",
+      "name": "Canadian Nuclear Laboratories — Chalk River Near Surface Disposal Facility",
       "location": "Deep River",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3263,7 +3263,7 @@
     },
     {
       "id": "LC-361",
-      "name": "Northumberland County \u2014 Campbellford second Trent River crossing",
+      "name": "Northumberland County — Campbellford second Trent River crossing",
       "location": "Campbellford",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3272,7 +3272,7 @@
     },
     {
       "id": "LC-362",
-      "name": "City of Ottawa \u2014 Blair Road transit priority and HOV lanes",
+      "name": "City of Ottawa — Blair Road transit priority and HOV lanes",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3281,7 +3281,7 @@
     },
     {
       "id": "LC-363",
-      "name": "City of Ottawa \u2014 Baseline\u2013Heron Transitway, Algonquin College to Billings Bridge",
+      "name": "City of Ottawa — Baseline–Heron Transitway, Algonquin College to Billings Bridge",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3290,7 +3290,7 @@
     },
     {
       "id": "LC-364",
-      "name": "Shoal Lake 40 First Nation \u2014 Shoal Lake 40 wastewater infrastructure",
+      "name": "Shoal Lake 40 First Nation — Shoal Lake 40 wastewater infrastructure",
       "location": "Shoal Lake 40",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3299,7 +3299,7 @@
     },
     {
       "id": "LC-365",
-      "name": "City of Ottawa \u2014 Eccolands Park boat launch rehabilitation",
+      "name": "City of Ottawa — Eccolands Park boat launch rehabilitation",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3308,7 +3308,7 @@
     },
     {
       "id": "LC-366",
-      "name": "City of Kingston \u2014 Cecil and Wilma Graham Park improvements",
+      "name": "City of Kingston — Cecil and Wilma Graham Park improvements",
       "location": "Kingston",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3317,7 +3317,7 @@
     },
     {
       "id": "LC-367",
-      "name": "Pine View Golf Course Inc. \u2014 Pine View Golf Course clubhouse replacement",
+      "name": "Pine View Golf Course Inc. — Pine View Golf Course clubhouse replacement",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3326,7 +3326,7 @@
     },
     {
       "id": "LC-368",
-      "name": "City of Toronto \u2014 Conlins Road stormwater outfall restoration",
+      "name": "City of Toronto — Conlins Road stormwater outfall restoration",
       "location": "Scarborough",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3335,7 +3335,7 @@
     },
     {
       "id": "LC-369",
-      "name": "Deer Lake First Nation \u2014 Deer Lake First Nation Small Business Centre",
+      "name": "Deer Lake First Nation — Deer Lake First Nation Small Business Centre",
       "location": "Deer Lake First Nation",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3344,7 +3344,7 @@
     },
     {
       "id": "LC-370",
-      "name": "Mohawks of the Bay of Quinte / Indigenous Services Canada \u2014 MBQ flood-affected property rehabilitation",
+      "name": "Mohawks of the Bay of Quinte / Indigenous Services Canada — MBQ flood-affected property rehabilitation",
       "location": "Tyendinaga Mohawk Territory",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3353,7 +3353,7 @@
     },
     {
       "id": "LC-371",
-      "name": "Mitaanjigamiing First Nation \u2014 Mitaanjigamiing First Nation subdivision development",
+      "name": "Mitaanjigamiing First Nation — Mitaanjigamiing First Nation subdivision development",
       "location": "Mitaanjigamiing First Nation",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3362,7 +3362,7 @@
     },
     {
       "id": "LC-372",
-      "name": "Eabametoong First Nation \u2014 Eabametoong First Nation ten-lot subdivision",
+      "name": "Eabametoong First Nation — Eabametoong First Nation ten-lot subdivision",
       "location": "Eabametoong First Nation",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3371,7 +3371,7 @@
     },
     {
       "id": "LC-373",
-      "name": "Chippewas of Nawash Unceded First Nation \u2014 Chippewas of Nawash lot servicing",
+      "name": "Chippewas of Nawash Unceded First Nation — Chippewas of Nawash lot servicing",
       "location": "Neyaashiinigmiing",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3380,7 +3380,7 @@
     },
     {
       "id": "LC-374",
-      "name": "Animakee Wa Zhing #37 First Nation \u2014 Windigo Island dock replacement",
+      "name": "Animakee Wa Zhing #37 First Nation — Windigo Island dock replacement",
       "location": "Windigo Island",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3515,7 +3515,7 @@
     },
     {
       "id": "LC-389",
-      "name": "Algoma Steel \u2014 plate and beam mill engineering",
+      "name": "Algoma Steel — plate and beam mill engineering",
       "location": "Sault Ste. Marie",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3560,7 +3560,7 @@
     },
     {
       "id": "LC-394",
-      "name": "GFG Resources \u2014 Goldarm 2027 exploration program",
+      "name": "GFG Resources — Goldarm 2027 exploration program",
       "location": "Timmins",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3569,7 +3569,7 @@
     },
     {
       "id": "LC-395",
-      "name": "Thunder Gold \u2014 Tower Mountain 2027 drilling program",
+      "name": "Thunder Gold — Tower Mountain 2027 drilling program",
       "location": "Thunder Bay district",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3578,7 +3578,7 @@
     },
     {
       "id": "LC-396",
-      "name": "CEMI \u2014 MICA-2 mining innovation commercialization initiative",
+      "name": "CEMI — MICA-2 mining innovation commercialization initiative",
       "location": "Greater Sudbury",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3587,7 +3587,7 @@
     },
     {
       "id": "LC-397",
-      "name": "Kenorland Minerals \u2014 Lang Lake geochemical exploration",
+      "name": "Kenorland Minerals — Lang Lake geochemical exploration",
       "location": "Northwestern Ontario",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3596,7 +3596,7 @@
     },
     {
       "id": "LC-398",
-      "name": "Kenorland Minerals \u2014 Garden Lake initial exploration program",
+      "name": "Kenorland Minerals — Garden Lake initial exploration program",
       "location": "Northwestern Ontario",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3605,7 +3605,7 @@
     },
     {
       "id": "LC-399",
-      "name": "Derry Ten Limited \u2014 five-block Hurontario and Derry commercial development",
+      "name": "Derry Ten Limited — five-block Hurontario and Derry commercial development",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3614,7 +3614,7 @@
     },
     {
       "id": "LC-400",
-      "name": "Yukon PropCo \u2014 Midland Point Road sewage works replacement",
+      "name": "Yukon PropCo — Midland Point Road sewage works replacement",
       "location": "Midland",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3623,7 +3623,7 @@
     },
     {
       "id": "LC-401",
-      "name": "Dryden Gold \u2014 Ignace-area mechanized drilling permit",
+      "name": "Dryden Gold — Ignace-area mechanized drilling permit",
       "location": "Kenora District",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3650,7 +3650,7 @@
     },
     {
       "id": "LC-404",
-      "name": "Grand Council Treaty 3 \u2014 regional food hub development planning",
+      "name": "Grand Council Treaty 3 — regional food hub development planning",
       "location": "Treaty 3 territory",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3659,7 +3659,7 @@
     },
     {
       "id": "LC-405",
-      "name": "Regional Food Processing Innovation Fund \u2014 Southern Ontario modernization intake",
+      "name": "Regional Food Processing Innovation Fund — Southern Ontario modernization intake",
       "location": "Southern Ontario",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3668,7 +3668,7 @@
     },
     {
       "id": "LC-406",
-      "name": "Total Metals \u2014 Ewart Township early exploration drilling authorization",
+      "name": "Total Metals — Ewart Township early exploration drilling authorization",
       "location": "Kenora District",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3677,7 +3677,7 @@
     },
     {
       "id": "LC-407",
-      "name": "Sonele \u2014 Markham ultrasound and medical device manufacturing expansion",
+      "name": "Sonele — Markham ultrasound and medical device manufacturing expansion",
       "location": "Markham",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3713,7 +3713,7 @@
     },
     {
       "id": "LC-411",
-      "name": "Linamar \u2014 Myant textile computing manufacturing partnership",
+      "name": "Linamar — Myant textile computing manufacturing partnership",
       "location": "Guelph",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3722,7 +3722,7 @@
     },
     {
       "id": "LC-412",
-      "name": "Pinty's Oakville \u2014 Line 3 dust collector replacement with scrubber",
+      "name": "Pinty's Oakville — Line 3 dust collector replacement with scrubber",
       "location": "Oakville",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3731,7 +3731,7 @@
     },
     {
       "id": "LC-413",
-      "name": "Thornbury wastewater treatment plant outfall \u2014 marine construction restart monitoring",
+      "name": "Thornbury wastewater treatment plant outfall — marine construction restart monitoring",
       "location": "Thornbury",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3740,7 +3740,7 @@
     },
     {
       "id": "LC-414",
-      "name": "Shelburne wastewater plant expansion \u2014 tender award and commissioning monitoring",
+      "name": "Shelburne wastewater plant expansion — tender award and commissioning monitoring",
       "location": "Shelburne",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3749,7 +3749,7 @@
     },
     {
       "id": "LC-415",
-      "name": "Pacific Industrial Condos \u2014 Scarborough construction and tenant activation",
+      "name": "Pacific Industrial Condos — Scarborough construction and tenant activation",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3758,7 +3758,7 @@
     },
     {
       "id": "LC-416",
-      "name": "Harris Brothers \u2014 Chatham asphalt and concrete recycling operations",
+      "name": "Harris Brothers — Chatham asphalt and concrete recycling operations",
       "location": "Chatham",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3767,7 +3767,7 @@
     },
     {
       "id": "LC-417",
-      "name": "309\u2013311 Augusta Avenue \u2014 Kensington Market hotel proposal",
+      "name": "309–311 Augusta Avenue — Kensington Market hotel proposal",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3776,7 +3776,7 @@
     },
     {
       "id": "LC-418",
-      "name": "Wallace Avenue and Ward Street employment lands \u2014 redesignation application",
+      "name": "Wallace Avenue and Ward Street employment lands — redesignation application",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3785,7 +3785,7 @@
     },
     {
       "id": "LC-419",
-      "name": "Rodman Hall / Twelve-Mile Recovery Centre \u2014 institutional annex proposal",
+      "name": "Rodman Hall / Twelve-Mile Recovery Centre — institutional annex proposal",
       "location": "St. Catharines",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3794,7 +3794,7 @@
     },
     {
       "id": "LC-420",
-      "name": "8 Gale Crescent \u2014 three-building mixed-use proposal",
+      "name": "8 Gale Crescent — three-building mixed-use proposal",
       "location": "St. Catharines",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3803,7 +3803,7 @@
     },
     {
       "id": "LC-421",
-      "name": "Fourth Avenue \u2014 two mixed-use buildings and future development block",
+      "name": "Fourth Avenue — two mixed-use buildings and future development block",
       "location": "St. Catharines",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3812,7 +3812,7 @@
     },
     {
       "id": "LC-422",
-      "name": "Toronto Carpet Factory \u2014 37-storey mixed-use redevelopment proposal",
+      "name": "Toronto Carpet Factory — 37-storey mixed-use redevelopment proposal",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3821,7 +3821,7 @@
     },
     {
       "id": "LC-423",
-      "name": "Toronto Pearson LIFT \u2014 terminal and airport infrastructure modernization",
+      "name": "Toronto Pearson LIFT — terminal and airport infrastructure modernization",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3839,7 +3839,7 @@
     },
     {
       "id": "LC-425",
-      "name": "Area X.O \u2014 research and workshop facility redevelopment",
+      "name": "Area X.O — research and workshop facility redevelopment",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3848,7 +3848,7 @@
     },
     {
       "id": "LC-426",
-      "name": "TerraCanada Science and Innovation Hub \u2014 National Capital Area",
+      "name": "TerraCanada Science and Innovation Hub — National Capital Area",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3857,7 +3857,7 @@
     },
     {
       "id": "LC-427",
-      "name": "Eastern Bridge \u2014 National Capital Region Ontario-side opportunity monitoring",
+      "name": "Eastern Bridge — National Capital Region Ontario-side opportunity monitoring",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3866,7 +3866,7 @@
     },
     {
       "id": "LC-428",
-      "name": "Greenbank municipal transformer station \u2014 South Nepean",
+      "name": "Greenbank municipal transformer station — South Nepean",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3875,7 +3875,7 @@
     },
     {
       "id": "LC-429",
-      "name": "Rouge National Urban Park \u2014 2026\u201327 wetland restoration program",
+      "name": "Rouge National Urban Park — 2026–27 wetland restoration program",
       "location": "Toronto and Markham",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3884,7 +3884,7 @@
     },
     {
       "id": "LC-430",
-      "name": "Rouge National Urban Park \u2014 2026 wastewater system renewal",
+      "name": "Rouge National Urban Park — 2026 wastewater system renewal",
       "location": "Toronto and Pickering",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3893,7 +3893,7 @@
     },
     {
       "id": "LC-431",
-      "name": "Summer Beaver nursing station \u2014 fuel-system renewal",
+      "name": "Summer Beaver nursing station — fuel-system renewal",
       "location": "Summer Beaver",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3902,7 +3902,7 @@
     },
     {
       "id": "LC-432",
-      "name": "M\u0101dah\u00f2k\u00ec Farm \u2014 lodge extension and electrical modernization",
+      "name": "Mādahòkì Farm — lodge extension and electrical modernization",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3911,7 +3911,7 @@
     },
     {
       "id": "LC-433",
-      "name": "Stillwater Creek floodplain \u2014 wetland restoration",
+      "name": "Stillwater Creek floodplain — wetland restoration",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3920,7 +3920,7 @@
     },
     {
       "id": "LC-434",
-      "name": "Bruce Peninsula National Park \u2014 multi-year utility vegetation management",
+      "name": "Bruce Peninsula National Park — multi-year utility vegetation management",
       "location": "Northern Bruce Peninsula",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3929,7 +3929,7 @@
     },
     {
       "id": "LC-435",
-      "name": "Canada Post \u2014 GTA postal-facility pavement renewal",
+      "name": "Canada Post — GTA postal-facility pavement renewal",
       "location": "Greater Toronto Area",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3938,7 +3938,7 @@
     },
     {
       "id": "LC-436",
-      "name": "Warner Building \u2014 EV infrastructure and outdoor storage improvements",
+      "name": "Warner Building — EV infrastructure and outdoor storage improvements",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3947,7 +3947,7 @@
     },
     {
       "id": "LC-437",
-      "name": "Mississaugas of Scugog Island First Nation \u2014 micro-subdivision infrastructure",
+      "name": "Mississaugas of Scugog Island First Nation — micro-subdivision infrastructure",
       "location": "Scugog Island",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3956,7 +3956,7 @@
     },
     {
       "id": "LC-438",
-      "name": "Serpent River First Nation \u2014 18-lot micro-subdivision infrastructure",
+      "name": "Serpent River First Nation — 18-lot micro-subdivision infrastructure",
       "location": "Serpent River First Nation",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3965,7 +3965,7 @@
     },
     {
       "id": "LC-439",
-      "name": "Ojibway Shores \u2014 Detroit River fish-habitat construction",
+      "name": "Ojibway Shores — Detroit River fish-habitat construction",
       "location": "Windsor",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3974,7 +3974,7 @@
     },
     {
       "id": "LC-440",
-      "name": "Nuclear Power Demonstration facility \u2014 proposed decommissioning",
+      "name": "Nuclear Power Demonstration facility — proposed decommissioning",
       "location": "Rolphton",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3983,7 +3983,7 @@
     },
     {
       "id": "LC-441",
-      "name": "Whitby Harbour \u2014 shoreline protection renewal",
+      "name": "Whitby Harbour — shoreline protection renewal",
       "location": "Whitby",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -3992,7 +3992,7 @@
     },
     {
       "id": "LC-442",
-      "name": "John G. Diefenbaker site \u2014 podium and building-envelope rehabilitation",
+      "name": "John G. Diefenbaker site — podium and building-envelope rehabilitation",
       "location": "Ottawa",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4001,7 +4001,7 @@
     },
     {
       "id": "LC-443",
-      "name": "5100 Erin Mills Parkway \u2014 Restaurant with drive-through facility",
+      "name": "5100 Erin Mills Parkway — Restaurant with drive-through facility",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4010,7 +4010,7 @@
     },
     {
       "id": "LC-444",
-      "name": "1094 & 1108 Eglinton Avenue East \u2014 Automobile dealership",
+      "name": "1094 & 1108 Eglinton Avenue East — Automobile dealership",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4019,7 +4019,7 @@
     },
     {
       "id": "LC-445",
-      "name": "5990 Indian Line \u2014 16-storey hotel development",
+      "name": "5990 Indian Line — 16-storey hotel development",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4028,7 +4028,7 @@
     },
     {
       "id": "LC-446",
-      "name": "2525 Dixie Road \u2014 Car wash development",
+      "name": "2525 Dixie Road — Car wash development",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4037,7 +4037,7 @@
     },
     {
       "id": "LC-447",
-      "name": "3250 Argentia Road \u2014 Commercial plaza development",
+      "name": "3250 Argentia Road — Commercial plaza development",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4046,7 +4046,7 @@
     },
     {
       "id": "LC-448",
-      "name": "2100 Syntex Court \u2014 Industrial building addition",
+      "name": "2100 Syntex Court — Industrial building addition",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4055,7 +4055,7 @@
     },
     {
       "id": "LC-449",
-      "name": "2316 Hurontario Street \u2014 Fire station expansion and renovation",
+      "name": "2316 Hurontario Street — Fire station expansion and renovation",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4064,7 +4064,7 @@
     },
     {
       "id": "LC-450",
-      "name": "8 Falconer Drive \u2014 Two new industrial buildings",
+      "name": "8 Falconer Drive — Two new industrial buildings",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4073,7 +4073,7 @@
     },
     {
       "id": "LC-451",
-      "name": "6995 Dixie Road \u2014 Gas station redevelopment",
+      "name": "6995 Dixie Road — Gas station redevelopment",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4082,7 +4082,7 @@
     },
     {
       "id": "LC-452",
-      "name": "7280 Airport Road \u2014 Expansion of existing worship, private school and community facilities",
+      "name": "7280 Airport Road — Expansion of existing worship, private school and community facilities",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4091,7 +4091,7 @@
     },
     {
       "id": "LC-453",
-      "name": "2695 Credit Valley Road \u2014 New car wash building",
+      "name": "2695 Credit Valley Road — New car wash building",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4100,7 +4100,7 @@
     },
     {
       "id": "LC-454",
-      "name": "6605 Hurontario Street \u2014 Hotel planned with existing office building retained",
+      "name": "6605 Hurontario Street — Hotel planned with existing office building retained",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4109,7 +4109,7 @@
     },
     {
       "id": "LC-455",
-      "name": "7255 Saint Barbara Boulevard \u2014 Place of religious assembly",
+      "name": "7255 Saint Barbara Boulevard — Place of religious assembly",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4118,7 +4118,7 @@
     },
     {
       "id": "LC-456",
-      "name": "2318 Dundas Street West \u2014 Automobile dealership",
+      "name": "2318 Dundas Street West — Automobile dealership",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4127,7 +4127,7 @@
     },
     {
       "id": "LC-457",
-      "name": "3520 Odyssey Drive \u2014 Religious assembly and funeral establishment",
+      "name": "3520 Odyssey Drive — Religious assembly and funeral establishment",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4136,7 +4136,7 @@
     },
     {
       "id": "LC-458",
-      "name": "0 Tenth Line West \u2014 Industrial building with electrical compound and a separate application for two industrial buildings at same stated location",
+      "name": "0 Tenth Line West — Industrial building with electrical compound and a separate application for two industrial buildings at same stated location",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4145,7 +4145,7 @@
     },
     {
       "id": "LC-459",
-      "name": "3092 Mavis Road \u2014 Retail plaza",
+      "name": "3092 Mavis Road — Retail plaza",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4154,7 +4154,7 @@
     },
     {
       "id": "LC-460",
-      "name": "1024 Westport Crescent \u2014 Industrial building with office",
+      "name": "1024 Westport Crescent — Industrial building with office",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4163,7 +4163,7 @@
     },
     {
       "id": "LC-461",
-      "name": "7171 Hurontario Street \u2014 Office building and parking structure",
+      "name": "7171 Hurontario Street — Office building and parking structure",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4172,7 +4172,7 @@
     },
     {
       "id": "LC-462",
-      "name": "7114 Hurontario Street \u2014 10-storey hotel, 136 rooms and restaurant space",
+      "name": "7114 Hurontario Street — 10-storey hotel, 136 rooms and restaurant space",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4181,7 +4181,7 @@
     },
     {
       "id": "LC-463",
-      "name": "5400 Dixie Road \u2014 Hotel with accessory uses",
+      "name": "5400 Dixie Road — Hotel with accessory uses",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4190,7 +4190,7 @@
     },
     {
       "id": "LC-464",
-      "name": "6070 Kestrel Road \u2014 Industrial building",
+      "name": "6070 Kestrel Road — Industrial building",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4199,7 +4199,7 @@
     },
     {
       "id": "LC-465",
-      "name": "5380 Maingate Drive \u2014 Industrial building addition",
+      "name": "5380 Maingate Drive — Industrial building addition",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4208,7 +4208,7 @@
     },
     {
       "id": "LC-466",
-      "name": "3575 Platinum Drive \u2014 Revised commercial development with two single-storey and two two-storey buildings",
+      "name": "3575 Platinum Drive — Revised commercial development with two single-storey and two two-storey buildings",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4217,7 +4217,7 @@
     },
     {
       "id": "LC-467",
-      "name": "5122 Timberlea Boulevard \u2014 Industrial addition",
+      "name": "5122 Timberlea Boulevard — Industrial addition",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4226,7 +4226,7 @@
     },
     {
       "id": "LC-468",
-      "name": "350 and 360 Passmore Avenue \u2014 Two small-bay industrial buildings",
+      "name": "350 and 360 Passmore Avenue — Two small-bay industrial buildings",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4235,7 +4235,7 @@
     },
     {
       "id": "LC-469",
-      "name": "720 King Street West \u2014 Commercial building self-storage conversion",
+      "name": "720 King Street West — Commercial building self-storage conversion",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4244,7 +4244,7 @@
     },
     {
       "id": "LC-470",
-      "name": "689 King Street West \u2014 Hotel and rental mixed-use tower",
+      "name": "689 King Street West — Hotel and rental mixed-use tower",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4253,7 +4253,7 @@
     },
     {
       "id": "LC-471",
-      "name": "795 Pharmacy Avenue \u2014 Industrial building office and warehouse expansion",
+      "name": "795 Pharmacy Avenue — Industrial building office and warehouse expansion",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4262,7 +4262,7 @@
     },
     {
       "id": "LC-472",
-      "name": "156 and 160 John Street \u2014 Office-to-hotel conversion",
+      "name": "156 and 160 John Street — Office-to-hotel conversion",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4271,7 +4271,7 @@
     },
     {
       "id": "LC-473",
-      "name": "590 Wilson Avenue \u2014 Mixed-use district redevelopment",
+      "name": "590 Wilson Avenue — Mixed-use district redevelopment",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4280,7 +4280,7 @@
     },
     {
       "id": "LC-474",
-      "name": "8\u201328 Westmore Drive \u2014 Three industrial condominium buildings",
+      "name": "8–28 Westmore Drive — Three industrial condominium buildings",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4289,7 +4289,7 @@
     },
     {
       "id": "LC-475",
-      "name": "135 Vanderhoof Avenue \u2014 Industrial building for two tenants",
+      "name": "135 Vanderhoof Avenue — Industrial building for two tenants",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4298,7 +4298,7 @@
     },
     {
       "id": "LC-476",
-      "name": "2250\u20132290 Markham Road \u2014 Self-storage, warehouse and retail redevelopment amendment",
+      "name": "2250–2290 Markham Road — Self-storage, warehouse and retail redevelopment amendment",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4307,7 +4307,7 @@
     },
     {
       "id": "LC-477",
-      "name": "1278 and 1286 Dupont Street \u2014 Eight-storey self-storage warehouse",
+      "name": "1278 and 1286 Dupont Street — Eight-storey self-storage warehouse",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4316,7 +4316,7 @@
     },
     {
       "id": "LC-478",
-      "name": "700 and 770 Fenmar Drive \u2014 Manufacturing facility addition",
+      "name": "700 and 770 Fenmar Drive — Manufacturing facility addition",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4325,7 +4325,7 @@
     },
     {
       "id": "LC-479",
-      "name": "67 Elm Street \u2014 18-storey hotel and retail development",
+      "name": "67 Elm Street — 18-storey hotel and retail development",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4334,7 +4334,7 @@
     },
     {
       "id": "LC-480",
-      "name": "1125 Finch Avenue West \u2014 Four-storey self-storage building",
+      "name": "1125 Finch Avenue West — Four-storey self-storage building",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4343,7 +4343,7 @@
     },
     {
       "id": "LC-481",
-      "name": "1191 Kennedy Road \u2014 Vehicle repair and sales facility conversion",
+      "name": "1191 Kennedy Road — Vehicle repair and sales facility conversion",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4352,7 +4352,7 @@
     },
     {
       "id": "LC-482",
-      "name": "155 Bermondsey Road \u2014 Warehouse expansion and panel fabrication",
+      "name": "155 Bermondsey Road — Warehouse expansion and panel fabrication",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4361,7 +4361,7 @@
     },
     {
       "id": "LC-483",
-      "name": "60 Birmingham Street \u2014 Cleanroom fit-out",
+      "name": "60 Birmingham Street — Cleanroom fit-out",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4370,7 +4370,7 @@
     },
     {
       "id": "LC-484",
-      "name": "4925 Dufferin Street \u2014 Processing and storage fire protection extension",
+      "name": "4925 Dufferin Street — Processing and storage fire protection extension",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4379,7 +4379,7 @@
     },
     {
       "id": "LC-485",
-      "name": "110 Mack Avenue \u2014 Walk-in cold storage installation",
+      "name": "110 Mack Avenue — Walk-in cold storage installation",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4388,7 +4388,7 @@
     },
     {
       "id": "LC-486",
-      "name": "124 Church Street \u2014 Upper-floor building renovation",
+      "name": "124 Church Street — Upper-floor building renovation",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4397,7 +4397,7 @@
     },
     {
       "id": "LC-487",
-      "name": "4100 Midland Avenue \u2014 New mezzanine",
+      "name": "4100 Midland Avenue — New mezzanine",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4406,7 +4406,7 @@
     },
     {
       "id": "LC-488",
-      "name": "64 Arrow Road \u2014 321 kW rooftop solar installation",
+      "name": "64 Arrow Road — 321 kW rooftop solar installation",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4415,7 +4415,7 @@
     },
     {
       "id": "LC-489",
-      "name": "500 Commissioners Street \u2014 Electrical room addition",
+      "name": "500 Commissioners Street — Electrical room addition",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4424,7 +4424,7 @@
     },
     {
       "id": "LC-490",
-      "name": "905 King Street West \u2014 Cooling and power infrastructure upgrade",
+      "name": "905 King Street West — Cooling and power infrastructure upgrade",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4433,7 +4433,7 @@
     },
     {
       "id": "LC-491",
-      "name": "5 Camden Street \u2014 Industrial property office conversion",
+      "name": "5 Camden Street — Industrial property office conversion",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4442,7 +4442,7 @@
     },
     {
       "id": "LC-492",
-      "name": "3471 Lake Shore Boulevard West \u2014 Hotel conversion and fit-out",
+      "name": "3471 Lake Shore Boulevard West — Hotel conversion and fit-out",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4451,7 +4451,7 @@
     },
     {
       "id": "LC-493",
-      "name": "328 Passmore Avenue \u2014 Food-processing plant alterations",
+      "name": "328 Passmore Avenue — Food-processing plant alterations",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4460,7 +4460,7 @@
     },
     {
       "id": "LC-494",
-      "name": "125 Nashdene Road \u2014 Warehouse ventilation and layout changes",
+      "name": "125 Nashdene Road — Warehouse ventilation and layout changes",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4469,7 +4469,7 @@
     },
     {
       "id": "LC-495",
-      "name": "38 Avenue Road \u2014 Office and laboratory conversion",
+      "name": "38 Avenue Road — Office and laboratory conversion",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4478,7 +4478,7 @@
     },
     {
       "id": "LC-496",
-      "name": "41 Metropolitan Road \u2014 Laundry and dry-cleaning plant fit-out",
+      "name": "41 Metropolitan Road — Laundry and dry-cleaning plant fit-out",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4487,7 +4487,7 @@
     },
     {
       "id": "LC-497",
-      "name": "77 Wade Avenue \u2014 Multi-floor building services fit-out",
+      "name": "77 Wade Avenue — Multi-floor building services fit-out",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4496,7 +4496,7 @@
     },
     {
       "id": "LC-498",
-      "name": "61 Milne Avenue \u2014 Warehouse freezer installation",
+      "name": "61 Milne Avenue — Warehouse freezer installation",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4505,7 +4505,7 @@
     },
     {
       "id": "LC-499",
-      "name": "34 Vansco Road \u2014 Dry storage and equipment alterations",
+      "name": "34 Vansco Road — Dry storage and equipment alterations",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4514,7 +4514,7 @@
     },
     {
       "id": "LC-500",
-      "name": "67 Front Street East \u2014 Pod hotel conversion",
+      "name": "67 Front Street East — Pod hotel conversion",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4523,7 +4523,7 @@
     },
     {
       "id": "LC-501",
-      "name": "105 Nugget Avenue \u2014 Warehouse interior and pallet-racking upgrade",
+      "name": "105 Nugget Avenue — Warehouse interior and pallet-racking upgrade",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4532,7 +4532,7 @@
     },
     {
       "id": "LC-502",
-      "name": "25 Rakely Court \u2014 Milk tank foundation installation",
+      "name": "25 Rakely Court — Milk tank foundation installation",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4541,7 +4541,7 @@
     },
     {
       "id": "LC-503",
-      "name": "2 Norelco Drive \u2014 New industrial facility HVAC",
+      "name": "2 Norelco Drive — New industrial facility HVAC",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4550,7 +4550,7 @@
     },
     {
       "id": "LC-504",
-      "name": "70 Maybrook Drive \u2014 Warehouse loading and building-services alterations",
+      "name": "70 Maybrook Drive — Warehouse loading and building-services alterations",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4559,7 +4559,7 @@
     },
     {
       "id": "LC-505",
-      "name": "41 Fraser Avenue \u2014 Loading dock replacement",
+      "name": "41 Fraser Avenue — Loading dock replacement",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4568,7 +4568,7 @@
     },
     {
       "id": "LC-506",
-      "name": "322\u2013324 Horner Avenue \u2014 Industrial pallet-racking installation",
+      "name": "322–324 Horner Avenue — Industrial pallet-racking installation",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4577,7 +4577,7 @@
     },
     {
       "id": "LC-507",
-      "name": "107 Shorting Road \u2014 Food processing freezer installation",
+      "name": "107 Shorting Road — Food processing freezer installation",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4586,7 +4586,7 @@
     },
     {
       "id": "LC-508",
-      "name": "249 Queens Quay West \u2014 Hotel hospitality-area renovation",
+      "name": "249 Queens Quay West — Hotel hospitality-area renovation",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4595,7 +4595,7 @@
     },
     {
       "id": "LC-509",
-      "name": "15 Sinclair Street \u2014 Commissary kitchen conversion",
+      "name": "15 Sinclair Street — Commissary kitchen conversion",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4604,7 +4604,7 @@
     },
     {
       "id": "LC-510",
-      "name": "2255 Markham Road \u2014 Freestanding warehouse rack installation",
+      "name": "2255 Markham Road — Freestanding warehouse rack installation",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4613,7 +4613,7 @@
     },
     {
       "id": "LC-511",
-      "name": "165 Summerlea Road \u2014 Industrial property alteration",
+      "name": "165 Summerlea Road — Industrial property alteration",
       "location": "Brampton",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4622,7 +4622,7 @@
     },
     {
       "id": "LC-512",
-      "name": "6 Abacus Road \u2014 Industrial property renovation",
+      "name": "6 Abacus Road — Industrial property renovation",
       "location": "Brampton",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4631,7 +4631,7 @@
     },
     {
       "id": "LC-513",
-      "name": "238 Glidden Road \u2014 Industrial addition shell",
+      "name": "238 Glidden Road — Industrial addition shell",
       "location": "Brampton",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4640,7 +4640,7 @@
     },
     {
       "id": "LC-514",
-      "name": "9455 Mississauga Road \u2014 Large retail property alterations",
+      "name": "9455 Mississauga Road — Large retail property alterations",
       "location": "Brampton",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4649,7 +4649,7 @@
     },
     {
       "id": "LC-515",
-      "name": "6605 Ordan Drive \u2014 Industrial office and elevator fit-out",
+      "name": "6605 Ordan Drive — Industrial office and elevator fit-out",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4658,7 +4658,7 @@
     },
     {
       "id": "LC-516",
-      "name": "7456 Tranmere Drive \u2014 Warehouse crane and slab reinforcement",
+      "name": "7456 Tranmere Drive — Warehouse crane and slab reinforcement",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4667,7 +4667,7 @@
     },
     {
       "id": "LC-517",
-      "name": "6670 Campobello Road \u2014 New industrial building and mezzanine",
+      "name": "6670 Campobello Road — New industrial building and mezzanine",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4676,7 +4676,7 @@
     },
     {
       "id": "LC-518",
-      "name": "3279 Lenworth Drive \u2014 Industrial watermain site servicing",
+      "name": "3279 Lenworth Drive — Industrial watermain site servicing",
       "location": "Mississauga",
       "origin": "approved_public_research",
       "public_record_ids": [
@@ -4685,11 +4685,299 @@
     },
     {
       "id": "LC-519",
-      "name": "4121 Lawrence Avenue East \u2014 Childcare facility conversion",
+      "name": "4121 Lawrence Avenue East — Childcare facility conversion",
       "location": "Toronto",
       "origin": "approved_public_research",
       "public_record_ids": [
         "lifecycle:LC-519"
+      ]
+    },
+    {
+      "id": "LC-520",
+      "name": "Theeb Investments Inc.",
+      "location": "Oakville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-520"
+      ]
+    },
+    {
+      "id": "LC-521",
+      "name": "Golden Gate Wyecroft Plaza Ltd.",
+      "location": "Oakville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-521"
+      ]
+    },
+    {
+      "id": "LC-522",
+      "name": "Amica East Oakville — retirement residence",
+      "location": "Oakville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-522"
+      ]
+    },
+    {
+      "id": "LC-523",
+      "name": "Cloverdale Paint Inc.",
+      "location": "Oakville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-523"
+      ]
+    },
+    {
+      "id": "LC-524",
+      "name": "Gardiner Motors Ltd.",
+      "location": "Oakville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-524"
+      ]
+    },
+    {
+      "id": "LC-525",
+      "name": "Atlas / IHG avid & Candlewood Suites",
+      "location": "Oakville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-525"
+      ]
+    },
+    {
+      "id": "LC-526",
+      "name": "Molinaro Management Inc.",
+      "location": "Oakville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-526"
+      ]
+    },
+    {
+      "id": "LC-527",
+      "name": "Beedie ON (Bristol Circle) Holdings Ltd.",
+      "location": "Oakville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-527"
+      ]
+    },
+    {
+      "id": "LC-528",
+      "name": "Choice Properties / Chick-fil-A restaurant",
+      "location": "Oakville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-528"
+      ]
+    },
+    {
+      "id": "LC-529",
+      "name": "Questerra / Apple Self Storage (Penalta construction)",
+      "location": "Oakville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-529"
+      ]
+    },
+    {
+      "id": "LC-530",
+      "name": "Mount Meron Capital Corp. — Winston Self-Storage",
+      "location": "Oakville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-530"
+      ]
+    },
+    {
+      "id": "LC-531",
+      "name": "Westerkirk / 1816986 Ontario Inc.",
+      "location": "Oakville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-531"
+      ]
+    },
+    {
+      "id": "LC-532",
+      "name": "East & West Inc.",
+      "location": "Oakville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-532"
+      ]
+    },
+    {
+      "id": "LC-533",
+      "name": "North Oakville No. 3 Catholic Elementary School",
+      "location": "Oakville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-533"
+      ]
+    },
+    {
+      "id": "LC-534",
+      "name": "North Oakville No. 5 Public School",
+      "location": "Oakville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-534"
+      ]
+    },
+    {
+      "id": "LC-535",
+      "name": "Shoppers Drug Mart development",
+      "location": "Oakville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-535"
+      ]
+    },
+    {
+      "id": "LC-536",
+      "name": "Tafia Development Corporation",
+      "location": "Oakville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-536"
+      ]
+    },
+    {
+      "id": "LC-537",
+      "name": "Hulme Development / Mattamy Homes — modular assembly and employment park",
+      "location": "Oakville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-537"
+      ]
+    },
+    {
+      "id": "LC-538",
+      "name": "12100 Creditview Developments — commercial complex with Costco",
+      "location": "Caledon",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-538"
+      ]
+    },
+    {
+      "id": "LC-539",
+      "name": "Everest Transportation",
+      "location": "Caledon",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-539"
+      ]
+    },
+    {
+      "id": "LC-540",
+      "name": "Broccolini Airport Road Limited Partnership",
+      "location": "Caledon",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-540"
+      ]
+    },
+    {
+      "id": "LC-541",
+      "name": "Fond Farewell Inc. — pet aquamation facility",
+      "location": "Guelph",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-541"
+      ]
+    },
+    {
+      "id": "LC-542",
+      "name": "Shade Springs Inc. — approximately 143,000 m² dry industrial facility",
+      "location": "Puslinch",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-542"
+      ]
+    },
+    {
+      "id": "LC-543",
+      "name": "CBM Anthony Pit",
+      "location": "Puslinch",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-543"
+      ]
+    },
+    {
+      "id": "LC-544",
+      "name": "CBM Safarik Pit",
+      "location": "Puslinch",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-544"
+      ]
+    },
+    {
+      "id": "LC-545",
+      "name": "CBM Aberfoyle South Lake Pit",
+      "location": "Puslinch",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-545"
+      ]
+    },
+    {
+      "id": "LC-546",
+      "name": "All Nations Hospital campus and commercial parcels",
+      "location": "Kenora",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-546"
+      ]
+    },
+    {
+      "id": "LC-547",
+      "name": "Destiny Copper Inc.",
+      "location": "Thorold",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-547"
+      ]
+    },
+    {
+      "id": "LC-548",
+      "name": "1000426764 Ontario Inc.",
+      "location": "Ridgetown",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-548"
+      ]
+    },
+    {
+      "id": "LC-549",
+      "name": "YORK1 Gage Transfer Ltd.",
+      "location": "Hamilton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-549"
+      ]
+    },
+    {
+      "id": "LC-550",
+      "name": "Rideau Ferry Investment Corporation",
+      "location": "Drummond/North Elmsley",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-550"
+      ]
+    },
+    {
+      "id": "LC-551",
+      "name": "Amrize — West Flamborough / Hayesland quarries",
+      "location": "Hamilton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-551"
       ]
     }
   ],
@@ -5968,7 +6256,7 @@
     },
     "ontario-ero:026-1261": {
       "status": "identity_review_required",
-      "basis": "Mayfair Gold Guibord\u2013Munro exploration permit may overlap with the Fenn-Gib project LC-191; verify licence/footprint before assigning a new project."
+      "basis": "Mayfair Gold Guibord–Munro exploration permit may overlap with the Fenn-Gib project LC-191; verify licence/footprint before assigning a new project."
     },
     "ontario-ero:026-1264": {
       "status": "new_project_identity",
@@ -7576,6 +7864,166 @@
       "status": "new_project_identity",
       "project_id": "LC-519",
       "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26251172ESC24MV"
+    },
+    "lifecycle:LC-520": {
+      "status": "new_project_identity",
+      "project_id": "LC-520",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. Z.1635.11"
+    },
+    "lifecycle:LC-521": {
+      "status": "new_project_identity",
+      "project_id": "LC-521",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. 1629.003/01"
+    },
+    "lifecycle:LC-522": {
+      "status": "new_project_identity",
+      "project_id": "LC-522",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. 1615.079/01"
+    },
+    "lifecycle:LC-523": {
+      "status": "new_project_identity",
+      "project_id": "LC-523",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. 1623.024/01"
+    },
+    "lifecycle:LC-524": {
+      "status": "new_project_identity",
+      "project_id": "LC-524",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. 1621.046/01"
+    },
+    "lifecycle:LC-525": {
+      "status": "new_project_identity",
+      "project_id": "LC-525",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. 1517.001/01"
+    },
+    "lifecycle:LC-526": {
+      "status": "new_project_identity",
+      "project_id": "LC-526",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. 1623.025/01"
+    },
+    "lifecycle:LC-527": {
+      "status": "new_project_identity",
+      "project_id": "LC-527",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. 1403.070/01"
+    },
+    "lifecycle:LC-528": {
+      "status": "new_project_identity",
+      "project_id": "LC-528",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. 1401.071/01"
+    },
+    "lifecycle:LC-529": {
+      "status": "new_project_identity",
+      "project_id": "LC-529",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. 1506.019/01"
+    },
+    "lifecycle:LC-530": {
+      "status": "new_project_identity",
+      "project_id": "LC-530",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. 1402.069/01"
+    },
+    "lifecycle:LC-531": {
+      "status": "new_project_identity",
+      "project_id": "LC-531",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. Z.1312.14"
+    },
+    "lifecycle:LC-532": {
+      "status": "new_project_identity",
+      "project_id": "LC-532",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. Z.1215.06"
+    },
+    "lifecycle:LC-533": {
+      "status": "new_project_identity",
+      "project_id": "LC-533",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. 1315.005/01"
+    },
+    "lifecycle:LC-534": {
+      "status": "new_project_identity",
+      "project_id": "LC-534",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. 1317.005/01"
+    },
+    "lifecycle:LC-535": {
+      "status": "new_project_identity",
+      "project_id": "LC-535",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. 1316.003/02; associated Z.1316.12"
+    },
+    "lifecycle:LC-536": {
+      "status": "new_project_identity",
+      "project_id": "LC-536",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. 1215.006/01"
+    },
+    "lifecycle:LC-537": {
+      "status": "new_project_identity",
+      "project_id": "LC-537",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. 24T-26001/1217; Z.1217.04"
+    },
+    "lifecycle:LC-538": {
+      "status": "new_project_identity",
+      "project_id": "LC-538",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. SPA 2024-0092; related 2026-0009"
+    },
+    "lifecycle:LC-539": {
+      "status": "new_project_identity",
+      "project_id": "LC-539",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. SPA 2024-0087"
+    },
+    "lifecycle:LC-540": {
+      "status": "new_project_identity",
+      "project_id": "LC-540",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. RZ 2025-0024; SP 2025-0067"
+    },
+    "lifecycle:LC-541": {
+      "status": "new_project_identity",
+      "project_id": "LC-541",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. OZS26-009"
+    },
+    "lifecycle:LC-542": {
+      "status": "new_project_identity",
+      "project_id": "LC-542",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. D14-DEB"
+    },
+    "lifecycle:LC-543": {
+      "status": "new_project_identity",
+      "project_id": "LC-543",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. Anthony Pit, 4454 Victoria Road South (zoning)"
+    },
+    "lifecycle:LC-544": {
+      "status": "new_project_identity",
+      "project_id": "LC-544",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. D14-CBM (Safarik Pit)"
+    },
+    "lifecycle:LC-545": {
+      "status": "new_project_identity",
+      "project_id": "LC-545",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. D14-CBM (Aberfoyle South Lake Pit)"
+    },
+    "lifecycle:LC-546": {
+      "status": "new_project_identity",
+      "project_id": "LC-546",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. D07-26-03"
+    },
+    "lifecycle:LC-547": {
+      "status": "new_project_identity",
+      "project_id": "LC-547",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. 026-1303"
+    },
+    "lifecycle:LC-548": {
+      "status": "new_project_identity",
+      "project_id": "LC-548",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. 026-0944"
+    },
+    "lifecycle:LC-549": {
+      "status": "new_project_identity",
+      "project_id": "LC-549",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. 026-1292"
+    },
+    "lifecycle:LC-550": {
+      "status": "new_project_identity",
+      "project_id": "LC-550",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. 025-0820"
+    },
+    "lifecycle:LC-551": {
+      "status": "new_project_identity",
+      "project_id": "LC-551",
+      "basis": "Dated official application, notice or proponent source and site/reference checked against current identity register and feed. Qualified research; no verified open procurement. 026-0021"
     }
   }
 }
