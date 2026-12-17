@@ -1,0 +1,758 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-16",
+  "method": "Live municipal ArcGIS official public service, exact application IDs and bounded query by active/under review commercial development for 2025/2026. Evidence is original factual summary with observed source attributes and attribution, not a copied proprietary dataset. Under-review/active legal planning records are not construction or procurement evidence.",
+  "observations": [
+    {
+      "record_id": "lifecycle:LC-443",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+26%2F15+W9%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 26/15 W9"
+        ],
+        "site_address": "5100 Erin Mills Parkway",
+        "scope_summary": "Restaurant with drive-through facility",
+        "status": "Active",
+        "application_date_epoch_ms": 1776297600000,
+        "reported_nonres_gfa_field": 486.25,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": "MHBC Planning (Hamilton)"
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for restaurant with drive-through facility. The application status is Active as checked December 16, 2026. The city lists MHBC Planning (Hamilton) as the application representative; the property owner and buyer are unverified.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-444",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+26%2F9+W13%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 26/9 W13"
+        ],
+        "site_address": "1094 & 1108 Eglinton Avenue East",
+        "scope_summary": "Automobile dealership",
+        "status": "Active",
+        "application_date_epoch_ms": 1772064000000,
+        "reported_nonres_gfa_field": 1436.95,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": null
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for automobile dealership. The application status is Active as checked December 16, 2026.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-445",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+26%2F25+W5%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 26/25 W5"
+        ],
+        "site_address": "5990 Indian Line",
+        "scope_summary": "16-storey hotel development",
+        "status": "Active",
+        "application_date_epoch_ms": 1783036800000,
+        "reported_nonres_gfa_field": 17714,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": "Khalsa Design Inc."
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for 16-storey hotel development. The application status is Active as checked December 16, 2026. The city lists Khalsa Design Inc. as the application representative; the property owner and buyer are unverified.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-446",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+26%2F4+W1%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 26/4 W1"
+        ],
+        "site_address": "2525 Dixie Road",
+        "scope_summary": "Car wash development",
+        "status": "Active",
+        "application_date_epoch_ms": 1768521600000,
+        "reported_nonres_gfa_field": 411.98,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": null
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for car wash development. The application status is Active as checked December 16, 2026.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-447",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+26%2F10+W9%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 26/10 W9"
+        ],
+        "site_address": "3250 Argentia Road",
+        "scope_summary": "Commercial plaza development",
+        "status": "Active",
+        "application_date_epoch_ms": 1773014400000,
+        "reported_nonres_gfa_field": 1337.8,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": "Arcadis Professional Services (Canada) Inc."
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for commercial plaza development. The application status is Active as checked December 16, 2026. The city lists Arcadis Professional Services (Canada) Inc. as the application representative; the property owner and buyer are unverified.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-448",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+26%2F35+W9%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 26/35 W9"
+        ],
+        "site_address": "2100 Syntex Court",
+        "scope_summary": "Industrial building addition",
+        "status": "Active",
+        "application_date_epoch_ms": 1787875200000,
+        "reported_nonres_gfa_field": 102,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": "WBA Architects & Engineers Inc."
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for industrial building addition. The application status is Active as checked December 16, 2026. The city lists WBA Architects & Engineers Inc. as the application representative; the property owner and buyer are unverified.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-449",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+26%2F39+W7%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 26/39 W7"
+        ],
+        "site_address": "2316 Hurontario Street",
+        "scope_summary": "Fire station expansion and renovation",
+        "status": "Active",
+        "application_date_epoch_ms": 1791936000000,
+        "reported_nonres_gfa_field": 852,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": null
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for fire station expansion and renovation. The application status is Active as checked December 16, 2026.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-450",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+26%2F30+W11%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 26/30 W11"
+        ],
+        "site_address": "8 Falconer Drive",
+        "scope_summary": "Two new industrial buildings",
+        "status": "Active",
+        "application_date_epoch_ms": 1786406400000,
+        "reported_nonres_gfa_field": 24553.16,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": null
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for two new industrial buildings. The application status is Active as checked December 16, 2026.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-451",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+26%2F19+W5%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 26/19 W5"
+        ],
+        "site_address": "6995 Dixie Road",
+        "scope_summary": "Gas station redevelopment",
+        "status": "Active",
+        "application_date_epoch_ms": 1780012800000,
+        "reported_nonres_gfa_field": 287,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": "IGP Realty Advisors Inc."
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for gas station redevelopment. The application status is Active as checked December 16, 2026. The city lists IGP Realty Advisors Inc. as the application representative; the property owner and buyer are unverified.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-452",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+26%2F26+W5%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 26/26 W5"
+        ],
+        "site_address": "7280 Airport Road",
+        "scope_summary": "Expansion of existing worship, private school and community facilities",
+        "status": "Active",
+        "application_date_epoch_ms": 1783900800000,
+        "reported_nonres_gfa_field": 1126.19,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": "Glen Schnarr & Associates Inc."
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for expansion of existing worship, private school and community facilities. The application status is Active as checked December 16, 2026. The city lists Glen Schnarr & Associates Inc. as the application representative; the property owner and buyer are unverified.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-453",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+26%2F22+W8%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 26/22 W8"
+        ],
+        "site_address": "2695 Credit Valley Road",
+        "scope_summary": "New car wash building",
+        "status": "Active",
+        "application_date_epoch_ms": 1781740800000,
+        "reported_nonres_gfa_field": null,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": null
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for new car wash building. The application status is Active as checked December 16, 2026.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-454",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+25%2F025%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 25/025"
+        ],
+        "site_address": "6605 Hurontario Street",
+        "scope_summary": "Hotel planned with existing office building retained",
+        "status": "Active",
+        "application_date_epoch_ms": 1746489600000,
+        "reported_nonres_gfa_field": 9407.7,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": null
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for hotel planned with existing office building retained. The application status is Active as checked December 16, 2026.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-455",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+25%2F023%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 25/023"
+        ],
+        "site_address": "7255 Saint Barbara Boulevard",
+        "scope_summary": "Place of religious assembly",
+        "status": "Active",
+        "application_date_epoch_ms": 1744156800000,
+        "reported_nonres_gfa_field": 1118.24,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": null
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for place of religious assembly. The application status is Active as checked December 16, 2026.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-456",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+25%2F66+W2%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 25/66 W2"
+        ],
+        "site_address": "2318 Dundas Street West",
+        "scope_summary": "Automobile dealership",
+        "status": "Active",
+        "application_date_epoch_ms": 1765497600000,
+        "reported_nonres_gfa_field": 1299,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": null
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for automobile dealership. The application status is Active as checked December 16, 2026.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-457",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+25%2F38+W8%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 25/38 W8"
+        ],
+        "site_address": "3520 Odyssey Drive",
+        "scope_summary": "Religious assembly and funeral establishment",
+        "status": "Active",
+        "application_date_epoch_ms": 1753660800000,
+        "reported_nonres_gfa_field": 13146.52,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": null
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for religious assembly and funeral establishment. The application status is Active as checked December 16, 2026.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-458",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+IN+%28%27SP+25%2F63+W9%27%2C%27SP+25%2F65+W9%27%29&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 25/63 W9",
+          "SP 25/65 W9"
+        ],
+        "site_address": "0 Tenth Line West",
+        "scope_summary": "Industrial building with electrical compound and a separate application for two industrial buildings at same stated location",
+        "status": "Active",
+        "application_date_epoch_ms": 1765152000000,
+        "reported_nonres_gfa_field": null,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": null,
+        "grouped_fields": [
+          {
+            "application_id": "SP 25/63 W9",
+            "application_date_epoch_ms": 1764720000000,
+            "reported_nonres_gfa_field": 20438
+          },
+          {
+            "application_id": "SP 25/65 W9",
+            "application_date_epoch_ms": 1765152000000,
+            "reported_nonres_gfa_field": 57326
+          }
+        ]
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for industrial building with electrical compound and a separate application for two industrial buildings at same stated location. The application status is Active as checked December 16, 2026. Both applications use the same stated property location and are grouped conservatively as one development identity; their physical or legal relationship requires confirmation. The two files are SP 25/63 W9 (industrial building and electrical compound) and SP 25/65 W9 (two industrial buildings).",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-459",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+25%2F33+W6%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 25/33 W6"
+        ],
+        "site_address": "3092 Mavis Road",
+        "scope_summary": "Retail plaza",
+        "status": "Active",
+        "application_date_epoch_ms": 1750118400000,
+        "reported_nonres_gfa_field": 6853.49,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": "Glen Schnarr & Associates Inc."
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for retail plaza. The application status is Active as checked December 16, 2026. The city lists Glen Schnarr & Associates Inc. as the application representative; the property owner and buyer are unverified.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-460",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+25%2F004%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 25/004"
+        ],
+        "site_address": "1024 Westport Crescent",
+        "scope_summary": "Industrial building with office",
+        "status": "Active",
+        "application_date_epoch_ms": 1737676800000,
+        "reported_nonres_gfa_field": 2156.4,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": null
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for industrial building with office. The application status is Active as checked December 16, 2026.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-461",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+25%2F57+W5%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 25/57 W5"
+        ],
+        "site_address": "7171 Hurontario Street",
+        "scope_summary": "Office building and parking structure",
+        "status": "Active",
+        "application_date_epoch_ms": 1761609600000,
+        "reported_nonres_gfa_field": 20643.51,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": null
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for office building and parking structure. The application status is Active as checked December 16, 2026.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-462",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+25%2F002%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 25/002"
+        ],
+        "site_address": "7114 Hurontario Street",
+        "scope_summary": "10-storey hotel, 136 rooms and restaurant space",
+        "status": "Active",
+        "application_date_epoch_ms": 1736380800000,
+        "reported_nonres_gfa_field": 8622.16,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": null
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for 10-storey hotel, 136 rooms and restaurant space. The application status is Active as checked December 16, 2026.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-463",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+25%2F36+W5%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 25/36 W5"
+        ],
+        "site_address": "5400 Dixie Road",
+        "scope_summary": "Hotel with accessory uses",
+        "status": "Active",
+        "application_date_epoch_ms": 1752796800000,
+        "reported_nonres_gfa_field": 9300,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": null
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for hotel with accessory uses. The application status is Active as checked December 16, 2026.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-464",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+25%2F62+W5%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 25/62 W5"
+        ],
+        "site_address": "6070 Kestrel Road",
+        "scope_summary": "Industrial building",
+        "status": "Active",
+        "application_date_epoch_ms": 1763942400000,
+        "reported_nonres_gfa_field": 6759,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": null
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for industrial building. The application status is Active as checked December 16, 2026.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-465",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+25%2F51+W5%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 25/51 W5"
+        ],
+        "site_address": "5380 Maingate Drive",
+        "scope_summary": "Industrial building addition",
+        "status": "Active",
+        "application_date_epoch_ms": 1759276800000,
+        "reported_nonres_gfa_field": 1224.04,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": "Weston Consulting Group"
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for industrial building addition. The application status is Active as checked December 16, 2026. The city lists Weston Consulting Group as the application representative; the property owner and buyer are unverified.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-466",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+25%2F40+W8%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 25/40 W8"
+        ],
+        "site_address": "3575 Platinum Drive",
+        "scope_summary": "Revised commercial development with two single-storey and two two-storey buildings",
+        "status": "Active",
+        "application_date_epoch_ms": 1753833600000,
+        "reported_nonres_gfa_field": 4422.29,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": null
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for revised commercial development with two single-storey and two two-storey buildings. The application status is Active as checked December 16, 2026.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-467",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+25%2F60+W5%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga (planning authority)",
+      "source_attributes_reviewed": {
+        "application_ids": [
+          "SP 25/60 W5"
+        ],
+        "site_address": "5122 Timberlea Boulevard",
+        "scope_summary": "Industrial addition",
+        "status": "Active",
+        "application_date_epoch_ms": 1762732800000,
+        "reported_nonres_gfa_field": 854.6,
+        "gfa_unit_limitation": "Query field alias does not explicitly state its units; no area metric is published.",
+        "listed_corporate_applicant": "LCH Developments Inc."
+      },
+      "reviewed_factual_summary": "The City of Mississauga GIS identifies a site plan for industrial addition. The application status is Active as checked December 16, 2026. The city lists LCH Developments Inc. as the application representative; the property owner and buyer are unverified.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-468",
+      "source_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726271051ESC23SA%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Toronto (planning authority)",
+      "source_attributes_reviewed": {
+        "application_number": "26271051ESC23SA",
+        "site_address": "350 and 360 Passmore Avenue",
+        "submission_epoch_ms": 1795064400000,
+        "status": "Under Review",
+        "scope_summary": "Two one-storey small-bay industrial buildings with 7,825.17 m\u00b2 total gross floor area including mezzanines; 8 and 12 units respectively.",
+        "planning_contact": "Jacob.Naidoo@toronto.ca",
+        "planning_phone": "416-338-6666"
+      },
+      "reviewed_factual_summary": "The municipal development application describes: Two one-storey small-bay industrial buildings with 7,825.17 m\u00b2 total gross floor area including mezzanines; 8 and 12 units respectively. City GIS status on December 16, 2026: Under Review. This is not confirmation of construction or supplier awards.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-469",
+      "source_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726258143STE10MV%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Toronto (planning authority)",
+      "source_attributes_reviewed": {
+        "application_number": "26258143STE10MV",
+        "site_address": "720 King Street West",
+        "submission_epoch_ms": 1792555200000,
+        "status": "Approved",
+        "scope_summary": "Minor variance for conversion of parts of floor two and all of floors four and six of a ten-storey commercial building to self-storage, with co-working space on floor two and other commercial uses retained.",
+        "planning_contact": "Maymun.Abukar@toronto.ca",
+        "planning_phone": "416-338-1239"
+      },
+      "reviewed_factual_summary": "The municipal development application describes: Minor variance for conversion of parts of floor two and all of floors four and six of a ten-storey commercial building to self-storage, with co-working space on floor two and other commercial uses retained. City GIS status on December 16, 2026: Approved. This is not confirmation of construction or supplier awards.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-470",
+      "source_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726247458STE10OZ%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Toronto (planning authority)",
+      "source_attributes_reviewed": {
+        "application_number": "26247458STE10OZ",
+        "site_address": "689 King Street West",
+        "submission_epoch_ms": 1791864000000,
+        "status": "Under Review",
+        "scope_summary": "30-storey mixed-use project with restaurant and 251 hotel suites on first 13 levels plus 160 purpose-built rental units above.",
+        "planning_contact": "Josh.Estrella@toronto.ca",
+        "planning_phone": "416-338-7697"
+      },
+      "reviewed_factual_summary": "The municipal development application describes: 30-storey mixed-use project with restaurant and 251 hotel suites on first 13 levels plus 160 purpose-built rental units above. City GIS status on December 16, 2026: Under Review. This is not confirmation of construction or supplier awards.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-471",
+      "source_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726176895ESC20SA%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Toronto (planning authority)",
+      "source_attributes_reviewed": {
+        "application_number": "26176895ESC20SA",
+        "site_address": "795 Pharmacy Avenue",
+        "submission_epoch_ms": 1780891200000,
+        "status": "Under Review",
+        "scope_summary": "A second-storey office addition and one-storey warehouse extension are proposed, adding 1,919 m\u00b2 and bringing the total gross floor area to approximately 4,716 m\u00b2.",
+        "planning_contact": "Homa.Hedayat@toronto.ca",
+        "planning_phone": "416-397-0076"
+      },
+      "reviewed_factual_summary": "The municipal development application describes: A second-storey office addition and one-storey warehouse extension are proposed, adding 1,919 m\u00b2 and bringing the total gross floor area to approximately 4,716 m\u00b2. City GIS status on December 16, 2026: Under Review. This is not confirmation of construction or supplier awards.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-472",
+      "source_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726134340STE10SA%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Toronto (planning authority)",
+      "source_attributes_reviewed": {
+        "application_number": "26134340STE10SA",
+        "site_address": "156 and 160 John Street",
+        "submission_epoch_ms": 1774584000000,
+        "status": "Application Received",
+        "scope_summary": "Proposed conversion of offices to hotel occupancy with ground-floor alterations; city record indicates notice of complete application issued.",
+        "planning_contact": "Josh.Estrella@toronto.ca",
+        "planning_phone": "416-338-7697"
+      },
+      "reviewed_factual_summary": "The municipal development application describes: Proposed conversion of offices to hotel occupancy with ground-floor alterations; city record indicates notice of complete application issued. City GIS status on December 16, 2026: Application Received. This is not confirmation of construction or supplier awards.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-473",
+      "source_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726128829NNY06OZ%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Toronto (planning authority)",
+      "source_attributes_reviewed": {
+        "application_number": "26128829NNY06OZ",
+        "site_address": "590 Wilson Avenue",
+        "submission_epoch_ms": 1773633600000,
+        "status": "Under Review",
+        "scope_summary": "District rezoning proposes about 69,500 m\u00b2 non-residential area including retail, office and institutions, alongside residential uses; schools, library, childcare and hotel uses included.",
+        "planning_contact": "Sophie.Knowles@toronto.ca",
+        "planning_phone": "416-396-4157"
+      },
+      "reviewed_factual_summary": "The municipal development application describes: District rezoning proposes about 69,500 m\u00b2 non-residential area including retail, office and institutions, alongside residential uses; schools, library, childcare and hotel uses included. City GIS status on December 16, 2026: Under Review. This is not confirmation of construction or supplier awards.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-474",
+      "source_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726115080WET01SA%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Toronto (planning authority)",
+      "source_attributes_reviewed": {
+        "application_number": "26115080WET01SA",
+        "site_address": "8\u201328 Westmore Drive",
+        "submission_epoch_ms": 1770699600000,
+        "status": "Under Review",
+        "scope_summary": "Proposed three industrial buildings with 18,220 m\u00b2 total gross floor area and 40 units spanning about 185\u2013875 m\u00b2.",
+        "planning_contact": "Berardo.Mascioli@toronto.ca",
+        "planning_phone": "416-338-2843"
+      },
+      "reviewed_factual_summary": "The municipal development application describes: Proposed three industrial buildings with 18,220 m\u00b2 total gross floor area and 40 units spanning about 185\u2013875 m\u00b2. City GIS status on December 16, 2026: Under Review. This is not confirmation of construction or supplier awards.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-475",
+      "source_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726109669NNY15SA%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Toronto (planning authority)",
+      "source_attributes_reviewed": {
+        "application_number": "26109669NNY15SA",
+        "site_address": "135 Vanderhoof Avenue",
+        "submission_epoch_ms": 1769576400000,
+        "status": "Under Review",
+        "scope_summary": "A single-storey industrial building with mezzanine, intended for two tenants, four loading bays and 44 parking spaces.",
+        "planning_contact": "quianna.castro@toronto.ca",
+        "planning_phone": "416-338-3198"
+      },
+      "reviewed_factual_summary": "The municipal development application describes: A single-storey industrial building with mezzanine, intended for two tenants, four loading bays and 44 parking spaces. City GIS status on December 16, 2026: Under Review. This is not confirmation of construction or supplier awards.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-476",
+      "source_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726107153ESC23SA%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Toronto (planning authority)",
+      "source_attributes_reviewed": {
+        "application_number": "26107153ESC23SA",
+        "site_address": "2250\u20132290 Markham Road",
+        "submission_epoch_ms": 1769144400000,
+        "status": "NOAC Issued",
+        "scope_summary": "Site plan amendment for earlier approved development of self-storage, warehouse, shops and a restaurant; proposes reducing Building C to 1,081.7 m\u00b2 and increasing parking to 378 spaces.",
+        "planning_contact": "Jacob.Naidoo@toronto.ca",
+        "planning_phone": "416-338-6666"
+      },
+      "reviewed_factual_summary": "The municipal development application describes: Site plan amendment for earlier approved development of self-storage, warehouse, shops and a restaurant; proposes reducing Building C to 1,081.7 m\u00b2 and increasing parking to 378 spaces. City GIS status on December 16, 2026: NOAC Issued. This is not confirmation of construction or supplier awards.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-477",
+      "source_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726104794STE09MV%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Toronto (planning authority)",
+      "source_attributes_reviewed": {
+        "application_number": "26104794STE09MV",
+        "site_address": "1278 and 1286 Dupont Street",
+        "submission_epoch_ms": 1768366800000,
+        "status": "Approved",
+        "scope_summary": "Minor variance for eight-storey non-residential self-storage building with below-grade level, internal loading and accessory office. Source says required site plan had not been submitted.",
+        "planning_contact": "Kingsley.Ogu@toronto.ca",
+        "planning_phone": null
+      },
+      "reviewed_factual_summary": "The municipal development application describes: Minor variance for eight-storey non-residential self-storage building with below-grade level, internal loading and accessory office. Source says required site plan had not been submitted. City GIS status on December 16, 2026: Approved. This is not confirmation of construction or supplier awards.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-478",
+      "source_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726104032WET07SA%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Toronto (planning authority)",
+      "source_attributes_reviewed": {
+        "application_number": "26104032WET07SA",
+        "site_address": "700 and 770 Fenmar Drive",
+        "submission_epoch_ms": 1769662800000,
+        "status": "Under Review",
+        "scope_summary": "Application for addition to existing manufacturing facility; scope breakdown and area not established in published GIS description.",
+        "planning_contact": "Berardo.Mascioli@toronto.ca",
+        "planning_phone": "416-338-2843"
+      },
+      "reviewed_factual_summary": "The municipal development application describes: Application for addition to existing manufacturing facility; scope breakdown and area not established in published GIS description. City GIS status on December 16, 2026: Under Review. This is not confirmation of construction or supplier awards.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-479",
+      "source_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726101832STE11OZ%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Toronto (planning authority)",
+      "source_attributes_reviewed": {
+        "application_number": "26101832STE11OZ",
+        "site_address": "67 Elm Street",
+        "submission_epoch_ms": 1768194000000,
+        "status": "Under Review",
+        "scope_summary": "Proposal for 18-storey building containing 234 hotel suites and retail space.",
+        "planning_contact": "Samuel.Baron@toronto.ca",
+        "planning_phone": "416-392-4582"
+      },
+      "reviewed_factual_summary": "The municipal development application describes: Proposal for 18-storey building containing 234 hotel suites and retail space. City GIS status on December 16, 2026: Under Review. This is not confirmation of construction or supplier awards.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-480",
+      "source_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726118804NNY06MV%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Toronto (planning authority)",
+      "source_attributes_reviewed": {
+        "application_number": "26118804NNY06MV",
+        "site_address": "1125 Finch Avenue West",
+        "submission_epoch_ms": 1771477200000,
+        "status": "Approved",
+        "scope_summary": "Minor variance for new four-storey self-storage facility; source identifies related site plan application 18 261350 NNY 08 SA under review.",
+        "planning_contact": "emily.greco@toronto.ca",
+        "planning_phone": "416-395-7132"
+      },
+      "reviewed_factual_summary": "The municipal development application describes: Minor variance for new four-storey self-storage facility; source identifies related site plan application 18 261350 NNY 08 SA under review. City GIS status on December 16, 2026: Approved. This is not confirmation of construction or supplier awards.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "record_id": "lifecycle:LC-481",
+      "source_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726220124ESC21MV%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Toronto (planning authority)",
+      "source_attributes_reviewed": {
+        "application_number": "26220124ESC21MV",
+        "site_address": "1191 Kennedy Road",
+        "submission_epoch_ms": 1786680000000,
+        "status": "Approved",
+        "scope_summary": "Minor variance for alterations converting an existing one-storey commercial building to a vehicle service and sales facility.",
+        "planning_contact": "Eric.Hill@toronto.ca",
+        "planning_phone": "416-396-7014"
+      },
+      "reviewed_factual_summary": "The municipal development application describes: Minor variance for alterations converting an existing one-storey commercial building to a vehicle service and sales facility. City GIS status on December 16, 2026: Approved. This is not confirmation of construction or supplier awards.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    }
+  ]
+}
