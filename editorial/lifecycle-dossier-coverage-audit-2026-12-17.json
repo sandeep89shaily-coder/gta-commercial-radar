@@ -1,0 +1,3619 @@
+{
+  "as_of": "2026-12-17",
+  "audited_main_commit": "b93e09646d9f672e795bc94ea118784ae057ada2",
+  "method": "Reconciled separately published dossier documents against exact registered project identities. C101–C234 have explicit LC IDs; C029–C100 were compared by project-specific names against master register, not simply ordinal IDs. C001–C028 have no matching named registered identity established and are not counted as coverage; these stand-alone topics should be reviewed for possible registration or aliases separately. A missing dossier is not evidence no earlier internal investigation or source-backed brief exists. This tracks published detailed dossier coverage, not verified open procurement or full commercial completeness.",
+  "counts_before": {
+    "registered": 551,
+    "published_detailed_documents": 234,
+    "explicitly_linked": 134,
+    "legacy_matched": 72,
+    "legacy_unmatched": 28,
+    "registered_with_detailed_dossier": 206,
+    "registered_without_detailed_dossier": 345
+  },
+  "legacy_crosswalk": [
+    {
+      "dossier_id": "C029",
+      "lc_id": "LC-161",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C030",
+      "lc_id": "LC-162",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C031",
+      "lc_id": "LC-163",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C032",
+      "lc_id": "LC-160",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C033",
+      "lc_id": "LC-165",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C034",
+      "lc_id": "LC-166",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C035",
+      "lc_id": "LC-167",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C036",
+      "lc_id": "LC-168",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C037",
+      "lc_id": "LC-169",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C038",
+      "lc_id": "LC-170",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C039",
+      "lc_id": "LC-171",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C040",
+      "lc_id": "LC-172",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C041",
+      "lc_id": "LC-173",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C042",
+      "lc_id": "LC-174",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C043",
+      "lc_id": "LC-175",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C044",
+      "lc_id": "LC-176",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C045",
+      "lc_id": "LC-177",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C046",
+      "lc_id": "LC-178",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C047",
+      "lc_id": "LC-179",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C048",
+      "lc_id": "LC-180",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C049",
+      "lc_id": "LC-181",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C050",
+      "lc_id": "LC-182",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C051",
+      "lc_id": "LC-183",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C052",
+      "lc_id": "LC-184",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C053",
+      "lc_id": "LC-185",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C054",
+      "lc_id": "LC-186",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C055",
+      "lc_id": "LC-187",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C056",
+      "lc_id": "LC-188",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C057",
+      "lc_id": "LC-189",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C058",
+      "lc_id": "LC-190",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C059",
+      "lc_id": "LC-191",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C060",
+      "lc_id": "LC-192",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C061",
+      "lc_id": "LC-193",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C062",
+      "lc_id": "LC-194",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C063",
+      "lc_id": "LC-195",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C064",
+      "lc_id": "LC-196",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C065",
+      "lc_id": "LC-197",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C066",
+      "lc_id": "LC-198",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C067",
+      "lc_id": "LC-199",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C068",
+      "lc_id": "LC-200",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C069",
+      "lc_id": "LC-201",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C070",
+      "lc_id": "LC-202",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C071",
+      "lc_id": "LC-203",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C072",
+      "lc_id": "LC-204",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C073",
+      "lc_id": "LC-205",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C074",
+      "lc_id": "LC-206",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C075",
+      "lc_id": "LC-207",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C076",
+      "lc_id": "LC-208",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C077",
+      "lc_id": "LC-209",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C078",
+      "lc_id": "LC-210",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C079",
+      "lc_id": "LC-211",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C080",
+      "lc_id": "LC-212",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C081",
+      "lc_id": "LC-213",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C082",
+      "lc_id": "LC-214",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C083",
+      "lc_id": "LC-215",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C084",
+      "lc_id": "LC-216",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C085",
+      "lc_id": "LC-217",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C086",
+      "lc_id": "LC-218",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C087",
+      "lc_id": "LC-219",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C088",
+      "lc_id": "LC-220",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C089",
+      "lc_id": "LC-221",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C090",
+      "lc_id": "LC-222",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C091",
+      "lc_id": "LC-223",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C092",
+      "lc_id": "LC-224",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C093",
+      "lc_id": "LC-225",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C094",
+      "lc_id": "LC-226",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C095",
+      "lc_id": "LC-227",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C096",
+      "lc_id": "LC-228",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C097",
+      "lc_id": "LC-229",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C098",
+      "lc_id": "LC-230",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C099",
+      "lc_id": "LC-231",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    },
+    {
+      "dossier_id": "C100",
+      "lc_id": "LC-232",
+      "basis": "Reviewed legacy dossier project name/subject and matching registered identity; not a new dossier."
+    }
+  ],
+  "legacy_unmatched_dossiers": [
+    {
+      "dossier_id": "C001",
+      "file": "editorial/lifecycle-expansion/deep-research/C001-highway-413.md"
+    },
+    {
+      "dossier_id": "C002",
+      "file": "editorial/lifecycle-expansion/deep-research/C002-bradford-bypass.md"
+    },
+    {
+      "dossier_id": "C003",
+      "file": "editorial/lifecycle-expansion/deep-research/C003-go-expansion.md"
+    },
+    {
+      "dossier_id": "C004",
+      "file": "editorial/lifecycle-expansion/deep-research/C004-hazel-mccallion-lrt.md"
+    },
+    {
+      "dossier_id": "C005",
+      "file": "editorial/lifecycle-expansion/deep-research/C005-scarborough-subway-extension.md"
+    },
+    {
+      "dossier_id": "C006",
+      "file": "editorial/lifecycle-expansion/deep-research/C006-dundas-brt.md"
+    },
+    {
+      "dossier_id": "C007",
+      "file": "editorial/lifecycle-expansion/deep-research/C007-durham-scarborough-brt.md"
+    },
+    {
+      "dossier_id": "C008",
+      "file": "editorial/lifecycle-expansion/deep-research/C008-webequie-supply-road.md"
+    },
+    {
+      "dossier_id": "C009",
+      "file": "editorial/lifecycle-expansion/deep-research/C009-marten-falls-community-access-road.md"
+    },
+    {
+      "dossier_id": "C010",
+      "file": "editorial/lifecycle-expansion/deep-research/C010-northern-road-link.md"
+    },
+    {
+      "dossier_id": "C011",
+      "file": "editorial/lifecycle-expansion/deep-research/C011-bruce-power-major-component-replacement.md"
+    },
+    {
+      "dossier_id": "C012",
+      "file": "editorial/lifecycle-expansion/deep-research/C012-bruce-c-nuclear-expansion.md"
+    },
+    {
+      "dossier_id": "C013",
+      "file": "editorial/lifecycle-expansion/deep-research/C013-meaford-pumped-storage.md"
+    },
+    {
+      "dossier_id": "C014",
+      "file": "editorial/lifecycle-expansion/deep-research/C014-south-niagara-hospital.md"
+    },
+    {
+      "dossier_id": "C015",
+      "file": "editorial/lifecycle-expansion/deep-research/C015-stevenson-memorial-hospital.md"
+    },
+    {
+      "dossier_id": "C016",
+      "file": "editorial/lifecycle-expansion/deep-research/C016-ontario-science-centre.md"
+    },
+    {
+      "dossier_id": "C017",
+      "file": "editorial/lifecycle-expansion/deep-research/C017-ontario-place-parking-structure.md"
+    },
+    {
+      "dossier_id": "C018",
+      "file": "editorial/lifecycle-expansion/deep-research/C018-almonte-bess-2.md"
+    },
+    {
+      "dossier_id": "C019",
+      "file": "editorial/lifecycle-expansion/deep-research/C019-edgeware-bess.md"
+    },
+    {
+      "dossier_id": "C020",
+      "file": "editorial/lifecycle-expansion/deep-research/C020-elora-bess.md"
+    },
+    {
+      "dossier_id": "C021",
+      "file": "editorial/lifecycle-expansion/deep-research/C021-south-march-bess.md"
+    },
+    {
+      "dossier_id": "C022",
+      "file": "editorial/lifecycle-expansion/deep-research/C022-hedley-bess.md"
+    },
+    {
+      "dossier_id": "C023",
+      "file": "editorial/lifecycle-expansion/deep-research/C023-north-glengarry-bess.md"
+    },
+    {
+      "dossier_id": "C024",
+      "file": "editorial/lifecycle-expansion/deep-research/C024-oxford-bess.md"
+    },
+    {
+      "dossier_id": "C025",
+      "file": "editorial/lifecycle-expansion/deep-research/C025-tara-neoen-battery.md"
+    },
+    {
+      "dossier_id": "C026",
+      "file": "editorial/lifecycle-expansion/deep-research/C026-skyview-2-bess.md"
+    },
+    {
+      "dossier_id": "C027",
+      "file": "editorial/lifecycle-expansion/deep-research/C027-trail-road-bess.md"
+    },
+    {
+      "dossier_id": "C028",
+      "file": "editorial/lifecycle-expansion/deep-research/C028-hanon-systems-woodbridge-ecompressor-plant.md"
+    }
+  ],
+  "batch": [
+    {
+      "dossier_id": "C235",
+      "lc_id": "LC-448",
+      "title": "Patheon / Thermo Fisher — 2100 Syntex Court industrial addition"
+    },
+    {
+      "dossier_id": "C236",
+      "lc_id": "LC-482",
+      "title": "Habitat GTA — Bermondsey panel fabrication warehouse addition"
+    },
+    {
+      "dossier_id": "C237",
+      "lc_id": "LC-516",
+      "title": "High Strength Plates & Profiles — Tranmere warehouse crane preparation"
+    }
+  ],
+  "counts_after_if_published": {
+    "registered": 551,
+    "published_detailed_documents": 237,
+    "registered_with_detailed_dossier": 209,
+    "registered_without_detailed_dossier": 342
+  },
+  "backlog_before": [
+    {
+      "id": "LC-001",
+      "name": "Ford Canada",
+      "location": "Oakville",
+      "public_record_ids": [
+        "lifecycle:LC-001"
+      ]
+    },
+    {
+      "id": "LC-002",
+      "name": "Honda",
+      "location": "Alliston",
+      "public_record_ids": [
+        "lifecycle:LC-002"
+      ]
+    },
+    {
+      "id": "LC-003",
+      "name": "Hitachi Energy",
+      "location": "London",
+      "public_record_ids": [
+        "lifecycle:LC-003"
+      ]
+    },
+    {
+      "id": "LC-004",
+      "name": "Concast Pipe",
+      "location": "Oakville",
+      "public_record_ids": [
+        "lifecycle:LC-004"
+      ]
+    },
+    {
+      "id": "LC-005",
+      "name": "Tempel Canada",
+      "location": "Burlington",
+      "public_record_ids": [
+        "lifecycle:LC-005"
+      ]
+    },
+    {
+      "id": "LC-006",
+      "name": "New port facility",
+      "location": "Sault Ste. Marie",
+      "public_record_ids": [
+        "lifecycle:LC-006"
+      ]
+    },
+    {
+      "id": "LC-007",
+      "name": "Generation Mining",
+      "location": "Marathon",
+      "public_record_ids": [
+        "lifecycle:LC-007"
+      ]
+    },
+    {
+      "id": "LC-008",
+      "name": "Tenaris",
+      "location": "Sault Ste. Marie",
+      "public_record_ids": [
+        "lifecycle:LC-008"
+      ]
+    },
+    {
+      "id": "LC-009",
+      "name": "Sunrise Farms",
+      "location": "Woodstock",
+      "public_record_ids": [
+        "lifecycle:LC-009"
+      ]
+    },
+    {
+      "id": "LC-010",
+      "name": "Ross Video",
+      "location": "Ottawa / Iroquois",
+      "public_record_ids": [
+        "lifecycle:LC-010"
+      ]
+    },
+    {
+      "id": "LC-011",
+      "name": "SEKISUI",
+      "location": "Burlington",
+      "public_record_ids": [
+        "lifecycle:LC-011"
+      ]
+    },
+    {
+      "id": "LC-012",
+      "name": "Massilly North America",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-012"
+      ]
+    },
+    {
+      "id": "LC-013",
+      "name": "Lee Li",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-013"
+      ]
+    },
+    {
+      "id": "LC-014",
+      "name": "AtomVie",
+      "location": "Hamilton",
+      "public_record_ids": [
+        "lifecycle:LC-014"
+      ]
+    },
+    {
+      "id": "LC-015",
+      "name": "Vianode",
+      "location": "St. Thomas",
+      "public_record_ids": [
+        "lifecycle:LC-015"
+      ]
+    },
+    {
+      "id": "LC-016",
+      "name": "Chapman's",
+      "location": "Markdale",
+      "public_record_ids": [
+        "lifecycle:LC-016"
+      ]
+    },
+    {
+      "id": "LC-017",
+      "name": "Northern Transformer",
+      "location": "Innisfil",
+      "public_record_ids": [
+        "lifecycle:LC-017"
+      ]
+    },
+    {
+      "id": "LC-018",
+      "name": "Electra Battery Materials",
+      "location": "Temiskaming Shores",
+      "public_record_ids": [
+        "lifecycle:LC-018"
+      ]
+    },
+    {
+      "id": "LC-019",
+      "name": "Sandvik",
+      "location": "Sudbury",
+      "public_record_ids": [
+        "lifecycle:LC-019"
+      ]
+    },
+    {
+      "id": "LC-020",
+      "name": "Asahi Kasei",
+      "location": "Port Colborne",
+      "public_record_ids": [
+        "lifecycle:LC-020"
+      ]
+    },
+    {
+      "id": "LC-021",
+      "name": "Daybar Industries",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-021"
+      ]
+    },
+    {
+      "id": "LC-022",
+      "name": "Oxygen8 Solutions",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-022"
+      ]
+    },
+    {
+      "id": "LC-023",
+      "name": "Dy-Tech",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-023"
+      ]
+    },
+    {
+      "id": "LC-024",
+      "name": "Nelson Industrial",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-024"
+      ]
+    },
+    {
+      "id": "LC-025",
+      "name": "OFGO Studio",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-025"
+      ]
+    },
+    {
+      "id": "LC-026",
+      "name": "Exco Engineering",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-026"
+      ]
+    },
+    {
+      "id": "LC-027",
+      "name": "SinaLite",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-027"
+      ]
+    },
+    {
+      "id": "LC-028",
+      "name": "Pulp Moulded Products",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-028"
+      ]
+    },
+    {
+      "id": "LC-029",
+      "name": "Maxxit Systems",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-029"
+      ]
+    },
+    {
+      "id": "LC-030",
+      "name": "APS Metal Industries",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-030"
+      ]
+    },
+    {
+      "id": "LC-031",
+      "name": "ICON Digital Productions",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-031"
+      ]
+    },
+    {
+      "id": "LC-032",
+      "name": "Future Steel Buildings",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-032"
+      ]
+    },
+    {
+      "id": "LC-033",
+      "name": "Rapid Aid",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-033"
+      ]
+    },
+    {
+      "id": "LC-034",
+      "name": "Brannon Steel",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-034"
+      ]
+    },
+    {
+      "id": "LC-035",
+      "name": "Sierra Custom Foods",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-035"
+      ]
+    },
+    {
+      "id": "LC-036",
+      "name": "Dascan Industrial Controls",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-036"
+      ]
+    },
+    {
+      "id": "LC-037",
+      "name": "Feature Foods",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-037"
+      ]
+    },
+    {
+      "id": "LC-038",
+      "name": "Metelix Products",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-038"
+      ]
+    },
+    {
+      "id": "LC-039",
+      "name": "Technical Steel",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-039"
+      ]
+    },
+    {
+      "id": "LC-040",
+      "name": "Canada Smoked Fish",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-040"
+      ]
+    },
+    {
+      "id": "LC-041",
+      "name": "Scapa Tapes",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-041"
+      ]
+    },
+    {
+      "id": "LC-042",
+      "name": "Continental Conveyor",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-042"
+      ]
+    },
+    {
+      "id": "LC-043",
+      "name": "Soluroc Cobourg",
+      "location": "Cobourg",
+      "public_record_ids": [
+        "lifecycle:LC-043"
+      ]
+    },
+    {
+      "id": "LC-044",
+      "name": "Grayler Metals",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-044"
+      ]
+    },
+    {
+      "id": "LC-045",
+      "name": "Kawartha Metals",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-045"
+      ]
+    },
+    {
+      "id": "LC-046",
+      "name": "Max Aicher",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-046"
+      ]
+    },
+    {
+      "id": "LC-047",
+      "name": "Whitebird / Moyy",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-047"
+      ]
+    },
+    {
+      "id": "LC-048",
+      "name": "Hooper Welding",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-048"
+      ]
+    },
+    {
+      "id": "LC-049",
+      "name": "Canadian Metal Buildings",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-049"
+      ]
+    },
+    {
+      "id": "LC-050",
+      "name": "Superior Radiant Products",
+      "location": "Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-050"
+      ]
+    },
+    {
+      "id": "LC-051",
+      "name": "Brentwood Classics",
+      "location": "Concord, Vaughan",
+      "public_record_ids": [
+        "lifecycle:LC-051"
+      ]
+    },
+    {
+      "id": "LC-052",
+      "name": "Niko Apparel Systems",
+      "location": "Hamilton",
+      "public_record_ids": [
+        "lifecycle:LC-052"
+      ]
+    },
+    {
+      "id": "LC-053",
+      "name": "Dieform Automation",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-053"
+      ]
+    },
+    {
+      "id": "LC-054",
+      "name": "Rawcology",
+      "location": "Etobicoke / Niagara partner",
+      "public_record_ids": [
+        "lifecycle:LC-054"
+      ]
+    },
+    {
+      "id": "LC-055",
+      "name": "Fowler Metal Industries",
+      "location": "Burford",
+      "public_record_ids": [
+        "lifecycle:LC-055"
+      ]
+    },
+    {
+      "id": "LC-056",
+      "name": "Ranfar Steel",
+      "location": "Courtice",
+      "public_record_ids": [
+        "lifecycle:LC-056"
+      ]
+    },
+    {
+      "id": "LC-057",
+      "name": "Qualified Metal Fabricators",
+      "location": "Etobicoke",
+      "public_record_ids": [
+        "lifecycle:LC-057"
+      ]
+    },
+    {
+      "id": "LC-058",
+      "name": "Canada Steel Corporation",
+      "location": "Brantford",
+      "public_record_ids": [
+        "lifecycle:LC-058"
+      ]
+    },
+    {
+      "id": "LC-059",
+      "name": "MAS Precision Parts",
+      "location": "Woodbridge, Vaughan",
+      "public_record_ids": [
+        "lifecycle:LC-059"
+      ]
+    },
+    {
+      "id": "LC-060",
+      "name": "Ricci Food Group",
+      "location": "Etobicoke",
+      "public_record_ids": [
+        "lifecycle:LC-060"
+      ]
+    },
+    {
+      "id": "LC-061",
+      "name": "Bock North America",
+      "location": "Cambridge",
+      "public_record_ids": [
+        "lifecycle:LC-061"
+      ]
+    },
+    {
+      "id": "LC-062",
+      "name": "Blade Air",
+      "location": "Scarborough / North York",
+      "public_record_ids": [
+        "lifecycle:LC-062"
+      ]
+    },
+    {
+      "id": "LC-063",
+      "name": "Merit Precision",
+      "location": "Peterborough",
+      "public_record_ids": [
+        "lifecycle:LC-063"
+      ]
+    },
+    {
+      "id": "LC-064",
+      "name": "Benmet Steel & Metal",
+      "location": "Guelph",
+      "public_record_ids": [
+        "lifecycle:LC-064"
+      ]
+    },
+    {
+      "id": "LC-065",
+      "name": "Cello Products",
+      "location": "Cambridge",
+      "public_record_ids": [
+        "lifecycle:LC-065"
+      ]
+    },
+    {
+      "id": "LC-066",
+      "name": "CABN",
+      "location": "Brockville",
+      "public_record_ids": [
+        "lifecycle:LC-066"
+      ]
+    },
+    {
+      "id": "LC-067",
+      "name": "Emtek Processed Alloys",
+      "location": "Cambridge",
+      "public_record_ids": [
+        "lifecycle:LC-067"
+      ]
+    },
+    {
+      "id": "LC-068",
+      "name": "Automation Design and Installation",
+      "location": "Stoney Creek",
+      "public_record_ids": [
+        "lifecycle:LC-068"
+      ]
+    },
+    {
+      "id": "LC-069",
+      "name": "Armour Alloys",
+      "location": "Cambridge",
+      "public_record_ids": [
+        "lifecycle:LC-069"
+      ]
+    },
+    {
+      "id": "LC-070",
+      "name": "Promart Industrial Products",
+      "location": "Sarnia",
+      "public_record_ids": [
+        "lifecycle:LC-070"
+      ]
+    },
+    {
+      "id": "LC-071",
+      "name": "FELLFAB",
+      "location": "Hamilton",
+      "public_record_ids": [
+        "lifecycle:LC-071"
+      ]
+    },
+    {
+      "id": "LC-072",
+      "name": "Biederman Enterprises",
+      "location": "Dundas",
+      "public_record_ids": [
+        "lifecycle:LC-072"
+      ]
+    },
+    {
+      "id": "LC-073",
+      "name": "VueReal",
+      "location": "Waterloo",
+      "public_record_ids": [
+        "lifecycle:LC-073"
+      ]
+    },
+    {
+      "id": "LC-074",
+      "name": "Navitas Vehicle Systems",
+      "location": "Waterloo",
+      "public_record_ids": [
+        "lifecycle:LC-074"
+      ]
+    },
+    {
+      "id": "LC-075",
+      "name": "Trylon TSF",
+      "location": "Elmira",
+      "public_record_ids": [
+        "lifecycle:LC-075"
+      ]
+    },
+    {
+      "id": "LC-076",
+      "name": "Walters Inc.",
+      "location": "Princeton; Hamilton headquarters",
+      "public_record_ids": [
+        "lifecycle:LC-076"
+      ]
+    },
+    {
+      "id": "LC-077",
+      "name": "Corwin Metal Products",
+      "location": "North York",
+      "public_record_ids": [
+        "lifecycle:LC-077"
+      ]
+    },
+    {
+      "id": "LC-078",
+      "name": "SLACAN Industries",
+      "location": "Brantford",
+      "public_record_ids": [
+        "lifecycle:LC-078"
+      ]
+    },
+    {
+      "id": "LC-079",
+      "name": "XLTool",
+      "location": "Kitchener",
+      "public_record_ids": [
+        "lifecycle:LC-079"
+      ]
+    },
+    {
+      "id": "LC-080",
+      "name": "NV Piping Systems",
+      "location": "Cambridge",
+      "public_record_ids": [
+        "lifecycle:LC-080"
+      ]
+    },
+    {
+      "id": "LC-081",
+      "name": "Canada Perforating",
+      "location": "Fort Erie",
+      "public_record_ids": [
+        "lifecycle:LC-081"
+      ]
+    },
+    {
+      "id": "LC-082",
+      "name": "Bernie McGlynn Lumber",
+      "location": "Mildmay",
+      "public_record_ids": [
+        "lifecycle:LC-082"
+      ]
+    },
+    {
+      "id": "LC-083",
+      "name": "CMI Heavy Industries",
+      "location": "Stevensville",
+      "public_record_ids": [
+        "lifecycle:LC-083"
+      ]
+    },
+    {
+      "id": "LC-084",
+      "name": "VTR Feeder Solutions",
+      "location": "Grimsby",
+      "public_record_ids": [
+        "lifecycle:LC-084"
+      ]
+    },
+    {
+      "id": "LC-085",
+      "name": "AlumaPower",
+      "location": "Sarnia",
+      "public_record_ids": [
+        "lifecycle:LC-085"
+      ]
+    },
+    {
+      "id": "LC-086",
+      "name": "Valbruna ASW",
+      "location": "Welland",
+      "public_record_ids": [
+        "lifecycle:LC-086"
+      ]
+    },
+    {
+      "id": "LC-087",
+      "name": "Accuenergy Canada",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-087"
+      ]
+    },
+    {
+      "id": "LC-088",
+      "name": "Canadian Strategic Missions",
+      "location": "Waterloo",
+      "public_record_ids": [
+        "lifecycle:LC-088"
+      ]
+    },
+    {
+      "id": "LC-089",
+      "name": "Ostia Sciences",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-089"
+      ]
+    },
+    {
+      "id": "LC-090",
+      "name": "A. Berger",
+      "location": "Brampton",
+      "public_record_ids": [
+        "lifecycle:LC-090"
+      ]
+    },
+    {
+      "id": "LC-091",
+      "name": "Eclipse Automation",
+      "location": "Cambridge",
+      "public_record_ids": [
+        "lifecycle:LC-091"
+      ]
+    },
+    {
+      "id": "LC-092",
+      "name": "Koolatron",
+      "location": "Brantford",
+      "public_record_ids": [
+        "lifecycle:LC-092"
+      ]
+    },
+    {
+      "id": "LC-093",
+      "name": "EnerQuest",
+      "location": "Harrow",
+      "public_record_ids": [
+        "lifecycle:LC-093"
+      ]
+    },
+    {
+      "id": "LC-094",
+      "name": "Mariposa Dairy",
+      "location": "Lindsay",
+      "public_record_ids": [
+        "lifecycle:LC-094"
+      ]
+    },
+    {
+      "id": "LC-095",
+      "name": "Ascension Automation Solutions",
+      "location": "Cambridge",
+      "public_record_ids": [
+        "lifecycle:LC-095"
+      ]
+    },
+    {
+      "id": "LC-096",
+      "name": "Daiken",
+      "location": "Huntsville",
+      "public_record_ids": [
+        "lifecycle:LC-096"
+      ]
+    },
+    {
+      "id": "LC-097",
+      "name": "Siemens Canada",
+      "location": "Oakville",
+      "public_record_ids": [
+        "lifecycle:LC-097"
+      ]
+    },
+    {
+      "id": "LC-098",
+      "name": "Hammond Manufacturing",
+      "location": "Fergus and Guelph",
+      "public_record_ids": [
+        "lifecycle:LC-098"
+      ]
+    },
+    {
+      "id": "LC-099",
+      "name": "Coca-Cola Canada Bottling",
+      "location": "Brampton",
+      "public_record_ids": [
+        "lifecycle:LC-099"
+      ]
+    },
+    {
+      "id": "LC-100",
+      "name": "Ferrero",
+      "location": "Brantford",
+      "public_record_ids": [
+        "lifecycle:LC-100"
+      ]
+    },
+    {
+      "id": "LC-101",
+      "name": "Yonge North Subway Extension – stations, rail and systems",
+      "location": "Toronto/York",
+      "public_record_ids": [
+        "lifecycle:LC-101"
+      ]
+    },
+    {
+      "id": "LC-102",
+      "name": "North York General Hospital inpatient redevelopment",
+      "location": "Toronto",
+      "public_record_ids": [
+        "infrastructure-ontario:north-york-general-patient-care-tower-selection"
+      ]
+    },
+    {
+      "id": "LC-103",
+      "name": "Oak Valley Health Uxbridge redevelopment",
+      "location": "Uxbridge",
+      "public_record_ids": [
+        "lifecycle:LC-103"
+      ]
+    },
+    {
+      "id": "LC-104",
+      "name": "Windsor Fancsy Family Hospital contract 1 diagnostic/treatment",
+      "location": "Windsor",
+      "public_record_ids": [
+        "lifecycle:LC-104"
+      ]
+    },
+    {
+      "id": "LC-105",
+      "name": "Runnymede Caledon Recovery Centre",
+      "location": "Caledon",
+      "public_record_ids": [
+        "lifecycle:LC-105"
+      ]
+    },
+    {
+      "id": "LC-106",
+      "name": "Runnymede Toronto ambulatory centre",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-106"
+      ]
+    },
+    {
+      "id": "LC-107",
+      "name": "OPP modernization phase 3 part 1",
+      "location": "Various",
+      "public_record_ids": [
+        "lifecycle:LC-107"
+      ]
+    },
+    {
+      "id": "LC-108",
+      "name": "MECP–MLITSD science facility",
+      "location": "Oakville",
+      "public_record_ids": [
+        "lifecycle:LC-108"
+      ]
+    },
+    {
+      "id": "LC-109",
+      "name": "Brockville/St. Lawrence Valley correctional complex",
+      "location": "Elizabethtown-Kitley",
+      "public_record_ids": [
+        "lifecycle:LC-109"
+      ]
+    },
+    {
+      "id": "LC-110",
+      "name": "OPP detachment and Ontario Place administration/maintenance complex",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-110"
+      ]
+    },
+    {
+      "id": "LC-111",
+      "name": "Windsor Fancsy Family Hospital contract 2 inpatient tower",
+      "location": "Windsor",
+      "public_record_ids": [
+        "lifecycle:LC-111"
+      ]
+    },
+    {
+      "id": "LC-112",
+      "name": "Collingwood General and Marine Hospital",
+      "location": "Collingwood",
+      "public_record_ids": [
+        "lifecycle:LC-112"
+      ]
+    },
+    {
+      "id": "LC-113",
+      "name": "SickKids Project Horizon ambulatory care tower",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-113"
+      ]
+    },
+    {
+      "id": "LC-114",
+      "name": "Juravinski Hospital redevelopment",
+      "location": "Hamilton",
+      "public_record_ids": [
+        "lifecycle:LC-114"
+      ]
+    },
+    {
+      "id": "LC-115",
+      "name": "Muskoka Algonquin Healthcare redevelopment",
+      "location": "Bracebridge/Huntsville",
+      "public_record_ids": [
+        "lifecycle:LC-115"
+      ]
+    },
+    {
+      "id": "LC-116",
+      "name": "Unity Health Toronto St. Joseph's redevelopment",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-116"
+      ]
+    },
+    {
+      "id": "LC-117",
+      "name": "Scarborough Birchmount redevelopment phase 1A",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-117"
+      ]
+    },
+    {
+      "id": "LC-118",
+      "name": "Lakeridge broader redevelopment",
+      "location": "TBD",
+      "public_record_ids": [
+        "lifecycle:LC-118"
+      ]
+    },
+    {
+      "id": "LC-119",
+      "name": "OPP modernization phase 3 part 2",
+      "location": "Various",
+      "public_record_ids": [
+        "lifecycle:LC-119"
+      ]
+    },
+    {
+      "id": "LC-120",
+      "name": "Eastern Ontario correctional complex",
+      "location": "Kemptville",
+      "public_record_ids": [
+        "lifecycle:LC-120"
+      ]
+    },
+    {
+      "id": "LC-121",
+      "name": "St. Thomas OPP complex",
+      "location": "St. Thomas",
+      "public_record_ids": [
+        "lifecycle:LC-121"
+      ]
+    },
+    {
+      "id": "LC-122",
+      "name": "Eglinton Crosstown West airport extension",
+      "location": "Ontario (exact site to verify)",
+      "public_record_ids": [
+        "lifecycle:LC-122"
+      ]
+    },
+    {
+      "id": "LC-123",
+      "name": "Hamilton LRT stops, rail and systems",
+      "location": "Ontario (exact site to verify)",
+      "public_record_ids": [
+        "lifecycle:LC-123"
+      ]
+    },
+    {
+      "id": "LC-124",
+      "name": "Line 4 Sheppard East extension",
+      "location": "Ontario (exact site to verify)",
+      "public_record_ids": [
+        "lifecycle:LC-124"
+      ]
+    },
+    {
+      "id": "LC-125",
+      "name": "Brant Community Healthcare redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "public_record_ids": [
+        "lifecycle:LC-125"
+      ]
+    },
+    {
+      "id": "LC-126",
+      "name": "Hotel Dieu Shaver",
+      "location": "Ontario (exact site to verify)",
+      "public_record_ids": [
+        "lifecycle:LC-126"
+      ]
+    },
+    {
+      "id": "LC-127",
+      "name": "Kingston General Hospital redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "public_record_ids": [
+        "lifecycle:LC-127"
+      ]
+    },
+    {
+      "id": "LC-128",
+      "name": "Lake of the Woods District Hospital redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "public_record_ids": [
+        "lifecycle:LC-128"
+      ]
+    },
+    {
+      "id": "LC-129",
+      "name": "Lansdowne Children's Treatment Centre redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "public_record_ids": [
+        "lifecycle:LC-129"
+      ]
+    },
+    {
+      "id": "LC-130",
+      "name": "Orillia Soldiers' Memorial Hospital redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "public_record_ids": [
+        "lifecycle:LC-130"
+      ]
+    },
+    {
+      "id": "LC-131",
+      "name": "Royal Victoria Health Centre phase 1",
+      "location": "Ontario (exact site to verify)",
+      "public_record_ids": [
+        "lifecycle:LC-131"
+      ]
+    },
+    {
+      "id": "LC-132",
+      "name": "Southlake Regional Health Sciences phase 1",
+      "location": "Ontario (exact site to verify)",
+      "public_record_ids": [
+        "lifecycle:LC-132"
+      ]
+    },
+    {
+      "id": "LC-133",
+      "name": "Sunnybrook critical care tower",
+      "location": "Ontario (exact site to verify)",
+      "public_record_ids": [
+        "lifecycle:LC-133"
+      ]
+    },
+    {
+      "id": "LC-134",
+      "name": "SickKids Project Horizon critical care tower",
+      "location": "Ontario (exact site to verify)",
+      "public_record_ids": [
+        "lifecycle:LC-134"
+      ]
+    },
+    {
+      "id": "LC-135",
+      "name": "UHN proton beam therapy facility",
+      "location": "Ontario (exact site to verify)",
+      "public_record_ids": [
+        "lifecycle:LC-135"
+      ]
+    },
+    {
+      "id": "LC-136",
+      "name": "Waterloo Regional Health Network redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "public_record_ids": [
+        "lifecycle:LC-136"
+      ]
+    },
+    {
+      "id": "LC-137",
+      "name": "William Osler radiation oncology",
+      "location": "Ontario (exact site to verify)",
+      "public_record_ids": [
+        "lifecycle:LC-137"
+      ]
+    },
+    {
+      "id": "LC-138",
+      "name": "New Halton Region Courthouse",
+      "location": "Ontario (exact site to verify)",
+      "public_record_ids": [
+        "lifecycle:LC-138"
+      ]
+    },
+    {
+      "id": "LC-139",
+      "name": "Ontario emergency preparedness and response headquarters",
+      "location": "Ontario (exact site to verify)",
+      "public_record_ids": [
+        "lifecycle:LC-139"
+      ]
+    },
+    {
+      "id": "LC-140",
+      "name": "OPP Academy",
+      "location": "Ontario (exact site to verify)",
+      "public_record_ids": [
+        "lifecycle:LC-140"
+      ]
+    },
+    {
+      "id": "LC-141",
+      "name": "Ontario Police College",
+      "location": "Ontario (exact site to verify)",
+      "public_record_ids": [
+        "lifecycle:LC-141"
+      ]
+    },
+    {
+      "id": "LC-142",
+      "name": "Trillium Mississauga Peter Gilgan and Shah Family hospitals",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-142"
+      ]
+    },
+    {
+      "id": "LC-143",
+      "name": "Trillium Gilgan Family Queensway Health Centre",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-143"
+      ]
+    },
+    {
+      "id": "LC-144",
+      "name": "Lakeridge Bowmanville Hospital",
+      "location": "Bowmanville",
+      "public_record_ids": [
+        "lifecycle:LC-144"
+      ]
+    },
+    {
+      "id": "LC-145",
+      "name": "Ontario Place landscape and public realm",
+      "location": "Ontario (exact site to verify)",
+      "public_record_ids": [
+        "lifecycle:LC-145"
+      ]
+    },
+    {
+      "id": "LC-146",
+      "name": "Ottawa Hospital Civic campus redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "public_record_ids": [
+        "lifecycle:LC-146"
+      ]
+    },
+    {
+      "id": "LC-147",
+      "name": "Quinte Detention Centre",
+      "location": "Ontario (exact site to verify)",
+      "public_record_ids": [
+        "lifecycle:LC-147"
+      ]
+    },
+    {
+      "id": "LC-148",
+      "name": "Chatsworth Solar Project",
+      "location": "Chatsworth",
+      "public_record_ids": [
+        "lifecycle:LC-148"
+      ]
+    },
+    {
+      "id": "LC-149",
+      "name": "CarbonFree Fort Frances",
+      "location": "Fort Frances",
+      "public_record_ids": [
+        "lifecycle:LC-149"
+      ]
+    },
+    {
+      "id": "LC-150",
+      "name": "CarbonFree Kynoch",
+      "location": "Iron Bridge",
+      "public_record_ids": [
+        "lifecycle:LC-150"
+      ]
+    },
+    {
+      "id": "LC-151",
+      "name": "CarbonFree Rainy River",
+      "location": "Barwick",
+      "public_record_ids": [
+        "lifecycle:LC-151"
+      ]
+    },
+    {
+      "id": "LC-152",
+      "name": "Dunns Valley Solar",
+      "location": "Searchmont",
+      "public_record_ids": [
+        "lifecycle:LC-152"
+      ]
+    },
+    {
+      "id": "LC-153",
+      "name": "Elmbrook Agrivoltaics",
+      "location": "Picton",
+      "public_record_ids": [
+        "lifecycle:LC-153"
+      ]
+    },
+    {
+      "id": "LC-154",
+      "name": "Fort Frances Solar",
+      "location": "Fort Frances",
+      "public_record_ids": [
+        "lifecycle:LC-154"
+      ]
+    },
+    {
+      "id": "LC-155",
+      "name": "Golden Leaf Agrivoltaics",
+      "location": "Perth",
+      "public_record_ids": [
+        "lifecycle:LC-155"
+      ]
+    },
+    {
+      "id": "LC-156",
+      "name": "Cedar Agrivoltaics",
+      "location": "Hanover",
+      "public_record_ids": [
+        "lifecycle:LC-156"
+      ]
+    },
+    {
+      "id": "LC-157",
+      "name": "Massey Solar",
+      "location": "Massey",
+      "public_record_ids": [
+        "lifecycle:LC-157"
+      ]
+    },
+    {
+      "id": "LC-158",
+      "name": "Paradis Bay Solar",
+      "location": "North Cobalt",
+      "public_record_ids": [
+        "lifecycle:LC-158"
+      ]
+    },
+    {
+      "id": "LC-159",
+      "name": "Northern Breeze Wind Project",
+      "location": "Thunder Bay",
+      "public_record_ids": [
+        "lifecycle:LC-159"
+      ]
+    },
+    {
+      "id": "LC-164",
+      "name": "OPG Pickering refurbishment",
+      "location": "Pickering, Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-164"
+      ]
+    },
+    {
+      "id": "LC-310",
+      "name": "Woodbine Entertainment Group / City of Toronto — Woodbine lands infrastructure and transportation master planning",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-310"
+      ]
+    },
+    {
+      "id": "LC-311",
+      "name": "Manga Hotels — Carlingview Drive 182-room hotel zoning approval",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-311"
+      ]
+    },
+    {
+      "id": "LC-312",
+      "name": "Storytime Developments / Fiera Real Estate — Ace Brampton industrial condominium development",
+      "location": "Brampton",
+      "public_record_ids": [
+        "lifecycle:LC-312"
+      ]
+    },
+    {
+      "id": "LC-313",
+      "name": "Beedie ON (Southdown Road) Holdings Ltd. — OCTAVE industrial condominiums at 770 Southdown Road",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-313"
+      ]
+    },
+    {
+      "id": "LC-314",
+      "name": "Amexon Property Management Inc. — 250 Ferrand Drive office-to-rental conversion",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-314"
+      ]
+    },
+    {
+      "id": "LC-315",
+      "name": "North York Harvest Food Bank — Community Food Hub construction and fundraising",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-315"
+      ]
+    },
+    {
+      "id": "LC-316",
+      "name": "City of Kawartha Lakes — Lindsay and Oakwood drinking-water system capacity expansion",
+      "location": "Kawartha Lakes",
+      "public_record_ids": [
+        "lifecycle:LC-316"
+      ]
+    },
+    {
+      "id": "LC-317",
+      "name": "City of Kawartha Lakes — Mill Street road and storm sewer reconstruction",
+      "location": "Kawartha Lakes",
+      "public_record_ids": [
+        "lifecycle:LC-317"
+      ]
+    },
+    {
+      "id": "LC-318",
+      "name": "Hamilton-Oshawa Port Authority / Canada Clean Fuels — Port Colborne marine biofuel terminal environmental assessment",
+      "location": "Port Colborne",
+      "public_record_ids": [
+        "lifecycle:LC-318"
+      ]
+    },
+    {
+      "id": "LC-319",
+      "name": "Allied Marine & Industrial Inc. — Port Colborne marine repair facility expansion and equipment modernization",
+      "location": "Port Colborne",
+      "public_record_ids": [
+        "lifecycle:LC-319"
+      ]
+    },
+    {
+      "id": "LC-320",
+      "name": "Amrize Canada Inc. (formerly Lafarge Canada Inc.) — Uxbridge pit rehabilitation site plan approval",
+      "location": "Uxbridge",
+      "public_record_ids": [
+        "lifecycle:LC-320"
+      ]
+    },
+    {
+      "id": "LC-321",
+      "name": "SASE Aggregates Ltd. — Uxbridge integrated aggregate site rehabilitation proposal",
+      "location": "Uxbridge",
+      "public_record_ids": [
+        "lifecycle:LC-321"
+      ]
+    },
+    {
+      "id": "LC-322",
+      "name": "10144789 Canada Inc. — 12434 Dixie Road cross-dock warehouse proposal",
+      "location": "Caledon",
+      "public_record_ids": [
+        "lifecycle:LC-322"
+      ]
+    },
+    {
+      "id": "LC-323",
+      "name": "QuadReal Property Group — 12489 and 12861 Dixie Road five-building industrial development",
+      "location": "Caledon",
+      "public_record_ids": [
+        "lifecycle:LC-323"
+      ]
+    },
+    {
+      "id": "LC-324",
+      "name": "Region of Peel / Trisan Construction — Dixie Road and Old School Road watermain and sewer construction",
+      "location": "Caledon",
+      "public_record_ids": [
+        "lifecycle:LC-324"
+      ]
+    },
+    {
+      "id": "LC-325",
+      "name": "Region of Peel — West Caledon elevated storage and transmission mains",
+      "location": "Caledon",
+      "public_record_ids": [
+        "lifecycle:LC-325"
+      ]
+    },
+    {
+      "id": "LC-326",
+      "name": "Region of Peel — Kennedy Road sanitary trunk sewer environmental study",
+      "location": "Brampton",
+      "public_record_ids": [
+        "lifecycle:LC-326"
+      ]
+    },
+    {
+      "id": "LC-327",
+      "name": "Region of Peel — Bolton Zone 7 elevated storage and transmission mains study",
+      "location": "Caledon",
+      "public_record_ids": [
+        "lifecycle:LC-327"
+      ]
+    },
+    {
+      "id": "LC-328",
+      "name": "Region of Peel — King Street and Emil Kolb Parkway watermain and sanitary sewer",
+      "location": "Caledon",
+      "public_record_ids": [
+        "lifecycle:LC-328"
+      ]
+    },
+    {
+      "id": "LC-329",
+      "name": "Region of Peel — Innis Lake Road watermains and sanitary sewer",
+      "location": "Caledon",
+      "public_record_ids": [
+        "lifecycle:LC-329"
+      ]
+    },
+    {
+      "id": "LC-330",
+      "name": "Region of Peel — Sandhill reservoir, pumping station and feedermain environmental study",
+      "location": "Caledon",
+      "public_record_ids": [
+        "lifecycle:LC-330"
+      ]
+    },
+    {
+      "id": "LC-331",
+      "name": "Town of Caledon — Creditview Road four-lane widening environmental assessment",
+      "location": "Caledon",
+      "public_record_ids": [
+        "lifecycle:LC-331"
+      ]
+    },
+    {
+      "id": "LC-332",
+      "name": "Town of Caledon — Glasgow Road bridge rehabilitation or replacement study",
+      "location": "Caledon",
+      "public_record_ids": [
+        "lifecycle:LC-332"
+      ]
+    },
+    {
+      "id": "LC-333",
+      "name": "London Transit Commission — Highbury transit facility rebuild design consultant award",
+      "location": "London",
+      "public_record_ids": [
+        "lifecycle:LC-333"
+      ]
+    },
+    {
+      "id": "LC-334",
+      "name": "Municipality of Huron East — Seaforth wastewater treatment expansion and forcemain upgrades",
+      "location": "Seaforth",
+      "public_record_ids": [
+        "lifecycle:LC-334"
+      ]
+    },
+    {
+      "id": "LC-335",
+      "name": "Town of Bradford West Gwillimbury / Ledcor Design-Build (Ontario) Inc. — Bradford Civic Centre design-build award and construction",
+      "location": "Bradford West Gwillimbury",
+      "public_record_ids": [
+        "lifecycle:LC-335"
+      ]
+    },
+    {
+      "id": "LC-361",
+      "name": "Northumberland County — Campbellford second Trent River crossing",
+      "location": "Campbellford",
+      "public_record_ids": [
+        "lifecycle:LC-361"
+      ]
+    },
+    {
+      "id": "LC-362",
+      "name": "City of Ottawa — Blair Road transit priority and HOV lanes",
+      "location": "Ottawa",
+      "public_record_ids": [
+        "lifecycle:LC-362"
+      ]
+    },
+    {
+      "id": "LC-363",
+      "name": "City of Ottawa — Baseline–Heron Transitway, Algonquin College to Billings Bridge",
+      "location": "Ottawa",
+      "public_record_ids": [
+        "lifecycle:LC-363"
+      ]
+    },
+    {
+      "id": "LC-364",
+      "name": "Shoal Lake 40 First Nation — Shoal Lake 40 wastewater infrastructure",
+      "location": "Shoal Lake 40",
+      "public_record_ids": [
+        "lifecycle:LC-364"
+      ]
+    },
+    {
+      "id": "LC-365",
+      "name": "City of Ottawa — Eccolands Park boat launch rehabilitation",
+      "location": "Ottawa",
+      "public_record_ids": [
+        "lifecycle:LC-365"
+      ]
+    },
+    {
+      "id": "LC-366",
+      "name": "City of Kingston — Cecil and Wilma Graham Park improvements",
+      "location": "Kingston",
+      "public_record_ids": [
+        "lifecycle:LC-366"
+      ]
+    },
+    {
+      "id": "LC-367",
+      "name": "Pine View Golf Course Inc. — Pine View Golf Course clubhouse replacement",
+      "location": "Ottawa",
+      "public_record_ids": [
+        "lifecycle:LC-367"
+      ]
+    },
+    {
+      "id": "LC-368",
+      "name": "City of Toronto — Conlins Road stormwater outfall restoration",
+      "location": "Scarborough",
+      "public_record_ids": [
+        "lifecycle:LC-368"
+      ]
+    },
+    {
+      "id": "LC-369",
+      "name": "Deer Lake First Nation — Deer Lake First Nation Small Business Centre",
+      "location": "Deer Lake First Nation",
+      "public_record_ids": [
+        "lifecycle:LC-369"
+      ]
+    },
+    {
+      "id": "LC-370",
+      "name": "Mohawks of the Bay of Quinte / Indigenous Services Canada — MBQ flood-affected property rehabilitation",
+      "location": "Tyendinaga Mohawk Territory",
+      "public_record_ids": [
+        "lifecycle:LC-370"
+      ]
+    },
+    {
+      "id": "LC-371",
+      "name": "Mitaanjigamiing First Nation — Mitaanjigamiing First Nation subdivision development",
+      "location": "Mitaanjigamiing First Nation",
+      "public_record_ids": [
+        "lifecycle:LC-371"
+      ]
+    },
+    {
+      "id": "LC-372",
+      "name": "Eabametoong First Nation — Eabametoong First Nation ten-lot subdivision",
+      "location": "Eabametoong First Nation",
+      "public_record_ids": [
+        "lifecycle:LC-372"
+      ]
+    },
+    {
+      "id": "LC-373",
+      "name": "Chippewas of Nawash Unceded First Nation — Chippewas of Nawash lot servicing",
+      "location": "Neyaashiinigmiing",
+      "public_record_ids": [
+        "lifecycle:LC-373"
+      ]
+    },
+    {
+      "id": "LC-374",
+      "name": "Animakee Wa Zhing #37 First Nation — Windigo Island dock replacement",
+      "location": "Windigo Island",
+      "public_record_ids": [
+        "lifecycle:LC-374"
+      ]
+    },
+    {
+      "id": "LC-375",
+      "name": "Greenfield Global Inc. - Chatham renewable natural gas and municipal organics project",
+      "location": "Chatham",
+      "public_record_ids": [
+        "lifecycle:LC-375"
+      ]
+    },
+    {
+      "id": "LC-376",
+      "name": "Walker RNG Inc. - Aylmer RNG and feedstock preparation developments",
+      "location": "Aylmer",
+      "public_record_ids": [
+        "lifecycle:LC-376"
+      ]
+    },
+    {
+      "id": "LC-377",
+      "name": "Eusi Farms Ltd. - Forest on-farm anaerobic digestion and RNG upgrading",
+      "location": "Forest",
+      "public_record_ids": [
+        "lifecycle:LC-377"
+      ]
+    },
+    {
+      "id": "LC-378",
+      "name": "Radius RNG LP - Nanticoke renewable natural gas feasibility study",
+      "location": "Nanticoke",
+      "public_record_ids": [
+        "lifecycle:LC-378"
+      ]
+    },
+    {
+      "id": "LC-379",
+      "name": "Lake Nipigon Forest Management Inc. - Lake Nipigon RNG and biocarbon feasibility and FEED",
+      "location": "Kaministiquia",
+      "public_record_ids": [
+        "lifecycle:LC-379"
+      ]
+    },
+    {
+      "id": "LC-380",
+      "name": "Walker Environmental Group - Niagara Falls waste conversion and biocarbon feasibility",
+      "location": "Niagara Falls",
+      "public_record_ids": [
+        "lifecycle:LC-380"
+      ]
+    },
+    {
+      "id": "LC-381",
+      "name": "DCL International Inc. - Concord hydrogen electrolyzer prototype development",
+      "location": "Concord",
+      "public_record_ids": [
+        "lifecycle:LC-381"
+      ]
+    },
+    {
+      "id": "LC-382",
+      "name": "Alamos Gold - Island Gold District shaft and Magino mill expansion",
+      "location": "Dubreuilville",
+      "public_record_ids": [
+        "lifecycle:LC-382"
+      ]
+    },
+    {
+      "id": "LC-383",
+      "name": "Public Services and Procurement Canada - LaSalle Causeway bridge replacement and renewal",
+      "location": "Kingston",
+      "public_record_ids": [
+        "lifecycle:LC-383"
+      ]
+    },
+    {
+      "id": "LC-384",
+      "name": "Hydro One Networks Inc. - Virtual power plant deployment and grid flexibility",
+      "location": "Ontario-wide",
+      "public_record_ids": [
+        "lifecycle:LC-384"
+      ]
+    },
+    {
+      "id": "LC-385",
+      "name": "Shwe Miikaan Limited Partnership - Highway maintenance fleet and operating capacity expansion",
+      "location": "Britt / Parry Sound",
+      "public_record_ids": [
+        "lifecycle:LC-385"
+      ]
+    },
+    {
+      "id": "LC-386",
+      "name": "Burlington 20 MW data centre development",
+      "location": "Burlington",
+      "public_record_ids": [
+        "lifecycle:LC-386"
+      ]
+    },
+    {
+      "id": "LC-387",
+      "name": "Dream Summit Industrial two-building development",
+      "location": "Burlington",
+      "public_record_ids": [
+        "lifecycle:LC-387"
+      ]
+    },
+    {
+      "id": "LC-388",
+      "name": "Orillia Water Filtration Plant boiler replacement",
+      "location": "Orillia",
+      "public_record_ids": [
+        "lifecycle:LC-388"
+      ]
+    },
+    {
+      "id": "LC-389",
+      "name": "Algoma Steel — plate and beam mill engineering",
+      "location": "Sault Ste. Marie",
+      "public_record_ids": [
+        "lifecycle:LC-389"
+      ]
+    },
+    {
+      "id": "LC-390",
+      "name": "Craighurst Crossing water and wastewater infrastructure",
+      "location": "Oro-Medonte",
+      "public_record_ids": [
+        "lifecycle:LC-390"
+      ]
+    },
+    {
+      "id": "LC-391",
+      "name": "BluWave-ai Ontario EV grid demonstration",
+      "location": "Ottawa",
+      "public_record_ids": [
+        "lifecycle:LC-391"
+      ]
+    },
+    {
+      "id": "LC-392",
+      "name": "Taykwa Tagamou Nation energy planning",
+      "location": "Cochrane",
+      "public_record_ids": [
+        "lifecycle:LC-392"
+      ]
+    },
+    {
+      "id": "LC-393",
+      "name": "Athos Metals Empire District Phase 1 exploration",
+      "location": "Northwestern Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-393"
+      ]
+    },
+    {
+      "id": "LC-394",
+      "name": "GFG Resources — Goldarm 2027 exploration program",
+      "location": "Timmins",
+      "public_record_ids": [
+        "lifecycle:LC-394"
+      ]
+    },
+    {
+      "id": "LC-395",
+      "name": "Thunder Gold — Tower Mountain 2027 drilling program",
+      "location": "Thunder Bay district",
+      "public_record_ids": [
+        "lifecycle:LC-395"
+      ]
+    },
+    {
+      "id": "LC-396",
+      "name": "CEMI — MICA-2 mining innovation commercialization initiative",
+      "location": "Greater Sudbury",
+      "public_record_ids": [
+        "lifecycle:LC-396"
+      ]
+    },
+    {
+      "id": "LC-397",
+      "name": "Kenorland Minerals — Lang Lake geochemical exploration",
+      "location": "Northwestern Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-397"
+      ]
+    },
+    {
+      "id": "LC-398",
+      "name": "Kenorland Minerals — Garden Lake initial exploration program",
+      "location": "Northwestern Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-398"
+      ]
+    },
+    {
+      "id": "LC-399",
+      "name": "Derry Ten Limited — five-block Hurontario and Derry commercial development",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-399"
+      ]
+    },
+    {
+      "id": "LC-400",
+      "name": "Yukon PropCo — Midland Point Road sewage works replacement",
+      "location": "Midland",
+      "public_record_ids": [
+        "lifecycle:LC-400"
+      ]
+    },
+    {
+      "id": "LC-401",
+      "name": "Dryden Gold — Ignace-area mechanized drilling permit",
+      "location": "Kenora District",
+      "public_record_ids": [
+        "lifecycle:LC-401"
+      ]
+    },
+    {
+      "id": "LC-402",
+      "name": "Wasauksing Maple Products production and storage expansion",
+      "location": "Wasauksing First Nation",
+      "public_record_ids": [
+        "lifecycle:LC-402"
+      ]
+    },
+    {
+      "id": "LC-403",
+      "name": "Matawa food preservation and storage capacity project",
+      "location": "Thunder Bay region",
+      "public_record_ids": [
+        "lifecycle:LC-403"
+      ]
+    },
+    {
+      "id": "LC-404",
+      "name": "Grand Council Treaty 3 — regional food hub development planning",
+      "location": "Treaty 3 territory",
+      "public_record_ids": [
+        "lifecycle:LC-404"
+      ]
+    },
+    {
+      "id": "LC-405",
+      "name": "Regional Food Processing Innovation Fund — Southern Ontario modernization intake",
+      "location": "Southern Ontario",
+      "public_record_ids": [
+        "lifecycle:LC-405"
+      ]
+    },
+    {
+      "id": "LC-406",
+      "name": "Total Metals — Ewart Township early exploration drilling authorization",
+      "location": "Kenora District",
+      "public_record_ids": [
+        "lifecycle:LC-406"
+      ]
+    },
+    {
+      "id": "LC-407",
+      "name": "Sonele — Markham ultrasound and medical device manufacturing expansion",
+      "location": "Markham",
+      "public_record_ids": [
+        "invest-ontario:sonele-markham-expansion"
+      ]
+    },
+    {
+      "id": "LC-408",
+      "name": "Halton Central Booster Pumping Station and transmission watermains",
+      "location": "Milton / Oakville",
+      "public_record_ids": [
+        "halton-mcea:w3586a"
+      ]
+    },
+    {
+      "id": "LC-409",
+      "name": "North Aldershot reservoir and pumping station",
+      "location": "Burlington",
+      "public_record_ids": [
+        "halton-mcea:w3558a"
+      ]
+    },
+    {
+      "id": "LC-410",
+      "name": "Welland Ridge Road employment and industrial lands zoning",
+      "location": "Welland",
+      "public_record_ids": [
+        "ero:026-1144"
+      ]
+    },
+    {
+      "id": "LC-411",
+      "name": "Linamar — Myant textile computing manufacturing partnership",
+      "location": "Guelph",
+      "public_record_ids": [
+        "linamar:2026-12-15-myant-partnership"
+      ]
+    },
+    {
+      "id": "LC-412",
+      "name": "Pinty's Oakville — Line 3 dust collector replacement with scrubber",
+      "location": "Oakville",
+      "public_record_ids": [
+        "ero:026-1152"
+      ]
+    },
+    {
+      "id": "LC-413",
+      "name": "Thornbury wastewater treatment plant outfall — marine construction restart monitoring",
+      "location": "Thornbury",
+      "public_record_ids": [
+        "tbm:thornbury-wwtp-outfall"
+      ]
+    },
+    {
+      "id": "LC-414",
+      "name": "Shelburne wastewater plant expansion — tender award and commissioning monitoring",
+      "location": "Shelburne",
+      "public_record_ids": [
+        "shelburne:wpcp-expansion"
+      ]
+    },
+    {
+      "id": "LC-415",
+      "name": "Pacific Industrial Condos — Scarborough construction and tenant activation",
+      "location": "Toronto",
+      "public_record_ids": [
+        "forager:2075-mcnicoll-pacific-industrial"
+      ]
+    },
+    {
+      "id": "LC-416",
+      "name": "Harris Brothers — Chatham asphalt and concrete recycling operations",
+      "location": "Chatham",
+      "public_record_ids": [
+        "ero:026-1110"
+      ]
+    },
+    {
+      "id": "LC-417",
+      "name": "309–311 Augusta Avenue — Kensington Market hotel proposal",
+      "location": "Toronto",
+      "public_record_ids": [
+        "toronto-planning:26-206718-ste-11-oz"
+      ]
+    },
+    {
+      "id": "LC-418",
+      "name": "Wallace Avenue and Ward Street employment lands — redesignation application",
+      "location": "Toronto",
+      "public_record_ids": [
+        "toronto-planning:26-160909-ste-09-oz"
+      ]
+    },
+    {
+      "id": "LC-419",
+      "name": "Rodman Hall / Twelve-Mile Recovery Centre — institutional annex proposal",
+      "location": "St. Catharines",
+      "public_record_ids": [
+        "stc-planning:26-106602-op"
+      ]
+    },
+    {
+      "id": "LC-420",
+      "name": "8 Gale Crescent — three-building mixed-use proposal",
+      "location": "St. Catharines",
+      "public_record_ids": [
+        "stc-planning:26-112777-op"
+      ]
+    },
+    {
+      "id": "LC-421",
+      "name": "Fourth Avenue — two mixed-use buildings and future development block",
+      "location": "St. Catharines",
+      "public_record_ids": [
+        "stc-planning:25-113482-op"
+      ]
+    },
+    {
+      "id": "LC-422",
+      "name": "Toronto Carpet Factory — 37-storey mixed-use redevelopment proposal",
+      "location": "Toronto",
+      "public_record_ids": [
+        "toronto-planning:26-183202-ste-10-oz"
+      ]
+    },
+    {
+      "id": "LC-423",
+      "name": "Toronto Pearson LIFT — terminal and airport infrastructure modernization",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-423"
+      ]
+    },
+    {
+      "id": "LC-424",
+      "name": "Carling campus cooling equipment modernization",
+      "location": "Ottawa",
+      "public_record_ids": [
+        "lifecycle:LC-424"
+      ]
+    },
+    {
+      "id": "LC-425",
+      "name": "Area X.O — research and workshop facility redevelopment",
+      "location": "Ottawa",
+      "public_record_ids": [
+        "lifecycle:LC-425"
+      ]
+    },
+    {
+      "id": "LC-426",
+      "name": "TerraCanada Science and Innovation Hub — National Capital Area",
+      "location": "Ottawa",
+      "public_record_ids": [
+        "lifecycle:LC-426"
+      ]
+    },
+    {
+      "id": "LC-427",
+      "name": "Eastern Bridge — National Capital Region Ontario-side opportunity monitoring",
+      "location": "Ottawa",
+      "public_record_ids": [
+        "lifecycle:LC-427"
+      ]
+    },
+    {
+      "id": "LC-428",
+      "name": "Greenbank municipal transformer station — South Nepean",
+      "location": "Ottawa",
+      "public_record_ids": [
+        "lifecycle:LC-428"
+      ]
+    },
+    {
+      "id": "LC-429",
+      "name": "Rouge National Urban Park — 2026–27 wetland restoration program",
+      "location": "Toronto and Markham",
+      "public_record_ids": [
+        "lifecycle:LC-429"
+      ]
+    },
+    {
+      "id": "LC-430",
+      "name": "Rouge National Urban Park — 2026 wastewater system renewal",
+      "location": "Toronto and Pickering",
+      "public_record_ids": [
+        "lifecycle:LC-430"
+      ]
+    },
+    {
+      "id": "LC-431",
+      "name": "Summer Beaver nursing station — fuel-system renewal",
+      "location": "Summer Beaver",
+      "public_record_ids": [
+        "lifecycle:LC-431"
+      ]
+    },
+    {
+      "id": "LC-432",
+      "name": "Mādahòkì Farm — lodge extension and electrical modernization",
+      "location": "Ottawa",
+      "public_record_ids": [
+        "lifecycle:LC-432"
+      ]
+    },
+    {
+      "id": "LC-433",
+      "name": "Stillwater Creek floodplain — wetland restoration",
+      "location": "Ottawa",
+      "public_record_ids": [
+        "lifecycle:LC-433"
+      ]
+    },
+    {
+      "id": "LC-434",
+      "name": "Bruce Peninsula National Park — multi-year utility vegetation management",
+      "location": "Northern Bruce Peninsula",
+      "public_record_ids": [
+        "lifecycle:LC-434"
+      ]
+    },
+    {
+      "id": "LC-435",
+      "name": "Canada Post — GTA postal-facility pavement renewal",
+      "location": "Greater Toronto Area",
+      "public_record_ids": [
+        "lifecycle:LC-435"
+      ]
+    },
+    {
+      "id": "LC-436",
+      "name": "Warner Building — EV infrastructure and outdoor storage improvements",
+      "location": "Ottawa",
+      "public_record_ids": [
+        "lifecycle:LC-436"
+      ]
+    },
+    {
+      "id": "LC-437",
+      "name": "Mississaugas of Scugog Island First Nation — micro-subdivision infrastructure",
+      "location": "Scugog Island",
+      "public_record_ids": [
+        "lifecycle:LC-437"
+      ]
+    },
+    {
+      "id": "LC-438",
+      "name": "Serpent River First Nation — 18-lot micro-subdivision infrastructure",
+      "location": "Serpent River First Nation",
+      "public_record_ids": [
+        "lifecycle:LC-438"
+      ]
+    },
+    {
+      "id": "LC-439",
+      "name": "Ojibway Shores — Detroit River fish-habitat construction",
+      "location": "Windsor",
+      "public_record_ids": [
+        "lifecycle:LC-439"
+      ]
+    },
+    {
+      "id": "LC-440",
+      "name": "Nuclear Power Demonstration facility — proposed decommissioning",
+      "location": "Rolphton",
+      "public_record_ids": [
+        "lifecycle:LC-440"
+      ]
+    },
+    {
+      "id": "LC-441",
+      "name": "Whitby Harbour — shoreline protection renewal",
+      "location": "Whitby",
+      "public_record_ids": [
+        "lifecycle:LC-441"
+      ]
+    },
+    {
+      "id": "LC-442",
+      "name": "John G. Diefenbaker site — podium and building-envelope rehabilitation",
+      "location": "Ottawa",
+      "public_record_ids": [
+        "lifecycle:LC-442"
+      ]
+    },
+    {
+      "id": "LC-443",
+      "name": "5100 Erin Mills Parkway — Restaurant with drive-through facility",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-443"
+      ]
+    },
+    {
+      "id": "LC-444",
+      "name": "1094 & 1108 Eglinton Avenue East — Automobile dealership",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-444"
+      ]
+    },
+    {
+      "id": "LC-445",
+      "name": "5990 Indian Line — 16-storey hotel development",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-445"
+      ]
+    },
+    {
+      "id": "LC-446",
+      "name": "2525 Dixie Road — Car wash development",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-446"
+      ]
+    },
+    {
+      "id": "LC-447",
+      "name": "3250 Argentia Road — Commercial plaza development",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-447"
+      ]
+    },
+    {
+      "id": "LC-448",
+      "name": "2100 Syntex Court — Industrial building addition",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-448"
+      ]
+    },
+    {
+      "id": "LC-449",
+      "name": "2316 Hurontario Street — Fire station expansion and renovation",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-449"
+      ]
+    },
+    {
+      "id": "LC-450",
+      "name": "8 Falconer Drive — Two new industrial buildings",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-450"
+      ]
+    },
+    {
+      "id": "LC-451",
+      "name": "6995 Dixie Road — Gas station redevelopment",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-451"
+      ]
+    },
+    {
+      "id": "LC-452",
+      "name": "7280 Airport Road — Expansion of existing worship, private school and community facilities",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-452"
+      ]
+    },
+    {
+      "id": "LC-453",
+      "name": "2695 Credit Valley Road — New car wash building",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-453"
+      ]
+    },
+    {
+      "id": "LC-454",
+      "name": "6605 Hurontario Street — Hotel planned with existing office building retained",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-454"
+      ]
+    },
+    {
+      "id": "LC-455",
+      "name": "7255 Saint Barbara Boulevard — Place of religious assembly",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-455"
+      ]
+    },
+    {
+      "id": "LC-456",
+      "name": "2318 Dundas Street West — Automobile dealership",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-456"
+      ]
+    },
+    {
+      "id": "LC-457",
+      "name": "3520 Odyssey Drive — Religious assembly and funeral establishment",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-457"
+      ]
+    },
+    {
+      "id": "LC-458",
+      "name": "0 Tenth Line West — Industrial building with electrical compound and a separate application for two industrial buildings at same stated location",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-458"
+      ]
+    },
+    {
+      "id": "LC-459",
+      "name": "3092 Mavis Road — Retail plaza",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-459"
+      ]
+    },
+    {
+      "id": "LC-460",
+      "name": "1024 Westport Crescent — Industrial building with office",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-460"
+      ]
+    },
+    {
+      "id": "LC-461",
+      "name": "7171 Hurontario Street — Office building and parking structure",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-461"
+      ]
+    },
+    {
+      "id": "LC-462",
+      "name": "7114 Hurontario Street — 10-storey hotel, 136 rooms and restaurant space",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-462"
+      ]
+    },
+    {
+      "id": "LC-463",
+      "name": "5400 Dixie Road — Hotel with accessory uses",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-463"
+      ]
+    },
+    {
+      "id": "LC-464",
+      "name": "6070 Kestrel Road — Industrial building",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-464"
+      ]
+    },
+    {
+      "id": "LC-465",
+      "name": "5380 Maingate Drive — Industrial building addition",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-465"
+      ]
+    },
+    {
+      "id": "LC-466",
+      "name": "3575 Platinum Drive — Revised commercial development with two single-storey and two two-storey buildings",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-466"
+      ]
+    },
+    {
+      "id": "LC-467",
+      "name": "5122 Timberlea Boulevard — Industrial addition",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-467"
+      ]
+    },
+    {
+      "id": "LC-468",
+      "name": "350 and 360 Passmore Avenue — Two small-bay industrial buildings",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-468"
+      ]
+    },
+    {
+      "id": "LC-469",
+      "name": "720 King Street West — Commercial building self-storage conversion",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-469"
+      ]
+    },
+    {
+      "id": "LC-470",
+      "name": "689 King Street West — Hotel and rental mixed-use tower",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-470"
+      ]
+    },
+    {
+      "id": "LC-471",
+      "name": "795 Pharmacy Avenue — Industrial building office and warehouse expansion",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-471"
+      ]
+    },
+    {
+      "id": "LC-472",
+      "name": "156 and 160 John Street — Office-to-hotel conversion",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-472"
+      ]
+    },
+    {
+      "id": "LC-473",
+      "name": "590 Wilson Avenue — Mixed-use district redevelopment",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-473"
+      ]
+    },
+    {
+      "id": "LC-474",
+      "name": "8–28 Westmore Drive — Three industrial condominium buildings",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-474"
+      ]
+    },
+    {
+      "id": "LC-475",
+      "name": "135 Vanderhoof Avenue — Industrial building for two tenants",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-475"
+      ]
+    },
+    {
+      "id": "LC-476",
+      "name": "2250–2290 Markham Road — Self-storage, warehouse and retail redevelopment amendment",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-476"
+      ]
+    },
+    {
+      "id": "LC-477",
+      "name": "1278 and 1286 Dupont Street — Eight-storey self-storage warehouse",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-477"
+      ]
+    },
+    {
+      "id": "LC-478",
+      "name": "700 and 770 Fenmar Drive — Manufacturing facility addition",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-478"
+      ]
+    },
+    {
+      "id": "LC-479",
+      "name": "67 Elm Street — 18-storey hotel and retail development",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-479"
+      ]
+    },
+    {
+      "id": "LC-480",
+      "name": "1125 Finch Avenue West — Four-storey self-storage building",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-480"
+      ]
+    },
+    {
+      "id": "LC-481",
+      "name": "1191 Kennedy Road — Vehicle repair and sales facility conversion",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-481"
+      ]
+    },
+    {
+      "id": "LC-482",
+      "name": "155 Bermondsey Road — Warehouse expansion and panel fabrication",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-482"
+      ]
+    },
+    {
+      "id": "LC-483",
+      "name": "60 Birmingham Street — Cleanroom fit-out",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-483"
+      ]
+    },
+    {
+      "id": "LC-484",
+      "name": "4925 Dufferin Street — Processing and storage fire protection extension",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-484"
+      ]
+    },
+    {
+      "id": "LC-485",
+      "name": "110 Mack Avenue — Walk-in cold storage installation",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-485"
+      ]
+    },
+    {
+      "id": "LC-486",
+      "name": "124 Church Street — Upper-floor building renovation",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-486"
+      ]
+    },
+    {
+      "id": "LC-487",
+      "name": "4100 Midland Avenue — New mezzanine",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-487"
+      ]
+    },
+    {
+      "id": "LC-488",
+      "name": "64 Arrow Road — 321 kW rooftop solar installation",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-488"
+      ]
+    },
+    {
+      "id": "LC-489",
+      "name": "500 Commissioners Street — Electrical room addition",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-489"
+      ]
+    },
+    {
+      "id": "LC-490",
+      "name": "905 King Street West — Cooling and power infrastructure upgrade",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-490"
+      ]
+    },
+    {
+      "id": "LC-491",
+      "name": "5 Camden Street — Industrial property office conversion",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-491"
+      ]
+    },
+    {
+      "id": "LC-492",
+      "name": "3471 Lake Shore Boulevard West — Hotel conversion and fit-out",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-492"
+      ]
+    },
+    {
+      "id": "LC-493",
+      "name": "328 Passmore Avenue — Food-processing plant alterations",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-493"
+      ]
+    },
+    {
+      "id": "LC-494",
+      "name": "125 Nashdene Road — Warehouse ventilation and layout changes",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-494"
+      ]
+    },
+    {
+      "id": "LC-495",
+      "name": "38 Avenue Road — Office and laboratory conversion",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-495"
+      ]
+    },
+    {
+      "id": "LC-496",
+      "name": "41 Metropolitan Road — Laundry and dry-cleaning plant fit-out",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-496"
+      ]
+    },
+    {
+      "id": "LC-497",
+      "name": "77 Wade Avenue — Multi-floor building services fit-out",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-497"
+      ]
+    },
+    {
+      "id": "LC-498",
+      "name": "61 Milne Avenue — Warehouse freezer installation",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-498"
+      ]
+    },
+    {
+      "id": "LC-499",
+      "name": "34 Vansco Road — Dry storage and equipment alterations",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-499"
+      ]
+    },
+    {
+      "id": "LC-500",
+      "name": "67 Front Street East — Pod hotel conversion",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-500"
+      ]
+    },
+    {
+      "id": "LC-501",
+      "name": "105 Nugget Avenue — Warehouse interior and pallet-racking upgrade",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-501"
+      ]
+    },
+    {
+      "id": "LC-502",
+      "name": "25 Rakely Court — Milk tank foundation installation",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-502"
+      ]
+    },
+    {
+      "id": "LC-503",
+      "name": "2 Norelco Drive — New industrial facility HVAC",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-503"
+      ]
+    },
+    {
+      "id": "LC-504",
+      "name": "70 Maybrook Drive — Warehouse loading and building-services alterations",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-504"
+      ]
+    },
+    {
+      "id": "LC-505",
+      "name": "41 Fraser Avenue — Loading dock replacement",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-505"
+      ]
+    },
+    {
+      "id": "LC-506",
+      "name": "322–324 Horner Avenue — Industrial pallet-racking installation",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-506"
+      ]
+    },
+    {
+      "id": "LC-507",
+      "name": "107 Shorting Road — Food processing freezer installation",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-507"
+      ]
+    },
+    {
+      "id": "LC-508",
+      "name": "249 Queens Quay West — Hotel hospitality-area renovation",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-508"
+      ]
+    },
+    {
+      "id": "LC-509",
+      "name": "15 Sinclair Street — Commissary kitchen conversion",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-509"
+      ]
+    },
+    {
+      "id": "LC-510",
+      "name": "2255 Markham Road — Freestanding warehouse rack installation",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-510"
+      ]
+    },
+    {
+      "id": "LC-511",
+      "name": "165 Summerlea Road — Industrial property alteration",
+      "location": "Brampton",
+      "public_record_ids": [
+        "lifecycle:LC-511"
+      ]
+    },
+    {
+      "id": "LC-512",
+      "name": "6 Abacus Road — Industrial property renovation",
+      "location": "Brampton",
+      "public_record_ids": [
+        "lifecycle:LC-512"
+      ]
+    },
+    {
+      "id": "LC-513",
+      "name": "238 Glidden Road — Industrial addition shell",
+      "location": "Brampton",
+      "public_record_ids": [
+        "lifecycle:LC-513"
+      ]
+    },
+    {
+      "id": "LC-514",
+      "name": "9455 Mississauga Road — Large retail property alterations",
+      "location": "Brampton",
+      "public_record_ids": [
+        "lifecycle:LC-514"
+      ]
+    },
+    {
+      "id": "LC-515",
+      "name": "6605 Ordan Drive — Industrial office and elevator fit-out",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-515"
+      ]
+    },
+    {
+      "id": "LC-516",
+      "name": "7456 Tranmere Drive — Warehouse crane and slab reinforcement",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-516"
+      ]
+    },
+    {
+      "id": "LC-517",
+      "name": "6670 Campobello Road — New industrial building and mezzanine",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-517"
+      ]
+    },
+    {
+      "id": "LC-518",
+      "name": "3279 Lenworth Drive — Industrial watermain site servicing",
+      "location": "Mississauga",
+      "public_record_ids": [
+        "lifecycle:LC-518"
+      ]
+    },
+    {
+      "id": "LC-519",
+      "name": "4121 Lawrence Avenue East — Childcare facility conversion",
+      "location": "Toronto",
+      "public_record_ids": [
+        "lifecycle:LC-519"
+      ]
+    }
+  ],
+  "backlog_after_if_published": [
+    "LC-001",
+    "LC-002",
+    "LC-003",
+    "LC-004",
+    "LC-005",
+    "LC-006",
+    "LC-007",
+    "LC-008",
+    "LC-009",
+    "LC-010",
+    "LC-011",
+    "LC-012",
+    "LC-013",
+    "LC-014",
+    "LC-015",
+    "LC-016",
+    "LC-017",
+    "LC-018",
+    "LC-019",
+    "LC-020",
+    "LC-021",
+    "LC-022",
+    "LC-023",
+    "LC-024",
+    "LC-025",
+    "LC-026",
+    "LC-027",
+    "LC-028",
+    "LC-029",
+    "LC-030",
+    "LC-031",
+    "LC-032",
+    "LC-033",
+    "LC-034",
+    "LC-035",
+    "LC-036",
+    "LC-037",
+    "LC-038",
+    "LC-039",
+    "LC-040",
+    "LC-041",
+    "LC-042",
+    "LC-043",
+    "LC-044",
+    "LC-045",
+    "LC-046",
+    "LC-047",
+    "LC-048",
+    "LC-049",
+    "LC-050",
+    "LC-051",
+    "LC-052",
+    "LC-053",
+    "LC-054",
+    "LC-055",
+    "LC-056",
+    "LC-057",
+    "LC-058",
+    "LC-059",
+    "LC-060",
+    "LC-061",
+    "LC-062",
+    "LC-063",
+    "LC-064",
+    "LC-065",
+    "LC-066",
+    "LC-067",
+    "LC-068",
+    "LC-069",
+    "LC-070",
+    "LC-071",
+    "LC-072",
+    "LC-073",
+    "LC-074",
+    "LC-075",
+    "LC-076",
+    "LC-077",
+    "LC-078",
+    "LC-079",
+    "LC-080",
+    "LC-081",
+    "LC-082",
+    "LC-083",
+    "LC-084",
+    "LC-085",
+    "LC-086",
+    "LC-087",
+    "LC-088",
+    "LC-089",
+    "LC-090",
+    "LC-091",
+    "LC-092",
+    "LC-093",
+    "LC-094",
+    "LC-095",
+    "LC-096",
+    "LC-097",
+    "LC-098",
+    "LC-099",
+    "LC-100",
+    "LC-101",
+    "LC-102",
+    "LC-103",
+    "LC-104",
+    "LC-105",
+    "LC-106",
+    "LC-107",
+    "LC-108",
+    "LC-109",
+    "LC-110",
+    "LC-111",
+    "LC-112",
+    "LC-113",
+    "LC-114",
+    "LC-115",
+    "LC-116",
+    "LC-117",
+    "LC-118",
+    "LC-119",
+    "LC-120",
+    "LC-121",
+    "LC-122",
+    "LC-123",
+    "LC-124",
+    "LC-125",
+    "LC-126",
+    "LC-127",
+    "LC-128",
+    "LC-129",
+    "LC-130",
+    "LC-131",
+    "LC-132",
+    "LC-133",
+    "LC-134",
+    "LC-135",
+    "LC-136",
+    "LC-137",
+    "LC-138",
+    "LC-139",
+    "LC-140",
+    "LC-141",
+    "LC-142",
+    "LC-143",
+    "LC-144",
+    "LC-145",
+    "LC-146",
+    "LC-147",
+    "LC-148",
+    "LC-149",
+    "LC-150",
+    "LC-151",
+    "LC-152",
+    "LC-153",
+    "LC-154",
+    "LC-155",
+    "LC-156",
+    "LC-157",
+    "LC-158",
+    "LC-159",
+    "LC-164",
+    "LC-310",
+    "LC-311",
+    "LC-312",
+    "LC-313",
+    "LC-314",
+    "LC-315",
+    "LC-316",
+    "LC-317",
+    "LC-318",
+    "LC-319",
+    "LC-320",
+    "LC-321",
+    "LC-322",
+    "LC-323",
+    "LC-324",
+    "LC-325",
+    "LC-326",
+    "LC-327",
+    "LC-328",
+    "LC-329",
+    "LC-330",
+    "LC-331",
+    "LC-332",
+    "LC-333",
+    "LC-334",
+    "LC-335",
+    "LC-361",
+    "LC-362",
+    "LC-363",
+    "LC-364",
+    "LC-365",
+    "LC-366",
+    "LC-367",
+    "LC-368",
+    "LC-369",
+    "LC-370",
+    "LC-371",
+    "LC-372",
+    "LC-373",
+    "LC-374",
+    "LC-375",
+    "LC-376",
+    "LC-377",
+    "LC-378",
+    "LC-379",
+    "LC-380",
+    "LC-381",
+    "LC-382",
+    "LC-383",
+    "LC-384",
+    "LC-385",
+    "LC-386",
+    "LC-387",
+    "LC-388",
+    "LC-389",
+    "LC-390",
+    "LC-391",
+    "LC-392",
+    "LC-393",
+    "LC-394",
+    "LC-395",
+    "LC-396",
+    "LC-397",
+    "LC-398",
+    "LC-399",
+    "LC-400",
+    "LC-401",
+    "LC-402",
+    "LC-403",
+    "LC-404",
+    "LC-405",
+    "LC-406",
+    "LC-407",
+    "LC-408",
+    "LC-409",
+    "LC-410",
+    "LC-411",
+    "LC-412",
+    "LC-413",
+    "LC-414",
+    "LC-415",
+    "LC-416",
+    "LC-417",
+    "LC-418",
+    "LC-419",
+    "LC-420",
+    "LC-421",
+    "LC-422",
+    "LC-423",
+    "LC-424",
+    "LC-425",
+    "LC-426",
+    "LC-427",
+    "LC-428",
+    "LC-429",
+    "LC-430",
+    "LC-431",
+    "LC-432",
+    "LC-433",
+    "LC-434",
+    "LC-435",
+    "LC-436",
+    "LC-437",
+    "LC-438",
+    "LC-439",
+    "LC-440",
+    "LC-441",
+    "LC-442",
+    "LC-443",
+    "LC-444",
+    "LC-445",
+    "LC-446",
+    "LC-447",
+    "LC-449",
+    "LC-450",
+    "LC-451",
+    "LC-452",
+    "LC-453",
+    "LC-454",
+    "LC-455",
+    "LC-456",
+    "LC-457",
+    "LC-458",
+    "LC-459",
+    "LC-460",
+    "LC-461",
+    "LC-462",
+    "LC-463",
+    "LC-464",
+    "LC-465",
+    "LC-466",
+    "LC-467",
+    "LC-468",
+    "LC-469",
+    "LC-470",
+    "LC-471",
+    "LC-472",
+    "LC-473",
+    "LC-474",
+    "LC-475",
+    "LC-476",
+    "LC-477",
+    "LC-478",
+    "LC-479",
+    "LC-480",
+    "LC-481",
+    "LC-483",
+    "LC-484",
+    "LC-485",
+    "LC-486",
+    "LC-487",
+    "LC-488",
+    "LC-489",
+    "LC-490",
+    "LC-491",
+    "LC-492",
+    "LC-493",
+    "LC-494",
+    "LC-495",
+    "LC-496",
+    "LC-497",
+    "LC-498",
+    "LC-499",
+    "LC-500",
+    "LC-501",
+    "LC-502",
+    "LC-503",
+    "LC-504",
+    "LC-505",
+    "LC-506",
+    "LC-507",
+    "LC-508",
+    "LC-509",
+    "LC-510",
+    "LC-511",
+    "LC-512",
+    "LC-513",
+    "LC-514",
+    "LC-515",
+    "LC-517",
+    "LC-518",
+    "LC-519"
+  ]
+}
