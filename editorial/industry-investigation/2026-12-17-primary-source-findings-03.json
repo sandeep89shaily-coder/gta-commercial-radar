@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-17",
+  "scope": "Batch 1 continued primary-source verification",
+  "status": "partial findings; procurement and contacts not fully verified",
+  "records": [
+    {
+      "id": "LC-075",
+      "name": "Trylon TSF",
+      "location": "Elmira",
+      "confirmed": [
+        {
+          "fact": "Federal 2026 funding backgrounder: $2.66m project, $1m contribution, advanced equipment to expand steel component production for hydroelectric and electrical grid infrastructure.",
+          "url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html"
+        },
+        {
+          "fact": "Corporate site lists Elmira headquarters and manufacturing operations.",
+          "url": "https://www.trylon.com/"
+        }
+      ],
+      "unresolved": [
+        "equipment orders and remaining procurement",
+        "implementation timeline",
+        "purchasing decision-maker"
+      ]
+    },
+    {
+      "id": "LC-078",
+      "name": "SLACAN Industries",
+      "location": "Brantford",
+      "confirmed": [
+        {
+          "fact": "Federal 2026 backgrounder: $3.5601m systems/automation project with $1m contribution.",
+          "url": "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/07/government-of-canada-supports-23-waterloo-and-brant-region-businesses-and-organizations-to-scale-accelerate-innovate-and-strengthen-economic-resili.html"
+        },
+        {
+          "fact": "Company confirms modernization and supplier network including machining, heat treating, galvanizing, castings, stamping and tooling.",
+          "url": "https://www.slacan.com/slacan-news/slacan-receives-government-canada-investment-advance-automation"
+        }
+      ],
+      "unresolved": [
+        "equipment procurement stage",
+        "vendor qualification requirements",
+        "project timeline"
+      ]
+    },
+    {
+      "id": "LC-083",
+      "name": "CMI Heavy Industries",
+      "location": "Stevensville",
+      "confirmed": [
+        {
+          "fact": "October 2026 provincial investment announcement describes $5.95m boring-mill investment with $1.19m support.",
+          "url": "https://samoosterhoffmpp.ca/ontario-investing-nearly-7-million-to-protect-tariff-impacted-workers-and-businesses-in-niagara/"
+        }
+      ],
+      "unresolved": [
+        "boring mill vendor and order status",
+        "installation contractor",
+        "project implementation schedule"
+      ]
+    },
+    {
+      "id": "LC-086",
+      "name": "Valbruna ASW",
+      "location": "Welland",
+      "confirmed": [
+        {
+          "fact": "October 2026 provincial announcement identifies $8,607,935 equipment/technology investment supported by $3,443,174.",
+          "url": "https://samoosterhoffmpp.ca/ontario-investing-nearly-7-million-to-protect-tariff-impacted-workers-and-businesses-in-niagara/"
+        },
+        {
+          "fact": "2026 regional economic development article identifies specialty steel production and defense-sector industrial collaboration.",
+          "url": "https://niagaracanada.com/welland-steel-mill-that-armed-two-world-wars-could-supply-canadas-future-submarine-fleet/"
+        }
+      ],
+      "unresolved": [
+        "steelmaking equipment vendor status",
+        "facility upgrades",
+        "procurement contact"
+      ]
+    },
+    {
+      "id": "LC-097",
+      "name": "Siemens Canada",
+      "location": "Oakville",
+      "confirmed": [
+        {
+          "fact": "March 2025 corporate announcement $150m five-year R&D investment across Oakville, Toronto and Waterloo region, not solely Oakville.",
+          "url": "https://press.siemens.com/global/en/pressrelease/siemens-establish-global-ai-manufacturing-technologies-rd-center-battery-production"
+        },
+        {
+          "fact": "April 2026 federal announcement: $23m support toward $70m project component within overall $150m program; avoid double counting.",
+          "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/04/minister-joly-announces-23-million-investment-in-major-siemens-70-million-project-for-a-canadian-rd-centre-while-at-hannover-messe-in-germany.html"
+        }
+      ],
+      "unresolved": [
+        "Oakville-specific physical work scope",
+        "R&D equipment supplier opportunities",
+        "procurement owner"
+      ]
+    }
+  ]
+}
