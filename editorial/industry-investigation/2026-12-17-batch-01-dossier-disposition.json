@@ -1,0 +1,215 @@
+{
+  "as_of": "2026-12-17",
+  "batch": 1,
+  "scope": "25 existing registered identities; no new project identities",
+  "status": "Dossiers drafted and linked for publication; status reflects public-source research, not confirmation of open buying packages",
+  "baseline_register": 551,
+  "baseline_unique_linked": 216,
+  "baseline_backlog": 335,
+  "batch_dossier_count": 25,
+  "projected_unique_linked_after_merge": 241,
+  "projected_backlog_after_merge": 310,
+  "notes": "Counts are relative to dated baseline and require post-merge live audit. Missing named buyers, specific contracts, purchasing stage or dates are expressly stated in dossiers. Do not infer current tenders from funding or construction notices. Corrected location/sector discrepancies are explained in individual dossiers; existing public record identities preserved.",
+  "dossiers": [
+    {
+      "lc_id": "LC-032",
+      "dossier_id": "C245",
+      "record_id": "lifecycle:LC-032",
+      "public_path": "detailed-projects/c245.html",
+      "sector": "Building products",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-038",
+      "dossier_id": "C246",
+      "record_id": "lifecycle:LC-038",
+      "public_path": "detailed-projects/c246.html",
+      "sector": "Plastics and automotive components",
+      "source_count": 5
+    },
+    {
+      "lc_id": "LC-046",
+      "dossier_id": "C247",
+      "record_id": "lifecycle:LC-046",
+      "public_path": "detailed-projects/c247.html",
+      "sector": "Steel manufacturing",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-049",
+      "dossier_id": "C248",
+      "record_id": "lifecycle:LC-049",
+      "public_path": "detailed-projects/c248.html",
+      "sector": "Steel building manufacturing",
+      "source_count": 5
+    },
+    {
+      "lc_id": "LC-050",
+      "dossier_id": "C249",
+      "record_id": "lifecycle:LC-050",
+      "public_path": "detailed-projects/c249.html",
+      "sector": "HVAC manufacturing",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-054",
+      "dossier_id": "C250",
+      "record_id": "lifecycle:LC-054",
+      "public_path": "detailed-projects/c250.html",
+      "sector": "Food manufacturing",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-062",
+      "dossier_id": "C251",
+      "record_id": "lifecycle:LC-062",
+      "public_path": "detailed-projects/c251.html",
+      "sector": "HVAC manufacturing",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-073",
+      "dossier_id": "C252",
+      "record_id": "lifecycle:LC-073",
+      "public_path": "detailed-projects/c252.html",
+      "sector": "Semiconductor manufacturing",
+      "source_count": 5
+    },
+    {
+      "lc_id": "LC-075",
+      "dossier_id": "C253",
+      "record_id": "lifecycle:LC-075",
+      "public_path": "detailed-projects/c253.html",
+      "sector": "Industrial equipment",
+      "source_count": 3
+    },
+    {
+      "lc_id": "LC-076",
+      "dossier_id": "C254",
+      "record_id": "lifecycle:LC-076",
+      "public_path": "detailed-projects/c254.html",
+      "sector": "Steel fabrication",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-078",
+      "dossier_id": "C255",
+      "record_id": "lifecycle:LC-078",
+      "public_path": "detailed-projects/c255.html",
+      "sector": "Utility hardware manufacturing",
+      "source_count": 5
+    },
+    {
+      "lc_id": "LC-083",
+      "dossier_id": "C256",
+      "record_id": "lifecycle:LC-083",
+      "public_path": "detailed-projects/c256.html",
+      "sector": "Heavy machining",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-086",
+      "dossier_id": "C257",
+      "record_id": "lifecycle:LC-086",
+      "public_path": "detailed-projects/c257.html",
+      "sector": "Steel manufacturing",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-092",
+      "dossier_id": "C258",
+      "record_id": "lifecycle:LC-092",
+      "public_path": "detailed-projects/c258.html",
+      "sector": "Consumer appliances",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-093",
+      "dossier_id": "C259",
+      "record_id": "lifecycle:LC-093",
+      "public_path": "detailed-projects/c259.html",
+      "sector": "Electrical equipment manufacturing",
+      "source_count": 5
+    },
+    {
+      "lc_id": "LC-097",
+      "dossier_id": "C260",
+      "record_id": "lifecycle:LC-097",
+      "public_path": "detailed-projects/c260.html",
+      "sector": "Industrial technology",
+      "source_count": 5
+    },
+    {
+      "lc_id": "LC-099",
+      "dossier_id": "C261",
+      "record_id": "lifecycle:LC-099",
+      "public_path": "detailed-projects/c261.html",
+      "sector": "Beverage manufacturing",
+      "source_count": 5
+    },
+    {
+      "lc_id": "LC-100",
+      "dossier_id": "C262",
+      "record_id": "lifecycle:LC-100",
+      "public_path": "detailed-projects/c262.html",
+      "sector": "Food manufacturing",
+      "source_count": 5
+    },
+    {
+      "lc_id": "LC-102",
+      "dossier_id": "C263",
+      "record_id": "infrastructure-ontario:north-york-general-patient-care-tower-selection",
+      "public_path": "detailed-projects/c263.html",
+      "sector": "Healthcare infrastructure",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-103",
+      "dossier_id": "C264",
+      "record_id": "lifecycle:LC-103",
+      "public_path": "detailed-projects/c264.html",
+      "sector": "Healthcare infrastructure",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-104",
+      "dossier_id": "C265",
+      "record_id": "lifecycle:LC-104",
+      "public_path": "detailed-projects/c265.html",
+      "sector": "Healthcare infrastructure",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-105",
+      "dossier_id": "C266",
+      "record_id": "lifecycle:LC-105",
+      "public_path": "detailed-projects/c266.html",
+      "sector": "Healthcare infrastructure",
+      "source_count": 4
+    },
+    {
+      "lc_id": "LC-106",
+      "dossier_id": "C267",
+      "record_id": "lifecycle:LC-106",
+      "public_path": "detailed-projects/c267.html",
+      "sector": "Healthcare infrastructure",
+      "source_count": 3
+    },
+    {
+      "lc_id": "LC-107",
+      "dossier_id": "C268",
+      "record_id": "lifecycle:LC-107",
+      "public_path": "detailed-projects/c268.html",
+      "sector": "Public infrastructure",
+      "source_count": 3
+    },
+    {
+      "lc_id": "LC-108",
+      "dossier_id": "C269",
+      "record_id": "lifecycle:LC-108",
+      "public_path": "detailed-projects/c269.html",
+      "sector": "Laboratory infrastructure",
+      "source_count": 4
+    }
+  ]
+}
