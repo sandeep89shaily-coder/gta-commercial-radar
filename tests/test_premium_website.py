@@ -56,7 +56,7 @@ class PremiumSiteTests(unittest.TestCase):
         self.assertIn("NOT A LIVE LEAD", text)
         self.assertIn("ILLUSTRATIVE", text)
         self.assertTrue(all((SITE / x).is_file() for x in parsed.assets))
-        feed = json.loads((SITE / "data" / "opportunities.json").read_text())
+        feed = json.loads((SITE / "data" / "opportunities.json").read_text(encoding="utf-8"))
         self.assertGreater(len(feed["records"]), 0)
         self.assertTrue(all(rec["approved_for_publication"] for rec in feed["records"]))
 
