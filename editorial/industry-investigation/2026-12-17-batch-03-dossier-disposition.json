@@ -1,0 +1,191 @@
+{
+  "as_of": "2026-12-17",
+  "batch": 3,
+  "status": "source_backed_dossiers_prepared_for_publication",
+  "registered_before": 551,
+  "registered_after": 551,
+  "document_count_before": 294,
+  "document_count_after": 319,
+  "mapped_unique_before": 266,
+  "mapped_unique_after": 291,
+  "backlog_before": 285,
+  "backlog_after": 260,
+  "method": "Credit only exact previously unlinked LC register identities. Published research documents are distinct from unique project identities. No new registered project. All items retain existing project cards. Budgets, grant periods and existing operations are not evidence of open tenders.",
+  "projects": [
+    {
+      "lc_id": "LC-027",
+      "dossier_id": "C295",
+      "title": "SinaLite — commercial printing equipment investment",
+      "disposition": "linked_detailed_investigation",
+      "sources": 4
+    },
+    {
+      "lc_id": "LC-030",
+      "dossier_id": "C296",
+      "title": "APS Metal Industries — precision fabrication modernization",
+      "disposition": "linked_detailed_investigation",
+      "sources": 3
+    },
+    {
+      "lc_id": "LC-034",
+      "dossier_id": "C297",
+      "title": "Brannon Steel — in-house carbon steel processing expansion",
+      "disposition": "linked_detailed_investigation",
+      "sources": 4
+    },
+    {
+      "lc_id": "LC-039",
+      "dossier_id": "C298",
+      "title": "Technical Steel — automated structural steel production",
+      "disposition": "linked_detailed_investigation",
+      "sources": 3
+    },
+    {
+      "lc_id": "LC-040",
+      "dossier_id": "C299",
+      "title": "Canada Smoked Fish — seafood processing modernization",
+      "disposition": "linked_detailed_investigation",
+      "sources": 2
+    },
+    {
+      "lc_id": "LC-041",
+      "dossier_id": "C300",
+      "title": "Scapa Tapes North America — Renfrew manufacturing technology upgrades",
+      "disposition": "linked_detailed_investigation",
+      "sources": 4
+    },
+    {
+      "lc_id": "LC-042",
+      "dossier_id": "C301",
+      "title": "Continental Conveyor (Ontario) — automated conveyor manufacturing",
+      "disposition": "linked_detailed_investigation",
+      "sources": 3
+    },
+    {
+      "lc_id": "LC-043",
+      "dossier_id": "C302",
+      "title": "Soluroc Cobourg — plant expansion and advanced machine investment",
+      "disposition": "linked_detailed_investigation",
+      "sources": 3
+    },
+    {
+      "lc_id": "LC-044",
+      "dossier_id": "C303",
+      "title": "Grayler Metals — advanced structural steel processing",
+      "disposition": "linked_detailed_investigation",
+      "sources": 3
+    },
+    {
+      "lc_id": "LC-045",
+      "dossier_id": "C304",
+      "title": "Kawartha Metals — specialized steel processing equipment",
+      "disposition": "linked_detailed_investigation",
+      "sources": 5
+    },
+    {
+      "lc_id": "LC-051",
+      "dossier_id": "C305",
+      "title": "Brentwood Classics — automated upholstery cutting system",
+      "disposition": "linked_detailed_investigation",
+      "sources": 3
+    },
+    {
+      "lc_id": "LC-058",
+      "dossier_id": "C306",
+      "title": "Canada Steel Corporation — steel framing production machinery",
+      "disposition": "linked_detailed_investigation",
+      "sources": 3
+    },
+    {
+      "lc_id": "LC-061",
+      "dossier_id": "C307",
+      "title": "Bock North America — high-precision moulding automation",
+      "disposition": "linked_detailed_investigation",
+      "sources": 3
+    },
+    {
+      "lc_id": "LC-063",
+      "dossier_id": "C308",
+      "title": "Merit Precision — injection moulding and reshoring modernization",
+      "disposition": "linked_detailed_investigation",
+      "sources": 4
+    },
+    {
+      "lc_id": "LC-064",
+      "dossier_id": "C309",
+      "title": "Benmet Steel & Metal — Guelph metal recycling facility upgrades",
+      "disposition": "linked_detailed_investigation",
+      "sources": 2
+    },
+    {
+      "lc_id": "LC-065",
+      "dossier_id": "C310",
+      "title": "Cello Products — automated warehousing and fitting production",
+      "disposition": "linked_detailed_investigation",
+      "sources": 4
+    },
+    {
+      "lc_id": "LC-066",
+      "dossier_id": "C311",
+      "title": "CABN Co. — Brockville shipping, receiving and material handling",
+      "disposition": "linked_detailed_investigation",
+      "sources": 4
+    },
+    {
+      "lc_id": "LC-067",
+      "dossier_id": "C312",
+      "title": "Emtek Processed Alloys — advanced alloy processing machinery",
+      "disposition": "linked_detailed_investigation",
+      "sources": 4
+    },
+    {
+      "lc_id": "LC-069",
+      "dossier_id": "C313",
+      "title": "Armour Alloys — metal-processing and reshoring program",
+      "disposition": "linked_detailed_investigation",
+      "sources": 3
+    },
+    {
+      "lc_id": "LC-070",
+      "dossier_id": "C314",
+      "title": "Promart Industrial Products — Sarnia fabrication shop upgrades",
+      "disposition": "linked_detailed_investigation",
+      "sources": 3
+    },
+    {
+      "lc_id": "LC-074",
+      "dossier_id": "C315",
+      "title": "Navitas Vehicle Systems — electric drivetrain manufacturing expansion",
+      "disposition": "linked_detailed_investigation",
+      "sources": 3
+    },
+    {
+      "lc_id": "LC-077",
+      "dossier_id": "C316",
+      "title": "Corwin Metal Products — automated steel framing and digital production",
+      "disposition": "linked_detailed_investigation",
+      "sources": 3
+    },
+    {
+      "lc_id": "LC-079",
+      "dossier_id": "C317",
+      "title": "XLTool — precision machining and tooling modernization",
+      "disposition": "linked_detailed_investigation",
+      "sources": 4
+    },
+    {
+      "lc_id": "LC-080",
+      "dossier_id": "C318",
+      "title": "NV Piping Systems — specialty stainless and nickel-alloy fabrication capacity",
+      "disposition": "linked_detailed_investigation",
+      "sources": 2
+    },
+    {
+      "lc_id": "LC-081",
+      "dossier_id": "C319",
+      "title": "Canada Perforating — advanced perforated-metal machinery",
+      "disposition": "linked_detailed_investigation",
+      "sources": 3
+    }
+  ]
+}
