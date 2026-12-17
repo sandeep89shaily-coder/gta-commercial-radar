@@ -1,0 +1,675 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-16",
+  "method": "Exact live official municipal permit records, with Toronto trades and revisions grouped conservatively. Original factual summaries, not raw descriptions; municipal permit data do not prove procurement, completion or owner.",
+  "observations": [
+    {
+      "record_id": "lifecycle:LC-482",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2225+224178+BLD%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "25 224178 BLD"
+        ],
+        "site_address": "155 Bermondsey Road",
+        "scope_summary": "A 1,459 m\u00b2 warehouse expansion for fabrication and storage of wall and floor panels. Building revision covers building fabric, services, sprinkler and site changes.",
+        "source_status": "Revision Issued (01); original inspection",
+        "source_event_date": "2026-12-02",
+        "date_type": "revision issue"
+      },
+      "reviewed_factual_summary": "At 155 Bermondsey Road, Toronto building-permit records describe: A 1,459 m\u00b2 warehouse expansion for fabrication and storage of wall and floor panels. Building revision covers building fabric, services, sprinkler and site changes. Municipal permit status reviewed on December 16, 2026: Revision Issued (01); original inspection. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-483",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+221422+BLD%22%2C+%2226+221422+HVA%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 221422 BLD",
+          "26 221422 HVA"
+        ],
+        "site_address": "60 Birmingham Street",
+        "scope_summary": "Cleanroom fit-out with HVAC, plumbing, electrical and partial slab, demolition and foundation work. Building revision 01 issued; separate HVAC file remains at examiner notice.",
+        "source_status": "Building revision issued; HVAC examiner notice",
+        "source_event_date": "2026-12-04",
+        "date_type": "building revision issue"
+      },
+      "reviewed_factual_summary": "At 60 Birmingham Street, Toronto building-permit records describe: Cleanroom fit-out with HVAC, plumbing, electrical and partial slab, demolition and foundation work. Building revision 01 issued; separate HVAC file remains at examiner notice. Municipal permit status reviewed on December 16, 2026: Building revision issued; HVAC examiner notice. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-484",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+232489+FSU%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 232489 FSU"
+        ],
+        "site_address": "4925 Dufferin Street",
+        "scope_summary": "Sprinkler design and extension for storage and processing space and a new addition. This evidence relates to the sprinkler package, not confirmation of other building work.",
+        "source_status": "Permit Issued",
+        "source_event_date": "2026-12-02",
+        "date_type": "permit issue"
+      },
+      "reviewed_factual_summary": "At 4925 Dufferin Street, Toronto building-permit records describe: Sprinkler design and extension for storage and processing space and a new addition. This evidence relates to the sprinkler package, not confirmation of other building work. Municipal permit status reviewed on December 16, 2026: Permit Issued. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-485",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+268360+BLD%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 268360 BLD"
+        ],
+        "site_address": "110 Mack Avenue",
+        "scope_summary": "Proposed walk-in cold storage installation.",
+        "source_status": "Examiner notice sent",
+        "source_event_date": "2026-11-10",
+        "date_type": "application"
+      },
+      "reviewed_factual_summary": "At 110 Mack Avenue, Toronto building-permit records describe: Proposed walk-in cold storage installation. Municipal permit status reviewed on December 16, 2026: Examiner notice sent. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-486",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2225+253491+BLD%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "25 253491 BLD"
+        ],
+        "site_address": "124 Church Street",
+        "scope_summary": "Renovations to floors three and four, including stairs, roof enclosure and deck, new sprinkler system and window replacement. The original file is in inspection and revision 02 is application acceptable.",
+        "source_status": "Revision application acceptable; original inspection",
+        "source_event_date": "2026-11-16",
+        "date_type": "revision application"
+      },
+      "reviewed_factual_summary": "At 124 Church Street, Toronto building-permit records describe: Renovations to floors three and four, including stairs, roof enclosure and deck, new sprinkler system and window replacement. The original file is in inspection and revision 02 is application acceptable. Municipal permit status reviewed on December 16, 2026: Revision application acceptable; original inspection. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-487",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+275604+BLD%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 275604 BLD"
+        ],
+        "site_address": "4100 Midland Avenue",
+        "scope_summary": "Application for construction of a new mezzanine.",
+        "source_status": "Application Acceptable",
+        "source_event_date": "2026-11-26",
+        "date_type": "application"
+      },
+      "reviewed_factual_summary": "At 4100 Midland Avenue, Toronto building-permit records describe: Application for construction of a new mezzanine. Municipal permit status reviewed on December 16, 2026: Application Acceptable. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-488",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+228848+DST%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 228848 DST"
+        ],
+        "site_address": "64 Arrow Road",
+        "scope_summary": "Rooftop photovoltaic system rated 321 kW DC; Univar Solutions is named at the site in the permit.",
+        "source_status": "Permit Issued",
+        "source_event_date": "2026-11-30",
+        "date_type": "permit issue"
+      },
+      "reviewed_factual_summary": "At 64 Arrow Road, Toronto building-permit records describe: Rooftop photovoltaic system rated 321 kW DC; Univar Solutions is named at the site in the permit. Municipal permit status reviewed on December 16, 2026: Permit Issued. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-489",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+233910+BLD%22%2C+%2226+233910+HVA%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 233910 BLD",
+          "26 233910 HVA"
+        ],
+        "site_address": "500 Commissioners Street",
+        "scope_summary": "Building application for electrical room addition and related HVAC application. Both files show examiner notice sent.",
+        "source_status": "Examiner notice sent on building and HVAC files",
+        "source_event_date": "2026-09-11",
+        "date_type": "latest grouped application"
+      },
+      "reviewed_factual_summary": "At 500 Commissioners Street, Toronto building-permit records describe: Building application for electrical room addition and related HVAC application. Both files show examiner notice sent. Municipal permit status reviewed on December 16, 2026: Examiner notice sent on building and HVAC files. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-490",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+234415+HVA%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 234415 HVA"
+        ],
+        "site_address": "905 King Street West",
+        "scope_summary": "Mechanical cooling and electrical capacity work for possible future data-centre halls in former offices; this permit does not establish that those halls will be delivered.",
+        "source_status": "Examiner notice sent",
+        "source_event_date": "2026-09-09",
+        "date_type": "application"
+      },
+      "reviewed_factual_summary": "At 905 King Street West, Toronto building-permit records describe: Mechanical cooling and electrical capacity work for possible future data-centre halls in former offices; this permit does not establish that those halls will be delivered. Municipal permit status reviewed on December 16, 2026: Examiner notice sent. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-491",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+242431+BLD%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 242431 BLD"
+        ],
+        "site_address": "5 Camden Street",
+        "scope_summary": "Conversion from light manufacturing to office use with renovation.",
+        "source_status": "Examiner notice sent",
+        "source_event_date": "2026-09-23",
+        "date_type": "application"
+      },
+      "reviewed_factual_summary": "At 5 Camden Street, Toronto building-permit records describe: Conversion from light manufacturing to office use with renovation. Municipal permit status reviewed on December 16, 2026: Examiner notice sent. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-492",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+244141+BLD%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 244141 BLD"
+        ],
+        "site_address": "3471 Lake Shore Boulevard West",
+        "scope_summary": "Proposed hotel use on second floor, including six dome residences and interior alterations.",
+        "source_status": "Under Review",
+        "source_event_date": "2026-09-24",
+        "date_type": "application"
+      },
+      "reviewed_factual_summary": "At 3471 Lake Shore Boulevard West, Toronto building-permit records describe: Proposed hotel use on second floor, including six dome residences and interior alterations. Municipal permit status reviewed on December 16, 2026: Under Review. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-493",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+246145+BLD%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 246145 BLD"
+        ],
+        "site_address": "328 Passmore Avenue",
+        "scope_summary": "Interior alterations at a food-processing plant.",
+        "source_status": "Examiner notice sent",
+        "source_event_date": "2026-09-29",
+        "date_type": "application"
+      },
+      "reviewed_factual_summary": "At 328 Passmore Avenue, Toronto building-permit records describe: Interior alterations at a food-processing plant. Municipal permit status reviewed on December 16, 2026: Examiner notice sent. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-494",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+247545+HVA%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 247545 HVA"
+        ],
+        "site_address": "125 Nashdene Road",
+        "scope_summary": "HVAC changes associated with warehouse reconfiguration and storage rack layout.",
+        "source_status": "Issuance Pending",
+        "source_event_date": "2026-10-01",
+        "date_type": "application"
+      },
+      "reviewed_factual_summary": "At 125 Nashdene Road, Toronto building-permit records describe: HVAC changes associated with warehouse reconfiguration and storage rack layout. Municipal permit status reviewed on December 16, 2026: Issuance Pending. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-495",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+249527+BLD%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 249527 BLD"
+        ],
+        "site_address": "38 Avenue Road",
+        "scope_summary": "Retail space conversion for office use with a laboratory component.",
+        "source_status": "Examiner notice sent",
+        "source_event_date": "2026-10-05",
+        "date_type": "application"
+      },
+      "reviewed_factual_summary": "At 38 Avenue Road, Toronto building-permit records describe: Retail space conversion for office use with a laboratory component. Municipal permit status reviewed on December 16, 2026: Examiner notice sent. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-496",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+250914+BLD%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 250914 BLD"
+        ],
+        "site_address": "41 Metropolitan Road",
+        "scope_summary": "Proposed fit-out for a laundry and dry-cleaning plant.",
+        "source_status": "Examiner notice sent",
+        "source_event_date": "2026-10-07",
+        "date_type": "application"
+      },
+      "reviewed_factual_summary": "At 41 Metropolitan Road, Toronto building-permit records describe: Proposed fit-out for a laundry and dry-cleaning plant. Municipal permit status reviewed on December 16, 2026: Examiner notice sent. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-497",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+251916+PLB%22%2C+%2226+251916+HVA%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 251916 PLB",
+          "26 251916 HVA"
+        ],
+        "site_address": "77 Wade Avenue",
+        "scope_summary": "Plumbing and HVAC changes for interior fit-out on floors five, six and seven. Plumbing issuance pending; HVAC response received.",
+        "source_status": "Plumbing issuance pending; HVAC response received",
+        "source_event_date": "2026-10-08",
+        "date_type": "application"
+      },
+      "reviewed_factual_summary": "At 77 Wade Avenue, Toronto building-permit records describe: Plumbing and HVAC changes for interior fit-out on floors five, six and seven. Plumbing issuance pending; HVAC response received. Municipal permit status reviewed on December 16, 2026: Plumbing issuance pending; HVAC response received. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-498",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+254798+BLD%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 254798 BLD"
+        ],
+        "site_address": "61 Milne Avenue",
+        "scope_summary": "Proposed freezer area of 570.46 m\u00b2 inside a warehouse.",
+        "source_status": "Under Review",
+        "source_event_date": "2026-10-15",
+        "date_type": "application"
+      },
+      "reviewed_factual_summary": "At 61 Milne Avenue, Toronto building-permit records describe: Proposed freezer area of 570.46 m\u00b2 inside a warehouse. Municipal permit status reviewed on December 16, 2026: Under Review. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-499",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+259314+BLD%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 259314 BLD"
+        ],
+        "site_address": "34 Vansco Road",
+        "scope_summary": "Dry-storage partition work and plumbing and electrical equipment modifications.",
+        "source_status": "Permit Issued",
+        "source_event_date": "2026-12-08",
+        "date_type": "permit issue"
+      },
+      "reviewed_factual_summary": "At 34 Vansco Road, Toronto building-permit records describe: Dry-storage partition work and plumbing and electrical equipment modifications. Municipal permit status reviewed on December 16, 2026: Permit Issued. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-500",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+260446+BLD%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 260446 BLD"
+        ],
+        "site_address": "67 Front Street East",
+        "scope_summary": "Proposed conversion from nightclub to pod hotel with washrooms, lounge and sleeping spaces.",
+        "source_status": "Examiner notice sent",
+        "source_event_date": "2026-10-26",
+        "date_type": "application"
+      },
+      "reviewed_factual_summary": "At 67 Front Street East, Toronto building-permit records describe: Proposed conversion from nightclub to pod hotel with washrooms, lounge and sleeping spaces. Municipal permit status reviewed on December 16, 2026: Examiner notice sent. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-501",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+261507+BLD%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 261507 BLD"
+        ],
+        "site_address": "105 Nugget Avenue",
+        "scope_summary": "Warehouse interior work and pallet storage/racking systems.",
+        "source_status": "Permit Issued",
+        "source_event_date": "2026-12-02",
+        "date_type": "permit issue"
+      },
+      "reviewed_factual_summary": "At 105 Nugget Avenue, Toronto building-permit records describe: Warehouse interior work and pallet storage/racking systems. Municipal permit status reviewed on December 16, 2026: Permit Issued. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-502",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+265538+BLD%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 265538 BLD"
+        ],
+        "site_address": "25 Rakely Court",
+        "scope_summary": "Proposed reinforced concrete pad to support an added milk tank; no other structural work identified.",
+        "source_status": "Under Review",
+        "source_event_date": "2026-11-04",
+        "date_type": "application"
+      },
+      "reviewed_factual_summary": "At 25 Rakely Court, Toronto building-permit records describe: Proposed reinforced concrete pad to support an added milk tank; no other structural work identified. Municipal permit status reviewed on December 16, 2026: Under Review. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-503",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+237699+HVA%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 237699 HVA"
+        ],
+        "site_address": "2 Norelco Drive",
+        "scope_summary": "HVAC application for a proposed new single-storey industrial building.",
+        "source_status": "Issuance Pending",
+        "source_event_date": "2026-09-15",
+        "date_type": "application"
+      },
+      "reviewed_factual_summary": "At 2 Norelco Drive, Toronto building-permit records describe: HVAC application for a proposed new single-storey industrial building. Municipal permit status reviewed on December 16, 2026: Issuance Pending. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-504",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+223055+BLD%22%2C+%2226+223055+HVA%22%2C+%2226+223055+PLB%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 223055 BLD",
+          "26 223055 HVA",
+          "26 223055 PLB"
+        ],
+        "site_address": "70 Maybrook Drive",
+        "scope_summary": "Original files are in inspection. Scope includes entrance canopy and windows, additional loading dock, drive-in door, storage racks and washrooms; revision 01 changes doors, layout and loading dock.",
+        "source_status": "Original permits in inspection; building revision under review",
+        "source_event_date": "2026-12-01",
+        "date_type": "revision application"
+      },
+      "reviewed_factual_summary": "At 70 Maybrook Drive, Toronto building-permit records describe: Original files are in inspection. Scope includes entrance canopy and windows, additional loading dock, drive-in door, storage racks and washrooms; revision 01 changes doors, layout and loading dock. Municipal permit status reviewed on December 16, 2026: Original permits in inspection; building revision under review. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-505",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+244664+BLD%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 244664 BLD"
+        ],
+        "site_address": "41 Fraser Avenue",
+        "scope_summary": "Building permit for replacing a loading dock.",
+        "source_status": "Permit Issued",
+        "source_event_date": "2026-11-09",
+        "date_type": "permit issue"
+      },
+      "reviewed_factual_summary": "At 41 Fraser Avenue, Toronto building-permit records describe: Building permit for replacing a loading dock. Municipal permit status reviewed on December 16, 2026: Permit Issued. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-506",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+268877+BLD%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 268877 BLD"
+        ],
+        "site_address": "322\u2013324 Horner Avenue",
+        "scope_summary": "Proposed pallet-racking installation.",
+        "source_status": "Under Review",
+        "source_event_date": "2026-11-12",
+        "date_type": "application"
+      },
+      "reviewed_factual_summary": "At 322\u2013324 Horner Avenue, Toronto building-permit records describe: Proposed pallet-racking installation. Municipal permit status reviewed on December 16, 2026: Under Review. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-507",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+270980+BLD%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 270980 BLD"
+        ],
+        "site_address": "107 Shorting Road",
+        "scope_summary": "Freezer installation proposed in a food-processing facility.",
+        "source_status": "Not Started (permit review status)",
+        "source_event_date": "2026-11-17",
+        "date_type": "application"
+      },
+      "reviewed_factual_summary": "At 107 Shorting Road, Toronto building-permit records describe: Freezer installation proposed in a food-processing facility. Municipal permit status reviewed on December 16, 2026: Not Started (permit review status). Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-508",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+271068+BLD%22%2C+%2226+271068+HVA%22%2C+%2226+271068+PLB%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 271068 BLD",
+          "26 271068 HVA",
+          "26 271068 PLB"
+        ],
+        "site_address": "249 Queens Quay West",
+        "scope_summary": "Hotel caf\u00e9, bar and lobby renovation with entrance awnings and cladding. Building file under review; HVAC and plumbing files show Not Started.",
+        "source_status": "Building under review; HVAC and plumbing not started",
+        "source_event_date": "2026-11-17",
+        "date_type": "application"
+      },
+      "reviewed_factual_summary": "At 249 Queens Quay West, Toronto building-permit records describe: Hotel caf\u00e9, bar and lobby renovation with entrance awnings and cladding. Building file under review; HVAC and plumbing files show Not Started. Municipal permit status reviewed on December 16, 2026: Building under review; HVAC and plumbing not started. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-509",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+271647+BLD%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 271647 BLD"
+        ],
+        "site_address": "15 Sinclair Street",
+        "scope_summary": "Warehouse conversion to commissary kitchen.",
+        "source_status": "Under Review",
+        "source_event_date": "2026-11-18",
+        "date_type": "application"
+      },
+      "reviewed_factual_summary": "At 15 Sinclair Street, Toronto building-permit records describe: Warehouse conversion to commissary kitchen. Municipal permit status reviewed on December 16, 2026: Under Review. Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-510",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+275068+BLD%22%5D%7D&limit=20",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "permit_ids": [
+          "26 275068 BLD"
+        ],
+        "site_address": "2255 Markham Road",
+        "scope_summary": "Proposed freestanding rack system.",
+        "source_status": "Not Started (permit review status)",
+        "source_event_date": "2026-11-25",
+        "date_type": "application"
+      },
+      "reviewed_factual_summary": "At 2255 Markham Road, Toronto building-permit records describe: Proposed freestanding rack system. Municipal permit status reviewed on December 16, 2026: Not Started (permit review status). Owner and current delivery status are not verified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-511",
+      "source_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-164811-000-00%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Brampton",
+      "source_attributes_reviewed": {
+        "permit_number": "26-164811-000-00",
+        "site_address": "165 Summerlea Road",
+        "scope_summary": "Industrial alteration/renovation, F2 occupancy. The permit record reports gross floor area of 3,303.6 m\u00b2, not necessarily the area of work.",
+        "status": "Applied",
+        "application_date_epoch_ms": 1790740800000
+      },
+      "reviewed_factual_summary": "At 165 Summerlea Road, Brampton building permit records describe: Industrial alteration/renovation, F2 occupancy. The permit record reports gross floor area of 3,303.6 m\u00b2, not necessarily the area of work. Status Applied at the December 16, 2026 check; not an issued permit.",
+      "rights_url": "https://geohub.brampton.ca/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-512",
+      "source_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-181534-000-00%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Brampton",
+      "source_attributes_reviewed": {
+        "permit_number": "26-181534-000-00",
+        "site_address": "6 Abacus Road",
+        "scope_summary": "Industrial renovation application with reported gross floor area of 499.62 m\u00b2; this is not necessarily the area of renovation.",
+        "status": "Applied",
+        "application_date_epoch_ms": 1793682000000
+      },
+      "reviewed_factual_summary": "At 6 Abacus Road, Brampton building permit records describe: Industrial renovation application with reported gross floor area of 499.62 m\u00b2; this is not necessarily the area of renovation. Status Applied at the December 16, 2026 check; not an issued permit.",
+      "rights_url": "https://geohub.brampton.ca/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-513",
+      "source_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-185633-000-00%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Brampton",
+      "source_attributes_reviewed": {
+        "permit_number": "26-185633-000-00",
+        "site_address": "238 Glidden Road",
+        "scope_summary": "Application for industrial addition shell construction.",
+        "status": "Applied",
+        "application_date_epoch_ms": 1794286800000
+      },
+      "reviewed_factual_summary": "At 238 Glidden Road, Brampton building permit records describe: Application for industrial addition shell construction. Status Applied at the December 16, 2026 check; not an issued permit.",
+      "rights_url": "https://geohub.brampton.ca/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-514",
+      "source_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-169316-000-00%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Brampton",
+      "source_attributes_reviewed": {
+        "permit_number": "26-169316-000-00",
+        "site_address": "9455 Mississauga Road",
+        "scope_summary": "Retail alteration application with reported GFA of 5,230 m\u00b2; this is not necessarily the alteration area.",
+        "status": "Applied",
+        "application_date_epoch_ms": 1791864000000
+      },
+      "reviewed_factual_summary": "At 9455 Mississauga Road, Brampton building permit records describe: Retail alteration application with reported GFA of 5,230 m\u00b2; this is not necessarily the alteration area. Status Applied at the December 16, 2026 check; not an issued permit.",
+      "rights_url": "https://geohub.brampton.ca/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-515",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Issued_Building_Permits/FeatureServer/0/query?where=BP_NO+%3D+%27BP+3ALT+26-1871%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga",
+      "source_attributes_reviewed": {
+        "permit_number": "BP 3ALT 26-1871",
+        "site_address": "6605 Ordan Drive",
+        "scope_summary": "Ground-floor and mezzanine office fit-out with a new elevator shaft; landlord work. Permit area 1,111.93 m\u00b2.",
+        "status": "Issued",
+        "issue_date_epoch_ms": 1785196800000,
+        "permit_estimated_construction_cad": 1555590
+      },
+      "reviewed_factual_summary": "At 6605 Ordan Drive, Mississauga issued building permit records identify: Ground-floor and mezzanine office fit-out with a new elevator shaft; landlord work. Permit area 1,111.93 m\u00b2. The reported construction estimate is CAD $1,555,590; not a contract award or available supplier budget. Permit issuance was confirmed December 16, 2026.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-516",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Issued_Building_Permits/FeatureServer/0/query?where=BP_NO+%3D+%27BP+3ALT+26-2377%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga",
+      "source_attributes_reviewed": {
+        "permit_number": "BP 3ALT 26-2377",
+        "site_address": "7456 Tranmere Drive",
+        "scope_summary": "Concrete slab reinforcement for crane installation, office changes and exterior door. Permit area 305 m\u00b2. High Strength Plates & Profiles Inc. is named in the permit.",
+        "status": "Issued",
+        "issue_date_epoch_ms": 1787011200000,
+        "permit_estimated_construction_cad": 521210
+      },
+      "reviewed_factual_summary": "At 7456 Tranmere Drive, Mississauga issued building permit records identify: Concrete slab reinforcement for crane installation, office changes and exterior door. Permit area 305 m\u00b2. High Strength Plates & Profiles Inc. is named in the permit. The reported construction estimate is CAD $521,210; not a contract award or available supplier budget. Permit issuance was confirmed December 16, 2026.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-517",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Issued_Building_Permits/FeatureServer/0/query?where=BP_NO+%3D+%27BP+3NEW+25-10258%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga",
+      "source_attributes_reviewed": {
+        "permit_number": "BP 3NEW 25-10258",
+        "site_address": "6670 Campobello Road",
+        "scope_summary": "New single-storey industrial building with mezzanine; reported permit area 4,015.15 m\u00b2. Crown Distributors Ltd. is named in the permit.",
+        "status": "Issued",
+        "issue_date_epoch_ms": 1787011200000,
+        "permit_estimated_construction_cad": 14261813
+      },
+      "reviewed_factual_summary": "At 6670 Campobello Road, Mississauga issued building permit records identify: New single-storey industrial building with mezzanine; reported permit area 4,015.15 m\u00b2. Crown Distributors Ltd. is named in the permit. The reported construction estimate is CAD $14,261,813; not a contract award or available supplier budget. Permit issuance was confirmed December 16, 2026.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-518",
+      "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Issued_Building_Permits/FeatureServer/0/query?where=BP_NO+%3D+%27DRAIN+26-3246+SS%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Mississauga",
+      "source_attributes_reviewed": {
+        "permit_number": "DRAIN 26-3246 SS",
+        "site_address": "3279 Lenworth Drive",
+        "scope_summary": "Watermain site servicing for two existing industrial buildings.",
+        "status": "Issued",
+        "issue_date_epoch_ms": 1789603200000,
+        "permit_estimated_construction_cad": 117780
+      },
+      "reviewed_factual_summary": "At 3279 Lenworth Drive, Mississauga issued building permit records identify: Watermain site servicing for two existing industrial buildings. The reported construction estimate is CAD $117,780; not a contract award or available supplier budget. Permit issuance was confirmed December 16, 2026.",
+      "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "record_id": "lifecycle:LC-519",
+      "source_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726251172ESC24MV%27&outFields=%2A&returnGeometry=false&f=json",
+      "publisher": "City of Toronto",
+      "source_attributes_reviewed": {
+        "application_id": "26251172ESC24MV",
+        "site_address": "4121 Lawrence Avenue East",
+        "scope_summary": "Childcare conversion including interior renovations.",
+        "status": "Approved with Conditions",
+        "application_date_epoch_ms": 1791345600000
+      },
+      "reviewed_factual_summary": "At 4121 Lawrence Avenue East, Toronto development application records identify: Childcare conversion including interior renovations. Planning status as of December 16, 2026: Approved with Conditions. Building permit and construction status unverified.",
+      "rights_url": "https://open.toronto.ca/open-data-licence/",
+      "note": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    }
+  ]
+}
