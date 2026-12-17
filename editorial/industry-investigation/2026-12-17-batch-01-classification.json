@@ -1,0 +1,310 @@
+{
+  "as_of": "2026-12-17",
+  "source_backlog": "editorial/daily-reconciliation/2026-12-17-uninvestigated-backlog.json",
+  "total_backlog": 335,
+  "classification_batch": 1,
+  "batch_size": 25,
+  "method": "Initial industry grouping from existing register names; not a completed investigation or publication",
+  "records": [
+    {
+      "id": "LC-001",
+      "name": "Ford Canada",
+      "location": "Oakville",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-001"
+      ],
+      "industry": "Automotive manufacturing",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-002",
+      "name": "Honda",
+      "location": "Alliston",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-002"
+      ],
+      "industry": "Automotive manufacturing",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-003",
+      "name": "Hitachi Energy",
+      "location": "London",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-003"
+      ],
+      "industry": "Energy equipment manufacturing",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-004",
+      "name": "Concast Pipe",
+      "location": "Oakville",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-004"
+      ],
+      "industry": "Construction materials manufacturing",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-005",
+      "name": "Tempel Canada",
+      "location": "Burlington",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-005"
+      ],
+      "industry": "Electrical materials manufacturing",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-006",
+      "name": "New port facility",
+      "location": "Sault Ste. Marie",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-006"
+      ],
+      "industry": "Ports and logistics infrastructure",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-007",
+      "name": "Generation Mining",
+      "location": "Marathon",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-007"
+      ],
+      "industry": "Mining and mineral development",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-008",
+      "name": "Tenaris",
+      "location": "Sault Ste. Marie",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-008"
+      ],
+      "industry": "Steel and metals manufacturing",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-009",
+      "name": "Sunrise Farms",
+      "location": "Woodstock",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-009"
+      ],
+      "industry": "Food processing",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-010",
+      "name": "Ross Video",
+      "location": "Ottawa / Iroquois",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-010"
+      ],
+      "industry": "Electronics and media technology manufacturing",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-011",
+      "name": "SEKISUI",
+      "location": "Burlington",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-011"
+      ],
+      "industry": "Advanced materials manufacturing",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-012",
+      "name": "Massilly North America",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-012"
+      ],
+      "industry": "Packaging and metals manufacturing",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-013",
+      "name": "Lee Li",
+      "location": "Mississauga",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-013"
+      ],
+      "industry": "Manufacturing — subtype verification needed",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-014",
+      "name": "AtomVie",
+      "location": "Hamilton",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-014"
+      ],
+      "industry": "Life sciences and pharmaceutical manufacturing",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-015",
+      "name": "Vianode",
+      "location": "St. Thomas",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-015"
+      ],
+      "industry": "Battery materials manufacturing",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-016",
+      "name": "Chapman's",
+      "location": "Markdale",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-016"
+      ],
+      "industry": "Food processing",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-017",
+      "name": "Northern Transformer",
+      "location": "Innisfil",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-017"
+      ],
+      "industry": "Electrical equipment manufacturing",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-019",
+      "name": "Sandvik",
+      "location": "Sudbury",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-019"
+      ],
+      "industry": "Mining equipment manufacturing",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-020",
+      "name": "Asahi Kasei",
+      "location": "Port Colborne",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-020"
+      ],
+      "industry": "Battery materials manufacturing",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-021",
+      "name": "Daybar Industries",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-021"
+      ],
+      "industry": "Metal products manufacturing",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-022",
+      "name": "Oxygen8 Solutions",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-022"
+      ],
+      "industry": "HVAC and building systems manufacturing",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-023",
+      "name": "Dy-Tech",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-023"
+      ],
+      "industry": "Manufacturing — subtype verification needed",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-024",
+      "name": "Nelson Industrial",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-024"
+      ],
+      "industry": "Industrial products manufacturing",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-025",
+      "name": "OFGO Studio",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-025"
+      ],
+      "industry": "Furniture and interiors manufacturing",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    },
+    {
+      "id": "LC-026",
+      "name": "Exco Engineering",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-026"
+      ],
+      "industry": "Tooling and automotive manufacturing",
+      "classification_status": "provisional; verify against primary source before investigation",
+      "investigation_status": "pending"
+    }
+  ]
+}
