@@ -1,0 +1,753 @@
+{
+  "date": "2026-12-17",
+  "purpose": "Second-pass industry triage and first source-verification investigation queue; no dossiers completed",
+  "refined_count": 46,
+  "refinements": [
+    {
+      "id": "LC-032",
+      "name": "Future Steel Buildings",
+      "location": "Ontario",
+      "proposed_industry": "Building products and HVAC",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-038",
+      "name": "Metelix Products",
+      "location": "Ontario",
+      "proposed_industry": "Industrial and steel manufacturing",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-046",
+      "name": "Max Aicher",
+      "location": "Ontario",
+      "proposed_industry": "Industrial and steel manufacturing",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-049",
+      "name": "Canadian Metal Buildings",
+      "location": "Ontario",
+      "proposed_industry": "Building products and HVAC",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-050",
+      "name": "Superior Radiant Products",
+      "location": "Ontario",
+      "proposed_industry": "Building products and HVAC",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-051",
+      "name": "Brentwood Classics",
+      "location": "Concord, Vaughan",
+      "proposed_industry": "Consumer products manufacturing",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-052",
+      "name": "Niko Apparel Systems",
+      "location": "Hamilton",
+      "proposed_industry": "Consumer products manufacturing",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-054",
+      "name": "Rawcology",
+      "location": "Etobicoke / Niagara partner",
+      "proposed_industry": "Food and beverage manufacturing",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-062",
+      "name": "Blade Air",
+      "location": "Scarborough / North York",
+      "proposed_industry": "Building products and HVAC",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-065",
+      "name": "Cello Products",
+      "location": "Cambridge",
+      "proposed_industry": "Building products and HVAC",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-073",
+      "name": "VueReal",
+      "location": "Waterloo",
+      "proposed_industry": "Electronics and technology",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-075",
+      "name": "Trylon TSF",
+      "location": "Elmira",
+      "proposed_industry": "Industrial equipment and machinery",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-076",
+      "name": "Walters Inc.",
+      "location": "Princeton; Hamilton headquarters",
+      "proposed_industry": "Industrial and steel manufacturing",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-078",
+      "name": "SLACAN Industries",
+      "location": "Brantford",
+      "proposed_industry": "Industrial and steel manufacturing",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-083",
+      "name": "CMI Heavy Industries",
+      "location": "Stevensville",
+      "proposed_industry": "Industrial and steel manufacturing",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-084",
+      "name": "VTR Feeder Solutions",
+      "location": "Grimsby",
+      "proposed_industry": "Industrial equipment and machinery",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-086",
+      "name": "Valbruna ASW",
+      "location": "Welland",
+      "proposed_industry": "Industrial and steel manufacturing",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-092",
+      "name": "Koolatron",
+      "location": "Brantford",
+      "proposed_industry": "Consumer products manufacturing",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-093",
+      "name": "EnerQuest",
+      "location": "Harrow",
+      "proposed_industry": "Industrial equipment and machinery",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-097",
+      "name": "Siemens Canada",
+      "location": "Oakville",
+      "proposed_industry": "Electronics and technology",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-099",
+      "name": "Coca-Cola Canada Bottling",
+      "location": "Brampton",
+      "proposed_industry": "Food and beverage manufacturing",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-100",
+      "name": "Ferrero",
+      "location": "Brantford",
+      "proposed_industry": "Food and beverage manufacturing",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-102",
+      "name": "North York General Hospital inpatient redevelopment",
+      "location": "Toronto",
+      "proposed_industry": "Healthcare infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-103",
+      "name": "Oak Valley Health Uxbridge redevelopment",
+      "location": "Uxbridge",
+      "proposed_industry": "Healthcare infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-105",
+      "name": "Runnymede Caledon Recovery Centre",
+      "location": "Caledon",
+      "proposed_industry": "Healthcare infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-106",
+      "name": "Runnymede Toronto ambulatory centre",
+      "location": "Toronto",
+      "proposed_industry": "Healthcare infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-107",
+      "name": "OPP modernization phase 3 part 1",
+      "location": "Various",
+      "proposed_industry": "Public safety and government infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-108",
+      "name": "MECP–MLITSD science facility",
+      "location": "Oakville",
+      "proposed_industry": "Public safety and government infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-109",
+      "name": "Brockville/St. Lawrence Valley correctional complex",
+      "location": "Elizabethtown-Kitley",
+      "proposed_industry": "Public safety and government infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-110",
+      "name": "OPP detachment and Ontario Place administration/maintenance complex",
+      "location": "Toronto",
+      "proposed_industry": "Public safety and government infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-113",
+      "name": "SickKids Project Horizon ambulatory care tower",
+      "location": "Toronto",
+      "proposed_industry": "Healthcare infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-114",
+      "name": "Juravinski Hospital redevelopment",
+      "location": "Hamilton",
+      "proposed_industry": "Healthcare infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-115",
+      "name": "Muskoka Algonquin Healthcare redevelopment",
+      "location": "Bracebridge/Huntsville",
+      "proposed_industry": "Healthcare infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-116",
+      "name": "Unity Health Toronto St. Joseph's redevelopment",
+      "location": "Toronto",
+      "proposed_industry": "Healthcare infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-119",
+      "name": "OPP modernization phase 3 part 2",
+      "location": "Various",
+      "proposed_industry": "Public safety and government infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-120",
+      "name": "Eastern Ontario correctional complex",
+      "location": "Kemptville",
+      "proposed_industry": "Public safety and government infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-121",
+      "name": "St. Thomas OPP complex",
+      "location": "St. Thomas",
+      "proposed_industry": "Public safety and government infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-125",
+      "name": "Brant Community Healthcare redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "proposed_industry": "Healthcare infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-127",
+      "name": "Kingston General Hospital redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "proposed_industry": "Healthcare infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-128",
+      "name": "Lake of the Woods District Hospital redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "proposed_industry": "Healthcare infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-130",
+      "name": "Orillia Soldiers' Memorial Hospital redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "proposed_industry": "Healthcare infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-134",
+      "name": "SickKids Project Horizon critical care tower",
+      "location": "Ontario (exact site to verify)",
+      "proposed_industry": "Healthcare infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-136",
+      "name": "Waterloo Regional Health Network redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "proposed_industry": "Healthcare infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-140",
+      "name": "OPP Academy",
+      "location": "Ontario (exact site to verify)",
+      "proposed_industry": "Public safety and government infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-146",
+      "name": "Ottawa Hospital Civic campus redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "proposed_industry": "Healthcare infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    },
+    {
+      "id": "LC-419",
+      "name": "Rodman Hall / Twelve-Mile Recovery Centre — institutional annex proposal",
+      "location": "St. Catharines",
+      "proposed_industry": "Healthcare infrastructure",
+      "evidence_basis": "project name only",
+      "verification_required": true
+    }
+  ],
+  "priority_batch_25": [
+    {
+      "id": "LC-032",
+      "name": "Future Steel Buildings",
+      "location": "Ontario",
+      "industry": "Building products and HVAC",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-038",
+      "name": "Metelix Products",
+      "location": "Ontario",
+      "industry": "Industrial and steel manufacturing",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-046",
+      "name": "Max Aicher",
+      "location": "Ontario",
+      "industry": "Industrial and steel manufacturing",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-049",
+      "name": "Canadian Metal Buildings",
+      "location": "Ontario",
+      "industry": "Building products and HVAC",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-050",
+      "name": "Superior Radiant Products",
+      "location": "Ontario",
+      "industry": "Building products and HVAC",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-054",
+      "name": "Rawcology",
+      "location": "Etobicoke / Niagara partner",
+      "industry": "Food and beverage manufacturing",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-062",
+      "name": "Blade Air",
+      "location": "Scarborough / North York",
+      "industry": "Building products and HVAC",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-073",
+      "name": "VueReal",
+      "location": "Waterloo",
+      "industry": "Electronics and technology",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-075",
+      "name": "Trylon TSF",
+      "location": "Elmira",
+      "industry": "Industrial equipment and machinery",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-076",
+      "name": "Walters Inc.",
+      "location": "Princeton; Hamilton headquarters",
+      "industry": "Industrial and steel manufacturing",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-078",
+      "name": "SLACAN Industries",
+      "location": "Brantford",
+      "industry": "Industrial and steel manufacturing",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-083",
+      "name": "CMI Heavy Industries",
+      "location": "Stevensville",
+      "industry": "Industrial and steel manufacturing",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-086",
+      "name": "Valbruna ASW",
+      "location": "Welland",
+      "industry": "Industrial and steel manufacturing",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-092",
+      "name": "Koolatron",
+      "location": "Brantford",
+      "industry": "Consumer products manufacturing",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-093",
+      "name": "EnerQuest",
+      "location": "Harrow",
+      "industry": "Industrial equipment and machinery",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-097",
+      "name": "Siemens Canada",
+      "location": "Oakville",
+      "industry": "Electronics and technology",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-099",
+      "name": "Coca-Cola Canada Bottling",
+      "location": "Brampton",
+      "industry": "Food and beverage manufacturing",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-100",
+      "name": "Ferrero",
+      "location": "Brantford",
+      "industry": "Food and beverage manufacturing",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-102",
+      "name": "North York General Hospital inpatient redevelopment",
+      "location": "Toronto",
+      "industry": "Healthcare infrastructure",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-103",
+      "name": "Oak Valley Health Uxbridge redevelopment",
+      "location": "Uxbridge",
+      "industry": "Healthcare infrastructure",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-104",
+      "name": "Windsor Fancsy Family Hospital contract 1 diagnostic/treatment",
+      "location": "Windsor",
+      "industry": "Healthcare and life sciences",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-105",
+      "name": "Runnymede Caledon Recovery Centre",
+      "location": "Caledon",
+      "industry": "Healthcare infrastructure",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-106",
+      "name": "Runnymede Toronto ambulatory centre",
+      "location": "Toronto",
+      "industry": "Healthcare infrastructure",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-107",
+      "name": "OPP modernization phase 3 part 1",
+      "location": "Various",
+      "industry": "Public safety and government infrastructure",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    },
+    {
+      "id": "LC-108",
+      "name": "MECP–MLITSD science facility",
+      "location": "Oakville",
+      "industry": "Public safety and government infrastructure",
+      "investigation_status": "queued",
+      "required_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ]
+    }
+  ],
+  "notes": "Name-based refinements are provisional, not externally verified. Queue order is editorial, not evidence of procurement readiness."
+}
