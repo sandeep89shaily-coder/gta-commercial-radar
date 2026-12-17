@@ -62,7 +62,7 @@ class Page(HTMLParser):
 class PublicOpportunityWebsite(unittest.TestCase):
     def test_public_feed_contains_only_approved_source_linked_records(self):
         metadata = validate()
-        body = json.loads((ROOT / "data" / "opportunities.json").read_text())
+        body = json.loads((ROOT / "data" / "opportunities.json").read_text(encoding="utf-8"))
         self.assertEqual(metadata["records"], len(body["records"]))
         self.assertEqual(body["window_days"], 5)
         self.assertEqual(body["minimum_records"], 50)
@@ -221,7 +221,7 @@ class PublicOpportunityWebsite(unittest.TestCase):
     def test_public_opportunity_map_is_filter_synced_and_location_qualified(self):
         markup = (ROOT / "opportunities.html").read_text(encoding="utf-8")
         script = (ROOT / "opportunities.js").read_text(encoding="utf-8")
-        feed = json.loads((ROOT / "data" / "opportunities.json").read_text())
+        feed = json.loads((ROOT / "data" / "opportunities.json").read_text(encoding="utf-8"))
         self.assertIn('id="opportunity-map"', markup)
         self.assertIn("maplibre-gl@5.6.2", markup)
         self.assertIn("tiles.openfreemap.org/styles/positron", script)
