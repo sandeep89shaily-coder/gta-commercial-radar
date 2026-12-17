@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-16",
+  "method": "Original factual summaries from direct official pages and indexed official registry/notice results reviewed December 16; no original source wording, images or documents redistributed. Related assessments grouped as one commercial monitoring identity. No open supplier packages asserted.",
+  "observations": [
+    {
+      "record_id": "lifecycle:LC-423",
+      "assessment_ids": [
+        "90761",
+        "90380",
+        "90766",
+        "90724",
+        "90481",
+        "90444",
+        "90767"
+      ],
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90761",
+      "source_date": "2026-12-10",
+      "reviewed_factual_summary": "GTAA has identified terminal renovation, baggage handling, utility decarbonization testing, drainage and supporting construction works within LIFT. The airport announced CAD 1.5 billion for broader terminal modernization July 21; it is not the value of the seven assessments or a supplier budget. T1 East received a favourable environmental determination December 10; baggage facilities and geoexchange testing had November 13 determinations. Other scopes have separate statuses. NORR-DIALOG and PCL are identified for terminal revitalization.",
+      "limitation": "No open supplier package verified; parent program grouped to avoid duplicate counts and budget aggregation.",
+      "additional_sources": [
+        "https://www.torontopearson.com/en/corporate/media/press-releases/2026-07-21",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90380?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90766?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90724?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90481?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90444?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90767?culture=en-CA"
+      ],
+      "contact_source_url": "https://www.torontopearson.com/en/corporate/suppliers/active-opportunities"
+    },
+    {
+      "record_id": "lifecycle:LC-424",
+      "assessment_ids": [
+        "90561",
+        "90560",
+        "90559"
+      ],
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90561",
+      "source_date": "2026-07-19",
+      "reviewed_factual_summary": "Three related assessments describe replacement and consolidation of ageing cooling equipment serving six campus buildings, including chillers, cooling towers and associated piping. Prior BGIS solicitation references three related cooling projects. This is one commercial monitoring program, not three new project identities. Subsequent approvals, awards and work progress are not verified.",
+      "limitation": "No open package or award verified; historical solicitation and post-bid reporting must not be represented as current buying.",
+      "additional_sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90560?culture=en-CA",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90559?culture=en-CA",
+        "https://www.bgis.merx.com/public/solicitations/3411907214/abstract"
+      ],
+      "contact_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90561"
+    },
+    {
+      "record_id": "lifecycle:LC-425",
+      "assessment_ids": [
+        "90449",
+        "90450"
+      ],
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90449?culture=en-CA",
+      "source_date": "2026-06-09",
+      "reviewed_factual_summary": "Invest Ottawa and NCC propose replacing two facilities at the research and innovation campus. The stated uses include adaptable laboratory/testing areas and a workshop with support spaces. Both assessment descriptions target operational readiness by March 31, 2027; actual progress and achievement are unknown.",
+      "limitation": "No construction contractor, market package, funding total or March 2027 achievement verified.",
+      "additional_sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90450?culture=en-CA",
+        "https://areaxo.com/about-us/"
+      ],
+      "contact_source_url": "https://areaxo.com/contact-us/"
+    },
+    {
+      "record_id": "lifecycle:LC-426",
+      "assessment_ids": [
+        "89958"
+      ],
+      "source_url": "https://www.canada.ca/en/public-services-procurement/services/infrastructure-buildings/construction/terracanada-science-innovation-hub.html",
+      "source_date": "2026-11-19",
+      "reviewed_factual_summary": "PSPC reports an approximately CAD 1.05 billion federal science facility for mineral and geoscience research, testing and scientific workplaces. AECOM Canada ULC provides design and EBC Inc. construction. This is separate from the Transportation Safety and Technology Science Hub (LC-338) on the NRC campus. IAAC phase 2 is part of this project.",
+      "limitation": "Owner-reported project value, not accessible supplier spend. No remaining open trade package independently verified.",
+      "additional_sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/89958?culture=en-CA",
+        "https://www.ebcinc.com/en/contact-us/"
+      ],
+      "contact_source_url": "https://www.canada.ca/en/public-services-procurement/services/infrastructure-buildings/construction/terracanada-science-innovation-hub.html"
+    },
+    {
+      "record_id": "lifecycle:LC-427",
+      "assessment_ids": [
+        "90709"
+      ],
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90709?culture=en-CA",
+      "source_date": "2026-12-03",
+      "reviewed_factual_summary": "The proposed Ottawa–Gatineau crossing would add an east-side connection with associated road infrastructure on both sides of the river. On December 3 IAAC required an impact assessment; construction approval and final procurement are not established. Federal responsibility transferred to Housing, Infrastructure and Communities Canada November 2. Monitor the Ontario scope, not a separate Quebec project.",
+      "limitation": "No construction award, new tender or open supplier package verified; indexed official source used where direct page retrieval failed.",
+      "additional_sources": [
+        "https://www.canada.ca/en/public-services-procurement/services/infrastructure-buildings/bridges-docks-dams/eastern-bridge-national-capital-region.html"
+      ],
+      "contact_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90709?culture=en-CA"
+    },
+    {
+      "record_id": "lifecycle:LC-428",
+      "assessment_ids": [
+        "90521"
+      ],
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90521",
+      "source_date": "2026-06-05",
+      "reviewed_factual_summary": "Hydro Ottawa proposes a new 27.6 kV municipal transformer station supporting development and the federal science campus. The owner identifies two transformers, and the assessment describes associated electrical systems and civil works. Hydro Ottawa targets service by the end of 2028, subject to project approvals and execution. Separate Fallowfield transformer maintenance is held for identity and package review.",
+      "limitation": "No confirmed approval, award, transformer purchase order or open tender verified.",
+      "additional_sources": [
+        "https://hydroottawa.com/en/community/major-projects/greenbank-new-municipal-transformer-station",
+        "https://iaac-aeic.gc.ca/050/evaluations/document/166862"
+      ],
+      "contact_source_url": "https://hydroottawa.com/en/about-us/policies-and-terms/supply-chain"
+    }
+  ]
+}
