@@ -43,7 +43,11 @@
       "id": "601699 - 04",
       "title": "1495 Heron Road site servicing",
       "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-378-33439647",
-      "status": "Official email alert; notice not independently retrieved, hold for verification"
+      "status": "Official RFP document recovered; original Jan 14 2027 14:00 ET closing differs from Dec 17 alert's 7w5d. Verify latest addendum and eligibility before publication.",
+      "buyer": "Canada Lands Company CLC Limited on behalf of Build Canada Homes",
+      "contact": "Alexandra Cleave, Development Manager, acleave@bch-mc.ca; RFP coordinator only",
+      "scope": "Site servicing, asphalt, hydro and utilities; original intent date Dec 4; original substantial completion target July 30 2027",
+      "evidence": "https://canadabuys.canada.ca/sites/default/files/webform/tender_notice/114398/bch-heron-road-site-servicing-rfp.pdf"
     },
     {
       "id": "5P468-26-0006/A",
@@ -73,13 +77,21 @@
       "id": "WS5676774866",
       "title": "Terminal A roof replacement",
       "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws5676774866-doc5676802430",
-      "status": "Official email alert; notice not independently retrieved, hold for verification"
+      "status": "Secondary index corroborates RFQ and Jan 7 2027 closing; primary notice inaccessible, pending direct verification",
+      "evidence": "https://everybid.ca/bids/terminal-a-roof-replacement-01a28071-2ebb-792d-873c-c26c43d1f0ef"
     },
     {
       "id": "21443-28-5587583",
       "title": "Gravenhurst air break switch/pole replacement",
       "url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-624-44473755",
-      "status": "Official email alert; notice not independently retrieved, hold for verification"
+      "status": "Secondary index corroborates amended/reissued solicitation and Jan 28 2027 14:00 ET closing; check superseded tenders and primary notice before publishing",
+      "buyer": "Correctional Service of Canada",
+      "contact": "Robin Riha, listed contracting contact in secondary index",
+      "supersedes": [
+        "21443-27-5505854",
+        "21422-27-5436048"
+      ],
+      "evidence": "https://tenderbell.ca/tender/279762-air-break-switch-and-pole-replacement"
     }
   ],
   "municipal": [
