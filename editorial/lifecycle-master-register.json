@@ -5,16 +5,16 @@
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 197,
-    "consolidated_register": 428,
+    "added_project_identities": 211,
+    "consolidated_register": 442,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 428,
+    "projects_with_linked_public_records": 442,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 493,
+    "unique_public_records": 507,
     "dispositions": {
       "linked_existing_project": 232,
       "procurement_record_not_counted": 61,
-      "new_project_identity": 197,
+      "new_project_identity": 211,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -3872,6 +3872,132 @@
       "public_record_ids": [
         "lifecycle:LC-428"
       ]
+    },
+    {
+      "id": "LC-429",
+      "name": "Rouge National Urban Park — 2026–27 wetland restoration program",
+      "location": "Toronto and Markham",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-429"
+      ]
+    },
+    {
+      "id": "LC-430",
+      "name": "Rouge National Urban Park — 2026 wastewater system renewal",
+      "location": "Toronto and Pickering",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-430"
+      ]
+    },
+    {
+      "id": "LC-431",
+      "name": "Summer Beaver nursing station — fuel-system renewal",
+      "location": "Summer Beaver",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-431"
+      ]
+    },
+    {
+      "id": "LC-432",
+      "name": "Mādahòkì Farm — lodge extension and electrical modernization",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-432"
+      ]
+    },
+    {
+      "id": "LC-433",
+      "name": "Stillwater Creek floodplain — wetland restoration",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-433"
+      ]
+    },
+    {
+      "id": "LC-434",
+      "name": "Bruce Peninsula National Park — multi-year utility vegetation management",
+      "location": "Northern Bruce Peninsula",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-434"
+      ]
+    },
+    {
+      "id": "LC-435",
+      "name": "Canada Post — GTA postal-facility pavement renewal",
+      "location": "Greater Toronto Area",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-435"
+      ]
+    },
+    {
+      "id": "LC-436",
+      "name": "Warner Building — EV infrastructure and outdoor storage improvements",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-436"
+      ]
+    },
+    {
+      "id": "LC-437",
+      "name": "Mississaugas of Scugog Island First Nation — micro-subdivision infrastructure",
+      "location": "Scugog Island",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-437"
+      ]
+    },
+    {
+      "id": "LC-438",
+      "name": "Serpent River First Nation — 18-lot micro-subdivision infrastructure",
+      "location": "Serpent River First Nation",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-438"
+      ]
+    },
+    {
+      "id": "LC-439",
+      "name": "Ojibway Shores — Detroit River fish-habitat construction",
+      "location": "Windsor",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-439"
+      ]
+    },
+    {
+      "id": "LC-440",
+      "name": "Nuclear Power Demonstration facility — proposed decommissioning",
+      "location": "Rolphton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-440"
+      ]
+    },
+    {
+      "id": "LC-441",
+      "name": "Whitby Harbour — shoreline protection renewal",
+      "location": "Whitby",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-441"
+      ]
+    },
+    {
+      "id": "LC-442",
+      "name": "John G. Diefenbaker site — podium and building-envelope rehabilitation",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-442"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -6302,6 +6428,76 @@
       "status": "new_project_identity",
       "project_id": "LC-428",
       "basis": "2026-12-16 IAAC assessment ID(s), title/location, current feed, master register, original profile index and linked dossiers screened. Related assessments grouped; no open procurement claimed. IAAC IDs: 90521"
+    },
+    "lifecycle:LC-429": {
+      "status": "new_project_identity",
+      "project_id": "LC-429",
+      "basis": "IAAC source/assessment identity and location reconciliation. Related assessments grouped; no open procurement claimed. IAAC IDs: 90750"
+    },
+    "lifecycle:LC-430": {
+      "status": "new_project_identity",
+      "project_id": "LC-430",
+      "basis": "IAAC source/assessment identity and location reconciliation. Related assessments grouped; no open procurement claimed. IAAC IDs: 90770"
+    },
+    "lifecycle:LC-431": {
+      "status": "new_project_identity",
+      "project_id": "LC-431",
+      "basis": "IAAC source/assessment identity and location reconciliation. Related assessments grouped; no open procurement claimed. IAAC IDs: 90568"
+    },
+    "lifecycle:LC-432": {
+      "status": "new_project_identity",
+      "project_id": "LC-432",
+      "basis": "IAAC source/assessment identity and location reconciliation. Related assessments grouped; no open procurement claimed. IAAC IDs: 90344"
+    },
+    "lifecycle:LC-433": {
+      "status": "new_project_identity",
+      "project_id": "LC-433",
+      "basis": "IAAC source/assessment identity and location reconciliation. Related assessments grouped; no open procurement claimed. IAAC IDs: 90416"
+    },
+    "lifecycle:LC-434": {
+      "status": "new_project_identity",
+      "project_id": "LC-434",
+      "basis": "IAAC source/assessment identity and location reconciliation. Related assessments grouped; no open procurement claimed. IAAC IDs: 90740"
+    },
+    "lifecycle:LC-435": {
+      "status": "new_project_identity",
+      "project_id": "LC-435",
+      "basis": "IAAC source/assessment identity and location reconciliation. Related assessments grouped; no open procurement claimed. IAAC IDs: 90759, 90736, 90734"
+    },
+    "lifecycle:LC-436": {
+      "status": "new_project_identity",
+      "project_id": "LC-436",
+      "basis": "IAAC source/assessment identity and location reconciliation. Related assessments grouped; no open procurement claimed. IAAC IDs: 90262, 90305"
+    },
+    "lifecycle:LC-437": {
+      "status": "new_project_identity",
+      "project_id": "LC-437",
+      "basis": "IAAC source/assessment identity and location reconciliation. Related assessments grouped; no open procurement claimed. IAAC IDs: 90295"
+    },
+    "lifecycle:LC-438": {
+      "status": "new_project_identity",
+      "project_id": "LC-438",
+      "basis": "IAAC source/assessment identity and location reconciliation. Related assessments grouped; no open procurement claimed. IAAC IDs: 90468"
+    },
+    "lifecycle:LC-439": {
+      "status": "new_project_identity",
+      "project_id": "LC-439",
+      "basis": "IAAC source/assessment identity and location reconciliation. Related assessments grouped; no open procurement claimed. IAAC IDs: 90311"
+    },
+    "lifecycle:LC-440": {
+      "status": "new_project_identity",
+      "project_id": "LC-440",
+      "basis": "IAAC source/assessment identity and location reconciliation. Related assessments grouped; no open procurement claimed. IAAC IDs: 80121"
+    },
+    "lifecycle:LC-441": {
+      "status": "new_project_identity",
+      "project_id": "LC-441",
+      "basis": "IAAC source/assessment identity and location reconciliation. Related assessments grouped; no open procurement claimed. IAAC IDs: 90698"
+    },
+    "lifecycle:LC-442": {
+      "status": "new_project_identity",
+      "project_id": "LC-442",
+      "basis": "IAAC source/assessment identity and location reconciliation. Related assessments grouped; no open procurement claimed. IAAC IDs: 89426"
     }
   }
 }
