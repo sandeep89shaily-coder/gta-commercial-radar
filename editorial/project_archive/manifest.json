@@ -994,6 +994,27 @@
         "lifecycle:LC-427": "84c5941aac3492457041c41337b943298661a5e11ec4cbeafc34bf033f9babf6",
         "lifecycle:LC-428": "7b9f70d0cfe07c2e420b86e24ed72d4765b94fa07c5c02040c35f6e8c6b8ffcb"
       }
+    },
+    {
+      "snapshot": "release-2026-12-16-iaac-completion",
+      "archive_approved_on": "2026-12-16",
+      "archive_reviewer": "ComIntel AI-assisted source review; operator authorized retention of qualified public project profiles",
+      "record_digests": {
+        "lifecycle:LC-429": "d978dbd80fcb4f461bd623b2452ce7bcb3c33f7b769451060d4299bfd1454d3c",
+        "lifecycle:LC-430": "378a230254284bd2294b8c03056894fbc5c1338db7bcdc94cdefd8ea45b07d06",
+        "lifecycle:LC-431": "f49848736d971485b6f27790dfb87468164beb8aff25cc7face9970bced49c6c",
+        "lifecycle:LC-432": "2e69606bd1526f690c8dac724f1834687510848b3a8678ab152dc30f5f24e8ef",
+        "lifecycle:LC-433": "da0661c998d1e6be9ce2ac9e5e48f32d8804c813119616e706db497e45850efd",
+        "lifecycle:LC-434": "1417fe310e03fe3b897b7589109edeb20f27909dc616f7d85d16c7e4db5e7004",
+        "lifecycle:LC-435": "41f9e40a505fb8552c6e80226d34a8979add1f3e078251fc8be5cc184e669124",
+        "lifecycle:LC-436": "14c2b6cc92e4e6eaf8ea807edf5bc93eb348549970cb2555da873cc83e8f1eeb",
+        "lifecycle:LC-437": "1b0702abdc9ebc32e16c74fc3645927ea9368f94288146e8da84445e6752efd5",
+        "lifecycle:LC-438": "ca1db50419574aa27ad59b0bad5a959e7f8be98589069148c4608841c59702cf",
+        "lifecycle:LC-439": "9f85cad7154a7b75de722bcad26aeb37ac142ff62e86fbd3868a8f537483da42",
+        "lifecycle:LC-440": "6da19ed77ed57f95e89c98b754d352e092b97a038e4635e30e73d4c701766de7",
+        "lifecycle:LC-441": "e683c743c97a10990b7e9f9925b8b75b51fbabc5f36590ac5b1502ec285258f0",
+        "lifecycle:LC-442": "1cffc61f20e1278d1e2238fa21593265c8febdd580bd3b5abf525181dac4a52f"
+      }
     }
   ],
   "revoked_record_ids": []

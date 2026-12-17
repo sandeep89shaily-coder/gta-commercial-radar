@@ -1,0 +1,195 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-16",
+  "method": "Original summaries from public primary registry pages or indexed primary results and identified owner materials; uncertainty about later implementation retained. Related scopes grouped for monitoring.",
+  "observations": [
+    {
+      "record_id": "lifecycle:LC-429",
+      "assessment_ids": [
+        "90750"
+      ],
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90750?culture=en-CA",
+      "source_date": "2026-10-09",
+      "reviewed_factual_summary": "The park proposes habitat and water-management improvements at three Toronto and Markham locations, including excavation, grading, swale restoration, culvert installation, erosion control and native planting. A late November park bulletin identifies wetland restoration activity, but it does not establish the status of every assessment site.",
+      "limitation": "No confirmed tender or unawarded package; assessment decision and site-by-site progress not independently verified.",
+      "additional_sources": [
+        "https://parks.canada.ca/pn-np/on/rouge/securite-safety/bulletins"
+      ],
+      "contact_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90750?culture=en-CA"
+    },
+    {
+      "record_id": "lifecycle:LC-430",
+      "assessment_ids": [
+        "90770"
+      ],
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90770",
+      "source_date": "2026-10-14",
+      "reviewed_factual_summary": "Parks Canada proposes replacement of three failing on-site sewage treatment systems serving existing tenanted properties. Scope includes removal or in-place closure of obsolete systems, excavation, replacement tanks and leaching beds, underground piping and site reinstatement. Further sites could be added under separate assessment updates.",
+      "limitation": "No verified procurement, environmental decision or implementation status. Distinct wastewater program, not wetland habitat restoration.",
+      "additional_sources": [],
+      "contact_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90770"
+    },
+    {
+      "record_id": "lifecycle:LC-431",
+      "assessment_ids": [
+        "90568"
+      ],
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90568",
+      "source_date": "2026-07-23",
+      "reviewed_factual_summary": "The community proposes replacement of aging nursing station fuel infrastructure, including a new bulk storage system, replacement day tanks, associated piping, containment, concrete works and controls. Indigenous Services Canada was reviewing consultation responses in the latest dated registry update.",
+      "limitation": "No final determination, award, open package or buyer verified.",
+      "additional_sources": [],
+      "contact_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90568"
+    },
+    {
+      "record_id": "lifecycle:LC-432",
+      "assessment_ids": [
+        "90344"
+      ],
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90344",
+      "source_date": "2026-10-14",
+      "reviewed_factual_summary": "Plans describe a roughly 499-square-metre single-storey addition to the existing lodge for cultural exhibitions, retail, workshops and visitor facilities. The proposal also involves electrical service modernization to support the addition and future EV charging. NCC issued a favourable environmental determination October 14; this is not confirmation of contract award or construction.",
+      "limitation": "No verified construction award, schedule or open sourcing package.",
+      "additional_sources": [
+        "https://madahoki.ca/"
+      ],
+      "contact_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90344"
+    },
+    {
+      "record_id": "lifecycle:LC-433",
+      "assessment_ids": [
+        "90416"
+      ],
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90416",
+      "source_date": "2026-10-09",
+      "reviewed_factual_summary": "NCC proposes two wetland cells covering approximately 5,000 square metres, with earthworks, channel connections, habitat improvements and native vegetation. The project aims to improve flood storage and ecological function. The stated construction plan allowed phased implementation over two years; NCC issued its favourable determination in October.",
+      "limitation": "No verified award or open work; actual fall 2026 progress and subsequent phases are unknown.",
+      "additional_sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90416/document/168157"
+      ],
+      "contact_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90416"
+    },
+    {
+      "record_id": "lifecycle:LC-434",
+      "assessment_ids": [
+        "90740"
+      ],
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90740",
+      "source_date": "2026-10-02",
+      "reviewed_factual_summary": "The park proposes vegetation management and access improvements along its approximately 3.5-kilometre electricity corridor. The intended program is multi-year and designed to reduce weather-related utility disruptions and vegetation risks. First work was tentatively planned for fall 2026, rather than a confirmed current contract.",
+      "limitation": "No verified final decision or award, and no open supplier package confirmed.",
+      "additional_sources": [],
+      "contact_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90740"
+    },
+    {
+      "record_id": "lifecycle:LC-435",
+      "assessment_ids": [
+        "90759",
+        "90736",
+        "90734"
+      ],
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90759",
+      "source_date": "2026-09-10",
+      "reviewed_factual_summary": "Three independently identified postal-facility proposals describe pavement rehabilitation: approximately 4,750 square metres in Ajax, 1,662 in Pickering and 6,400 at the Etobicoke delivery depot. Proposed works include paving, markings and associated base or site repairs. The assessments have separate consultation periods and may have different decisions; indexed Etobicoke status is inconsistent. Grouped for commercial monitoring without suggesting a single awarded contract.",
+      "limitation": "No confirmed open tender, award or installation date; conflicting Etobicoke status not resolved.",
+      "additional_sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90736",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90734"
+      ],
+      "contact_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90759"
+    },
+    {
+      "record_id": "lifecycle:LC-436",
+      "assessment_ids": [
+        "90262",
+        "90305"
+      ],
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90262?culture=en-CA",
+      "source_date": "2026-03-29",
+      "reviewed_factual_summary": "Two public registry records at the Warner Building identify provision for future EV charging and expansion of surfaced storage space. The courtyard proposal describes approximately 1,282 square metres of added paved area, using existing site drainage. Electrical infrastructure is intended to support the federal fleet transition. These scopes are grouped at one facility, not counted as two projects.",
+      "limitation": "Courtyard verified via indexed primary registry text only; no verified full assessment decision or procurement package.",
+      "additional_sources": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90305",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90262/document/165240?culture=en-CA"
+      ],
+      "contact_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90262?culture=en-CA"
+    },
+    {
+      "record_id": "lifecycle:LC-437",
+      "assessment_ids": [
+        "90295"
+      ],
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90295",
+      "source_date": "2026-03-16",
+      "reviewed_factual_summary": "The project proposes 20 new homes, with servicing and road construction across an estimated 8,600-square-metre construction area. Scope includes connection to water and sewer networks and preparation of the site. The registry shows an ongoing assessment in the retrieved record, but subsequent approvals and actual construction remain unverified.",
+      "limitation": "No tender or construction award verified. Consultation deadline is not a bid deadline.",
+      "additional_sources": [],
+      "contact_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90295"
+    },
+    {
+      "record_id": "lifecycle:LC-438",
+      "assessment_ids": [
+        "90468"
+      ],
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90468",
+      "source_date": "2026-06-12",
+      "reviewed_factual_summary": "The proposed micro-subdivision covers approximately 16,250 square metres and would service 18 residential lots. Planned activities cover earthworks, septic systems, storm drainage, drinking water extensions and roads. The federal registry describes the proposal; final assessment and project delivery remain to be verified.",
+      "limitation": "No confirmed award, project value or open package.",
+      "additional_sources": [],
+      "contact_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90468"
+    },
+    {
+      "record_id": "lifecycle:LC-439",
+      "assessment_ids": [
+        "90311"
+      ],
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90311",
+      "source_date": "2026-05-22",
+      "reviewed_factual_summary": "Windsor Port Authority proposes rock habitat islands in the nearshore area to reduce wave action and improve fish habitat. The assessment described a planned mid-July to December 2026 construction window and a Fisheries Act authorization. No evidence of actual construction completion or current unawarded scope was obtained.",
+      "limitation": "No verified award or open tender; proposed construction window is not proof of work underway.",
+      "additional_sources": [
+        "https://portwindsor.com/future-fish-habitat-planned-for-ojibway-shores/",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90311/document/166180"
+      ],
+      "contact_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90311"
+    },
+    {
+      "record_id": "lifecycle:LC-440",
+      "assessment_ids": [
+        "80121"
+      ],
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/80121",
+      "source_date": "2025-07-31",
+      "reviewed_factual_summary": "Canadian Nuclear Laboratories proposes final closure of the former Nuclear Power Demonstration facility. The regulatory review and proposed environmental remediation remain relevant to specialist engineering, environmental monitoring and qualified civil contractors. The operator timeline identifies future environmental assessment and licensing decisions without confirmed dates. This is distinct from the Chalk River near-surface disposal facility.",
+      "limitation": "Historical dated milestone, not a new 2026 event. No licence amendment, construction release or open supplier package verified.",
+      "additional_sources": [
+        "https://www.cnl.ca/environmental-stewardship/nuclear-power-demonstration-closure-project/"
+      ],
+      "contact_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/80121"
+    },
+    {
+      "record_id": "lifecycle:LC-441",
+      "assessment_ids": [
+        "90698"
+      ],
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90698",
+      "source_date": "2026-10-01",
+      "reviewed_factual_summary": "DFO proposes additional rock shoreline protection at two existing harbour breakwaters, associated removal of an existing timber structure and landscaping reinstatement. Construction duration was estimated at one to two weeks and the amount of rock was not established. DFO issued its environmental determination October 1.",
+      "limitation": "No verified award, actual construction date or open supplier package.",
+      "additional_sources": [],
+      "contact_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90698"
+    },
+    {
+      "record_id": "lifecycle:LC-442",
+      "assessment_ids": [
+        "89426"
+      ],
+      "source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/89426",
+      "source_date": "2026-04-07",
+      "reviewed_factual_summary": "Public registry describes renewal of the inverted podium roofing system, waterproofing, insulation, paving, driveway and sidewalk following age-related deterioration. Environmental determination was issued in April. Project delivery and procurement status were not established by the information reviewed.",
+      "limitation": "No current package, award or work progress verified.",
+      "additional_sources": [],
+      "contact_source_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/89426"
+    }
+  ]
+}

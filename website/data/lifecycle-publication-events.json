@@ -798,6 +798,104 @@
       "kind": "new",
       "published_at": "2026-12-17T00:39:43.588821+00:00",
       "summary": "New distribution station planning and approvals; owner targets end-2028 service. No confirmed approval, award, transformer purchase order or open tender verified."
+    },
+    {
+      "project_id": "LC-429",
+      "record_id": "lifecycle:LC-429",
+      "kind": "new",
+      "published_at": "2026-12-17T00:55:24.209872+00:00",
+      "summary": "Environmental assessment / phased restoration monitoring. No confirmed tender or unawarded package; assessment decision and site-by-site progress not independently verified."
+    },
+    {
+      "project_id": "LC-430",
+      "record_id": "lifecycle:LC-430",
+      "kind": "new",
+      "published_at": "2026-12-17T00:55:24.209872+00:00",
+      "summary": "Environmental assessment; maintenance program monitoring. No verified procurement, environmental decision or implementation status. Distinct wastewater program, not wetland habitat restoration."
+    },
+    {
+      "project_id": "LC-431",
+      "record_id": "lifecycle:LC-431",
+      "kind": "new",
+      "published_at": "2026-12-17T00:55:24.209872+00:00",
+      "summary": "Environmental assessment / proposed equipment renewal. No final determination, award, open package or buyer verified."
+    },
+    {
+      "project_id": "LC-432",
+      "record_id": "lifecycle:LC-432",
+      "kind": "new",
+      "published_at": "2026-12-17T00:55:24.209872+00:00",
+      "summary": "Favourable environmental determination; project delivery monitoring. No verified construction award, schedule or open sourcing package."
+    },
+    {
+      "project_id": "LC-433",
+      "record_id": "lifecycle:LC-433",
+      "kind": "new",
+      "published_at": "2026-12-17T00:55:24.209872+00:00",
+      "summary": "Environmental determination favourable; implementation monitoring. No verified award or open work; actual fall 2026 progress and subsequent phases are unknown."
+    },
+    {
+      "project_id": "LC-434",
+      "record_id": "lifecycle:LC-434",
+      "kind": "new",
+      "published_at": "2026-12-17T00:55:24.209872+00:00",
+      "summary": "Proposed multi-year maintenance; environmental assessment. No verified final decision or award, and no open supplier package confirmed."
+    },
+    {
+      "project_id": "LC-435",
+      "record_id": "lifecycle:LC-435",
+      "kind": "new",
+      "published_at": "2026-12-17T00:55:24.209872+00:00",
+      "summary": "Property renewal monitoring; assessment status varies. No confirmed open tender, award or installation date; conflicting Etobicoke status not resolved."
+    },
+    {
+      "project_id": "LC-436",
+      "record_id": "lifecycle:LC-436",
+      "kind": "new",
+      "published_at": "2026-12-17T00:55:24.209872+00:00",
+      "summary": "Federal property improvement monitoring. Courtyard verified via indexed primary registry text only; no verified full assessment decision or procurement package."
+    },
+    {
+      "project_id": "LC-437",
+      "record_id": "lifecycle:LC-437",
+      "kind": "new",
+      "published_at": "2026-12-17T00:55:24.209872+00:00",
+      "summary": "Proposed community servicing and housing. No tender or construction award verified. Consultation deadline is not a bid deadline."
+    },
+    {
+      "project_id": "LC-438",
+      "record_id": "lifecycle:LC-438",
+      "kind": "new",
+      "published_at": "2026-12-17T00:55:24.209872+00:00",
+      "summary": "Proposed community servicing. No confirmed award, project value or open package."
+    },
+    {
+      "project_id": "LC-439",
+      "record_id": "lifecycle:LC-439",
+      "kind": "new",
+      "published_at": "2026-12-17T00:55:24.209872+00:00",
+      "summary": "Environmental assessment / implementation monitoring. No verified award or open tender; proposed construction window is not proof of work underway."
+    },
+    {
+      "project_id": "LC-440",
+      "record_id": "lifecycle:LC-440",
+      "kind": "new",
+      "published_at": "2026-12-17T00:55:24.209872+00:00",
+      "summary": "Regulatory review; proposed decommissioning. Historical dated milestone, not a new 2026 event. No licence amendment, construction release or open supplier package verified."
+    },
+    {
+      "project_id": "LC-441",
+      "record_id": "lifecycle:LC-441",
+      "kind": "new",
+      "published_at": "2026-12-17T00:55:24.209872+00:00",
+      "summary": "Favourable environmental determination; delivery monitoring. No verified award, actual construction date or open supplier package."
+    },
+    {
+      "project_id": "LC-442",
+      "record_id": "lifecycle:LC-442",
+      "kind": "new",
+      "published_at": "2026-12-17T00:55:24.209872+00:00",
+      "summary": "Favourable determination; building renewal monitoring. No current package, award or work progress verified."
     }
   ]
 }
