@@ -981,6 +981,19 @@
       "record_digests": {
         "toronto-planning:26-183202-ste-10-oz": "03c9c87892094dacd27c0978cac3c40a2db924e9f133613647bc8bee327c9bcf"
       }
+    },
+    {
+      "snapshot": "release-2026-12-16-iaac-six-grouped-profiles",
+      "archive_approved_on": "2026-12-16",
+      "archive_reviewer": "ComIntel AI-assisted source review; operator authorized retention of qualified public project profiles",
+      "record_digests": {
+        "lifecycle:LC-423": "58b696cd7f5b670c15e521b704f10bbeb10ca41024b4e6538351495a0b33fa8f",
+        "lifecycle:LC-424": "98e4ecae7822c2c930168270c55fc9d36f32781f988b3bf8d15be7fb2bc8b69d",
+        "lifecycle:LC-425": "2dae0a5e762990adf800a76e2509b976b9e90ad17395a17a611c02081a0526d1",
+        "lifecycle:LC-426": "b6e03c46a2c16c86133333adb004f93754f5963377678e11f30796e3f97895f4",
+        "lifecycle:LC-427": "84c5941aac3492457041c41337b943298661a5e11ec4cbeafc34bf033f9babf6",
+        "lifecycle:LC-428": "7b9f70d0cfe07c2e420b86e24ed72d4765b94fa07c5c02040c35f6e8c6b8ffcb"
+      }
     }
   ],
   "revoked_record_ids": []

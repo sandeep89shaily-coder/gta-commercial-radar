@@ -5,16 +5,16 @@
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 191,
-    "consolidated_register": 422,
+    "added_project_identities": 197,
+    "consolidated_register": 428,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 422,
+    "projects_with_linked_public_records": 428,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 487,
+    "unique_public_records": 493,
     "dispositions": {
       "linked_existing_project": 232,
       "procurement_record_not_counted": 61,
-      "new_project_identity": 191,
+      "new_project_identity": 197,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -3818,6 +3818,60 @@
       "public_record_ids": [
         "toronto-planning:26-183202-ste-10-oz"
       ]
+    },
+    {
+      "id": "LC-423",
+      "name": "Toronto Pearson LIFT — terminal and airport infrastructure modernization",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-423"
+      ]
+    },
+    {
+      "id": "LC-424",
+      "name": "Carling campus cooling equipment modernization",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-424"
+      ]
+    },
+    {
+      "id": "LC-425",
+      "name": "Area X.O — research and workshop facility redevelopment",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-425"
+      ]
+    },
+    {
+      "id": "LC-426",
+      "name": "TerraCanada Science and Innovation Hub — National Capital Area",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-426"
+      ]
+    },
+    {
+      "id": "LC-427",
+      "name": "Eastern Bridge — National Capital Region Ontario-side opportunity monitoring",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-427"
+      ]
+    },
+    {
+      "id": "LC-428",
+      "name": "Greenbank municipal transformer station — South Nepean",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-428"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -6218,6 +6272,36 @@
       "status": "new_project_identity",
       "project_id": "LC-422",
       "basis": "Distinct City of Toronto planning application number and multi-address site reconciled with developer page, current feed, master register and proof records. No new permit or procurement claim."
+    },
+    "lifecycle:LC-423": {
+      "status": "new_project_identity",
+      "project_id": "LC-423",
+      "basis": "2026-12-16 IAAC assessment ID(s), title/location, current feed, master register, original profile index and linked dossiers screened. Related assessments grouped; no open procurement claimed. IAAC IDs: 90761, 90380, 90766, 90724, 90481, 90444, 90767"
+    },
+    "lifecycle:LC-424": {
+      "status": "new_project_identity",
+      "project_id": "LC-424",
+      "basis": "2026-12-16 IAAC assessment ID(s), title/location, current feed, master register, original profile index and linked dossiers screened. Related assessments grouped; no open procurement claimed. IAAC IDs: 90561, 90560, 90559"
+    },
+    "lifecycle:LC-425": {
+      "status": "new_project_identity",
+      "project_id": "LC-425",
+      "basis": "2026-12-16 IAAC assessment ID(s), title/location, current feed, master register, original profile index and linked dossiers screened. Related assessments grouped; no open procurement claimed. IAAC IDs: 90449, 90450"
+    },
+    "lifecycle:LC-426": {
+      "status": "new_project_identity",
+      "project_id": "LC-426",
+      "basis": "2026-12-16 IAAC assessment ID(s), title/location, current feed, master register, original profile index and linked dossiers screened. Related assessments grouped; no open procurement claimed. IAAC IDs: 89958"
+    },
+    "lifecycle:LC-427": {
+      "status": "new_project_identity",
+      "project_id": "LC-427",
+      "basis": "2026-12-16 IAAC assessment ID(s), title/location, current feed, master register, original profile index and linked dossiers screened. Related assessments grouped; no open procurement claimed. IAAC IDs: 90709"
+    },
+    "lifecycle:LC-428": {
+      "status": "new_project_identity",
+      "project_id": "LC-428",
+      "basis": "2026-12-16 IAAC assessment ID(s), title/location, current feed, master register, original profile index and linked dossiers screened. Related assessments grouped; no open procurement claimed. IAAC IDs: 90521"
     }
   }
 }

@@ -1,0 +1,2084 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-16",
+  "baseline_archive": "GTA_RADAR_RESULTS_2026-12-16_084416.zip; IAAC snapshot observed December 14 with newest source update September 17",
+  "scope": "Reconciliation against current 422 master identities, publication crosswalk, current 315 public records, linked detailed dossiers, original profile index, prior 40 IAAC research batches. Matching by exact assessment ID/source URL plus reviewed project title aliases; absence of match is not proof of no other alias. Current Ontario-only screen; interprovincial project represented once for Ontario-side commercial monitoring.",
+  "counts": {
+    "baseline_assessments": 1324,
+    "baseline_in_progress": 209,
+    "baseline_completed": 1036,
+    "baseline_terminated": 79,
+    "updated_in_2026_in_progress": 104,
+    "prior_dossier_matches": 92,
+    "existing_profile_links_or_manual_aliases": 25,
+    "batch_1_rechecked": 25,
+    "source_reviewed_release_assessments": 15,
+    "proposed_new_identities": 6,
+    "EXISTING_PROFILE_LINK_OR_ALIAS": 25,
+    "GROUPED_SOURCE_REVIEWED_RELEASE": 15,
+    "PENDING_COMMERCIAL_IDENTITY_REVIEW": 42,
+    "EXISTING_PUBLIC_PROCUREMENT_RECONCILE": 1,
+    "DEFER_NONCIVILIAN_PRIORITY_REVIEW": 12,
+    "MONITOR": 6,
+    "HOLD_RELATED_CAMPUS_SCOPE": 2,
+    "HOLD_RELATED_ELECTRICAL_SCOPE": 1
+  },
+  "notes": [
+    "Six release groups cover 15 assessments; no open purchasing packages asserted. Other assessments not promoted are not counted as new identities.",
+    "The source baseline in-progress label is sometimes superseded by later determinations, which do not establish construction completion.",
+    "A source-rechecked profile is not currently live until deployed; source queries used both direct pages and indexed official documents, as specified.",
+    "12 unscreened defence-related records deferred from first civilian commercial batch, not declared commercially irrelevant forever."
+  ],
+  "records": [
+    {
+      "assessment_id": "90727",
+      "title": "Grassy Narrows First Nation Family Services Building Construction",
+      "baseline_updated": "2026-08-26",
+      "baseline_status": "In progress",
+      "location": "Grassy Narrows First Nation",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90727?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-13-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [
+          [
+            "C197",
+            "LC-355",
+            "Grassy Narrows First Nation — Kitapinoojiminaanik Family Services building"
+          ]
+        ],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "90647",
+      "title": "1471 Blair Road – Pine View Golf Course Clubhouse Demolition",
+      "baseline_updated": "2026-07-16",
+      "baseline_status": "In progress",
+      "location": "1471 Blair Road – Pine View Golf Course",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90647?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-23-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": [
+          "LC-367",
+          "Pine View Golf Course clubhouse replacement"
+        ]
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "90380",
+      "title": "CDF Glycol Storage Structural Rehabilitation",
+      "baseline_updated": "2026-04-16",
+      "baseline_status": "In progress",
+      "location": "Toronto Pearson International Airport",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90380?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-10-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "GROUPED_SOURCE_REVIEWED_RELEASE",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90380",
+      "retrieval": "DIRECT_OFFICIAL_PAGE_OR_DOCUMENT",
+      "release_record_id": "lifecycle:LC-423",
+      "latest_review": "Latest registry milestone May 16 consultation closed; assessment pending."
+    },
+    {
+      "assessment_id": "90722",
+      "title": "Confederation Park Storm Sewer Renewal",
+      "baseline_updated": "2026-08-24",
+      "baseline_status": "In progress",
+      "location": "Confederation Park, Ottawa",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90722?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-4-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90390",
+      "title": "HMCS Prevost Marina Sediment Dredging, Port Stanley",
+      "baseline_updated": "2026-04-22",
+      "baseline_status": "In progress",
+      "location": "4CDSG Garrison Toronto – Southwest",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90390?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-37-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90394",
+      "title": "Gabion Wall Repair or Replacement at the Former Rifle Range, Niagara-on-the-Lake, Ontario",
+      "baseline_updated": "2026-04-24",
+      "baseline_status": "In progress",
+      "location": "4 CDSG Garrison Toronto - London",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90394?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-39-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "89958",
+      "title": "TerraCanada National Capital Area (TC NCA) - Phase 2",
+      "baseline_updated": "2026-03-02",
+      "baseline_status": "In progress",
+      "location": "Ottawa",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/89958?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-8-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "GROUPED_SOURCE_REVIEWED_RELEASE",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/89958",
+      "retrieval": "DIRECT_OFFICIAL_PAGE_OR_DOCUMENT",
+      "release_record_id": "lifecycle:LC-426",
+      "latest_review": "Owner page dated November 19 reports summer 2026 construction commencement."
+    },
+    {
+      "assessment_id": "90444",
+      "title": "Spring Creek Triple Box Culvert Relief Pipe",
+      "baseline_updated": "2026-05-06",
+      "baseline_status": "In progress",
+      "location": "Toronto Pearson International Airport",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90444?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-12-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "GROUPED_SOURCE_REVIEWED_RELEASE",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90444/document/168192",
+      "retrieval": "INDEXED_OFFICIAL_DOCUMENT_OR_PAGE",
+      "release_record_id": "lifecycle:LC-423",
+      "latest_review": "October 15 favourable determination; indexed official registry and notice."
+    },
+    {
+      "assessment_id": "90750",
+      "title": "Wetland Restoration Program 2026-2027",
+      "baseline_updated": "2026-09-09",
+      "baseline_status": "In progress",
+      "location": "Rouge National Urban Park",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90750?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-15-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90561",
+      "title": "Carling Cooling Equipment Replacement – Buildings 6 and Building 7",
+      "baseline_updated": "2026-06-23",
+      "baseline_status": "In progress",
+      "location": "Ottawa",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90561?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-3-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "GROUPED_SOURCE_REVIEWED_RELEASE",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90561",
+      "retrieval": "DIRECT_OFFICIAL_PAGE_OR_DOCUMENT",
+      "release_record_id": "lifecycle:LC-424",
+      "latest_review": "July 19 consultation closure; centralized cooling program."
+    },
+    {
+      "assessment_id": "88838",
+      "title": "Nassau Mills Dam Replacement, Trent-Severn Waterway",
+      "baseline_updated": "2026-05-19",
+      "baseline_status": "In progress",
+      "location": "Trent-Severn Waterway National Historic Site of Canada",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/88838?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-3-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "EXISTING_PUBLIC_PROCUREMENT_RECONCILE",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/88838",
+      "retrieval": "DIRECT_OFFICIAL_PAGE_OR_DOCUMENT",
+      "release_record_id": null,
+      "latest_review": "Existing approved record canadabuys:WS5881296127-Doc5881315907; October 6 favourable environmental determination. Do not create duplicate opportunity page."
+    },
+    {
+      "assessment_id": "90709",
+      "title": "Eastern Bridge Project",
+      "baseline_updated": "2026-09-02",
+      "baseline_status": "In progress",
+      "location": "Ottawa",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90709?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-4-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "GROUPED_SOURCE_REVIEWED_RELEASE",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90709?culture=en-CA",
+      "retrieval": "INDEXED_OFFICIAL_DOCUMENT_OR_PAGE",
+      "release_record_id": "lifecycle:LC-427",
+      "latest_review": "Official indexed registry states December 3 impact assessment required."
+    },
+    {
+      "assessment_id": "90312",
+      "title": "DND Relocated Infrastructure Project at the 4th Canadian Division Training Center (4 CDTC) in Meaford, Ontario",
+      "baseline_updated": "2026-03-24",
+      "baseline_status": "In progress",
+      "location": "4th Canadian Division Training Center",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90312?culture=en-CA",
+      "prior_dossier": null,
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "DEFER_NONCIVILIAN_PRIORITY_REVIEW"
+    },
+    {
+      "assessment_id": "89803",
+      "title": "Ontario Pumped Storage Hydropower Project",
+      "baseline_updated": "2026-09-09",
+      "baseline_status": "In progress",
+      "location": "5 km north of Meaford",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/89803?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-1-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [
+          [
+            "C013",
+            "Ontario Pumped Storage Hydropower Project"
+          ]
+        ],
+        "manual_alias": null
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "90481",
+      "title": "Area 15A Temporary Construction Facilities - Concrete Batch Plant and Laydown Site",
+      "baseline_updated": "2026-05-21",
+      "baseline_status": "In progress",
+      "location": "Toronto Pearson International Airport",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90481?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-11-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "GROUPED_SOURCE_REVIEWED_RELEASE",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90481/document/168193",
+      "retrieval": "INDEXED_OFFICIAL_DOCUMENT_OR_PAGE",
+      "release_record_id": "lifecycle:LC-423",
+      "latest_review": "October 15 favourable determination; indexed official notice only."
+    },
+    {
+      "assessment_id": "90550",
+      "title": "Carma Farms Barn Expansion",
+      "baseline_updated": "2026-06-12",
+      "baseline_status": "In progress",
+      "location": "Rouge National Urban Park",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90550?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-8-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "MONITOR",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90550?culture=en-CA",
+      "retrieval": "INDEXED_OFFICIAL_DOCUMENT_OR_PAGE",
+      "release_record_id": null,
+      "latest_review": "July 12 consultation closed; earlier target completion mid-to-late 2026, actual delivery unverified. Small commercial scope."
+    },
+    {
+      "assessment_id": "90450",
+      "title": "Redevelopment of Building 430 at 1740 Woodroffe Avenue (Area X.O)",
+      "baseline_updated": "2026-05-07",
+      "baseline_status": "In progress",
+      "location": "Ottawa",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90450?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-7-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "GROUPED_SOURCE_REVIEWED_RELEASE",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90450?culture=en-CA",
+      "retrieval": "INDEXED_OFFICIAL_DOCUMENT_OR_PAGE",
+      "release_record_id": "lifecycle:LC-425",
+      "latest_review": "Official indexed page describes redevelopment and June 9 consultation closure."
+    },
+    {
+      "assessment_id": "90560",
+      "title": "Carling Cooling Equipment Replacement – Buildings 8 and Building 9",
+      "baseline_updated": "2026-06-23",
+      "baseline_status": "In progress",
+      "location": "Ottawa",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90560?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-3-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "GROUPED_SOURCE_REVIEWED_RELEASE",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90560",
+      "retrieval": "DIRECT_OFFICIAL_PAGE_OR_DOCUMENT",
+      "release_record_id": "lifecycle:LC-424",
+      "latest_review": "Cooling replacement described in current registry; grouped with other Carling files."
+    },
+    {
+      "assessment_id": "90697",
+      "title": "Stormline Replacement",
+      "baseline_updated": "2026-08-11",
+      "baseline_status": "In progress",
+      "location": "1000 Airport Parkway Private, Ottawa, ON K1V 9B4",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90697?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-5-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "MONITOR",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90697/document/167998",
+      "retrieval": "DIRECT_OFFICIAL_PAGE_OR_DOCUMENT",
+      "release_record_id": null,
+      "latest_review": "September 21 airport notice of favourable determination supersedes earlier project-index/GIS status; work completion unverified."
+    },
+    {
+      "assessment_id": "90200",
+      "title": "Michipicoten First Nation Water Treatment Plan Upgrades",
+      "baseline_updated": "2026-02-03",
+      "baseline_status": "In progress",
+      "location": "Michipicoten First Nation",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90200?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-4-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [
+          [
+            "C181",
+            "LC-339",
+            "Michipicoten First Nation — Water treatment plant upgrades"
+          ]
+        ],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "90457",
+      "title": "Toronto - Build Boat Shed – HMCS Star",
+      "baseline_updated": "2026-05-15",
+      "baseline_status": "In progress",
+      "location": "650 Catharine Street North, Hamilton",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90457?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-40-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90187",
+      "title": "Expansion of Training Centre Infrastructure – Garrison Petawawa",
+      "baseline_updated": "2026-01-27",
+      "baseline_status": "In progress",
+      "location": "Garrison Petawawa",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90187?culture=en-CA",
+      "prior_dossier": null,
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "DEFER_NONCIVILIAN_PRIORITY_REVIEW"
+    },
+    {
+      "assessment_id": "90761",
+      "title": "Terminal 1 Renovation East Side (T1 East) Project at Toronto Pearson International Airport",
+      "baseline_updated": "2026-09-11",
+      "baseline_status": "In progress",
+      "location": "Toronto Pearson International Airport",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90761?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-10-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "GROUPED_SOURCE_REVIEWED_RELEASE",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90761",
+      "retrieval": "DIRECT_OFFICIAL_PAGE_OR_DOCUMENT",
+      "release_record_id": "lifecycle:LC-423",
+      "latest_review": "December 10 favourable determination."
+    },
+    {
+      "assessment_id": "90720",
+      "title": "CC295 Aircraft Tie-Down Point Installation North Apron Adjacent to Hangar 9 (Spots 26 and 27) - 8 Wing Canadian Forces Base Trenton",
+      "baseline_updated": "2026-08-24",
+      "baseline_status": "In progress",
+      "location": "CFB Trenton",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90720?culture=en-CA",
+      "prior_dossier": null,
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "DEFER_NONCIVILIAN_PRIORITY_REVIEW"
+    },
+    {
+      "assessment_id": "90525",
+      "title": "Demolition of Silo and Garage – 3160 Ramsayville Road, Ottawa",
+      "baseline_updated": "2026-06-08",
+      "baseline_status": "In progress",
+      "location": "Ottawa",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90525?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-33-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90209",
+      "title": "Kizell Municipal Drain Maintenance and Improvements",
+      "baseline_updated": "2026-02-05",
+      "baseline_status": "In progress",
+      "location": "Ottawa",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90209?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-18-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [
+          [
+            "C194",
+            "LC-352",
+            "City of Ottawa — Kizell Municipal Drain maintenance and improvements"
+          ]
+        ],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "90521",
+      "title": "The Greenbank Municipal Transformer Station Project - Hydro Ottawa",
+      "baseline_updated": "2026-06-08",
+      "baseline_status": "In progress",
+      "location": "CFIA Campus",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90521?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-3-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "GROUPED_SOURCE_REVIEWED_RELEASE",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90521",
+      "retrieval": "DIRECT_OFFICIAL_PAGE_OR_DOCUMENT",
+      "release_record_id": "lifecycle:LC-428",
+      "latest_review": "June 5 notice; owner end-2028 in-service target."
+    },
+    {
+      "assessment_id": "83034",
+      "title": "Asphalt Removal and Replacement, 4905 Dufferin Street, Toronto, Ontario",
+      "baseline_updated": "2026-07-17",
+      "baseline_status": "In progress",
+      "location": "4905 Dufferin Street, Toronto, Ontario",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/83034?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-22-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90507",
+      "title": "Parking Lot, Watermain and Stormwater Management Upgrades at NRC's Montreal Road Campus",
+      "baseline_updated": "2026-06-01",
+      "baseline_status": "In progress",
+      "location": "National Research Council of Canada - M54",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90507?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-7-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "HOLD_RELATED_CAMPUS_SCOPE",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90507",
+      "retrieval": "DIRECT_OFFICIAL_PAGE_OR_DOCUMENT",
+      "release_record_id": null,
+      "latest_review": "NRC campus watermain, stormwater and paving works; source rechecked, tender status/identity with broader campus projects unresolved."
+    },
+    {
+      "assessment_id": "90767",
+      "title": "Guard Booth & Ancillary Structures Replacement at Toronto Pearson International Airport",
+      "baseline_updated": "2026-09-11",
+      "baseline_status": "In progress",
+      "location": "Toronto Pearson International Airport",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90767?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-14-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "GROUPED_SOURCE_REVIEWED_RELEASE",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90767",
+      "retrieval": "DIRECT_OFFICIAL_PAGE_OR_DOCUMENT",
+      "release_record_id": "lifecycle:LC-423",
+      "latest_review": "October 11 consultation closed; determination not verified."
+    },
+    {
+      "assessment_id": "80468",
+      "title": "Regional Assessment in the Ring of Fire Area",
+      "baseline_updated": "2026-08-14",
+      "baseline_status": "In progress",
+      "location": "Ring of Fire",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/80468?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-12-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90579",
+      "title": "Linden Terrace Storm Sewer Upgrades, Ottawa",
+      "baseline_updated": "2026-06-26",
+      "baseline_status": "In progress",
+      "location": "Patterson Creek Park",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90579?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-13-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "MONITOR",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90579",
+      "retrieval": "DIRECT_OFFICIAL_PAGE_OR_DOCUMENT",
+      "release_record_id": null,
+      "latest_review": "July 26 registry consultation closure; current award/stage not confirmed."
+    },
+    {
+      "assessment_id": "85832",
+      "title": "Great Bear Gold Project",
+      "baseline_updated": "2026-09-02",
+      "baseline_status": "In progress",
+      "location": "23 kilometres southeast of Red Lake",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/85832?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-1-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [
+          [
+            "C057",
+            "Great Bear Gold Project"
+          ]
+        ],
+        "manual_alias": null
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "90168",
+      "title": "Private Property dock side dredge Balsam Lake Trent-Severn Waterway",
+      "baseline_updated": "2026-01-22",
+      "baseline_status": "In progress",
+      "location": "Trent-Severn Waterway National Historic Site",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90168?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-36-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "80121",
+      "title": "Nuclear Power Demonstration Closure Project",
+      "baseline_updated": "2026-06-26",
+      "baseline_status": "In progress",
+      "location": "Rolphton",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/80121?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-12-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90568",
+      "title": "Nursing Station Fuel System Upgrades in Summer Beaver",
+      "baseline_updated": "2026-06-22",
+      "baseline_status": "In progress",
+      "location": "Summer Beaver",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90568?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-9-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90280",
+      "title": "Defence Research Development Canada (DRDC) Ottawa Research Centre (ORC) Modified Design Build (MBD) building, Shirleys Bay, in Ottawa",
+      "baseline_updated": "2026-03-06",
+      "baseline_status": "In progress",
+      "location": "Shirleys Bay, Ottawa",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90280?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-16-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90695",
+      "title": "Hydro One D6 Line Relocation– Garrison Petawawa",
+      "baseline_updated": "2026-08-11",
+      "baseline_status": "In progress",
+      "location": "Garrison Petawawa",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90695?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-7-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [
+          [
+            "C186",
+            "LC-344",
+            "Hydro One Networks Inc. — D6 transmission line relocation"
+          ]
+        ],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "89802",
+      "title": "New Nuclear at Wesleyville Project",
+      "baseline_updated": "2026-07-10",
+      "baseline_status": "In progress",
+      "location": "Port Hope",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/89802?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-2-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [
+          [
+            "C179",
+            "LC-337",
+            "New Nuclear at Wesleyville"
+          ]
+        ],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "90673",
+      "title": "Stage 1 - Harvey Jimmy Compound Project (HJCP) – CFB Kingston",
+      "baseline_updated": "2026-07-30",
+      "baseline_status": "In progress",
+      "location": "CFB Kingston",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90673?culture=en-CA",
+      "prior_dossier": null,
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "DEFER_NONCIVILIAN_PRIORITY_REVIEW"
+    },
+    {
+      "assessment_id": "90344",
+      "title": "Mādahòkì Farm Lodge Expansion and Electrical Upgrades",
+      "baseline_updated": "2026-04-02",
+      "baseline_status": "In progress",
+      "location": "Ottawa",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90344?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-13-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90175",
+      "title": "Private Property boathouse dredge, Severn River, Trent-Severn Waterway",
+      "baseline_updated": "2026-01-22",
+      "baseline_status": "In progress",
+      "location": "Trent-Severn Waterway National Historic Site",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90175?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-36-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90766",
+      "title": "Baggage Handling Systems Building at Toronto Pearson International Airport",
+      "baseline_updated": "2026-09-11",
+      "baseline_status": "In progress",
+      "location": "Toronto Pearson International Airport",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90766?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-10-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "GROUPED_SOURCE_REVIEWED_RELEASE",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90766?culture=en-CA",
+      "retrieval": "INDEXED_OFFICIAL_DOCUMENT_OR_PAGE",
+      "release_record_id": "lifecycle:LC-423",
+      "latest_review": "November 13 favourable determination; official indexed registry/determination."
+    },
+    {
+      "assessment_id": "90301",
+      "title": "Ojibways of Onigaming First Nation - Mikinaak Community Youth Cultural Centre Development",
+      "baseline_updated": "2026-03-18",
+      "baseline_status": "In progress",
+      "location": "Ojibways of Onigaming",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90301?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-17-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [
+          [
+            "C192",
+            "LC-350",
+            "Ojibways of Onigaming First Nation — Mikinaak Community Youth Cultural Centre"
+          ]
+        ],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "90739",
+      "title": "Perimeter Fence Repairs at 22 Wing North Bay",
+      "baseline_updated": "2026-09-01",
+      "baseline_status": "In progress",
+      "location": "22 Wing North Bay",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90739?culture=en-CA",
+      "prior_dossier": null,
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "DEFER_NONCIVILIAN_PRIORITY_REVIEW"
+    },
+    {
+      "assessment_id": "90372",
+      "title": "Construction and Land Exchange at Intersection of Conroy Road and Davidson Road, Ottawa",
+      "baseline_updated": "2026-04-14",
+      "baseline_status": "In progress",
+      "location": "Intersection of Conroy Road and Davidson Road, Ottawa",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90372?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-14-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "MONITOR",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90372",
+      "retrieval": "DIRECT_OFFICIAL_PAGE_OR_DOCUMENT",
+      "release_record_id": null,
+      "latest_review": "October 7 favourable NCC determination; confirm municipal award and schedule."
+    },
+    {
+      "assessment_id": "90522",
+      "title": "Gatineau Promenade Culvert Rehabilitation (P8)",
+      "baseline_updated": "2026-06-05",
+      "baseline_status": "In progress",
+      "location": "Gatineau Park",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90522?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-14-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90736",
+      "title": "Parking Lot Repaving at Postal Station Pickering , ON",
+      "baseline_updated": "2026-09-01",
+      "baseline_status": "In progress",
+      "location": "1740 Kingston Rd E, Pickering, ON, L1V 1C0",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90736?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-21-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90688",
+      "title": "Municipal Upgrades – Manston Crescent/Jaeger Way – 22 Wing North Bay",
+      "baseline_updated": "2026-08-06",
+      "baseline_status": "In progress",
+      "location": "22 Wing North Bay",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90688?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-15-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "82846",
+      "title": "Re-leveling of Interlock Stone Pavers",
+      "baseline_updated": "2026-07-17",
+      "baseline_status": "In progress",
+      "location": "4905 Dufferin Street, Toronto, Ontario",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/82846?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-22-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90735",
+      "title": "Fort York Armoury Roof and Rainwater Leader Replacement",
+      "baseline_updated": "2026-08-31",
+      "baseline_status": "In progress",
+      "location": "4 CDSG Garrison Toronto",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90735?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-15-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [
+          [
+            "C200",
+            "LC-358",
+            "Department of National Defence — Fort York Armoury roof and drainage rehabilitation"
+          ]
+        ],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "90501",
+      "title": "Sewer Separation at NRC Montreal Road Campus",
+      "baseline_updated": "2026-05-28",
+      "baseline_status": "In progress",
+      "location": "National Research Council of Canada",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90501?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-7-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "HOLD_RELATED_CAMPUS_SCOPE",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90501",
+      "retrieval": "DIRECT_OFFICIAL_PAGE_OR_DOCUMENT",
+      "release_record_id": null,
+      "latest_review": "Registry identifies sanitary/storm sewer separation; relationship to related campus contract not established."
+    },
+    {
+      "assessment_id": "90449",
+      "title": "Redevelopment of Building 441 at 1740 Woodroffe Avenue (Area X.O)",
+      "baseline_updated": "2026-05-07",
+      "baseline_status": "In progress",
+      "location": "Ottawa",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90449?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-7-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "GROUPED_SOURCE_REVIEWED_RELEASE",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90449",
+      "retrieval": "DIRECT_OFFICIAL_PAGE_OR_DOCUMENT",
+      "release_record_id": "lifecycle:LC-425",
+      "latest_review": "June 9 public comment closure; readiness target not achieved evidence."
+    },
+    {
+      "assessment_id": "90337",
+      "title": "ESAP Distribution Piping, Odenak Connection Phase I/II",
+      "baseline_updated": "2026-04-01",
+      "baseline_status": "In progress",
+      "location": "Ottawa",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90337?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-3-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [
+          [
+            "C196",
+            "LC-354",
+            "THEIA Group / Public Services and Procurement Canada — Odenak district energy distribution connection"
+          ]
+        ],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "90420",
+      "title": "Cornwall Armoury Asphalt Roadway Renewal",
+      "baseline_updated": "2026-04-29",
+      "baseline_status": "In progress",
+      "location": "505, Fourth Street, Cornwall",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90420?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-37-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "84331",
+      "title": "Northern Road Link Project",
+      "baseline_updated": "2026-01-16",
+      "baseline_status": "In progress",
+      "location": "McFaulds Lake area - Northern Limit",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/84331?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-3-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [
+          [
+            "C010",
+            "Northern Road Link Project"
+          ]
+        ],
+        "manual_alias": null
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "89426",
+      "title": "John G. Diefenbaker Site - Replace Inverted Deck Podium, Front Driveway, and Sidewalk",
+      "baseline_updated": "2026-06-16",
+      "baseline_status": "In progress",
+      "location": "John G. Diefenbaker Site",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/89426?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-17-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90770",
+      "title": "2026 Septic System Replacements",
+      "baseline_updated": "2026-09-14",
+      "baseline_status": "In progress",
+      "location": "Rouge National Urban Park",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90770?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-15-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90341",
+      "title": "Dredge of Rideau Canal Sediment at Pirate Cove Marina, 4340 Rideau River Road, Kemptville, ON",
+      "baseline_updated": "2026-04-01",
+      "baseline_status": "In progress",
+      "location": "Rideau Canal National Historic Site of Canada",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90341?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-31-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90599",
+      "title": "Department of National Defence (DND) NORAD A-OTHR (Arctic Over the Horizon Radar) Project at Military Aeronautical Communications System (MACS) Carrying Place",
+      "baseline_updated": "2026-07-17",
+      "baseline_status": "In progress",
+      "location": "21124 Loyalist Parkway in Carrying Place",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90599?culture=en-CA",
+      "prior_dossier": null,
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "DEFER_NONCIVILIAN_PRIORITY_REVIEW"
+    },
+    {
+      "assessment_id": "90303",
+      "title": "Upgrades to the Base Refueling Station at MC44 – CFB Kingston",
+      "baseline_updated": "2026-03-19",
+      "baseline_status": "In progress",
+      "location": "CFB Kingston",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90303?culture=en-CA",
+      "prior_dossier": null,
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "DEFER_NONCIVILIAN_PRIORITY_REVIEW"
+    },
+    {
+      "assessment_id": "88771",
+      "title": "Bruce C Nuclear Project",
+      "baseline_updated": "2026-06-16",
+      "baseline_status": "In progress",
+      "location": "Municipality of Kincardine",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/88771?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-2-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [
+          [
+            "C012",
+            "Bruce C Nuclear Project"
+          ]
+        ],
+        "manual_alias": null
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "90188",
+      "title": "Winter Road Bridge Crossing Construction on Nibinamik First Nation",
+      "baseline_updated": "2026-01-27",
+      "baseline_status": "In progress",
+      "location": "Nibinamik First Nation",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90188?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-24-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90559",
+      "title": "Carling Cooling Equipment Replacement – Buildings 10 West and Building 10 East",
+      "baseline_updated": "2026-06-23",
+      "baseline_status": "In progress",
+      "location": "Ottawa",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90559?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-3-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "GROUPED_SOURCE_REVIEWED_RELEASE",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90559",
+      "retrieval": "DIRECT_OFFICIAL_PAGE_OR_DOCUMENT",
+      "release_record_id": "lifecycle:LC-424",
+      "latest_review": "Older indexed registry describes remaining pair of buildings; grouped; no new award."
+    },
+    {
+      "assessment_id": "90740",
+      "title": "Bruce Peninsula National Park Hydro Corridor Maintenance",
+      "baseline_updated": "2026-09-02",
+      "baseline_status": "In progress",
+      "location": "Bruce Peninsula National Park",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90740?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-21-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90262",
+      "title": "Installation of an Electrical Vehicle Charging System - Warner Building",
+      "baseline_updated": "2026-02-26",
+      "baseline_status": "In progress",
+      "location": "Ottawa",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90262?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-33-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90543",
+      "title": "Collins Bay Institution – Demolition of Buildings CBB3 and A10",
+      "baseline_updated": "2026-06-15",
+      "baseline_status": "In progress",
+      "location": "Collins Bay Institution",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90543?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-39-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90689",
+      "title": "Transformer Replacement - Fallowfield Road",
+      "baseline_updated": "2026-08-06",
+      "baseline_status": "In progress",
+      "location": "CFIA Fallowfield",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90689?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-2-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "HOLD_RELATED_ELECTRICAL_SCOPE",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90689/document/168102",
+      "retrieval": "DIRECT_OFFICIAL_PAGE_OR_DOCUMENT",
+      "release_record_id": null,
+      "latest_review": "October 5 original notice establishes CFIA transformer replacement with November 5 comment deadline; distinguish from new Greenbank station before assigning new identity."
+    },
+    {
+      "assessment_id": "83524",
+      "title": "Foundation Rehabilitation",
+      "baseline_updated": "2026-07-17",
+      "baseline_status": "In progress",
+      "location": "19 Lisgar Street, Sudbury, Ontario",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/83524?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-22-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "84597",
+      "title": "Marmora Clean Energy Hub Project",
+      "baseline_updated": "2026-09-08",
+      "baseline_status": "In progress",
+      "location": "Municipality of Marmora and Lake, in Hastings County",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/84597?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-1-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90358",
+      "title": "98 Manitoba Street Environmental Remediation",
+      "baseline_updated": "2026-07-17",
+      "baseline_status": "In progress",
+      "location": "98 Manitoba Street, Bracebridge",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90358?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-16-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [
+          [
+            "C198",
+            "LC-356",
+            "Public Services and Procurement Canada — 98 Manitoba Street environmental remediation"
+          ]
+        ],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "82960",
+      "title": "Upper Beaver Gold Project",
+      "baseline_updated": "2026-07-03",
+      "baseline_status": "In progress",
+      "location": "19 kilometres (km) east of Kirkland Lake",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/82960?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-1-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [
+          [
+            "C178",
+            "LC-336",
+            "Upper Beaver Gold Project"
+          ]
+        ],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "90135",
+      "title": "Improve Austere Village Project - Canadian Forces Base Kingston",
+      "baseline_updated": "2026-01-07",
+      "baseline_status": "In progress",
+      "location": "Canadian Forces Base Kingston",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90135?culture=en-CA",
+      "prior_dossier": null,
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "DEFER_NONCIVILIAN_PRIORITY_REVIEW"
+    },
+    {
+      "assessment_id": "90664",
+      "title": "City of Kingston, New Public Boat Launch Installation on Colonel By Lake",
+      "baseline_updated": "2026-07-24",
+      "baseline_status": "In progress",
+      "location": "Rideau Canal National Historic Site of Canada",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90664?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-22-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": [
+          "LC-366",
+          "Cecil and Wilma Graham Park improvements"
+        ]
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "90629",
+      "title": "Pikangikum First Nation - Short Term Water and Wastewater Upgrades",
+      "baseline_updated": "2026-07-20",
+      "baseline_status": "In progress",
+      "location": "Pikangikum First Nation - Water",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90629?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-4-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [
+          [
+            "C182",
+            "LC-340",
+            "Pikangikum First Nation — Short-term water and wastewater upgrades"
+          ]
+        ],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "90734",
+      "title": "Parking Lot Repaving at Delivery Depot Etobicoke, ON",
+      "baseline_updated": "2026-09-01",
+      "baseline_status": "In progress",
+      "location": "145 The West Mall, Etobicoke, ON M9C2Y0",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90734?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-21-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90604",
+      "title": "DND New Gravel Parking Pad - 3701 Carling Avenue - Ottawa, Ontario",
+      "baseline_updated": "2026-07-16",
+      "baseline_status": "In progress",
+      "location": "Ottawa",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90604?culture=en-CA",
+      "prior_dossier": null,
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "DEFER_NONCIVILIAN_PRIORITY_REVIEW"
+    },
+    {
+      "assessment_id": "90416",
+      "title": "Stillwater Creek Floodplain Wetland Restoration – Moodie Drive, Ottawa",
+      "baseline_updated": "2026-04-29",
+      "baseline_status": "In progress",
+      "location": "Stillwater Creek Floodplain Wetland Restoration – Moodie Drive, Ottawa",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90416?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-16-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90677",
+      "title": "Hydro One Orléans Area Reinforcement",
+      "baseline_updated": "2026-07-31",
+      "baseline_status": "In progress",
+      "location": "Between Hydro One’s Hawthorne Transformer Station (TS) and Orléans TS in Ottawa",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90677?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-2-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [
+          [
+            "C048",
+            "Hydro One Orléans Area Reinforcement"
+          ]
+        ],
+        "manual_alias": null
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "90493",
+      "title": "Caldwell First Nation Phase 2 Subdivision Expansion",
+      "baseline_updated": "2026-05-25",
+      "baseline_status": "In progress",
+      "location": "Caldwell First Nation",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90493?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-14-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "MONITOR",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90493",
+      "retrieval": "DIRECT_OFFICIAL_PAGE_OR_DOCUMENT",
+      "release_record_id": null,
+      "latest_review": "Assessment in progress for serviced residential lots; prioritize infrastructure scope only; funding/award unverified."
+    },
+    {
+      "assessment_id": "88774",
+      "title": "Deep Geological Repository (DGR) for Canada's Used Nuclear Fuel Project",
+      "baseline_updated": "2026-07-07",
+      "baseline_status": "In progress",
+      "location": "43 km northwest of Ignace",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/88774?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-11-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [
+          [
+            "C062",
+            "Deep Geological Repository for Canada's Used Nuclear Fuel"
+          ]
+        ],
+        "manual_alias": null
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "90356",
+      "title": "City of Ottawa Eccolands Boat Launch Rehabilitation",
+      "baseline_updated": "2026-04-09",
+      "baseline_status": "In progress",
+      "location": "Rideau Canal National Historic Site of Canada",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90356?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-23-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": [
+          "LC-365",
+          "Eccolands Park boat launch rehabilitation"
+        ]
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "90615",
+      "title": "Parking Lot Repaving at Toronto Pearson International Airport",
+      "baseline_updated": "2026-07-07",
+      "baseline_status": "In progress",
+      "location": "Toronto Pearson International Airport",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90615?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-23-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90596",
+      "title": "Interior Fuel Storage",
+      "baseline_updated": "2026-07-02",
+      "baseline_status": "In progress",
+      "location": "Pukaskwa National Park of Canada",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90596?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-23-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90732",
+      "title": "Product Transfer Area and Storage Tank System Upgrades at 22 Wing",
+      "baseline_updated": "2026-08-31",
+      "baseline_status": "In progress",
+      "location": "22 Wing North Bay",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90732?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-15-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [
+          [
+            "C201",
+            "LC-359",
+            "Department of National Defence — Petroleum storage tank system upgrades"
+          ]
+        ],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "90413",
+      "title": "Pretty Channel Dams Stabilization",
+      "baseline_updated": "2026-04-28",
+      "baseline_status": "In progress",
+      "location": "Trent-Severn Waterway National Historic Site of Canada",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90413?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-13-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "MONITOR",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90413?culture=en-CA",
+      "retrieval": "INDEXED_OFFICIAL_DOCUMENT_OR_PAGE",
+      "release_record_id": null,
+      "latest_review": "Registry October 6 favourable determination; underlying document September 10. Current award/procurement remains unverified."
+    },
+    {
+      "assessment_id": "90388",
+      "title": "Construction of the Arctic Over-the-Horizon Radar (A-OTHR) Capability at 2225 15/16 Sideroad, Clearview Township, Ontario",
+      "baseline_updated": "2026-05-11",
+      "baseline_status": "In progress",
+      "location": "2225 15/16 Sideroad, Clearview Township, Ontario",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90388?culture=en-CA",
+      "prior_dossier": null,
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "DEFER_NONCIVILIAN_PRIORITY_REVIEW"
+    },
+    {
+      "assessment_id": "90759",
+      "title": "Parking Lot Repaving at LCD Ajax, ON",
+      "baseline_updated": "2026-09-10",
+      "baseline_status": "In progress",
+      "location": "265 Harwood Ave N, Ajax, ON L1Z 1L9",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90759?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-21-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90698",
+      "title": "Shoreline Protection - Whitby, Ontario",
+      "baseline_updated": "2026-08-12",
+      "baseline_status": "In progress",
+      "location": "Whitby, Ontario",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90698?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-14-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90305",
+      "title": "Expansion of Storage Courtyard - Warner Building",
+      "baseline_updated": "2026-04-09",
+      "baseline_status": "In progress",
+      "location": "Ottawa",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90305?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-33-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90191",
+      "title": "Carling Avenue Bridge Rehabilitation – Construction Staging on NCC Lands",
+      "baseline_updated": "2026-01-30",
+      "baseline_status": "In progress",
+      "location": "Carling Avenue Construction Staging on NCC Lands",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90191?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-16-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [
+          [
+            "C193",
+            "LC-351",
+            "City of Ottawa — Carling Avenue Bridge rehabilitation"
+          ]
+        ],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "90611",
+      "title": "Bearskin Lake First Nation - Micro Subdivision Development",
+      "baseline_updated": "2026-08-11",
+      "baseline_status": "In progress",
+      "location": "Bearskin Lake First Nation",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90611?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-16-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [
+          [
+            "C191",
+            "LC-349",
+            "Bearskin Lake First Nation — Micro subdivision development"
+          ]
+        ],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "90295",
+      "title": "Mississauga's of Scugog Island First Nation (MSIFN) - Microsubdivision Development",
+      "baseline_updated": "2026-03-16",
+      "baseline_status": "In progress",
+      "location": "Mississauga's of Scugog Island",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90295?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-17-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90451",
+      "title": "Collins Bay Institution – Fuel Storage Tank Replacements (4)",
+      "baseline_updated": "2026-05-07",
+      "baseline_status": "In progress",
+      "location": "Collins Bay Institution",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90451?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-8-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [
+          [
+            "C199",
+            "LC-357",
+            "Correctional Service Canada — Collins Bay Institution fuel storage tank replacements"
+          ]
+        ],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "90516",
+      "title": "Flowerpot Marl Bed Trail Restoration",
+      "baseline_updated": "2026-09-02",
+      "baseline_status": "In progress",
+      "location": "Fathom Five National Marine Park of Canada",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90516?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-21-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90417",
+      "title": "2026 Pavement Program Repair/Recap – CFB Kingston",
+      "baseline_updated": "2026-04-29",
+      "baseline_status": "In progress",
+      "location": "CFB Kingston",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90417?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-39-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90724",
+      "title": "T1Clean Heat Central Utility Plant Decarbonization Project – Geoexchange Test Boreholes",
+      "baseline_updated": "2026-08-25",
+      "baseline_status": "In progress",
+      "location": "Toronto Pearson International Airport",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90724?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-10-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "GROUPED_SOURCE_REVIEWED_RELEASE",
+      "batch": 1,
+      "source_rechecked": true,
+      "source_rechecked_url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90724",
+      "retrieval": "DIRECT_OFFICIAL_PAGE_OR_DOCUMENT",
+      "release_record_id": "lifecycle:LC-423",
+      "latest_review": "November 13 favourable determination for geothermal tests only."
+    },
+    {
+      "assessment_id": "90653",
+      "title": "MBQ Flood Impacted Property Rehabilitation",
+      "baseline_updated": "2026-07-20",
+      "baseline_status": "In progress",
+      "location": "Mohawks of the Bay of Quinte",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90653?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-22-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": [
+          "LC-370",
+          "MBQ flood-affected property rehabilitation"
+        ]
+      },
+      "disposition": "EXISTING_PROFILE_LINK_OR_ALIAS"
+    },
+    {
+      "assessment_id": "90645",
+      "title": "Radio Observatory – 5762 Akins Road",
+      "baseline_updated": "2026-08-25",
+      "baseline_status": "In progress",
+      "location": "5762 Akins Road",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90645?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-23-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "83002",
+      "title": "Chiller and Cooling Tower Replacement",
+      "baseline_updated": "2026-07-17",
+      "baseline_status": "In progress",
+      "location": "4905 Dufferin Street, Toronto, Ontario",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/83002?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-7-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90327",
+      "title": "Canadian Armed Forces Training Area (CAFTA) Winona Range and Training Area Upgrades",
+      "baseline_updated": "2026-04-02",
+      "baseline_status": "In progress",
+      "location": "656 Winston Road, Grimsby",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90327?culture=en-CA",
+      "prior_dossier": null,
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "DEFER_NONCIVILIAN_PRIORITY_REVIEW"
+    },
+    {
+      "assessment_id": "90311",
+      "title": "Fish Habitat, Ojibway Shores, Detroit River, Windsor, ON",
+      "baseline_updated": "2026-04-22",
+      "baseline_status": "In progress",
+      "location": "Windsor, Detroit River",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90311?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-17-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    },
+    {
+      "assessment_id": "90600",
+      "title": "Department of National Defence (DND) NORAD A-OTHR (Arctic Over the Horizon Radar) Project at Military Aeronautical Communications System (MACS) Point Petre",
+      "baseline_updated": "2026-08-25",
+      "baseline_status": "In progress",
+      "location": "275 Point Petre Road, Cherry Valley, Prince Edward County,",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90600?culture=en-CA",
+      "prior_dossier": null,
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "DEFER_NONCIVILIAN_PRIORITY_REVIEW"
+    },
+    {
+      "assessment_id": "90468",
+      "title": "Serpent River First Nation - Micro Subdivision Development",
+      "baseline_updated": "2026-06-12",
+      "baseline_status": "In progress",
+      "location": "Serpent River First Nation",
+      "baseline_source": "https://www.iaac-aeic.gc.ca/050/evaluations/proj/90468?culture=en-CA",
+      "prior_dossier": "research/iaac-priority-batch-17-2026-12-13.json",
+      "existing_link_evidence": {
+        "id_crosswalk": [],
+        "public_records": [],
+        "dossier_links": [],
+        "profile_updates": [],
+        "manual_alias": null
+      },
+      "disposition": "PENDING_COMMERCIAL_IDENTITY_REVIEW"
+    }
+  ]
+}

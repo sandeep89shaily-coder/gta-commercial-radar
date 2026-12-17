@@ -756,6 +756,48 @@
       "kind": "new",
       "published_at": "2026-12-16T19:46:30.044Z",
       "summary": "City planning file 26 183202 STE 10 OZ and developer timeline identify the 37-storey Toronto Carpet Factory mixed-use proposal, with 263 residential units, 168 hotel suites and retained commercial space. Consultation listed December 3. Planning approval, construction timing and purchasing packages are not established."
+    },
+    {
+      "project_id": "LC-423",
+      "record_id": "lifecycle:LC-423",
+      "kind": "new",
+      "published_at": "2026-12-17T00:39:43.588821+00:00",
+      "summary": "Terminal modernization and phased infrastructure work; environmental decisions vary by subproject. No open supplier package verified; parent program grouped to avoid duplicate counts and budget aggregation."
+    },
+    {
+      "project_id": "LC-424",
+      "record_id": "lifecycle:LC-424",
+      "kind": "new",
+      "published_at": "2026-12-17T00:39:43.588821+00:00",
+      "summary": "Cooling equipment renewal under assessment and package tracking. No open package or award verified; historical solicitation and post-bid reporting must not be represented as current buying."
+    },
+    {
+      "project_id": "LC-425",
+      "record_id": "lifecycle:LC-425",
+      "kind": "new",
+      "published_at": "2026-12-17T00:39:43.588821+00:00",
+      "summary": "Proposed redevelopment; NCC determination and construction progress unverified. No construction contractor, market package, funding total or March 2027 achievement verified."
+    },
+    {
+      "project_id": "LC-426",
+      "record_id": "lifecycle:LC-426",
+      "kind": "new",
+      "published_at": "2026-12-17T00:39:43.588821+00:00",
+      "summary": "Construction underway; design and construction firms identified. Owner-reported project value, not accessible supplier spend. No remaining open trade package independently verified."
+    },
+    {
+      "project_id": "LC-427",
+      "record_id": "lifecycle:LC-427",
+      "kind": "new",
+      "published_at": "2026-12-17T00:39:43.588821+00:00",
+      "summary": "Planning; federal impact assessment required. No construction award, new tender or open supplier package verified; indexed official source used where direct page retrieval failed."
+    },
+    {
+      "project_id": "LC-428",
+      "record_id": "lifecycle:LC-428",
+      "kind": "new",
+      "published_at": "2026-12-17T00:39:43.588821+00:00",
+      "summary": "New distribution station planning and approvals; owner targets end-2028 service. No confirmed approval, award, transformer purchase order or open tender verified."
     }
   ]
 }
