@@ -1,0 +1,509 @@
+{
+  "as_of": "2026-12-17",
+  "scope": "First 25-project exhaustive investigation batch",
+  "started_count": 25,
+  "completed_count": 0,
+  "notes": "Investigation opened for every queued identity. Five have new primary-source findings and two have prior research; other records require source discovery. No claim of completion, contact verification or public publication.",
+  "records": [
+    {
+      "id": "LC-032",
+      "name": "Future Steel Buildings",
+      "location": "Ontario",
+      "industry": "Building products and HVAC",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [],
+      "previous_research_file": null,
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-038",
+      "name": "Metelix Products",
+      "location": "Ontario",
+      "industry": "Industrial and steel manufacturing",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [],
+      "previous_research_file": null,
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-046",
+      "name": "Max Aicher",
+      "location": "Ontario",
+      "industry": "Industrial and steel manufacturing",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [],
+      "previous_research_file": null,
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-049",
+      "name": "Canadian Metal Buildings",
+      "location": "Ontario",
+      "industry": "Building products and HVAC",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [],
+      "previous_research_file": null,
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-050",
+      "name": "Superior Radiant Products",
+      "location": "Ontario",
+      "industry": "Building products and HVAC",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [],
+      "previous_research_file": null,
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-054",
+      "name": "Rawcology",
+      "location": "Etobicoke / Niagara partner",
+      "industry": "Food and beverage manufacturing",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [],
+      "previous_research_file": null,
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-062",
+      "name": "Blade Air",
+      "location": "Scarborough / North York",
+      "industry": "Building products and HVAC",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [],
+      "previous_research_file": null,
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-073",
+      "name": "VueReal",
+      "location": "Waterloo",
+      "industry": "Electronics and technology",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [],
+      "previous_research_file": "editorial/industry-investigation/2026-12-17-primary-source-findings-01.json",
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-075",
+      "name": "Trylon TSF",
+      "location": "Elmira",
+      "industry": "Industrial equipment and machinery",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [],
+      "previous_research_file": null,
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-076",
+      "name": "Walters Inc.",
+      "location": "Princeton; Hamilton headquarters",
+      "industry": "Industrial and steel manufacturing",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [],
+      "previous_research_file": "editorial/industry-investigation/2026-12-17-primary-source-findings-01.json",
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-078",
+      "name": "SLACAN Industries",
+      "location": "Brantford",
+      "industry": "Industrial and steel manufacturing",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [],
+      "previous_research_file": null,
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-083",
+      "name": "CMI Heavy Industries",
+      "location": "Stevensville",
+      "industry": "Industrial and steel manufacturing",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [],
+      "previous_research_file": null,
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-086",
+      "name": "Valbruna ASW",
+      "location": "Welland",
+      "industry": "Industrial and steel manufacturing",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [],
+      "previous_research_file": null,
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-092",
+      "name": "Koolatron",
+      "location": "Brantford",
+      "industry": "Consumer products manufacturing",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [],
+      "previous_research_file": null,
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-093",
+      "name": "EnerQuest",
+      "location": "Harrow",
+      "industry": "Industrial equipment and machinery",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [],
+      "previous_research_file": null,
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-097",
+      "name": "Siemens Canada",
+      "location": "Oakville",
+      "industry": "Electronics and technology",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [],
+      "previous_research_file": null,
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-099",
+      "name": "Coca-Cola Canada Bottling",
+      "location": "Brampton",
+      "industry": "Food and beverage manufacturing",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [],
+      "previous_research_file": null,
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-100",
+      "name": "Ferrero",
+      "location": "Brantford",
+      "industry": "Food and beverage manufacturing",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [
+        {
+          "finding": "Ontario confirmed Ferrero CAD 445 million Brantford expansion, 500 jobs, April 11 2025; current procurement status not established.",
+          "url": "https://www.investinontario.com/press-release/ferrero-invests-445-million-ontario-with-global-expansion"
+        }
+      ],
+      "previous_research_file": null,
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-102",
+      "name": "North York General Hospital inpatient redevelopment",
+      "location": "Toronto",
+      "industry": "Healthcare infrastructure",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [
+        {
+          "finding": "North York General announced EllisDon + Parkin selected for design Dec 1 2026; 317 rooms and ~100 net new beds; construction procurement packages not verified.",
+          "url": "https://www.nygh.on.ca/news/team-selected-to-design-of-nygs-new-patient-care-tower/"
+        }
+      ],
+      "previous_research_file": null,
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-103",
+      "name": "Oak Valley Health Uxbridge redevelopment",
+      "location": "Uxbridge",
+      "industry": "Healthcare infrastructure",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [
+        {
+          "finding": "Infrastructure Ontario November 2026 market update lists Uxbridge redevelopment active procurement, estimated design/construction below CAD 200 million and contract execution projected Q1 2027; latest status requires verification.",
+          "url": "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+        }
+      ],
+      "previous_research_file": null,
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-104",
+      "name": "Windsor Fancsy Family Hospital contract 1 diagnostic/treatment",
+      "location": "Windsor",
+      "industry": "Healthcare and life sciences",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [
+        {
+          "finding": "Infrastructure Ontario November 2026 market update lists Windsor hospital contract 1 active procurement, design/construction estimate above CAD 2 billion, contract execution projected Q4 2027.",
+          "url": "https://www.infrastructureontario.ca/4ab82d/contentassets/385cebda9dab4236af3512816bb73410/market-update-november-2026.pdf"
+        }
+      ],
+      "previous_research_file": null,
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-105",
+      "name": "Runnymede Caledon Recovery Centre",
+      "location": "Caledon",
+      "industry": "Healthcare infrastructure",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [],
+      "previous_research_file": null,
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-106",
+      "name": "Runnymede Toronto ambulatory centre",
+      "location": "Toronto",
+      "industry": "Healthcare infrastructure",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [],
+      "previous_research_file": null,
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-107",
+      "name": "OPP modernization phase 3 part 1",
+      "location": "Various",
+      "industry": "Public safety and government infrastructure",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [
+        {
+          "finding": "Infrastructure Ontario announced Dec 10 2026 RFP closure for 11 detachments and one headquarters; three shortlisted teams; preferred bidder expected spring 2027. No open prime RFP implied.",
+          "url": "https://www-prod.infrastructureontario.ca/en/news-and-media/news/opp-modernization-phase-3/request-for-proposals-closed-for-ontario-provincial-police-modernization-phase-3-part-1/"
+        }
+      ],
+      "previous_research_file": null,
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    },
+    {
+      "id": "LC-108",
+      "name": "MECP–MLITSD science facility",
+      "location": "Oakville",
+      "industry": "Public safety and government infrastructure",
+      "status": "investigation_open",
+      "research_started": "2026-12-17",
+      "primary_source_findings": [],
+      "previous_research_file": null,
+      "remaining_checks": [
+        "primary-source project confirmation",
+        "current stage and timeline",
+        "scope and estimated spend if disclosed",
+        "buyer/developer and contact verification",
+        "trade and supplier opportunity mapping",
+        "source URLs and evidence date"
+      ],
+      "completion_status": "not complete"
+    }
+  ]
+}
