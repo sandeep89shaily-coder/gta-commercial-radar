@@ -1505,5 +1505,82 @@
     "path": "detailed-projects/c237.html",
     "markdown": "Research reviewed December 17, 2026. Linked identity: LC-516. Municipal status is from the December 16 source-reviewed record; new organization research does not establish a new project milestone or open order.\n\n## Project and stage\nMississauga permit BP 3ALT 26-2377 at 7456 Tranmere Drive covers reinforced concrete flooring for crane installation, office modifications and an exterior door over 305 m². Municipal issue date August 18, 2026; issuance checked December 16. The permit estimate of CAD 521,210 is not a verified award, actual cost or remaining procurement. Work start and completion unconfirmed.\n## Organization and commercial qualification\nThe permit names High Strength Plates & Profiles Inc. Its official site confirms steel processing capabilities and a Mississauga location at 7464 Tranmere Drive, a different street number. Verify whether the permitted space is occupied or owned by HSPP and whether the project is managed from the listed office. Overhead crane, electrical feed, controls, concrete installation and inspection are legitimate qualification categories arising from the stated permit; crane capacity, supplier, commissioning date and package status remain unknown. Do not offer a crane as if no supplier has been appointed.\n## Contacts and next step\nHSPP Mississauga 905-673-5770 or 1-800-387-4981; official contact form below. Request the maintenance/facilities or project engineering contact and confirm the site address. The Mississauga Board of Trade lists Margaret-Anne MacLeod as a general company contact, not a purchasing decision-maker. Check permit inspection and whether crane installation is contracted before making a sales approach.\n\n## Original evidence\n- https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Issued_Building_Permits/FeatureServer/0/query?where=BP_NO+%3D+%27BP+3ALT+26-2377%27&outFields=%2A&returnGeometry=false&f=json\n- https://highstrengthplates.com/contact-us/\n- https://highstrengthplates.com/\n- https://mbot.com/membership/member-directory/high-strength-plates-and-profiles-inc/",
     "published_on": "2026-12-17"
+  },
+  {
+    "id": "C238",
+    "lc_id": "LC-018",
+    "record_id": "lifecycle:LC-018",
+    "title": "Electra Battery Materials — cobalt refinery construction and commissioning",
+    "sector": "Critical minerals",
+    "summary": "Commissioning is approaching; several equipment and construction packages are already assigned. Qualify remaining commissioning and integration scope rather than rebidding awarded work.",
+    "path": "detailed-projects/c238.html",
+    "markdown": "Research reviewed December 17, 2026. Linked lifecycle identity: LC-018. No open supplier package is confirmed unless explicitly stated.\n\n## Verified project stage and contractors\nElectra Battery Materials' December 16 update describes construction progressing at its Temiskaming Shores refinery: WB Melback solvent extraction equipment, tank and rack installation approximately 90%; Metso alignment approximately 90%; Kilmarnock existing-refinery foundation work approximately 30%; Pro Pipe crystallizer work approximately 90%. FRP Systems is fabricating and supplying FRP components with deliveries expected January 2027; a separate FRP valve award is reported. Piping was expected by late December. The company targets mechanical completion Q2 2027 and commissioning/production in the second half of 2027; these are targets rather than guaranteed dates.\n## Purchasing qualification\nThe owner is evaluating commissioning proposals already received; this is not a confirmed open invitation. Approach for qualification of commissioning support, instrumentation calibration, electrical integration, process testing and maintenance readiness only after confirming residual responsibilities and vendor qualification. Existing named contractors are not open orders.\n## Contact route\nGarzon Duenas, named general manager in the October 5 announcement, leads commissioning and operations. Use the company's corporate contact channel to request the project procurement or commissioning team; direct purchasing authority and remaining packages are not established.\n## Original evidence\n- https://www.electrabmc.com/news-releases/news/electra-provides-refinery-construction-update-targets--production-in-2027\n- https://electrabmc.com/_resources/news/nr-20261216.pdf\n- https://www.electrabmc.com/news-releases/news/electra-appoints-general-manager-to-lead-cobalt-refinery-commissioning-and-operations",
+    "published_on": "2026-12-17"
+  },
+  {
+    "id": "C239",
+    "lc_id": "LC-407",
+    "record_id": "invest-ontario:sonele-markham-expansion",
+    "title": "Sonele — Markham ultrasound manufacturing expansion",
+    "sector": "Medical devices",
+    "summary": "Ontario reports an approximately $97 million expansion and 95 anticipated jobs; company engineering and facilities referral is the practical next step.",
+    "path": "detailed-projects/c239.html",
+    "markdown": "Research reviewed December 17, 2026. Linked lifecycle identity: LC-407. No open supplier package is confirmed unless explicitly stated.\n\n## Project and owner\nOntario's announcement identifies Sonele's Markham expansion for advanced ultrasound and medical-device manufacturing, approximately CAD 97 million total investment and 95 new jobs. Provincial support of up to CAD 6 million is part of the announced investment context, not an amount to add to the total. The company identifies Chris Karshafian as president and CEO. The existing company contact at 2751 John Street is not independently confirmed as the complete expansion footprint.\n## Purchasing qualification\nManufacturing scale-up supports qualification for test and validation equipment, controlled-environment services, production automation, electrical/mechanical capacity and quality-system integration. These are potential categories, not confirmed orders. The announcement does not identify awarded construction contractors, equipment specifications, an open tender or an installation schedule.\n## Contact route\nSonele, 2751 John Street, Markham; 905-752-8886; info@sonele.com and sales@sonele.com. Ask for project engineering, manufacturing operations or facilities procurement. Confirm site, timeline, vendor approvals and regulated manufacturing requirements before quoting.\n## Original evidence\n- https://news.ontario.ca/en/release/1008414/ontario-welcomes-soneles-nearly-97-million-manufacturing-investment-in-markham\n- https://sonele.com/contact-us/",
+    "published_on": "2026-12-17"
+  },
+  {
+    "id": "C240",
+    "lc_id": "LC-411",
+    "record_id": "linamar:2026-12-15-myant-partnership",
+    "title": "Linamar — Myant manufacturing partnership",
+    "sector": "Advanced manufacturing",
+    "summary": "A strategic manufacturing partnership is verified; the manufacturing location, capital budget and supplier packages have not been disclosed.",
+    "path": "detailed-projects/c240.html",
+    "markdown": "Research reviewed December 17, 2026. Linked lifecycle identity: LC-411. No open supplier package is confirmed unless explicitly stated.\n\n## Project and commercial stage\nLinamar's December 15 announcement confirms a strategic minority investment and global manufacturing partnership with Myant in textile computing and medical technology. The announcement originates in Guelph but does not establish a specific new Guelph production facility. No project-level capital cost, installation site or start date is disclosed.\n## Purchasing qualification\nRelevant capabilities could include process automation, tooling, electronic integration, test fixtures, manufacturing quality and scale-up services. No particular machine, construction package or RFQ has been confirmed. Seek the relevant program or commodity manager and clarify manufacturing site and make-versus-buy requirements before allocating sales resources.\n## Contact route\nLinamar's public supplier portal describes qualification, potential assessment and confidentiality arrangements. This is a general supplier route, not an invitation for a Myant-specific bid. Linamar and Myant are the named commercial parties; no individual buyer is disclosed.\n## Original evidence\n- https://www.linamar.com/news/linamar-accelerates-medtech-strategy-with-myant-investment-and-global-manufacturing-partnership/\n- https://www.linamar.com/suppliers/",
+    "published_on": "2026-12-17"
+  },
+  {
+    "id": "C241",
+    "lc_id": "LC-422",
+    "record_id": "toronto-planning:26-183202-ste-10-oz",
+    "title": "Toronto Carpet Factory — mixed-use redevelopment",
+    "sector": "Commercial construction",
+    "summary": "37-storey proposal with 263 residential units and 168 hotel rooms; planning-stage lead, not an issued construction contract.",
+    "path": "detailed-projects/c241.html",
+    "markdown": "Research reviewed December 17, 2026. Linked lifecycle identity: LC-422. No open supplier package is confirmed unless explicitly stated.\n\n## Planning evidence and stakeholders\nHullmark's project page and Toronto municipal notice document a proposal at the Toronto Carpet Factory, 1187 King Street West, including a 37-storey mixed-use building with 263 residential units and 168 hotel rooms and replacement of the three-storey structure at 100 Liberty Street. The municipal file is 26 183202 STE 10 OZ; an application and December 3 community meeting are documented. Bousfields is identified in municipal correspondence as planning consultant for Hullmark. Rezoning evidence is not an issued construction permit.\n## Purchasing qualification\nFuture work may include demolition, heritage-sensitive construction, structural systems, building mechanical and electrical infrastructure, vertical transport and hotel fit-out. No approved contractor, equipment schedules, construction award or tender deadline established. Priority is relationship development and monitoring approval milestones.\n## Contact route\nToronto planning contact George Pantazis, 416-392-3566, George.Pantazis@toronto.ca, for application status only. Hullmark project website is the developer referral route; request development/project management. Legal title and buyer authority have not been confirmed.\n## Original evidence\n- https://hullmark.ca/properties/toronto-carpet-factory-development\n- https://secure.toronto.ca/nm/api/individual/notice/7718.do\n- https://www.toronto.ca/legdocs/mmis/2026/te/comm/communicationfile-211916.pdf#page=6",
+    "published_on": "2026-12-17"
+  },
+  {
+    "id": "C242",
+    "lc_id": "LC-386",
+    "record_id": "lifecycle:LC-386",
+    "title": "Burlington — 3110 South Service Road data centre",
+    "sector": "Data centres",
+    "summary": "Conditional site-plan approval for a 20 MW design-load data centre; utility, mechanical and civil design evidence, but packages not verified open.",
+    "path": "detailed-projects/c242.html",
+    "markdown": "Research reviewed December 17, 2026. Linked lifecycle identity: LC-386. No open supplier package is confirmed unless explicitly stated.\n\n## Project and stage\nBurlington's project page documents a data centre at 3110 South Service Road with 5,163 square metres of floor area and stated 20 MW design load. Conditional site plan approval was issued October 19; conditions remain before permits. The legal owner and ultimate operator are not established by this review.\n## Equipment and purchasing qualification\nThe June 10 Trafalgar Engineering servicing submission depicts domestic and fire-water connections, backflow provision, a mechanical room, generator and transformer. The 100 mm service and drawings are planning-design evidence, not final procurement specifications. Qualify electrical distribution, cooling systems, controls, civil servicing and fire protection through the project team once design responsibilities and construction status are confirmed. No open RFQ or award established.\n## Contact route\nApplicant representative Powell Planning: Carly Murphy, 819-743-6274, carly@powellplanning.ca; Aimee Powell, 647-828-2467, aimee@powellplanning.ca. These are planning contacts, not purchasing officers; request referral to the owner, design or construction team.\n## Original evidence\n- https://www.burlington.ca/news-and-notices/posts/current-development-projects/3110-south-service-rd/\n- https://www.burlington.ca/media/exyfnrlt/fsswm-2026-06-10.pdf#page=74",
+    "published_on": "2026-12-17"
+  },
+  {
+    "id": "C243",
+    "lc_id": "LC-387",
+    "record_id": "lifecycle:LC-387",
+    "title": "Dream Summit Industrial — 4495 North Service Road",
+    "sector": "Industrial property",
+    "summary": "Two proposed industrial buildings are in zoning review; planning consultants are identified, while tender status remains unconfirmed.",
+    "path": "detailed-projects/c243.html",
+    "markdown": "Research reviewed December 17, 2026. Linked lifecycle identity: LC-387. No open supplier package is confirmed unless explicitly stated.\n\n## Project and stage\nBurlington identifies Dream Summit Industrial's 4495 North Service Road proposal, zoning file 520-15/26 under review. Two one-storey industrial buildings with office components are proposed. September 28 submissions include architectural, servicing, environmental and geotechnical material. This is an application stage, not construction authorization.\n## Purchasing qualification\nMonitor civil servicing, earthwork, foundations, steel/structure, industrial envelope, power distribution, HVAC, sprinkler and office fit-out requirements. These categories follow the proposed buildings, but specific system capacities, tenant fit-out requirements, contractors and orders are unconfirmed. Obtain current design coordination and tender status before approaching with a quote.\n## Contact route\nPlanning consultant MHBC: Katherine Rauscher, 905-639-8686 ext. 234, krauscher@mhbcplan.com. City planner Jaclyn Schneider, 905-335-7777 ext. 7824, jaclyn.schneider@burlington.ca, for file status. Ask consultant for owner-side development manager or construction referral; neither listed planner is a confirmed buyer.\n## Original evidence\n- https://www.burlington.ca/news-and-notices/posts/current-development-projects/4495-north-service-rd-dream-summit-industrial/",
+    "published_on": "2026-12-17"
+  },
+  {
+    "id": "C244",
+    "lc_id": "LC-490",
+    "record_id": "lifecycle:LC-490",
+    "title": "Telehouse — 905 King Street West data-centre infrastructure",
+    "sector": "Data centres",
+    "summary": "Existing data-centre operation is identified; a municipal infrastructure-change signal warrants targeted qualification, not an assumed equipment order.",
+    "path": "detailed-projects/c244.html",
+    "markdown": "Research reviewed December 17, 2026. Linked lifecycle identity: LC-490. No open supplier package is confirmed unless explicitly stated.\n\n## Site and project evidence\nThe collector identifies municipal permit root 26 234415 at 905 King Street West; the existing register identifies LC-490 as a cooling and power infrastructure upgrade. Telehouse's official site confirms it operates a data centre at this address. That does not establish the legal owner, permitting applicant, or buyer of the proposed works. The municipal examiner-status change is a lead, not a permit approval or construction award.\n## Purchasing qualification\nExisting cooling infrastructure is documented by Telehouse; do not mistake existing installed equipment for new purchases. Potential new requirements in cooling, power, controls and commissioning should be qualified with the facilities engineering team against the permit and scope. No confirmed open package, order value or final project schedule.\n## Contact route\nUse Telehouse's official location/contact page and request an introduction to site facilities engineering or procurement. Confirm whether the municipal work belongs to Telehouse and whether it is already assigned.\n## Original evidence\n- https://www.telehouse.ca/data-centres/905-king-street-west-toronto/\n- https://open.toronto.ca/dataset/building-permits-active-permits/",
+    "published_on": "2026-12-17"
   }
 ]
