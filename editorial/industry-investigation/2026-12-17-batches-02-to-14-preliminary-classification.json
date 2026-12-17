@@ -1,0 +1,4349 @@
+{
+  "as_of": "2026-12-17",
+  "source_backlog": "editorial/daily-reconciliation/2026-12-17-uninvestigated-backlog.json",
+  "scope": "Remaining 310 backlog records after batch 1",
+  "total_records": 310,
+  "method": "Conservative keyword triage of existing project names only; ambiguous or nonmatching names deliberately left unverified. Industry tags are NOT source-verified and do NOT count as investigations.",
+  "records": [
+    {
+      "id": "LC-027",
+      "name": "SinaLite",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-027"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-028",
+      "name": "Pulp Moulded Products",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-028"
+      ],
+      "industry": "Packaging, plastics and materials",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-029",
+      "name": "Maxxit Systems",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-029"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-030",
+      "name": "APS Metal Industries",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-030"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-031",
+      "name": "ICON Digital Productions",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-031"
+      ],
+      "industry": "Technology and electronics",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-032",
+      "name": "Future Steel Buildings",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-032"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-033",
+      "name": "Rapid Aid",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-033"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-034",
+      "name": "Brannon Steel",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-034"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-035",
+      "name": "Sierra Custom Foods",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-035"
+      ],
+      "industry": "Food and agriculture",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-036",
+      "name": "Dascan Industrial Controls",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-036"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-037",
+      "name": "Feature Foods",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-037"
+      ],
+      "industry": "Food and agriculture",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-038",
+      "name": "Metelix Products",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-038"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-039",
+      "name": "Technical Steel",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-039"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-040",
+      "name": "Canada Smoked Fish",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-040"
+      ],
+      "industry": "Food and agriculture",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-041",
+      "name": "Scapa Tapes",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-041"
+      ],
+      "industry": "Packaging, plastics and materials",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-042",
+      "name": "Continental Conveyor",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-042"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-043",
+      "name": "Soluroc Cobourg",
+      "location": "Cobourg",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-043"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-044",
+      "name": "Grayler Metals",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-044"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-045",
+      "name": "Kawartha Metals",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-045"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-046",
+      "name": "Max Aicher",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-046"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-047",
+      "name": "Whitebird / Moyy",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-047"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-048",
+      "name": "Hooper Welding",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-048"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-049",
+      "name": "Canadian Metal Buildings",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-049"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-050",
+      "name": "Superior Radiant Products",
+      "location": "Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-050"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-051",
+      "name": "Brentwood Classics",
+      "location": "Concord, Vaughan",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-051"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 2
+    },
+    {
+      "id": "LC-052",
+      "name": "Niko Apparel Systems",
+      "location": "Hamilton",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-052"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-053",
+      "name": "Dieform Automation",
+      "location": "Mississauga",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-053"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-054",
+      "name": "Rawcology",
+      "location": "Etobicoke / Niagara partner",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-054"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-055",
+      "name": "Fowler Metal Industries",
+      "location": "Burford",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-055"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-056",
+      "name": "Ranfar Steel",
+      "location": "Courtice",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-056"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-057",
+      "name": "Qualified Metal Fabricators",
+      "location": "Etobicoke",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-057"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-058",
+      "name": "Canada Steel Corporation",
+      "location": "Brantford",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-058"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-059",
+      "name": "MAS Precision Parts",
+      "location": "Woodbridge, Vaughan",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-059"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-060",
+      "name": "Ricci Food Group",
+      "location": "Etobicoke",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-060"
+      ],
+      "industry": "Food and agriculture",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-061",
+      "name": "Bock North America",
+      "location": "Cambridge",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-061"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-062",
+      "name": "Blade Air",
+      "location": "Scarborough / North York",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-062"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-063",
+      "name": "Merit Precision",
+      "location": "Peterborough",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-063"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-064",
+      "name": "Benmet Steel & Metal",
+      "location": "Guelph",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-064"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-065",
+      "name": "Cello Products",
+      "location": "Cambridge",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-065"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-066",
+      "name": "CABN",
+      "location": "Brockville",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-066"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-067",
+      "name": "Emtek Processed Alloys",
+      "location": "Cambridge",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-067"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-068",
+      "name": "Automation Design and Installation",
+      "location": "Stoney Creek",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-068"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-069",
+      "name": "Armour Alloys",
+      "location": "Cambridge",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-069"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-070",
+      "name": "Promart Industrial Products",
+      "location": "Sarnia",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-070"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-071",
+      "name": "FELLFAB",
+      "location": "Hamilton",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-071"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-072",
+      "name": "Biederman Enterprises",
+      "location": "Dundas",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-072"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-073",
+      "name": "VueReal",
+      "location": "Waterloo",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-073"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-074",
+      "name": "Navitas Vehicle Systems",
+      "location": "Waterloo",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-074"
+      ],
+      "industry": "Automotive and mobility",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-075",
+      "name": "Trylon TSF",
+      "location": "Elmira",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-075"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-076",
+      "name": "Walters Inc.",
+      "location": "Princeton; Hamilton headquarters",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-076"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 3
+    },
+    {
+      "id": "LC-077",
+      "name": "Corwin Metal Products",
+      "location": "North York",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-077"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-078",
+      "name": "SLACAN Industries",
+      "location": "Brantford",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-078"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-079",
+      "name": "XLTool",
+      "location": "Kitchener",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-079"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-080",
+      "name": "NV Piping Systems",
+      "location": "Cambridge",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-080"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-081",
+      "name": "Canada Perforating",
+      "location": "Fort Erie",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-081"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-082",
+      "name": "Bernie McGlynn Lumber",
+      "location": "Mildmay",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-082"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-083",
+      "name": "CMI Heavy Industries",
+      "location": "Stevensville",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-083"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-084",
+      "name": "VTR Feeder Solutions",
+      "location": "Grimsby",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-084"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-085",
+      "name": "AlumaPower",
+      "location": "Sarnia",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-085"
+      ],
+      "industry": "Energy and utilities",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-086",
+      "name": "Valbruna ASW",
+      "location": "Welland",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-086"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-087",
+      "name": "Accuenergy Canada",
+      "location": "Toronto",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-087"
+      ],
+      "industry": "Energy and utilities",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-088",
+      "name": "Canadian Strategic Missions",
+      "location": "Waterloo",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-088"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-089",
+      "name": "Ostia Sciences",
+      "location": "Toronto",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-089"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-090",
+      "name": "A. Berger",
+      "location": "Brampton",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-090"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-091",
+      "name": "Eclipse Automation",
+      "location": "Cambridge",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-091"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-092",
+      "name": "Koolatron",
+      "location": "Brantford",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-092"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-093",
+      "name": "EnerQuest",
+      "location": "Harrow",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-093"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-094",
+      "name": "Mariposa Dairy",
+      "location": "Lindsay",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-094"
+      ],
+      "industry": "Food and agriculture",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-095",
+      "name": "Ascension Automation Solutions",
+      "location": "Cambridge",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-095"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-096",
+      "name": "Daiken",
+      "location": "Huntsville",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-096"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-097",
+      "name": "Siemens Canada",
+      "location": "Oakville",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-097"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-098",
+      "name": "Hammond Manufacturing",
+      "location": "Fergus and Guelph",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-098"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-099",
+      "name": "Coca-Cola Canada Bottling",
+      "location": "Brampton",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-099"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-100",
+      "name": "Ferrero",
+      "location": "Brantford",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-100"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-101",
+      "name": "Yonge North Subway Extension – stations, rail and systems",
+      "location": "Toronto/York",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-101"
+      ],
+      "industry": "Logistics and transportation",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 4
+    },
+    {
+      "id": "LC-102",
+      "name": "North York General Hospital inpatient redevelopment",
+      "location": "Toronto",
+      "origin": "original_register",
+      "public_record_ids": [
+        "infrastructure-ontario:north-york-general-patient-care-tower-selection"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-103",
+      "name": "Oak Valley Health Uxbridge redevelopment",
+      "location": "Uxbridge",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-103"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-104",
+      "name": "Windsor Fancsy Family Hospital contract 1 diagnostic/treatment",
+      "location": "Windsor",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-104"
+      ],
+      "industry": "Healthcare and life sciences",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-105",
+      "name": "Runnymede Caledon Recovery Centre",
+      "location": "Caledon",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-105"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-106",
+      "name": "Runnymede Toronto ambulatory centre",
+      "location": "Toronto",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-106"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-107",
+      "name": "OPP modernization phase 3 part 1",
+      "location": "Various",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-107"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-108",
+      "name": "MECP–MLITSD science facility",
+      "location": "Oakville",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-108"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-109",
+      "name": "Brockville/St. Lawrence Valley correctional complex",
+      "location": "Elizabethtown-Kitley",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-109"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-110",
+      "name": "OPP detachment and Ontario Place administration/maintenance complex",
+      "location": "Toronto",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-110"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-111",
+      "name": "Windsor Fancsy Family Hospital contract 2 inpatient tower",
+      "location": "Windsor",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-111"
+      ],
+      "industry": "Healthcare and life sciences",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-112",
+      "name": "Collingwood General and Marine Hospital",
+      "location": "Collingwood",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-112"
+      ],
+      "industry": "Healthcare and life sciences",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-113",
+      "name": "SickKids Project Horizon ambulatory care tower",
+      "location": "Toronto",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-113"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-114",
+      "name": "Juravinski Hospital redevelopment",
+      "location": "Hamilton",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-114"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-115",
+      "name": "Muskoka Algonquin Healthcare redevelopment",
+      "location": "Bracebridge/Huntsville",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-115"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-116",
+      "name": "Unity Health Toronto St. Joseph's redevelopment",
+      "location": "Toronto",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-116"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-117",
+      "name": "Scarborough Birchmount redevelopment phase 1A",
+      "location": "Toronto",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-117"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-118",
+      "name": "Lakeridge broader redevelopment",
+      "location": "TBD",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-118"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-119",
+      "name": "OPP modernization phase 3 part 2",
+      "location": "Various",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-119"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-120",
+      "name": "Eastern Ontario correctional complex",
+      "location": "Kemptville",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-120"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-121",
+      "name": "St. Thomas OPP complex",
+      "location": "St. Thomas",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-121"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-122",
+      "name": "Eglinton Crosstown West airport extension",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-122"
+      ],
+      "industry": "Logistics and transportation",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-123",
+      "name": "Hamilton LRT stops, rail and systems",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-123"
+      ],
+      "industry": "Logistics and transportation",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-124",
+      "name": "Line 4 Sheppard East extension",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-124"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-125",
+      "name": "Brant Community Healthcare redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-125"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-126",
+      "name": "Hotel Dieu Shaver",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-126"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 5
+    },
+    {
+      "id": "LC-127",
+      "name": "Kingston General Hospital redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-127"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-128",
+      "name": "Lake of the Woods District Hospital redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-128"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-129",
+      "name": "Lansdowne Children's Treatment Centre redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-129"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-130",
+      "name": "Orillia Soldiers' Memorial Hospital redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-130"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-131",
+      "name": "Royal Victoria Health Centre phase 1",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-131"
+      ],
+      "industry": "Healthcare and life sciences",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-132",
+      "name": "Southlake Regional Health Sciences phase 1",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-132"
+      ],
+      "industry": "Healthcare and life sciences",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-133",
+      "name": "Sunnybrook critical care tower",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-133"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-134",
+      "name": "SickKids Project Horizon critical care tower",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-134"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-135",
+      "name": "UHN proton beam therapy facility",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-135"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-136",
+      "name": "Waterloo Regional Health Network redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-136"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-137",
+      "name": "William Osler radiation oncology",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-137"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-138",
+      "name": "New Halton Region Courthouse",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-138"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-139",
+      "name": "Ontario emergency preparedness and response headquarters",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-139"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-140",
+      "name": "OPP Academy",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-140"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-141",
+      "name": "Ontario Police College",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-141"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-142",
+      "name": "Trillium Mississauga Peter Gilgan and Shah Family hospitals",
+      "location": "Mississauga",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-142"
+      ],
+      "industry": "Healthcare and life sciences",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-143",
+      "name": "Trillium Gilgan Family Queensway Health Centre",
+      "location": "Toronto",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-143"
+      ],
+      "industry": "Healthcare and life sciences",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-144",
+      "name": "Lakeridge Bowmanville Hospital",
+      "location": "Bowmanville",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-144"
+      ],
+      "industry": "Healthcare and life sciences",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-145",
+      "name": "Ontario Place landscape and public realm",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-145"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-146",
+      "name": "Ottawa Hospital Civic campus redevelopment",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-146"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-147",
+      "name": "Quinte Detention Centre",
+      "location": "Ontario (exact site to verify)",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-147"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-148",
+      "name": "Chatsworth Solar Project",
+      "location": "Chatsworth",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-148"
+      ],
+      "industry": "Energy and utilities",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-149",
+      "name": "CarbonFree Fort Frances",
+      "location": "Fort Frances",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-149"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-150",
+      "name": "CarbonFree Kynoch",
+      "location": "Iron Bridge",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-150"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-151",
+      "name": "CarbonFree Rainy River",
+      "location": "Barwick",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-151"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 6
+    },
+    {
+      "id": "LC-152",
+      "name": "Dunns Valley Solar",
+      "location": "Searchmont",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-152"
+      ],
+      "industry": "Energy and utilities",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-153",
+      "name": "Elmbrook Agrivoltaics",
+      "location": "Picton",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-153"
+      ],
+      "industry": "Food and agriculture",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-154",
+      "name": "Fort Frances Solar",
+      "location": "Fort Frances",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-154"
+      ],
+      "industry": "Energy and utilities",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-155",
+      "name": "Golden Leaf Agrivoltaics",
+      "location": "Perth",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-155"
+      ],
+      "industry": "Food and agriculture",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-156",
+      "name": "Cedar Agrivoltaics",
+      "location": "Hanover",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-156"
+      ],
+      "industry": "Food and agriculture",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-157",
+      "name": "Massey Solar",
+      "location": "Massey",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-157"
+      ],
+      "industry": "Energy and utilities",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-158",
+      "name": "Paradis Bay Solar",
+      "location": "North Cobalt",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-158"
+      ],
+      "industry": "Energy and utilities",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-159",
+      "name": "Northern Breeze Wind Project",
+      "location": "Thunder Bay",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-159"
+      ],
+      "industry": "Energy and utilities",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-164",
+      "name": "OPG Pickering refurbishment",
+      "location": "Pickering, Ontario",
+      "origin": "original_register",
+      "public_record_ids": [
+        "lifecycle:LC-164"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-310",
+      "name": "Woodbine Entertainment Group / City of Toronto — Woodbine lands infrastructure and transportation master planning",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-310"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-311",
+      "name": "Manga Hotels — Carlingview Drive 182-room hotel zoning approval",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-311"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-312",
+      "name": "Storytime Developments / Fiera Real Estate — Ace Brampton industrial condominium development",
+      "location": "Brampton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-312"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-313",
+      "name": "Beedie ON (Southdown Road) Holdings Ltd. — OCTAVE industrial condominiums at 770 Southdown Road",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-313"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-314",
+      "name": "Amexon Property Management Inc. — 250 Ferrand Drive office-to-rental conversion",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-314"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-315",
+      "name": "North York Harvest Food Bank — Community Food Hub construction and fundraising",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-315"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-316",
+      "name": "City of Kawartha Lakes — Lindsay and Oakwood drinking-water system capacity expansion",
+      "location": "Kawartha Lakes",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-316"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-317",
+      "name": "City of Kawartha Lakes — Mill Street road and storm sewer reconstruction",
+      "location": "Kawartha Lakes",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-317"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-318",
+      "name": "Hamilton-Oshawa Port Authority / Canada Clean Fuels — Port Colborne marine biofuel terminal environmental assessment",
+      "location": "Port Colborne",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-318"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-319",
+      "name": "Allied Marine & Industrial Inc. — Port Colborne marine repair facility expansion and equipment modernization",
+      "location": "Port Colborne",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-319"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-320",
+      "name": "Amrize Canada Inc. (formerly Lafarge Canada Inc.) — Uxbridge pit rehabilitation site plan approval",
+      "location": "Uxbridge",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-320"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-321",
+      "name": "SASE Aggregates Ltd. — Uxbridge integrated aggregate site rehabilitation proposal",
+      "location": "Uxbridge",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-321"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-322",
+      "name": "10144789 Canada Inc. — 12434 Dixie Road cross-dock warehouse proposal",
+      "location": "Caledon",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-322"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-323",
+      "name": "QuadReal Property Group — 12489 and 12861 Dixie Road five-building industrial development",
+      "location": "Caledon",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-323"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-324",
+      "name": "Region of Peel / Trisan Construction — Dixie Road and Old School Road watermain and sewer construction",
+      "location": "Caledon",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-324"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-325",
+      "name": "Region of Peel — West Caledon elevated storage and transmission mains",
+      "location": "Caledon",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-325"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 7
+    },
+    {
+      "id": "LC-326",
+      "name": "Region of Peel — Kennedy Road sanitary trunk sewer environmental study",
+      "location": "Brampton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-326"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-327",
+      "name": "Region of Peel — Bolton Zone 7 elevated storage and transmission mains study",
+      "location": "Caledon",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-327"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-328",
+      "name": "Region of Peel — King Street and Emil Kolb Parkway watermain and sanitary sewer",
+      "location": "Caledon",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-328"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-329",
+      "name": "Region of Peel — Innis Lake Road watermains and sanitary sewer",
+      "location": "Caledon",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-329"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-330",
+      "name": "Region of Peel — Sandhill reservoir, pumping station and feedermain environmental study",
+      "location": "Caledon",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-330"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-331",
+      "name": "Town of Caledon — Creditview Road four-lane widening environmental assessment",
+      "location": "Caledon",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-331"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-332",
+      "name": "Town of Caledon — Glasgow Road bridge rehabilitation or replacement study",
+      "location": "Caledon",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-332"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-333",
+      "name": "London Transit Commission — Highbury transit facility rebuild design consultant award",
+      "location": "London",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-333"
+      ],
+      "industry": "Logistics and transportation",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-334",
+      "name": "Municipality of Huron East — Seaforth wastewater treatment expansion and forcemain upgrades",
+      "location": "Seaforth",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-334"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-335",
+      "name": "Town of Bradford West Gwillimbury / Ledcor Design-Build (Ontario) Inc. — Bradford Civic Centre design-build award and construction",
+      "location": "Bradford West Gwillimbury",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-335"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-361",
+      "name": "Northumberland County — Campbellford second Trent River crossing",
+      "location": "Campbellford",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-361"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-362",
+      "name": "City of Ottawa — Blair Road transit priority and HOV lanes",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-362"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-363",
+      "name": "City of Ottawa — Baseline–Heron Transitway, Algonquin College to Billings Bridge",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-363"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-364",
+      "name": "Shoal Lake 40 First Nation — Shoal Lake 40 wastewater infrastructure",
+      "location": "Shoal Lake 40",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-364"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-365",
+      "name": "City of Ottawa — Eccolands Park boat launch rehabilitation",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-365"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-366",
+      "name": "City of Kingston — Cecil and Wilma Graham Park improvements",
+      "location": "Kingston",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-366"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-367",
+      "name": "Pine View Golf Course Inc. — Pine View Golf Course clubhouse replacement",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-367"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-368",
+      "name": "City of Toronto — Conlins Road stormwater outfall restoration",
+      "location": "Scarborough",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-368"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-369",
+      "name": "Deer Lake First Nation — Deer Lake First Nation Small Business Centre",
+      "location": "Deer Lake First Nation",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-369"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-370",
+      "name": "Mohawks of the Bay of Quinte / Indigenous Services Canada — MBQ flood-affected property rehabilitation",
+      "location": "Tyendinaga Mohawk Territory",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-370"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-371",
+      "name": "Mitaanjigamiing First Nation — Mitaanjigamiing First Nation subdivision development",
+      "location": "Mitaanjigamiing First Nation",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-371"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-372",
+      "name": "Eabametoong First Nation — Eabametoong First Nation ten-lot subdivision",
+      "location": "Eabametoong First Nation",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-372"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-373",
+      "name": "Chippewas of Nawash Unceded First Nation — Chippewas of Nawash lot servicing",
+      "location": "Neyaashiinigmiing",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-373"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-374",
+      "name": "Animakee Wa Zhing #37 First Nation — Windigo Island dock replacement",
+      "location": "Windigo Island",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-374"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-375",
+      "name": "Greenfield Global Inc. - Chatham renewable natural gas and municipal organics project",
+      "location": "Chatham",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-375"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 8
+    },
+    {
+      "id": "LC-376",
+      "name": "Walker RNG Inc. - Aylmer RNG and feedstock preparation developments",
+      "location": "Aylmer",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-376"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-377",
+      "name": "Eusi Farms Ltd. - Forest on-farm anaerobic digestion and RNG upgrading",
+      "location": "Forest",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-377"
+      ],
+      "industry": "Food and agriculture",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-378",
+      "name": "Radius RNG LP - Nanticoke renewable natural gas feasibility study",
+      "location": "Nanticoke",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-378"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-379",
+      "name": "Lake Nipigon Forest Management Inc. - Lake Nipigon RNG and biocarbon feasibility and FEED",
+      "location": "Kaministiquia",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-379"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-380",
+      "name": "Walker Environmental Group - Niagara Falls waste conversion and biocarbon feasibility",
+      "location": "Niagara Falls",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-380"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-381",
+      "name": "DCL International Inc. - Concord hydrogen electrolyzer prototype development",
+      "location": "Concord",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-381"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-382",
+      "name": "Alamos Gold - Island Gold District shaft and Magino mill expansion",
+      "location": "Dubreuilville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-382"
+      ],
+      "industry": "Mining and minerals",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-383",
+      "name": "Public Services and Procurement Canada - LaSalle Causeway bridge replacement and renewal",
+      "location": "Kingston",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-383"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-384",
+      "name": "Hydro One Networks Inc. - Virtual power plant deployment and grid flexibility",
+      "location": "Ontario-wide",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-384"
+      ],
+      "industry": "Energy and utilities",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-385",
+      "name": "Shwe Miikaan Limited Partnership - Highway maintenance fleet and operating capacity expansion",
+      "location": "Britt / Parry Sound",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-385"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-388",
+      "name": "Orillia Water Filtration Plant boiler replacement",
+      "location": "Orillia",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-388"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-389",
+      "name": "Algoma Steel — plate and beam mill engineering",
+      "location": "Sault Ste. Marie",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-389"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-390",
+      "name": "Craighurst Crossing water and wastewater infrastructure",
+      "location": "Oro-Medonte",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-390"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-391",
+      "name": "BluWave-ai Ontario EV grid demonstration",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-391"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-392",
+      "name": "Taykwa Tagamou Nation energy planning",
+      "location": "Cochrane",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-392"
+      ],
+      "industry": "Energy and utilities",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-393",
+      "name": "Athos Metals Empire District Phase 1 exploration",
+      "location": "Northwestern Ontario",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-393"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-394",
+      "name": "GFG Resources — Goldarm 2027 exploration program",
+      "location": "Timmins",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-394"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-395",
+      "name": "Thunder Gold — Tower Mountain 2027 drilling program",
+      "location": "Thunder Bay district",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-395"
+      ],
+      "industry": "Mining and minerals",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-396",
+      "name": "CEMI — MICA-2 mining innovation commercialization initiative",
+      "location": "Greater Sudbury",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-396"
+      ],
+      "industry": "Mining and minerals",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-397",
+      "name": "Kenorland Minerals — Lang Lake geochemical exploration",
+      "location": "Northwestern Ontario",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-397"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-398",
+      "name": "Kenorland Minerals — Garden Lake initial exploration program",
+      "location": "Northwestern Ontario",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-398"
+      ],
+      "industry": "Mining and minerals",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-399",
+      "name": "Derry Ten Limited — five-block Hurontario and Derry commercial development",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-399"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-400",
+      "name": "Yukon PropCo — Midland Point Road sewage works replacement",
+      "location": "Midland",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-400"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-401",
+      "name": "Dryden Gold — Ignace-area mechanized drilling permit",
+      "location": "Kenora District",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-401"
+      ],
+      "industry": "Mining and minerals",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-402",
+      "name": "Wasauksing Maple Products production and storage expansion",
+      "location": "Wasauksing First Nation",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-402"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 9
+    },
+    {
+      "id": "LC-403",
+      "name": "Matawa food preservation and storage capacity project",
+      "location": "Thunder Bay region",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-403"
+      ],
+      "industry": "Food and agriculture",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-404",
+      "name": "Grand Council Treaty 3 — regional food hub development planning",
+      "location": "Treaty 3 territory",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-404"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-405",
+      "name": "Regional Food Processing Innovation Fund — Southern Ontario modernization intake",
+      "location": "Southern Ontario",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-405"
+      ],
+      "industry": "Food and agriculture",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-406",
+      "name": "Total Metals — Ewart Township early exploration drilling authorization",
+      "location": "Kenora District",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-406"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-408",
+      "name": "Halton Central Booster Pumping Station and transmission watermains",
+      "location": "Milton / Oakville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "halton-mcea:w3586a"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-409",
+      "name": "North Aldershot reservoir and pumping station",
+      "location": "Burlington",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "halton-mcea:w3558a"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-410",
+      "name": "Welland Ridge Road employment and industrial lands zoning",
+      "location": "Welland",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ero:026-1144"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-412",
+      "name": "Pinty's Oakville — Line 3 dust collector replacement with scrubber",
+      "location": "Oakville",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ero:026-1152"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-413",
+      "name": "Thornbury wastewater treatment plant outfall — marine construction restart monitoring",
+      "location": "Thornbury",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "tbm:thornbury-wwtp-outfall"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-414",
+      "name": "Shelburne wastewater plant expansion — tender award and commissioning monitoring",
+      "location": "Shelburne",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "shelburne:wpcp-expansion"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-415",
+      "name": "Pacific Industrial Condos — Scarborough construction and tenant activation",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "forager:2075-mcnicoll-pacific-industrial"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-416",
+      "name": "Harris Brothers — Chatham asphalt and concrete recycling operations",
+      "location": "Chatham",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "ero:026-1110"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-417",
+      "name": "309–311 Augusta Avenue — Kensington Market hotel proposal",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "toronto-planning:26-206718-ste-11-oz"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-418",
+      "name": "Wallace Avenue and Ward Street employment lands — redesignation application",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "toronto-planning:26-160909-ste-09-oz"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-419",
+      "name": "Rodman Hall / Twelve-Mile Recovery Centre — institutional annex proposal",
+      "location": "St. Catharines",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "stc-planning:26-106602-op"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-420",
+      "name": "8 Gale Crescent — three-building mixed-use proposal",
+      "location": "St. Catharines",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "stc-planning:26-112777-op"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-421",
+      "name": "Fourth Avenue — two mixed-use buildings and future development block",
+      "location": "St. Catharines",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "stc-planning:25-113482-op"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-423",
+      "name": "Toronto Pearson LIFT — terminal and airport infrastructure modernization",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-423"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-424",
+      "name": "Carling campus cooling equipment modernization",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-424"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-425",
+      "name": "Area X.O — research and workshop facility redevelopment",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-425"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-426",
+      "name": "TerraCanada Science and Innovation Hub — National Capital Area",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-426"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-427",
+      "name": "Eastern Bridge — National Capital Region Ontario-side opportunity monitoring",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-427"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-428",
+      "name": "Greenbank municipal transformer station — South Nepean",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-428"
+      ],
+      "industry": "Energy and utilities",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-429",
+      "name": "Rouge National Urban Park — 2026–27 wetland restoration program",
+      "location": "Toronto and Markham",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-429"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-430",
+      "name": "Rouge National Urban Park — 2026 wastewater system renewal",
+      "location": "Toronto and Pickering",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-430"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 10
+    },
+    {
+      "id": "LC-431",
+      "name": "Summer Beaver nursing station — fuel-system renewal",
+      "location": "Summer Beaver",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-431"
+      ],
+      "industry": "Energy and utilities",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-432",
+      "name": "Mādahòkì Farm — lodge extension and electrical modernization",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-432"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-433",
+      "name": "Stillwater Creek floodplain — wetland restoration",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-433"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-434",
+      "name": "Bruce Peninsula National Park — multi-year utility vegetation management",
+      "location": "Northern Bruce Peninsula",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-434"
+      ],
+      "industry": "Energy and utilities",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-435",
+      "name": "Canada Post — GTA postal-facility pavement renewal",
+      "location": "Greater Toronto Area",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-435"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-436",
+      "name": "Warner Building — EV infrastructure and outdoor storage improvements",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-436"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-437",
+      "name": "Mississaugas of Scugog Island First Nation — micro-subdivision infrastructure",
+      "location": "Scugog Island",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-437"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-438",
+      "name": "Serpent River First Nation — 18-lot micro-subdivision infrastructure",
+      "location": "Serpent River First Nation",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-438"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-439",
+      "name": "Ojibway Shores — Detroit River fish-habitat construction",
+      "location": "Windsor",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-439"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-440",
+      "name": "Nuclear Power Demonstration facility — proposed decommissioning",
+      "location": "Rolphton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-440"
+      ],
+      "industry": "Energy and utilities",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-441",
+      "name": "Whitby Harbour — shoreline protection renewal",
+      "location": "Whitby",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-441"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-442",
+      "name": "John G. Diefenbaker site — podium and building-envelope rehabilitation",
+      "location": "Ottawa",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-442"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-443",
+      "name": "5100 Erin Mills Parkway — Restaurant with drive-through facility",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-443"
+      ],
+      "industry": "Food and agriculture",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-444",
+      "name": "1094 & 1108 Eglinton Avenue East — Automobile dealership",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-444"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-445",
+      "name": "5990 Indian Line — 16-storey hotel development",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-445"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-446",
+      "name": "2525 Dixie Road — Car wash development",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-446"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-447",
+      "name": "3250 Argentia Road — Commercial plaza development",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-447"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-449",
+      "name": "2316 Hurontario Street — Fire station expansion and renovation",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-449"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-450",
+      "name": "8 Falconer Drive — Two new industrial buildings",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-450"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-451",
+      "name": "6995 Dixie Road — Gas station redevelopment",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-451"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-452",
+      "name": "7280 Airport Road — Expansion of existing worship, private school and community facilities",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-452"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-453",
+      "name": "2695 Credit Valley Road — New car wash building",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-453"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-454",
+      "name": "6605 Hurontario Street — Hotel planned with existing office building retained",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-454"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-455",
+      "name": "7255 Saint Barbara Boulevard — Place of religious assembly",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-455"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-456",
+      "name": "2318 Dundas Street West — Automobile dealership",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-456"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 11
+    },
+    {
+      "id": "LC-457",
+      "name": "3520 Odyssey Drive — Religious assembly and funeral establishment",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-457"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-458",
+      "name": "0 Tenth Line West — Industrial building with electrical compound and a separate application for two industrial buildings at same stated location",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-458"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-459",
+      "name": "3092 Mavis Road — Retail plaza",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-459"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-460",
+      "name": "1024 Westport Crescent — Industrial building with office",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-460"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-461",
+      "name": "7171 Hurontario Street — Office building and parking structure",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-461"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-462",
+      "name": "7114 Hurontario Street — 10-storey hotel, 136 rooms and restaurant space",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-462"
+      ],
+      "industry": "Food and agriculture",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-463",
+      "name": "5400 Dixie Road — Hotel with accessory uses",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-463"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-464",
+      "name": "6070 Kestrel Road — Industrial building",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-464"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-465",
+      "name": "5380 Maingate Drive — Industrial building addition",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-465"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-466",
+      "name": "3575 Platinum Drive — Revised commercial development with two single-storey and two two-storey buildings",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-466"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-467",
+      "name": "5122 Timberlea Boulevard — Industrial addition",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-467"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-468",
+      "name": "350 and 360 Passmore Avenue — Two small-bay industrial buildings",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-468"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-469",
+      "name": "720 King Street West — Commercial building self-storage conversion",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-469"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-470",
+      "name": "689 King Street West — Hotel and rental mixed-use tower",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-470"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-471",
+      "name": "795 Pharmacy Avenue — Industrial building office and warehouse expansion",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-471"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-472",
+      "name": "156 and 160 John Street — Office-to-hotel conversion",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-472"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-473",
+      "name": "590 Wilson Avenue — Mixed-use district redevelopment",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-473"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-474",
+      "name": "8–28 Westmore Drive — Three industrial condominium buildings",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-474"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-475",
+      "name": "135 Vanderhoof Avenue — Industrial building for two tenants",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-475"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-476",
+      "name": "2250–2290 Markham Road — Self-storage, warehouse and retail redevelopment amendment",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-476"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-477",
+      "name": "1278 and 1286 Dupont Street — Eight-storey self-storage warehouse",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-477"
+      ],
+      "industry": "Logistics and transportation",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-478",
+      "name": "700 and 770 Fenmar Drive — Manufacturing facility addition",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-478"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-479",
+      "name": "67 Elm Street — 18-storey hotel and retail development",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-479"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-480",
+      "name": "1125 Finch Avenue West — Four-storey self-storage building",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-480"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-481",
+      "name": "1191 Kennedy Road — Vehicle repair and sales facility conversion",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-481"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 12
+    },
+    {
+      "id": "LC-483",
+      "name": "60 Birmingham Street — Cleanroom fit-out",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-483"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-484",
+      "name": "4925 Dufferin Street — Processing and storage fire protection extension",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-484"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-485",
+      "name": "110 Mack Avenue — Walk-in cold storage installation",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-485"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-486",
+      "name": "124 Church Street — Upper-floor building renovation",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-486"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-487",
+      "name": "4100 Midland Avenue — New mezzanine",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-487"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-488",
+      "name": "64 Arrow Road — 321 kW rooftop solar installation",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-488"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-489",
+      "name": "500 Commissioners Street — Electrical room addition",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-489"
+      ],
+      "industry": "Energy and utilities",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-491",
+      "name": "5 Camden Street — Industrial property office conversion",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-491"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-492",
+      "name": "3471 Lake Shore Boulevard West — Hotel conversion and fit-out",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-492"
+      ],
+      "industry": "Mining and minerals",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-493",
+      "name": "328 Passmore Avenue — Food-processing plant alterations",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-493"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-494",
+      "name": "125 Nashdene Road — Warehouse ventilation and layout changes",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-494"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-495",
+      "name": "38 Avenue Road — Office and laboratory conversion",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-495"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-496",
+      "name": "41 Metropolitan Road — Laundry and dry-cleaning plant fit-out",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-496"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-497",
+      "name": "77 Wade Avenue — Multi-floor building services fit-out",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-497"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-498",
+      "name": "61 Milne Avenue — Warehouse freezer installation",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-498"
+      ],
+      "industry": "Logistics and transportation",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-499",
+      "name": "34 Vansco Road — Dry storage and equipment alterations",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-499"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-500",
+      "name": "67 Front Street East — Pod hotel conversion",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-500"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-501",
+      "name": "105 Nugget Avenue — Warehouse interior and pallet-racking upgrade",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-501"
+      ],
+      "industry": "Logistics and transportation",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-502",
+      "name": "25 Rakely Court — Milk tank foundation installation",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-502"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-503",
+      "name": "2 Norelco Drive — New industrial facility HVAC",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-503"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-504",
+      "name": "70 Maybrook Drive — Warehouse loading and building-services alterations",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-504"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-505",
+      "name": "41 Fraser Avenue — Loading dock replacement",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-505"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-506",
+      "name": "322–324 Horner Avenue — Industrial pallet-racking installation",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-506"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-507",
+      "name": "107 Shorting Road — Food processing freezer installation",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-507"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-508",
+      "name": "249 Queens Quay West — Hotel hospitality-area renovation",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-508"
+      ],
+      "industry": "Healthcare and life sciences",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 13
+    },
+    {
+      "id": "LC-509",
+      "name": "15 Sinclair Street — Commissary kitchen conversion",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-509"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 14
+    },
+    {
+      "id": "LC-510",
+      "name": "2255 Markham Road — Freestanding warehouse rack installation",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-510"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 14
+    },
+    {
+      "id": "LC-511",
+      "name": "165 Summerlea Road — Industrial property alteration",
+      "location": "Brampton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-511"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 14
+    },
+    {
+      "id": "LC-512",
+      "name": "6 Abacus Road — Industrial property renovation",
+      "location": "Brampton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-512"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 14
+    },
+    {
+      "id": "LC-513",
+      "name": "238 Glidden Road — Industrial addition shell",
+      "location": "Brampton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-513"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 14
+    },
+    {
+      "id": "LC-514",
+      "name": "9455 Mississauga Road — Large retail property alterations",
+      "location": "Brampton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-514"
+      ],
+      "industry": "Construction and infrastructure",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 14
+    },
+    {
+      "id": "LC-515",
+      "name": "6605 Ordan Drive — Industrial office and elevator fit-out",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-515"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 14
+    },
+    {
+      "id": "LC-517",
+      "name": "6670 Campobello Road — New industrial building and mezzanine",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-517"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 14
+    },
+    {
+      "id": "LC-518",
+      "name": "3279 Lenworth Drive — Industrial watermain site servicing",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-518"
+      ],
+      "industry": "Metals and industrial manufacturing",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "low",
+      "investigation_status": "pending",
+      "batch_number": 14
+    },
+    {
+      "id": "LC-519",
+      "name": "4121 Lawrence Avenue East — Childcare facility conversion",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-519"
+      ],
+      "industry": "Industry verification required",
+      "classification_basis": "name-based preliminary triage only",
+      "classification_confidence": "unverified",
+      "investigation_status": "pending",
+      "batch_number": 14
+    }
+  ]
+}
