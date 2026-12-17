@@ -5,16 +5,16 @@
   "method": "Crosswalk of the original 231-entry tracking index, approved retained archive manifest, and current publication dataset. Exact lifecycle IDs plus reviewed alternate IDs; ambiguous identities held. New IDs assigned deterministically by source record ID order.",
   "counts": {
     "original_register": 231,
-    "added_project_identities": 250,
-    "consolidated_register": 481,
+    "added_project_identities": 288,
+    "consolidated_register": 519,
     "original_projects_linked": 231,
-    "projects_with_linked_public_records": 481,
+    "projects_with_linked_public_records": 519,
     "projects_without_linked_public_records": 0,
-    "unique_public_records": 546,
+    "unique_public_records": 584,
     "dispositions": {
       "linked_existing_project": 232,
       "procurement_record_not_counted": 61,
-      "new_project_identity": 250,
+      "new_project_identity": 288,
       "identity_review_required": 2,
       "related_procurement_not_counted": 1
     }
@@ -4349,6 +4349,348 @@
       "public_record_ids": [
         "lifecycle:LC-481"
       ]
+    },
+    {
+      "id": "LC-482",
+      "name": "155 Bermondsey Road \u2014 Warehouse expansion and panel fabrication",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-482"
+      ]
+    },
+    {
+      "id": "LC-483",
+      "name": "60 Birmingham Street \u2014 Cleanroom fit-out",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-483"
+      ]
+    },
+    {
+      "id": "LC-484",
+      "name": "4925 Dufferin Street \u2014 Processing and storage fire protection extension",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-484"
+      ]
+    },
+    {
+      "id": "LC-485",
+      "name": "110 Mack Avenue \u2014 Walk-in cold storage installation",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-485"
+      ]
+    },
+    {
+      "id": "LC-486",
+      "name": "124 Church Street \u2014 Upper-floor building renovation",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-486"
+      ]
+    },
+    {
+      "id": "LC-487",
+      "name": "4100 Midland Avenue \u2014 New mezzanine",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-487"
+      ]
+    },
+    {
+      "id": "LC-488",
+      "name": "64 Arrow Road \u2014 321 kW rooftop solar installation",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-488"
+      ]
+    },
+    {
+      "id": "LC-489",
+      "name": "500 Commissioners Street \u2014 Electrical room addition",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-489"
+      ]
+    },
+    {
+      "id": "LC-490",
+      "name": "905 King Street West \u2014 Cooling and power infrastructure upgrade",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-490"
+      ]
+    },
+    {
+      "id": "LC-491",
+      "name": "5 Camden Street \u2014 Industrial property office conversion",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-491"
+      ]
+    },
+    {
+      "id": "LC-492",
+      "name": "3471 Lake Shore Boulevard West \u2014 Hotel conversion and fit-out",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-492"
+      ]
+    },
+    {
+      "id": "LC-493",
+      "name": "328 Passmore Avenue \u2014 Food-processing plant alterations",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-493"
+      ]
+    },
+    {
+      "id": "LC-494",
+      "name": "125 Nashdene Road \u2014 Warehouse ventilation and layout changes",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-494"
+      ]
+    },
+    {
+      "id": "LC-495",
+      "name": "38 Avenue Road \u2014 Office and laboratory conversion",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-495"
+      ]
+    },
+    {
+      "id": "LC-496",
+      "name": "41 Metropolitan Road \u2014 Laundry and dry-cleaning plant fit-out",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-496"
+      ]
+    },
+    {
+      "id": "LC-497",
+      "name": "77 Wade Avenue \u2014 Multi-floor building services fit-out",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-497"
+      ]
+    },
+    {
+      "id": "LC-498",
+      "name": "61 Milne Avenue \u2014 Warehouse freezer installation",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-498"
+      ]
+    },
+    {
+      "id": "LC-499",
+      "name": "34 Vansco Road \u2014 Dry storage and equipment alterations",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-499"
+      ]
+    },
+    {
+      "id": "LC-500",
+      "name": "67 Front Street East \u2014 Pod hotel conversion",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-500"
+      ]
+    },
+    {
+      "id": "LC-501",
+      "name": "105 Nugget Avenue \u2014 Warehouse interior and pallet-racking upgrade",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-501"
+      ]
+    },
+    {
+      "id": "LC-502",
+      "name": "25 Rakely Court \u2014 Milk tank foundation installation",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-502"
+      ]
+    },
+    {
+      "id": "LC-503",
+      "name": "2 Norelco Drive \u2014 New industrial facility HVAC",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-503"
+      ]
+    },
+    {
+      "id": "LC-504",
+      "name": "70 Maybrook Drive \u2014 Warehouse loading and building-services alterations",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-504"
+      ]
+    },
+    {
+      "id": "LC-505",
+      "name": "41 Fraser Avenue \u2014 Loading dock replacement",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-505"
+      ]
+    },
+    {
+      "id": "LC-506",
+      "name": "322\u2013324 Horner Avenue \u2014 Industrial pallet-racking installation",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-506"
+      ]
+    },
+    {
+      "id": "LC-507",
+      "name": "107 Shorting Road \u2014 Food processing freezer installation",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-507"
+      ]
+    },
+    {
+      "id": "LC-508",
+      "name": "249 Queens Quay West \u2014 Hotel hospitality-area renovation",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-508"
+      ]
+    },
+    {
+      "id": "LC-509",
+      "name": "15 Sinclair Street \u2014 Commissary kitchen conversion",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-509"
+      ]
+    },
+    {
+      "id": "LC-510",
+      "name": "2255 Markham Road \u2014 Freestanding warehouse rack installation",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-510"
+      ]
+    },
+    {
+      "id": "LC-511",
+      "name": "165 Summerlea Road \u2014 Industrial property alteration",
+      "location": "Brampton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-511"
+      ]
+    },
+    {
+      "id": "LC-512",
+      "name": "6 Abacus Road \u2014 Industrial property renovation",
+      "location": "Brampton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-512"
+      ]
+    },
+    {
+      "id": "LC-513",
+      "name": "238 Glidden Road \u2014 Industrial addition shell",
+      "location": "Brampton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-513"
+      ]
+    },
+    {
+      "id": "LC-514",
+      "name": "9455 Mississauga Road \u2014 Large retail property alterations",
+      "location": "Brampton",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-514"
+      ]
+    },
+    {
+      "id": "LC-515",
+      "name": "6605 Ordan Drive \u2014 Industrial office and elevator fit-out",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-515"
+      ]
+    },
+    {
+      "id": "LC-516",
+      "name": "7456 Tranmere Drive \u2014 Warehouse crane and slab reinforcement",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-516"
+      ]
+    },
+    {
+      "id": "LC-517",
+      "name": "6670 Campobello Road \u2014 New industrial building and mezzanine",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-517"
+      ]
+    },
+    {
+      "id": "LC-518",
+      "name": "3279 Lenworth Drive \u2014 Industrial watermain site servicing",
+      "location": "Mississauga",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-518"
+      ]
+    },
+    {
+      "id": "LC-519",
+      "name": "4121 Lawrence Avenue East \u2014 Childcare facility conversion",
+      "location": "Toronto",
+      "origin": "approved_public_research",
+      "public_record_ids": [
+        "lifecycle:LC-519"
+      ]
     }
   ],
   "public_record_crosswalk": {
@@ -7044,6 +7386,196 @@
       "status": "new_project_identity",
       "project_id": "LC-481",
       "basis": "Municipal official planning application IDs and site address reviewed against master, proof register and feed. Related same-site application IDs grouped; no verified open procurement. 26220124ESC21MV"
+    },
+    "lifecycle:LC-482": {
+      "status": "new_project_identity",
+      "project_id": "LC-482",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 25 224178 BLD"
+    },
+    "lifecycle:LC-483": {
+      "status": "new_project_identity",
+      "project_id": "LC-483",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 221422 BLD; 26 221422 HVA"
+    },
+    "lifecycle:LC-484": {
+      "status": "new_project_identity",
+      "project_id": "LC-484",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 232489 FSU"
+    },
+    "lifecycle:LC-485": {
+      "status": "new_project_identity",
+      "project_id": "LC-485",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 268360 BLD"
+    },
+    "lifecycle:LC-486": {
+      "status": "new_project_identity",
+      "project_id": "LC-486",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 25 253491 BLD"
+    },
+    "lifecycle:LC-487": {
+      "status": "new_project_identity",
+      "project_id": "LC-487",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 275604 BLD"
+    },
+    "lifecycle:LC-488": {
+      "status": "new_project_identity",
+      "project_id": "LC-488",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 228848 DST"
+    },
+    "lifecycle:LC-489": {
+      "status": "new_project_identity",
+      "project_id": "LC-489",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 233910 BLD; 26 233910 HVA"
+    },
+    "lifecycle:LC-490": {
+      "status": "new_project_identity",
+      "project_id": "LC-490",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 234415 HVA"
+    },
+    "lifecycle:LC-491": {
+      "status": "new_project_identity",
+      "project_id": "LC-491",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 242431 BLD"
+    },
+    "lifecycle:LC-492": {
+      "status": "new_project_identity",
+      "project_id": "LC-492",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 244141 BLD"
+    },
+    "lifecycle:LC-493": {
+      "status": "new_project_identity",
+      "project_id": "LC-493",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 246145 BLD"
+    },
+    "lifecycle:LC-494": {
+      "status": "new_project_identity",
+      "project_id": "LC-494",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 247545 HVA"
+    },
+    "lifecycle:LC-495": {
+      "status": "new_project_identity",
+      "project_id": "LC-495",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 249527 BLD"
+    },
+    "lifecycle:LC-496": {
+      "status": "new_project_identity",
+      "project_id": "LC-496",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 250914 BLD"
+    },
+    "lifecycle:LC-497": {
+      "status": "new_project_identity",
+      "project_id": "LC-497",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 251916 PLB; 26 251916 HVA"
+    },
+    "lifecycle:LC-498": {
+      "status": "new_project_identity",
+      "project_id": "LC-498",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 254798 BLD"
+    },
+    "lifecycle:LC-499": {
+      "status": "new_project_identity",
+      "project_id": "LC-499",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 259314 BLD"
+    },
+    "lifecycle:LC-500": {
+      "status": "new_project_identity",
+      "project_id": "LC-500",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 260446 BLD"
+    },
+    "lifecycle:LC-501": {
+      "status": "new_project_identity",
+      "project_id": "LC-501",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 261507 BLD"
+    },
+    "lifecycle:LC-502": {
+      "status": "new_project_identity",
+      "project_id": "LC-502",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 265538 BLD"
+    },
+    "lifecycle:LC-503": {
+      "status": "new_project_identity",
+      "project_id": "LC-503",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 237699 HVA"
+    },
+    "lifecycle:LC-504": {
+      "status": "new_project_identity",
+      "project_id": "LC-504",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 223055 BLD; 26 223055 HVA; 26 223055 PLB"
+    },
+    "lifecycle:LC-505": {
+      "status": "new_project_identity",
+      "project_id": "LC-505",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 244664 BLD"
+    },
+    "lifecycle:LC-506": {
+      "status": "new_project_identity",
+      "project_id": "LC-506",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 268877 BLD"
+    },
+    "lifecycle:LC-507": {
+      "status": "new_project_identity",
+      "project_id": "LC-507",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 270980 BLD"
+    },
+    "lifecycle:LC-508": {
+      "status": "new_project_identity",
+      "project_id": "LC-508",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 271068 BLD; 26 271068 HVA; 26 271068 PLB"
+    },
+    "lifecycle:LC-509": {
+      "status": "new_project_identity",
+      "project_id": "LC-509",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 271647 BLD"
+    },
+    "lifecycle:LC-510": {
+      "status": "new_project_identity",
+      "project_id": "LC-510",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26 275068 BLD"
+    },
+    "lifecycle:LC-511": {
+      "status": "new_project_identity",
+      "project_id": "LC-511",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26-164811-000-00"
+    },
+    "lifecycle:LC-512": {
+      "status": "new_project_identity",
+      "project_id": "LC-512",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26-181534-000-00"
+    },
+    "lifecycle:LC-513": {
+      "status": "new_project_identity",
+      "project_id": "LC-513",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26-185633-000-00"
+    },
+    "lifecycle:LC-514": {
+      "status": "new_project_identity",
+      "project_id": "LC-514",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26-169316-000-00"
+    },
+    "lifecycle:LC-515": {
+      "status": "new_project_identity",
+      "project_id": "LC-515",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. BP 3ALT 26-1871"
+    },
+    "lifecycle:LC-516": {
+      "status": "new_project_identity",
+      "project_id": "LC-516",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. BP 3ALT 26-2377"
+    },
+    "lifecycle:LC-517": {
+      "status": "new_project_identity",
+      "project_id": "LC-517",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. BP 3NEW 25-10258"
+    },
+    "lifecycle:LC-518": {
+      "status": "new_project_identity",
+      "project_id": "LC-518",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. DRAIN 26-3246 SS"
+    },
+    "lifecycle:LC-519": {
+      "status": "new_project_identity",
+      "project_id": "LC-519",
+      "basis": "Municipal official permit or planning IDs and site address reviewed against master, proof register and feed. Related same-site permit and revision IDs grouped; no verified open procurement. 26251172ESC24MV"
     }
   }
 }

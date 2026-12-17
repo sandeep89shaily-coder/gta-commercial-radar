@@ -1169,6 +1169,272 @@
       "kind": "new",
       "published_at": "2026-12-17T01:18:25.255592+00:00",
       "summary": "Minor variance approved in city GIS; subsequent approvals and delivery unverified. No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender."
+    },
+    {
+      "project_id": "LC-482",
+      "record_id": "lifecycle:LC-482",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Revision Issued (01); original inspection; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-483",
+      "record_id": "lifecycle:LC-483",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Building revision issued; HVAC examiner notice; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-484",
+      "record_id": "lifecycle:LC-484",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Permit Issued; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-485",
+      "record_id": "lifecycle:LC-485",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Examiner notice sent; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-486",
+      "record_id": "lifecycle:LC-486",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Revision application acceptable; original inspection; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-487",
+      "record_id": "lifecycle:LC-487",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Application Acceptable; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-488",
+      "record_id": "lifecycle:LC-488",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Permit Issued; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-489",
+      "record_id": "lifecycle:LC-489",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Examiner notice sent on building and HVAC files; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-490",
+      "record_id": "lifecycle:LC-490",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Examiner notice sent; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-491",
+      "record_id": "lifecycle:LC-491",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Examiner notice sent; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-492",
+      "record_id": "lifecycle:LC-492",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Under Review; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-493",
+      "record_id": "lifecycle:LC-493",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Examiner notice sent; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-494",
+      "record_id": "lifecycle:LC-494",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Issuance Pending; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-495",
+      "record_id": "lifecycle:LC-495",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Examiner notice sent; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-496",
+      "record_id": "lifecycle:LC-496",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Examiner notice sent; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-497",
+      "record_id": "lifecycle:LC-497",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Plumbing issuance pending; HVAC response received; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-498",
+      "record_id": "lifecycle:LC-498",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Under Review; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-499",
+      "record_id": "lifecycle:LC-499",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Permit Issued; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-500",
+      "record_id": "lifecycle:LC-500",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Examiner notice sent; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-501",
+      "record_id": "lifecycle:LC-501",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Permit Issued; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-502",
+      "record_id": "lifecycle:LC-502",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Under Review; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-503",
+      "record_id": "lifecycle:LC-503",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Issuance Pending; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-504",
+      "record_id": "lifecycle:LC-504",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Original permits in inspection; building revision under review; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-505",
+      "record_id": "lifecycle:LC-505",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Permit Issued; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-506",
+      "record_id": "lifecycle:LC-506",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Under Review; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-507",
+      "record_id": "lifecycle:LC-507",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Not Started (permit review status); permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-508",
+      "record_id": "lifecycle:LC-508",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Building under review; HVAC and plumbing not started; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-509",
+      "record_id": "lifecycle:LC-509",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Under Review; permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-510",
+      "record_id": "lifecycle:LC-510",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Not Started (permit review status); permit records checked December 16, 2026. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-511",
+      "record_id": "lifecycle:LC-511",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Applied \u2014 building permit application, issuance unverified. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-512",
+      "record_id": "lifecycle:LC-512",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Applied \u2014 building permit application, issuance unverified. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-513",
+      "record_id": "lifecycle:LC-513",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Applied \u2014 building permit application, issuance unverified. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-514",
+      "record_id": "lifecycle:LC-514",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Applied \u2014 building permit application, issuance unverified. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-515",
+      "record_id": "lifecycle:LC-515",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Issued building permit; completion and procurement unverified. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-516",
+      "record_id": "lifecycle:LC-516",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Issued building permit; completion and procurement unverified. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-517",
+      "record_id": "lifecycle:LC-517",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Issued building permit; completion and procurement unverified. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-518",
+      "record_id": "lifecycle:LC-518",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Issued building permit; completion and procurement unverified. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
+    },
+    {
+      "project_id": "LC-519",
+      "record_id": "lifecycle:LC-519",
+      "kind": "new",
+      "published_at": "2026-12-17T01:31:26.399206+00:00",
+      "summary": "Approved with Conditions in planning GIS; construction unverified. No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender."
     }
   ]
 }

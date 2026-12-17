@@ -32,14 +32,15 @@
   },
   "priority_shortlist_count": 135,
   "priority_shortlist_dispositions": {
-    "NEW_LIVE_SOURCE_REVIEWED_PROJECT": 9,
-    "HOLD": 2,
-    "EXISTING_PROJECT_ALIAS": 2,
-    "REFRESH_REQUIRED": 46,
-    "POSSIBLE_EXISTING_PROFILE": 14,
-    "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS": 60,
-    "INACTIVE_EXCLUDE": 1,
-    "CLOSED_MONITOR": 1
+    "NEW_LIVE_SOURCE_REVIEWED_PROJECT": 47,
+    "HOLD": 44,
+    "EXISTING_PROJECT_ALIAS": 3,
+    "REFRESH_REQUIRED": 16,
+    "POSSIBLE_EXISTING_PROFILE": 16,
+    "EXCLUDE_RESIDENTIAL": 1,
+    "INACTIVE_EXCLUDE": 2,
+    "CLOSED_MONITOR": 4,
+    "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS": 2
   },
   "municipal_live_review_dispositions": {
     "NEW_LIVE_SOURCE_REVIEWED_PROJECT": 39,
@@ -48,8 +49,8 @@
     "INACTIVE_EXCLUDE": 1,
     "CLOSED_MONITOR": 1
   },
-  "new_unique_identities": 39,
-  "project_register_after_release": 481,
+  "new_unique_identities": 77,
+  "project_register_after_release": 519,
   "priority_queue": [
     {
       "collector_project_id": "mississauga_site_plan_applications:SP 26/25 W5",
@@ -166,9 +167,10 @@
       "collector_status": "Applied",
       "official_checked_at": "2026-10-21T02:02:25+00:00",
       "primary_record_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-144364-000-00%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "brampton_building_permits:26-151522-000-00",
@@ -180,9 +182,10 @@
       "collector_status": "Applied",
       "official_checked_at": "2026-10-21T02:05:07+00:00",
       "primary_record_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-151522-000-00%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Verified change of use, but actual construction not established.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "brampton_building_permits:26-157197-000-00",
@@ -236,9 +239,11 @@
       "collector_status": "Applied",
       "official_checked_at": "2026-10-21T02:07:50+00:00",
       "primary_record_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-164811-000-00%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-511"
     },
     {
       "collector_project_id": "brampton_building_permits:26-167833-000-00",
@@ -250,9 +255,10 @@
       "collector_status": "Applied",
       "official_checked_at": "2026-10-21T02:08:20+00:00",
       "primary_record_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-167833-000-00%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "brampton_building_permits:26-168627-000-00",
@@ -278,9 +284,10 @@
       "collector_status": "Applied",
       "official_checked_at": "2026-10-21T12:45:18+00:00",
       "primary_record_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-172719-000-00%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "brampton_building_permits:26-176268-000-00",
@@ -292,9 +299,10 @@
       "collector_status": "Applied",
       "official_checked_at": "2026-10-30T13:12:41+00:00",
       "primary_record_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-176268-000-00%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "brampton_building_permits:26-179325-000-00",
@@ -306,9 +314,10 @@
       "collector_status": "Applied",
       "official_checked_at": "2026-10-30T13:14:06+00:00",
       "primary_record_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-179325-000-00%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "brampton_building_permits:26-179844-000-00",
@@ -336,9 +345,11 @@
       "collector_status": "Applied",
       "official_checked_at": "2026-11-03T15:37:09+00:00",
       "primary_record_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-181534-000-00%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-512"
     },
     {
       "collector_project_id": "brampton_building_permits:26-182597-000-00",
@@ -392,9 +403,10 @@
       "collector_status": "Applied",
       "official_checked_at": "2026-11-19T13:02:33+00:00",
       "primary_record_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-182989-000-00%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "brampton_building_permits:26-183257-000-00",
@@ -420,9 +432,11 @@
       "collector_status": "Applied",
       "official_checked_at": "2026-11-11T14:26:22+00:00",
       "primary_record_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-185633-000-00%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-513"
     },
     {
       "collector_project_id": "brampton_building_permits:26-186174-000-00",
@@ -434,9 +448,10 @@
       "collector_status": "Applied",
       "official_checked_at": "2026-11-13T14:53:27+00:00",
       "primary_record_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-186174-000-00%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "brampton_building_permits:26-188818-000-00",
@@ -509,9 +524,11 @@
       "collector_status": "ISSUED PERMIT",
       "official_checked_at": "2026-10-21T02:12:45+00:00",
       "primary_record_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/Issued_Building_Permits/FeatureServer/0/query?where=BP_NO+%3D+%27BP+3ALT+26-2377%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-516"
     },
     {
       "collector_project_id": "toronto_development_applications:26239417STE10MV",
@@ -555,9 +572,11 @@
       "collector_status": "Issuance Pending",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-482"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 221422",
@@ -569,9 +588,11 @@
       "collector_status": "Examiner's Notice Sent | Ready for Issuance",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-483"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 232489",
@@ -583,9 +604,11 @@
       "collector_status": "Issuance Pending",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-484"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 268360",
@@ -597,9 +620,11 @@
       "collector_status": "Under Review",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-485"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 273585",
@@ -642,9 +667,11 @@
       "collector_status": "ISSUED PERMIT",
       "official_checked_at": "2026-10-21T12:45:45+00:00",
       "primary_record_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/Issued_Building_Permits/FeatureServer/0/query?where=BP_NO+%3D+%27DRAIN+26-3246+SS%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-518"
     },
     {
       "collector_project_id": "waterloo_city_building_permits:405555|2026 009983 000 00 PMX",
@@ -656,9 +683,10 @@
       "collector_status": "Issued",
       "official_checked_at": "2026-10-21T01:59:16+00:00",
       "primary_record_url": "https://services.arcgis.com/ZpeBVw5o1kjit7LT/arcgis/rest/services/City_of_Waterloo_Building_Permits/FeatureServer/0/query?where=PERMIT_ID+%3D+405555+AND+PERMIT_NUM+%3D+%272026+009983+000+00+PMX%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Issued retail-to-office interior fit-out; limited scope and site/unit reconciliation needed.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "waterloo_city_building_permits:408633|2026 013026 000 00 PRE",
@@ -670,9 +698,10 @@
       "collector_status": "Issued",
       "official_checked_at": "2026-10-21T01:59:38+00:00",
       "primary_record_url": "https://services.arcgis.com/ZpeBVw5o1kjit7LT/arcgis/rest/services/City_of_Waterloo_Building_Permits/FeatureServer/0/query?where=PERMIT_ID+%3D+408633+AND+PERMIT_NUM+%3D+%272026+013026+000+00+PRE%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "EXCLUDE_RESIDENTIAL",
+      "review_note": "Detached house; outside scope.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:25 253491",
@@ -684,9 +713,11 @@
       "collector_status": "Application Acceptable",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-486"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 275604",
@@ -698,9 +729,11 @@
       "collector_status": "Application Acceptable",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-487"
     },
     {
       "collector_project_id": "toronto_development_applications:14178862STE29SA",
@@ -785,9 +818,10 @@
       "collector_status": "Applied",
       "official_checked_at": "2026-10-21T12:44:24+00:00",
       "primary_record_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-143473-000-00%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "brampton_building_permits:26-147528-000-00",
@@ -799,9 +833,10 @@
       "collector_status": "Applied",
       "official_checked_at": "2026-10-21T02:04:47+00:00",
       "primary_record_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-147528-000-00%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "brampton_building_permits:26-151656-000-00",
@@ -827,9 +862,10 @@
       "collector_status": "Applied",
       "official_checked_at": "2026-10-21T12:44:53+00:00",
       "primary_record_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-152404-000-00%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "brampton_building_permits:26-155911-000-00",
@@ -841,9 +877,10 @@
       "collector_status": "Applied",
       "official_checked_at": "2026-10-21T12:45:06+00:00",
       "primary_record_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-155911-000-00%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "brampton_building_permits:26-157434-000-00",
@@ -855,9 +892,10 @@
       "collector_status": "Applied",
       "official_checked_at": "2026-10-21T02:05:58+00:00",
       "primary_record_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-157434-000-00%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "brampton_building_permits:26-160636-000-00",
@@ -911,9 +949,11 @@
       "collector_status": "Applied",
       "official_checked_at": "2026-10-21T12:36:47+00:00",
       "primary_record_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-169316-000-00%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-514"
     },
     {
       "collector_project_id": "brampton_building_permits:26-169635-000-00",
@@ -925,9 +965,10 @@
       "collector_status": "Applied",
       "official_checked_at": "2026-10-21T12:49:15+00:00",
       "primary_record_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-169635-000-00%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "brampton_building_permits:26-176808-000-00",
@@ -939,9 +980,10 @@
       "collector_status": "Applied",
       "official_checked_at": "2026-10-30T13:13:22+00:00",
       "primary_record_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-176808-000-00%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "brampton_building_permits:26-196369-000-00",
@@ -969,9 +1011,10 @@
       "collector_status": "Applied",
       "official_checked_at": "2026-11-30T13:55:36+00:00",
       "primary_record_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-197584-000-00%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "INACTIVE_EXCLUDE",
+      "review_note": "Cancelled in live municipal record.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_development_applications:26138384ESC23MV",
@@ -983,9 +1026,10 @@
       "collector_status": "Hearing Scheduled",
       "official_checked_at": "2026-11-07T13:38:12+00:00",
       "primary_record_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726138384ESC23MV%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Approved ancillary retail alterations; limited and unspecified commercial scope.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_development_applications:26220124ESC21MV",
@@ -1026,9 +1070,11 @@
       "collector_status": "Hearing Scheduled",
       "official_checked_at": "2026-11-07T13:38:19+00:00",
       "primary_record_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726251172ESC24MV%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-519"
     },
     {
       "collector_project_id": "toronto_active_building_permits:24 144521",
@@ -1040,9 +1086,10 @@
       "collector_status": "Examiner's Notice Sent",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Old permit revision; substantial new scope not established.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:25 150182",
@@ -1054,9 +1101,10 @@
       "collector_status": "Refusal Notice",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Refusal notice on later revision.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:25 150208",
@@ -1068,9 +1116,10 @@
       "collector_status": "Refusal Notice",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Refusal notice on later revision.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:25 231221",
@@ -1082,9 +1131,10 @@
       "collector_status": "Under Review",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "POSSIBLE_EXISTING_PROFILE",
+      "review_note": "SickKids campus cardiac clinic works; compare with existing SickKids profiles before adding.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 155064",
@@ -1096,9 +1146,10 @@
       "collector_status": "Refusal Notice",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Refusal notice on later revision.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 213518",
@@ -1110,9 +1161,10 @@
       "collector_status": "Under Review",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 216799",
@@ -1124,9 +1176,10 @@
       "collector_status": "Under Review",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 223814",
@@ -1154,9 +1207,11 @@
       "collector_status": "Issuance Pending",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-488"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 231477",
@@ -1168,9 +1223,10 @@
       "collector_status": "Under Review",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Refusal notice; no current viable construction approval.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 233857",
@@ -1182,9 +1238,10 @@
       "collector_status": "Examiner's Notice Sent",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Change of use without structural work.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 233910",
@@ -1196,9 +1253,11 @@
       "collector_status": "Examiner's Notice Sent",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-489"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 234069",
@@ -1210,9 +1269,10 @@
       "collector_status": "Under Review",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 234415",
@@ -1224,9 +1284,11 @@
       "collector_status": "Examiner's Notice Sent",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-490"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 237872",
@@ -1238,9 +1300,10 @@
       "collector_status": "Issuance Pending",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 242431",
@@ -1252,9 +1315,11 @@
       "collector_status": "Examiner's Notice Sent",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-491"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 244141",
@@ -1266,9 +1331,11 @@
       "collector_status": "Under Review",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-492"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 244582",
@@ -1280,9 +1347,10 @@
       "collector_status": "Issuance Pending | Under Review",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 246145",
@@ -1294,9 +1362,11 @@
       "collector_status": "Examiner's Notice Sent",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-493"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 247545",
@@ -1308,9 +1378,11 @@
       "collector_status": "Issuance Pending",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-494"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 249527",
@@ -1322,9 +1394,11 @@
       "collector_status": "Examiner's Notice Sent",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-495"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 250914",
@@ -1336,9 +1410,11 @@
       "collector_status": "Examiner's Notice Sent",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-496"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 251916",
@@ -1350,9 +1426,11 @@
       "collector_status": "Examiner's Notice Sent",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-497"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 254418",
@@ -1364,9 +1442,10 @@
       "collector_status": "Under Review",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 254798",
@@ -1378,9 +1457,11 @@
       "collector_status": "Under Review",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-498"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 257256",
@@ -1408,9 +1489,11 @@
       "collector_status": "Under Review",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-499"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 260446",
@@ -1422,9 +1505,11 @@
       "collector_status": "Examiner's Notice Sent",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-500"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 261507",
@@ -1436,9 +1521,11 @@
       "collector_status": "Under Review",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-501"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 264739",
@@ -1450,9 +1537,10 @@
       "collector_status": "Examiner's Notice Sent",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Related multi-address warehouse scope; reconcile other site permits before counting.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 265238",
@@ -1464,9 +1552,10 @@
       "collector_status": "Not Started | Under Review",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 265538",
@@ -1478,9 +1567,11 @@
       "collector_status": "Examiner's Notice Sent",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-502"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 271850",
@@ -1492,9 +1583,10 @@
       "collector_status": "Issuance Pending",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 275196",
@@ -1506,9 +1598,10 @@
       "collector_status": "Issuance Pending | Under Review",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 237699",
@@ -1520,9 +1613,11 @@
       "collector_status": "Examiner's Notice Sent",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-503"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 251832",
@@ -1550,9 +1645,10 @@
       "collector_status": "Under Review",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_development_applications:24230989WET01OZ",
@@ -1564,9 +1660,11 @@
       "collector_status": "Under Review",
       "official_checked_at": "",
       "primary_record_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2724230989WET01OZ%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "EXISTING_PROJECT_ALIAS",
+      "review_note": "182-room hotel; existing profile.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-311"
     },
     {
       "collector_project_id": "mississauga_issued_building_permits:BP 3ALT 26-1871",
@@ -1578,9 +1676,11 @@
       "collector_status": "ISSUED PERMIT",
       "official_checked_at": "2026-10-21T02:11:01+00:00",
       "primary_record_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/Issued_Building_Permits/FeatureServer/0/query?where=BP_NO+%3D+%27BP+3ALT+26-1871%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-515"
     },
     {
       "collector_project_id": "toronto_development_applications:21169804NNY17SB",
@@ -1622,9 +1722,10 @@
       "collector_status": "Approved",
       "official_checked_at": "2026-10-21T02:06:53+00:00",
       "primary_record_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726197414ESC20MV%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "CLOSED_MONITOR",
+      "review_note": "Closed in municipal development GIS; no active work confirmed.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_development_applications:26221077ESC23MV",
@@ -1636,9 +1737,10 @@
       "collector_status": "Approved",
       "official_checked_at": "2026-10-21T02:08:55+00:00",
       "primary_record_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726221077ESC23MV%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "CLOSED_MONITOR",
+      "review_note": "Closed in municipal development GIS; no active work confirmed.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_development_applications:26239367NNY06MV",
@@ -1650,9 +1752,10 @@
       "collector_status": "Approved with Conditions",
       "official_checked_at": "2026-11-09T13:21:46+00:00",
       "primary_record_url": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial11/FeatureServer/60/query?where=APPLICATION_NUMBER+%3D+%2726239367NNY06MV%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "REFRESH_REQUIRED",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "CLOSED_MONITOR",
+      "review_note": "Closed in municipal development GIS; no active work confirmed.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_development_applications:26251931STE04MV",
@@ -1680,9 +1783,10 @@
       "collector_status": "Application Acceptable",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Highland Creek wastewater contract 2; check project identity against existing wastewater programs.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 107910",
@@ -1710,9 +1814,10 @@
       "collector_status": "Revision Issued",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 223055",
@@ -1724,9 +1829,11 @@
       "collector_status": "Permit Issued",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-504"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 234686",
@@ -1738,9 +1845,10 @@
       "collector_status": "Permit Issued",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 244664",
@@ -1752,9 +1860,11 @@
       "collector_status": "Permit Issued",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-505"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 255996",
@@ -1782,9 +1892,10 @@
       "collector_status": "Application Acceptable",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Critical-care room works; hospital identity and relation to existing facility projects need confirmation.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 268877",
@@ -1796,9 +1907,11 @@
       "collector_status": "Application Acceptable",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-506"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 268879",
@@ -1824,9 +1937,11 @@
       "collector_status": "Application Acceptable",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-507"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 271068",
@@ -1838,9 +1953,11 @@
       "collector_status": "Application Acceptable",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-508"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 271647",
@@ -1852,9 +1969,11 @@
       "collector_status": "Application Acceptable",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-509"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 272795",
@@ -1880,9 +1999,10 @@
       "collector_status": "Application Acceptable | Not Started",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 274569",
@@ -1894,9 +2014,10 @@
       "collector_status": "Application Acceptable",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 275068",
@@ -1908,9 +2029,11 @@
       "collector_status": "Application Acceptable",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-510"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 275460",
@@ -1922,9 +2045,10 @@
       "collector_status": "Application Acceptable",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "mississauga_issued_building_permits:BP 3NEW 25-10258",
@@ -1936,9 +2060,11 @@
       "collector_status": "ISSUED PERMIT",
       "official_checked_at": "",
       "primary_record_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/Issued_Building_Permits/FeatureServer/0/query?where=BP_NO+%3D+%27BP+3NEW+25-10258%27&outFields=%2A&returnGeometry=false&f=json",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+      "review_note": "Exact official permit / planning record reviewed; substantive distinct project retained.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16",
+      "project_id": "LC-517"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 116670",
@@ -1950,9 +2076,10 @@
       "collector_status": "Application Acceptable",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "POSSIBLE_EXISTING_PROFILE",
+      "review_note": "Potentially related to LC-315 North York Harvest Food Bank community food hub; reconcile project boundary before adding.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_active_building_permits:26 231005",
@@ -1964,9 +2091,10 @@
       "collector_status": "Application Acceptable",
       "official_checked_at": "",
       "primary_record_url": "https://open.toronto.ca/",
-      "disposition": "VERIFY_EXACT_OFFICIAL_ID_AND_STATUS",
-      "review_note": "Check direct primary record, site identity, new milestone, named owner/contact and substantive construction before publication.",
-      "possible_existing_public_records": []
+      "disposition": "HOLD",
+      "review_note": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required.",
+      "possible_existing_public_records": [],
+      "primary_review_date": "2026-12-16"
     },
     {
       "collector_project_id": "toronto_development_applications:25255399STE10MV",
@@ -2401,5 +2529,638 @@
     "Collector investigation records are signals, not distinct projects. Exact official checks may be historic; no candidate count is a confirmed unique project count. City GIS status was refreshed in bulk, verified by application ID; duplicate address rows and known projects reconciled, and uncertain scope not published. No claim that the site owner or buyer, tender, procurement availability or project value is verified.",
     "No raw personal applicant names published. Mississauga non-residential GFA field values captured only; unit not specified in observed query, no area metric asserted.",
     "Comparisons included consolidated master, publication-proof and current feed, address/ID matching and known name aliases; future discoveries may require alias merges."
-  ]
+  ],
+  "permit_bulk_review": {
+    "base_project_register_count": 481,
+    "new_unique_identities": 38,
+    "decisions": [
+      {
+        "source_ids": "25 224178 BLD",
+        "address": "155 Bermondsey Road",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-482"
+      },
+      {
+        "source_ids": "26 221422 BLD; 26 221422 HVA",
+        "address": "60 Birmingham Street",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-483"
+      },
+      {
+        "source_ids": "26 232489 FSU",
+        "address": "4925 Dufferin Street",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-484"
+      },
+      {
+        "source_ids": "26 268360 BLD",
+        "address": "110 Mack Avenue",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-485"
+      },
+      {
+        "source_ids": "25 253491 BLD",
+        "address": "124 Church Street",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-486"
+      },
+      {
+        "source_ids": "26 275604 BLD",
+        "address": "4100 Midland Avenue",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-487"
+      },
+      {
+        "source_ids": "26 228848 DST",
+        "address": "64 Arrow Road",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-488"
+      },
+      {
+        "source_ids": "26 233910 BLD; 26 233910 HVA",
+        "address": "500 Commissioners Street",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-489"
+      },
+      {
+        "source_ids": "26 234415 HVA",
+        "address": "905 King Street West",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-490"
+      },
+      {
+        "source_ids": "26 242431 BLD",
+        "address": "5 Camden Street",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-491"
+      },
+      {
+        "source_ids": "26 244141 BLD",
+        "address": "3471 Lake Shore Boulevard West",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-492"
+      },
+      {
+        "source_ids": "26 246145 BLD",
+        "address": "328 Passmore Avenue",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-493"
+      },
+      {
+        "source_ids": "26 247545 HVA",
+        "address": "125 Nashdene Road",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-494"
+      },
+      {
+        "source_ids": "26 249527 BLD",
+        "address": "38 Avenue Road",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-495"
+      },
+      {
+        "source_ids": "26 250914 BLD",
+        "address": "41 Metropolitan Road",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-496"
+      },
+      {
+        "source_ids": "26 251916 PLB; 26 251916 HVA",
+        "address": "77 Wade Avenue",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-497"
+      },
+      {
+        "source_ids": "26 254798 BLD",
+        "address": "61 Milne Avenue",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-498"
+      },
+      {
+        "source_ids": "26 259314 BLD",
+        "address": "34 Vansco Road",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-499"
+      },
+      {
+        "source_ids": "26 260446 BLD",
+        "address": "67 Front Street East",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-500"
+      },
+      {
+        "source_ids": "26 261507 BLD",
+        "address": "105 Nugget Avenue",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-501"
+      },
+      {
+        "source_ids": "26 265538 BLD",
+        "address": "25 Rakely Court",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-502"
+      },
+      {
+        "source_ids": "26 237699 HVA",
+        "address": "2 Norelco Drive",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-503"
+      },
+      {
+        "source_ids": "26 223055 BLD; 26 223055 HVA; 26 223055 PLB",
+        "address": "70 Maybrook Drive",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-504"
+      },
+      {
+        "source_ids": "26 244664 BLD",
+        "address": "41 Fraser Avenue",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-505"
+      },
+      {
+        "source_ids": "26 268877 BLD",
+        "address": "322\u2013324 Horner Avenue",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-506"
+      },
+      {
+        "source_ids": "26 270980 BLD",
+        "address": "107 Shorting Road",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-507"
+      },
+      {
+        "source_ids": "26 271068 BLD; 26 271068 HVA; 26 271068 PLB",
+        "address": "249 Queens Quay West",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-508"
+      },
+      {
+        "source_ids": "26 271647 BLD",
+        "address": "15 Sinclair Street",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-509"
+      },
+      {
+        "source_ids": "26 275068 BLD",
+        "address": "2255 Markham Road",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-510"
+      },
+      {
+        "source_ids": "26-164811-000-00",
+        "address": "165 Summerlea Road",
+        "city": "Brampton",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-511"
+      },
+      {
+        "source_ids": "26-151522-000-00",
+        "address": "26 Bramsteele Road, Unit 3",
+        "city": "Brampton",
+        "disposition": "HOLD",
+        "reason": "Verified change of use, but actual construction not established."
+      },
+      {
+        "source_ids": "26-181534-000-00",
+        "address": "6 Abacus Road",
+        "city": "Brampton",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-512"
+      },
+      {
+        "source_ids": "26-185633-000-00",
+        "address": "238 Glidden Road",
+        "city": "Brampton",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-513"
+      },
+      {
+        "source_ids": "26-169316-000-00",
+        "address": "9455 Mississauga Road",
+        "city": "Brampton",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-514"
+      },
+      {
+        "source_ids": "BP 3ALT 26-1871",
+        "address": "6605 Ordan Drive",
+        "city": "Mississauga",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-515"
+      },
+      {
+        "source_ids": "BP 3ALT 26-2377",
+        "address": "7456 Tranmere Drive",
+        "city": "Mississauga",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-516"
+      },
+      {
+        "source_ids": "BP 3NEW 25-10258",
+        "address": "6670 Campobello Road",
+        "city": "Mississauga",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-517"
+      },
+      {
+        "source_ids": "DRAIN 26-3246 SS",
+        "address": "3279 Lenworth Drive",
+        "city": "Mississauga",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-518"
+      },
+      {
+        "source_ids": "26251172ESC24MV",
+        "address": "4121 Lawrence Avenue East",
+        "city": "Toronto",
+        "disposition": "NEW_LIVE_SOURCE_REVIEWED_PROJECT",
+        "project_id": "LC-519"
+      },
+      {
+        "source_ids": "26 237872",
+        "address": "595 MIDDLEFIELD RD M1V",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required."
+      },
+      {
+        "source_ids": "26 231005",
+        "address": "2000 JANE ST M9N",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required."
+      },
+      {
+        "source_ids": "26 155064",
+        "address": "900 DUFFERIN ST M6H",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Refusal notice on later revision."
+      },
+      {
+        "source_ids": "26 260806",
+        "address": "101 HUMBER COLLEGE BLVD M9V",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Critical-care room works; hospital identity and relation to existing facility projects need confirmation."
+      },
+      {
+        "source_ids": "25 231221",
+        "address": "555 UNIVERSITY AVE M5G",
+        "city": "Toronto",
+        "disposition": "POSSIBLE_EXISTING_PROFILE",
+        "reason": "SickKids campus cardiac clinic works; compare with existing SickKids profiles before adding."
+      },
+      {
+        "source_ids": "26 233857",
+        "address": "1220 ELLESMERE RD M1P",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Change of use without structural work."
+      },
+      {
+        "source_ids": "26 265238",
+        "address": "22 ST JOSEPH ST M4Y",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required."
+      },
+      {
+        "source_ids": "26 264739",
+        "address": "5951 STEELES AVE E M1V",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Related multi-address warehouse scope; reconcile other site permits before counting."
+      },
+      {
+        "source_ids": "26 213518",
+        "address": "6351 STEELES AVE E M1X",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required."
+      },
+      {
+        "source_ids": "26 271850",
+        "address": "700 UNIVERSITY AVE M5G",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required."
+      },
+      {
+        "source_ids": "26 274495",
+        "address": "45 INDUSTRIAL ST M4G",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required."
+      },
+      {
+        "source_ids": "25 150208",
+        "address": "369 QUEEN ST W M5V",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Refusal notice on later revision."
+      },
+      {
+        "source_ids": "24 144521",
+        "address": "1780 ALBION RD M9V",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Old permit revision; substantial new scope not established."
+      },
+      {
+        "source_ids": "26 124716",
+        "address": "100 FRONT ST W M5J",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required."
+      },
+      {
+        "source_ids": "26 231477",
+        "address": "77 CARLINGVIEW DR M9W",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Refusal notice; no current viable construction approval."
+      },
+      {
+        "source_ids": "25 150182",
+        "address": "369 QUEEN ST W M5V",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Refusal notice on later revision."
+      },
+      {
+        "source_ids": "26 275196",
+        "address": "1275 FINCH AVE W",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required."
+      },
+      {
+        "source_ids": "26 254418",
+        "address": "22 WORCESTER RD M9W",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required."
+      },
+      {
+        "source_ids": "26 116670",
+        "address": "4048 CHESSWOOD DR M3J",
+        "city": "Toronto",
+        "disposition": "POSSIBLE_EXISTING_PROFILE",
+        "reason": "Potentially related to LC-315 North York Harvest Food Bank community food hub; reconcile project boundary before adding."
+      },
+      {
+        "source_ids": "26 244582",
+        "address": "40 BELVIA RD M8W",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required."
+      },
+      {
+        "source_ids": "26 216799",
+        "address": "1377 THE QUEENSWAY M8Z",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required."
+      },
+      {
+        "source_ids": "26 265504",
+        "address": "120 DYNAMIC DR M1V",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required."
+      },
+      {
+        "source_ids": "26 274569",
+        "address": "450 TAPSCOTT RD M1B",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required."
+      },
+      {
+        "source_ids": "26 234069",
+        "address": "10 CARNFORTH RD M4A",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required."
+      },
+      {
+        "source_ids": "23 128815",
+        "address": "51 BEECHGROVE DR M1E",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Highland Creek wastewater contract 2; check project identity against existing wastewater programs."
+      },
+      {
+        "source_ids": "26 234686",
+        "address": "1301-1325 FINCH AVE W M3J",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required."
+      },
+      {
+        "source_ids": "26 275460",
+        "address": "1 MAYBROOK DR M1V",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Exact record refreshed; minor, generic, uncertain or not clearly distinct work. Additional scope or identity verification required."
+      },
+      {
+        "source_ids": "26-144364-000-00",
+        "address": "735 Intermodal Dr, Brampton, ON, L6T 5W2",
+        "city": "Brampton",
+        "disposition": "HOLD",
+        "reason": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding."
+      },
+      {
+        "source_ids": "26-179325-000-00",
+        "address": "1000 Steeles Ave E, Brampton, ON, L6T 1A1",
+        "city": "Brampton",
+        "disposition": "HOLD",
+        "reason": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding."
+      },
+      {
+        "source_ids": "26-167833-000-00",
+        "address": "41 West Dr, Brampton, ON, L6T 4A1",
+        "city": "Brampton",
+        "disposition": "HOLD",
+        "reason": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding."
+      },
+      {
+        "source_ids": "26-172719-000-00",
+        "address": "4 Alfred Kuehne Blvd, Unit 10, Brampton, ON, L6T 4N3",
+        "city": "Brampton",
+        "disposition": "HOLD",
+        "reason": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding."
+      },
+      {
+        "source_ids": "26-176268-000-00",
+        "address": "8 Abacus Rd, Brampton, ON, L6T 5B7",
+        "city": "Brampton",
+        "disposition": "HOLD",
+        "reason": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding."
+      },
+      {
+        "source_ids": "26-186174-000-00",
+        "address": "8945 Torbram Rd, Brampton, ON,",
+        "city": "Brampton",
+        "disposition": "HOLD",
+        "reason": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding."
+      },
+      {
+        "source_ids": "26-152404-000-00",
+        "address": "612 Fogal Rd, Brampton, ON,",
+        "city": "Brampton",
+        "disposition": "HOLD",
+        "reason": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding."
+      },
+      {
+        "source_ids": "26-197584-000-00",
+        "address": "89 Mill St N, Brampton, ON, L6X 1T5",
+        "city": "Brampton",
+        "disposition": "INACTIVE_EXCLUDE",
+        "reason": "Cancelled in live municipal record."
+      },
+      {
+        "source_ids": "26-143473-000-00",
+        "address": "620 Fogal Rd, Brampton, ON,",
+        "city": "Brampton",
+        "disposition": "HOLD",
+        "reason": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding."
+      },
+      {
+        "source_ids": "26-169635-000-00",
+        "address": "622 Fogal Rd, Brampton, ON,",
+        "city": "Brampton",
+        "disposition": "HOLD",
+        "reason": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding."
+      },
+      {
+        "source_ids": "26-157434-000-00",
+        "address": "471 Main St S, Brampton, ON, L6Y 1N6",
+        "city": "Brampton",
+        "disposition": "HOLD",
+        "reason": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding."
+      },
+      {
+        "source_ids": "26-155911-000-00",
+        "address": "610 Fogal Rd, Brampton, ON,",
+        "city": "Brampton",
+        "disposition": "HOLD",
+        "reason": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding."
+      },
+      {
+        "source_ids": "26-176808-000-00",
+        "address": "375 Howden Blvd, Unit 8, Brampton, ON, L6S 4L6",
+        "city": "Brampton",
+        "disposition": "HOLD",
+        "reason": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding."
+      },
+      {
+        "source_ids": "26-182989-000-00",
+        "address": "99 Summerlea Rd, Brampton, ON, L6T 4V2",
+        "city": "Brampton",
+        "disposition": "HOLD",
+        "reason": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding."
+      },
+      {
+        "source_ids": "26-147528-000-00",
+        "address": "55 Cherrycrest Dr, Brampton, ON, L6P 3W4",
+        "city": "Brampton",
+        "disposition": "HOLD",
+        "reason": "Verified exact ID; vague/limited work, generic interior fit-out or uncertain distinct site. Confirm scope before adding."
+      },
+      {
+        "source_ids": "24230989WET01OZ",
+        "address": "230 Carlingview Drive",
+        "city": "Toronto",
+        "disposition": "EXISTING_PROJECT_ALIAS",
+        "project_id": "LC-311",
+        "reason": "182-room hotel; existing profile."
+      },
+      {
+        "source_ids": "26138384ESC23MV",
+        "address": "755 Passmore Avenue",
+        "city": "Toronto",
+        "disposition": "HOLD",
+        "reason": "Approved ancillary retail alterations; limited and unspecified commercial scope."
+      },
+      {
+        "source_ids": "26197414ESC20MV",
+        "address": "1539 KINGSTON RD",
+        "city": "Toronto",
+        "disposition": "CLOSED_MONITOR",
+        "reason": "Closed in municipal development GIS; no active work confirmed."
+      },
+      {
+        "source_ids": "26221077ESC23MV",
+        "address": "19 DAVENTRY RD",
+        "city": "Toronto",
+        "disposition": "CLOSED_MONITOR",
+        "reason": "Closed in municipal development GIS; no active work confirmed."
+      },
+      {
+        "source_ids": "26239367NNY06MV",
+        "address": "221-245 WILMINGTON AVE",
+        "city": "Toronto",
+        "disposition": "CLOSED_MONITOR",
+        "reason": "Closed in municipal development GIS; no active work confirmed."
+      },
+      {
+        "source_ids": "405555|2026 009983 000 00 PMX",
+        "address": "187 King Street South",
+        "city": "Waterloo",
+        "disposition": "HOLD",
+        "reason": "Issued retail-to-office interior fit-out; limited scope and site/unit reconciliation needed."
+      },
+      {
+        "source_ids": "408633|2026 013026 000 00 PRE",
+        "address": "494 Kingscourt Drive",
+        "city": "Waterloo",
+        "disposition": "EXCLUDE_RESIDENTIAL",
+        "reason": "Detached house; outside scope."
+      }
+    ],
+    "dispositions": {
+      "NEW_LIVE_SOURCE_REVIEWED_PROJECT": 38,
+      "HOLD": 42,
+      "POSSIBLE_EXISTING_PROFILE": 2,
+      "INACTIVE_EXCLUDE": 1,
+      "EXISTING_PROJECT_ALIAS": 1,
+      "CLOSED_MONITOR": 3,
+      "EXCLUDE_RESIDENTIAL": 1
+    },
+    "source_checks": "Toronto 82 trade/revision rows for 56 returned permit groups; Brampton exact ID queries returned 21 rows; four Mississauga issued permit records; Toronto development applications and Waterloo building permits. Not all queried IDs returned. No duplicate count for trades or revisions."
+  }
 }
