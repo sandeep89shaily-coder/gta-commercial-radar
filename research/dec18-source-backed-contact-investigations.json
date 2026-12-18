@@ -40,9 +40,17 @@
         "https://xanadu.ai/inception",
         "https://xanadu.ai/",
         "https://60birmingham.com/",
-        "https://thepermitmap.com/street/birmingham-st/"
+        "https://thepermitmap.com/street/birmingham-st/",
+        "https://www.tresmansteel.com/quadreal"
       ],
-      "warning": "2024 base shell completed; do not market base building as new. 2026 tenant fit-out separate."
+      "warning": "2024 base shell completed; do not market base building as new. 2026 tenant fit-out separate.",
+      "related_awarded_base_building": {
+        "builder": "Leeswood Construction",
+        "designer": "Ware Malcomb",
+        "scope": "Three-building 398,000 sq ft redevelopment, pre-Xanadu tenant fit-out",
+        "source": "https://www.tresmansteel.com/quadreal",
+        "limitation": "Leeswood is historical completed shell general contractor; do NOT infer it won Xanadu's 2026 cleanroom fit-out."
+      }
     },
     {
       "key": "collector-row-35",
@@ -102,9 +110,20 @@
         "https://cib-bic.ca/en/medias/articles/cib-commits-121-million-towards-housing-enabling-infrastructure/",
         "https://cib-bic.ca/en/projects/enabling-housing-supply/macville-housing-enabling-infrastructure/",
         "https://argoland.com/team/",
-        "https://argoland.com/contact/"
+        "https://argoland.com/contact/",
+        "https://peelregion.ca/construction/project-24-1969-june-17-2026-update",
+        "https://ca.linkedin.com/company/skygrid-construction-inc"
       ],
-      "warning": "$121m is loan not necessarily remaining procurement expenditure; already published existing C177."
+      "warning": "$121m is loan not necessarily remaining procurement expenditure; already published existing C177.",
+      "related_awarded_infrastructure": {
+        "owner": "Peel Region",
+        "package": "Macville water booster pump station / Project 24-1969",
+        "awardee": "Torbear Contracting Inc",
+        "public_award_source": "https://peelregion.ca/construction/project-24-1969-june-17-2026-update",
+        "subcontractor_and_JV_evidence": "SKYGRiD reported joint venture with Torbear delivering both Macville Booster and McVean Sewage Pumping Stations",
+        "JV_source": "https://ca.linkedin.com/company/skygrid-construction-inc",
+        "limitation": "Separately procured regional pump-station package; award does NOT mean all $121m Argo enabling-infrastructure scope was awarded to Torbear. Verify actual remaining Argo packages."
+      }
     },
     {
       "key": "email-QEW-AECOM",
@@ -154,9 +173,16 @@
         "https://www.fusioncorp.ca/post/toronto-building-to-double-in-size-as-part-of-transformation-to-boutique-hotel-in-downtown-toronto",
         "https://www.fusioncorp.ca/connect",
         "https://www.staymagazine.ca/articles/fusioncorp-developments-inc-to-expand-5-storey-residential-site-into-hotel",
-        "https://www.linkedin.com/posts/fusioncorpdevelopments_hotels-hospitality-hoteldevelopment-activity-7442189633913806849-wHPk"
+        "https://www.linkedin.com/posts/fusioncorpdevelopments_hotels-hospitality-hoteldevelopment-activity-7442189633913806849-wHPk",
+        "https://constructionlinks.ca/news/45-mutual-street-to-be-transformed-into-a-hotel/"
       ],
-      "warning": "The $8m value refers to an award from 2024; not new 2026 purchasing."
+      "warning": "The $8m value refers to an award from 2024; not new 2026 purchasing.",
+      "historical_award_detail": {
+        "awarded_in": "2024",
+        "contractor": "Fusioncorp Developments Inc.",
+        "project_manager_role": "Construction management contract previously awarded, not a Dec 2026 new award",
+        "source": "https://constructionlinks.ca/news/45-mutual-street-to-be-transformed-into-a-hotel/"
+      }
     },
     {
       "key": "collector-row-1",
