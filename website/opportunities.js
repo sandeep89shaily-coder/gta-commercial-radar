@@ -260,7 +260,7 @@
     target.setAttribute("aria-busy", "false");
     var filteredMode = state.lane !== "all" || state.city !== "all" || !!term;
     setEmpty(filtered.length === 0, count > 0 && filteredMode);
-    byId("op-result-count").textContent = filtered.length + " of " + count + " approved records shown";
+    byId("op-result-count").textContent = filtered.length + " of " + count + " procurement notices shown";
   }
   function focusMapRecord(rec) {
     if (!rec || !Number.isFinite(Number(rec.map_latitude)) || !Number.isFinite(Number(rec.map_longitude))) return;

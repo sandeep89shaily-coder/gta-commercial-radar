@@ -81,6 +81,12 @@
   if (!grid) return;
   const cards = Array.from(grid.querySelectorAll(".lc-card"));
   const inputs = ["lc-search","lc-industry","lc-location","lc-stage","lc-sort","lc-supplier","lc-commercial","lc-recency","lc-contact","lc-region","lc-investment","lc-depth","lc-contact-role"].map(el).filter(Boolean);
+  // The homepage submits a native GET search to the full, already-rendered corpus.
+  // Only recognized controls are initialized; query text is never inserted as HTML.
+  const initialParams = new URLSearchParams(window.location.search);
+  if (el("lc-search")) el("lc-search").value = (initialParams.get("q") || "").slice(0,300);
+  const initialDepth = initialParams.get("depth");
+  if (el("lc-depth") && ["detailed","brief","tracking"].includes(initialDepth)) el("lc-depth").value = initialDepth;
   const normalize = value => String(value || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
   const searchable = new Map(cards.map(c => [c, normalize([c.dataset.projectId,c.dataset.name,c.dataset.search,c.textContent].join(" "))]));
   const titleText = c => normalize(c.querySelector("h3")?.textContent || c.dataset.name);

@@ -11,9 +11,9 @@
   <link rel="stylesheet" href="./premium.css?v=20261216-approved-brand">
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.css" crossorigin="">
   <link rel="stylesheet" href="./opportunities.css">
-  <link rel="stylesheet" href="./premium-opportunities.css">
+  <link rel="stylesheet" href="./premium-opportunities.css?v=20261217-research-scope">
   <script src="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js" defer crossorigin=""></script>
-  <script src="./opportunities.js?v=20261216-municipality-map" defer></script>
+  <script src="./opportunities.js?v=20261217-research-scope" defer></script>
   <style>
     .op-watchlist { background: #f1f5fa; }
     .op-card.op-watchlist-panel { display: block; min-height: 0; padding: clamp(1.25rem, 4vw, 2.5rem); }
@@ -100,7 +100,7 @@
         </div>
 
         <div class="op-stats" aria-label="Published research overview">
-          <div class="op-stat"><span class="op-stat-label">Published candidates</span><strong id="metric-total">—</strong><small>Within the rolling window</small></div>
+          <div class="op-stat"><span class="op-stat-label">Procurement notices</span><strong id="metric-total">—</strong><small>Within the rolling window</small></div>
           <div class="op-stat"><span class="op-stat-label">Industrial &amp; equipment</span><strong id="metric-industrial">—</strong><small>Manufacturing and plant signals</small></div>
           <div class="op-stat"><span class="op-stat-label">Commercial development</span><strong id="metric-commercial">—</strong><small>Buildings and services</small></div>
           <div class="op-stat"><span class="op-stat-label">Markets represented</span><strong id="metric-cities">—</strong><small>Not a claim of full city coverage</small></div>
@@ -133,21 +133,30 @@
         </section>
 
         <div class="op-explore-layout">
-          <aside class="op-filter-sidebar" aria-label="Opportunity filters">
-            <div class="op-filter-heading"><span>01 / RESEARCH FILTERS</span><strong>Refine your view</strong><p>Explore by category, location and original-source details.</p></div>
-        <div class="op-toolbar" aria-label="Filter opportunities">
+          <aside class="op-filter-sidebar" aria-label="Procurement board filters">
+            <div class="op-filter-heading"><span>01 / RESEARCH FILTERS</span><strong>Refine your view</strong><p>Filter the procurement board by category, location or keyword.</p></div>
+        <div class="op-directory-access">
+            <a class="op-directory-link" href="./project-lifecycles.html">All lifecycle research</a>
+            <form action="./project-lifecycles.html" method="get" class="op-directory-search">
+              <label for="full-research-query">Search all published project research</label>
+              <input type="search" id="full-research-query" name="q" placeholder="Company, project, equipment…" maxlength="300">
+              <button type="submit">Search directory</button>
+            </form>
+            <a href="./project-lifecycles.html?depth=detailed">Detailed investigations</a>
+          </div>
+          <div class="op-toolbar" aria-label="Filter opportunities">
           <div class="op-tabs" role="group" aria-label="Opportunity category">
-            <button class="op-tab active" data-lane="all" type="button" aria-pressed="true">All research <span id="tab-all-count"></span></button>
+            <button class="op-tab active" data-lane="all" type="button" aria-pressed="true">All procurement notices <span id="tab-all-count"></span></button>
             <button class="op-tab" data-lane="industrial_equipment" type="button" aria-pressed="false">Industrial &amp; equipment</button>
             <button class="op-tab" data-lane="commercial_development" type="button" aria-pressed="false">Commercial development</button>
           </div>
           <div class="op-filter-line">
-            <label class="op-search"><span class="sr-only">Search projects</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.7" cy="10.7" r="6.6"/><path d="m16 16 5 5"/></svg><input id="op-search-input" type="search" placeholder="Search company, city, scope or application…" autocomplete="off"></label>
+            <label class="op-search"><span class="sr-only">Search procurement notices</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.7" cy="10.7" r="6.6"/><path d="m16 16 5 5"/></svg><input id="op-search-input" type="search" placeholder="Search procurement notices…" autocomplete="off"></label>
             <label class="op-select-wrap"><span class="sr-only">Filter by municipality</span><select id="op-city"><option value="all">All municipalities</option></select></label>
             <label class="op-select-wrap"><span class="sr-only">Sort opportunity list</span><select id="op-sort"><option value="recent">Newest source date</option><option value="city">City A–Z</option></select></label>
             <button class="op-clear" id="op-clear" type="button">Reset</button>
           </div>
-          <div class="op-result-meta"><span id="op-result-count">Loading research…</span><span>Research candidates · Not confirmed open bids</span></div>
+          <div class="op-result-meta"><span id="op-result-count">Loading research…</span><span>Procurement notices only · Verify issuer status and eligibility</span></div>
         </div>
 
           </aside>

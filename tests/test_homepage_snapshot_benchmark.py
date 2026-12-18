@@ -22,12 +22,14 @@ class HomepageSnapshotTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp)
             page = out / "index.html"
-            page.write_text("<!-- PUBLIC RESEARCH COUNTS --><!-- INITIAL APPROVED RECORDS -->", encoding="utf-8")
+            page.write_text("<!-- PUBLIC RESEARCH COUNTS --><!-- INITIAL APPROVED RECORDS --> <a>All lifecycle research <!-- FULL LIFECYCLE COUNT --></a><a>Detailed investigations <!-- FULL DOSSIER COUNT --></a>", encoding="utf-8")
             seo.render_homepage_snapshot(out, rows, lifecycle, [{}], (4, 1), dt.date(2026,12,15))
             markup = page.read_text(encoding="utf-8")
             self.assertEqual(markup.count("home-initial-card"), 6)
             self.assertIn("<strong>4</strong><span>Registered project identities", markup)
             self.assertIn("<strong>2</strong><span>Published lifecycle research records", markup)
+            self.assertIn("All lifecycle research 2</a>", markup)
+            self.assertIn("Detailed investigations 1</a>", markup)
             self.assertIn("not counts of open bids", markup)
             self.assertIn("Original issuer notice", markup)
             self.assertIn(seo.project_path(rows[7]), markup)
