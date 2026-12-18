@@ -86,7 +86,10 @@
   const initialParams = new URLSearchParams(window.location.search);
   if (el("lc-search")) el("lc-search").value = (initialParams.get("q") || "").slice(0,300);
   const initialDepth = initialParams.get("depth");
-  if (el("lc-depth") && ["detailed","brief","tracking"].includes(initialDepth)) el("lc-depth").value = initialDepth;
+  if (el("lc-depth") && ["detailed","brief","tracking"].includes(initialDepth)) {
+    el("lc-depth").value = initialDepth;
+    if (el("lc-advanced")) el("lc-advanced").open = true;
+  }
   const normalize = value => String(value || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
   const searchable = new Map(cards.map(c => [c, normalize([c.dataset.projectId,c.dataset.name,c.dataset.search,c.textContent].join(" "))]));
   const titleText = c => normalize(c.querySelector("h3")?.textContent || c.dataset.name);
@@ -153,6 +156,7 @@
         i.value = value;
       });
       el("lc-saved-only").checked = false;
+      if (el("lc-advanced") && inputs.some(i => i.closest("#lc-advanced") && i.value)) el("lc-advanced").open = true;
       view = "grid"; refreshWatchlist("Saved filters restored."); render();
     });
     el("lc-clear-saved").addEventListener("click", () => {
@@ -283,7 +287,8 @@
     const published = publishedCards.reduce((count,c)=>count + (c.dataset.researchRecordCount==="2" ? 2 : 1),0);
     const tracked = selected.filter(c=>c.dataset.kind==="tracking").length;
     const dossiers = selected.filter(c=>c.dataset.detailed==="true").length;
-    el("lc-count").textContent = published + " published research records match · " + dossiers + " with detailed research · " + publishedCards.length + " published directory entries · " + tracked + " tracking only";
+    el("lc-count").textContent = selected.length + " matching research entries";
+    if (el("lc-result-breakdown")) el("lc-result-breakdown").textContent = published + " published research records match · " + dossiers + " with detailed research · " + publishedCards.length + " published directory entries · " + tracked + " tracking only";
     el("lc-empty").hidden=selected.length!==0;
     grid.hidden=view==="map";
     grid.classList.toggle("lc-list",view==="list");

@@ -306,8 +306,8 @@ class PublicOpportunityWebsite(unittest.TestCase):
     def test_homepage_links_directly_to_opportunity_board(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('href="./opportunities.html"', html)
-        self.assertIn("Browse opportunity research", html)
-        self.assertIn("Investment activity and potential supplier demand", html)
+        self.assertIn("Explore the full procurement board and Ontario map", html)
+        self.assertIn("What investment activity could mean for your business", html)
         self.assertIn("not confirmed open orders", html)
 
 if __name__ == "__main__":

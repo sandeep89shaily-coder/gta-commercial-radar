@@ -171,7 +171,7 @@ def page(path, title, description, body, crumbs, extra=None):
         data.append(extra)
     ld = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
     briefing_assets = '<link rel="stylesheet" href="/research-briefing.css"><script defer src="/research-briefing.js"></script>' if path == "project-lifecycles.html" else ""
-    nav_items = (("opportunities.html", "Live opportunities"), ("project-lifecycles.html", "Project lifecycles"), ("research.html", "Industries and cities"), ("organizations.html", "Company research"), ("services.html", "Research services"), ("request-sample.html", "Request sample"))
+    nav_items = (("project-lifecycles.html", "Business intelligence"), ("organizations.html", "Company intelligence"), ("research.html", "Markets & industries"), ("request-sample.html", "Request intelligence"))
     nav_html = " ".join('<a href="' + esc(BASE + target) + '"' + (' aria-current="page"' if path == target else "") + '>' + esc(label) + "</a>" for target, label in nav_items)
     return f"""<!doctype html>
 <html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -747,12 +747,13 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
                           f'{linked} linked to published lifecycle briefs. '
                           'Published briefs can include several milestones for a project; '
                           'the remaining identity-only entries are shown separately.</p>')
-    controls = f'''<section class="lc-dashboard" aria-label="Project directory">{master_summary}
-      <div class="lc-stats"><div><strong>{published_document_count}</strong><span>Published project research records</span></div><div><strong>{len(tracking)}</strong><span>Tracking-only entries</span></div><div><strong>{len(dossiers)}</strong><span>Detailed investigations available</span></div><div><strong>{recent}</strong><span>Published briefs with milestones in the last 7 days</span></div></div><p class="lc-note">Search every published brief and detailed dossier in one directory. The published total counts each brief and each separately published investigation as a research document. Linked investigations share a directory card with their project brief. The total is not a count of unique projects; tracking-only entries are excluded.</p>
+    controls = f'''<section class="lc-dashboard" aria-label="Project directory"><details class="lc-coverage"><summary>Research coverage and methodology</summary>{master_summary}
+      <div class="lc-stats"><div><strong>{published_document_count}</strong><span>Published project research records</span></div><div><strong>{len(tracking)}</strong><span>Tracking-only entries</span></div><div><strong>{len(dossiers)}</strong><span>Detailed investigations available</span></div><div><strong>{recent}</strong><span>Published briefs with milestones in the last 7 days</span></div></div><p class="lc-note">Search every published brief and detailed dossier in one directory. The published total counts each brief and each separately published investigation as a research document. Linked investigations share a directory card with their project brief. The total is not a count of unique projects; tracking-only entries are excluded.</p><p id="lc-result-breakdown" class="lc-note">{published_document_count} published research records · {len(dossiers)} with detailed research · {len(items) + len(standalone_dossiers)} published directory entries · {len(tracking)} tracking-only entries</p></details>
       <div class="lc-controls"><label>Search<input id="lc-search" type="search" placeholder="Company, project, equipment…"></label>
       <label>Industry<select id="lc-industry">{options([lifecycle_industry(r) for r in items] + [r["sector"] for r in dossiers] + (["Unclassified"] if tracking else []),"All industries")}</select></label>
       <label>Location<select id="lc-location">{options([r["city"] for r in items] + [r["location"] for r in tracking] + (["Ontario"] if dossiers else []),"All Ontario")}</select></label>
       <label>Stage<select id="lc-stage">{options([lifecycle_stage(r) for r in items] + (["Detailed research"] if dossiers else []) + (["Tracking / verification pending"] if tracking else []),"All stages")}</select></label>
+      </div><details class="lc-advanced" id="lc-advanced"><summary>Advanced filters</summary><div class="lc-controls">
       <label>Products &amp; services<select id="lc-supplier">{options(SUPPLIER_TERMS,"All supplier topics")}</select></label>
       <label>Commercial status<select id="lc-commercial">{options(["Early-stage research","Award mentioned — verify scope","Monitor / verify purchasing","Detailed research — verify purchasing","Tracking only"] + list(COMMERCIAL_TOPICS),"All commercial statuses")}</select></label>
       <label>Publication recency<select id="lc-recency"><option value="">Any publication date</option><option value="7">Published in last 7 days</option><option value="30">Published in last 30 days</option></select></label>
@@ -762,11 +763,11 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
       <label>Reported project-scale amount<select id="lc-investment"><option value="">Any disclosed or unknown amount</option><option value="under1">Under CAD 1 million</option><option value="1to10">CAD 1–under 10 million</option><option value="10to100">CAD 10–under 100 million</option><option value="100to1000">CAD 100–under 1 billion</option><option value="over1000">CAD 1 billion and above</option><option value="unranked">No rankable project-scale amount</option></select></label>
       <label>Research depth<select id="lc-depth"><option value="">All research levels</option><option value="detailed">Detailed investigation</option><option value="brief">Published brief only</option><option value="tracking">Tracking only</option></select></label></div>
       <p class="lc-note">Regional matching uses identified municipalities in the provincial <a href="https://www.ontario.ca/document/size-and-location-urban-growth-centres-greater-golden-horseshoe/introduction">GGH geography</a>; ambiguous locations are excluded from the regional filter. Amount ranges exclude funding, financing and contract-only disclosures from ranking where their basis identifies them; figures may be conditional estimates, not available supplier spend.</p>
-      <p class="lc-note">Supplier topics match terms mentioned in published research, including historical or awarded work. They are not confirmed requirements. Recency uses recorded publication events, not source dates. Commercial topics indicate research directions, not unawarded packages. Contact roles are based on published descriptions; none guarantees buyer authority. For open and restricted tenders, use the <a href="/opportunities.html">procurement board</a>.</p>
-      <div class="lc-toolbar"><p id="lc-count" aria-live="polite">{published_document_count} published research records · {len(dossiers)} with detailed research · {len(items) + len(standalone_dossiers)} published directory entries · {len(tracking)} tracking-only entries</p>
+      <p class="lc-note">Supplier topics match terms mentioned in published research, including historical or awarded work. They are not confirmed requirements. Recency uses recorded publication events, not source dates. Commercial topics indicate research directions, not unawarded packages. Contact roles are based on published descriptions; none guarantees buyer authority. For open and restricted tenders, use the <a href="/opportunities.html">procurement board</a>.</p></details>
+      <div class="lc-toolbar"><p id="lc-count" aria-live="polite">{len(items) + len(standalone_dossiers) + len(tracking)} research entries</p>
       <label>Sort <select id="lc-sort"><option value="recent">Latest updates first</option><option value="value">Highest reported value</option><option value="name">Company A–Z</option></select></label>
       <div class="lc-view" role="group" aria-label="Display view"><button type="button" data-view="grid" aria-pressed="true">Grid</button><button type="button" data-view="list" aria-pressed="false">List</button><button type="button" data-view="map" aria-pressed="false">Map</button></div>
-      <button type="button" id="lc-apply-search">Search projects</button><button type="button" id="lc-reset">Clear filters</button></div>
+      <button type="button" id="lc-reset">Clear filters</button></div>
       <div class="lc-watchlist" id="lc-watchlist" hidden><div><strong>My research watchlist</strong><p>Save project profiles and a preferred search on this browser. No account or email needed; no automatic notifications.</p></div>
       <label><input type="checkbox" id="lc-saved-only"> Show saved profiles only</label>
       <button type="button" id="lc-save-search">Save current filters</button><button type="button" id="lc-restore-search">Restore saved filters</button><button type="button" id="lc-clear-saved">Clear saved research</button>
@@ -836,7 +837,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
                 f'<h3>{esc(r["name"])}</h3><p class="lc-location">{esc(r["location"])}</p>'
                 '<p class="lc-note">Project identity, current status and commercial details await publication review.</p>'
                 '<details><summary>Tracking details</summary><p>This entry is part of the research register. No verified milestone, investment, contact or live procurement package is asserted here. A published brief may exist separately until identities are reconciled.</p></details></article>')
-    return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + "".join(dossier_card(r) for r in standalone_dossiers) + "".join(tracking_card(r) for r in tracking) + '</div><div class="lc-load-controls" id="lc-load-controls" hidden><button id="lc-load-more" type="button">Show more projects</button><a href="#lc-count">Back to filters</a></div></section><script defer src="/lifecycle-dashboard.js?v=20261217-research-scope"></script>'
+    return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + "".join(dossier_card(r) for r in standalone_dossiers) + "".join(tracking_card(r) for r in tracking) + '</div><div class="lc-load-controls" id="lc-load-controls" hidden><button id="lc-load-more" type="button">Show more projects</button><a href="#lc-count">Back to filters</a></div></section><script defer src="/lifecycle-dashboard.js?v=20261217-intelligence-first"></script>'
 
 
 # Keep existing SEO destinations and use the same matching logic as their landing pages.
@@ -1002,8 +1003,10 @@ def render_homepage_snapshot(out, current_rows, lifecycle_rows, dossiers, master
         '<div><strong>' + str(n) + '</strong><span>' + esc(label) + '</span></div>'
         for n, label in (x for x in counts if x is not None)) + '</div>'
     metrics += '<p class="home-snapshot-note">Research coverage as assembled on ' + esc(today.isoformat()) + ' (Ontario date). These are not counts of open bids.</p>'
+    if "home-intelligence-search" in page_html:
+        metrics = ""  # Homepage is commercial intelligence, not a database dashboard.
     selected = sorted(current_rows, key=lambda r: (r["source_date"], r["id"]), reverse=True)[:6]
-    intro = '<p class="home-snapshot-note" data-initial-research>Published procurement snapshot · ' + esc(today.isoformat()) + '. Confirm deadlines and eligibility with the issuer. Interactive filters load separately.</p>'
+    intro = '<p class="home-snapshot-note" data-initial-research>Published procurement snapshot · ' + esc(today.isoformat()) + '. Confirm deadlines and eligibility with the issuer.</p>'
     entries = []
     for row in selected:
         entries.append('<article class="op-card home-initial-card"><div class="op-card-content">'
