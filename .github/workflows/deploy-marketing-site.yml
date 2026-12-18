@@ -33,6 +33,7 @@ on:
       - 'website/seo.css'
       - 'website/sitemap.xml'
       - 'website/data/opportunities.json'
+      - 'editorial/publication-proof.json'
       - 'website/data/opportunity-map-overrides.json'
       - 'tests/test_public_opportunities_website.py'
       - 'website/opportunities.html'
