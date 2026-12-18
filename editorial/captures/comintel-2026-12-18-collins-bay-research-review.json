@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "kind": "editorial_source_review_not_official_issuer_capture",
+  "record_id": "canadabuys:ws6030931172-doc6031264253",
+  "captured_at": "2026-12-18T14:58:01.276Z",
+  "issuer_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws6030931172-doc6031264253",
+  "secondary_public_sources": [
+    "https://app.rfps.ca/rfps/18157-eq754-270807-csc-cbi-lead-abatement-csc-collins-bay-institution-kingston-ontario/",
+    "https://bidscopeai.com/opportunities/2becb51c-d88e-4aaf-9f9a-1e0b435b9b6c",
+    "https://www.cleat.ai/government/contracts/eq754-270807-csc-cbi-lead-abatement-csc-collins-bay-institution-kingston-ontario-eq754-270807-limination-du-plomb-l-tablissement-de-collins-bay-du-scc-kingston-ontario-csz0"
+  ],
+  "confirmed_claims": {
+    "solicitation": "WS6030931172 / EQ754-270807 / Doc6031264253",
+    "procuring_authority": "Public Services and Procurement Canada for Correctional Service Canada",
+    "site": "Spiritual Building, Collins Bay Institution, 1455 Bath Road, Kingston, Ontario",
+    "scope": "Lead and hazardous-materials abatement and advisory/design documentation to support renovations and health/safety compliance",
+    "contracting_authority": "Mirunalini Premkumar",
+    "published_business_email": "mirunalini.premkumar@tpsgc-pwgsc.gc.ca",
+    "published_phone": "437-328-9245",
+    "advertised_deadline": "2027-01-14 14:00 EST",
+    "site_visit": "2027-01-07 10:00 EST",
+    "completion_period": "14 weeks following offer acceptance",
+    "required_participation_plan": "Indigenous Participation Plan referenced in solicitation"
+  },
+  "limitations": [
+    "Original restricted issuer tender and amendments were not accessed; secondary public copies corroborate contact and timeline.",
+    "Some public mirrors contradict each other on site visit attendance being mandatory versus optional; do not certify eligibility.",
+    "No separately unawarded subcontract package, award amount or guaranteed spend identified.",
+    "This document records a source-backed editorial review of public tender metadata, not a verbatim or official source-page capture."
+  ]
+}
