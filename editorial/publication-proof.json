@@ -16552,17 +16552,17 @@
     }
   },
   "lifecycle:LC-445": {
-    "record_sha256": "302531d0a00ab1e6c215fd85d656c339d4bf50dc69f2e85a6d604a9bc06119d8",
+    "record_sha256": "e4ecdd20c34a21f9916076d096d42865ef76ee7fa71c7dce1b37c44ed78e1866",
     "publisher": "City of Mississauga (planning authority)",
-    "capture_file": "captures/municipal-bulk-2026-12-16.json",
-    "capture_sha256": "dafddd3cafa4eaf5d2d76c0dfc768e8491a92c8a13c00095a692c580488a46e2",
-    "captured_at": "2026-12-17T01:18:25.255592+00:00",
-    "approved_at": "2026-12-17T01:18:25.255592+00:00",
+    "capture_file": "captures/dec18-seven-project-context-review.json",
+    "capture_sha256": "85fcfa5f7e4c1a1f3db7ec3d2f23a78ddef4a455bf57175b2262a090d9765eb7",
+    "captured_at": "2026-12-18T16:29:30.800Z",
+    "approved_at": "2026-12-18T16:29:30.800Z",
     "stage_as_of": "2026-12-16",
-    "reviewer": "ComIntel AI-assisted live municipal source review; operator authorized qualified project publication",
-    "rights_basis": "Original factual summaries with attribution and exact authoritative source links. No protected source documents, graphic assets, personal applicant names or raw dataset redistributed. Municipal open-data portal permits commercial reuse subject to its terms.",
+    "reviewer": "ComIntel AI-assisted editorial source review; operator authorized verified publication",
+    "rights_basis": "Original factual summaries with attribution and public source links; no raw data, copyrighted prose or documents republished. Original factual summaries with attribution and exact authoritative source links. No protected source documents, graphic assets, personal applicant names or raw dataset redistributed. Municipal open-data portal permits commercial reuse subject to its terms.",
     "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
-    "verification_limitation": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender.",
+    "verification_limitation": "Exact file number matches municipal source. The secondary report supplies proposed gross floor area, not approved space or purchasing scope. No open supplier package or named purchasing authority verified.",
     "reviewed_claims": {
       "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+26%2F25+W5%27&outFields=%2A&returnGeometry=false&f=json",
       "source_project_id": "SP 26/25 W5",
@@ -16589,7 +16589,8 @@
       "procurement_value_status": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender.",
       "dwelling_units": null,
       "commercial_area_sqm": null
-    }
+    },
+    "independent_source_url": "https://mississaugaiq.ca/development/applications/5990-indian-line/"
   },
   "lifecycle:LC-446": {
     "record_sha256": "09a3139c66a9c49c06e1d8d88d833eeb9775f55210a298ce525ac29a93ccc238",
@@ -16672,17 +16673,17 @@
     }
   },
   "lifecycle:LC-448": {
-    "record_sha256": "f82fe4e086f9e95bc7b793726693828bd708bcdc02beae974628e0e20bd3b3e8",
+    "record_sha256": "b3f4a3b03b6ab702039e575db2f0abdedd6f4c39c7a77a9d597959dd3f24d274",
     "publisher": "City of Mississauga (planning authority)",
-    "capture_file": "captures/municipal-bulk-2026-12-16.json",
-    "capture_sha256": "dafddd3cafa4eaf5d2d76c0dfc768e8491a92c8a13c00095a692c580488a46e2",
-    "captured_at": "2026-12-17T01:18:25.255592+00:00",
-    "approved_at": "2026-12-17T01:18:25.255592+00:00",
+    "capture_file": "captures/dec18-seven-project-context-review.json",
+    "capture_sha256": "85fcfa5f7e4c1a1f3db7ec3d2f23a78ddef4a455bf57175b2262a090d9765eb7",
+    "captured_at": "2026-12-18T16:29:30.800Z",
+    "approved_at": "2026-12-18T16:29:30.800Z",
     "stage_as_of": "2026-12-16",
-    "reviewer": "ComIntel AI-assisted live municipal source review; operator authorized qualified project publication",
-    "rights_basis": "Original factual summaries with attribution and exact authoritative source links. No protected source documents, graphic assets, personal applicant names or raw dataset redistributed. Municipal open-data portal permits commercial reuse subject to its terms.",
+    "reviewer": "ComIntel AI-assisted editorial source review; operator authorized verified publication",
+    "rights_basis": "Original factual summaries with attribution and public source links; no raw data, copyrighted prose or documents republished. Original factual summaries with attribution and exact authoritative source links. No protected source documents, graphic assets, personal applicant names or raw dataset redistributed. Municipal open-data portal permits commercial reuse subject to its terms.",
     "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
-    "verification_limitation": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender.",
+    "verification_limitation": "Official company facility page and site guide identify the operating location; they do not establish the addition's applicant or purchasing authority. No open supplier package or named purchasing authority verified.",
     "reviewed_claims": {
       "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+26%2F35+W9%27&outFields=%2A&returnGeometry=false&f=json",
       "source_project_id": "SP 26/35 W9",
@@ -16709,7 +16710,8 @@
       "procurement_value_status": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender.",
       "dwelling_units": null,
       "commercial_area_sqm": null
-    }
+    },
+    "independent_source_url": "https://www.patheon.com/us/en/site-locations/toronto-on.html"
   },
   "lifecycle:LC-449": {
     "record_sha256": "60efab957d0460f0a88118f2c692a5a4eacec9d5f3f3e816f9d5ee114214f02d",
@@ -16752,17 +16754,17 @@
     }
   },
   "lifecycle:LC-450": {
-    "record_sha256": "6fb6b8319851f5ba735a5ec31560a51e0b7c5f96245d01ed2d299e416abffebf",
+    "record_sha256": "f8482a3b1d63a19b9e0d65585286217d76733c357c4a1f12b77945cf58759e05",
     "publisher": "City of Mississauga (planning authority)",
-    "capture_file": "captures/municipal-bulk-2026-12-16.json",
-    "capture_sha256": "dafddd3cafa4eaf5d2d76c0dfc768e8491a92c8a13c00095a692c580488a46e2",
-    "captured_at": "2026-12-17T01:18:25.255592+00:00",
-    "approved_at": "2026-12-17T01:18:25.255592+00:00",
+    "capture_file": "captures/dec18-seven-project-context-review.json",
+    "capture_sha256": "85fcfa5f7e4c1a1f3db7ec3d2f23a78ddef4a455bf57175b2262a090d9765eb7",
+    "captured_at": "2026-12-18T16:29:30.800Z",
+    "approved_at": "2026-12-18T16:29:30.800Z",
     "stage_as_of": "2026-12-16",
-    "reviewer": "ComIntel AI-assisted live municipal source review; operator authorized qualified project publication",
-    "rights_basis": "Original factual summaries with attribution and exact authoritative source links. No protected source documents, graphic assets, personal applicant names or raw dataset redistributed. Municipal open-data portal permits commercial reuse subject to its terms.",
+    "reviewer": "ComIntel AI-assisted editorial source review; operator authorized verified publication",
+    "rights_basis": "Original factual summaries with attribution and public source links; no raw data, copyrighted prose or documents republished. Original factual summaries with attribution and exact authoritative source links. No protected source documents, graphic assets, personal applicant names or raw dataset redistributed. Municipal open-data portal permits commercial reuse subject to its terms.",
     "rights_url": "https://opendata-mississauga.hub.arcgis.com/",
-    "verification_limitation": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender.",
+    "verification_limitation": "Exact application file number matches primary City record; proposed floor area is separately reported, not approved. Current purchaser and delivery team remain unknown. No open supplier package or named purchasing authority verified.",
     "reviewed_claims": {
       "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+26%2F30+W11%27&outFields=%2A&returnGeometry=false&f=json",
       "source_project_id": "SP 26/30 W11",
@@ -16789,7 +16791,8 @@
       "procurement_value_status": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender.",
       "dwelling_units": null,
       "commercial_area_sqm": null
-    }
+    },
+    "independent_source_url": "https://mississaugaiq.ca/development/applications/8-falconer-drive/"
   },
   "lifecycle:LC-451": {
     "record_sha256": "1c0956812a03532b0a9c28114a538ca08b39be2d2d545a59cc407d1b790c8d1e",
@@ -18032,17 +18035,17 @@
     }
   },
   "lifecycle:LC-482": {
-    "record_sha256": "5f0ab513d34a146a8f603bf7acfb16d1d41d69f4c743cbfe92a9d54cf79e239e",
+    "record_sha256": "8b37c70bcbe97170e5939e78ceebeef296505a92c1840b2d422c231bb64ed2f6",
     "publisher": "City of Toronto",
-    "capture_file": "captures/permit-bulk-2026-12-16.json",
-    "capture_sha256": "29c86696f37486876a48f29a95f8e19bcfa4277597427e28a97a14ca51ce9ed5",
-    "captured_at": "2026-12-17T01:31:26.399206+00:00",
-    "approved_at": "2026-12-17T01:31:26.399206+00:00",
+    "capture_file": "captures/dec18-seven-project-context-review.json",
+    "capture_sha256": "85fcfa5f7e4c1a1f3db7ec3d2f23a78ddef4a455bf57175b2262a090d9765eb7",
+    "captured_at": "2026-12-18T16:29:30.800Z",
+    "approved_at": "2026-12-18T16:29:30.800Z",
     "stage_as_of": "2026-12-16",
-    "reviewer": "ComIntel AI-assisted live municipal permit source review; operator authorized qualified project publication",
-    "rights_basis": "Original factual summaries with attribution and exact authoritative source links. No protected source documents, graphic assets, personal applicant names or raw dataset redistributed. Municipal open-data portal permits commercial reuse subject to its terms.",
+    "reviewer": "ComIntel AI-assisted editorial source review; operator authorized verified publication",
+    "rights_basis": "Original factual summaries with attribution and public source links; no raw data, copyrighted prose or documents republished. Original factual summaries with attribution and exact authoritative source links. No protected source documents, graphic assets, personal applicant names or raw dataset redistributed. Municipal open-data portal permits commercial reuse subject to its terms.",
     "rights_url": "https://open.toronto.ca/open-data-licence/",
-    "verification_limitation": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender.",
+    "verification_limitation": "Habitat GTA's own announcement and facility page identify the factory and address; do not infer the current permit applicant or remaining contracts. No open supplier package or named purchasing authority verified.",
     "reviewed_claims": {
       "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2225+224178+BLD%22%5D%7D&limit=20",
       "source_project_id": "25 224178 BLD",
@@ -18069,20 +18072,21 @@
       "procurement_value_status": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender.",
       "dwelling_units": null,
       "commercial_area_sqm": null
-    }
+    },
+    "independent_source_url": "https://habitatgta.ca/build-factory-opening/"
   },
   "lifecycle:LC-483": {
-    "record_sha256": "aa6fa2c393a0e0a3bcc87bd018a806819bc36514aaa73f2183f285000a10261e",
+    "record_sha256": "4a8180b8dc3051641b6e10de9de7db925be7bb3cb0c63007327f4efeebfed1d3",
     "publisher": "City of Toronto",
-    "capture_file": "captures/comintel-2026-12-17-daily-output-reviewed.json",
-    "capture_sha256": "f0c9b19862944e74cf2c82a429f72bc99569c172a44e4f5f4c9d930b760b4f0d",
-    "captured_at": "2026-12-17T14:30:20.502Z",
-    "approved_at": "2026-12-18T15:38:03.314Z",
+    "capture_file": "captures/dec18-seven-project-context-review.json",
+    "capture_sha256": "85fcfa5f7e4c1a1f3db7ec3d2f23a78ddef4a455bf57175b2262a090d9765eb7",
+    "captured_at": "2026-12-18T16:29:30.800Z",
+    "approved_at": "2026-12-18T16:29:30.800Z",
     "stage_as_of": "2026-12-18",
-    "reviewer": "ComIntel editorial source review (operator authorized)",
-    "rights_basis": "City of Toronto public permit facts under Toronto Open Data Licence; independently reported Xanadu tenancy and facility scope paraphrased with attribution.",
+    "reviewer": "ComIntel AI-assisted editorial source review; operator authorized verified publication",
+    "rights_basis": "Original factual summaries with attribution and public source links; no raw data, copyrighted prose or documents republished. City of Toronto public permit facts under Toronto Open Data Licence; independently reported Xanadu tenancy and facility scope paraphrased with attribution.",
     "rights_url": "https://open.toronto.ca/open-data-licence/",
-    "verification_limitation": "Independent August 31 reporting corroborates Xanadu's tenant project at 60 Birmingham Street. Municipal permit revision data is dated separately; direct linkage of each permit to Xanadu, specific unawarded work packages and buyers is not established.",
+    "verification_limitation": "Company and contractor announcements support distinguishing the facility and shell construction; the current fit-out buyer and contractor remain unverified. No open supplier package or named purchasing authority verified.",
     "reviewed_claims": {
       "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A%5B%2226%20221422%20PLB%22%2C%2226%20221422%20DRN%22%5D%7D&limit=20",
       "source_project_id": "26 221422 BLD; 26 221422 HVA",
@@ -18110,7 +18114,7 @@
       "dwelling_units": null,
       "commercial_area_sqm": null
     },
-    "independent_source_url": "https://www.connectcre.ca/stories/xanadu-turns-former-soup-factory-into-158k-sf-quantum-hub/"
+    "independent_source_url": "https://xanadu.ai/inception"
   },
   "lifecycle:LC-484": {
     "record_sha256": "ecd70256ff6ab5b670cb0e3c81eec220c32ed95d3b28e37dbf1fa03422a524b9",
@@ -18834,17 +18838,17 @@
     }
   },
   "lifecycle:LC-502": {
-    "record_sha256": "2fdbda9d4ab981068e4e2ce67d0d1d5591bb4601e5b82d85b60366e3b98d0910",
+    "record_sha256": "efb0cbad246894decd596400a2d15b78cb4c7b9b87879dc6f1a04b4317fd4748",
     "publisher": "City of Toronto",
-    "capture_file": "captures/permit-bulk-2026-12-16.json",
-    "capture_sha256": "29c86696f37486876a48f29a95f8e19bcfa4277597427e28a97a14ca51ce9ed5",
-    "captured_at": "2026-12-17T01:31:26.399206+00:00",
-    "approved_at": "2026-12-17T01:31:26.399206+00:00",
+    "capture_file": "captures/dec18-seven-project-context-review.json",
+    "capture_sha256": "85fcfa5f7e4c1a1f3db7ec3d2f23a78ddef4a455bf57175b2262a090d9765eb7",
+    "captured_at": "2026-12-18T16:29:30.800Z",
+    "approved_at": "2026-12-18T16:29:30.800Z",
     "stage_as_of": "2026-12-16",
-    "reviewer": "ComIntel AI-assisted live municipal permit source review; operator authorized qualified project publication",
-    "rights_basis": "Original factual summaries with attribution and exact authoritative source links. No protected source documents, graphic assets, personal applicant names or raw dataset redistributed. Municipal open-data portal permits commercial reuse subject to its terms.",
+    "reviewer": "ComIntel AI-assisted editorial source review; operator authorized verified publication",
+    "rights_basis": "Original factual summaries with attribution and public source links; no raw data, copyrighted prose or documents republished. Original factual summaries with attribution and exact authoritative source links. No protected source documents, graphic assets, personal applicant names or raw dataset redistributed. Municipal open-data portal permits commercial reuse subject to its terms.",
     "rights_url": "https://open.toronto.ca/open-data-licence/",
-    "verification_limitation": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender.",
+    "verification_limitation": "Historical facility use is independently documented; a directory listing is not confirmation of the current buyer or 2026 applicant. No open supplier package or named purchasing authority verified.",
     "reviewed_claims": {
       "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+265538+BLD%22%5D%7D&limit=20",
       "source_project_id": "26 265538 BLD",
@@ -18871,7 +18875,8 @@
       "procurement_value_status": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender.",
       "dwelling_units": null,
       "commercial_area_sqm": null
-    }
+    },
+    "independent_source_url": "https://staging.parmalat.ca/assets/documents/2017-TRA-Summary-Report-Rakely.pdf"
   },
   "lifecycle:LC-503": {
     "record_sha256": "23e9983aa3a3566c0f5402eefb4e32911c36dcfd2b9800e2d54995d2328fb32a",
@@ -19194,17 +19199,17 @@
     }
   },
   "lifecycle:LC-511": {
-    "record_sha256": "0d29f5c22510f1bc6f72facc40ac7e3d2b3c437fb9ff7d7417c1d8305c648679",
+    "record_sha256": "ff57d6ae0b64e484b0df69857c18784ff76b02ffa3fb4ecb2bd3bf4d553d5bcb",
     "publisher": "City of Brampton",
-    "capture_file": "captures/permit-bulk-2026-12-16.json",
-    "capture_sha256": "29c86696f37486876a48f29a95f8e19bcfa4277597427e28a97a14ca51ce9ed5",
-    "captured_at": "2026-12-17T01:31:26.399206+00:00",
-    "approved_at": "2026-12-17T01:31:26.399206+00:00",
+    "capture_file": "captures/dec18-seven-project-context-review.json",
+    "capture_sha256": "85fcfa5f7e4c1a1f3db7ec3d2f23a78ddef4a455bf57175b2262a090d9765eb7",
+    "captured_at": "2026-12-18T16:29:30.800Z",
+    "approved_at": "2026-12-18T16:29:30.800Z",
     "stage_as_of": "2026-12-16",
-    "reviewer": "ComIntel AI-assisted live municipal permit source review; operator authorized qualified project publication",
-    "rights_basis": "Original factual summaries with attribution and exact authoritative source links. No protected source documents, graphic assets, personal applicant names or raw dataset redistributed. Municipal open-data portal permits commercial reuse subject to its terms.",
+    "reviewer": "ComIntel AI-assisted editorial source review; operator authorized verified publication",
+    "rights_basis": "Original factual summaries with attribution and public source links; no raw data, copyrighted prose or documents republished. Original factual summaries with attribution and exact authoritative source links. No protected source documents, graphic assets, personal applicant names or raw dataset redistributed. Municipal open-data portal permits commercial reuse subject to its terms.",
     "rights_url": "https://geohub.brampton.ca/",
-    "verification_limitation": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender.",
+    "verification_limitation": "Independent brokerage reports corroborate reported tenant and approximate lease area; not a buyer or project award verification. No open supplier package or named purchasing authority verified.",
     "reviewed_claims": {
       "source_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-164811-000-00%27&outFields=%2A&returnGeometry=false&f=json",
       "source_project_id": "26-164811-000-00",
@@ -19231,7 +19236,8 @@
       "procurement_value_status": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender.",
       "dwelling_units": null,
       "commercial_area_sqm": null
-    }
+    },
+    "independent_source_url": "https://assets.cushmanwakefield.com/-/media/cw/marketbeat-pdfs/2026/q3/canada/toronto_americas_marketbeat_industrial_q32026.pdf"
   },
   "lifecycle:LC-512": {
     "record_sha256": "1a2bf1160f9ec505cbbc39ecdb8b436c6f771fd07def3e8a317ec019087e4670",
