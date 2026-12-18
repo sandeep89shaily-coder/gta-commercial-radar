@@ -72,9 +72,11 @@ class TestProjectPhotos(unittest.TestCase):
 
     def test_homepage_customer_routes(self):
         home = (ROOT / "website/index.html").read_text(encoding="utf-8")
-        self.assertIn('class="customer-routes"', home)
+        self.assertIn('action="./project-lifecycles.html" method="get" class="home-intelligence-search"', home)
+        self.assertIn('name="q"', home)
         self.assertIn("Find your next business opportunity earlier.", home)
-        self.assertIn('href="./request-sample.html">Request a tailored sample', home)
+        self.assertIn('href="./project-lifecycles.html">Explore all commercial intelligence', home)
+        self.assertIn('href="./request-sample.html">View free sample and CSV downloads', home)
 
 
 if __name__ == "__main__":
