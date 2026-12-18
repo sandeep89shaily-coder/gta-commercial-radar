@@ -836,7 +836,7 @@ def lifecycle_dossiers(rows, release_ids, today=None, tracking=(), public_ids=No
                 f'<h3>{esc(r["name"])}</h3><p class="lc-location">{esc(r["location"])}</p>'
                 '<p class="lc-note">Project identity, current status and commercial details await publication review.</p>'
                 '<details><summary>Tracking details</summary><p>This entry is part of the research register. No verified milestone, investment, contact or live procurement package is asserted here. A published brief may exist separately until identities are reconciled.</p></details></article>')
-    return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + "".join(dossier_card(r) for r in standalone_dossiers) + "".join(tracking_card(r) for r in tracking) + '</div><div class="lc-load-controls" id="lc-load-controls" hidden><button id="lc-load-more" type="button">Show more projects</button><a href="#lc-count">Back to filters</a></div></section><script defer src="/lifecycle-dashboard.js?v=20261215-contact-role"></script>'
+    return controls + '<div id="lc-cards" class="lc-cards">' + "".join(card(r) for r in items) + "".join(dossier_card(r) for r in standalone_dossiers) + "".join(tracking_card(r) for r in tracking) + '</div><div class="lc-load-controls" id="lc-load-controls" hidden><button id="lc-load-more" type="button">Show more projects</button><a href="#lc-count">Back to filters</a></div></section><script defer src="/lifecycle-dashboard.js?v=20261217-research-scope"></script>'
 
 
 # Keep existing SEO destinations and use the same matching logic as their landing pages.
@@ -1030,6 +1030,9 @@ def render_homepage_snapshot(out, current_rows, lifecycle_rows, dossiers, master
                            f'<p>{esc(label)} — {esc(event["summary"])}</p>'
                            f'<time datetime="{esc(event["published_at"])}">Published {date}</time></article>')
         page_html = page_html.replace(update_anchor, "".join(updates) or '<p>No published updates in this snapshot. Browse the project directory below.</p>')
+    # The procurement board and full lifecycle corpus are intentionally separate.
+    page_html = page_html.replace("<!-- FULL LIFECYCLE COUNT -->", str(published))
+    page_html = page_html.replace("<!-- FULL DOSSIER COUNT -->", str(len(dossiers)))
     path.write_text(page_html.replace(count_anchor, metrics).replace(initial_anchor, intro + "".join(entries)), encoding="utf-8")
     print(f"Homepage snapshot: {len(selected)} initial procurement briefs; {published} published lifecycle research records.")
 

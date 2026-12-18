@@ -154,3 +154,13 @@
 
 /* Remaining browser-identified contrast issues. */
 .op-page .op-tab.active span{opacity:1;color:#fff}.op-page .feed-review-stamp{color:#25575b}.op-page .op-disclaimer{color:#334e61}.op-page .op-disclaimer a{color:#17536a;text-decoration:underline}.op-page .op-card-tags .unverified{color:#664a22}
+
+/* Full public research is a distinct search destination, not the procurement feed. */
+.op-directory-access{display:grid;gap:9px;padding:15px 0;border-bottom:1px solid #e4ecf3;font-size:13px;color:#31576e;min-width:0}
+.op-directory-access a{color:#18596a;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.op-directory-access .op-directory-link{display:flex;justify-content:space-between;gap:8px}
+.op-directory-search{display:grid;gap:7px;min-width:0}
+.op-directory-search label{font-size:12px;font-weight:650}
+.op-directory-search input,.op-directory-search button{width:100%;min-width:0;box-sizing:border-box;font:inherit;padding:10px;border:1px solid #b9ceda;border-radius:6px}
+.op-directory-search input{background:#f7fafc;color:#183b4d}
+.op-directory-search button{background:#123853;color:#fff;cursor:pointer;font-weight:700}

@@ -95,6 +95,19 @@ class WebsiteTests(unittest.TestCase):
             self.assertIn('id="opportunity-map"', markup)
         self.assertLess(home.index('id="op-results"'), home.index('class="hero premium-hero"'))
 
+    def test_global_research_search_is_separate_from_procurement(self):
+        for name in ("index.html", "opportunities.html"):
+            markup = (ROOT / name).read_text(encoding="utf-8")
+            self.assertIn("All procurement notices", markup)
+            self.assertIn("All lifecycle research", markup)
+            self.assertIn('action="./project-lifecycles.html" method="get"', markup)
+            self.assertIn('name="q"', markup)
+            self.assertIn('href="./project-lifecycles.html?depth=detailed"', markup)
+            self.assertNotIn('>All research <span id="tab-all-count"', markup)
+        home = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn("<!-- FULL LIFECYCLE COUNT -->", home)
+        self.assertIn("<!-- FULL DOSSIER COUNT -->", home)
+
     def test_no_fake_live_leads_or_success_claim(self):
         text = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn("These are research snapshots, not confirmed open orders.", text)
