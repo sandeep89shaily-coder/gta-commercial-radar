@@ -356,19 +356,7 @@
       "rights_checked": true,
       "first_publication_verified": false,
       "buyer_verified": false,
-      "open_supplier_package_verified": false,
-      "research_updated_on": "2026-12-18",
-      "research_sources": [
-        "https://habitatgta.ca/build-factory-opening/",
-        "https://habitatgta.ca/corporate-team-building/",
-        "https://www.linkedin.com/company/makloc-construction-inc",
-        "https://opendatatoronto.com/address/155-bermondsey-road-north-york"
-      ],
-      "research_limitations": [
-        "Named site capital purchasing officer email",
-        "Verify exact 2026 December permit revisions vs already opened Build Factory and completion",
-        "Unawarded trade packages, if any"
-      ]
+      "open_supplier_package_verified": false
     },
     {
       "id": "lifecycle:LC-483",
@@ -393,21 +381,7 @@
       "first_publication_verified": false,
       "buyer_verified": false,
       "open_supplier_package_verified": false,
-      "observation": "December 18 source-backed enrichment; Xanadu tenant attribution comes from independent reporting, not a verified match to each municipal permit revision. Sources: https://www.connectcre.ca/stories/xanadu-turns-former-soup-factory-into-158k-sf-quantum-hub/ ; https://xanadu.ai/inception",
-      "research_updated_on": "2026-12-18",
-      "research_sources": [
-        "https://www.connectcre.ca/stories/xanadu-turns-former-soup-factory-into-158k-sf-quantum-hub/",
-        "https://xanadu.ai/inception",
-        "https://xanadu.ai/",
-        "https://60birmingham.com/",
-        "https://thepermitmap.com/street/birmingham-st/",
-        "https://www.tresmansteel.com/quadreal"
-      ],
-      "research_limitations": [
-        "Current 2026 revision exact project party/applicant connection to Xanadu",
-        "Named project equipment/fit-out procurement officer with their own publicly verified email",
-        "Unawarded contractor / equipment packages and award status"
-      ]
+      "observation": "December 18 source-backed enrichment; Xanadu tenant attribution comes from independent reporting, not a verified match to each municipal permit revision. Sources: https://www.connectcre.ca/stories/xanadu-turns-former-soup-factory-into-158k-sf-quantum-hub/ ; https://xanadu.ai/inception"
     },
     {
       "id": "lifecycle:LC-484",
@@ -864,17 +838,7 @@
       "rights_checked": true,
       "first_publication_verified": false,
       "buyer_verified": false,
-      "open_supplier_package_verified": false,
-      "research_updated_on": "2026-12-18",
-      "research_sources": [
-        "https://thepermitmap.com/street/rakely-court/",
-        "https://comintel.ca/projects/c20b6c84c5f20915e4ead804.html"
-      ],
-      "research_limitations": [
-        "Current dairy tenant and permit applicant",
-        "Named equipment/project buyer, published business email",
-        "Milk tank manufacturer and remaining supplier work"
-      ]
+      "open_supplier_package_verified": false
     },
     {
       "id": "lifecycle:LC-503",
@@ -1090,17 +1054,7 @@
       "rights_checked": true,
       "first_publication_verified": false,
       "buyer_verified": false,
-      "open_supplier_package_verified": false,
-      "research_updated_on": "2026-12-18",
-      "research_sources": [
-        "https://ca.linkedin.com/in/katie-clarke-759a22234",
-        "https://www.allbiz.ca/york-warehousing-distribution-worldwide-905-789-0025"
-      ],
-      "research_limitations": [
-        "Current tenant legal entity vs landlord",
-        "Renovation applicant, named buyer and work email",
-        "Contractor, exact fit-out scope, order status"
-      ]
+      "open_supplier_package_verified": false
     },
     {
       "id": "lifecycle:LC-512",
@@ -1372,16 +1326,7 @@
       "rights_checked": true,
       "first_publication_verified": false,
       "buyer_verified": false,
-      "open_supplier_package_verified": false,
-      "research_updated_on": "2026-12-18",
-      "research_sources": [
-        "https://mississaugaiq.ca/development/applications/5990-indian-line/",
-        "https://danforce.ca/contact-us/"
-      ],
-      "research_limitations": [
-        "Legal land owner/developer, procurement contact and direct verified email",
-        "Approved schedule and exact bid packages"
-      ]
+      "open_supplier_package_verified": false
     },
     {
       "id": "lifecycle:LC-446",
@@ -1453,16 +1398,7 @@
       "rights_checked": true,
       "first_publication_verified": false,
       "buyer_verified": false,
-      "open_supplier_package_verified": false,
-      "research_updated_on": "2026-12-18",
-      "research_sources": [
-        "https://www.patheon.com/us/en/site-locations/toronto-on.html",
-        "https://comintel.ca/detailed-projects/c235.html"
-      ],
-      "research_limitations": [
-        "Named capital equipment/plant engineering purchasing owner + recent confirmed email",
-        "Exact industrial addition/process equipment spend and contractor awards"
-      ]
+      "open_supplier_package_verified": false
     },
     {
       "id": "lifecycle:LC-449",
@@ -1510,17 +1446,7 @@
       "rights_checked": true,
       "first_publication_verified": false,
       "buyer_verified": false,
-      "open_supplier_package_verified": false,
-      "research_updated_on": "2026-12-18",
-      "research_sources": [
-        "https://mississaugaiq.ca/development/applications/8-falconer-drive/",
-        "https://ca.linkedin.com/in/rory-macneil-02388a119"
-      ],
-      "research_limitations": [
-        "Current site plan owner/applicant",
-        "Named capital purchase officer with verifiable email",
-        "Construction package/GC award state"
-      ]
+      "open_supplier_package_verified": false
     },
     {
       "id": "lifecycle:LC-451",
@@ -3093,17 +3019,7 @@
       "project_value_cad": 861400000,
       "project_value_basis": "Fixed-price design-build-finance prime contract awarded; not open subcontract expenditure",
       "procurement_value_status": "$861.4m prime already awarded, not open bid value. Purchasing contacts and unawarded packages are not verified; this is project intelligence, not an open tender.",
-      "observation": "December 14 official construction milestone; existing project ID retained.",
-      "research_updated_on": "2026-12-18",
-      "research_sources": [
-        "https://www.infrastructureontario.ca/en/news-and-media/news/bowmanville-hospital-redevelopment/contract-awarded-for-lakeridge-health-bowmanville-hospital/",
-        "https://www.lh.ca/news-and-stories/posts/lakeridge-health-breaks-ground-on-bowmanville-hospital-redevelopment/",
-        "https://www.pcl.com/ca/en/newsroom/press-releases/contract-awarded-for-the-bowmanville-hospital-redevelopment-project"
-      ],
-      "research_limitations": [
-        "Named subcontractor package buying officer direct verified email",
-        "What trades remain unawarded and when"
-      ]
+      "observation": "December 14 official construction milestone; existing project ID retained."
     },
     {
       "first_seen": "2026-12-16",
@@ -5295,16 +5211,7 @@
       "source_checked": true,
       "first_publication_verified": false,
       "buyer_verified": false,
-      "open_supplier_package_verified": false,
-      "research_updated_on": "2026-12-18",
-      "research_sources": [
-        "https://www.dundastoday.com/local-news/province-starts-study-to-widen-qew-from-burlington-to-st-catharines-13108431",
-        "https://www.gtaconstructionreport.com/aecom-awarded-contract-for-45-km-qew-widening-study/"
-      ],
-      "research_limitations": [
-        "Named MTO/AECOM project procurement officer and verified business email",
-        "Future actual construction package is not open or defined"
-      ]
+      "open_supplier_package_verified": false
     },
     {
       "id": "ontario-newsroom:1008391",
@@ -9262,17 +9169,7 @@
       "procurement_value_status": "Hospital redevelopment executive does not automatically procure EllisDon subcontracts. Purchasing contacts and unawarded packages are not verified; this is project intelligence, not an open tender.",
       "map_latitude": 43.76924,
       "map_longitude": -79.36258,
-      "map_note": "Approximate location of the main hospital campus on Leslie Street.",
-      "research_updated_on": "2026-12-18",
-      "research_sources": [
-        "https://www.infrastructureontario.ca/en/news-and-media/news/north-york-general-hospital-new-patient-care-tower/successful-proponent-selected-the-north-york-general-new-patient-care/",
-        "https://www.nygh.on.ca/about-us/leadership-team/",
-        "https://www.nygh.on.ca/wp-content/uploads/2024/06/2024-MSAA-Extending-Letter-Final-EN-NYGH-RD-BC-signed.pdf"
-      ],
-      "research_limitations": [
-        "Named EllisDon trade/package procurement buyer and public email",
-        "Trade subcontract procurement status / approved scope/specification"
-      ]
+      "map_note": "Approximate location of the main hospital campus on Leslie Street."
     },
     {
       "approved_for_publication": true,
