@@ -361,27 +361,27 @@
     {
       "id": "lifecycle:LC-483",
       "source_project_id": "26 221422 BLD; 26 221422 HVA",
-      "title": "60 Birmingham Street — Cleanroom fit-out",
-      "company": "Owner not verified — 60 Birmingham Street",
+      "title": "60 Birmingham Street — Xanadu Inception cleanroom fit-out",
+      "company": "Xanadu (reported tenant); QuadReal / bcIMC (property ownership)",
       "city": "Toronto",
       "address": "60 Birmingham Street, Toronto, Ontario",
       "source_date": "2026-12-04",
       "date_basis": "Municipal building revision issue date; source status refreshed December 16, 2026. Not publication date or award.",
       "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A%5B%2226%20221422%20PLB%22%2C%2226%20221422%20DRN%22%5D%7D&limit=20",
-      "stage": "Drain revision reported at inspection; earlier building revision and separate HVAC file retained",
-      "scope": "At 60 Birmingham Street, Toronto building-permit records describe: Cleanroom fit-out with HVAC, plumbing, electrical and partial slab, demolition and foundation work. Building revision 01 issued; separate HVAC file remains at examiner notice. Municipal permit status reviewed on December 16, 2026: Building revision issued; HVAC examiner notice. Owner and current delivery status are not verified. December 17 collector also reports revision to sub-slab drainage runs and cleanout positions to reflect existing sanitary line locations. This is a revised construction scope, not evidence of an open order.",
+      "stage": "December 2026 fit-out permit revisions; building revision issued, HVAC examiner notice in prior source snapshot. No open supplier package verified.",
+      "scope": "December 2026 Toronto permit revisions describe cleanroom fit-out, partitions, specialized mechanical/HVAC, electrical, plumbing, fire-protection, and localized structural/slab work. Independent project reporting identifies Xanadu's approximately 158,000 sq. ft. Inception photonics manufacturing, testing and systems-integration facility at this address. The precise permit applicant-to-tenant relationship and unawarded packages remain unconfirmed. The original industrial shell was completed earlier; this signal concerns a separate tenant fit-out.",
       "lane": "commercial_development",
-      "public_contact": "Toronto Building: 416-397-5330 / bldinquiries@toronto.ca (permit enquiry, not procurement). Quote 26 221422 BLD; 26 221422 HVA",
-      "contact_source_url": "https://www.toronto.ca/services-payments/building-construction/building-permit/forms-documents-additional-resources/toronto-building-contact-us/",
-      "supplier_follow_up": "Confirm drainage subcontractor responsibility and revised scope; cleanroom, mechanical and electrical work may already be contracted.",
-      "procurement_value_status": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender.",
+      "public_contact": "Xanadu general enquiries: hello@xanadu.ai (not a verified purchasing contact). Toronto Building permit enquiries: bldinquiries@toronto.ca (not procurement).",
+      "contact_source_url": "https://xanadu.ai/",
+      "supplier_follow_up": "Investigate Xanadu/QuadReal project delivery team and whether specialist cleanroom, HVAC, electrical or photonics-equipment packages remain unawarded. Do not assume the original shell contractor is responsible for the tenant fit-out.",
+      "procurement_value_status": "Verified project intelligence only. Named purchasing officer, direct procurement email, contractor awards and open supplier packages remain unverified.",
       "approved_for_publication": true,
       "source_checked": true,
       "rights_checked": true,
       "first_publication_verified": false,
       "buyer_verified": false,
       "open_supplier_package_verified": false,
-      "observation": "December 17 uploaded municipal collector shows updated file scope/status; date of original source event retained."
+      "observation": "December 18 source-backed enrichment; Xanadu tenant attribution comes from independent reporting, not a verified match to each municipal permit revision. Sources: https://www.connectcre.ca/stories/xanadu-turns-former-soup-factory-into-158k-sf-quantum-hub/ ; https://xanadu.ai/inception"
     },
     {
       "id": "lifecycle:LC-484",
@@ -11631,4 +11631,3 @@
   ],
   "minimum_records": 50
 }
-
