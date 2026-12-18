@@ -18072,25 +18072,25 @@
     }
   },
   "lifecycle:LC-483": {
-    "record_sha256": "493211c6ca7e16ece09ac6ba549c25dce54ed69aea9303dbd2d1559cc2c02d1d",
+    "record_sha256": "aa6fa2c393a0e0a3bcc87bd018a806819bc36514aaa73f2183f285000a10261e",
     "publisher": "City of Toronto",
     "capture_file": "captures/comintel-2026-12-17-daily-output-reviewed.json",
     "capture_sha256": "f0c9b19862944e74cf2c82a429f72bc99569c172a44e4f5f4c9d930b760b4f0d",
     "captured_at": "2026-12-17T14:30:20.502Z",
-    "approved_at": "2026-12-17T14:30:20.502Z",
-    "stage_as_of": "2026-12-17",
+    "approved_at": "2026-12-18T15:38:03.314Z",
+    "stage_as_of": "2026-12-18",
     "reviewer": "ComIntel editorial source review (operator authorized)",
-    "rights_basis": "Public municipal data facts under Toronto open data licence; corroborating business information paraphrased.",
+    "rights_basis": "City of Toronto public permit facts under Toronto Open Data Licence; independently reported Xanadu tenancy and facility scope paraphrased with attribution.",
     "rights_url": "https://open.toronto.ca/open-data-licence/",
-    "verification_limitation": "Existing identity, collector snapshot source keys matched. Date retained; no fresh publication claim based on crawl.",
+    "verification_limitation": "Independent August 31 reporting corroborates Xanadu's tenant project at 60 Birmingham Street. Municipal permit revision data is dated separately; direct linkage of each permit to Xanadu, specific unawarded work packages and buyers is not established.",
     "reviewed_claims": {
       "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A%5B%2226%20221422%20PLB%22%2C%2226%20221422%20DRN%22%5D%7D&limit=20",
       "source_project_id": "26 221422 BLD; 26 221422 HVA",
       "address": "60 Birmingham Street, Toronto, Ontario",
-      "scope": "At 60 Birmingham Street, Toronto building-permit records describe: Cleanroom fit-out with HVAC, plumbing, electrical and partial slab, demolition and foundation work. Building revision 01 issued; separate HVAC file remains at examiner notice. Municipal permit status reviewed on December 16, 2026: Building revision issued; HVAC examiner notice. Owner and current delivery status are not verified. December 17 collector also reports revision to sub-slab drainage runs and cleanout positions to reflect existing sanitary line locations. This is a revised construction scope, not evidence of an open order.",
+      "scope": "December 2026 Toronto permit revisions describe cleanroom fit-out, partitions, specialized mechanical/HVAC, electrical, plumbing, fire-protection, and localized structural/slab work. Independent project reporting identifies Xanadu's approximately 158,000 sq. ft. Inception photonics manufacturing, testing and systems-integration facility at this address. The precise permit applicant-to-tenant relationship and unawarded packages remain unconfirmed. The original industrial shell was completed earlier; this signal concerns a separate tenant fit-out.",
       "source_date": "2026-12-04",
       "date_basis": "Municipal building revision issue date; source status refreshed December 16, 2026. Not publication date or award.",
-      "stage": "Drain revision reported at inspection; earlier building revision and separate HVAC file retained",
+      "stage": "December 2026 fit-out permit revisions; building revision issued, HVAC examiner notice in prior source snapshot. No open supplier package verified.",
       "buyer_verified": false,
       "open_supplier_package_verified": false
     },
@@ -18106,10 +18106,11 @@
       "design_capacity_lpd": null,
       "design_capacity_basis": null,
       "equipment_quantity_summary": null,
-      "procurement_value_status": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender.",
+      "procurement_value_status": "Verified project intelligence only. Named purchasing officer, direct procurement email, contractor awards and open supplier packages remain unverified.",
       "dwelling_units": null,
       "commercial_area_sqm": null
-    }
+    },
+    "independent_source_url": "https://www.connectcre.ca/stories/xanadu-turns-former-soup-factory-into-158k-sf-quantum-hub/"
   },
   "lifecycle:LC-484": {
     "record_sha256": "ecd70256ff6ab5b670cb0e3c81eec220c32ed95d3b28e37dbf1fa03422a524b9",
