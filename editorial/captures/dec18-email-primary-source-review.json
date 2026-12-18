@@ -1,0 +1,57 @@
+{
+  "type": "editorial public source evidence review",
+  "retrieved_at": "2026-12-18T16:24:25.579Z",
+  "records": [
+    {
+      "id": "lifecycle:LC-144",
+      "source_url": "https://www.lh.ca/news-and-stories/posts/lakeridge-health-breaks-ground-on-bowmanville-hospital-redevelopment/",
+      "prior_capture": "captures/dec16-consolidated-remaining-review.json",
+      "sources": [
+        {
+          "url": "https://www.lh.ca/news-and-stories/posts/parking-changes-and-temporary-main-entrance-closure-ahead-at-bowmanville-hospital",
+          "published": "2026-12-09",
+          "verified_facts": "Most hospital parking lot becomes part of construction site Dec 18; canopy removal week of Dec 14; early 2027 major construction."
+        },
+        {
+          "url": "https://www.infrastructureontario.ca/en/news-and-media/news/bowmanville-hospital-redevelopment/contract-awarded-for-lakeridge-health-bowmanville-hospital/",
+          "published": "2026-11-03",
+          "verified_facts": "PCL Partnerships awarded CAD 861.4m fixed-price DBF, major construction early 2027, target completion 2030."
+        }
+      ],
+      "reviewed_observation": "December 18 mobilization milestone: Lakeridge Health announced that most of the existing hospital parking lot becomes part of the construction site today; entrance canopy removal was scheduled the week of December 14. Target completion 2030. Source: https://www.lh.ca/news-and-stories/posts/parking-changes-and-temporary-main-entrance-closure-ahead-at-bowmanville-hospital",
+      "limitations": "Buyer and open downstream procurement unverified. Source facts paraphrased; not full-document capture."
+    },
+    {
+      "id": "ontario-newsroom:1008380",
+      "source_url": "https://news.ontario.ca/en/release/1008380/ontario_beginning_work_to_expand_qew_from_burlington_skyway_to_st_catharines",
+      "prior_capture": "captures/comintel-2026-12-12-infrastructure-wave-2.json",
+      "sources": [
+        {
+          "url": "https://news.ontario.ca/en/release/1008380/ontario_beginning_work_to_expand_qew_from_burlington_skyway_to_st_catharines",
+          "published": "2026-12-08",
+          "verified_facts": "Contract awarded to AECOM Canada ULC for preliminary design and environmental assessment of 45km; one HOV lane each direction, possible extra general-purpose lane subject to analysis."
+        }
+      ],
+      "reviewed_observation": "December 18 source review: the province confirms the awarded AECOM preliminary design and assessment contract. The widening construction itself has not been tendered in the cited announcement; the additional general-purpose lane depends on traffic assessment.",
+      "limitations": "Buyer and open downstream procurement unverified. Source facts paraphrased; not full-document capture."
+    },
+    {
+      "id": "infrastructure-ontario:north-york-general-patient-care-tower-selection",
+      "source_url": "https://www.infrastructureontario.ca/en/news-and-media/news/north-york-general-hospital-new-patient-care-tower/successful-proponent-selected-the-north-york-general-new-patient-care/",
+      "prior_capture": "captures/comintel-2026-12-03-infrastructure-review.json",
+      "sources": [
+        {
+          "url": "https://www-prod.infrastructureontario.ca/en/news-and-media/news/north-york-general-hospital-new-patient-care-tower/successful-proponent-selected-the-north-york-general-new-patient-care/",
+          "published": "2026-11-30",
+          "verified_facts": "EllisDon applicant lead and construction team; Parkin design team; expected alliance agreement early 2027."
+        },
+        {
+          "url": "https://www-prod.infrastructureontario.ca/en/what-we-do/projectssearch/north-york-general-hospital-patient-care-tower/",
+          "verified_facts": "11 patient-care levels, 2 underground parking levels, up to 317 private bedrooms, about 100 net new beds; contract value after alliance development."
+        }
+      ],
+      "reviewed_observation": "December 18 source review: IO names EllisDon as applicant lead and construction team and Parkin as design team. Project alliance agreement is expected early in 2027, not a confirmed open subcontract solicitation.",
+      "limitations": "Buyer and open downstream procurement unverified. Source facts paraphrased; not full-document capture."
+    }
+  ]
+}

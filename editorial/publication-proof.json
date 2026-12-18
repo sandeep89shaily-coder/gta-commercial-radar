@@ -3851,18 +3851,18 @@
     }
   },
   "infrastructure-ontario:north-york-general-patient-care-tower-selection": {
-    "record_sha256": "67941f7f4fa5c24fa589e8d5ded82d5f653adb5bec328f3f0ae395a0249689ad",
+    "record_sha256": "40828f72f3de761572e4ddf569ab303bb601d7afd97783fac877ac508ea71cec",
     "publisher": "Infrastructure Ontario",
-    "capture_file": "captures/comintel-2026-12-03-infrastructure-review.json",
-    "capture_sha256": "e1a74b9052b0d34e717a4b147cdc2fcb0b8be5b51fba9591d8c92dbcb8e30dc7",
-    "captured_at": "2026-12-03T19:15:07+00:00",
-    "approved_at": "2026-12-03T19:15:07+00:00",
-    "stage_as_of": "2026-12-03",
-    "reviewer": "ComIntel editorial source review (Codex, operator authorized)",
+    "capture_file": "captures/dec18-email-primary-source-review.json",
+    "capture_sha256": "96d923dfdc7f7091a5acdb4f512bd2b0445f345546c6bf52a4b8569b04ed8aeb",
+    "captured_at": "2026-12-18T16:24:25.579Z",
+    "approved_at": "2026-12-18T16:24:25.579Z",
+    "stage_as_of": "2026-12-18",
+    "reviewer": "ComIntel AI-assisted editorial review; operator authorized verified publication",
     "rights_basis": "Original reporting of project facts with attribution and public business contact routes. No publisher prose, images or documents republished.",
     "rights_url": "https://www.ontario.ca/page/copyright-information",
     "independent_source_url": "https://www.nygh.on.ca/news/team-selected-to-design-of-nygs-new-patient-care-tower/",
-    "verification_limitation": "The published business contact channels do not establish individual buyer authority or a currently open trade package.",
+    "verification_limitation": "Official source review corroborated stated project milestone; downstream unawarded packages and named buyer authority remain unverified.",
     "reviewed_claims": {
       "source_url": "https://www.infrastructureontario.ca/en/news-and-media/news/north-york-general-hospital-new-patient-care-tower/successful-proponent-selected-the-north-york-general-new-patient-care/",
       "source_project_id": "North York General – New Patient Care Tower",
@@ -6167,14 +6167,14 @@
     }
   },
   "lifecycle:LC-144": {
-    "record_sha256": "b174ebb4e7b8753bae6d15bd2bc25a928ffa52e2a3bffc5cf29a5f244a2d296d",
+    "record_sha256": "020fce5345583d1c5dbc08c6b0b601e84bc7467b25909e3c22ae3307b2544e0b",
     "publisher": "Lakeridge Health",
-    "capture_file": "captures/dec16-consolidated-remaining-review.json",
-    "capture_sha256": "a6f9be9dfb709bbd89f9801cd4447a2592a85057d224b023723cc00351ecdaa5",
-    "captured_at": "2026-12-16T14:18:36-05:00",
-    "approved_at": "2026-12-16T14:18:36-05:00",
-    "stage_as_of": "2026-12-16",
-    "reviewer": "ComIntel operator-authorized source review; subject to repository validation",
+    "capture_file": "captures/dec18-email-primary-source-review.json",
+    "capture_sha256": "96d923dfdc7f7091a5acdb4f512bd2b0445f345546c6bf52a4b8569b04ed8aeb",
+    "captured_at": "2026-12-18T16:24:25.579Z",
+    "approved_at": "2026-12-18T16:24:25.579Z",
+    "stage_as_of": "2026-12-18",
+    "reviewer": "ComIntel AI-assisted editorial review; operator authorized verified publication",
     "rights_basis": "Independent factual paraphrase with original public source links; no redistribution of source documents.",
     "rights_url": "https://www.lh.ca/news-and-stories/posts/lakeridge-health-breaks-ground-on-bowmanville-hospital-redevelopment/",
     "reviewed_claims": {
@@ -6204,7 +6204,7 @@
       "dwelling_units": null,
       "commercial_area_sqm": null
     },
-    "verification_limitation": "No separately verified open supplier package or unawarded purchasing value.",
+    "verification_limitation": "Official source review corroborated stated project milestone; downstream unawarded packages and named buyer authority remain unverified.",
     "independent_source_url": "https://www.infrastructureontario.ca/en/news-and-media/news/bowmanville-hospital-redevelopment/contract-awarded-for-lakeridge-health-bowmanville-hospital/"
   },
   "lifecycle:LC-101": {
@@ -11840,14 +11840,14 @@
     "verification_limitation": "No open downstream procurement, exact individual buyer or unpublished specs inferred."
   },
   "ontario-newsroom:1008380": {
-    "record_sha256": "31f3b4e1bc227db9a110a6253b479aa820e0d072fef29e16da3edc593986d8d5",
+    "record_sha256": "c7d7132a689ffefcbe189f071059c398b9ba2c458846a5b6552b5409ffff7a9a",
     "publisher": "Province of Ontario",
-    "capture_file": "captures/comintel-2026-12-12-infrastructure-wave-2.json",
-    "capture_sha256": "214c41ac025b9a964a206864565283a982a226ce3b51f76287f09e51a3094dba",
-    "captured_at": "2026-12-12T14:43:04.550Z",
-    "approved_at": "2026-12-12T14:43:04.550Z",
-    "stage_as_of": "2026-12-12",
-    "reviewer": "ComIntel editorial source review (ChatGPT, operator authorized)",
+    "capture_file": "captures/dec18-email-primary-source-review.json",
+    "capture_sha256": "96d923dfdc7f7091a5acdb4f512bd2b0445f345546c6bf52a4b8569b04ed8aeb",
+    "captured_at": "2026-12-18T16:24:25.579Z",
+    "approved_at": "2026-12-18T16:24:25.579Z",
+    "stage_as_of": "2026-12-18",
+    "reviewer": "ComIntel AI-assisted editorial review; operator authorized verified publication",
     "rights_basis": "Independent factual summaries; public organizational/professional contact routes; no reproduction of documents.",
     "rights_url": "https://news.ontario.ca/en/release/1008380/ontario_beginning_work_to_expand_qew_from_burlington_skyway_to_st_catharines",
     "reviewed_claims": {
@@ -11877,7 +11877,7 @@
       "dwelling_units": null,
       "commercial_area_sqm": null
     },
-    "verification_limitation": "No open downstream procurement, exact individual buyer or unpublished specs inferred.",
+    "verification_limitation": "Official source review corroborated stated project milestone; downstream unawarded packages and named buyer authority remain unverified.",
     "independent_source_url": "https://www.grimsby.ca/news/post/town-of-grimsby-welcomes-next-steps-in-qew-expansion/"
   },
   "ontario-newsroom:1008391": {
