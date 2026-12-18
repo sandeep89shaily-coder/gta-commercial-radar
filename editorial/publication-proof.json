@@ -13603,7 +13603,8 @@
       "equipment_quantity_summary": "Three replacement doors and frames.",
       "procurement_value_status": "Advertised federal prime tender; no amount or award verified. Mandatory site visit already passed for new bidders. Closing and amendment 004 verified in secondary public mirrors; official amendment PDFs not independently retrieved.",
       "dwelling_units": null,
-      "commercial_area_sqm": null
+      "commercial_area_sqm": null,
+      "building_area_basis": null
     }
   },
   "lifecycle:LC-388": {
