@@ -21276,7 +21276,9 @@
       "equipment_quantity_summary": null,
       "procurement_value_status": "Advertised competitive prime contractor RFP; no contract value or award verified. Detailed technical documents and any separate subcontract packages not independently confirmed. Direct official page retrieval was unavailable in this research pass.",
       "dwelling_units": null,
-      "commercial_area_sqm": null
+      "commercial_area_sqm": null,
+      "building_area_basis": null,
+      "design_capacity_basis": null
     },
     "independent_source_url": "https://bidscopeai.com/opportunities/2becb51c-d88e-4aaf-9f9a-1e0b435b9b6c"
   },
