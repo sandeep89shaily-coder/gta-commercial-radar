@@ -338,7 +338,7 @@
       "id": "lifecycle:LC-482",
       "source_project_id": "25 224178 BLD",
       "title": "155 Bermondsey Road — Warehouse expansion and panel fabrication",
-      "company": "Owner not verified — 155 Bermondsey Road",
+      "company": "Habitat GTA (confirmed facility operator; permit applicant unverified)",
       "city": "Toronto",
       "address": "155 Bermondsey Road, Toronto, Ontario",
       "source_date": "2026-12-02",
@@ -356,7 +356,8 @@
       "rights_checked": true,
       "first_publication_verified": false,
       "buyer_verified": false,
-      "open_supplier_package_verified": false
+      "open_supplier_package_verified": false,
+      "observation": "Habitat GTA confirms its Canerector Foundation Build Factory at this address opened in September 2026, providing an approximately 16,000 sq ft indoor workspace for housing-component assembly. The December permit revision is not evidence of a separate unawarded factory build. Exact relationship to the permit applicant is unverified. Source: https://habitatgta.ca/build-factory-opening/ ; https://habitatgta.ca/corporate-team-building/"
     },
     {
       "id": "lifecycle:LC-483",
@@ -381,7 +382,7 @@
       "first_publication_verified": false,
       "buyer_verified": false,
       "open_supplier_package_verified": false,
-      "observation": "December 18 source-backed enrichment; Xanadu tenant attribution comes from independent reporting, not a verified match to each municipal permit revision. Sources: https://www.connectcre.ca/stories/xanadu-turns-former-soup-factory-into-158k-sf-quantum-hub/ ; https://xanadu.ai/inception"
+      "observation": "December 18 source-backed enrichment; Xanadu tenant attribution comes from independent reporting, not a verified match to each municipal permit revision. Sources: https://www.connectcre.ca/stories/xanadu-turns-former-soup-factory-into-158k-sf-quantum-hub/ ; https://xanadu.ai/inception Xanadu's own Inception project page confirms a planned 158,000 sq ft photonics production, packaging and assembly facility in Toronto. Leeswood's contractor profile identifies its work as industrial shell construction for QuadReal at 60 Birmingham; the tenant cleanroom contract is not established by that profile. Sources: https://xanadu.ai/inception ; https://leeswood.ca/60-birmingham/"
     },
     {
       "id": "lifecycle:LC-484",
@@ -838,7 +839,8 @@
       "rights_checked": true,
       "first_publication_verified": false,
       "buyer_verified": false,
-      "open_supplier_package_verified": false
+      "open_supplier_package_verified": false,
+      "observation": "A historical Parmalat 2017 environmental report identifies this address as a yogurt manufacturing facility; the current permit applicant and milk tank buyer are not established by that report. Source: https://staging.parmalat.ca/assets/documents/2017-TRA-Summary-Report-Rakely.pdf ; https://www.ctidirectory.com/search/company.cfm?company=22558"
     },
     {
       "id": "lifecycle:LC-503",
@@ -1036,7 +1038,7 @@
       "id": "lifecycle:LC-511",
       "source_project_id": "26-164811-000-00",
       "title": "165 Summerlea Road — Industrial property alteration",
-      "company": "Owner not verified — 165 Summerlea Road",
+      "company": "Niche Bakers (reported new tenant; permit applicant unverified)",
       "city": "Brampton",
       "address": "165 Summerlea Road, Brampton, Ontario",
       "source_date": "2026-09-30",
@@ -1054,7 +1056,8 @@
       "rights_checked": true,
       "first_publication_verified": false,
       "buyer_verified": false,
-      "open_supplier_package_verified": false
+      "open_supplier_package_verified": false,
+      "observation": "Two Q3 2026 industrial market reports identify Niche Bakers as the reported new tenant at 165 Summerlea Road, with roughly 168,500 sq ft leased. This is a strong tenant lead, not confirmation that Niche Bakers filed this alteration permit or is seeking suppliers. Source: https://assets.cushmanwakefield.com/-/media/cw/marketbeat-pdfs/2026/q3/canada/toronto_americas_marketbeat_industrial_q32026.pdf ; https://www.avisonyoung.ca/documents/d/toronto-gta/gta-industrial-market-report-q3-2026"
     },
     {
       "id": "lifecycle:LC-512",
@@ -1326,7 +1329,8 @@
       "rights_checked": true,
       "first_publication_verified": false,
       "buyer_verified": false,
-      "open_supplier_package_verified": false
+      "open_supplier_package_verified": false,
+      "observation": "A secondary reproduction of municipal application SP 26/25 W5 reports approximately 17,714 m² of proposed nonresidential gross floor area. It records the July 3 filing and no decision at its December 6 check; the December 16 City status in this profile remains the latest primary permit evidence. Source: https://mississaugaiq.ca/development/applications/5990-indian-line/"
     },
     {
       "id": "lifecycle:LC-446",
@@ -1380,7 +1384,7 @@
       "id": "lifecycle:LC-448",
       "source_project_id": "SP 26/35 W9",
       "title": "2100 Syntex Court — Industrial building addition",
-      "company": "City of Mississauga (planning authority)",
+      "company": "Patheon / Thermo Fisher (confirmed facility location; applicant unverified)",
       "city": "Mississauga",
       "address": "2100 Syntex Court, Mississauga, Ontario",
       "source_date": "2026-08-28",
@@ -1398,7 +1402,8 @@
       "rights_checked": true,
       "first_publication_verified": false,
       "buyer_verified": false,
-      "open_supplier_package_verified": false
+      "open_supplier_package_verified": false,
+      "observation": "Thermo Fisher Scientific's Patheon facility page confirms an oral solid-dose pharmaceutical manufacturing operation at 2100 Syntex Court. The active industrial addition may relate to that facility, but site operator, permit applicant and buyer are not assumed to be the same legal entity. Source: https://www.patheon.com/us/en/site-locations/toronto-on.html ; https://www.patheon.com/content/dam/temp_patheon/library/resources/visitor-guides/Toronto_Visiting-u.pdf"
     },
     {
       "id": "lifecycle:LC-449",
@@ -1446,7 +1451,8 @@
       "rights_checked": true,
       "first_publication_verified": false,
       "buyer_verified": false,
-      "open_supplier_package_verified": false
+      "open_supplier_package_verified": false,
+      "observation": "A secondary reproduction of City file SP 26/30 W11 reports 24,553.16 m² of proposed nonresidential floor area and an August 11 filing. A March 2025 broker brochure describes the existing 137,736 sq ft industrial property offered for sale, not the new development or its current owner. Source: https://mississaugaiq.ca/development/applications/8-falconer-drive/"
     },
     {
       "id": "lifecycle:LC-451",
