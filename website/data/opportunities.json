@@ -338,50 +338,76 @@
       "id": "lifecycle:LC-482",
       "source_project_id": "25 224178 BLD",
       "title": "155 Bermondsey Road — Warehouse expansion and panel fabrication",
-      "company": "Owner not verified — 155 Bermondsey Road",
+      "company": "Habitat for Humanity Greater Toronto Area operates at address and announced factory; exact permit applicant/prime connection still needs exact documents.",
       "city": "Toronto",
       "address": "155 Bermondsey Road, Toronto, Ontario",
       "source_date": "2026-12-02",
       "date_basis": "Municipal revision issue date; source status refreshed December 16, 2026. Not publication date or award.",
       "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2225+224178+BLD%22%5D%7D&limit=20",
       "stage": "Revision Issued (01); original inspection; permit records checked December 16, 2026",
-      "scope": "At 155 Bermondsey Road, Toronto building-permit records describe: A 1,459 m² warehouse expansion for fabrication and storage of wall and floor panels. Building revision covers building fabric, services, sprinkler and site changes. Municipal permit status reviewed on December 16, 2026: Revision Issued (01); original inspection. Owner and current delivery status are not verified.",
+      "scope": "City permit describes 1,459 m² addition for fabrication and storage of townhouse wall and floor panels. Habitat GTA independently announced its Canerector Foundation Build Factory opened in September 2026; MakLoc Construction posted ongoing work on the factory. December revision may represent residual or separate works, cannot assume supplier opportunity.",
       "lane": "commercial_development",
       "public_contact": "Toronto Building: 416-397-5330 / bldinquiries@toronto.ca (permit enquiry, not procurement). Quote 25 224178 BLD",
       "contact_source_url": "https://www.toronto.ca/services-payments/building-construction/building-permit/forms-documents-additional-resources/toronto-building-contact-us/",
       "supplier_follow_up": "Structural, electrical, fire protection, landscape and mechanical contractors may be relevant; no active purchasing need verified. Confirm owner, current work and buying process before approaching.",
-      "procurement_value_status": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender.",
-      "approved_for_publication": true,
-      "source_checked": true,
-      "rights_checked": true,
-      "first_publication_verified": false,
-      "buyer_verified": false,
-      "open_supplier_package_verified": false
-    },
-    {
-      "id": "lifecycle:LC-483",
-      "source_project_id": "26 221422 BLD; 26 221422 HVA",
-      "title": "60 Birmingham Street — Xanadu Inception cleanroom fit-out",
-      "company": "Xanadu (reported tenant); QuadReal / bcIMC (property ownership)",
-      "city": "Toronto",
-      "address": "60 Birmingham Street, Toronto, Ontario",
-      "source_date": "2026-12-04",
-      "date_basis": "Municipal building revision issue date; source status refreshed December 16, 2026. Not publication date or award.",
-      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A%5B%2226%20221422%20PLB%22%2C%2226%20221422%20DRN%22%5D%7D&limit=20",
-      "stage": "December 2026 fit-out permit revisions; building revision issued, HVAC examiner notice in prior source snapshot. No open supplier package verified.",
-      "scope": "December 2026 Toronto permit revisions describe cleanroom fit-out, partitions, specialized mechanical/HVAC, electrical, plumbing, fire-protection, and localized structural/slab work. Independent project reporting identifies Xanadu's approximately 158,000 sq. ft. Inception photonics manufacturing, testing and systems-integration facility at this address. The precise permit applicant-to-tenant relationship and unawarded packages remain unconfirmed. The original industrial shell was completed earlier; this signal concerns a separate tenant fit-out.",
-      "lane": "commercial_development",
-      "public_contact": "Xanadu general enquiries: hello@xanadu.ai (not a verified purchasing contact). Toronto Building permit enquiries: bldinquiries@toronto.ca (not procurement).",
-      "contact_source_url": "https://xanadu.ai/",
-      "supplier_follow_up": "Investigate Xanadu/QuadReal project delivery team and whether specialist cleanroom, HVAC, electrical or photonics-equipment packages remain unawarded. Do not assume the original shell contractor is responsible for the tenant fit-out.",
-      "procurement_value_status": "Verified project intelligence only. Named purchasing officer, direct procurement email, contractor awards and open supplier packages remain unverified.",
+      "procurement_value_status": "Do not imply ongoing unawarded buildout solely because an old permit remains. Purchasing contacts and unawarded packages are not verified; this is project intelligence, not an open tender.",
       "approved_for_publication": true,
       "source_checked": true,
       "rights_checked": true,
       "first_publication_verified": false,
       "buyer_verified": false,
       "open_supplier_package_verified": false,
-      "observation": "December 18 source-backed enrichment; Xanadu tenant attribution comes from independent reporting, not a verified match to each municipal permit revision. Sources: https://www.connectcre.ca/stories/xanadu-turns-former-soup-factory-into-158k-sf-quantum-hub/ ; https://xanadu.ai/inception"
+      "research_updated_on": "2026-12-18",
+      "research_sources": [
+        "https://habitatgta.ca/build-factory-opening/",
+        "https://habitatgta.ca/corporate-team-building/",
+        "https://www.linkedin.com/company/makloc-construction-inc",
+        "https://opendatatoronto.com/address/155-bermondsey-road-north-york"
+      ],
+      "research_limitations": [
+        "Named site capital purchasing officer email",
+        "Verify exact 2026 December permit revisions vs already opened Build Factory and completion",
+        "Unawarded trade packages, if any"
+      ]
+    },
+    {
+      "id": "lifecycle:LC-483",
+      "source_project_id": "26 221422 BLD; 26 221422 HVA",
+      "title": "60 Birmingham Street — Xanadu Inception cleanroom fit-out",
+      "company": "bcIMC/QuadReal property owner; Xanadu reported Building 1 tenant; base shell completed 2024.",
+      "city": "Toronto",
+      "address": "60 Birmingham Street, Toronto, Ontario",
+      "source_date": "2026-12-04",
+      "date_basis": "Municipal building revision issue date; source status refreshed December 16, 2026. Not publication date or award.",
+      "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A%5B%2226%20221422%20PLB%22%2C%2226%20221422%20DRN%22%5D%7D&limit=20",
+      "stage": "December 2026 fit-out permit revisions; building revision issued, HVAC examiner notice in prior source snapshot. No open supplier package verified.",
+      "scope": "December 2026 revision permits for ISO-classified cleanrooms and support areas: partitions, specialized cleanroom systems, HVAC, plumbing, electrical, fire alarm/sprinklers, localized slab and structural foundations; independent 2026 reports connect the 157,710 sq ft leased Building 1 to Xanadu Inception photonics packaging, testing and integration.",
+      "lane": "commercial_development",
+      "public_contact": "Xanadu general enquiries: hello@xanadu.ai (not a verified purchasing contact). Toronto Building permit enquiries: bldinquiries@toronto.ca (not procurement).",
+      "contact_source_url": "https://xanadu.ai/",
+      "supplier_follow_up": "Investigate Xanadu/QuadReal project delivery team and whether specialist cleanroom, HVAC, electrical or photonics-equipment packages remain unawarded. Do not assume the original shell contractor is responsible for the tenant fit-out.",
+      "procurement_value_status": "2024 base shell completed; do not market base building as new. 2026 tenant fit-out separate. Purchasing contacts and unawarded packages are not verified; this is project intelligence, not an open tender.",
+      "approved_for_publication": true,
+      "source_checked": true,
+      "rights_checked": true,
+      "first_publication_verified": false,
+      "buyer_verified": false,
+      "open_supplier_package_verified": false,
+      "observation": "December 18 source-backed enrichment; Xanadu tenant attribution comes from independent reporting, not a verified match to each municipal permit revision. Sources: https://www.connectcre.ca/stories/xanadu-turns-former-soup-factory-into-158k-sf-quantum-hub/ ; https://xanadu.ai/inception",
+      "research_updated_on": "2026-12-18",
+      "research_sources": [
+        "https://www.connectcre.ca/stories/xanadu-turns-former-soup-factory-into-158k-sf-quantum-hub/",
+        "https://xanadu.ai/inception",
+        "https://xanadu.ai/",
+        "https://60birmingham.com/",
+        "https://thepermitmap.com/street/birmingham-st/",
+        "https://www.tresmansteel.com/quadreal"
+      ],
+      "research_limitations": [
+        "Current 2026 revision exact project party/applicant connection to Xanadu",
+        "Named project equipment/fit-out procurement officer with their own publicly verified email",
+        "Unawarded contractor / equipment packages and award status"
+      ]
     },
     {
       "id": "lifecycle:LC-484",
@@ -820,25 +846,35 @@
       "id": "lifecycle:LC-502",
       "source_project_id": "26 265538 BLD",
       "title": "25 Rakely Court — Milk tank foundation installation",
-      "company": "Owner not verified — 25 Rakely Court",
+      "company": "Historical dairy tenants/operators only; current legal purchasing entity unverified.",
       "city": "Toronto",
       "address": "25 Rakely Court, Toronto, Ontario",
       "source_date": "2026-11-04",
       "date_basis": "Municipal application date; source status refreshed December 16, 2026. Not publication date or award.",
       "source_url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/api/3/action/datastore_search?resource_id=6d0229af-bc54-46de-9c2b-26759b01dd05&filters=%7B%22PERMIT_NUM%22%3A+%5B%2226+265538+BLD%22%5D%7D&limit=20",
       "stage": "Under Review; permit records checked December 16, 2026",
-      "scope": "At 25 Rakely Court, Toronto building-permit records describe: Proposed reinforced concrete pad to support an added milk tank; no other structural work identified. Municipal permit status reviewed on December 16, 2026: Under Review. Owner and current delivery status are not verified.",
+      "scope": "Toronto permit application Nov 4 for concrete pad to support added milk tank. Historic Lactalis/Parmalat/Astro dairy records at address; 2026 exact operator/permit applicant not verified.",
       "lane": "commercial_development",
       "public_contact": "Toronto Building: 416-397-5330 / bldinquiries@toronto.ca (permit enquiry, not procurement). Quote 26 265538 BLD",
       "contact_source_url": "https://www.toronto.ca/services-payments/building-construction/building-permit/forms-documents-additional-resources/toronto-building-contact-us/",
       "supplier_follow_up": "Industrial concrete, process tank installation and structural contractors may be relevant; no active purchasing need verified. Confirm owner, current work and buying process before approaching.",
-      "procurement_value_status": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender.",
+      "procurement_value_status": "Historical trademark/current address coincidence is not proof of 2026 buyer. Purchasing contacts and unawarded packages are not verified; this is project intelligence, not an open tender.",
       "approved_for_publication": true,
       "source_checked": true,
       "rights_checked": true,
       "first_publication_verified": false,
       "buyer_verified": false,
-      "open_supplier_package_verified": false
+      "open_supplier_package_verified": false,
+      "research_updated_on": "2026-12-18",
+      "research_sources": [
+        "https://thepermitmap.com/street/rakely-court/",
+        "https://comintel.ca/projects/c20b6c84c5f20915e4ead804.html"
+      ],
+      "research_limitations": [
+        "Current dairy tenant and permit applicant",
+        "Named equipment/project buyer, published business email",
+        "Milk tank manufacturer and remaining supplier work"
+      ]
     },
     {
       "id": "lifecycle:LC-503",
@@ -1036,25 +1072,35 @@
       "id": "lifecycle:LC-511",
       "source_project_id": "26-164811-000-00",
       "title": "165 Summerlea Road — Industrial property alteration",
-      "company": "Owner not verified — 165 Summerlea Road",
+      "company": "Morguard property portfolio; multiple historical operator listings conflict with current tenant; tenant uncertain.",
       "city": "Brampton",
       "address": "165 Summerlea Road, Brampton, Ontario",
       "source_date": "2026-09-30",
       "date_basis": "Application date as shown by the municipal permit dataset, status directly refreshed December 16, 2026.",
       "source_url": "https://maps1.brampton.ca/arcgis/rest/services/BuildingPermit/Building_Permits/FeatureServer/0/query?where=PERMITNUMBER+%3D+%2726-164811-000-00%27&outFields=%2A&returnGeometry=false&f=json",
       "stage": "Applied — building permit application, issuance unverified",
-      "scope": "At 165 Summerlea Road, Brampton building permit records describe: Industrial alteration/renovation, F2 occupancy. The permit record reports gross floor area of 3,303.6 m², not necessarily the area of work. Status Applied at the December 16, 2026 check; not an issued permit.",
+      "scope": "2026 F2 industrial alteration permit; 2026 commercial market reports show single-tenant industrial property associated with Morguard; CBRE leasing announcement indicates cold storage/food production tenant expansion, but tenant name not independently established.",
       "lane": "commercial_development",
       "public_contact": "City of Brampton Building Division; quote 26-164811-000-00 (permit enquiry, not procurement).",
       "contact_source_url": "https://www.brampton.ca/EN/City-Hall/Access-Privacy/Pages/Information-About-Property.aspx",
       "supplier_follow_up": "Industrial construction, mechanical and electrical contractors may be relevant; no active purchasing need verified. Confirm owner, current work and buying process before approaching.",
-      "procurement_value_status": "No confirmed award, owner or purchasing contact, open supplier package, procurement value, completion or construction start date. A permit or application is a monitoring signal, not a tender.",
+      "procurement_value_status": "Do not substitute historic York Warehousing tenancy or older Pacific Rim Brackets address for 2026 expansion's buyer. Purchasing contacts and unawarded packages are not verified; this is project intelligence, not an open tender.",
       "approved_for_publication": true,
       "source_checked": true,
       "rights_checked": true,
       "first_publication_verified": false,
       "buyer_verified": false,
-      "open_supplier_package_verified": false
+      "open_supplier_package_verified": false,
+      "research_updated_on": "2026-12-18",
+      "research_sources": [
+        "https://ca.linkedin.com/in/katie-clarke-759a22234",
+        "https://www.allbiz.ca/york-warehousing-distribution-worldwide-905-789-0025"
+      ],
+      "research_limitations": [
+        "Current tenant legal entity vs landlord",
+        "Renovation applicant, named buyer and work email",
+        "Contractor, exact fit-out scope, order status"
+      ]
     },
     {
       "id": "lifecycle:LC-512",
@@ -1308,25 +1354,34 @@
       "id": "lifecycle:LC-445",
       "source_project_id": "SP 26/25 W5",
       "title": "5990 Indian Line — 16-storey hotel development",
-      "company": "City of Mississauga (planning authority)",
+      "company": "Khalsa Design Inc. planning representative; Dan Force Ltd lists same physical address as operations, but NOT established as hotel developer/owner.",
       "city": "Mississauga",
       "address": "5990 Indian Line, Mississauga, Ontario",
       "source_date": "2026-07-03",
       "date_basis": "Original application filing date in city GIS (UTC date); planning status directly refreshed December 16, 2026, not a new application or tender.",
       "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+26%2F25+W5%27&outFields=%2A&returnGeometry=false&f=json",
       "stage": "Active site plan application; checked December 16, 2026",
-      "scope": "At 5990 Indian Line, the City of Mississauga GIS identifies the following site plan proposal: 16-storey hotel development. The application status is Active as checked December 16, 2026. The city lists Khalsa Design Inc. as the application representative; the property owner and buyer are unverified.",
+      "scope": "City site plan for a 16-storey hotel and ~17,714 m2 commercial gross floor area. 2026 permit application under review as last externally source-dated Dec 6.",
       "lane": "commercial_development",
       "public_contact": "City of Mississauga planning enquiries: 311 or 905-615-4311 outside city limits; quote SP 26/25 W5 (not procurement).",
       "contact_source_url": "https://www.mississauga.ca/services-and-programs/planning-and-development/development-applications/apply-for-site-plan-approval/",
       "supplier_follow_up": "Hotel construction, building services, electrical, elevators and fit-out are potential service categories, not verified purchasing needs. Confirm owner and planned delivery before outreach.",
-      "procurement_value_status": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender.",
+      "procurement_value_status": "Do not misidentify same-address logistics operator as hotel developer. Purchasing contacts and unawarded packages are not verified; this is project intelligence, not an open tender.",
       "approved_for_publication": true,
       "source_checked": true,
       "rights_checked": true,
       "first_publication_verified": false,
       "buyer_verified": false,
-      "open_supplier_package_verified": false
+      "open_supplier_package_verified": false,
+      "research_updated_on": "2026-12-18",
+      "research_sources": [
+        "https://mississaugaiq.ca/development/applications/5990-indian-line/",
+        "https://danforce.ca/contact-us/"
+      ],
+      "research_limitations": [
+        "Legal land owner/developer, procurement contact and direct verified email",
+        "Approved schedule and exact bid packages"
+      ]
     },
     {
       "id": "lifecycle:LC-446",
@@ -1380,25 +1435,34 @@
       "id": "lifecycle:LC-448",
       "source_project_id": "SP 26/35 W9",
       "title": "2100 Syntex Court — Industrial building addition",
-      "company": "City of Mississauga (planning authority)",
+      "company": "Patheon / Thermo Fisher operational site; exact permit owner/applicant procurement authority unverified.",
       "city": "Mississauga",
       "address": "2100 Syntex Court, Mississauga, Ontario",
       "source_date": "2026-08-28",
       "date_basis": "Original application filing date in city GIS (UTC date); planning status directly refreshed December 16, 2026, not a new application or tender.",
       "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+26%2F35+W9%27&outFields=%2A&returnGeometry=false&f=json",
       "stage": "Active site plan application; checked December 16, 2026",
-      "scope": "At 2100 Syntex Court, the City of Mississauga GIS identifies the following site plan proposal: Industrial building addition. The application status is Active as checked December 16, 2026. The city lists WBA Architects & Engineers Inc. as the application representative; the property owner and buyer are unverified.",
+      "scope": "2026 site plan for industrial building addition; established Patheon/Thermo Fisher pharmaceutical manufacturing location.",
       "lane": "commercial_development",
       "public_contact": "City of Mississauga planning enquiries: 311 or 905-615-4311 outside city limits; quote SP 26/35 W9 (not procurement).",
       "contact_source_url": "https://www.mississauga.ca/services-and-programs/planning-and-development/development-applications/apply-for-site-plan-approval/",
       "supplier_follow_up": "Industrial building expansion and related services are potential service categories, not verified purchasing needs. Confirm owner and planned delivery before outreach.",
-      "procurement_value_status": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender.",
+      "procurement_value_status": "Historical personal contacts found in 2015 regulatory filings cannot be presented as current procurement contacts. Purchasing contacts and unawarded packages are not verified; this is project intelligence, not an open tender.",
       "approved_for_publication": true,
       "source_checked": true,
       "rights_checked": true,
       "first_publication_verified": false,
       "buyer_verified": false,
-      "open_supplier_package_verified": false
+      "open_supplier_package_verified": false,
+      "research_updated_on": "2026-12-18",
+      "research_sources": [
+        "https://www.patheon.com/us/en/site-locations/toronto-on.html",
+        "https://comintel.ca/detailed-projects/c235.html"
+      ],
+      "research_limitations": [
+        "Named capital equipment/plant engineering purchasing owner + recent confirmed email",
+        "Exact industrial addition/process equipment spend and contractor awards"
+      ]
     },
     {
       "id": "lifecycle:LC-449",
@@ -1428,25 +1492,35 @@
       "id": "lifecycle:LC-450",
       "source_project_id": "SP 26/30 W11",
       "title": "8 Falconer Drive — Two new industrial buildings",
-      "company": "City of Mississauga (planning authority)",
+      "company": "2026 applicant/developer and project buying authority unknown; historical listing agent not developer.",
       "city": "Mississauga",
       "address": "8 Falconer Drive, Mississauga, Ontario",
       "source_date": "2026-08-11",
       "date_basis": "Original application filing date in city GIS (UTC date); planning status directly refreshed December 16, 2026, not a new application or tender.",
       "source_url": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/ArcGIS/rest/services/Site_Plan_Applications/FeatureServer/0/query?where=APP_FILE_NO+%3D+%27SP+26%2F30+W11%27&outFields=%2A&returnGeometry=false&f=json",
       "stage": "Active site plan application; checked December 16, 2026",
-      "scope": "At 8 Falconer Drive, the City of Mississauga GIS identifies the following site plan proposal: Two new industrial buildings. The application status is Active as checked December 16, 2026.",
+      "scope": "Active Mississauga site plan received Aug 11 2026 for two industrial buildings and 24,553.16 m² nonresidential GFA, not approved at Dec 6 evidence date. Prior existing industrial building was advertised for sale by brokers.",
       "lane": "commercial_development",
       "public_contact": "City of Mississauga planning enquiries: 311 or 905-615-4311 outside city limits; quote SP 26/30 W11 (not procurement).",
       "contact_source_url": "https://www.mississauga.ca/services-and-programs/planning-and-development/development-applications/apply-for-site-plan-approval/",
       "supplier_follow_up": "Industrial shells, structural work, roof systems, utilities, loading and MEP are potential service categories, not verified purchasing needs. Confirm owner and planned delivery before outreach.",
-      "procurement_value_status": "No property owner, buying decision, award, open supplier package, procurement value or start date verified. This is a planning-stage commercial monitoring profile, not an open tender.",
+      "procurement_value_status": "Commercial real estate brokerage contacts cannot be relabeled construction buyers. Purchasing contacts and unawarded packages are not verified; this is project intelligence, not an open tender.",
       "approved_for_publication": true,
       "source_checked": true,
       "rights_checked": true,
       "first_publication_verified": false,
       "buyer_verified": false,
-      "open_supplier_package_verified": false
+      "open_supplier_package_verified": false,
+      "research_updated_on": "2026-12-18",
+      "research_sources": [
+        "https://mississaugaiq.ca/development/applications/8-falconer-drive/",
+        "https://ca.linkedin.com/in/rory-macneil-02388a119"
+      ],
+      "research_limitations": [
+        "Current site plan owner/applicant",
+        "Named capital purchase officer with verifiable email",
+        "Construction package/GC award state"
+      ]
     },
     {
       "id": "lifecycle:LC-451",
@@ -3003,14 +3077,14 @@
       "open_supplier_package_verified": false,
       "id": "lifecycle:LC-144",
       "source_project_id": "LC-144",
-      "company": "Lakeridge Health / PCL Partnerships",
+      "company": "Lakeridge Health / Infrastructure Ontario owners; PCL Constructors Canada design builder.",
       "title": "Bowmanville Hospital redevelopment — groundbreaking and mobilization",
       "city": "Bowmanville",
       "address": "Existing Bowmanville Hospital site",
       "source_date": "2026-12-14",
       "source_url": "https://www.lh.ca/news-and-stories/posts/lakeridge-health-breaks-ground-on-bowmanville-hospital-redevelopment/",
       "stage": "Prime contract awarded; groundbreaking held; major construction preparation",
-      "scope": "Lakeridge Health, Infrastructure Ontario and PCL Partnerships broke ground December 14. PCL is mobilizing for major construction in early 2027. The redevelopment includes private patient rooms, outpatient clinics, haemodialysis, rooftop helipad and Level 3 critical care. The November CAD 861.4 million fixed-price design-build-finance prime contract is already awarded.",
+      "scope": "$861.4m fixed-price design-build-finance contract to PCL Partnerships awarded Nov 3, hospital groundbreak Dec 14; new critical care, clinics, haemodialysis and rooms; construction expected early 2027, completion 2030.",
       "date_basis": "Dated Lakeridge Health groundbreaking release; original November prime contract value retained.",
       "public_contact": "Geoff Howe, PCL Senior VP and District Manager, named in owner release; PCL Toronto Buildings and Civil regional office is the general trade enquiry route, not verified buyer.",
       "contact_source_url": "https://www.pcl.com/ca/en/who-we-are/our-offices/toronto-buildings-and-civil",
@@ -3018,8 +3092,18 @@
       "equipment_quantity_summary": "Critical care, ambulatory clinics, haemodialysis centre and private patient rooms are documented scope.",
       "project_value_cad": 861400000,
       "project_value_basis": "Fixed-price design-build-finance prime contract awarded; not open subcontract expenditure",
-      "procurement_value_status": "No separately verified open supplier package or unawarded purchasing value.",
-      "observation": "December 14 official construction milestone; existing project ID retained."
+      "procurement_value_status": "$861.4m prime already awarded, not open bid value. Purchasing contacts and unawarded packages are not verified; this is project intelligence, not an open tender.",
+      "observation": "December 14 official construction milestone; existing project ID retained.",
+      "research_updated_on": "2026-12-18",
+      "research_sources": [
+        "https://www.infrastructureontario.ca/en/news-and-media/news/bowmanville-hospital-redevelopment/contract-awarded-for-lakeridge-health-bowmanville-hospital/",
+        "https://www.lh.ca/news-and-stories/posts/lakeridge-health-breaks-ground-on-bowmanville-hospital-redevelopment/",
+        "https://www.pcl.com/ca/en/newsroom/press-releases/contract-awarded-for-the-bowmanville-hospital-redevelopment-project"
+      ],
+      "research_limitations": [
+        "Named subcontractor package buying officer direct verified email",
+        "What trades remain unawarded and when"
+      ]
     },
     {
       "first_seen": "2026-12-16",
@@ -5192,7 +5276,7 @@
     {
       "id": "ontario-newsroom:1008380",
       "title": "QEW Burlington Skyway–Highway 406 widening design and assessment",
-      "company": "Ontario Ministry of Transportation / AECOM Canada ULC",
+      "company": "Ontario Ministry of Transportation; AECOM is design/EA study awardee.",
       "city": "Burlington to St. Catharines",
       "address": "QEW corridor, Burlington Skyway to Highway 406",
       "source_project_id": "Ontario announcement 1008380",
@@ -5201,17 +5285,26 @@
       "date_basis": "Original provincial announcement December 8; local municipal corroboration December 9 and trade report December 11.",
       "stage": "Preliminary design and environmental assessment awarded; future construction unverified",
       "lane": "commercial_development",
-      "scope": "AECOM Canada ULC was selected for preliminary design and environmental assessment covering roughly 45 km of highway. Study expected to take about four years; plan includes an HOV lane each direction and potential additional general traffic lane if supported by analysis. Separate construction procurement, timing and budget not established.",
+      "scope": "Approx 45-km preliminary design + environmental assessment awarded to AECOM Canada ULC; consider HOV lane each direction and contingent general-purpose lane; study expected ~4 years. Highway construction is not yet a tender.",
       "public_contact": "AECOM Canada vendor relations are managed locally; use its official contact and office directory. No named QEW procurement decision-maker verified.",
       "contact_source_url": "https://aecom.com/en-ca/contact-us/",
       "supplier_follow_up": "Track assessment consultation, design milestones and later MTO tenders. Potential future civil, drainage, electrical, traffic systems and structures scope is not confirmed as an open package.",
-      "procurement_value_status": "Design/assessment contract awarded to AECOM; amount and downstream packages not established.",
+      "procurement_value_status": "Original AECOM design award does not create an unawarded construction opportunity. Purchasing contacts and unawarded packages are not verified; this is project intelligence, not an open tender.",
       "approved_for_publication": true,
       "rights_checked": true,
       "source_checked": true,
       "first_publication_verified": false,
       "buyer_verified": false,
-      "open_supplier_package_verified": false
+      "open_supplier_package_verified": false,
+      "research_updated_on": "2026-12-18",
+      "research_sources": [
+        "https://www.dundastoday.com/local-news/province-starts-study-to-widen-qew-from-burlington-to-st-catharines-13108431",
+        "https://www.gtaconstructionreport.com/aecom-awarded-contract-for-45-km-qew-widening-study/"
+      ],
+      "research_limitations": [
+        "Named MTO/AECOM project procurement officer and verified business email",
+        "Future actual construction package is not open or defined"
+      ]
     },
     {
       "id": "ontario-newsroom:1008391",
@@ -9155,21 +9248,31 @@
       "map_precision": "site_vicinity",
       "id": "infrastructure-ontario:north-york-general-patient-care-tower-selection",
       "title": "North York General patient care tower design team selected",
-      "company": "North York General Hospital / EllisDon Corporation / Parkin Architects Limited",
+      "company": "North York General Hospital / Infrastructure Ontario; EllisDon and Parkin alliance proponent.",
       "address": "4001 Leslie Street",
       "source_project_id": "North York General – New Patient Care Tower",
       "source_url": "https://www.infrastructureontario.ca/en/news-and-media/news/north-york-general-hospital-new-patient-care-tower/successful-proponent-selected-the-north-york-general-new-patient-care/",
       "source_date": "2026-11-30",
       "date_basis": "Infrastructure Ontario successful proponent announcement",
       "stage": "Alliance proponent selected; design development pending",
-      "scope": "EllisDon and Parkin were selected to advance design. Published plans include eleven patient-care floors, two underground parking levels and up to 317 private rooms, adding about 100 net beds. The project includes new or expanded critical care, surgery and medical imaging spaces. An alliance agreement is expected early in 2027.",
+      "scope": "EllisDon + Parkin selected Nov 30 to advance Alliance delivery design, ~317 private patient rooms ~100 net new beds; no prime design/construction RFP still open.",
       "public_contact": "Rudy Dahdal, NYG Chief Planning & Redevelopment Officer: rudy.dahdal@nygh.on.ca. Hospital main office: 416-756-6000. Procurement authority for trade packages is unverified.",
       "contact_source_url": "https://www.nygh.on.ca/about-us/leadership-team/",
       "supplier_follow_up": "Use EllisDon’s subcontractor and bid-list channel to ask about trade prequalification as design progresses.",
-      "procurement_value_status": "Contract value is pending the alliance development phase. No open trade package verified.",
+      "procurement_value_status": "Hospital redevelopment executive does not automatically procure EllisDon subcontracts. Purchasing contacts and unawarded packages are not verified; this is project intelligence, not an open tender.",
       "map_latitude": 43.76924,
       "map_longitude": -79.36258,
-      "map_note": "Approximate location of the main hospital campus on Leslie Street."
+      "map_note": "Approximate location of the main hospital campus on Leslie Street.",
+      "research_updated_on": "2026-12-18",
+      "research_sources": [
+        "https://www.infrastructureontario.ca/en/news-and-media/news/north-york-general-hospital-new-patient-care-tower/successful-proponent-selected-the-north-york-general-new-patient-care/",
+        "https://www.nygh.on.ca/about-us/leadership-team/",
+        "https://www.nygh.on.ca/wp-content/uploads/2024/06/2024-MSAA-Extending-Letter-Final-EN-NYGH-RD-BC-signed.pdf"
+      ],
+      "research_limitations": [
+        "Named EllisDon trade/package procurement buyer and public email",
+        "Trade subcontract procurement status / approved scope/specification"
+      ]
     },
     {
       "approved_for_publication": true,
