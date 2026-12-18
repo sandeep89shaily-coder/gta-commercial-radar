@@ -76,3 +76,5 @@
 /* Links within continuous prose must not rely on color alone. */
 .seo-main p a,.seo-main li a,.seo-main dd a,.seo-main .seo-crumbs a,.seo-main .lc-note a,.seo-footer a{text-decoration:underline;text-underline-offset:3px}
 .seo-nav nav a[aria-current="page"]{font-weight:750;text-decoration:underline;text-underline-offset:4px}.seo-nav nav a:focus-visible,.seo-main a:focus-visible,.seo-footer a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+
+.lc-coverage,.lc-advanced{border:1px solid #dce6e8;border-radius:7px;margin:10px 0;padding:0 14px;background:#fff}.lc-coverage summary,.lc-advanced summary{cursor:pointer;padding:10px 0;color:#18596a;font-weight:700;font-size:14px}.lc-advanced .lc-controls{padding-top:5px}

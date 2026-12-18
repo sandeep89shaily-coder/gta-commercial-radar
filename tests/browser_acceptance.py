@@ -70,9 +70,14 @@ def test_home(page):
     expect(page.locator(".approved-brand-image")).to_have_js_property("naturalWidth", 360)
     expect(page.locator("#lc-home-recent")).to_be_visible()
     expect(page.locator(".lc-home-card").first).to_be_visible()
-    expect(page.locator(".home-research-stats")).to_be_visible()
-    expect(page.locator(".customer-routes a")).to_have_count(4)
-    expect(page.locator(".customer-routes a[href='./organizations.html']")).to_be_visible()
+    expect(page.locator(".home-research-stats")).to_have_count(0)
+    expect(page.locator("main input[type=search]")).to_have_count(1)
+    assert page.locator(".home-supporting details").get_attribute("open") is None
+    expect(page.get_by_role("navigation", name="Main navigation").locator("a")).to_have_count(4)
+    page.locator("#full-research-query").fill("Algoma")
+    page.get_by_role("button", name="Discover opportunities").click()
+    expect(page.locator("#lc-search")).to_have_value("Algoma")
+    expect(page.locator("#lc-cards .lc-card:visible").first).to_be_visible()
 
 
 def test_fallback(browser):
@@ -94,7 +99,7 @@ def test_fallback(browser):
         expect(page.locator(".home-mobile-links")).not_to_be_visible()
         page.locator(".home-mobile-menu summary").click()
         expect(page.locator(".home-mobile-links")).to_be_visible()
-        expect(page.locator(".home-mobile-links a")).to_have_count(6)
+        expect(page.locator(".home-mobile-links a")).to_have_count(4)
         page.locator(".home-mobile-menu summary").click()
         expect(page.locator(".home-mobile-links")).not_to_be_visible()
     finally:
@@ -109,6 +114,8 @@ def test_filters_and_pagination(page):
     expect(visible).to_have_count(24)
     page.locator("#lc-load-more").click()
     expect(visible).to_have_count(min(48, total))
+    expect(page.locator("#lc-region")).not_to_be_visible()
+    page.locator("#lc-advanced summary").click()
     page.locator("#lc-region").select_option(label="Greater Golden Horseshoe")
     assert page.locator("#lc-cards .lc-card:not([hidden])").count() < total
     assert visible.count() > 0
@@ -165,7 +172,7 @@ def test_sample(page):
 
 
 def test_unified_navigation(page):
-    expected = ["/opportunities.html", "/project-lifecycles.html", "/research.html", "/organizations.html", "/services.html", "/request-sample.html"]
+    expected = ["/project-lifecycles.html", "/organizations.html", "/research.html", "/request-sample.html"]
     for path in ("/", "/opportunities.html", "/project-lifecycles.html", "/research.html", "/organizations.html", "/request-sample.html"):
         goto(page, path)
         expect(page.locator(".approved-brand-image")).to_have_js_property("naturalWidth", 360)

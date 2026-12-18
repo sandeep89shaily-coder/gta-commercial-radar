@@ -19,11 +19,8 @@
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./premium.css?v=20261216-approved-brand">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ComIntel","url":"https://comintel.ca/","description":"AI-assisted Ontario business development intelligence based on public sources and human review.","inLanguage":"en-CA","publisher":{"@type":"Organization","name":"ComIntel","url":"https://comintel.ca/","description":"Ontario commercial and industrial project lifecycle research and procurement intelligence.","email":"info@comintel.ca"}}</script>
-  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.css" crossorigin="">
   <link rel="stylesheet" href="./opportunities.css">
   <link rel="stylesheet" href="./premium-opportunities.css?v=20261217-research-scope">
-  <script src="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js" defer crossorigin=""></script>
-  <script src="./opportunities.js?v=20261217-research-scope" defer></script>
   <script src="./analytics.js" defer></script>
   <style>
   .nav-contact{border:1px solid #6aafa9;border-radius:7px;padding:10px 12px;white-space:nowrap}
@@ -137,6 +134,27 @@
 .corporate-home .home-board-meta{font-size:11px}
 }
 </style>
+<style>
+/* Intelligence-first homepage: one search, then editorial evidence. */
+.home-intelligence-search{max-width:680px;margin:14px 0 9px}
+.home-intelligence-search label{display:block;color:#17364a;font-weight:700;font-size:13px;margin-bottom:6px}
+.home-intelligence-search div{display:flex;gap:6px}
+.home-intelligence-search input,.home-intelligence-search button{font:inherit;font-size:14px;min-height:44px;border-radius:4px;padding:9px 12px}
+.home-intelligence-search input{min-width:0;flex:1;border:1px solid #a8bdc9;color:#17364a;background:#fff}
+.home-intelligence-search button{background:#176a58;color:#fff;border:1px solid #176a58;cursor:pointer;font-weight:700}
+.commercial-insight{margin:4px 0 7px;padding-top:10px;border-top:1px solid #dce6e8;font-size:13px;line-height:1.45}
+.commercial-insight dt{font-weight:750;color:#17364a;margin-top:6px}
+.commercial-insight dd{margin:2px 0;color:#40586b}
+.home-supporting{margin:14px auto 0;padding-block:10px}
+.home-supporting summary{cursor:pointer;color:#18596a;font-weight:700;padding:12px 0;border-block:1px solid #cbd7de}
+.home-supporting .op-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.home-supporting .op-card{min-height:0;grid-template-columns:minmax(0,1fr);grid-template-rows:auto;box-shadow:none}
+.home-supporting .op-card-content{grid-column:1;grid-row:1;padding:14px}
+.home-supporting .op-card:before,.home-supporting .op-card:after{display:none}
+.home-supporting .home-snapshot-note{grid-column:1/-1}
+.home-supporting a{color:#18596a;text-decoration:underline}
+@media(max-width:480px){.home-intelligence-search div{flex-direction:column}.home-intelligence-search button{width:100%}.home-supporting .op-results{grid-template-columns:1fr}}
+</style>
 </head>
 <body class="corporate-home">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -147,20 +165,16 @@
         <img class="approved-brand-image" src="./comintel-logo.webp" width="360" height="120" alt="ComIntel — Commercial Intelligence. Ontario Projects, Opportunities, Market Insights." fetchpriority="high">
       </a>
       <nav class="nav" aria-label="Main navigation">
-        <a href="./opportunities.html">Business opportunities</a>
-        <a href="./project-lifecycles.html">Upcoming projects</a>
-        <a href="./research.html">Markets &amp; industries</a>
+        <a href="./project-lifecycles.html">Business intelligence</a>
         <a href="./organizations.html">Company intelligence</a>
-        <a href="./services.html">Custom research</a>
-        <a href="./request-sample.html" class="nav-button">Request a sample <span aria-hidden="true">↗</span></a>
+        <a href="./research.html">Markets &amp; industries</a>
+        <a href="./request-sample.html" class="nav-button">Request intelligence</a>
       </nav>
       <details class="home-mobile-menu"><summary>Menu</summary><nav class="nav home-mobile-links" aria-label="Mobile navigation">
-        <a href="./opportunities.html">Business opportunities</a>
-        <a href="./project-lifecycles.html">Upcoming projects</a>
-        <a href="./research.html">Markets &amp; industries</a>
+        <a href="./project-lifecycles.html">Business intelligence</a>
         <a href="./organizations.html">Company intelligence</a>
-        <a href="./services.html">Custom research</a>
-        <a href="./request-sample.html" class="nav-button">Request a sample <span aria-hidden="true">↗</span></a>
+        <a href="./research.html">Markets &amp; industries</a>
+        <a href="./request-sample.html" class="nav-button">Request intelligence</a>
       </nav></details>
     </div>
   </header>
@@ -172,7 +186,12 @@
           <div>
             <div class="op-section-label">AI-powered business development intelligence · Ontario</div>
             <h1 id="board-title">Find your next business opportunity earlier.</h1>
-            <p>For contractors, suppliers, engineering consultants and industrial service providers. Discover who is investing in Ontario, what they may need and when to approach them.</p><div class="customer-cta"><a href="#lc-home-recent">Discover business opportunities →</a><a href="./request-sample.html">Request a tailored sample</a></div>
+            <p>For contractors, suppliers, engineering consultants and industrial service providers. Discover who is investing in Ontario, what they may need and when to approach them.</p>
+            <form action="./project-lifecycles.html" method="get" class="home-intelligence-search">
+              <label for="full-research-query">What products or services do you supply?</label>
+              <div><input type="search" id="full-research-query" name="q" placeholder="e.g. industrial pumps, HVAC, electrical…" maxlength="300"><button type="submit">Discover opportunities</button></div>
+            </form>
+            <p class="home-credibility">AI-assisted research · Original-source verification · <a href="#method">Our methodology</a></p>
           </div>
         </div>
 
@@ -180,91 +199,10 @@
           <h2 id="lc-home-title">Latest business intelligence</h2>
           <p id="lc-home-status">Recent project updates · Publication dates shown. Potential demand is not a confirmed purchasing commitment.</p>
           <div id="lc-home-list"><!-- INITIAL LIFECYCLE UPDATES --></div>
-          <p><a href="./project-lifecycles.html">Explore upcoming projects and company profiles</a></p>
+          <p><a href="./project-lifecycles.html">Explore all commercial intelligence</a></p>
         </section>
-          <div class="home-board-meta"><span id="window-label">Latest five days; older research retained if needed</span><div class="op-updated" id="publication-status" role="status" aria-live="polite">Checking published research…</div><a class="home-map-link" href="#op-map-panel">Explore the Ontario project map ↘</a></div>
-        <p class="home-credibility"><a href="./about.html">About ComIntel</a> · <a href="#method">Research methodology</a> · <a href="mailto:info@comintel.ca">Contact us</a></p>
         <!-- PUBLIC RESEARCH COUNTS -->
-        <nav class="customer-routes" aria-label="Find the right commercial intelligence"><a href="./opportunities.html"><strong>Open purchasing opportunities</strong><span>Find published bids and check qualification requirements.</span></a><a href="./project-lifecycles.html"><strong>Upcoming projects</strong><span>Identify prospects during planning, investment and design.</span></a><a href="#lc-home-recent"><strong>Recent developments</strong><span>See changes that may affect your sales pipeline.</span></a><a href="./organizations.html"><strong>Company intelligence</strong><span>Research prospective customers and their investment activity.</span></a></nav>
-        <p class="home-snapshot-note"><a href="./research.html">Browse by industry, equipment and city</a></p>
-        <div class="op-explore-layout">
-          <aside class="op-filter-sidebar" aria-label="Procurement board filters">
-            <div class="op-filter-heading"><span>Research filters</span><strong>Refine your view</strong><p>Filter the procurement board by category, location or keyword.</p></div>
-        <div class="op-directory-access">
-            <a class="op-directory-link" href="./project-lifecycles.html">All lifecycle research <span><!-- FULL LIFECYCLE COUNT --></span></a>
-            <form action="./project-lifecycles.html" method="get" class="op-directory-search">
-              <label for="full-research-query">Search all published project research</label>
-              <input type="search" id="full-research-query" name="q" placeholder="Company, project, equipment…" maxlength="300">
-              <button type="submit">Search directory</button>
-            </form>
-            <a href="./project-lifecycles.html?depth=detailed">Detailed investigations <span><!-- FULL DOSSIER COUNT --></span></a>
-          </div>
-          <div class="op-toolbar" aria-label="Filter opportunities">
-          <div class="op-tabs" role="group" aria-label="Opportunity category">
-            <button class="op-tab active" data-lane="all" type="button" aria-pressed="true">All procurement notices <span id="tab-all-count"></span></button>
-            <button class="op-tab" data-lane="industrial_equipment" type="button" aria-pressed="false">Industrial &amp; equipment</button>
-            <button class="op-tab" data-lane="commercial_development" type="button" aria-pressed="false">Commercial development</button>
-          </div>
-          <div class="op-filter-line">
-            <label class="op-search"><span class="sr-only">Search procurement notices</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.7" cy="10.7" r="6.6"/><path d="m16 16 5 5"/></svg><input id="op-search-input" type="search" placeholder="Search procurement notices…" autocomplete="off"></label>
-            <label class="op-select-wrap"><span class="sr-only">Filter by municipality</span><select id="op-city"><option value="all">All municipalities</option></select></label>
-            <label class="op-select-wrap"><span class="sr-only">Sort opportunity list</span><select id="op-sort"><option value="recent">Newest source date</option><option value="city">City A–Z</option></select></label>
-            <button class="op-clear" id="op-clear" type="button">Reset</button>
-          </div>
-          <div class="op-result-meta"><span id="op-result-count">Loading research…</span><span>Procurement notices only · Verify issuer status and eligibility</span></div>
-        </div>
 
-          </aside>
-          <div class="op-feed-main">
-            <div class="op-feed-heading"><div><span>Source-linked research</span><h2>Recent procurement notices</h2></div><span class="feed-review-stamp">PUBLIC / EDITORIALLY REVIEWED</span></div>
-        <div id="op-results" class="op-results" aria-live="polite" aria-busy="true"><!-- INITIAL APPROVED RECORDS --></div><noscript><p>The dated snapshot above is available without JavaScript. Enable JavaScript for live filters and the map, or <a href="./research.html">browse the historical research directory</a>.</p></noscript>
-        <div id="op-empty" class="op-empty" hidden>
-          <span class="op-empty-symbol" aria-hidden="true">⌁</span>
-          <h3 id="op-empty-title">No public opportunities in this window yet</h3>
-          <p id="op-empty-description">Only explicitly reviewed, source-linked records are shown here. New findings will appear when the next briefing is published.</p>
-          <a href="./request-sample.html">Request a research sample <span aria-hidden="true">↗</span></a>
-          <p>For genuine dated examples, <a href="./request-sample.html">view the free project intelligence report</a> or <a href="./project-lifecycles.html">browse the project directory</a>.</p>
-        </div>
-
-          </div>
-        </div>
-        <section class="op-map-panel" id="op-map-panel" aria-labelledby="op-map-title">
-          <div class="op-map-heading">
-            <div>
-              <span class="op-map-kicker">GEOGRAPHIC INTELLIGENCE / ONTARIO</span>
-              <h3 id="op-map-title">Explore opportunities across Ontario</h3>
-              <p>Clusters show project counts by area. Zoom in to explore individual opportunities. Solid pins indicate address or facility-level locations. Translucent pins represent approximate site vicinities or municipalities. Mobile operations and conflicting locations are not plotted as fixed sites.</p>
-            </div>
-            <div class="op-map-heading-side">
-              <div class="op-map-legend" aria-label="Map categories">
-                <span><i class="industrial-dot" aria-hidden="true"></i> Industrial &amp; equipment</span>
-                <span><i class="commercial-dot" aria-hidden="true"></i> Commercial development</span>
-              </div>
-              <div class="op-map-actions">
-                <span class="op-map-count"><strong id="map-count">—</strong> mapped</span>
-                <button type="button" id="map-fit" class="op-map-action">Fit opportunities</button>
-                <button type="button" id="map-fullscreen" class="op-map-action">Full screen</button>
-              </div>
-            </div>
-          </div>
-          <div id="opportunity-map" class="opportunity-map" role="region" aria-label="Interactive map of Ontario public opportunities"></div>
-          <div class="op-map-foot">
-            <span id="map-status" role="status" aria-live="polite">Preparing opportunity map…</span>
-            <span>Map tiles: OpenFreeMap · © OpenMapTiles · © OpenStreetMap contributors</span>
-          </div>
-        </section>
-
-        <div class="op-stats" aria-label="Published research overview">
-          <div class="op-stat"><span class="op-stat-label">Procurement notices</span><strong id="metric-total">—</strong><small>Within the rolling window</small></div>
-          <div class="op-stat"><span class="op-stat-label">Industrial &amp; equipment</span><strong id="metric-industrial">—</strong><small>Manufacturing and plant signals</small></div>
-          <div class="op-stat"><span class="op-stat-label">Commercial development</span><strong id="metric-commercial">—</strong><small>Buildings and services</small></div>
-          <div class="op-stat"><span class="op-stat-label">Markets represented</span><strong id="metric-cities">—</strong><small>Not a claim of full city coverage</small></div>
-        </div>
-
-        <div class="op-disclaimer">
-          <span class="op-disclaimer-icon" aria-hidden="true">i</span>
-          <div><strong>What these records mean.</strong> Source-event dates may reflect filings, permits or announcements rather than first public disclosure. Original-publication verification, company roles, purchasing authority and supplier availability are separate checks. Records are research leads, not guaranteed tenders, and data availability differs by municipality. Permit stages reflect the official register when reviewed. See the date basis on each card for the specific milestone. Contains information licensed under the <a href="https://open.toronto.ca/open-data-licence/" target="_blank" rel="noopener noreferrer">Open Government Licence – Toronto</a>. Independent research; the City does not endorse ComIntel.</div>
-        </div>
       </div>
     </section>
 
@@ -272,19 +210,26 @@
     <section class="hero premium-hero" id="example" aria-labelledby="example-heading">
       <div class="wrap real-research">
         <div class="real-research-intro">
-          <span class="section-number">REAL PROJECT RESEARCH / DECEMBER 15, 2026</span>
-          <h2 id="example-heading">Investment activity and potential supplier demand</h2>
-          <p>These investments illustrate how project intelligence can inform business development before purchasing requirements are fully defined. These are research snapshots, not confirmed open orders.</p>
+          <span class="section-number">COMMERCIAL INTELLIGENCE / DECEMBER 15, 2026</span>
+          <h2 id="example-heading">What investment activity could mean for your business</h2>
+          <p>These are research snapshots, not confirmed open orders. Potential supplier relevance is our commercial assessment, not an issuer-confirmed purchasing requirement.</p>
         </div>
         <div class="real-research-grid">
-          <article><span>STEEL MANUFACTURING · SAULT STE. MARIE</span><h3>Algoma Steel</h3><strong>Potential CAD 1.7B investment</strong><p>Plate mill upgrade and proposed structural beam mill; up to CAD 31.5M in federal engineering support. Construction sanction pending.</p><a href="https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-invests-in-algoma-steel-to-advance-major-domestic-expansion.html">Original government source</a></article>
-          <article><span>WATER INFRASTRUCTURE · ORO-MEDONTE</span><h3>Craighurst Crossing</h3><strong>Up to CAD 30.85M federal contribution</strong><p>Water and wastewater infrastructure for about 700 homes. Total capital cost and procurement schedule unverified.</p><a href="https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/building-canada-strong-by-investing-in-water-and-wastewater-infrastructure-in-oro-medonte.html">Original government source</a></article>
-          <article><span>MINING SERVICES · TIMMINS</span><h3>GFG Resources</h3><strong>CAD 6.5M planned exploration budget</strong><p>Approximately 10,000 metres of drilling plus sampling and geophysics in 2027. Available subcontract packages unverified.</p><a href="https://www.globenewswire.com/news-release/2026/12/15/3421435/0/en/gfg-commences-drilling-at-aljo-and-outlines-aggressive-fully-funded-10-000-metre-exploration-program-for-2027.html">Original issuer announcement</a></article>
+          <article><span>STEEL MANUFACTURING · SAULT STE. MARIE</span><h3>Algoma Steel</h3><strong>Potential CAD 1.7B investment</strong><p>Plate mill upgrade and proposed structural beam mill; up to CAD 31.5M in federal engineering support. Construction sanction pending.</p><dl class="commercial-insight"><dt>Potential supplier relevance</dt><dd>Steel-processing machinery, electrical systems and plant engineering.</dd><dt>When to approach</dt><dd>Monitor engineering progress and construction sanction; verify the project procurement route with Algoma Steel.</dd></dl><a href="https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-invests-in-algoma-steel-to-advance-major-domestic-expansion.html">Original government source</a></article>
+          <article><span>WATER INFRASTRUCTURE · ORO-MEDONTE</span><h3>Craighurst Crossing</h3><strong>Up to CAD 30.85M federal contribution</strong><p>Water and wastewater infrastructure for about 700 homes. Total capital cost and procurement schedule unverified.</p><dl class="commercial-insight"><dt>Potential supplier relevance</dt><dd>Civil works, pumping and water infrastructure equipment.</dd><dt>When to approach</dt><dd>Monitor design, delivery authority and procurement milestones; confirm buyer and packages before outreach.</dd></dl><a href="https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/building-canada-strong-by-investing-in-water-and-wastewater-infrastructure-in-oro-medonte.html">Original government source</a></article>
+          <article><span>MINING SERVICES · TIMMINS</span><h3>GFG Resources</h3><strong>CAD 6.5M planned exploration budget</strong><p>Approximately 10,000 metres of drilling plus sampling and geophysics in 2027. Available subcontract packages unverified.</p><dl class="commercial-insight"><dt>Potential supplier relevance</dt><dd>Exploration drilling, sampling and geophysical services.</dd><dt>When to approach</dt><dd>Check GFG’s exploration program and contracting status before the next work phase.</dd></dl><a href="https://www.globenewswire.com/news-release/2026/12/15/3421435/0/en/gfg-commences-drilling-at-aljo-and-outlines-aggressive-fully-funded-10-000-metre-exploration-program-for-2027.html">Original issuer announcement</a></article>
         </div>
-        <p class="real-research-links"><a class="btn btn-main" href="./request-sample.html">View free sample and CSV downloads →</a><a href="#board">Browse opportunity research</a><a href="./project-lifecycles.html">Explore all project research</a></p>
+        <p class="real-research-links"><a href="./request-sample.html">View free sample and CSV downloads</a></p>
       </div>
     </section>
 
+    <section class="wrap home-supporting" aria-label="Supporting procurement evidence">
+      <details><summary>Published procurement notices</summary>
+        <p>Current purchasing notices are one input to commercial intelligence. Check eligibility and deadlines at the original issuer.</p>
+        <div id="op-results" class="op-results"><!-- INITIAL APPROVED RECORDS --></div>
+        <p><a href="./opportunities.html">Explore the full procurement board and Ontario map</a></p>
+      </details>
+    </section>
     <section class="section wrap" id="report">
       <div class="section-heading"><span class="section-number">Our research</span><h2>What a project brief includes</h2><p>Each report is designed to answer the questions a potential supplier would ask before spending time researching or contacting a company.</p></div>
       <div class="deliverables">
@@ -371,6 +316,6 @@
     <div class="wrap footer-bottom"><span>© <span id="year">2026</span> ComIntel · comintel.ca</span><span>ComIntel.ca · Research is subject to source availability and verification. No guaranteed open tenders or purchasing authority.</span></div>
   </footer>
   <script src="./app.js" defer></script>
-  <script src="./lifecycle-dashboard.js" defer></script>
+  <script src="./lifecycle-dashboard.js?v=20261217-intelligence-first" defer></script>
 </body>
 </html>

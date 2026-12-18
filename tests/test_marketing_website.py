@@ -59,7 +59,7 @@ class WebsiteTests(unittest.TestCase):
                 self.assertIn(asset, MAP_ASSETS)
             else:
                 self.assertTrue((ROOT / parts.path).is_file(), asset)
-        self.assertEqual({a for a in parser.assets if urlsplit(a).netloc}, MAP_ASSETS)
+        self.assertEqual({a for a in parser.assets if urlsplit(a).netloc}, set())
         self.assertTrue(parser.mailto)
         self.assertTrue(any(f.get("id") == "sample-form" for f in parser.forms))
         self.assertTrue(any(x.get("id") == "lead-email" and
@@ -86,27 +86,30 @@ class WebsiteTests(unittest.TestCase):
             self.assertIn("approved-brand-image", markup)
             self.assertIn("approved-brand-header", markup)
 
-    def test_homepage_uses_shared_opportunity_feed(self):
+    def test_homepage_supports_procurement_without_loading_the_board(self):
         home = (ROOT / "index.html").read_text(encoding="utf-8")
         monitor = (ROOT / "opportunities.html").read_text(encoding="utf-8")
-        for markup in (home, monitor):
-            self.assertIn('./opportunities.js?', markup)
-            self.assertIn('id="op-results"', markup)
-            self.assertIn('id="opportunity-map"', markup)
-        self.assertLess(home.index('id="op-results"'), home.index('class="hero premium-hero"'))
+        self.assertNotIn('./opportunities.js?', home)
+        self.assertNotIn('id="opportunity-map"', home)
+        self.assertIn('<!-- INITIAL APPROVED RECORDS -->', home)
+        self.assertIn('Published procurement notices</summary>', home)
+        self.assertIn('./opportunities.js?', monitor)
+        self.assertIn('id="op-results"', monitor)
+        self.assertIn('id="opportunity-map"', monitor)
+        self.assertLess(home.index('class="hero premium-hero"'), home.index('id="op-results"'))
 
     def test_global_research_search_is_separate_from_procurement(self):
-        for name in ("index.html", "opportunities.html"):
-            markup = (ROOT / name).read_text(encoding="utf-8")
-            self.assertIn("All procurement notices", markup)
-            self.assertIn("All lifecycle research", markup)
-            self.assertIn('action="./project-lifecycles.html" method="get"', markup)
-            self.assertIn('name="q"', markup)
-            self.assertIn('href="./project-lifecycles.html?depth=detailed"', markup)
-            self.assertNotIn('>All research <span id="tab-all-count"', markup)
         home = (ROOT / "index.html").read_text(encoding="utf-8")
-        self.assertIn("<!-- FULL LIFECYCLE COUNT -->", home)
-        self.assertIn("<!-- FULL DOSSIER COUNT -->", home)
+        monitor = (ROOT / "opportunities.html").read_text(encoding="utf-8")
+        self.assertEqual(home.count('type="search"'), 1)
+        self.assertIn('action="./project-lifecycles.html" method="get"', home)
+        self.assertIn('name="q"', home)
+        self.assertNotIn('id="op-search-input"', home)
+        self.assertNotIn('class="home-research-stats"', home)
+        self.assertIn("All procurement notices", monitor)
+        self.assertIn("All lifecycle research", monitor)
+        self.assertIn('href="./project-lifecycles.html?depth=detailed"', monitor)
+        self.assertNotIn('>All research <span id="tab-all-count"', monitor)
 
     def test_no_fake_live_leads_or_success_claim(self):
         text = (ROOT / "index.html").read_text(encoding="utf-8")
@@ -149,15 +152,15 @@ class WebsiteTests(unittest.TestCase):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn("Find your next business opportunity earlier.", html)
         self.assertIn("AI-POWERED BUSINESS DEVELOPMENT INTELLIGENCE", html)
-        self.assertLess(html.index('id="lc-home-recent"'), html.index('class="customer-routes"'))
+        self.assertLess(html.index('id="lc-home-recent"'), html.index('class="home-supporting"'))
         self.assertIn("For contractors, suppliers, engineering consultants and industrial service providers.", html)
         self.assertIn("Discover who is investing in Ontario, what they may need and when to approach them.", html)
         self.assertIn('id="report"', html)
         self.assertIn("View free sample and CSV downloads", html)
         self.assertIn("not confirmed open orders", html)
-        self.assertLess(html.index('id="lc-home-recent"'), html.index('class="home-board-meta"'))
+        self.assertIn('What products or services do you supply?', html)
         self.assertIn('<details class="home-mobile-menu"><summary>Menu</summary>', html)
-        self.assertIn('href="#lc-home-recent">Discover business opportunities', html)
+        self.assertIn('Discover opportunities</button>', html)
 
     def test_homepage_examples_are_real_and_source_dated(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
@@ -172,7 +175,7 @@ class WebsiteTests(unittest.TestCase):
     def test_simple_navigation_describes_delivery_and_sample(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('href="#report">What you get', html)
-        self.assertIn('href="./services.html">Custom research', html)
+        self.assertIn('href="./services.html">Research services', html)
         self.assertIn('href="./organizations.html">Company intelligence', html)
         self.assertIn('id="solutions"', html)
         self.assertIn('href="./request-sample.html" class="nav-button"', html)
@@ -378,6 +381,8 @@ class WebsiteTests(unittest.TestCase):
             self.assertNotIn("Example project 02", recent)
             self.assertIn("Published 2026-12-08", recent)
             self.assertIn("/project-8.html", recent)
+            self.assertNotIn('class="home-research-stats"', html)
+            self.assertNotIn("Registered project identities", html)
 
     def test_full_tracking_register_and_safe_projection(self):
         import sys
