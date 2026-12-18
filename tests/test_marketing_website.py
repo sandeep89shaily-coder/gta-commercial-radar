@@ -152,7 +152,7 @@ class WebsiteTests(unittest.TestCase):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn("Find your next business opportunity earlier.", html)
         self.assertIn("AI-POWERED BUSINESS DEVELOPMENT INTELLIGENCE", html)
-        self.assertLess(html.index('id="lc-home-recent"'), html.index('class="home-supporting"'))
+        self.assertLess(html.index('id="lc-home-recent"'), html.index('class="wrap home-supporting"'))
         self.assertIn("For contractors, suppliers, engineering consultants and industrial service providers.", html)
         self.assertIn("Discover who is investing in Ontario, what they may need and when to approach them.", html)
         self.assertIn('id="report"', html)
@@ -190,7 +190,7 @@ class WebsiteTests(unittest.TestCase):
         parser = SiteParser()
         parser.feed(html)
         external_scripts = {a for a in parser.assets if urlsplit(a).netloc and urlsplit(a).path.endswith(".js")}
-        self.assertEqual(external_scripts, {"https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js"})
+        self.assertEqual(external_scripts, set())  # Homepage no longer loads the dedicated map.
         self.assertNotIn("gtaradar18@gmail.com", html)
         self.assertNotIn("gtaradar18@gmail.com", js)
         self.assertNotIn("@submit", html)
