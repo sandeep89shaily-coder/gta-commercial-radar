@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "type": "researcher_summary_of_public_notices_NOT_original_amended_issuer_pdf",
+  "record_id": "canadabuys:cb-458-96232671",
+  "reviewed_at": "2026-12-18T15:25:45.140Z",
+  "original_official_notice_pdf": "https://canadabuys.canada.ca/sites/default/files/webform/tender_notice/115492/5506046--npp.pdf",
+  "original_portal": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-458-96232671",
+  "secondary_notice_urls": [
+    "https://bidwright.ca/opportunities/cmx6iq47l0003qivr6s2uqe59",
+    "https://app.rfps.ca/rfps/5590-detention-door-replacement-x-3-rtc-upgrades-unit-5-bath-institution/",
+    "https://bidscopeai.com/opportunities/5406df38-88be-48e1-8402-fe74aeacb6f6"
+  ],
+  "corroborated_facts": {
+    "project": "Three detention-grade doors at Bath Institution Regional Treatment Centre, including removal, frames, wall repairs and locks",
+    "procurement_contact": "Elizabeth Lake",
+    "public_email": "elizabeth.lake@csc-scc.gc.ca",
+    "business_phone": "613-328-9647",
+    "site_visit_advertised": "2026-12-16 10:00 EST mandatory",
+    "prior_registration_advertised": "2026-12-09 10:00 EST",
+    "latest_advertised_amendment": "004 in RFPs.ca mirror",
+    "bid_closing_advertised": "2027-01-05 14:00 EST"
+  },
+  "limitations": [
+    "Direct original amended official CanadaBuys PDFs were not independently reviewed for this new edition.",
+    "Mandatory site visit was prior to the current date; may rule out new entrants, call contracting officer.",
+    "Timezones on some other aggregators conflict; only EDT/EST explicitly repeated public copies are summarized.",
+    "No work value or unawarded subcontract confirmed."
+  ]
+}
